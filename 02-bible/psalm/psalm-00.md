@@ -1,14 +1,14 @@
----
+﻿---
 type: bible
 title: The Book of Psalms
 url: https://bible.usccb.org/bible/psalms/0
 aliases:
-  - psalm-00
-  - The Book of Psalms
+ - psalm-00
+ - The Book of Psalms
 tags:
-  - bible/book
-  - bible/old-testament
-  - graph/bible-ccc
+ - bible/book
+ - bible/old-testament
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true

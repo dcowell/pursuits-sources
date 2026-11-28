@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 88
 url: https://bible.usccb.org/bible/psalms/88
 aliases:
-  - Psalm 88
-  - psalm-88
+ - Psalm 88
+ - psalm-88
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,99 +20,55 @@ description: Psalms, Psalm 88
 
 ## A Despairing Lament
 
-1 A song; a psalm of the Korahites. For the leader; according to *Mahalath*. For singing; a *maskil* of Heman the Ezrahite. ^psalm-88-1
+1. A song; a psalm of the Korahites. For the leader; according to *Mahalath*. For singing; a *maskil* of Heman the Ezrahite. ^psalm-88-1
 
 ### I
 
-2 LORD, the God of my salvation, I call out by day; ^psalm-88-2
+2. LORD, the God of my salvation, I call out by day;<br>at night I cry aloud in your presence. ^psalm-88-2
 
-at night I cry aloud in your presence.
+3. Let my prayer come before you;<br>incline your ear to my cry. ^psalm-88-3
 
-3 Let my prayer come before you; ^psalm-88-3
+4. For my soul is filled with troubles;<br>my life draws near to Sheol. ^psalm-88-4
 
-incline your ear to my cry.
+5. I am reckoned with those who go down to the pit;<br>I am like a warrior without strength. ^psalm-88-5
 
-4 For my soul is filled with troubles; ^psalm-88-4
+6. My couch is among the dead,<br>like the slain who lie in the grave.<br>You remember them no more;<br>they are cut off from your influence. ^psalm-88-6
 
-my life draws near to Sheol.
+7. You plunge me into the bottom of the pit,<br>into the darkness of the abyss. ^psalm-88-7
 
-5 I am reckoned with those who go down to the pit; ^psalm-88-5
-
-I am like a warrior without strength.
-
-6 My couch is among the dead, ^psalm-88-6
-
-like the slain who lie in the grave.
-
-You remember them no more;
-
-they are cut off from your influence.
-
-7 You plunge me into the bottom of the pit, ^psalm-88-7
-
-into the darkness of the abyss.
-
-8 Your wrath lies heavy upon me; ^psalm-88-8
-
-all your waves crash over me.
+8. Your wrath lies heavy upon me;<br>all your waves crash over me. ^psalm-88-8
 
 *Selah*
 
 ### II
 
-9 Because of you my acquaintances shun me; ^psalm-88-9
+9. Because of you my acquaintances shun me;<br>you make me loathsome to them;<br>Caged in, I cannot escape; ^psalm-88-9
 
-you make me loathsome to them;
+10. my eyes grow dim from trouble.<br>All day I call on you, LORD;<br>I stretch out my hands to you. ^psalm-88-10
 
-Caged in, I cannot escape;
-
-10 my eyes grow dim from trouble. ^psalm-88-10
-
-All day I call on you, LORD;
-
-I stretch out my hands to you.
-
-11 Do you work wonders for the dead? ^psalm-88-11
-
-Do the shades arise and praise you?
+11. Do you work wonders for the dead?<br>Do the shades arise and praise you? ^psalm-88-11
 
 *Selah*
 
 ### III
 
-12 Is your mercy proclaimed in the grave, ^psalm-88-12
+12. Is your mercy proclaimed in the grave,<br>your faithfulness among those who have perished? ^psalm-88-12
 
-your faithfulness among those who have perished?
-
-13 Are your marvels declared in the darkness, ^psalm-88-13
-
-your righteous deeds in the land of oblivion?
+13. Are your marvels declared in the darkness,<br>your righteous deeds in the land of oblivion? ^psalm-88-13
 
 ### IV
 
-14 But I cry out to you, LORD; ^psalm-88-14
+14. But I cry out to you, LORD;<br>in the morning my prayer comes before you. ^psalm-88-14
 
-in the morning my prayer comes before you.
+15. Why do you reject my soul, LORD,<br>and hide your face from me? ^psalm-88-15
 
-15 Why do you reject my soul, LORD, ^psalm-88-15
+16. I have been mortally afflicted since youth;<br>I have borne your terrors and I am made numb. ^psalm-88-16
 
-and hide your face from me?
+17. Your wrath has swept over me;<br>your terrors have destroyed me. ^psalm-88-17
 
-16 I have been mortally afflicted since youth; ^psalm-88-16
+18. All day they surge round like a flood;<br>from every side they encircle me. ^psalm-88-18
 
-I have borne your terrors and I am made numb.
-
-17 Your wrath has swept over me; ^psalm-88-17
-
-your terrors have destroyed me.
-
-18 All day they surge round like a flood; ^psalm-88-18
-
-from every side they encircle me.
-
-19 Because of you friend and neighbor shun me; ^psalm-88-19
-
-my only friend is darkness.
+19. Because of you friend and neighbor shun me;<br>my only friend is darkness. ^psalm-88-19
 
 \* (Psalm 88) A lament in which the psalmist prays for rescue from the alienation of approaching death. Each of the three stanzas begins with a call to God ([Ps 88:2], [10], [14]) and complains of the death that separates one from God. The tone is persistently grim.
 

@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 91
 url: https://bible.usccb.org/bible/psalms/91
 aliases:
-  - Psalm 91
-  - psalm-91
+ - Psalm 91
+ - psalm-91
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -22,77 +22,39 @@ description: Psalms, Psalm 91
 
 ### I
 
-1 You who dwell in the shelter of the Most High, ^psalm-91-1
+1. You who dwell in the shelter of the Most High,<br>who abide in the shade of the Almighty, ^psalm-91-1
 
-who abide in the shade of the Almighty,
+2. Say to the LORD, “My refuge and fortress,<br>my God in whom I trust.” ^psalm-91-2
 
-2 Say to the LORD, “My refuge and fortress, ^psalm-91-2
+3. He will rescue you from the fowler’s snare,<br>from the destroying plague, ^psalm-91-3
 
-my God in whom I trust.”
+4. He will shelter you with his pinions,<br>and under his wings you may take refuge;<br>his faithfulness is a protecting shield. ^psalm-91-4
 
-3 He will rescue you from the fowler’s snare, ^psalm-91-3
+5. You shall not fear the terror of the night<br>nor the arrow that flies by day, ^psalm-91-5
 
-from the destroying plague,
+6. Nor the pestilence that roams in darkness,<br>nor the plague that ravages at noon. ^psalm-91-6
 
-4 He will shelter you with his pinions, ^psalm-91-4
+7. Though a thousand fall at your side,<br>ten thousand at your right hand,<br>near you it shall not come. ^psalm-91-7
 
-and under his wings you may take refuge;
+8. You need simply watch;<br>the punishment of the wicked you will see. ^psalm-91-8
 
-his faithfulness is a protecting shield.
+9. Because you have the LORD for your refuge<br>and have made the Most High your stronghold, ^psalm-91-9
 
-5 You shall not fear the terror of the night ^psalm-91-5
+10. No evil shall befall you,<br>no affliction come near your tent. ^psalm-91-10
 
-nor the arrow that flies by day,
+11. For he commands his angels with regard to you,<br>to guard you wherever you go. ^psalm-91-11
 
-6 Nor the pestilence that roams in darkness, ^psalm-91-6
+12. With their hands they shall support you,<br>lest you strike your foot against a stone. ^psalm-91-12
 
-nor the plague that ravages at noon.
-
-7 Though a thousand fall at your side, ^psalm-91-7
-
-ten thousand at your right hand,
-
-near you it shall not come.
-
-8 You need simply watch; ^psalm-91-8
-
-the punishment of the wicked you will see.
-
-9 Because you have the LORD for your refuge ^psalm-91-9
-
-and have made the Most High your stronghold,
-
-10 No evil shall befall you, ^psalm-91-10
-
-no affliction come near your tent.
-
-11 For he commands his angels with regard to you, ^psalm-91-11
-
-to guard you wherever you go.
-
-12 With their hands they shall support you, ^psalm-91-12
-
-lest you strike your foot against a stone.
-
-13 You can tread upon the asp and the viper, ^psalm-91-13
-
-trample the lion and the dragon.
+13. You can tread upon the asp and the viper,<br>trample the lion and the dragon. ^psalm-91-13
 
 ### II
 
-14 Because he clings to me I will deliver him; ^psalm-91-14
+14. Because he clings to me I will deliver him;<br>because he knows my name I will set him on high. ^psalm-91-14
 
-because he knows my name I will set him on high.
+15. He will call upon me and I will answer;<br>I will be with him in distress;<br>I will deliver him and give him honor. ^psalm-91-15
 
-15 He will call upon me and I will answer; ^psalm-91-15
-
-I will be with him in distress;
-
-I will deliver him and give him honor.
-
-16 With length of days I will satisfy him, ^psalm-91-16
-
-and fill him with my saving power.
+16. With length of days I will satisfy him,<br>and fill him with my saving power. ^psalm-91-16
 
 \* (Psalm 91) A prayer of someone who has taken refuge in the Lord, possibly within the Temple ([Ps 91:1] – [2]). The psalmist is confident that God’s presence will protect the people in every dangerous situation ([Ps 91:3] – [13]). The final verses are an oracle of salvation promising salvation to those who trust in God ([Ps 91:14] – [16]).
 

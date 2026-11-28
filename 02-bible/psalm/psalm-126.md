@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 126
 url: https://bible.usccb.org/bible/psalms/126
 aliases:
-  - Psalm 126
-  - psalm-126
+ - Psalm 126
+ - psalm-126
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,43 +20,23 @@ description: Psalms, Psalm 126
 
 ## The Reversal of Zion’s Fortunes
 
-1 A song of ascents.
+A song of ascents.
 
 ### I
 
-When the LORD restored the captives of Zion,
+1. When the LORD restored the captives of Zion,<br>we thought we were dreaming. ^psalm-126-1
 
-we thought we were dreaming.
+2. Then our mouths were filled with laughter;<br>our tongues sang for joy.<br>Then it was said among the nations,<br>“The LORD had done great things for them.” ^psalm-126-2
 
-2 Then our mouths were filled with laughter;
+3. The LORD has done great things for us;<br>Oh, how happy we were! ^psalm-126-3
 
-our tongues sang for joy.
-
-Then it was said among the nations,
-
-“The LORD had done great things for them.”
-
-3 The LORD has done great things for us;
-
-Oh, how happy we were!
-
-4 Restore our captives, LORD,
-
-like the dry stream beds of the Negeb.
+4. Restore our captives, LORD,<br>like the dry stream beds of the Negeb. ^psalm-126-4
 
 ### II
 
-5 Those who sow in tears
+5. Those who sow in tears<br>will reap with cries of joy. ^psalm-126-5
 
-will reap with cries of joy.
-
-6 Those who go forth weeping,
-
-carrying sacks of seed,
-
-Will return with cries of joy,
-
-carrying their bundled sheaves.
+6. Those who go forth weeping,<br>carrying sacks of seed,<br>Will return with cries of joy,<br>carrying their bundled sheaves. ^psalm-126-6
 
 \* (Psalm 126) A lament probably sung shortly after Israel’s return from exile. The people rejoice that they are in Zion ([Ps 126:1] – [3]) but mere presence in the holy city is not enough; they must pray for the prosperity and the fertility of the land ([Ps 126:4]). The last verses are probably an oracle of promise: the painful work of sowing will be crowned with life ([Ps 126:5] – [6]).
 

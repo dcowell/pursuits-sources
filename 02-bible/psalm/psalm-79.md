@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 79
 url: https://bible.usccb.org/bible/psalms/79
 aliases:
-  - Psalm 79
-  - psalm-79
+ - Psalm 79
+ - psalm-79
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,89 +20,41 @@ description: Psalms, Psalm 79
 
 ## A Prayer for Jerusalem
 
-1 A psalm of Asaph. ^psalm-79-1
+A psalm of Asaph.
 
 ### I
 
-O God, the nations have invaded your inheritance;
+1. O God, the nations have invaded your inheritance;<br>they have defiled your holy temple;<br>they have laid Jerusalem in ruins. ^psalm-79-1
 
-they have defiled your holy temple;
+2. They have left the corpses of your servants<br>as food for the birds of the sky,<br>the flesh of those devoted to you for the beasts of the earth. ^psalm-79-2
 
-they have laid Jerusalem in ruins.
+3. They have poured out their blood like water<br>all around Jerusalem,<br>and no one is left to do the burying. ^psalm-79-3
 
-2 They have left the corpses of your servants ^psalm-79-2
-
-as food for the birds of the sky,
-
-the flesh of those devoted to you for the beasts of the earth.
-
-3 They have poured out their blood like water ^psalm-79-3
-
-all around Jerusalem,
-
-and no one is left to do the burying.
-
-4 We have become the reproach of our neighbors, ^psalm-79-4
-
-the scorn and derision of those around us.
+4. We have become the reproach of our neighbors,<br>the scorn and derision of those around us. ^psalm-79-4
 
 ### II
 
-5 How long, LORD? Will you be angry forever? ^psalm-79-5
+5. How long, LORD? Will you be angry forever?<br>Will your jealous anger keep burning like fire? ^psalm-79-5
 
-Will your jealous anger keep burning like fire?
+6. Pour out your wrath on nations that do not recognize you,<br>on kingdoms that do not call on your name, ^psalm-79-6
 
-6 Pour out your wrath on nations that do not recognize you, ^psalm-79-6
+7. For they have devoured Jacob,<br>laid waste his dwelling place. ^psalm-79-7
 
-on kingdoms that do not call on your name,
-
-7 For they have devoured Jacob, ^psalm-79-7
-
-laid waste his dwelling place.
-
-8 Do not remember against us the iniquities of our forefathers; ^psalm-79-8
-
-let your compassion move quickly ahead of us,
-
-for we have been brought very low.
+8. Do not remember against us the iniquities of our forefathers;<br>let your compassion move quickly ahead of us,<br>for we have been brought very low. ^psalm-79-8
 
 ### III
 
-9 Help us, God our savior, ^psalm-79-9
+9. Help us, God our savior,<br>on account of the glory of your name.<br>Deliver us, pardon our sins<br>for your name’s sake. ^psalm-79-9
 
-on account of the glory of your name.
-
-Deliver us, pardon our sins
-
-for your name’s sake.
-
-10 Why should the nations say, ^psalm-79-10
-
-“Where is their God?”
-
-Before our eyes make known to the nations
-
-that you avenge the blood of your servants which has been poured out.
+10. Why should the nations say,<br>“Where is their God?”<br>Before our eyes make known to the nations<br>that you avenge the blood of your servants which has been poured out. ^psalm-79-10
 
 ### IV
 
-11 Let the groaning of the imprisoned come in before you; ^psalm-79-11
+11. Let the groaning of the imprisoned come in before you;<br>in accord with the greatness of your arm<br>preserve those doomed to die. ^psalm-79-11
 
-in accord with the greatness of your arm
+12. Turn back sevenfold into the bosom of our neighbors<br>the insult with which they insulted you, Lord. ^psalm-79-12
 
-preserve those doomed to die.
-
-12 Turn back sevenfold into the bosom of our neighbors ^psalm-79-12
-
-the insult with which they insulted you, Lord.
-
-13 Then we, your people, the sheep of your pasture, ^psalm-79-13
-
-will give thanks to you forever;
-
-from generation to generation
-
-we will recount your praise.
+13. Then we, your people, the sheep of your pasture,<br>will give thanks to you forever;<br>from generation to generation<br>we will recount your praise. ^psalm-79-13
 
 ---
 

@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 41
 url: https://bible.usccb.org/bible/psalms/41
 aliases:
-  - Psalm 41
-  - psalm-41
+ - Psalm 41
+ - psalm-41
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,73 +20,39 @@ description: Psalms, Psalm 41
 
 ## Thanksgiving After Sickness
 
-1 For the leader. A psalm of David. ^psalm-41-1
+1. For the leader. A psalm of David. ^psalm-41-1
 
 ### I
 
-2 Blessed the one concerned for the poor; ^psalm-41-2
+2. Blessed the one concerned for the poor;<br>on a day of misfortune, the LORD delivers him. ^psalm-41-2
 
-on a day of misfortune, the LORD delivers him.
+3. The LORD keeps and preserves him,<br>makes him blessed in the land,<br>and does not betray him to his enemies. ^psalm-41-3
 
-3 The LORD keeps and preserves him, ^psalm-41-3
-
-makes him blessed in the land,
-
-and does not betray him to his enemies.
-
-4 The LORD sustains him on his sickbed, ^psalm-41-4
-
-you turn down his bedding whenever he is ill.
+4. The LORD sustains him on his sickbed,<br>you turn down his bedding whenever he is ill. ^psalm-41-4
 
 ### II
 
-5 Even I have said, “LORD, take note of me; ^psalm-41-5
+5. Even I have said, “LORD, take note of me;<br>heal me, although I have sinned against you. ^psalm-41-5
 
-heal me, although I have sinned against you.
+6. My enemies say bad things against me:<br>‘When will he die and his name be forgotten?’ ^psalm-41-6
 
-6 My enemies say bad things against me: ^psalm-41-6
+7. When someone comes to visit me, he speaks without sincerity.<br>His heart stores up malice;<br>when he leaves, he gossips. ^psalm-41-7
 
-‘When will he die and his name be forgotten?’
+8. All those who hate me whisper together against me;<br>they imagine the worst about me: ^psalm-41-8
 
-7 When someone comes to visit me, he speaks without sincerity. ^psalm-41-7
+9. ‘He has had ruin poured over him;<br>that one lying down will never rise again.’ ^psalm-41-9
 
-His heart stores up malice;
-
-when he leaves, he gossips.
-
-8 All those who hate me whisper together against me; ^psalm-41-8
-
-they imagine the worst about me:
-
-9 ‘He has had ruin poured over him; ^psalm-41-9
-
-that one lying down will never rise again.’
-
-10 Even my trusted friend, ^psalm-41-10
-
-who ate my bread,
-
-has raised his heel against me.
+10. Even my trusted friend,<br>who ate my bread,<br>has raised his heel against me. ^psalm-41-10
 
 ### III
 
-11 “But you, LORD, take note of me to raise me up ^psalm-41-11
+11. “But you, LORD, take note of me to raise me up<br>that I may repay them.” ^psalm-41-11
 
-that I may repay them.”
+12. By this I will know you are pleased with me,<br>that my enemy no longer shouts in triumph over me. ^psalm-41-12
 
-12 By this I will know you are pleased with me, ^psalm-41-12
+13. In my integrity may you support me<br>and let me stand in your presence forever. ^psalm-41-13
 
-that my enemy no longer shouts in triumph over me.
-
-13 In my integrity may you support me ^psalm-41-13
-
-and let me stand in your presence forever.
-
-14 Blessed be the LORD, the God of Israel, ^psalm-41-14
-
-from all eternity and forever.
-
-Amen. Amen.
+14. Blessed be the LORD, the God of Israel,<br>from all eternity and forever.<br>Amen. Amen. ^psalm-41-14
 
 \* (Psalm 41) A thanksgiving for rescue from illness ([Ps 41:4], [5], [9]). Many people, even friends, have interpreted the illness as a divine punishment for sin and have ostracized the psalmist ([Ps 41:5] – [11]). The healing shows the return of God’s favor and rebukes the psalmist’s detractors ([Ps 41:12] – [13]).
 

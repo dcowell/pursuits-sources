@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 94
 url: https://bible.usccb.org/bible/psalms/94
 aliases:
-  - Psalm 94
-  - psalm-94
+ - Psalm 94
+ - psalm-94
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -22,109 +22,61 @@ description: Psalms, Psalm 94
 
 ### I
 
-1 LORD, avenging God, ^psalm-94-1
+1. LORD, avenging God,<br>avenging God, shine forth! ^psalm-94-1
 
-avenging God, shine forth!
-
-2 Rise up, O judge of the earth; ^psalm-94-2
-
-give the proud what they deserve!
+2. Rise up, O judge of the earth;<br>give the proud what they deserve! ^psalm-94-2
 
 ### II
 
-3 How long, LORD, shall the wicked, ^psalm-94-3
+3. How long, LORD, shall the wicked,<br>how long shall the wicked glory? ^psalm-94-3
 
-how long shall the wicked glory?
+4. How long will they mouth haughty speeches,<br>go on boasting, all these evildoers? ^psalm-94-4
 
-4 How long will they mouth haughty speeches, ^psalm-94-4
+5. They crush your people, LORD,<br>torment your very own. ^psalm-94-5
 
-go on boasting, all these evildoers?
+6. They kill the widow and alien;<br>the orphan they murder. ^psalm-94-6
 
-5 They crush your people, LORD, ^psalm-94-5
-
-torment your very own.
-
-6 They kill the widow and alien; ^psalm-94-6
-
-the orphan they murder.
-
-7 They say, “The LORD does not see; ^psalm-94-7
-
-the God of Jacob takes no notice.”
+7. They say, “The LORD does not see;<br>the God of Jacob takes no notice.” ^psalm-94-7
 
 ### III
 
-8 Understand, you stupid people! ^psalm-94-8
+8. Understand, you stupid people!<br>You fools, when will you be wise? ^psalm-94-8
 
-You fools, when will you be wise?
+9. Does the one who shaped the ear not hear?<br>The one who formed the eye not see? ^psalm-94-9
 
-9 Does the one who shaped the ear not hear? ^psalm-94-9
+10. Does the one who guides nations not rebuke?<br>The one who teaches man not have knowledge? ^psalm-94-10
 
-The one who formed the eye not see?
-
-10 Does the one who guides nations not rebuke? ^psalm-94-10
-
-The one who teaches man not have knowledge?
-
-11 The LORD knows the plans of man; ^psalm-94-11
-
-they are like a fleeting breath.
+11. The LORD knows the plans of man;<br>they are like a fleeting breath. ^psalm-94-11
 
 ### IV
 
-12 Blessed the one whom you guide, LORD, ^psalm-94-12
+12. Blessed the one whom you guide, LORD,<br>whom you teach by your instruction, ^psalm-94-12
 
-whom you teach by your instruction,
+13. To give rest from evil days,<br>while a pit is being dug for the wicked. ^psalm-94-13
 
-13 To give rest from evil days, ^psalm-94-13
+14. For the LORD will not forsake his people,<br>nor abandon his inheritance. ^psalm-94-14
 
-while a pit is being dug for the wicked.
-
-14 For the LORD will not forsake his people, ^psalm-94-14
-
-nor abandon his inheritance.
-
-15 Judgment shall again be just, ^psalm-94-15
-
-and all the upright of heart will follow it.
+15. Judgment shall again be just,<br>and all the upright of heart will follow it. ^psalm-94-15
 
 ### V
 
-16 Who will rise up for me against the wicked? ^psalm-94-16
+16. Who will rise up for me against the wicked?<br>Who will stand up for me against evildoers? ^psalm-94-16
 
-Who will stand up for me against evildoers?
+17. If the LORD were not my help,<br>I would long have been silent in the grave. ^psalm-94-17
 
-17 If the LORD were not my help, ^psalm-94-17
+18. When I say, “My foot is slipping,”<br>your mercy, LORD, holds me up. ^psalm-94-18
 
-I would long have been silent in the grave.
-
-18 When I say, “My foot is slipping,” ^psalm-94-18
-
-your mercy, LORD, holds me up.
-
-19 When cares increase within me, ^psalm-94-19
-
-your comfort gives me joy.
+19. When cares increase within me,<br>your comfort gives me joy. ^psalm-94-19
 
 ### VI
 
-20 Can unjust judges be your allies, ^psalm-94-20
+20. Can unjust judges be your allies,<br>those who create burdens by decree, ^psalm-94-20
 
-those who create burdens by decree,
+21. Those who conspire against the just<br>and condemn the innocent to death? ^psalm-94-21
 
-21 Those who conspire against the just ^psalm-94-21
+22. No, the LORD is my secure height,<br>my God, my rock of refuge, ^psalm-94-22
 
-and condemn the innocent to death?
-
-22 No, the LORD is my secure height, ^psalm-94-22
-
-my God, my rock of refuge,
-
-23 Who will turn back their evil upon them ^psalm-94-23
-
-and destroy them for their wickedness.
-
-Surely the LORD our God will destroy them!
+23. Who will turn back their evil upon them<br>and destroy them for their wickedness.<br>Surely the LORD our God will destroy them! ^psalm-94-23
 
 \* (Psalm 94) A lament of an individual who is threatened by wicked people. The danger affects the whole community. Calling upon God as judge ([Ps 94:1] – [2]), the Psalm complains about oppression of the holy community by people within ([Ps 94:3] – [7]). Bold declarations of faith follow: denunciation of evildoers ([Ps 94:8] – [11]) and assurance to the just ([Ps 94:12] – [15]). The Psalm continues with further lament ([Ps 94:16] – [19]) and ends with strong confidence in God’s response ([Ps 94:20] – [23]).
 

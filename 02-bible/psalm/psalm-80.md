@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 80
 url: https://bible.usccb.org/bible/psalms/80
 aliases:
-  - Psalm 80
-  - psalm-80
+ - Psalm 80
+ - psalm-80
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,95 +20,51 @@ description: Psalms, Psalm 80
 
 ## Prayer to Restore God’s Vineyard
 
-1 For the leader; according to “Lilies.” *Eduth*. A psalm of Asaph. ^psalm-80-1
+1. For the leader; according to “Lilies.” *Eduth*. A psalm of Asaph. ^psalm-80-1
 
 ### I
 
-2 O Shepherd of Israel, lend an ear, ^psalm-80-2
+2. O Shepherd of Israel, lend an ear,<br>you who guide Joseph like a flock!<br>Seated upon the cherubim, shine forth ^psalm-80-2
 
-you who guide Joseph like a flock!
+3. upon Ephraim, Benjamin, and Manasseh.<br>Stir up your power, and come to save us. ^psalm-80-3
 
-Seated upon the cherubim, shine forth
-
-3 upon Ephraim, Benjamin, and Manasseh. ^psalm-80-3
-
-Stir up your power, and come to save us.
-
-4 O God, restore us; ^psalm-80-4
-
-light up your face and we shall be saved.
+4. O God, restore us;<br>light up your face and we shall be saved. ^psalm-80-4
 
 ### II
 
-5 LORD of hosts, ^psalm-80-5
+5. LORD of hosts,<br>how long will you smolder in anger<br>while your people pray? ^psalm-80-5
 
-how long will you smolder in anger
+6. You have fed them the bread of tears,<br>made them drink tears in great measure. ^psalm-80-6
 
-while your people pray?
+7. You have left us to be fought over by our neighbors;<br>our enemies deride us. ^psalm-80-7
 
-6 You have fed them the bread of tears, ^psalm-80-6
-
-made them drink tears in great measure.
-
-7 You have left us to be fought over by our neighbors; ^psalm-80-7
-
-our enemies deride us.
-
-8 O God of hosts, restore us; ^psalm-80-8
-
-light up your face and we shall be saved.
+8. O God of hosts, restore us;<br>light up your face and we shall be saved. ^psalm-80-8
 
 ### III
 
-9 You brought a vine out of Egypt; ^psalm-80-9
+9. You brought a vine out of Egypt;<br>you drove out nations and planted it. ^psalm-80-9
 
-you drove out nations and planted it.
+10. You cleared out what was before it;<br>it took deep root and filled the land. ^psalm-80-10
 
-10 You cleared out what was before it; ^psalm-80-10
+11. The mountains were covered by its shadow,<br>the cedars of God by its branches. ^psalm-80-11
 
-it took deep root and filled the land.
+12. It sent out its boughs as far as the sea,<br>its shoots as far as the river. ^psalm-80-12
 
-11 The mountains were covered by its shadow, ^psalm-80-11
+13. Why have you broken down its walls,<br>so that all who pass along the way pluck its fruit? ^psalm-80-13
 
-the cedars of God by its branches.
+14. The boar from the forest strips the vine;<br>the beast of the field feeds upon it. ^psalm-80-14
 
-12 It sent out its boughs as far as the sea, ^psalm-80-12
+15. Turn back again, God of hosts;<br>look down from heaven and see;<br>Visit this vine, ^psalm-80-15
 
-its shoots as far as the river.
+16. the stock your right hand has planted,<br>and the son whom you made strong for yourself. ^psalm-80-16
 
-13 Why have you broken down its walls, ^psalm-80-13
+17. Those who would burn or cut it down—<br>may they perish at your rebuke. ^psalm-80-17
 
-so that all who pass along the way pluck its fruit?
+18. May your hand be with the man on your right,<br>with the son of man whom you made strong for yourself. ^psalm-80-18
 
-14 The boar from the forest strips the vine; ^psalm-80-14
+19. Then we will not withdraw from you;<br>revive us, and we will call on your name. ^psalm-80-19
 
-the beast of the field feeds upon it.
-
-15 Turn back again, God of hosts; ^psalm-80-15
-
-look down from heaven and see;
-
-Visit this vine,
-
-16 the stock your right hand has planted, ^psalm-80-16
-
-and the son whom you made strong for yourself.
-
-17 Those who would burn or cut it down— ^psalm-80-17
-
-may they perish at your rebuke.
-
-18 May your hand be with the man on your right, ^psalm-80-18
-
-with the son of man whom you made strong for yourself.
-
-19 Then we will not withdraw from you; ^psalm-80-19
-
-revive us, and we will call on your name.
-
-20 LORD God of hosts, restore us; ^psalm-80-20
-
-light up your face and we shall be saved.
+20. LORD God of hosts, restore us;<br>light up your face and we shall be saved. ^psalm-80-20
 
 \* (Psalm 80) A community lament in time of military defeat. Using the familiar image of Israel as a vineyard, the people complain that God has broken down the wall protecting the once splendid vine brought from Egypt ([Ps 80:9] – [14]). They pray that God will again turn to them and use the Davidic king to lead them to victory ([Ps 80:15] – [19]).
 

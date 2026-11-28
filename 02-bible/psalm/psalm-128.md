@@ -1,16 +1,16 @@
----
+﻿---
 type: bible
 title: psalm-128
 url: https://bible.usccb.org/bible/psalms/128
 aliases:
-  - Psalm 128
-  - psalm-128
-  - Psalms, Psalm 128
+ - Psalm 128
+ - psalm-128
+ - Psalms, Psalm 128
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -19,41 +19,23 @@ description: Psalms, Psalm 128
 
 # Psalm 128
 
-1 A song of ascents. ^psalm-128-1
+A song of ascents.
 
 ## I
 
-Blessed are all who fear the LORD,
+1. Blessed are all who fear the LORD,<br>and who walk in his ways. ^psalm-128-1
 
-and who walk in his ways.
+2. What your hands provide you will enjoy;<br>you will be blessed and prosper: ^psalm-128-2
 
-2 What your hands provide you will enjoy; ^psalm-128-2
+3. Your wife will be like a fruitful vine<br>within your home,<br>Your children like young olive plants<br>around your table. ^psalm-128-3
 
-you will be blessed and prosper:
-
-3 Your wife will be like a fruitful vine ^psalm-128-3
-
-within your home,
-
-Your children like young olive plants
-
-around your table.
-
-4 Just so will the man be blessed ^psalm-128-4
-
-who fears the LORD.
+4. Just so will the man be blessed<br>who fears the LORD. ^psalm-128-4
 
 ## II
 
-5 May the LORD bless you from Zion; ^psalm-128-5
+5. May the LORD bless you from Zion;<br>may you see Jerusalem’s prosperity<br>all the days of your life, ^psalm-128-5
 
-may you see Jerusalem’s prosperity
-
-all the days of your life,
-
-6 and live to see your children’s children. ^psalm-128-6
-
-Peace upon Israel!
+6. and live to see your children’s children.<br>Peace upon Israel! ^psalm-128-6
 
 * [[Psalm 128](https://bible.usccb.org/bible/psalms/128?0)] A statement that the ever-reliable God will bless the reverent ([Ps 128:1](https://bible.usccb.org/bible/psalms/128?1)). God’s blessing is concrete: satisfaction and prosperity, a fertile spouse and abundant children ([Ps 128:2](https://bible.usccb.org/bible/psalms/128?2)–[4](https://bible.usccb.org/bible/psalms/128?4)). The perspective is that of the adult male, ordinarily the ruler and representative of the household to the community. The last verses extend the blessing to all the people for generations to come ([Ps 128:5](https://bible.usccb.org/bible/psalms/128?5)–[6](https://bible.usccb.org/bible/psalms/128?6)).
 

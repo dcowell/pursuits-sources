@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 102
 url: https://bible.usccb.org/bible/psalms/102
 aliases:
-  - Psalm 102
-  - psalm-102
+ - Psalm 102
+ - psalm-102
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,135 +20,69 @@ description: Psalms, Psalm 102
 
 ## Prayer in Time of Distress
 
-1 The prayer of one afflicted and wasting away whose anguish is poured out before the LORD.
+1. The prayer of one afflicted and wasting away whose anguish is poured out before the LORD. ^psalm-102-1
 
 ### I
 
-2 LORD, hear my prayer;
+2. LORD, hear my prayer;<br>let my cry come to you. ^psalm-102-2
 
-let my cry come to you.
+3. Do not hide your face from me<br>in the day of my distress.<br>Turn your ear to me;<br>when I call, answer me quickly. ^psalm-102-3
 
-3 Do not hide your face from me
+4. For my days vanish like smoke;<br>my bones burn away as in a furnace. ^psalm-102-4
 
-in the day of my distress.
+5. My heart is withered, dried up like grass,<br>too wasted to eat my food. ^psalm-102-5
 
-Turn your ear to me;
+6. From my loud groaning<br>I become just skin and bones. ^psalm-102-6
 
-when I call, answer me quickly.
+7. I am like a desert owl,<br>like an owl among the ruins. ^psalm-102-7
 
-4 For my days vanish like smoke;
+8. I lie awake and moan,<br>like a lone sparrow on the roof. ^psalm-102-8
 
-my bones burn away as in a furnace.
+9. All day long my enemies taunt me;<br>in their rage, they make my name a curse. ^psalm-102-9
 
-5 My heart is withered, dried up like grass,
+10. I eat ashes like bread,<br>mingle my drink with tears. ^psalm-102-10
 
-too wasted to eat my food.
+11. Because of your furious wrath,<br>you lifted me up just to cast me down. ^psalm-102-11
 
-6 From my loud groaning
-
-I become just skin and bones.
-
-7 I am like a desert owl,
-
-like an owl among the ruins.
-
-8 I lie awake and moan,
-
-like a lone sparrow on the roof.
-
-9 All day long my enemies taunt me;
-
-in their rage, they make my name a curse.
-
-10 I eat ashes like bread,
-
-mingle my drink with tears.
-
-11 Because of your furious wrath,
-
-you lifted me up just to cast me down.
-
-12 My days are like a lengthening shadow;
-
-I wither like the grass.
+12. My days are like a lengthening shadow;<br>I wither like the grass. ^psalm-102-12
 
 ### II
 
-13 But you, LORD, are enthroned forever;
+13. But you, LORD, are enthroned forever;<br>your renown is for all generations. ^psalm-102-13
 
-your renown is for all generations.
+14. You will again show mercy to Zion;<br>now is the time for pity;<br>the appointed time has come. ^psalm-102-14
 
-14 You will again show mercy to Zion;
+15. Its stones are dear to your servants;<br>its dust moves them to pity. ^psalm-102-15
 
-now is the time for pity;
+16. The nations shall fear your name, LORD,<br>all the kings of the earth, your glory, ^psalm-102-16
 
-the appointed time has come.
+17. Once the LORD has rebuilt Zion<br>and appeared in glory, ^psalm-102-17
 
-15 Its stones are dear to your servants;
+18. Heeding the plea of the lowly,<br>not scorning their prayer. ^psalm-102-18
 
-its dust moves them to pity.
+19. Let this be written for the next generation,<br>for a people not yet born,<br>that they may praise the LORD: ^psalm-102-19
 
-16 The nations shall fear your name, LORD,
+20. “The LORD looked down from the holy heights,<br>viewed the earth from heaven, ^psalm-102-20
 
-all the kings of the earth, your glory,
+21. To attend to the groaning of the prisoners,<br>to release those doomed to die.” ^psalm-102-21
 
-17 Once the LORD has rebuilt Zion
+22. Then the LORD’s name will be declared on Zion,<br>his praise in Jerusalem, ^psalm-102-22
 
-and appeared in glory,
-
-18 Heeding the plea of the lowly,
-
-not scorning their prayer.
-
-19 Let this be written for the next generation,
-
-for a people not yet born,
-
-that they may praise the LORD:
-
-20 “The LORD looked down from the holy heights,
-
-viewed the earth from heaven,
-
-21 To attend to the groaning of the prisoners,
-
-to release those doomed to die.”
-
-22 Then the LORD’s name will be declared on Zion,
-
-his praise in Jerusalem,
-
-23 When peoples and kingdoms gather
-
-to serve the LORD.
+23. When peoples and kingdoms gather<br>to serve the LORD. ^psalm-102-23
 
 ### III
 
-24 He has shattered my strength in mid-course,
+24. He has shattered my strength in mid-course,<br>has cut short my days. ^psalm-102-24
 
-has cut short my days.
+25. I plead, O my God,<br>do not take me in the midst of my days.<br>Your years last through all generations. ^psalm-102-25
 
-25 I plead, O my God,
+26. Of old you laid the earth’s foundations;<br>the heavens are the work of your hands. ^psalm-102-26
 
-do not take me in the midst of my days.
+27. They perish, but you remain;<br>they all wear out like a garment;<br>Like clothing you change them and they are changed, ^psalm-102-27
 
-Your years last through all generations.
+28. but you are the same, your years have no end. ^psalm-102-28
 
-26 Of old you laid the earth’s foundations;
-
-the heavens are the work of your hands.
-
-27 They perish, but you remain;
-
-they all wear out like a garment;
-
-Like clothing you change them and they are changed,
-
-28 but you are the same, your years have no end.
-
-29 May the children of your servants live on;
-
-may their descendants live in your presence.
+29. May the children of your servants live on;<br>may their descendants live in your presence. ^psalm-102-29
 
 \* (Psalm 102) A lament, one of the Penitential Psalms. The psalmist, experiencing psychological and bodily disintegration ([Ps 102:4] – [12]), cries out to God ([Ps 102:1] – [3]). In the Temple precincts where God has promised to be present, the psalmist recalls God’s venerable promises to save the poor ([Ps 102:13] – [23]). The final part ([Ps 102:24] – [28]) restates the original complaint and prayer, and emphasizes God’s eternity.
 

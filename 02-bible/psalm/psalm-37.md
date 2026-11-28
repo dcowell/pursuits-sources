@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 37
 url: https://bible.usccb.org/bible/psalms/37
 aliases:
-  - Psalm 37
-  - psalm-37
+ - Psalm 37
+ - psalm-37
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,163 +20,93 @@ description: Psalms, Psalm 37
 
 ## The Fate of Sinners and the Reward of the Just
 
-1 Of David. ^psalm-37-1
+Of David.
 
 ### Aleph
 
-Do not be provoked by evildoers;
+1. Do not be provoked by evildoers;<br>do not envy those who do wrong. ^psalm-37-1
 
-do not envy those who do wrong.
-
-2 Like grass they wither quickly; ^psalm-37-2
-
-like green plants they wilt away.
+2. Like grass they wither quickly;<br>like green plants they wilt away. ^psalm-37-2
 
 ### Beth
 
-3 Trust in the LORD and do good ^psalm-37-3
+3. Trust in the LORD and do good<br>that you may dwell in the land and live secure. ^psalm-37-3
 
-that you may dwell in the land and live secure.
-
-4 Find your delight in the LORD ^psalm-37-4
-
-who will give you your heart’s desire.
+4. Find your delight in the LORD<br>who will give you your heart’s desire. ^psalm-37-4
 
 ### Gimel
 
-5 Commit your way to the LORD; ^psalm-37-5
+5. Commit your way to the LORD;<br>trust in him and he will act ^psalm-37-5
 
-trust in him and he will act
-
-6 And make your righteousness shine like the dawn, ^psalm-37-6
-
-your justice like noonday.
+6. And make your righteousness shine like the dawn,<br>your justice like noonday. ^psalm-37-6
 
 ### Daleth
 
-7 Be still before the LORD; ^psalm-37-7
-
-wait for him.
-
-Do not be provoked by the prosperous,
-
-nor by malicious schemers.
+7. Be still before the LORD;<br>wait for him.<br>Do not be provoked by the prosperous,<br>nor by malicious schemers. ^psalm-37-7
 
 ### He
 
-8 Refrain from anger; abandon wrath; ^psalm-37-8
+8. Refrain from anger; abandon wrath;<br>do not be provoked; it brings only harm. ^psalm-37-8
 
-do not be provoked; it brings only harm.
-
-9 Those who do evil will be cut off, ^psalm-37-9
-
-but those who wait for the LORD will inherit the earth.
+9. Those who do evil will be cut off,<br>but those who wait for the LORD will inherit the earth. ^psalm-37-9
 
 ### Waw
 
-10 Wait a little, and the wicked will be no more; ^psalm-37-10
+10. Wait a little, and the wicked will be no more;<br>look for them and they will not be there. ^psalm-37-10
 
-look for them and they will not be there.
-
-11 But the poor will inherit the earth, ^psalm-37-11
-
-will delight in great prosperity.
+11. But the poor will inherit the earth,<br>will delight in great prosperity. ^psalm-37-11
 
 ### Zayin
 
-12 The wicked plot against the righteous ^psalm-37-12
+12. The wicked plot against the righteous<br>and gnash their teeth at them; ^psalm-37-12
 
-and gnash their teeth at them;
-
-13 But my Lord laughs at them, ^psalm-37-13
-
-because he sees that their day is coming.
+13. But my Lord laughs at them,<br>because he sees that their day is coming. ^psalm-37-13
 
 ### Heth
 
-14 The wicked unsheath their swords; ^psalm-37-14
+14. The wicked unsheath their swords;<br>they string their bows<br>To fell the poor and oppressed,<br>to slaughter those whose way is upright. ^psalm-37-14
 
-they string their bows
-
-To fell the poor and oppressed,
-
-to slaughter those whose way is upright.
-
-15 Their swords will pierce their own hearts; ^psalm-37-15
-
-their bows will be broken.
+15. Their swords will pierce their own hearts;<br>their bows will be broken. ^psalm-37-15
 
 ### Teth
 
-16 Better the meagerness of the righteous one ^psalm-37-16
+16. Better the meagerness of the righteous one<br>than the plenty of the wicked. ^psalm-37-16
 
-than the plenty of the wicked.
-
-17 The arms of the wicked will be broken, ^psalm-37-17
-
-while the LORD will sustain the righteous.
+17. The arms of the wicked will be broken,<br>while the LORD will sustain the righteous. ^psalm-37-17
 
 ### Yodh
 
-18 The LORD knows the days of the blameless; ^psalm-37-18
+18. The LORD knows the days of the blameless;<br>their heritage lasts forever. ^psalm-37-18
 
-their heritage lasts forever.
-
-19 They will not be ashamed when times are bad; ^psalm-37-19
-
-in days of famine they will be satisfied.
+19. They will not be ashamed when times are bad;<br>in days of famine they will be satisfied. ^psalm-37-19
 
 ### Kaph
 
-20 The wicked perish, ^psalm-37-20
-
-enemies of the LORD;
-
-They shall be consumed like fattened lambs;
-
-like smoke they disappear.
+20. The wicked perish,<br>enemies of the LORD;<br>They shall be consumed like fattened lambs;<br>like smoke they disappear. ^psalm-37-20
 
 ### Lamedh
 
-21 The wicked one borrows but does not repay; ^psalm-37-21
+21. The wicked one borrows but does not repay;<br>the righteous one is generous and gives. ^psalm-37-21
 
-the righteous one is generous and gives.
-
-22 For those blessed by the Lord will inherit the earth, ^psalm-37-22
-
-but those accursed will be cut off.
+22. For those blessed by the Lord will inherit the earth,<br>but those accursed will be cut off. ^psalm-37-22
 
 ### Mem
 
-23 The valiant one whose steps are guided by the LORD, ^psalm-37-23
+23. The valiant one whose steps are guided by the LORD,<br>who will delight in his way, ^psalm-37-23
 
-who will delight in his way,
-
-24 May stumble, but he will never fall, ^psalm-37-24
-
-for the LORD holds his hand.
+24. May stumble, but he will never fall,<br>for the LORD holds his hand. ^psalm-37-24
 
 ### Nun
 
-25 Neither in my youth, nor now in old age ^psalm-37-25
+25. Neither in my youth, nor now in old age<br>have I seen the righteous one abandoned<br>or his offspring begging for bread. ^psalm-37-25
 
-have I seen the righteous one abandoned
-
-or his offspring begging for bread.
-
-26 All day long he is gracious and lends, ^psalm-37-26
-
-and his offspring become a blessing.
+26. All day long he is gracious and lends,<br>and his offspring become a blessing. ^psalm-37-26
 
 ### Samekh
 
-27 Turn from evil and do good, ^psalm-37-27
+27. Turn from evil and do good,<br>that you may be settled forever. ^psalm-37-27
 
-that you may be settled forever.
-
-28 For the LORD loves justice ^psalm-37-28
-
-and does not abandon the faithful.
+28. For the LORD loves justice<br>and does not abandon the faithful. ^psalm-37-28
 
 ### Ayin
 
@@ -184,71 +114,41 @@ When the unjust are destroyed,
 
 and the offspring of the wicked cut off,
 
-29 The righteous will inherit the earth ^psalm-37-29
-
-and dwell in it forever.
+29. The righteous will inherit the earth<br>and dwell in it forever. ^psalm-37-29
 
 ### Pe
 
-30 The mouth of the righteous utters wisdom; ^psalm-37-30
+30. The mouth of the righteous utters wisdom;<br>his tongue speaks what is right. ^psalm-37-30
 
-his tongue speaks what is right.
-
-31 God’s teaching is in his heart; ^psalm-37-31
-
-his steps do not falter.
+31. God’s teaching is in his heart;<br>his steps do not falter. ^psalm-37-31
 
 ### Sadhe
 
-32 The wicked spies on the righteous ^psalm-37-32
+32. The wicked spies on the righteous<br>and seeks to kill him. ^psalm-37-32
 
-and seeks to kill him.
-
-33 But the LORD does not abandon him in his power, ^psalm-37-33
-
-nor let him be condemned when tried.
+33. But the LORD does not abandon him in his power,<br>nor let him be condemned when tried. ^psalm-37-33
 
 ### Qoph
 
-34 Wait eagerly for the LORD, ^psalm-37-34
-
-and keep his way;
-
-He will raise you up to inherit the earth;
-
-you will see when the wicked are cut off.
+34. Wait eagerly for the LORD,<br>and keep his way;<br>He will raise you up to inherit the earth;<br>you will see when the wicked are cut off. ^psalm-37-34
 
 ### Resh
 
-35 I have seen a ruthless scoundrel, ^psalm-37-35
+35. I have seen a ruthless scoundrel,<br>spreading out like a green cedar. ^psalm-37-35
 
-spreading out like a green cedar.
-
-36 When I passed by again, he was gone; ^psalm-37-36
-
-though I searched, he could not be found.
+36. When I passed by again, he was gone;<br>though I searched, he could not be found. ^psalm-37-36
 
 ### Shin
 
-37 Observe the person of integrity and mark the upright; ^psalm-37-37
+37. Observe the person of integrity and mark the upright;<br>Because there is a future for a man of peace. ^psalm-37-37
 
-Because there is a future for a man of peace.
-
-38 Sinners will be destroyed together; ^psalm-37-38
-
-the future of the wicked will be cut off.
+38. Sinners will be destroyed together;<br>the future of the wicked will be cut off. ^psalm-37-38
 
 ### Taw
 
-39 The salvation of the righteous is from the LORD, ^psalm-37-39
+39. The salvation of the righteous is from the LORD,<br>their refuge in a time of distress. ^psalm-37-39
 
-their refuge in a time of distress.
-
-40 The LORD helps and rescues them, ^psalm-37-40
-
-rescues and saves them from the wicked,
-
-because they take refuge in him.
+40. The LORD helps and rescues them,<br>rescues and saves them from the wicked,<br>because they take refuge in him. ^psalm-37-40
 
 \* (Psalm 37) The Psalm responds to the problem of evil, which the Old Testament often expresses as a question: why do the wicked prosper and the good suffer? The Psalm answers that the situation is only temporary. God will reverse things, rewarding the good and punishing the wicked here on earth. The perspective is concrete and earthbound: people’s very actions place them among the ranks of the good or wicked. Each group or “way” has its own inherent dynamism—eventual frustration for the wicked, eventual reward for the just. The Psalm is an acrostic, i.e., each section begins with a successive letter of the Hebrew alphabet. Each section has its own imagery and logic.
 

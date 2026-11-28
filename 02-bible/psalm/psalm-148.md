@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 148
 url: https://bible.usccb.org/bible/psalms/148
 aliases:
-  - Psalm 148
-  - psalm-148
+ - Psalm 148
+ - psalm-148
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,73 +20,39 @@ description: Psalms, Psalm 148
 
 ## All Creation Summoned to Praise
 
-1 Hallelujah!
+Hallelujah!
 
 ### I
 
-Praise the LORD from the heavens;
+1. Praise the LORD from the heavens;<br>praise him in the heights. ^psalm-148-1
 
-praise him in the heights.
+2. Praise him, all you his angels;<br>give praise, all you his hosts. ^psalm-148-2
 
-2 Praise him, all you his angels;
+3. Praise him, sun and moon;<br>praise him, all shining stars. ^psalm-148-3
 
-give praise, all you his hosts.
+4. Praise him, highest heavens,<br>you waters above the heavens. ^psalm-148-4
 
-3 Praise him, sun and moon;
+5. Let them all praise the LORD’s name;<br>for he commanded and they were created, ^psalm-148-5
 
-praise him, all shining stars.
-
-4 Praise him, highest heavens,
-
-you waters above the heavens.
-
-5 Let them all praise the LORD’s name;
-
-for he commanded and they were created,
-
-6 Assigned them their station forever,
-
-set an order that will never change.
+6. Assigned them their station forever,<br>set an order that will never change. ^psalm-148-6
 
 ### II
 
-7 Praise the LORD from the earth,
+7. Praise the LORD from the earth,<br>you sea monsters and all the deeps of the sea; ^psalm-148-7
 
-you sea monsters and all the deeps of the sea;
+8. Lightning and hail, snow and thick clouds,<br>storm wind that fulfills his command; ^psalm-148-8
 
-8 Lightning and hail, snow and thick clouds,
+9. Mountains and all hills,<br>fruit trees and all cedars; ^psalm-148-9
 
-storm wind that fulfills his command;
+10. Animals wild and tame,<br>creatures that crawl and birds that fly; ^psalm-148-10
 
-9 Mountains and all hills,
+11. Kings of the earth and all peoples,<br>princes and all who govern on earth; ^psalm-148-11
 
-fruit trees and all cedars;
+12. Young men and women too,<br>old and young alike. ^psalm-148-12
 
-10 Animals wild and tame,
+13. Let them all praise the LORD’s name,<br>for his name alone is exalted,<br>His majesty above earth and heaven. ^psalm-148-13
 
-creatures that crawl and birds that fly;
-
-11 Kings of the earth and all peoples,
-
-princes and all who govern on earth;
-
-12 Young men and women too,
-
-old and young alike.
-
-13 Let them all praise the LORD’s name,
-
-for his name alone is exalted,
-
-His majesty above earth and heaven.
-
-14 He has lifted high the horn of his people;
-
-to the praise of all his faithful,
-
-the Israelites, the people near to him.
-
-Hallelujah!
+14. He has lifted high the horn of his people;<br>to the praise of all his faithful,<br>the Israelites, the people near to him.<br>Hallelujah! ^psalm-148-14
 
 \* (Psalm 148) A hymn inviting the beings of heaven ([Ps 148:1] – [6]) and of earth ([Ps 148:7] – [14]) to praise God. The hymn does not distinguish between inanimate and animate (and rational) nature.
 

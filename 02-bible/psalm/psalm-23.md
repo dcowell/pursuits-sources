@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 23
 url: https://bible.usccb.org/bible/psalms/23
 aliases:
-  - Psalm 23
-  - psalm-23
+ - Psalm 23
+ - psalm-23
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,47 +20,23 @@ description: Psalms, Psalm 23
 
 ## The Lord, Shepherd and Host
 
-1 A psalm of David. ^psalm-23-1
+A psalm of David.
 
 ### I
 
-The LORD is my shepherd;
+1. The LORD is my shepherd;<br>there is nothing I lack. ^psalm-23-1
 
-there is nothing I lack.
+2. In green pastures he makes me lie down;<br>to still waters he leads me; ^psalm-23-2
 
-2 In green pastures he makes me lie down; ^psalm-23-2
+3. he restores my soul.<br>He guides me along right paths<br>for the sake of his name. ^psalm-23-3
 
-to still waters he leads me;
-
-3 he restores my soul. ^psalm-23-3
-
-He guides me along right paths
-
-for the sake of his name.
-
-4 Even though I walk through the valley of the shadow of death, ^psalm-23-4
-
-I will fear no evil, for you are with me;
-
-your rod and your staff comfort me.
+4. Even though I walk through the valley of the shadow of death,<br>I will fear no evil, for you are with me;<br>your rod and your staff comfort me. ^psalm-23-4
 
 ### II
 
-5 You set a table before me ^psalm-23-5
+5. You set a table before me<br>in front of my enemies;<br>You anoint my head with oil;<br>my cup overflows. ^psalm-23-5
 
-in front of my enemies;
-
-You anoint my head with oil;
-
-my cup overflows.
-
-6 Indeed, goodness and mercy will pursue me ^psalm-23-6
-
-all the days of my life;
-
-I will dwell in the house of the LORD
-
-for endless days.
+6. Indeed, goodness and mercy will pursue me<br>all the days of my life;<br>I will dwell in the house of the LORD<br>for endless days. ^psalm-23-6
 
 \* (Psalm 23) God’s loving care for the psalmist is portrayed under the figures of a shepherd for the flock (([[psalm-23|Ps 23]]:1] – [4]) and a host’s generosity toward a guest (([[psalm-23|Ps 23]]:5] – [6]). The imagery of both sections is drawn from traditions of the exodus ([Is 40:11]; [49:10]; [Jer 31:10]).
 

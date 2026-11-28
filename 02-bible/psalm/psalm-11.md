@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 11
 url: https://bible.usccb.org/bible/psalms/11
 aliases:
-  - Psalm 11
-  - psalm-11
+ - Psalm 11
+ - psalm-11
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,49 +20,25 @@ description: Psalms, Psalm 11
 
 ## Confidence in the Presence of God
 
-1 For the leader. Of David. ^psalm-11-1
+For the leader. Of David.
 
 ### I
 
-In the LORD I take refuge;
+1. In the LORD I take refuge;<br>how can you say to me,<br>“Flee like a bird to the mountains! ^psalm-11-1
 
-how can you say to me,
+2. See how the wicked string their bows,<br>fit their arrows to the string<br>to shoot from the shadows at the upright of heart. ^psalm-11-2
 
-“Flee like a bird to the mountains!
-
-2 See how the wicked string their bows, ^psalm-11-2
-
-fit their arrows to the string
-
-to shoot from the shadows at the upright of heart.
-
-3 If foundations are destroyed, ^psalm-11-3
-
-what can the just one do?”
+3. If foundations are destroyed,<br>what can the just one do?” ^psalm-11-3
 
 ### II
 
-4 The LORD is in his holy temple; ^psalm-11-4
+4. The LORD is in his holy temple;<br>the LORD’s throne is in heaven.<br>God’s eyes keep careful watch;<br>they test the children of Adam. ^psalm-11-4
 
-the LORD’s throne is in heaven.
+5. The LORD tests the righteous and the wicked,<br>hates those who love violence, ^psalm-11-5
 
-God’s eyes keep careful watch;
+6. And rains upon the wicked<br>fiery coals and brimstone,<br>a scorching wind their allotted cup. ^psalm-11-6
 
-they test the children of Adam.
-
-5 The LORD tests the righteous and the wicked, ^psalm-11-5
-
-hates those who love violence,
-
-6 And rains upon the wicked ^psalm-11-6
-
-fiery coals and brimstone,
-
-a scorching wind their allotted cup.
-
-7 The LORD is just and loves just deeds; ^psalm-11-7
-
-the upright will see his face.
+7. The LORD is just and loves just deeds;<br>the upright will see his face. ^psalm-11-7
 
 \* (Psalm 11) A song of trust. Though friends counsel flight to the mountain country (a traditional hideout) to escape trouble (([[psalm-11|Ps 11]]:1] – [3]), the innocent psalmist reaffirms confidence in God, who protects those who seek asylum in the Temple (([[psalm-11|Ps 11]]:4] – [7]).
 

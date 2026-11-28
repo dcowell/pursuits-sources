@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 84
 url: https://bible.usccb.org/bible/psalms/84
 aliases:
-  - Psalm 84
-  - psalm-84
+ - Psalm 84
+ - psalm-84
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,85 +20,43 @@ description: Psalms, Psalm 84
 
 ## Prayer of a Pilgrim to Jerusalem
 
-1 For the leader; “upon the *gittith*.” A psalm of the Korahites. ^psalm-84-1
+1. For the leader; “upon the *gittith*.” A psalm of the Korahites. ^psalm-84-1
 
 ### I
 
-2 How lovely your dwelling, ^psalm-84-2
+2. How lovely your dwelling,<br>O LORD of hosts! ^psalm-84-2
 
-O LORD of hosts!
+3. My soul yearns and pines<br>for the courts of the LORD.<br>My heart and flesh cry out<br>for the living God. ^psalm-84-3
 
-3 My soul yearns and pines ^psalm-84-3
+4. As the sparrow finds a home<br>and the swallow a nest to settle her young,<br>My home is by your altars,<br>LORD of hosts, my king and my God! ^psalm-84-4
 
-for the courts of the LORD.
-
-My heart and flesh cry out
-
-for the living God.
-
-4 As the sparrow finds a home ^psalm-84-4
-
-and the swallow a nest to settle her young,
-
-My home is by your altars,
-
-LORD of hosts, my king and my God!
-
-5 Blessed are those who dwell in your house! ^psalm-84-5
-
-They never cease to praise you.
+5. Blessed are those who dwell in your house!<br>They never cease to praise you. ^psalm-84-5
 
 *Selah*
 
 ### II
 
-6 Blessed the man who finds refuge in you, ^psalm-84-6
+6. Blessed the man who finds refuge in you,<br>in their hearts are pilgrim roads. ^psalm-84-6
 
-in their hearts are pilgrim roads.
+7. As they pass through the Baca valley,<br>they find spring water to drink.<br>The early rain covers it with blessings. ^psalm-84-7
 
-7 As they pass through the Baca valley, ^psalm-84-7
-
-they find spring water to drink.
-
-The early rain covers it with blessings.
-
-8 They will go from strength to strength ^psalm-84-8
-
-and see the God of gods on Zion.
+8. They will go from strength to strength<br>and see the God of gods on Zion. ^psalm-84-8
 
 ### III
 
-9 LORD God of hosts, hear my prayer; ^psalm-84-9
-
-listen, God of Jacob.
+9. LORD God of hosts, hear my prayer;<br>listen, God of Jacob. ^psalm-84-9
 
 *Selah*
 
-10 O God, watch over our shield; ^psalm-84-10
-
-look upon the face of your anointed.
+10. O God, watch over our shield;<br>look upon the face of your anointed. ^psalm-84-10
 
 ### IV
 
-11 Better one day in your courts ^psalm-84-11
+11. Better one day in your courts<br>than a thousand elsewhere.<br>Better the threshold of the house of my God<br>than a home in the tents of the wicked. ^psalm-84-11
 
-than a thousand elsewhere.
+12. For a sun and shield is the LORD God,<br>bestowing all grace and glory.<br>The LORD withholds no good thing<br>from those who walk without reproach. ^psalm-84-12
 
-Better the threshold of the house of my God
-
-than a home in the tents of the wicked.
-
-12 For a sun and shield is the LORD God, ^psalm-84-12
-
-bestowing all grace and glory.
-
-The LORD withholds no good thing
-
-from those who walk without reproach.
-
-13 O LORD of hosts, ^psalm-84-13
-
-blessed the man who trusts in you!
+13. O LORD of hosts,<br>blessed the man who trusts in you! ^psalm-84-13
 
 \* (Psalm 84) Israelites celebrated three pilgrimage feasts in Jerusalem annually. The Psalm expresses the sentiments of the pilgrims eager to enjoy the divine presence.
 

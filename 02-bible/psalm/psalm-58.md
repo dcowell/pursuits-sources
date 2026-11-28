@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 58
 url: https://bible.usccb.org/bible/psalms/58
 aliases:
-  - Psalm 58
-  - psalm-58
+ - Psalm 58
+ - psalm-58
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,59 +20,35 @@ description: Psalms, Psalm 58
 
 ## The Dethroning of Unjust Rulers
 
-1 For the leader. Do not destroy. A *miktam* of David. ^psalm-58-1
+1. For the leader. Do not destroy. A *miktam* of David. ^psalm-58-1
 
 ### I
 
-2 Do you indeed pronounce justice, O gods; ^psalm-58-2
+2. Do you indeed pronounce justice, O gods;<br>do you judge fairly you children of Adam? ^psalm-58-2
 
-do you judge fairly you children of Adam?
-
-3 No, you freely engage in crime; ^psalm-58-3
-
-your hands dispense violence to the earth.
+3. No, you freely engage in crime;<br>your hands dispense violence to the earth. ^psalm-58-3
 
 ### II
 
-4 The wicked have been corrupt since birth; ^psalm-58-4
+4. The wicked have been corrupt since birth;<br>liars from the womb, they have gone astray. ^psalm-58-4
 
-liars from the womb, they have gone astray.
+5. Their venom is like the venom of a snake,<br>like that of a serpent stopping its ears, ^psalm-58-5
 
-5 Their venom is like the venom of a snake, ^psalm-58-5
-
-like that of a serpent stopping its ears,
-
-6 So as not to hear the voice of the charmer ^psalm-58-6
-
-or the enchanter with cunning spells.
+6. So as not to hear the voice of the charmer<br>or the enchanter with cunning spells. ^psalm-58-6
 
 ### III
 
-7 O God, smash the teeth in their mouths; ^psalm-58-7
+7. O God, smash the teeth in their mouths;<br>break the fangs of these lions, LORD! ^psalm-58-7
 
-break the fangs of these lions, LORD!
+8. Make them vanish like water flowing away;<br>trodden down, let them wither like grass. ^psalm-58-8
 
-8 Make them vanish like water flowing away; ^psalm-58-8
+9. Let them dissolve like a snail that oozes away,<br>like an untimely birth that never sees the sun. ^psalm-58-9
 
-trodden down, let them wither like grass.
+10. Suddenly, like brambles or thistles,<br>have the whirlwind snatch them away. ^psalm-58-10
 
-9 Let them dissolve like a snail that oozes away, ^psalm-58-9
+11. Then the just shall rejoice to see the vengeance<br>and bathe their feet in the blood of the wicked. ^psalm-58-11
 
-like an untimely birth that never sees the sun.
-
-10 Suddenly, like brambles or thistles, ^psalm-58-10
-
-have the whirlwind snatch them away.
-
-11 Then the just shall rejoice to see the vengeance ^psalm-58-11
-
-and bathe their feet in the blood of the wicked.
-
-12 Then people will say: ^psalm-58-12
-
-“Truly there is a reward for the just;
-
-there is a God who is judge on earth!”
+12. Then people will say:<br>“Truly there is a reward for the just;<br>there is a God who is judge on earth!” ^psalm-58-12
 
 \* (Psalm 58) A lament expressing trust in God’s power to dethrone all powers obstructing divine rule of the world. First condemned are “the gods,” the powers that were popularly imagined to control human destinies ([Ps 58:2] – [3]), then “the wicked,” the human instruments of these forces ([Ps 58:4] – [6]). The psalmist prays God to prevent them from harming the just ([Ps 58:7] – [10]). The manifestation of justice will gladden the just; they will see that their God is with them ([Ps 58:11]). The Psalm is less concerned with personal vengeance than with public vindication of God’s justice now.
 

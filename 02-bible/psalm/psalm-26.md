@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 26
 url: https://bible.usccb.org/bible/psalms/26
 aliases:
-  - Psalm 26
-  - psalm-26
+ - Psalm 26
+ - psalm-26
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,65 +20,37 @@ description: Psalms, Psalm 26
 
 ## Prayer of Innocence
 
-1 Of David. ^psalm-26-1
+Of David.
 
 ### I
 
-Judge me, LORD!
+1. Judge me, LORD!<br>For I have walked in my integrity.<br>In the LORD I trust;<br>I do not falter. ^psalm-26-1
 
-For I have walked in my integrity.
+2. Examine me, Lord, and test me;<br>search my heart and mind. ^psalm-26-2
 
-In the LORD I trust;
-
-I do not falter.
-
-2 Examine me, Lord, and test me; ^psalm-26-2
-
-search my heart and mind.
-
-3 Your mercy is before my eyes; ^psalm-26-3
-
-I walk guided by your faithfulness.
+3. Your mercy is before my eyes;<br>I walk guided by your faithfulness. ^psalm-26-3
 
 ### II
 
-4 I do not sit with worthless men, ^psalm-26-4
+4. I do not sit with worthless men,<br>nor with hypocrites do I mingle. ^psalm-26-4
 
-nor with hypocrites do I mingle.
+5. I hate an evil assembly;<br>with the wicked I do not sit. ^psalm-26-5
 
-5 I hate an evil assembly; ^psalm-26-5
+6. I will wash my hands in innocence<br>so that I may process around your altar, Lord, ^psalm-26-6
 
-with the wicked I do not sit.
+7. To hear the sound of thanksgiving,<br>and recount all your wondrous deeds. ^psalm-26-7
 
-6 I will wash my hands in innocence ^psalm-26-6
-
-so that I may process around your altar, Lord,
-
-7 To hear the sound of thanksgiving, ^psalm-26-7
-
-and recount all your wondrous deeds.
-
-8 Lord, I love the refuge of your house, ^psalm-26-8
-
-the site of the dwelling-place of your glory.
+8. Lord, I love the refuge of your house,<br>the site of the dwelling-place of your glory. ^psalm-26-8
 
 ### III
 
-9 Do not take me away with sinners, ^psalm-26-9
+9. Do not take me away with sinners,<br>nor my life with the men of blood, ^psalm-26-9
 
-nor my life with the men of blood,
+10. In whose hands there is a plot,<br>their right hands full of bribery. ^psalm-26-10
 
-10 In whose hands there is a plot, ^psalm-26-10
+11. But I walk in my integrity;<br>redeem me, be gracious to me! ^psalm-26-11
 
-their right hands full of bribery.
-
-11 But I walk in my integrity; ^psalm-26-11
-
-redeem me, be gracious to me!
-
-12 My foot stands on level ground; ^psalm-26-12
-
-in assemblies I will bless the LORD.
+12. My foot stands on level ground;<br>in assemblies I will bless the LORD. ^psalm-26-12
 
 \* (Psalm 26) Like a priest washing before approaching the altar ([Ex 30:17] – [21]), the psalmist seeks God’s protection upon entering the Temple. ([[psalm-26|Ps 26]]:1] – [3], matched by ([[psalm-26|Ps 26]]:11] – [12], remind God of past integrity while asking for purification; ([[psalm-26|Ps 26]]:4] – [5], matched by ([[psalm-26|Ps 26]]:9] – [10], pray for inclusion among the just; ([[psalm-26|Ps 26]]:6] – [8], the center of the poem, express the joy in God at the heart of all ritual.
 

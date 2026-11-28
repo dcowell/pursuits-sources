@@ -1,13 +1,13 @@
----
+﻿---
 type: bible
 title: Psalm 118
 url: https://bible.usccb.org/bible/psalms/118
 aliases:
-  - Psalm 118
-  - psalm-118
+ - Psalm 118
+ - psalm-118
 tags:
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,141 +20,75 @@ description: Psalms, Psalm 118
 
 ### I
 
-1 Give thanks to the LORD, for he is good,
+1. Give thanks to the LORD, for he is good,<br>his mercy endures forever. ^psalm-118-1
 
-his mercy endures forever.
+2. Let Israel say:<br>his mercy endures forever. ^psalm-118-2
 
-2 Let Israel say:
+3. Let the house of Aaron say,<br>his mercy endures forever. ^psalm-118-3
 
-his mercy endures forever.
-
-3 Let the house of Aaron say,
-
-his mercy endures forever.
-
-4 Let those who fear the LORD say,
-
-his mercy endures forever.
+4. Let those who fear the LORD say,<br>his mercy endures forever. ^psalm-118-4
 
 ### II
 
-5 In danger I called on the LORD;
+5. In danger I called on the LORD;<br>the LORD answered me and set me free. ^psalm-118-5
 
-the LORD answered me and set me free.
+6. The LORD is with me; I am not afraid;<br>what can mortals do against me? ^psalm-118-6
 
-6 The LORD is with me; I am not afraid;
+7. The LORD is with me as my helper;<br>I shall look in triumph on my foes. ^psalm-118-7
 
-what can mortals do against me?
+8. Better to take refuge in the LORD<br>than to put one’s trust in mortals. ^psalm-118-8
 
-7 The LORD is with me as my helper;
-
-I shall look in triumph on my foes.
-
-8 Better to take refuge in the LORD
-
-than to put one’s trust in mortals.
-
-9 Better to take refuge in the LORD
-
-than to put one’s trust in princes.
+9. Better to take refuge in the LORD<br>than to put one’s trust in princes. ^psalm-118-9
 
 ### III
 
-10 All the nations surrounded me;
+10. All the nations surrounded me;<br>in the LORD’s name I cut them off. ^psalm-118-10
 
-in the LORD’s name I cut them off.
+11. They surrounded me on every side;<br>in the LORD’s name I cut them off. ^psalm-118-11
 
-11 They surrounded me on every side;
+12. They surrounded me like bees;<br>they burned up like fire among thorns;<br>in the LORD’s name I cut them off. ^psalm-118-12
 
-in the LORD’s name I cut them off.
+13. I was hard pressed and falling,<br>but the LORD came to my help. ^psalm-118-13
 
-12 They surrounded me like bees;
-
-they burned up like fire among thorns;
-
-in the LORD’s name I cut them off.
-
-13 I was hard pressed and falling,
-
-but the LORD came to my help.
-
-14 The LORD, my strength and might,
-
-has become my savior.
+14. The LORD, my strength and might,<br>has become my savior. ^psalm-118-14
 
 ### IV
 
-15 The joyful shout of deliverance
+15. The joyful shout of deliverance<br>is heard in the tents of the righteous:<br>“The LORD’s right hand works valiantly; ^psalm-118-15
 
-is heard in the tents of the righteous:
+16. the LORD’s right hand is raised;<br>the LORD’s right hand works valiantly.” ^psalm-118-16
 
-“The LORD’s right hand works valiantly;
+17. I shall not die but live<br>and declare the deeds of the LORD. ^psalm-118-17
 
-16 the LORD’s right hand is raised;
-
-the LORD’s right hand works valiantly.”
-
-17 I shall not die but live
-
-and declare the deeds of the LORD.
-
-18 The LORD chastised me harshly,
-
-but did not hand me over to death.
+18. The LORD chastised me harshly,<br>but did not hand me over to death. ^psalm-118-18
 
 ### V
 
-19 Open the gates of righteousness;
+19. Open the gates of righteousness;<br>I will enter and thank the LORD. ^psalm-118-19
 
-I will enter and thank the LORD.
+20. This is the LORD’s own gate,<br>through it the righteous enter. ^psalm-118-20
 
-20 This is the LORD’s own gate,
+21. I thank you for you answered me;<br>you have been my savior. ^psalm-118-21
 
-through it the righteous enter.
+22. The stone the builders rejected<br>has become the cornerstone. ^psalm-118-22
 
-21 I thank you for you answered me;
+23. By the LORD has this been done;<br>it is wonderful in our eyes. ^psalm-118-23
 
-you have been my savior.
+24. This is the day the LORD has made;<br>let us rejoice in it and be glad. ^psalm-118-24
 
-22 The stone the builders rejected
-
-has become the cornerstone.
-
-23 By the LORD has this been done;
-
-it is wonderful in our eyes.
-
-24 This is the day the LORD has made;
-
-let us rejoice in it and be glad.
-
-25 LORD, grant salvation!
-
-LORD, grant good fortune!
+25. LORD, grant salvation!<br>LORD, grant good fortune! ^psalm-118-25
 
 ### VI
 
-26 Blessed is he
+26. Blessed is he<br>who comes in the name of the LORD.<br>We bless you from the house of the LORD. ^psalm-118-26
 
-who comes in the name of the LORD.
-
-We bless you from the house of the LORD.
-
-27 The LORD is God and has enlightened us.
-
-Join in procession with leafy branches
-
-up to the horns of the altar.
+27. The LORD is God and has enlightened us.<br>Join in procession with leafy branches<br>up to the horns of the altar. ^psalm-118-27
 
 ### VII
 
-28 You are my God, I give you thanks;
+28. You are my God, I give you thanks;<br>my God, I offer you praise. ^psalm-118-28
 
-my God, I offer you praise.
-
-29 Give thanks to the LORD, for he is good,
-
-his mercy endures forever.
+29. Give thanks to the LORD, for he is good,<br>his mercy endures forever. ^psalm-118-29
 
 \* (Psalm 118) A thanksgiving liturgy accompanying a procession of the king and the people into the Temple precincts. After an invocation in the form of a litany ([Ps 118:1] – [4]), the psalmist (very likely speaking in the name of the community) describes how the people confidently implored God’s help ([Ps 118:5] – [9]) when hostile peoples threatened its life ([Ps 118:10] – [14]); vividly God’s rescue is recounted ([Ps 118:15] – [18]). Then follows a possible dialogue at the Temple gates between the priests and the psalmist as the latter enters to offer the thanksgiving sacrifice ([Ps 118:19] – [25]). Finally, the priests impart their blessing ([Ps 118:26] – [27]), and the psalmist sings in gratitude ([Ps 118:28] – [29]).
 

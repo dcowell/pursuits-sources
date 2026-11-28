@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 14
 url: https://bible.usccb.org/bible/psalms/14
 aliases:
-  - Psalm 14
-  - psalm-14
+ - Psalm 14
+ - psalm-14
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,59 +20,27 @@ description: Psalms, Psalm 14
 
 ## A Lament over Widespread Corruption
 
-1 For the leader. Of David. ^psalm-14-1
+For the leader. Of David.
 
 ### I
 
-The fool says in his heart,
+1. The fool says in his heart,<br>“There is no God.”<br>Their deeds are loathsome and corrupt;<br>not one does what is good. ^psalm-14-1
 
-“There is no God.”
+2. The LORD looks down from heaven<br>upon the children of men,<br>To see if even one is wise,<br>if even one seeks God. ^psalm-14-2
 
-Their deeds are loathsome and corrupt;
-
-not one does what is good.
-
-2 The LORD looks down from heaven ^psalm-14-2
-
-upon the children of men,
-
-To see if even one is wise,
-
-if even one seeks God.
-
-3 All have gone astray; ^psalm-14-3
-
-all alike are perverse.
-
-Not one does what is good,
-
-not even one.
+3. All have gone astray;<br>all alike are perverse.<br>Not one does what is good,<br>not even one. ^psalm-14-3
 
 ### II
 
-4 Will these evildoers never learn? ^psalm-14-4
+4. Will these evildoers never learn?<br>They devour my people as they devour bread;<br>they do not call upon the LORD. ^psalm-14-4
 
-They devour my people as they devour bread;
+5. They have good reason, then, to fear;<br>God is with the company of the just. ^psalm-14-5
 
-they do not call upon the LORD.
-
-5 They have good reason, then, to fear; ^psalm-14-5
-
-God is with the company of the just.
-
-6 They would crush the hopes of the poor, ^psalm-14-6
-
-but the poor have the LORD as their refuge.
+6. They would crush the hopes of the poor,<br>but the poor have the LORD as their refuge. ^psalm-14-6
 
 ### III
 
-7 Oh, that from Zion might come ^psalm-14-7
-
-the salvation of Israel!
-
-Jacob would rejoice, and Israel be glad
-
-when the LORD restores his people!
+7. Oh, that from Zion might come<br>the salvation of Israel!<br>Jacob would rejoice, and Israel be glad<br>when the LORD restores his people! ^psalm-14-7
 
 \* (Psalm 14) The lament (duplicated in [Ps 53]) depicts the world as consisting of two types of people: “the fool” (equals the wicked, ([[psalm-14|Ps 14]]:1] – [3]) and “the company of the just” (([[psalm-14|Ps 14]]:4] – [6]; also called “my people,” and “the poor”). The wicked persecute the just, but the Psalm expresses the hope that God will punish the wicked and reward the good.
 

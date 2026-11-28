@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 105
 url: https://bible.usccb.org/bible/psalms/105
 aliases:
-  - Psalm 105
-  - psalm-105
+ - Psalm 105
+ - psalm-105
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -22,199 +22,105 @@ description: Psalms, Psalm 105
 
 ### I
 
-1 Give thanks to the LORD, invoke his name;
+1. Give thanks to the LORD, invoke his name;<br>make known among the peoples his deeds! ^psalm-105-1
 
-make known among the peoples his deeds!
+2. Sing praise to him, play music;<br>proclaim all his wondrous deeds! ^psalm-105-2
 
-2 Sing praise to him, play music;
+3. Glory in his holy name;<br>let hearts that seek the LORD rejoice! ^psalm-105-3
 
-proclaim all his wondrous deeds!
+4. Seek out the LORD and his might;<br>constantly seek his face. ^psalm-105-4
 
-3 Glory in his holy name;
+5. Recall the wondrous deeds he has done,<br>his wonders and words of judgment, ^psalm-105-5
 
-let hearts that seek the LORD rejoice!
-
-4 Seek out the LORD and his might;
-
-constantly seek his face.
-
-5 Recall the wondrous deeds he has done,
-
-his wonders and words of judgment,
-
-6 You descendants of [[abraham|Abraham]] his servant,
-
-offspring of Jacob the chosen one!
+6. You descendants of [[abraham|Abraham]] his servant,<br>offspring of Jacob the chosen one! ^psalm-105-6
 
 ### II
 
-7 He the LORD, is our God
+7. He the LORD, is our God<br>whose judgments reach through all the earth. ^psalm-105-7
 
-whose judgments reach through all the earth.
+8. He remembers forever his covenant,<br>the word he commanded for a thousand generations, ^psalm-105-8
 
-8 He remembers forever his covenant,
+9. Which he made with [[abraham|Abraham]],<br>and swore to Isaac, ^psalm-105-9
 
-the word he commanded for a thousand generations,
+10. And ratified in a statute for Jacob,<br>an everlasting covenant for Israel: ^psalm-105-10
 
-9 Which he made with [[abraham|Abraham]],
-
-and swore to Isaac,
-
-10 And ratified in a statute for Jacob,
-
-an everlasting covenant for Israel:
-
-11 “To you I give the land of Canaan,
-
-your own allotted inheritance.”
+11. “To you I give the land of Canaan,<br>your own allotted inheritance.” ^psalm-105-11
 
 ### III
 
-12 When they were few in number,
+12. When they were few in number,<br>a handful, and strangers there, ^psalm-105-12
 
-a handful, and strangers there,
+13. Wandering from nation to nation,<br>from one kingdom to another people, ^psalm-105-13
 
-13 Wandering from nation to nation,
+14. He let no one oppress them;<br>for their sake he rebuked kings: ^psalm-105-14
 
-from one kingdom to another people,
-
-14 He let no one oppress them;
-
-for their sake he rebuked kings:
-
-15 “Do not touch my anointed ones,
-
-to my prophets do no harm.”
+15. “Do not touch my anointed ones,<br>to my prophets do no harm.” ^psalm-105-15
 
 ### IV
 
-16 Then he called down a famine on the land,
+16. Then he called down a famine on the land,<br>destroyed the grain that sustained them. ^psalm-105-16
 
-destroyed the grain that sustained them.
+17. He had sent a man ahead of them,<br>Joseph, sold as a slave. ^psalm-105-17
 
-17 He had sent a man ahead of them,
+18. They shackled his feet with chains;<br>collared his neck in iron, ^psalm-105-18
 
-Joseph, sold as a slave.
+19. Till his prediction came to pass,<br>and the word of the LORD proved him true. ^psalm-105-19
 
-18 They shackled his feet with chains;
+20. The king sent and released him;<br>the ruler of peoples set him free. ^psalm-105-20
 
-collared his neck in iron,
+21. He made him lord over his household,<br>ruler over all his possessions, ^psalm-105-21
 
-19 Till his prediction came to pass,
-
-and the word of the LORD proved him true.
-
-20 The king sent and released him;
-
-the ruler of peoples set him free.
-
-21 He made him lord over his household,
-
-ruler over all his possessions,
-
-22 To instruct his princes as he desired,
-
-to teach his elders wisdom.
+22. To instruct his princes as he desired,<br>to teach his elders wisdom. ^psalm-105-22
 
 ### V
 
-23 Then Israel entered Egypt;
+23. Then Israel entered Egypt;<br>Jacob sojourned in the land of Ham. ^psalm-105-23
 
-Jacob sojourned in the land of Ham.
+24. God greatly increased his people,<br>made them more numerous than their foes. ^psalm-105-24
 
-24 God greatly increased his people,
+25. He turned their hearts to hate his people,<br>to treat his servants deceitfully. ^psalm-105-25
 
-made them more numerous than their foes.
+26. He sent his servant Moses,<br>and Aaron whom he had chosen. ^psalm-105-26
 
-25 He turned their hearts to hate his people,
+27. They worked his signs in Egypt<br>and wonders in the land of Ham. ^psalm-105-27
 
-to treat his servants deceitfully.
+28. He sent darkness and it grew dark,<br>but they rebelled against his word. ^psalm-105-28
 
-26 He sent his servant Moses,
+29. He turned their waters into blood<br>and killed their fish. ^psalm-105-29
 
-and Aaron whom he had chosen.
+30. Their land swarmed with frogs,<br>even the chambers of their kings. ^psalm-105-30
 
-27 They worked his signs in Egypt
+31. He spoke and there came swarms of flies,<br>gnats through all their country. ^psalm-105-31
 
-and wonders in the land of Ham.
+32. For rain he gave them hail,<br>flashes of lightning throughout their land. ^psalm-105-32
 
-28 He sent darkness and it grew dark,
+33. He struck down their vines and fig trees,<br>shattered the trees of their country. ^psalm-105-33
 
-but they rebelled against his word.
+34. He spoke and the locusts came,<br>grasshoppers without number. ^psalm-105-34
 
-29 He turned their waters into blood
+35. They devoured every plant in the land;<br>they devoured the crops of their fields. ^psalm-105-35
 
-and killed their fish.
+36. He struck down every firstborn in the land,<br>the first fruits of all their vigor. ^psalm-105-36
 
-30 Their land swarmed with frogs,
+37. He brought his people out,<br>laden with silver and gold;<br>no one among the tribes stumbled. ^psalm-105-37
 
-even the chambers of their kings.
-
-31 He spoke and there came swarms of flies,
-
-gnats through all their country.
-
-32 For rain he gave them hail,
-
-flashes of lightning throughout their land.
-
-33 He struck down their vines and fig trees,
-
-shattered the trees of their country.
-
-34 He spoke and the locusts came,
-
-grasshoppers without number.
-
-35 They devoured every plant in the land;
-
-they devoured the crops of their fields.
-
-36 He struck down every firstborn in the land,
-
-the first fruits of all their vigor.
-
-37 He brought his people out,
-
-laden with silver and gold;
-
-no one among the tribes stumbled.
-
-38 Egypt rejoiced when they left,
-
-for fear had seized them.
+38. Egypt rejoiced when they left,<br>for fear had seized them. ^psalm-105-38
 
 ### VI
 
-39 He spread a cloud out as a cover,
+39. He spread a cloud out as a cover,<br>and made a fire to light up the night. ^psalm-105-39
 
-and made a fire to light up the night.
+40. They asked and he brought them quail;<br>with bread from heaven he filled them. ^psalm-105-40
 
-40 They asked and he brought them quail;
+41. He split the rock and water gushed forth;<br>it flowed through the desert like a river. ^psalm-105-41
 
-with bread from heaven he filled them.
+42. For he remembered his sacred promise<br>to [[abraham|Abraham]] his servant. ^psalm-105-42
 
-41 He split the rock and water gushed forth;
+43. He brought his people out with joy,<br>his chosen ones with shouts of triumph. ^psalm-105-43
 
-it flowed through the desert like a river.
+44. He gave them the lands of the nations,<br>they took possession of the wealth of the peoples, ^psalm-105-44
 
-42 For he remembered his sacred promise
-
-to [[abraham|Abraham]] his servant.
-
-43 He brought his people out with joy,
-
-his chosen ones with shouts of triumph.
-
-44 He gave them the lands of the nations,
-
-they took possession of the wealth of the peoples,
-
-45 That they might keep his statutes
-
-and observe his teachings.
-
-Hallelujah!
+45. That they might keep his statutes<br>and observe his teachings.<br>Hallelujah! ^psalm-105-45
 
 \* (Psalm 105) A hymn to God who promised the land of Canaan to the holy people, cf. [Ps 78]; [106]; [136]. Israel is invited to praise and seek the presence of God ([Ps 105:1] – [6]), who is faithful to the promise of land to the ancestors ([Ps 105:7] – [11]). In every phase of the national story—the ancestors in the land of Canaan ([Ps 105:12] – [15]), Joseph in Egypt ([Ps 105:16] – [22]), Israel in Egypt ([Ps 105:23] – [38]), Israel in the desert on the way to Canaan ([Ps 105:39] – [45])—God remained faithful, reiterating the promise of the land to successive servants.
 

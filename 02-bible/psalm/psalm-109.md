@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 109
 url: https://bible.usccb.org/bible/psalms/109
 aliases:
-  - Psalm 109
-  - psalm-109
+ - Psalm 109
+ - psalm-109
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,141 +20,73 @@ description: Psalms, Psalm 109
 
 ## Prayer of a Person Falsely Accused
 
-1 For the leader. A psalm of David.
+1. For the leader. A psalm of David. ^psalm-109-1
 
 ### I
 
-2 O God, whom I praise, do not be silent,
+2. O God, whom I praise, do not be silent,<br>for wicked and treacherous mouths attack me.<br>They speak against me with lying tongues; ^psalm-109-2
 
-for wicked and treacherous mouths attack me.
+3. with hateful words they surround me,<br>attacking me without cause. ^psalm-109-3
 
-They speak against me with lying tongues;
+4. In return for my love they slander me,<br>even though I prayed for them. ^psalm-109-4
 
-3 with hateful words they surround me,
-
-attacking me without cause.
-
-4 In return for my love they slander me,
-
-even though I prayed for them.
-
-5 They repay me evil for good,
-
-hatred for my love.
+5. They repay me evil for good,<br>hatred for my love. ^psalm-109-5
 
 ### II
 
-6 Appoint an evil one over him,
+6. Appoint an evil one over him,<br>an accuser to stand at his right hand, ^psalm-109-6
 
-an accuser to stand at his right hand,
+7. That he may be judged and found guilty,<br>that his plea may be in vain. ^psalm-109-7
 
-7 That he may be judged and found guilty,
+8. May his days be few;<br>may another take his office. ^psalm-109-8
 
-that his plea may be in vain.
+9. May his children be fatherless,<br>his wife, a widow. ^psalm-109-9
 
-8 May his days be few;
+10. May his children wander and beg,<br>driven from their hovels. ^psalm-109-10
 
-may another take his office.
+11. May the usurer snare all he owns,<br>strangers plunder all he earns. ^psalm-109-11
 
-9 May his children be fatherless,
+12. May no one treat him with mercy<br>or pity his fatherless children. ^psalm-109-12
 
-his wife, a widow.
+13. May his posterity be destroyed,<br>their name rooted out in the next generation. ^psalm-109-13
 
-10 May his children wander and beg,
+14. May his fathers’ guilt be mentioned to the LORD;<br>his mother’s sin not rooted out. ^psalm-109-14
 
-driven from their hovels.
+15. May their guilt be always before the LORD,<br>till their memory is banished from the earth, ^psalm-109-15
 
-11 May the usurer snare all he owns,
+16. For he did not remember to show mercy,<br>but hounded the wretched poor<br>and brought death to the brokenhearted. ^psalm-109-16
 
-strangers plunder all he earns.
+17. He loved cursing; may it come upon him;<br>he hated blessing; may none come to him. ^psalm-109-17
 
-12 May no one treat him with mercy
+18. May cursing clothe him like a robe;<br>may it enter his belly like water,<br>his bones like oil. ^psalm-109-18
 
-or pity his fatherless children.
+19. May it be near as the clothes he wears,<br>as the belt always around him. ^psalm-109-19
 
-13 May his posterity be destroyed,
-
-their name rooted out in the next generation.
-
-14 May his fathers’ guilt be mentioned to the LORD;
-
-his mother’s sin not rooted out.
-
-15 May their guilt be always before the LORD,
-
-till their memory is banished from the earth,
-
-16 For he did not remember to show mercy,
-
-but hounded the wretched poor
-
-and brought death to the brokenhearted.
-
-17 He loved cursing; may it come upon him;
-
-he hated blessing; may none come to him.
-
-18 May cursing clothe him like a robe;
-
-may it enter his belly like water,
-
-his bones like oil.
-
-19 May it be near as the clothes he wears,
-
-as the belt always around him.
-
-20 May this be the reward for my accusers from the LORD,
-
-for those speaking evil against me.
+20. May this be the reward for my accusers from the LORD,<br>for those speaking evil against me. ^psalm-109-20
 
 ### III
 
-21 But you, LORD, are my Lord,
+21. But you, LORD, are my Lord,<br>deal kindly with me for your name’s sake;<br>in your great mercy rescue me. ^psalm-109-21
 
-deal kindly with me for your name’s sake;
+22. For I am poor and needy;<br>my heart is pierced within me. ^psalm-109-22
 
-in your great mercy rescue me.
+23. Like a lengthening shadow I am gone,<br>I am shaken off like the locust. ^psalm-109-23
 
-22 For I am poor and needy;
+24. My knees totter from fasting;<br>my flesh has wasted away. ^psalm-109-24
 
-my heart is pierced within me.
+25. I have become a mockery to them;<br>when they see me, they shake their heads. ^psalm-109-25
 
-23 Like a lengthening shadow I am gone,
+26. Help me, LORD, my God;<br>save me in your mercy. ^psalm-109-26
 
-I am shaken off like the locust.
+27. Make them know this is your hand,<br>that you, LORD, have done this. ^psalm-109-27
 
-24 My knees totter from fasting;
+28. Though they curse, may you bless;<br>arise, shame them, that your servant may rejoice. ^psalm-109-28
 
-my flesh has wasted away.
+29. Clothe my accusers with disgrace;<br>make them wear their shame like a mantle. ^psalm-109-29
 
-25 I have become a mockery to them;
+30. I will give fervent thanks to the LORD;<br>before a crowd I will praise him. ^psalm-109-30
 
-when they see me, they shake their heads.
-
-26 Help me, LORD, my God;
-
-save me in your mercy.
-
-27 Make them know this is your hand,
-
-that you, LORD, have done this.
-
-28 Though they curse, may you bless;
-
-arise, shame them, that your servant may rejoice.
-
-29 Clothe my accusers with disgrace;
-
-make them wear their shame like a mantle.
-
-30 I will give fervent thanks to the LORD;
-
-before a crowd I will praise him.
-
-31 For he stands at the right hand of the poor
-
-to save him from those who pass judgment on him.
+31. For he stands at the right hand of the poor<br>to save him from those who pass judgment on him. ^psalm-109-31
 
 \* (Psalm 109) A lament notable for the length and vehemence of its prayer against evildoers ([Ps 109:6] – [20]); the cry to God ([Ps 109:1]) and the complaint ([Ps 109:22] – [25]) are brief in comparison. The psalmist is apparently the victim of a slander campaign, potentially devastating in a society where reputation and honor are paramount. In the emotional perspective of the Psalm, there are only two types of people: the wicked and their poor victims. The psalmist is a poor victim ([Ps 109:22], [31]) and by that fact a friend of God and enemy of the wicked. The psalmist seeks vindication not on the basis of personal virtue but because of God’s promise to protect the poor.
 

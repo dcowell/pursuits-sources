@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 98
 url: https://bible.usccb.org/bible/psalms/98
 aliases:
-  - Psalm 98
-  - psalm-98
+ - Psalm 98
+ - psalm-98
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,61 +20,31 @@ description: Psalms, Psalm 98
 
 ## The Coming of God
 
-1 A psalm. ^psalm-98-1
+A psalm.
 
 ### I
 
-Sing a new song to the LORD,
+1. Sing a new song to the LORD,<br>for he has done marvelous deeds.<br>His right hand and holy arm<br>have won the victory. ^psalm-98-1
 
-for he has done marvelous deeds.
+2. The LORD has made his victory known;<br>has revealed his triumph in the sight of the nations, ^psalm-98-2
 
-His right hand and holy arm
-
-have won the victory.
-
-2 The LORD has made his victory known; ^psalm-98-2
-
-has revealed his triumph in the sight of the nations,
-
-3 He has remembered his mercy and faithfulness ^psalm-98-3
-
-toward the house of Israel.
-
-All the ends of the earth have seen
-
-the victory of our God.
+3. He has remembered his mercy and faithfulness<br>toward the house of Israel.<br>All the ends of the earth have seen<br>the victory of our God. ^psalm-98-3
 
 ### II
 
-4 Shout with joy to the LORD, all the earth; ^psalm-98-4
+4. Shout with joy to the LORD, all the earth;<br>break into song; sing praise. ^psalm-98-4
 
-break into song; sing praise.
+5. Sing praise to the LORD with the lyre,<br>with the lyre and melodious song. ^psalm-98-5
 
-5 Sing praise to the LORD with the lyre, ^psalm-98-5
-
-with the lyre and melodious song.
-
-6 With trumpets and the sound of the horn ^psalm-98-6
-
-shout with joy to the King, the LORD.
+6. With trumpets and the sound of the horn<br>shout with joy to the King, the LORD. ^psalm-98-6
 
 ### III
 
-7 Let the sea and what fills it resound, ^psalm-98-7
+7. Let the sea and what fills it resound,<br>the world and those who dwell there. ^psalm-98-7
 
-the world and those who dwell there.
+8. Let the rivers clap their hands,<br>the mountains shout with them for joy, ^psalm-98-8
 
-8 Let the rivers clap their hands, ^psalm-98-8
-
-the mountains shout with them for joy,
-
-9 Before the LORD who comes, ^psalm-98-9
-
-who comes to govern the earth,
-
-To govern the world with justice
-
-and the peoples with fairness.
+9. Before the LORD who comes,<br>who comes to govern the earth,<br>To govern the world with justice<br>and the peoples with fairness. ^psalm-98-9
 
 \* (Psalm 98) A hymn, similar to [Ps 96], extolling God for Israel’s victory ([Ps 98:1] – [3]). All nations ([Ps 98:4] – [6]) and even inanimate nature ([Ps 98:7] – [8]) are summoned to welcome God’s coming to rule over the world ([Ps 98:9]).
 

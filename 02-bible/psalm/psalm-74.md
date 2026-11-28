@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 74
 url: https://bible.usccb.org/bible/psalms/74
 aliases:
-  - Psalm 74
-  - psalm-74
+ - Psalm 74
+ - psalm-74
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,109 +20,57 @@ description: Psalms, Psalm 74
 
 ## Prayer at the Destruction of the Temple
 
-1 A *maskil* of Asaph. ^psalm-74-1
+A *maskil* of Asaph.
 
 ### I
 
-Why, God, have you cast us off forever?
+1. Why, God, have you cast us off forever?<br>Why does your anger burn against the sheep of your pasture? ^psalm-74-1
 
-Why does your anger burn against the sheep of your pasture?
+2. Remember your people, whom you acquired of old,<br>the tribe you redeemed as your own heritage,<br>Mount Zion where you dwell. ^psalm-74-2
 
-2 Remember your people, whom you acquired of old, ^psalm-74-2
+3. Direct your steps toward the utter destruction,<br>everything the enemy laid waste in the sanctuary. ^psalm-74-3
 
-the tribe you redeemed as your own heritage,
+4. Your foes roared triumphantly in the place of your assembly;<br>they set up their own tokens of victory. ^psalm-74-4
 
-Mount Zion where you dwell.
+5. They hacked away like a forester gathering boughs,<br>swinging his ax in a thicket of trees. ^psalm-74-5
 
-3 Direct your steps toward the utter destruction, ^psalm-74-3
+6. They smashed all its engraved work,<br>struck it with ax and pick. ^psalm-74-6
 
-everything the enemy laid waste in the sanctuary.
+7. They set your sanctuary on fire,<br>profaned your name’s abode by razing it to the ground. ^psalm-74-7
 
-4 Your foes roared triumphantly in the place of your assembly; ^psalm-74-4
+8. They said in their hearts, “We will destroy them all!<br>Burn all the assembly-places of God in the land!” ^psalm-74-8
 
-they set up their own tokens of victory.
+9. Even so we have seen no signs for us,<br>there is no prophet any more,<br>no one among us who knows for how long. ^psalm-74-9
 
-5 They hacked away like a forester gathering boughs, ^psalm-74-5
+10. How long, O God, will the enemy jeer?<br>Will the enemy revile your name forever? ^psalm-74-10
 
-swinging his ax in a thicket of trees.
-
-6 They smashed all its engraved work, ^psalm-74-6
-
-struck it with ax and pick.
-
-7 They set your sanctuary on fire, ^psalm-74-7
-
-profaned your name’s abode by razing it to the ground.
-
-8 They said in their hearts, “We will destroy them all! ^psalm-74-8
-
-Burn all the assembly-places of God in the land!”
-
-9 Even so we have seen no signs for us, ^psalm-74-9
-
-there is no prophet any more,
-
-no one among us who knows for how long.
-
-10 How long, O God, will the enemy jeer? ^psalm-74-10
-
-Will the enemy revile your name forever?
-
-11 Why draw back your hand, ^psalm-74-11
-
-why hold back your right hand within your bosom?
+11. Why draw back your hand,<br>why hold back your right hand within your bosom? ^psalm-74-11
 
 ### II
 
-12 Yet you, God, are my king from of old, ^psalm-74-12
+12. Yet you, God, are my king from of old,<br>winning victories throughout the earth. ^psalm-74-12
 
-winning victories throughout the earth.
+13. You stirred up the sea by your might;<br>you smashed the heads of the dragons on the waters. ^psalm-74-13
 
-13 You stirred up the sea by your might; ^psalm-74-13
+14. You crushed the heads of Leviathan,<br>gave him as food to the sharks. ^psalm-74-14
 
-you smashed the heads of the dragons on the waters.
+15. You opened up springs and torrents,<br>brought dry land out of the primeval waters. ^psalm-74-15
 
-14 You crushed the heads of Leviathan, ^psalm-74-14
+16. Yours the day and yours the night too;<br>you set the moon and sun in place. ^psalm-74-16
 
-gave him as food to the sharks.
+17. You fixed all the limits of the earth;<br>summer and winter you made. ^psalm-74-17
 
-15 You opened up springs and torrents, ^psalm-74-15
+18. Remember how the enemy has jeered, LORD,<br>how a foolish people has reviled your name. ^psalm-74-18
 
-brought dry land out of the primeval waters.
+19. Do not surrender to wild animals those who praise you;<br>do not forget forever the life of your afflicted. ^psalm-74-19
 
-16 Yours the day and yours the night too; ^psalm-74-16
+20. Look to your covenant,<br>for the recesses of the land<br>are full of the haunts of violence. ^psalm-74-20
 
-you set the moon and sun in place.
+21. Let not the oppressed turn back in shame;<br>may the poor and needy praise your name. ^psalm-74-21
 
-17 You fixed all the limits of the earth; ^psalm-74-17
+22. Arise, God, defend your cause;<br>remember the constant jeering of the fools. ^psalm-74-22
 
-summer and winter you made.
-
-18 Remember how the enemy has jeered, LORD, ^psalm-74-18
-
-how a foolish people has reviled your name.
-
-19 Do not surrender to wild animals those who praise you; ^psalm-74-19
-
-do not forget forever the life of your afflicted.
-
-20 Look to your covenant, ^psalm-74-20
-
-for the recesses of the land
-
-are full of the haunts of violence.
-
-21 Let not the oppressed turn back in shame; ^psalm-74-21
-
-may the poor and needy praise your name.
-
-22 Arise, God, defend your cause; ^psalm-74-22
-
-remember the constant jeering of the fools.
-
-23 Do not forget the clamor of your foes, ^psalm-74-23
-
-the unceasing uproar of your enemies.
+23. Do not forget the clamor of your foes,<br>the unceasing uproar of your enemies. ^psalm-74-23
 
 \* (Psalm 74) A communal lament sung when the enemy invaded the Temple; it would be especially appropriate at the destruction of Jerusalem in 587 B.C. Israel’s God is urged to look upon the ruined sanctuary and remember the congregation who worshiped there ([Ps 74:1] – [11]). People and sanctuary are bound together; an attack on Zion is an attack on Israel. In the second half of the poem, the community brings before God the story of their origins—their creation ([Ps 74:12] – [17])—in order to move God to reenact that deed of creation now. Will God allow a lesser power to destroy the divine project ([Ps 74:18] – [23])?
 

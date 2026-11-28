@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 149
 url: https://bible.usccb.org/bible/psalms/149
 aliases:
-  - Psalm 149
-  - psalm-149
+ - Psalm 149
+ - psalm-149
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,45 +20,23 @@ description: Psalms, Psalm 149
 
 ## Praise God with Song and Sword
 
-1 Hallelujah!
+1. Hallelujah!<br>Sing to the LORD a new song,<br>his praise in the assembly of the faithful. ^psalm-149-1
 
-Sing to the LORD a new song,
+2. Let Israel be glad in its maker,<br>the people of Zion rejoice in their king. ^psalm-149-2
 
-his praise in the assembly of the faithful.
+3. Let them praise his name in dance,<br>make music with tambourine and lyre. ^psalm-149-3
 
-2 Let Israel be glad in its maker,
+4. For the LORD takes delight in his people,<br>honors the poor with victory. ^psalm-149-4
 
-the people of Zion rejoice in their king.
+5. Let the faithful rejoice in their glory,<br>cry out for joy on their couches, ^psalm-149-5
 
-3 Let them praise his name in dance,
+6. With the praise of God in their mouths,<br>and a two-edged sword in their hands, ^psalm-149-6
 
-make music with tambourine and lyre.
+7. To bring retribution on the nations,<br>punishment on the peoples, ^psalm-149-7
 
-4 For the LORD takes delight in his people,
+8. To bind their kings in shackles,<br>their nobles in chains of iron, ^psalm-149-8
 
-honors the poor with victory.
-
-5 Let the faithful rejoice in their glory,
-
-cry out for joy on their couches,
-
-6 With the praise of God in their mouths,
-
-and a two-edged sword in their hands,
-
-7 To bring retribution on the nations,
-
-punishment on the peoples,
-
-8 To bind their kings in shackles,
-
-their nobles in chains of iron,
-
-9 To execute the judgments decreed for them—
-
-such is the glory of all God’s faithful.
-
-Hallelujah!
+9. To execute the judgments decreed for them—<br>such is the glory of all God’s faithful.<br>Hallelujah! ^psalm-149-9
 
 \* (Psalm 149) A hymn inviting the people of Israel to celebrate their God in song and festive dance ([Ps 149:1] – [3], [5]) because God has chosen them and given them victory ([Ps 149:4]). The exodus and conquest are the defining acts of Israel; the people must be ready to do again those acts in the future at the divine command ([Ps 149:6] – [9]).
 

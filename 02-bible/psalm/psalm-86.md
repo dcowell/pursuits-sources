@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 86
 url: https://bible.usccb.org/bible/psalms/86
 aliases:
-  - Psalm 86
-  - psalm-86
+ - Psalm 86
+ - psalm-86
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,93 +20,47 @@ description: Psalms, Psalm 86
 
 ## Prayer in Time of Distress
 
-1 A prayer of David. ^psalm-86-1
+A prayer of David.
 
 ### I
 
-Incline your ear, LORD, and answer me,
+1. Incline your ear, LORD, and answer me,<br>for I am poor and oppressed. ^psalm-86-1
 
-for I am poor and oppressed.
+2. Preserve my life, for I am devoted;<br>save your servant who trusts in you.<br>You are my God; ^psalm-86-2
 
-2 Preserve my life, for I am devoted; ^psalm-86-2
+3. be gracious to me, Lord;<br>to you I call all the day. ^psalm-86-3
 
-save your servant who trusts in you.
+4. Gladden the soul of your servant;<br>to you, Lord, I lift up my soul. ^psalm-86-4
 
-You are my God;
+5. Lord, you are good and forgiving,<br>most merciful to all who call on you. ^psalm-86-5
 
-3 be gracious to me, Lord; ^psalm-86-3
+6. LORD, hear my prayer;<br>listen to my cry for help. ^psalm-86-6
 
-to you I call all the day.
-
-4 Gladden the soul of your servant; ^psalm-86-4
-
-to you, Lord, I lift up my soul.
-
-5 Lord, you are good and forgiving, ^psalm-86-5
-
-most merciful to all who call on you.
-
-6 LORD, hear my prayer; ^psalm-86-6
-
-listen to my cry for help.
-
-7 On the day of my distress I call to you, ^psalm-86-7
-
-for you will answer me.
+7. On the day of my distress I call to you,<br>for you will answer me. ^psalm-86-7
 
 ### II
 
-8 None among the gods can equal you, O Lord; ^psalm-86-8
+8. None among the gods can equal you, O Lord;<br>nor can their deeds compare to yours. ^psalm-86-8
 
-nor can their deeds compare to yours.
+9. All the nations you have made shall come<br>to bow before you, Lord,<br>and give honor to your name. ^psalm-86-9
 
-9 All the nations you have made shall come ^psalm-86-9
-
-to bow before you, Lord,
-
-and give honor to your name.
-
-10 For you are great and do wondrous deeds; ^psalm-86-10
-
-and you alone are God.
+10. For you are great and do wondrous deeds;<br>and you alone are God. ^psalm-86-10
 
 ### III
 
-11 Teach me, LORD, your way ^psalm-86-11
+11. Teach me, LORD, your way<br>that I may walk in your truth,<br>single-hearted and revering your name. ^psalm-86-11
 
-that I may walk in your truth,
+12. I will praise you with all my heart,<br>glorify your name forever, Lord my God. ^psalm-86-12
 
-single-hearted and revering your name.
+13. Your mercy to me is great;<br>you have rescued me from the depths of Sheol. ^psalm-86-13
 
-12 I will praise you with all my heart, ^psalm-86-12
+14. O God, the arrogant have risen against me;<br>a ruthless band has sought my life;<br>to you they pay no heed. ^psalm-86-14
 
-glorify your name forever, Lord my God.
+15. But you, Lord, are a compassionate and gracious God,<br>slow to anger, abounding in mercy and truth. ^psalm-86-15
 
-13 Your mercy to me is great; ^psalm-86-13
+16. Turn to me, be gracious to me;<br>give your strength to your servant;<br>save the son of your handmaid. ^psalm-86-16
 
-you have rescued me from the depths of Sheol.
-
-14 O God, the arrogant have risen against me; ^psalm-86-14
-
-a ruthless band has sought my life;
-
-to you they pay no heed.
-
-15 But you, Lord, are a compassionate and gracious God, ^psalm-86-15
-
-slow to anger, abounding in mercy and truth.
-
-16 Turn to me, be gracious to me; ^psalm-86-16
-
-give your strength to your servant;
-
-save the son of your handmaid.
-
-17 Give me a sign of your favor: ^psalm-86-17
-
-make my enemies see, to their confusion,
-
-that you, LORD, help and comfort me.
+17. Give me a sign of your favor:<br>make my enemies see, to their confusion,<br>that you, LORD, help and comfort me. ^psalm-86-17
 
 \* (Psalm 86) An individual lament. The psalmist, “poor and oppressed” ([Ps 86:1]), “devoted” ([Ps 86:2]), “your servant” ([Ps 86:2], [4], [16]), “rescuedâ€¦from the depths of Sheol” ([Ps 86:13]), attacked by the ruthless ([Ps 86:14]), desires only God’s protection ([Ps 86:1] – [7], [11] – [17]).
 

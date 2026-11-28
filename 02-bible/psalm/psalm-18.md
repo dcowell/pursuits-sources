@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 18
 url: https://bible.usccb.org/bible/psalms/18
 aliases:
-  - Psalm 18
-  - psalm-18
+ - Psalm 18
+ - psalm-18
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,243 +20,121 @@ description: Psalms, Psalm 18
 
 ## A King’s Thanksgiving for Victory
 
-1 For the leader. Of David, the servant of the LORD, who sang to the LORD the words of this song after the LORD had rescued him from the clutches of all his enemies and from the hand of Saul. ^psalm-18-1
+1. For the leader. Of David, the servant of the LORD, who sang to the LORD the words of this song after the LORD had rescued him from the clutches of all his enemies and from the hand of Saul. ^psalm-18-1
 
-2 He said: ^psalm-18-2
+2. He said: ^psalm-18-2
 
 ### I
 
 I love you, LORD, my strength,
 
-3 LORD, my rock, my fortress, my deliverer, ^psalm-18-3
+3. LORD, my rock, my fortress, my deliverer,<br>My God, my rock of refuge,<br>my shield, my saving horn, my stronghold! ^psalm-18-3
 
-My God, my rock of refuge,
-
-my shield, my saving horn, my stronghold!
-
-4 Praised be the LORD, I exclaim! ^psalm-18-4
-
-I have been delivered from my enemies.
+4. Praised be the LORD, I exclaim!<br>I have been delivered from my enemies. ^psalm-18-4
 
 ### II
 
-5 The cords of death encompassed me; ^psalm-18-5
+5. The cords of death encompassed me;<br>the torrents of destruction terrified me. ^psalm-18-5
 
-the torrents of destruction terrified me.
+6. The cords of Sheol encircled me;<br>the snares of death lay in wait for me. ^psalm-18-6
 
-6 The cords of Sheol encircled me; ^psalm-18-6
+7. In my distress I called out: LORD!<br>I cried out to my God.<br>From his temple he heard my voice;<br>my cry to him reached his ears. ^psalm-18-7
 
-the snares of death lay in wait for me.
+8. The earth rocked and shook;<br>the foundations of the mountains trembled;<br>they shook as his wrath flared up. ^psalm-18-8
 
-7 In my distress I called out: LORD! ^psalm-18-7
+9. Smoke rose from his nostrils,<br>a devouring fire from his mouth;<br>it kindled coals into flame. ^psalm-18-9
 
-I cried out to my God.
+10. He parted the heavens and came down,<br>a dark cloud under his feet. ^psalm-18-10
 
-From his temple he heard my voice;
+11. Mounted on a cherub he flew,<br>borne along on the wings of the wind. ^psalm-18-11
 
-my cry to him reached his ears.
+12. He made darkness his cloak around him;<br>his canopy, water-darkened stormclouds. ^psalm-18-12
 
-8 The earth rocked and shook; ^psalm-18-8
+13. From the gleam before him, his clouds passed,<br>hail and coals of fire. ^psalm-18-13
 
-the foundations of the mountains trembled;
+14. The LORD thundered from heaven;<br>the Most High made his voice resound. ^psalm-18-14
 
-they shook as his wrath flared up.
+15. He let fly his arrows and scattered them;<br>shot his lightning bolts and dispersed them. ^psalm-18-15
 
-9 Smoke rose from his nostrils, ^psalm-18-9
+16. Then the bed of the sea appeared;<br>the world’s foundations lay bare,<br>At your rebuke, O LORD,<br>at the storming breath of your nostrils. ^psalm-18-16
 
-a devouring fire from his mouth;
+17. He reached down from on high and seized me;<br>drew me out of the deep waters. ^psalm-18-17
 
-it kindled coals into flame.
+18. He rescued me from my mighty enemy,<br>from foes too powerful for me. ^psalm-18-18
 
-10 He parted the heavens and came down, ^psalm-18-10
+19. They attacked me on my day of distress,<br>but the LORD was my support. ^psalm-18-19
 
-a dark cloud under his feet.
-
-11 Mounted on a cherub he flew, ^psalm-18-11
-
-borne along on the wings of the wind.
-
-12 He made darkness his cloak around him; ^psalm-18-12
-
-his canopy, water-darkened stormclouds.
-
-13 From the gleam before him, his clouds passed, ^psalm-18-13
-
-hail and coals of fire.
-
-14 The LORD thundered from heaven; ^psalm-18-14
-
-the Most High made his voice resound.
-
-15 He let fly his arrows and scattered them; ^psalm-18-15
-
-shot his lightning bolts and dispersed them.
-
-16 Then the bed of the sea appeared; ^psalm-18-16
-
-the world’s foundations lay bare,
-
-At your rebuke, O LORD,
-
-at the storming breath of your nostrils.
-
-17 He reached down from on high and seized me; ^psalm-18-17
-
-drew me out of the deep waters.
-
-18 He rescued me from my mighty enemy, ^psalm-18-18
-
-from foes too powerful for me.
-
-19 They attacked me on my day of distress, ^psalm-18-19
-
-but the LORD was my support.
-
-20 He set me free in the open; ^psalm-18-20
-
-he rescued me because he loves me.
+20. He set me free in the open;<br>he rescued me because he loves me. ^psalm-18-20
 
 ### III
 
-21 The LORD acknowledged my righteousness, ^psalm-18-21
+21. The LORD acknowledged my righteousness,<br>rewarded my clean hands. ^psalm-18-21
 
-rewarded my clean hands.
+22. For I kept the ways of the LORD;<br>I was not disloyal to my God. ^psalm-18-22
 
-22 For I kept the ways of the LORD; ^psalm-18-22
+23. For his laws were all before me,<br>his decrees I did not cast aside. ^psalm-18-23
 
-I was not disloyal to my God.
+24. I was honest toward him;<br>I was on guard against sin. ^psalm-18-24
 
-23 For his laws were all before me, ^psalm-18-23
+25. So the LORD rewarded my righteousness,<br>the cleanness of my hands in his sight. ^psalm-18-25
 
-his decrees I did not cast aside.
+26. Toward the faithful you are faithful;<br>to the honest man you are honest; ^psalm-18-26
 
-24 I was honest toward him; ^psalm-18-24
+27. Toward the pure, you are pure;<br>but to the perverse you are devious. ^psalm-18-27
 
-I was on guard against sin.
+28. For humble people you save;<br>haughty eyes you bring low. ^psalm-18-28
 
-25 So the LORD rewarded my righteousness, ^psalm-18-25
+29. For you, LORD, give light to my lamp;<br>my God brightens my darkness. ^psalm-18-29
 
-the cleanness of my hands in his sight.
+30. With you I can rush an armed band,<br>with my God to help I can leap a wall. ^psalm-18-30
 
-26 Toward the faithful you are faithful; ^psalm-18-26
-
-to the honest man you are honest;
-
-27 Toward the pure, you are pure; ^psalm-18-27
-
-but to the perverse you are devious.
-
-28 For humble people you save; ^psalm-18-28
-
-haughty eyes you bring low.
-
-29 For you, LORD, give light to my lamp; ^psalm-18-29
-
-my God brightens my darkness.
-
-30 With you I can rush an armed band, ^psalm-18-30
-
-with my God to help I can leap a wall.
-
-31 God’s way is unerring; ^psalm-18-31
-
-the LORD’s promise is refined;
-
-he is a shield for all who take refuge in him.
+31. God’s way is unerring;<br>the LORD’s promise is refined;<br>he is a shield for all who take refuge in him. ^psalm-18-31
 
 ### IV
 
-32 Truly, who is God except the LORD? ^psalm-18-32
+32. Truly, who is God except the LORD?<br>Who but our God is the rock? ^psalm-18-32
 
-Who but our God is the rock?
+33. This God who girded me with might,<br>kept my way unerring, ^psalm-18-33
 
-33 This God who girded me with might, ^psalm-18-33
+34. Who made my feet like a deer’s,<br>and set me on the heights, ^psalm-18-34
 
-kept my way unerring,
-
-34 Who made my feet like a deer’s, ^psalm-18-34
-
-and set me on the heights,
-
-35 Who trained my hands for war, ^psalm-18-35
-
-my arms to string a bow of bronze.
+35. Who trained my hands for war,<br>my arms to string a bow of bronze. ^psalm-18-35
 
 ### V
 
-36 You have given me your saving shield; ^psalm-18-36
+36. You have given me your saving shield;<br>your right hand has upheld me;<br>your favor made me great. ^psalm-18-36
 
-your right hand has upheld me;
+37. You made room for my steps beneath me;<br>my ankles never twisted. ^psalm-18-37
 
-your favor made me great.
+38. I pursued my enemies and overtook them;<br>I did not turn back till I destroyed them. ^psalm-18-38
 
-37 You made room for my steps beneath me; ^psalm-18-37
+39. I decimated them; they could not rise;<br>they fell at my feet. ^psalm-18-39
 
-my ankles never twisted.
+40. You girded me with valor for war,<br>subjugated my opponents beneath me. ^psalm-18-40
 
-38 I pursued my enemies and overtook them; ^psalm-18-38
+41. You made my foes expose their necks to me;<br>those who hated me I silenced. ^psalm-18-41
 
-I did not turn back till I destroyed them.
+42. They cried for help, but no one saved them;<br>cried to the LORD but received no answer. ^psalm-18-42
 
-39 I decimated them; they could not rise; ^psalm-18-39
+43. I ground them to dust before the wind;<br>I left them like mud in the streets. ^psalm-18-43
 
-they fell at my feet.
+44. You rescued me from the strife of peoples;<br>you made me head over nations.<br>A people I had not known served me; ^psalm-18-44
 
-40 You girded me with valor for war, ^psalm-18-40
+45. as soon as they heard of me they obeyed.<br>Foreigners submitted before me; ^psalm-18-45
 
-subjugated my opponents beneath me.
-
-41 You made my foes expose their necks to me; ^psalm-18-41
-
-those who hated me I silenced.
-
-42 They cried for help, but no one saved them; ^psalm-18-42
-
-cried to the LORD but received no answer.
-
-43 I ground them to dust before the wind; ^psalm-18-43
-
-I left them like mud in the streets.
-
-44 You rescued me from the strife of peoples; ^psalm-18-44
-
-you made me head over nations.
-
-A people I had not known served me;
-
-45 as soon as they heard of me they obeyed. ^psalm-18-45
-
-Foreigners submitted before me;
-
-46 foreigners cringed; ^psalm-18-46
-
-they came cowering from their dungeons.
+46. foreigners cringed;<br>they came cowering from their dungeons. ^psalm-18-46
 
 ### VI
 
-47 The LORD lives! Blessed be my rock! ^psalm-18-47
+47. The LORD lives! Blessed be my rock!<br>Exalted be God, my savior! ^psalm-18-47
 
-Exalted be God, my savior!
+48. O God who granted me vengeance,<br>made peoples subject to me, ^psalm-18-48
 
-48 O God who granted me vengeance, ^psalm-18-48
+49. and saved me from my enemies,<br>Truly you have elevated me above my opponents,<br>from a man of lawlessness you have rescued me. ^psalm-18-49
 
-made peoples subject to me,
+50. Thus I will praise you, LORD, among the nations;<br>I will sing praises to your name. ^psalm-18-50
 
-49 and saved me from my enemies, ^psalm-18-49
-
-Truly you have elevated me above my opponents,
-
-from a man of lawlessness you have rescued me.
-
-50 Thus I will praise you, LORD, among the nations; ^psalm-18-50
-
-I will sing praises to your name.
-
-51 You have given great victories to your king, ^psalm-18-51
-
-and shown mercy to his anointed,
-
-to David and his posterity forever.
+51. You have given great victories to your king,<br>and shown mercy to his anointed,<br>to David and his posterity forever. ^psalm-18-51
 
 \* (Psalm 18) A royal thanksgiving for a military victory, duplicated in [2 Sm 22]. Thanksgiving Psalms are in essence reports of divine rescue. The Psalm has two parallel reports of rescue, the first told from a heavenly perspective (([[psalm-18|Ps 18]]:5] – [20]), and the second from an earthly perspective (([[psalm-18|Ps 18]]:36] – [46]). The first report adapts old mythic language of a cosmic battle between sea and rainstorm in order to depict God’s rescue of the Israelite king from his enemies. Each report has a short hymnic introduction (([[psalm-18|Ps 18]]:2] – [4], [32] – [36]) and conclusion (([[psalm-18|Ps 18]]:21] – [31], [47] – [50]).
 

@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 17
 url: https://bible.usccb.org/bible/psalms/17
 aliases:
-  - Psalm 17
-  - psalm-17
+ - Psalm 17
+ - psalm-17
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,95 +20,45 @@ description: Psalms, Psalm 17
 
 ## Prayer for Rescue from Persecutors
 
-1 A prayer of David. ^psalm-17-1
+A prayer of David. 
 
 ### I
 
-Hear, LORD, my plea for justice;
+1. Hear, LORD, my plea for justice;<br>pay heed to my cry;<br>Listen to my prayer<br>from lips without guile. ^psalm-17-1
 
-pay heed to my cry;
+2. From you let my vindication come;<br>your eyes see what is right. ^psalm-17-2
 
-Listen to my prayer
+3. You have tested my heart,<br>searched it in the night.<br>You have tried me by fire,<br>but find no malice in me.<br>My mouth has not transgressed ^psalm-17-3
 
-from lips without guile.
+4. as others often do.<br>As your lips have instructed me,<br>I have kept from the way of the lawless. ^psalm-17-4
 
-2 From you let my vindication come; ^psalm-17-2
-
-your eyes see what is right.
-
-3 You have tested my heart, ^psalm-17-3
-
-searched it in the night.
-
-You have tried me by fire,
-
-but find no malice in me.
-
-My mouth has not transgressed
-
-4 as others often do. ^psalm-17-4
-
-As your lips have instructed me,
-
-I have kept from the way of the lawless.
-
-5 My steps have kept to your paths; ^psalm-17-5
-
-my feet have not faltered.
+5. My steps have kept to your paths;<br>my feet have not faltered. ^psalm-17-5
 
 ### II
 
-6 I call upon you; answer me, O God. ^psalm-17-6
+6. I call upon you; answer me, O God.<br>Turn your ear to me; hear my speech. ^psalm-17-6
 
-Turn your ear to me; hear my speech.
+7. Show your wonderful mercy,<br>you who deliver with your right arm<br>those who seek refuge from their foes. ^psalm-17-7
 
-7 Show your wonderful mercy, ^psalm-17-7
+8. Keep me as the apple of your eye;<br>hide me in the shadow of your wings ^psalm-17-8
 
-you who deliver with your right arm
-
-those who seek refuge from their foes.
-
-8 Keep me as the apple of your eye; ^psalm-17-8
-
-hide me in the shadow of your wings
-
-9 from the wicked who despoil me. ^psalm-17-9
+9. from the wicked who despoil me. ^psalm-17-9
 
 ### III
 
 My ravenous enemies press upon me;
 
-10 they close their hearts, ^psalm-17-10
+10. they close their hearts,<br>they fill their mouths with proud roaring. ^psalm-17-10
 
-they fill their mouths with proud roaring.
+11. Their steps even now encircle me;<br>they watch closely, keeping low to the ground, ^psalm-17-11
 
-11 Their steps even now encircle me; ^psalm-17-11
+12. Like lions eager for prey,<br>like a young lion lurking in ambush. ^psalm-17-12
 
-they watch closely, keeping low to the ground,
+13. Rise, O LORD, confront and cast them down;<br>rescue my soul from the wicked. ^psalm-17-13
 
-12 Like lions eager for prey, ^psalm-17-12
+14. Slay them with your sword;<br>with your hand, LORD, slay them;<br>snatch them from the world in their prime.<br>Their bellies are being filled with your friends;<br>their children are satisfied too,<br>for they share what is left with their young. ^psalm-17-14
 
-like a young lion lurking in ambush.
-
-13 Rise, O LORD, confront and cast them down; ^psalm-17-13
-
-rescue my soul from the wicked.
-
-14 Slay them with your sword; ^psalm-17-14
-
-with your hand, LORD, slay them;
-
-snatch them from the world in their prime.
-
-Their bellies are being filled with your friends;
-
-their children are satisfied too,
-
-for they share what is left with their young.
-
-15 I am just—let me see your face; ^psalm-17-15
-
-when I awake, let me be filled with your presence.
+15. I am just—let me see your face;<br>when I awake, let me be filled with your presence. ^psalm-17-15
 
 \* (Psalm 17) A lament of an individual unjustly attacked. Confident of being found innocent, the psalmist cries out for God’s just judgment (([[psalm-17|Ps 17]]:1] – [5]) and requests divine help against enemies (([[psalm-17|Ps 17]]:6] – [9a]). Those ravenous lions (([[psalm-17|Ps 17]]:9b] – [12]) should be punished (([[psalm-17|Ps 17]]:13] – [14]). The Psalm ends with a serene statement of praise (([[psalm-17|Ps 17]]:15]). The Hebrew text of ([[psalm-17|Ps 17]]:3] – [4], [14] is uncertain.
 

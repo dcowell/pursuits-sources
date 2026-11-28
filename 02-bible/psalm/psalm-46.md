@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 46
 url: https://bible.usccb.org/bible/psalms/46
 aliases:
-  - Psalm 46
-  - psalm-46
+ - Psalm 46
+ - psalm-46
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,65 +20,39 @@ description: Psalms, Psalm 46
 
 ## God, the Protector of Zion
 
-1 For the leader. A song of the Korahites. According to *alamoth*. ^psalm-46-1
+1. For the leader. A song of the Korahites. According to *alamoth*. ^psalm-46-1
 
 ### I
 
-2 God is our refuge and our strength, ^psalm-46-2
+2. God is our refuge and our strength,<br>an ever-present help in distress. ^psalm-46-2
 
-an ever-present help in distress.
+3. Thus we do not fear, though earth be shaken<br>and mountains quake to the depths of the sea, ^psalm-46-3
 
-3 Thus we do not fear, though earth be shaken ^psalm-46-3
-
-and mountains quake to the depths of the sea,
-
-4 Though its waters rage and foam ^psalm-46-4
-
-and mountains totter at its surging.
+4. Though its waters rage and foam<br>and mountains totter at its surging. ^psalm-46-4
 
 *Selah*
 
 ### II
 
-5 Streams of the river gladden the city of God, ^psalm-46-5
+5. Streams of the river gladden the city of God,<br>the holy dwelling of the Most High. ^psalm-46-5
 
-the holy dwelling of the Most High.
+6. God is in its midst; it shall not be shaken;<br>God will help it at break of day. ^psalm-46-6
 
-6 God is in its midst; it shall not be shaken; ^psalm-46-6
+7. Though nations rage and kingdoms totter,<br>he utters his voice and the earth melts. ^psalm-46-7
 
-God will help it at break of day.
-
-7 Though nations rage and kingdoms totter, ^psalm-46-7
-
-he utters his voice and the earth melts.
-
-8 The LORD of hosts is with us; ^psalm-46-8
-
-our stronghold is the God of Jacob.
+8. The LORD of hosts is with us;<br>our stronghold is the God of Jacob. ^psalm-46-8
 
 *Selah*
 
 ### III
 
-9 Come and see the works of the LORD, ^psalm-46-9
+9. Come and see the works of the LORD,<br>who has done fearsome deeds on earth; ^psalm-46-9
 
-who has done fearsome deeds on earth;
+10. Who stops wars to the ends of the earth,<br>breaks the bow, splinters the spear,<br>and burns the shields with fire; ^psalm-46-10
 
-10 Who stops wars to the ends of the earth, ^psalm-46-10
+11. “Be still and know that I am God!<br>I am exalted among the nations,<br>exalted on the earth.” ^psalm-46-11
 
-breaks the bow, splinters the spear,
-
-and burns the shields with fire;
-
-11 “Be still and know that I am God! ^psalm-46-11
-
-I am exalted among the nations,
-
-exalted on the earth.”
-
-12 The LORD of hosts is with us; ^psalm-46-12
-
-our stronghold is the God of Jacob.
+12. The LORD of hosts is with us;<br>our stronghold is the God of Jacob. ^psalm-46-12
 
 *Selah*
 

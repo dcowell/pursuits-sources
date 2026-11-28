@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 57
 url: https://bible.usccb.org/bible/psalms/57
 aliases:
-  - Psalm 57
-  - psalm-57
+ - Psalm 57
+ - psalm-57
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,79 +20,37 @@ description: Psalms, Psalm 57
 
 ## Confident Prayer for Deliverance
 
-1 For the director. Do not destroy. A *miktam* of David, when he fled from Saul into a cave. ^psalm-57-1
+1. For the director. Do not destroy. A *miktam* of David, when he fled from Saul into a cave. ^psalm-57-1
 
 ### I
 
-2 Have mercy on me, God, ^psalm-57-2
+2. Have mercy on me, God,<br>have mercy on me.<br>In you I seek refuge.<br>In the shadow of your wings I seek refuge<br>till harm pass by. ^psalm-57-2
 
-have mercy on me.
+3. I call to God Most High,<br>to God who provides for me. ^psalm-57-3
 
-In you I seek refuge.
-
-In the shadow of your wings I seek refuge
-
-till harm pass by.
-
-3 I call to God Most High, ^psalm-57-3
-
-to God who provides for me.
-
-4 May God send help from heaven to save me, ^psalm-57-4
-
-shame those who trample upon me.
-
-May God send fidelity and mercy.
+4. May God send help from heaven to save me,<br>shame those who trample upon me.<br>May God send fidelity and mercy. ^psalm-57-4
 
 *Selah*
 
-5 I must lie down in the midst of lions ^psalm-57-5
+5. I must lie down in the midst of lions<br>hungry for human prey.<br>Their teeth are spears and arrows;<br>their tongue, a sharpened sword. ^psalm-57-5
 
-hungry for human prey.
-
-Their teeth are spears and arrows;
-
-their tongue, a sharpened sword.
-
-6 Be exalted over the heavens, God; ^psalm-57-6
-
-may your glory appear above all the earth.
+6. Be exalted over the heavens, God;<br>may your glory appear above all the earth. ^psalm-57-6
 
 ### II
 
-7 They have set a trap for my feet; ^psalm-57-7
-
-my soul is bowed down;
-
-They have dug a pit before me.
-
-May they fall into it themselves!
+7. They have set a trap for my feet;<br>my soul is bowed down;<br>They have dug a pit before me.<br>May they fall into it themselves! ^psalm-57-7
 
 *Selah*
 
-8 My heart is steadfast, God, ^psalm-57-8
+8. My heart is steadfast, God,<br>my heart is steadfast.<br>I will sing and chant praise. ^psalm-57-8
 
-my heart is steadfast.
+9. Awake, my soul;<br>awake, lyre and harp!<br>I will wake the dawn. ^psalm-57-9
 
-I will sing and chant praise.
+10. I will praise you among the peoples, Lord;<br>I will chant your praise among the nations. ^psalm-57-10
 
-9 Awake, my soul; ^psalm-57-9
+11. For your mercy towers to the heavens;<br>your faithfulness reaches to the skies. ^psalm-57-11
 
-awake, lyre and harp!
-
-I will wake the dawn.
-
-10 I will praise you among the peoples, Lord; ^psalm-57-10
-
-I will chant your praise among the nations.
-
-11 For your mercy towers to the heavens; ^psalm-57-11
-
-your faithfulness reaches to the skies.
-
-12 Exalt yourself over the heavens, God; ^psalm-57-12
-
-may your glory appear above all the earth.
+12. Exalt yourself over the heavens, God;<br>may your glory appear above all the earth. ^psalm-57-12
 
 \* (Psalm 57) Each of the two equal strophes contains a prayer for rescue from enemies, accompanied by joyful trust in God ([Ps 57:2] – [5], [7] – [11]). The refrain prays that God be manifested as saving ([Ps 57:6], [12]). [Ps 108] is nearly identical to part of this Psalm (cf. [Ps 57:8] – [11], [Ps 108:2] – [6]).
 

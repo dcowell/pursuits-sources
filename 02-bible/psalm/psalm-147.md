@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 147
 url: https://bible.usccb.org/bible/psalms/147
 aliases:
-  - Psalm 147
-  - psalm-147
+ - Psalm 147
+ - psalm-147
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,97 +20,53 @@ description: Psalms, Psalm 147
 
 ## God’s Word Restores Jerusalem
 
-1 Hallelujah!
+Hallelujah!
 
 ### I
 
-How good to sing praise to our God;
+1. How good to sing praise to our God;<br>how pleasant to give fitting praise. ^psalm-147-1
 
-how pleasant to give fitting praise.
+2. The LORD rebuilds Jerusalem,<br>and gathers the dispersed of Israel, ^psalm-147-2
 
-2 The LORD rebuilds Jerusalem,
+3. Healing the brokenhearted,<br>and binding up their wounds. ^psalm-147-3
 
-and gathers the dispersed of Israel,
+4. He numbers the stars,<br>and gives to all of them their names. ^psalm-147-4
 
-3 Healing the brokenhearted,
+5. Great is our Lord, vast in power,<br>with wisdom beyond measure. ^psalm-147-5
 
-and binding up their wounds.
-
-4 He numbers the stars,
-
-and gives to all of them their names.
-
-5 Great is our Lord, vast in power,
-
-with wisdom beyond measure.
-
-6 The LORD gives aid to the poor,
-
-but casts the wicked to the ground.
+6. The LORD gives aid to the poor,<br>but casts the wicked to the ground. ^psalm-147-6
 
 ### II
 
-7 Sing to the LORD with thanksgiving;
+7. Sing to the LORD with thanksgiving;<br>with the lyre make music to our God, ^psalm-147-7
 
-with the lyre make music to our God,
+8. Who covers the heavens with clouds,<br>provides rain for the earth,<br>makes grass sprout on the mountains, ^psalm-147-8
 
-8 Who covers the heavens with clouds,
+9. Who gives animals their food<br>and young ravens what they cry for. ^psalm-147-9
 
-provides rain for the earth,
+10. He takes no delight in the strength of horses,<br>no pleasure in the runner’s stride. ^psalm-147-10
 
-makes grass sprout on the mountains,
-
-9 Who gives animals their food
-
-and young ravens what they cry for.
-
-10 He takes no delight in the strength of horses,
-
-no pleasure in the runner’s stride.
-
-11 Rather the LORD takes pleasure in those who fear him,
-
-those who put their hope in his mercy.
+11. Rather the LORD takes pleasure in those who fear him,<br>those who put their hope in his mercy. ^psalm-147-11
 
 ### III
 
-12 Glorify the LORD, Jerusalem;
+12. Glorify the LORD, Jerusalem;<br>Zion, offer praise to your God, ^psalm-147-12
 
-Zion, offer praise to your God,
+13. For he has strengthened the bars of your gates,<br>blessed your children within you. ^psalm-147-13
 
-13 For he has strengthened the bars of your gates,
+14. He brings peace to your borders,<br>and satisfies you with finest wheat. ^psalm-147-14
 
-blessed your children within you.
+15. He sends his command to earth;<br>his word runs swiftly! ^psalm-147-15
 
-14 He brings peace to your borders,
+16. Thus he makes the snow like wool,<br>and spreads the frost like ash; ^psalm-147-16
 
-and satisfies you with finest wheat.
+17. He disperses hail like crumbs.<br>Who can withstand his cold? ^psalm-147-17
 
-15 He sends his command to earth;
+18. Yet when again he issues his command, it melts them;<br>he raises his winds and the waters flow. ^psalm-147-18
 
-his word runs swiftly!
+19. He proclaims his word to Jacob,<br>his statutes and laws to Israel. ^psalm-147-19
 
-16 Thus he makes the snow like wool,
-
-and spreads the frost like ash;
-
-17 He disperses hail like crumbs.
-
-Who can withstand his cold?
-
-18 Yet when again he issues his command, it melts them;
-
-he raises his winds and the waters flow.
-
-19 He proclaims his word to Jacob,
-
-his statutes and laws to Israel.
-
-20 He has not done this for any other nation;
-
-of such laws they know nothing.
-
-Hallelujah!
+20. He has not done this for any other nation;<br>of such laws they know nothing.<br>Hallelujah! ^psalm-147-20
 
 \* (Psalm 147) The hymn is divided into three sections by the calls to praise in [Ps 147:1], [7], [12]. The first section praises the powerful creator who restores exiled Judah ([Ps 147:1] – [6]); the second section, the creator who provides food to animals and human beings; the third and climactic section exhorts the holy city to recognize it has been re-created and made the place of disclosure for God’s word, a word as life-giving as water.
 

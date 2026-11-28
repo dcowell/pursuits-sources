@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 146
 url: https://bible.usccb.org/bible/psalms/146
 aliases:
-  - Psalm 146
-  - psalm-146
+ - Psalm 146
+ - psalm-146
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,59 +20,29 @@ description: Psalms, Psalm 146
 
 ## Trust in God the Creator and Redeemer
 
-1 Hallelujah!
+1. Hallelujah! ^psalm-146-1
 
-2 Praise the LORD, my soul;
-
-I will praise the LORD all my life,
-
-sing praise to my God while I live.
+2. Praise the LORD, my soul;<br>I will praise the LORD all my life,<br>sing praise to my God while I live. ^psalm-146-2
 
 ### I
 
-3 Put no trust in princes,
+3. Put no trust in princes,<br>in children of Adam powerless to save. ^psalm-146-3
 
-in children of Adam powerless to save.
-
-4 Who breathing his last, returns to the earth;
-
-that day all his planning comes to nothing.
+4. Who breathing his last, returns to the earth;<br>that day all his planning comes to nothing. ^psalm-146-4
 
 ### II
 
-5 Blessed the one whose help is the God of Jacob,
+5. Blessed the one whose help is the God of Jacob,<br>whose hope is in the LORD, his God, ^psalm-146-5
 
-whose hope is in the LORD, his God,
+6. The maker of heaven and earth,<br>the seas and all that is in them,<br>Who keeps faith forever, ^psalm-146-6
 
-6 The maker of heaven and earth,
+7. secures justice for the oppressed,<br>who gives bread to the hungry.<br>The LORD sets prisoners free; ^psalm-146-7
 
-the seas and all that is in them,
+8. the LORD gives sight to the blind.<br>The LORD raises up those who are bowed down;<br>the LORD loves the righteous. ^psalm-146-8
 
-Who keeps faith forever,
+9. The LORD protects the resident alien,<br>comes to the aid of the orphan and the widow,<br>but thwarts the way of the wicked. ^psalm-146-9
 
-7 secures justice for the oppressed,
-
-who gives bread to the hungry.
-
-The LORD sets prisoners free;
-
-8 the LORD gives sight to the blind.
-
-The LORD raises up those who are bowed down;
-
-the LORD loves the righteous.
-
-9 The LORD protects the resident alien,
-
-comes to the aid of the orphan and the widow,
-
-but thwarts the way of the wicked.
-
-10 The LORD shall reign forever,
-
-your God, Zion, through all generations!
-
-Hallelujah!
+10. The LORD shall reign forever,<br>your God, Zion, through all generations!<br>Hallelujah! ^psalm-146-10
 
 \* (Psalm 146) A hymn of someone who has learned there is no other source of strength except the merciful God. Only God, not mortal human beings ([Ps 146:3] – [4]), can help vulnerable and oppressed people ([Ps 146:5] – [9]). The first of the five hymns that conclude the Psalter.
 

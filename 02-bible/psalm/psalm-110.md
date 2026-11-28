@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 110
 url: https://bible.usccb.org/bible/psalms/110
 aliases:
-  - Psalm 110
-  - psalm-110
+ - Psalm 110
+ - psalm-110
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,41 +20,19 @@ description: Psalms, Psalm 110
 
 ## God Appoints the King Both King and Priest
 
-1 A psalm of David.
+1. A psalm of David.<br>The LORD says to my lord:<br>“Sit at my right hand,<br>while I make your enemies your footstool.” ^psalm-110-1
 
-The LORD says to my lord:
+2. The scepter of your might:<br>the LORD extends your strong scepter from Zion.<br>Have dominion over your enemies! ^psalm-110-2
 
-“Sit at my right hand,
+3. Yours is princely power from the day of your birth.<br>In holy splendor before the daystar,<br>like dew I begot you. ^psalm-110-3
 
-while I make your enemies your footstool.”
+4. The LORD has sworn and will not waver:<br>“You are a priest forever in the manner of Melchizedek.” ^psalm-110-4
 
-2 The scepter of your might:
+5. At your right hand is the Lord,<br>who crushes kings on the day of his wrath, ^psalm-110-5
 
-the LORD extends your strong scepter from Zion.
+6. Who judges nations, heaps up corpses,<br>crushes heads across the wide earth, ^psalm-110-6
 
-Have dominion over your enemies!
-
-3 Yours is princely power from the day of your birth.
-
-In holy splendor before the daystar,
-
-like dew I begot you.
-
-4 The LORD has sworn and will not waver:
-
-“You are a priest forever in the manner of Melchizedek.”
-
-5 At your right hand is the Lord,
-
-who crushes kings on the day of his wrath,
-
-6 Who judges nations, heaps up corpses,
-
-crushes heads across the wide earth,
-
-7 Who drinks from the brook by the wayside
-
-and thus holds high his head.
+7. Who drinks from the brook by the wayside<br>and thus holds high his head. ^psalm-110-7
 
 \* (Psalm 110) A royal Psalm in which a court singer recites three oracles in which God assures the king that his enemies are conquered ([Ps 110:1] – [2]), makes the king “son” in traditional adoption language ([Ps 110:3]), gives priestly status to the king and promises to be with him in future military ventures ([Ps 110:4] – [7]).
 

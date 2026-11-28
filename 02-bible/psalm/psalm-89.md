@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 89
 url: https://bible.usccb.org/bible/psalms/89
 aliases:
-  - Psalm 89
-  - psalm-89
+ - Psalm 89
+ - psalm-89
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,169 +20,91 @@ description: Psalms, Psalm 89
 
 ## A Lament over God’s Promise to David
 
-1 A *maskil* of Ethan the Ezrahite. ^psalm-89-1
+1. A *maskil* of Ethan the Ezrahite. ^psalm-89-1
 
 ### A
 
 ### I
 
-2 I will sing of your mercy forever, LORD ^psalm-89-2
+2. I will sing of your mercy forever, LORD<br>proclaim your faithfulness through all ages. ^psalm-89-2
 
-proclaim your faithfulness through all ages.
+3. For I said, “My mercy is established forever;<br>my faithfulness will stand as long as the heavens. ^psalm-89-3
 
-3 For I said, “My mercy is established forever; ^psalm-89-3
+4. I have made a covenant with my chosen one;<br>I have sworn to David my servant: ^psalm-89-4
 
-my faithfulness will stand as long as the heavens.
-
-4 I have made a covenant with my chosen one; ^psalm-89-4
-
-I have sworn to David my servant:
-
-5 I will make your dynasty stand forever ^psalm-89-5
-
-and establish your throne through all ages.”
+5. I will make your dynasty stand forever<br>and establish your throne through all ages.” ^psalm-89-5
 
 *Selah*
 
 ### II
 
-6 The heavens praise your marvels, LORD, ^psalm-89-6
+6. The heavens praise your marvels, LORD,<br>your loyalty in the assembly of the holy ones. ^psalm-89-6
 
-your loyalty in the assembly of the holy ones.
+7. Who in the skies ranks with the LORD?<br>Who is like the LORD among the sons of the gods? ^psalm-89-7
 
-7 Who in the skies ranks with the LORD? ^psalm-89-7
+8. A God dreaded in the council of the holy ones,<br>greater and more awesome than all those around him! ^psalm-89-8
 
-Who is like the LORD among the sons of the gods?
+9. LORD, God of hosts, who is like you?<br>Mighty LORD, your faithfulness surrounds you. ^psalm-89-9
 
-8 A God dreaded in the council of the holy ones, ^psalm-89-8
+10. You rule the raging sea;<br>you still its swelling waves. ^psalm-89-10
 
-greater and more awesome than all those around him!
+11. You crush Rahab with a mortal blow;<br>with your strong arm you scatter your foes. ^psalm-89-11
 
-9 LORD, God of hosts, who is like you? ^psalm-89-9
+12. Yours are the heavens, yours the earth;<br>you founded the world and everything in it. ^psalm-89-12
 
-Mighty LORD, your faithfulness surrounds you.
+13. Zaphon and Amanus you created;<br>Tabor and Hermon rejoice in your name. ^psalm-89-13
 
-10 You rule the raging sea; ^psalm-89-10
+14. You have a mighty arm.<br>Your hand is strong; your right hand is ever exalted. ^psalm-89-14
 
-you still its swelling waves.
+15. Justice and judgment are the foundation of your throne;<br>mercy and faithfulness march before you. ^psalm-89-15
 
-11 You crush Rahab with a mortal blow; ^psalm-89-11
+16. Blessed the people who know the war cry,<br>who walk in the radiance of your face, LORD. ^psalm-89-16
 
-with your strong arm you scatter your foes.
+17. In your name they sing joyfully all the day;<br>they rejoice in your righteousness. ^psalm-89-17
 
-12 Yours are the heavens, yours the earth; ^psalm-89-12
+18. You are their majestic strength;<br>by your favor our horn is exalted. ^psalm-89-18
 
-you founded the world and everything in it.
-
-13 Zaphon and Amanus you created; ^psalm-89-13
-
-Tabor and Hermon rejoice in your name.
-
-14 You have a mighty arm. ^psalm-89-14
-
-Your hand is strong; your right hand is ever exalted.
-
-15 Justice and judgment are the foundation of your throne; ^psalm-89-15
-
-mercy and faithfulness march before you.
-
-16 Blessed the people who know the war cry, ^psalm-89-16
-
-who walk in the radiance of your face, LORD.
-
-17 In your name they sing joyfully all the day; ^psalm-89-17
-
-they rejoice in your righteousness.
-
-18 You are their majestic strength; ^psalm-89-18
-
-by your favor our horn is exalted.
-
-19 Truly the LORD is our shield, ^psalm-89-19
-
-the Holy One of Israel, our king!
+19. Truly the LORD is our shield,<br>the Holy One of Israel, our king! ^psalm-89-19
 
 ### III
 
-20 Then you spoke in vision; ^psalm-89-20
+20. Then you spoke in vision;<br>to your faithful ones you said:<br>“I have set a leader over the warriors;<br>I have raised up a chosen one from the people. ^psalm-89-20
 
-to your faithful ones you said:
+21. I have chosen David, my servant;<br>with my holy oil I have anointed him. ^psalm-89-21
 
-“I have set a leader over the warriors;
+22. My hand will be with him;<br>my arm will make him strong. ^psalm-89-22
 
-I have raised up a chosen one from the people.
+23. No enemy shall outwit him,<br>nor shall the wicked defeat him. ^psalm-89-23
 
-21 I have chosen David, my servant; ^psalm-89-21
+24. I will crush his foes before him,<br>strike down those who hate him. ^psalm-89-24
 
-with my holy oil I have anointed him.
+25. My faithfulness and mercy will be with him;<br>through my name his horn will be exalted. ^psalm-89-25
 
-22 My hand will be with him; ^psalm-89-22
+26. I will set his hand upon the sea,<br>his right hand upon the rivers. ^psalm-89-26
 
-my arm will make him strong.
+27. He shall cry to me, ‘You are my father,<br>my God, the Rock of my salvation!’ ^psalm-89-27
 
-23 No enemy shall outwit him, ^psalm-89-23
+28. I myself make him the firstborn,<br>Most High over the kings of the earth. ^psalm-89-28
 
-nor shall the wicked defeat him.
+29. Forever I will maintain my mercy for him;<br>my covenant with him stands firm. ^psalm-89-29
 
-24 I will crush his foes before him, ^psalm-89-24
+30. I will establish his dynasty forever,<br>his throne as the days of the heavens. ^psalm-89-30
 
-strike down those who hate him.
+31. If his descendants forsake my teaching,<br>do not follow my decrees, ^psalm-89-31
 
-25 My faithfulness and mercy will be with him; ^psalm-89-25
+32. If they fail to observe my statutes,<br>do not keep my commandments, ^psalm-89-32
 
-through my name his horn will be exalted.
+33. I will punish their crime with a rod<br>and their guilt with blows. ^psalm-89-33
 
-26 I will set his hand upon the sea, ^psalm-89-26
+34. But I will not take my mercy from him,<br>nor will I betray my bond of faithfulness. ^psalm-89-34
 
-his right hand upon the rivers.
+35. I will not violate my covenant;<br>the promise of my lips I will not alter. ^psalm-89-35
 
-27 He shall cry to me, ‘You are my father, ^psalm-89-27
+36. By my holiness I swore once for all:<br>I will never be false to David. ^psalm-89-36
 
-my God, the Rock of my salvation!’
+37. His dynasty will continue forever,<br>his throne, like the sun before me. ^psalm-89-37
 
-28 I myself make him the firstborn, ^psalm-89-28
-
-Most High over the kings of the earth.
-
-29 Forever I will maintain my mercy for him; ^psalm-89-29
-
-my covenant with him stands firm.
-
-30 I will establish his dynasty forever, ^psalm-89-30
-
-his throne as the days of the heavens.
-
-31 If his descendants forsake my teaching, ^psalm-89-31
-
-do not follow my decrees,
-
-32 If they fail to observe my statutes, ^psalm-89-32
-
-do not keep my commandments,
-
-33 I will punish their crime with a rod ^psalm-89-33
-
-and their guilt with blows.
-
-34 But I will not take my mercy from him, ^psalm-89-34
-
-nor will I betray my bond of faithfulness.
-
-35 I will not violate my covenant; ^psalm-89-35
-
-the promise of my lips I will not alter.
-
-36 By my holiness I swore once for all: ^psalm-89-36
-
-I will never be false to David.
-
-37 His dynasty will continue forever, ^psalm-89-37
-
-his throne, like the sun before me.
-
-38 Like the moon it will stand eternal, ^psalm-89-38
-
-forever firm like the sky!”
+38. Like the moon it will stand eternal,<br>forever firm like the sky!” ^psalm-89-38
 
 *Selah*
 
@@ -190,71 +112,43 @@ forever firm like the sky!”
 
 ### IV
 
-39 But now you have rejected and spurned, ^psalm-89-39
+39. But now you have rejected and spurned,<br>been enraged at your anointed. ^psalm-89-39
 
-been enraged at your anointed.
+40. You renounced the covenant with your servant,<br>defiled his crown in the dust. ^psalm-89-40
 
-40 You renounced the covenant with your servant, ^psalm-89-40
+41. You broke down all city walls,<br>left his strongholds in ruins. ^psalm-89-41
 
-defiled his crown in the dust.
+42. All who pass through seize plunder;<br>his neighbors deride him. ^psalm-89-42
 
-41 You broke down all city walls, ^psalm-89-41
+43. You have exalted the right hand of his foes,<br>have gladdened all his enemies. ^psalm-89-43
 
-left his strongholds in ruins.
+44. You turned back his sharp sword,<br>did not support him in battle. ^psalm-89-44
 
-42 All who pass through seize plunder; ^psalm-89-42
+45. You brought to an end his splendor,<br>hurled his throne to the ground. ^psalm-89-45
 
-his neighbors deride him.
-
-43 You have exalted the right hand of his foes, ^psalm-89-43
-
-have gladdened all his enemies.
-
-44 You turned back his sharp sword, ^psalm-89-44
-
-did not support him in battle.
-
-45 You brought to an end his splendor, ^psalm-89-45
-
-hurled his throne to the ground.
-
-46 You cut short the days of his youth, ^psalm-89-46
-
-covered him with shame.
+46. You cut short the days of his youth,<br>covered him with shame. ^psalm-89-46
 
 *Selah*
 
 V
 
-47 How long, LORD? Will you hide forever? ^psalm-89-47
+47. How long, LORD? Will you hide forever?<br>Must your wrath smolder like fire? ^psalm-89-47
 
-Must your wrath smolder like fire?
+48. Remember how brief life is,<br>how frail the sons of man you have created! ^psalm-89-48
 
-48 Remember how brief life is, ^psalm-89-48
-
-how frail the sons of man you have created!
-
-49 What is man, that he should live and not see death? ^psalm-89-49
-
-Who can deliver his soul from the power of Sheol?
+49. What is man, that he should live and not see death?<br>Who can deliver his soul from the power of Sheol? ^psalm-89-49
 
 *Selah*
 
 VI
 
-50 Where are your former mercies, Lord, ^psalm-89-50
+50. Where are your former mercies, Lord,<br>that you swore to David in your faithfulness? ^psalm-89-50
 
-that you swore to David in your faithfulness?
+51. Remember, Lord, the insults to your servants,<br>how I have borne in my bosom the slander of the nations. ^psalm-89-51
 
-51 Remember, Lord, the insults to your servants, ^psalm-89-51
+52. Your enemies, LORD, insult;<br>they insult each step of your anointed. ^psalm-89-52
 
-how I have borne in my bosom the slander of the nations.
-
-52 Your enemies, LORD, insult; ^psalm-89-52
-
-they insult each step of your anointed.
-
-53 Blessed be the LORD forever! Amen and amen! ^psalm-89-53
+53. Blessed be the LORD forever! Amen and amen! ^psalm-89-53
 
 \* (Psalm 89) The community laments the defeat of the Davidic king, to whom God promised kingship as enduring as the heavens ([Ps 89:2] – [5]). The Psalm narrates how God became king of the divine beings ([Ps 89:6] – [9]) and how the Davidic king became king of earthly kings ([Ps 89:20] – [38]). Since the defeat of the king calls into question God’s promise, the community ardently prays God to be faithful to the original promise to David ([Ps 89:39] – [52]).
 

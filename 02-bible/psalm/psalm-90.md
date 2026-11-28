@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 90
 url: https://bible.usccb.org/bible/psalms/90
 aliases:
-  - Psalm 90
-  - psalm-90
+ - Psalm 90
+ - psalm-90
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,93 +20,47 @@ description: Psalms, Psalm 90
 
 ## God’s Eternity and Human Frailty
 
-1 A prayer of Moses, the man of God. ^psalm-90-1
+A prayer of Moses, the man of God.
 
 ### I
 
-Lord, you have been our refuge
+1. Lord, you have been our refuge<br>through all generations. ^psalm-90-1
 
-through all generations.
+2. Before the mountains were born,<br>the earth and the world brought forth,<br>from eternity to eternity you are God. ^psalm-90-2
 
-2 Before the mountains were born, ^psalm-90-2
+3. You turn humanity back into dust,<br>saying, “Return, you children of Adam!” ^psalm-90-3
 
-the earth and the world brought forth,
+4. A thousand years in your eyes<br>are merely a day gone by,<br>Before a watch passes in the night, ^psalm-90-4
 
-from eternity to eternity you are God.
+5. you wash them away;<br>They sleep,<br>and in the morning they sprout again like an herb. ^psalm-90-5
 
-3 You turn humanity back into dust, ^psalm-90-3
-
-saying, “Return, you children of Adam!”
-
-4 A thousand years in your eyes ^psalm-90-4
-
-are merely a day gone by,
-
-Before a watch passes in the night,
-
-5 you wash them away; ^psalm-90-5
-
-They sleep,
-
-and in the morning they sprout again like an herb.
-
-6 In the morning it blooms only to pass away; ^psalm-90-6
-
-in the evening it is wilted and withered.
+6. In the morning it blooms only to pass away;<br>in the evening it is wilted and withered. ^psalm-90-6
 
 ### II
 
-7 Truly we are consumed by your anger, ^psalm-90-7
+7. Truly we are consumed by your anger,<br>filled with terror by your wrath. ^psalm-90-7
 
-filled with terror by your wrath.
+8. You have kept our faults before you,<br>our hidden sins in the light of your face. ^psalm-90-8
 
-8 You have kept our faults before you, ^psalm-90-8
+9. Our life ebbs away under your wrath;<br>our years end like a sigh. ^psalm-90-9
 
-our hidden sins in the light of your face.
+10. Seventy is the sum of our years,<br>or eighty, if we are strong;<br>Most of them are toil and sorrow;<br>they pass quickly, and we are gone. ^psalm-90-10
 
-9 Our life ebbs away under your wrath; ^psalm-90-9
+11. Who comprehends the strength of your anger?<br>Your wrath matches the fear it inspires. ^psalm-90-11
 
-our years end like a sigh.
-
-10 Seventy is the sum of our years, ^psalm-90-10
-
-or eighty, if we are strong;
-
-Most of them are toil and sorrow;
-
-they pass quickly, and we are gone.
-
-11 Who comprehends the strength of your anger? ^psalm-90-11
-
-Your wrath matches the fear it inspires.
-
-12 Teach us to count our days aright, ^psalm-90-12
-
-that we may gain wisdom of heart.
+12. Teach us to count our days aright,<br>that we may gain wisdom of heart. ^psalm-90-12
 
 ### III
 
-13 Relent, O LORD! How long? ^psalm-90-13
+13. Relent, O LORD! How long?<br>Have pity on your servants! ^psalm-90-13
 
-Have pity on your servants!
+14. Fill us at daybreak with your mercy,<br>that all our days we may sing for joy. ^psalm-90-14
 
-14 Fill us at daybreak with your mercy, ^psalm-90-14
+15. Make us glad as many days as you humbled us,<br>for as many years as we have seen trouble. ^psalm-90-15
 
-that all our days we may sing for joy.
+16. Show your deeds to your servants,<br>your glory to their children. ^psalm-90-16
 
-15 Make us glad as many days as you humbled us, ^psalm-90-15
-
-for as many years as we have seen trouble.
-
-16 Show your deeds to your servants, ^psalm-90-16
-
-your glory to their children.
-
-17 May the favor of the Lord our God be ours. ^psalm-90-17
-
-Prosper the work of our hands!
-
-Prosper the work of our hands!
+17. May the favor of the Lord our God be ours.<br>Prosper the work of our hands!<br>Prosper the work of our hands! ^psalm-90-17
 
 \* (Psalm 90) A communal lament that describes only in general terms the cause of the community’s distress. After confidently invoking God ([Ps 90:1]), the Psalm turns to a complaint contrasting God’s eternity with the brevity of human life ([Ps 90:2] – [6]) and sees in human suffering the punishment for sin ([Ps 90:7] – [12]). The Psalm concludes with a plea for God’s intervention ([Ps 90:13] – [17]).
 

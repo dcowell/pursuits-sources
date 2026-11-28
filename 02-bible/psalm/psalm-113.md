@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 113
 url: https://bible.usccb.org/bible/psalms/113
 aliases:
-  - Psalm 113
-  - psalm-113
+ - Psalm 113
+ - psalm-113
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,7 +20,7 @@ description: Psalms, Psalm 113
 
 ## Praise of God’s Care for the Poor
 
-1 Hallelujah!
+1. Hallelujah! ^psalm-113-1
 
 ### I
 
@@ -28,39 +28,23 @@ Praise, you servants of the LORD,
 
 praise the name of the LORD.
 
-2 Blessed be the name of the LORD
+2. Blessed be the name of the LORD<br>both now and forever. ^psalm-113-2
 
-both now and forever.
-
-3 From the rising of the sun to its setting
-
-let the name of the LORD be praised.
+3. From the rising of the sun to its setting<br>let the name of the LORD be praised. ^psalm-113-3
 
 ### II
 
-4 High above all nations is the LORD;
+4. High above all nations is the LORD;<br>above the heavens his glory. ^psalm-113-4
 
-above the heavens his glory.
+5. Who is like the LORD our God,<br>enthroned on high, ^psalm-113-5
 
-5 Who is like the LORD our God,
+6. looking down on heaven and earth? ^psalm-113-6
 
-enthroned on high,
+7. He raises the needy from the dust,<br>lifts the poor from the ash heap, ^psalm-113-7
 
-6 looking down on heaven and earth?
+8. Seats them with princes,<br>the princes of the people, ^psalm-113-8
 
-7 He raises the needy from the dust,
-
-lifts the poor from the ash heap,
-
-8 Seats them with princes,
-
-the princes of the people,
-
-9 Gives the childless wife a home,
-
-the joyful mother of children.
-
-Hallelujah!
+9. Gives the childless wife a home,<br>the joyful mother of children.<br>Hallelujah! ^psalm-113-9
 
 \* (Psalm 113) A hymn exhorting the congregation to praise God’s name, i.e., the way in which God is present in the world; the name is mentioned three times in [Ps 113:1] – [3]. The divine name is especially honored in the Temple ([Ps 113:1]) but its recognition is not limited by time ([Ps 113:2]) and space ([Ps 113:3]), for God is everywhere active ([Ps 113:4] – [5]) especially in rescuing the lowly faithful ([Ps 113:7] – [9]).
 

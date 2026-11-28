@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 24
 url: https://bible.usccb.org/bible/psalms/24
 aliases:
-  - Psalm 24
-  - psalm-24
+ - Psalm 24
+ - psalm-24
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,63 +20,35 @@ description: Psalms, Psalm 24
 
 ## The Glory of God in Procession to Zion
 
-1 A psalm of David. ^psalm-24-1
+A psalm of David.
 
 ### I
 
-The earth is the LORD’s and all it holds,
+1. The earth is the LORD’s and all it holds,<br>the world and those who dwell in it. ^psalm-24-1
 
-the world and those who dwell in it.
-
-2 For he founded it on the seas, ^psalm-24-2
-
-established it over the rivers.
+2. For he founded it on the seas,<br>established it over the rivers. ^psalm-24-2
 
 ### II
 
-3 Who may go up the mountain of the LORD? ^psalm-24-3
+3. Who may go up the mountain of the LORD?<br>Who can stand in his holy place? ^psalm-24-3
 
-Who can stand in his holy place?
+4. “The clean of hand and pure of heart,<br>who has not given his soul to useless things,<br>what is vain. ^psalm-24-4
 
-4 “The clean of hand and pure of heart, ^psalm-24-4
+5. He will receive blessings from the LORD,<br>and justice from his saving God. ^psalm-24-5
 
-who has not given his soul to useless things,
-
-what is vain.
-
-5 He will receive blessings from the LORD, ^psalm-24-5
-
-and justice from his saving God.
-
-6 Such is the generation that seeks him, ^psalm-24-6
-
-that seeks the face of the God of Jacob.”
+6. Such is the generation that seeks him,<br>that seeks the face of the God of Jacob.” ^psalm-24-6
 
 *Selah*
 
 ### III
 
-7 Lift up your heads, O gates; ^psalm-24-7
+7. Lift up your heads, O gates;<br>be lifted, you ancient portals,<br>that the king of glory may enter. ^psalm-24-7
 
-be lifted, you ancient portals,
+8. Who is this king of glory?<br>The LORD, strong and mighty,<br>the LORD, mighty in war. ^psalm-24-8
 
-that the king of glory may enter.
+9. Lift up your heads, O gates;<br>rise up, you ancient portals,<br>that the king of glory may enter. ^psalm-24-9
 
-8 Who is this king of glory? ^psalm-24-8
-
-The LORD, strong and mighty,
-
-the LORD, mighty in war.
-
-9 Lift up your heads, O gates; ^psalm-24-9
-
-rise up, you ancient portals,
-
-that the king of glory may enter.
-
-10 Who is this king of glory? ^psalm-24-10
-
-The LORD of hosts, he is the king of glory.
+10. Who is this king of glory?<br>The LORD of hosts, he is the king of glory. ^psalm-24-10
 
 *Selah*
 

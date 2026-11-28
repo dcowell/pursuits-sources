@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 12
 url: https://bible.usccb.org/bible/psalms/12
 aliases:
-  - Psalm 12
-  - psalm-12
+ - Psalm 12
+ - psalm-12
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,51 +20,31 @@ description: Psalms, Psalm 12
 
 ## Prayer Against Evil Tongues
 
-1 For the leader; “upon the eighth.” A psalm of David. ^psalm-12-1
+1. For the leader; “upon the eighth.” A psalm of David. ^psalm-12-1
 
 ### I
 
-2 Help, LORD, for no one loyal remains; ^psalm-12-2
+2. Help, LORD, for no one loyal remains;<br>the faithful have vanished from the children of men. ^psalm-12-2
 
-the faithful have vanished from the children of men.
-
-3 They tell lies to one another, ^psalm-12-3
-
-speak with deceiving lips and a double heart.
+3. They tell lies to one another,<br>speak with deceiving lips and a double heart. ^psalm-12-3
 
 ### II
 
-4 May the LORD cut off all deceiving lips, ^psalm-12-4
+4. May the LORD cut off all deceiving lips,<br>and every boastful tongue, ^psalm-12-4
 
-and every boastful tongue,
-
-5 Those who say, “By our tongues we prevail; ^psalm-12-5
-
-when our lips speak, who can lord it over us?”
+5. Those who say, “By our tongues we prevail;<br>when our lips speak, who can lord it over us?” ^psalm-12-5
 
 ### III
 
-6 “Because they rob the weak, and the needy groan, ^psalm-12-6
-
-I will now arise,” says the LORD;
-
-“I will grant safety to whoever longs for it.”
+6. “Because they rob the weak, and the needy groan,<br>I will now arise,” says the LORD;<br>“I will grant safety to whoever longs for it.” ^psalm-12-6
 
 ### IV
 
-7 The promises of the LORD are sure, ^psalm-12-7
+7. The promises of the LORD are sure,<br>silver refined in a crucible,<br>silver purified seven times. ^psalm-12-7
 
-silver refined in a crucible,
+8. You, O LORD, protect us always;<br>preserve us from this generation. ^psalm-12-8
 
-silver purified seven times.
-
-8 You, O LORD, protect us always; ^psalm-12-8
-
-preserve us from this generation.
-
-9 On every side the wicked roam; ^psalm-12-9
-
-the shameless are extolled by the children of men.
+9. On every side the wicked roam;<br>the shameless are extolled by the children of men. ^psalm-12-9
 
 \* (Psalm 12) A lament. The psalmist, thrown into a world where lying and violent people persecute the just (([[psalm-12|Ps 12]]:2] – [3]), prays that the wicked be punished (([[psalm-12|Ps 12]]:4] – [5]). The prayer is not simply for vengeance but arises from a desire to see God’s justice appear on earth. ([[psalm-12|Ps 12]]:6] preserves the word of assurance spoken by the priest to the lamenter; it is not usually transmitted in such Psalms. In ([[psalm-12|Ps 12]]:7] – [8] the psalmist affirms the intention to live by the word of assurance.
 

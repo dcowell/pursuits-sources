@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 29
 url: https://bible.usccb.org/bible/psalms/29
 aliases:
-  - Psalm 29
-  - psalm-29
+ - Psalm 29
+ - psalm-29
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,59 +20,35 @@ description: Psalms, Psalm 29
 
 ## The Lord of Majesty Acclaimed as King of the World
 
-1 A psalm of David. ^psalm-29-1
+A psalm of David.
 
 ### I
 
-Give to the LORD, you sons of God,
+1. Give to the LORD, you sons of God,<br>give to the LORD glory and might; ^psalm-29-1
 
-give to the LORD glory and might;
-
-2 Give to the LORD the glory due his name. ^psalm-29-2
-
-Bow down before the LORD’s holy splendor!
+2. Give to the LORD the glory due his name.<br>Bow down before the LORD’s holy splendor! ^psalm-29-2
 
 ### II
 
-3 The voice of the LORD is over the waters; ^psalm-29-3
+3. The voice of the LORD is over the waters;<br>the God of glory thunders,<br>the LORD, over the mighty waters. ^psalm-29-3
 
-the God of glory thunders,
+4. The voice of the LORD is power;<br>the voice of the LORD is splendor. ^psalm-29-4
 
-the LORD, over the mighty waters.
+5. The voice of the LORD cracks the cedars;<br>the LORD splinters the cedars of Lebanon, ^psalm-29-5
 
-4 The voice of the LORD is power; ^psalm-29-4
+6. Makes Lebanon leap like a calf,<br>and Sirion like a young bull. ^psalm-29-6
 
-the voice of the LORD is splendor.
+7. The voice of the LORD strikes with fiery flame; ^psalm-29-7
 
-5 The voice of the LORD cracks the cedars; ^psalm-29-5
+8. the voice of the LORD shakes the desert;<br>the LORD shakes the desert of Kadesh. ^psalm-29-8
 
-the LORD splinters the cedars of Lebanon,
-
-6 Makes Lebanon leap like a calf, ^psalm-29-6
-
-and Sirion like a young bull.
-
-7 The voice of the LORD strikes with fiery flame; ^psalm-29-7
-
-8 the voice of the LORD shakes the desert; ^psalm-29-8
-
-the LORD shakes the desert of Kadesh.
-
-9 The voice of the LORD makes the deer dance ^psalm-29-9
-
-and strips the forests bare.
-
-All in his Temple say, “Glory!”
+9. The voice of the LORD makes the deer dance<br>and strips the forests bare.<br>All in his Temple say, “Glory!” ^psalm-29-9
 
 ### III
 
-10 The LORD sits enthroned above the flood! ^psalm-29-10
+10. The LORD sits enthroned above the flood!<br>The LORD reigns as king forever! ^psalm-29-10
 
-The LORD reigns as king forever!
-
-11 May the LORD give might to his people; ^psalm-29-11
-
-may the LORD bless his people with peace!
+11. May the LORD give might to his people;<br>may the LORD bless his people with peace! ^psalm-29-11
 
 \* (Psalm 29) The hymn invites the members of the heavenly court to acknowledge God’s supremacy by ascribing glory and might to God alone (([[psalm-29|Ps 29]]:1] – [2a], [9b]). Divine glory and might are dramatically visible in the storm (([[psalm-29|Ps 29]]:3] – [9a]). The storm apparently comes from the Mediterranean onto the coast of Syria-Palestine and then moves inland. In ([[psalm-29|Ps 29]]:10] the divine beings acclaim God’s eternal kingship. The Psalm concludes with a prayer that God will impart the power just displayed to the Israelite king and through the king to Israel.
 

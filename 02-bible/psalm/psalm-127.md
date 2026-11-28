@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 127
 url: https://bible.usccb.org/bible/psalms/127
 aliases:
-  - Psalm 127
-  - psalm-127
+ - Psalm 127
+ - psalm-127
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,41 +20,21 @@ description: Psalms, Psalm 127
 
 ## The Need of God’s Blessing
 
-1 A song of ascents. Of Solomon.
+A song of ascents. Of Solomon.
 
 ### I
 
-Unless the LORD build the house,
+1. Unless the LORD build the house,<br>they labor in vain who build.<br>Unless the LORD guard the city,<br>in vain does the guard keep watch. ^psalm-127-1
 
-they labor in vain who build.
-
-Unless the LORD guard the city,
-
-in vain does the guard keep watch.
-
-2 It is vain for you to rise early
-
-and put off your rest at night,
-
-To eat bread earned by hard toil—
-
-all this God gives to his beloved in sleep.
+2. It is vain for you to rise early<br>and put off your rest at night,<br>To eat bread earned by hard toil—<br>all this God gives to his beloved in sleep. ^psalm-127-2
 
 ### II
 
-3 Certainly sons are a gift from the LORD,
+3. Certainly sons are a gift from the LORD,<br>the fruit of the womb, a reward. ^psalm-127-3
 
-the fruit of the womb, a reward.
+4. Like arrows in the hand of a warrior<br>are the sons born in one’s youth. ^psalm-127-4
 
-4 Like arrows in the hand of a warrior
-
-are the sons born in one’s youth.
-
-5 Blessed is the man who has filled his quiver with them.
-
-He will never be shamed
-
-for he will destroy his foes at the gate.
+5. Blessed is the man who has filled his quiver with them.<br>He will never be shamed<br>for he will destroy his foes at the gate. ^psalm-127-5
 
 \* (Psalm 127) The Psalm puts together two proverbs ([Ps 127:1] – [2], [3] – [5]) on God establishing “houses” or families. The prosperity of human groups is not the work of human beings but the gift of God.
 

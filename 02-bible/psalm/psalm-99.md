@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 99
 url: https://bible.usccb.org/bible/psalms/99
 aliases:
-  - Psalm 99
-  - psalm-99
+ - Psalm 99
+ - psalm-99
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -22,55 +22,27 @@ description: Psalms, Psalm 99
 
 ### I
 
-1 The LORD is king, the peoples tremble; ^psalm-99-1
+1. The LORD is king, the peoples tremble;<br>he is enthroned on the cherubim, the earth quakes. ^psalm-99-1
 
-he is enthroned on the cherubim, the earth quakes.
+2. Great is the LORD in Zion,<br>exalted above all the peoples. ^psalm-99-2
 
-2 Great is the LORD in Zion, ^psalm-99-2
-
-exalted above all the peoples.
-
-3 Let them praise your great and awesome name: ^psalm-99-3
-
-Holy is he!
+3. Let them praise your great and awesome name:<br>Holy is he! ^psalm-99-3
 
 ### II
 
-4 O mighty king, lover of justice, ^psalm-99-4
+4. O mighty king, lover of justice,<br>you have established fairness;<br>you have created just rule in Jacob. ^psalm-99-4
 
-you have established fairness;
-
-you have created just rule in Jacob.
-
-5 Exalt the LORD, our God; ^psalm-99-5
-
-bow down before his footstool;
-
-holy is he!
+5. Exalt the LORD, our God;<br>bow down before his footstool;<br>holy is he! ^psalm-99-5
 
 ### III
 
-6 Moses and Aaron were among his priests, ^psalm-99-6
+6. Moses and Aaron were among his priests,<br>Samuel among those who called on his name;<br>they called on the LORD, and he answered them. ^psalm-99-6
 
-Samuel among those who called on his name;
+7. From the pillar of cloud he spoke to them;<br>they kept his decrees, the law he had given them. ^psalm-99-7
 
-they called on the LORD, and he answered them.
+8. O LORD, our God, you answered them;<br>you were a forgiving God to them,<br>though you punished their offenses. ^psalm-99-8
 
-7 From the pillar of cloud he spoke to them; ^psalm-99-7
-
-they kept his decrees, the law he had given them.
-
-8 O LORD, our God, you answered them; ^psalm-99-8
-
-you were a forgiving God to them,
-
-though you punished their offenses.
-
-9 Exalt the LORD, our God; ^psalm-99-9
-
-bow down before his holy mountain;
-
-holy is the LORD, our God.
+9. Exalt the LORD, our God;<br>bow down before his holy mountain;<br>holy is the LORD, our God. ^psalm-99-9
 
 \* (Psalm 99) A hymn to God as the king whose grandeur is most clearly seen on Mount Zion ([Ps 99:2]) and in the laws given to Israel ([Ps 99:4]). Israel is special because of God’s word of justice, which was mediated by the revered speakers, Moses, Aaron, and Samuel ([Ps 99:6] – [8]). The poem is structured by the threefold statement that God is holy ([Ps 99:3], [5], [9]) and by the twice-repeated command to praise ([Ps 99:5], [9]).
 

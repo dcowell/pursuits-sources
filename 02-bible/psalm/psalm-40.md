@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 40
 url: https://bible.usccb.org/bible/psalms/40
 aliases:
-  - Psalm 40
-  - psalm-40
+ - Psalm 40
+ - psalm-40
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,133 +20,45 @@ description: Psalms, Psalm 40
 
 ## Gratitude and Prayer for Help
 
-1 For the leader. A psalm of David. ^psalm-40-1
+1. For the leader. A psalm of David. ^psalm-40-1
 
 ### A
 
-2 Surely, I wait for the LORD; ^psalm-40-2
+2. Surely, I wait for the LORD;<br>who bends down to me and hears my cry, ^psalm-40-2
 
-who bends down to me and hears my cry,
+3. Draws me up from the pit of destruction,<br>out of the muddy clay,<br>Sets my feet upon rock,<br>steadies my steps, ^psalm-40-3
 
-3 Draws me up from the pit of destruction, ^psalm-40-3
+4. And puts a new song in my mouth,<br>a hymn to our God.<br>Many shall look on in fear<br>and they shall trust in the LORD. ^psalm-40-4
 
-out of the muddy clay,
+5. Blessed the man who sets<br>his security in the LORD,<br>who turns not to the arrogant<br>or to those who stray after falsehood. ^psalm-40-5
 
-Sets my feet upon rock,
+6. You, yes you, O LORD, my God,<br>have done many wondrous deeds!<br>And in your plans for us<br>there is none to equal you.<br>Should I wish to declare or tell them,<br>too many are they to recount. ^psalm-40-6
 
-steadies my steps,
+7. Sacrifice and offering you do not want;<br>you opened my ears.<br>Holocaust and sin-offering you do not request; ^psalm-40-7
 
-4 And puts a new song in my mouth, ^psalm-40-4
+8. so I said, “See; I come<br>with an inscribed scroll written upon me. ^psalm-40-8
 
-a hymn to our God.
+9. I delight to do your will, my God;<br>your law is in my inner being!” ^psalm-40-9
 
-Many shall look on in fear
+10. When I sing of your righteousness<br>in a great assembly,<br>See, I do not restrain my lips;<br>as you, LORD, know. ^psalm-40-10
 
-and they shall trust in the LORD.
+11. I do not conceal your righteousness<br>within my heart;<br>I speak of your loyalty and your salvation.<br>I do not hide your mercy or faithfulness from a great assembly. ^psalm-40-11
 
-5 Blessed the man who sets ^psalm-40-5
-
-his security in the LORD,
-
-who turns not to the arrogant
-
-or to those who stray after falsehood.
-
-6 You, yes you, O LORD, my God, ^psalm-40-6
-
-have done many wondrous deeds!
-
-And in your plans for us
-
-there is none to equal you.
-
-Should I wish to declare or tell them,
-
-too many are they to recount.
-
-7 Sacrifice and offering you do not want; ^psalm-40-7
-
-you opened my ears.
-
-Holocaust and sin-offering you do not request;
-
-8 so I said, “See; I come ^psalm-40-8
-
-with an inscribed scroll written upon me.
-
-9 I delight to do your will, my God; ^psalm-40-9
-
-your law is in my inner being!”
-
-10 When I sing of your righteousness ^psalm-40-10
-
-in a great assembly,
-
-See, I do not restrain my lips;
-
-as you, LORD, know.
-
-11 I do not conceal your righteousness ^psalm-40-11
-
-within my heart;
-
-I speak of your loyalty and your salvation.
-
-I do not hide your mercy or faithfulness from a great assembly.
-
-12 LORD, may you not withhold ^psalm-40-12
-
-your compassion from me;
-
-May your mercy and your faithfulness
-
-continually protect me.
+12. LORD, may you not withhold<br>your compassion from me;<br>May your mercy and your faithfulness<br>continually protect me. ^psalm-40-12
 
 ### B
 
-13 But evils surround me ^psalm-40-13
+13. But evils surround me<br>until they cannot be counted.<br>My sins overtake me,<br>so that I can no longer see.<br>They are more numerous than the hairs of my head;<br>my courage fails me. ^psalm-40-13
 
-until they cannot be counted.
+14. LORD, graciously rescue me!<br>Come quickly to help me, LORD! ^psalm-40-14
 
-My sins overtake me,
+15. May those who seek to destroy my life<br>be shamed and confounded.<br>Turn back in disgrace<br>those who desire my ruin. ^psalm-40-15
 
-so that I can no longer see.
+16. Let those who say to me “Aha!”<br>Be made desolate on account of their shame. ^psalm-40-16
 
-They are more numerous than the hairs of my head;
+17. While those who seek you<br>rejoice and be glad in you.<br>May those who long for your salvation<br>always say, “The LORD is great.” ^psalm-40-17
 
-my courage fails me.
-
-14 LORD, graciously rescue me! ^psalm-40-14
-
-Come quickly to help me, LORD!
-
-15 May those who seek to destroy my life ^psalm-40-15
-
-be shamed and confounded.
-
-Turn back in disgrace
-
-those who desire my ruin.
-
-16 Let those who say to me “Aha!” ^psalm-40-16
-
-Be made desolate on account of their shame.
-
-17 While those who seek you ^psalm-40-17
-
-rejoice and be glad in you.
-
-May those who long for your salvation
-
-always say, “The LORD is great.”
-
-18 Though I am afflicted and poor, ^psalm-40-18
-
-my Lord keeps me in mind.
-
-You are my help and deliverer;
-
-my God, do not delay!
+18. Though I am afflicted and poor,<br>my Lord keeps me in mind.<br>You are my help and deliverer;<br>my God, do not delay! ^psalm-40-18
 
 \* (Psalm 40) A thanksgiving ([Ps 40:2] – [13]) has been combined with a lament ([Ps 40:14] – [17]) that appears also in [Ps 70]. The psalmist describes the rescue in spatial terms—being raised up from the swampy underworld to firm earth where one can praise God ([Ps 40:2] – [4]). All who trust God will experience like protection ([Ps 40:5] – [6])! The Psalm stipulates the precise mode of thanksgiving: not animal sacrifice but open and enthusiastic proclamation of the salvation just experienced ([Ps 40:7] – [11]). A prayer for protection concludes ([Ps 40:12] – [17]).
 

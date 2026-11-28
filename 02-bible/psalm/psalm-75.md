@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 75
 url: https://bible.usccb.org/bible/psalms/75
 aliases:
-  - Psalm 75
-  - psalm-75
+ - Psalm 75
+ - psalm-75
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,65 +20,35 @@ description: Psalms, Psalm 75
 
 ## God the Judge of the World
 
-1 For the leader. Do not destroy! A psalm of Asaph; a song. ^psalm-75-1
+1. For the leader. Do not destroy! A psalm of Asaph; a song. ^psalm-75-1
 
 ### I
 
-2 We thank you, God, we give thanks; ^psalm-75-2
-
-we call upon your name,
-
-we declare your wonderful deeds.
+2. We thank you, God, we give thanks;<br>we call upon your name,<br>we declare your wonderful deeds. ^psalm-75-2
 
 \[You said:\]
 
-3 “I will choose the time; ^psalm-75-3
+3. “I will choose the time;<br>I will judge fairly. ^psalm-75-3
 
-I will judge fairly.
-
-4 Though the earth and all its inhabitants quake, ^psalm-75-4
-
-I make steady its pillars.”
+4. Though the earth and all its inhabitants quake,<br>I make steady its pillars.” ^psalm-75-4
 
 *Selah*
 
 ### II
 
-5 So I say to the boastful: “Do not boast!” ^psalm-75-5
+5. So I say to the boastful: “Do not boast!”<br>to the wicked: “Do not raise your horns! ^psalm-75-5
 
-to the wicked: “Do not raise your horns!
+6. Do not raise your horns against heaven!<br>Do not speak with a stiff neck!” ^psalm-75-6
 
-6 Do not raise your horns against heaven! ^psalm-75-6
+7. For judgment comes not from east or from west,<br>not from the wilderness or the mountains, ^psalm-75-7
 
-Do not speak with a stiff neck!”
+8. But from God who decides,<br>who brings some low and raises others high. ^psalm-75-8
 
-7 For judgment comes not from east or from west, ^psalm-75-7
+9. Yes, a cup is in the LORD’s hand,<br>foaming wine, fully spiced.<br>When God pours it out,<br>they will drain it even to the dregs;<br>all the wicked of the earth will drink. ^psalm-75-9
 
-not from the wilderness or the mountains,
+10. But I will rejoice forever;<br>I will sing praise to the God of Jacob, ^psalm-75-10
 
-8 But from God who decides, ^psalm-75-8
-
-who brings some low and raises others high.
-
-9 Yes, a cup is in the LORD’s hand, ^psalm-75-9
-
-foaming wine, fully spiced.
-
-When God pours it out,
-
-they will drain it even to the dregs;
-
-all the wicked of the earth will drink.
-
-10 But I will rejoice forever; ^psalm-75-10
-
-I will sing praise to the God of Jacob,
-
-11 \[Who has said:\] ^psalm-75-11
-
-“I will cut off all the horns of the wicked,
-
-but the horns of the righteous will be exalted.”
+11. \[Who has said:\]<br>“I will cut off all the horns of the wicked,<br>but the horns of the righteous will be exalted.” ^psalm-75-11
 
 \* (Psalm 75) The psalmist gives thanks and rejoices ([Ps 75:2], [10]) for the direct intervention of God, which is promised in two oracles ([Ps 75:3] – [4], [11]). Expecting that divine intervention, the psalmist warns evildoers to repent ([Ps 75:5] – [9]).
 

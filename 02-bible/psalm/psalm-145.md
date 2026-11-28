@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 145
 url: https://bible.usccb.org/bible/psalms/145
 aliases:
-  - Psalm 145
-  - psalm-145
+ - Psalm 145
+ - psalm-145
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,95 +20,47 @@ description: Psalms, Psalm 145
 
 ## The Greatness and Goodness of God
 
-1 Praise. Of David.
+1. Praise. Of David.<br>I will extol you, my God and king;<br>I will bless your name forever and ever. ^psalm-145-1
 
-I will extol you, my God and king;
+2. Every day I will bless you;<br>I will praise your name forever and ever. ^psalm-145-2
 
-I will bless your name forever and ever.
+3. Great is the LORD and worthy of much praise,<br>whose grandeur is beyond understanding. ^psalm-145-3
 
-2 Every day I will bless you;
+4. One generation praises your deeds to the next<br>and proclaims your mighty works. ^psalm-145-4
 
-I will praise your name forever and ever.
+5. They speak of the splendor of your majestic glory,<br>tell of your wonderful deeds. ^psalm-145-5
 
-3 Great is the LORD and worthy of much praise,
+6. They speak of the power of your awesome acts<br>and recount your great deeds. ^psalm-145-6
 
-whose grandeur is beyond understanding.
+7. They celebrate your abounding goodness<br>and joyfully sing of your justice. ^psalm-145-7
 
-4 One generation praises your deeds to the next
+8. The LORD is gracious and merciful,<br>slow to anger and abounding in mercy. ^psalm-145-8
 
-and proclaims your mighty works.
+9. The LORD is good to all,<br>compassionate toward all your works. ^psalm-145-9
 
-5 They speak of the splendor of your majestic glory,
+10. All your works give you thanks, LORD<br>and your faithful bless you. ^psalm-145-10
 
-tell of your wonderful deeds.
+11. They speak of the glory of your reign<br>and tell of your mighty works, ^psalm-145-11
 
-6 They speak of the power of your awesome acts
+12. Making known to the sons of men your mighty acts,<br>the majestic glory of your rule. ^psalm-145-12
 
-and recount your great deeds.
+13. Your reign is a reign for all ages,<br>your dominion for all generations.<br>The LORD is trustworthy in all his words,<br>and loving in all his works. ^psalm-145-13
 
-7 They celebrate your abounding goodness
+14. The LORD supports all who are falling<br>and raises up all who are bowed down. ^psalm-145-14
 
-and joyfully sing of your justice.
+15. The eyes of all look hopefully to you;<br>you give them their food in due season. ^psalm-145-15
 
-8 The LORD is gracious and merciful,
+16. You open wide your hand<br>and satisfy the desire of every living thing. ^psalm-145-16
 
-slow to anger and abounding in mercy.
+17. The LORD is just in all his ways,<br>merciful in all his works. ^psalm-145-17
 
-9 The LORD is good to all,
+18. The LORD is near to all who call upon him,<br>to all who call upon him in truth. ^psalm-145-18
 
-compassionate toward all your works.
+19. He fulfills the desire of those who fear him;<br>he hears their cry and saves them. ^psalm-145-19
 
-10 All your works give you thanks, LORD
+20. The LORD watches over all who love him,<br>but all the wicked he destroys. ^psalm-145-20
 
-and your faithful bless you.
-
-11 They speak of the glory of your reign
-
-and tell of your mighty works,
-
-12 Making known to the sons of men your mighty acts,
-
-the majestic glory of your rule.
-
-13 Your reign is a reign for all ages,
-
-your dominion for all generations.
-
-The LORD is trustworthy in all his words,
-
-and loving in all his works.
-
-14 The LORD supports all who are falling
-
-and raises up all who are bowed down.
-
-15 The eyes of all look hopefully to you;
-
-you give them their food in due season.
-
-16 You open wide your hand
-
-and satisfy the desire of every living thing.
-
-17 The LORD is just in all his ways,
-
-merciful in all his works.
-
-18 The LORD is near to all who call upon him,
-
-to all who call upon him in truth.
-
-19 He fulfills the desire of those who fear him;
-
-he hears their cry and saves them.
-
-20 The LORD watches over all who love him,
-
-but all the wicked he destroys.
-
-21 My mouth will speak the praises of the LORD;
-
-all flesh will bless his holy name forever and ever.
+21. My mouth will speak the praises of the LORD;<br>all flesh will bless his holy name forever and ever. ^psalm-145-21
 
 \* (Psalm 145) A hymn in acrostic form; every verse begins with a successive letter of the Hebrew alphabet. Acrostic poems usually do not develop ideas but consist rather of loosely connected statements. The singer invites all to praise God ([Ps 145:1] – [3], [21]). The “works of God” make God present and invite human praise ([Ps 145:4] – [7]); they climax in a confession ([Ps 145:8] – [9]). God’s mighty acts show forth divine kingship ([Ps 145:10] – [20]), a major theme in the literature of early Judaism and in Christianity.
 

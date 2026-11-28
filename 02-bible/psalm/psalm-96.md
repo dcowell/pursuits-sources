@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 96
 url: https://bible.usccb.org/bible/psalms/96
 aliases:
-  - Psalm 96
-  - psalm-96
+ - Psalm 96
+ - psalm-96
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -22,69 +22,37 @@ description: Psalms, Psalm 96
 
 ### I
 
-1 Sing to the LORD a new song; ^psalm-96-1
+1. Sing to the LORD a new song;<br>sing to the LORD, all the earth. ^psalm-96-1
 
-sing to the LORD, all the earth.
+2. Sing to the LORD, bless his name;<br>proclaim his salvation day after day. ^psalm-96-2
 
-2 Sing to the LORD, bless his name; ^psalm-96-2
-
-proclaim his salvation day after day.
-
-3 Tell his glory among the nations; ^psalm-96-3
-
-among all peoples, his marvelous deeds.
+3. Tell his glory among the nations;<br>among all peoples, his marvelous deeds. ^psalm-96-3
 
 ### II
 
-4 For great is the LORD and highly to be praised, ^psalm-96-4
+4. For great is the LORD and highly to be praised,<br>to be feared above all gods. ^psalm-96-4
 
-to be feared above all gods.
+5. For the gods of the nations are idols,<br>but the LORD made the heavens. ^psalm-96-5
 
-5 For the gods of the nations are idols, ^psalm-96-5
-
-but the LORD made the heavens.
-
-6 Splendor and power go before him; ^psalm-96-6
-
-power and grandeur are in his holy place.
+6. Splendor and power go before him;<br>power and grandeur are in his holy place. ^psalm-96-6
 
 ### III
 
-7 Give to the LORD, you families of nations, ^psalm-96-7
+7. Give to the LORD, you families of nations,<br>give to the LORD glory and might; ^psalm-96-7
 
-give to the LORD glory and might;
+8. give to the LORD the glory due his name!<br>Bring gifts and enter his courts; ^psalm-96-8
 
-8 give to the LORD the glory due his name! ^psalm-96-8
+9. bow down to the LORD, splendid in holiness.<br>Tremble before him, all the earth; ^psalm-96-9
 
-Bring gifts and enter his courts;
-
-9 bow down to the LORD, splendid in holiness. ^psalm-96-9
-
-Tremble before him, all the earth;
-
-10 declare among the nations: The LORD is king. ^psalm-96-10
-
-The world will surely stand fast, never to be shaken.
-
-He rules the peoples with fairness.
+10. declare among the nations: The LORD is king.<br>The world will surely stand fast, never to be shaken.<br>He rules the peoples with fairness. ^psalm-96-10
 
 ### IV
 
-11 Let the heavens be glad and the earth rejoice; ^psalm-96-11
+11. Let the heavens be glad and the earth rejoice;<br>let the sea and what fills it resound; ^psalm-96-11
 
-let the sea and what fills it resound;
+12. let the plains be joyful and all that is in them.<br>Then let all the trees of the forest rejoice ^psalm-96-12
 
-12 let the plains be joyful and all that is in them. ^psalm-96-12
-
-Then let all the trees of the forest rejoice
-
-13 before the LORD who comes, ^psalm-96-13
-
-who comes to govern the earth,
-
-To govern the world with justice
-
-and the peoples with faithfulness.
+13. before the LORD who comes,<br>who comes to govern the earth,<br>To govern the world with justice<br>and the peoples with faithfulness. ^psalm-96-13
 
 \* (Psalm 96) A hymn inviting all humanity to praise the glories of Israel’s God ([Ps 96:1] – [3]), who is the sole God ([Ps 96:4] – [6]). To the just ruler of all belongs worship ([Ps 96:7] – [10]); even inanimate creation is to offer praise ([Ps 96:11] – [13]). This Psalm has numerous verbal and thematic contacts with [Is 40] – [55], as does [Ps 98]. Another version of the Psalm is [[1-chronicles-16|1 Chr 16]]:23 – [33].
 

@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 106
 url: https://bible.usccb.org/bible/psalms/106
 aliases:
-  - Psalm 106
-  - psalm-106
+ - Psalm 106
+ - psalm-106
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,245 +20,125 @@ description: Psalms, Psalm 106
 
 ## Israel’s Confession of sin
 
-1 Hallelujah!
+Hallelujah!
 
 ### A
 
-Give thanks to the LORD, who is good,
+1. Give thanks to the LORD, who is good,<br>whose mercy endures forever. ^psalm-106-1
 
-whose mercy endures forever.
+2. Who can recount the mighty deeds of the LORD,<br>proclaim in full God’s praise? ^psalm-106-2
 
-2 Who can recount the mighty deeds of the LORD,
+3. Blessed those who do what is right,<br>whose deeds are always just. ^psalm-106-3
 
-proclaim in full God’s praise?
+4. Remember me, LORD, as you favor your people;<br>come to me with your saving help, ^psalm-106-4
 
-3 Blessed those who do what is right,
-
-whose deeds are always just.
-
-4 Remember me, LORD, as you favor your people;
-
-come to me with your saving help,
-
-5 That I may see the prosperity of your chosen ones,
-
-rejoice in the joy of your people,
-
-and glory with your heritage.
+5. That I may see the prosperity of your chosen ones,<br>rejoice in the joy of your people,<br>and glory with your heritage. ^psalm-106-5
 
 ### B
 
-6 We have sinned like our ancestors;
-
-we have done wrong and are guilty.
+6. We have sinned like our ancestors;<br>we have done wrong and are guilty. ^psalm-106-6
 
 #### I
 
-7 Our ancestors in Egypt
+7. Our ancestors in Egypt<br>did not attend to your wonders.<br>They did not remember your manifold mercy;<br>they defied the Most High at the Red Sea. ^psalm-106-7
 
-did not attend to your wonders.
+8. Yet he saved them for his name’s sake<br>to make his power known. ^psalm-106-8
 
-They did not remember your manifold mercy;
+9. He roared at the Red Sea and it dried up.<br>He led them through the deep as through a desert. ^psalm-106-9
 
-they defied the Most High at the Red Sea.
+10. He rescued them from hostile hands,<br>freed them from the power of the enemy. ^psalm-106-10
 
-8 Yet he saved them for his name’s sake
+11. The waters covered their oppressors;<br>not one of them survived. ^psalm-106-11
 
-to make his power known.
-
-9 He roared at the Red Sea and it dried up.
-
-He led them through the deep as through a desert.
-
-10 He rescued them from hostile hands,
-
-freed them from the power of the enemy.
-
-11 The waters covered their oppressors;
-
-not one of them survived.
-
-12 Then they believed his words
-
-and sang his praise.
+12. Then they believed his words<br>and sang his praise. ^psalm-106-12
 
 #### II
 
-13 But they soon forgot all he had done;
+13. But they soon forgot all he had done;<br>they had no patience for his plan. ^psalm-106-13
 
-they had no patience for his plan.
+14. In the desert they gave in to their cravings,<br>tempted God in the wasteland. ^psalm-106-14
 
-14 In the desert they gave in to their cravings,
-
-tempted God in the wasteland.
-
-15 So he gave them what they asked
-
-and sent a wasting disease against them.
+15. So he gave them what they asked<br>and sent a wasting disease against them. ^psalm-106-15
 
 #### III
 
-16 In the camp they challenged Moses
+16. In the camp they challenged Moses<br>and Aaron, the holy one of the LORD. ^psalm-106-16
 
-and Aaron, the holy one of the LORD.
+17. The earth opened and swallowed Dathan,<br>it closed on the followers of Abiram. ^psalm-106-17
 
-17 The earth opened and swallowed Dathan,
-
-it closed on the followers of Abiram.
-
-18 Against their company the fire blazed;
-
-flames consumed the wicked.
+18. Against their company the fire blazed;<br>flames consumed the wicked. ^psalm-106-18
 
 #### IV
 
-19 At Horeb they fashioned a calf,
+19. At Horeb they fashioned a calf,<br>worshiped a metal statue. ^psalm-106-19
 
-worshiped a metal statue.
+20. They exchanged their glory<br>for the image of a grass-eating bull. ^psalm-106-20
 
-20 They exchanged their glory
+21. They forgot the God who had saved them,<br>who had done great deeds in Egypt, ^psalm-106-21
 
-for the image of a grass-eating bull.
+22. Amazing deeds in the land of Ham,<br>fearsome deeds at the Red Sea. ^psalm-106-22
 
-21 They forgot the God who had saved them,
-
-who had done great deeds in Egypt,
-
-22 Amazing deeds in the land of Ham,
-
-fearsome deeds at the Red Sea.
-
-23 He would have decreed their destruction,
-
-had not Moses, his chosen one,
-
-Withstood him in the breach
-
-to turn back his destroying anger.
+23. He would have decreed their destruction,<br>had not Moses, his chosen one,<br>Withstood him in the breach<br>to turn back his destroying anger. ^psalm-106-23
 
 #### V
 
-24 Next they despised the beautiful land;
+24. Next they despised the beautiful land;<br>they did not believe the promise. ^psalm-106-24
 
-they did not believe the promise.
+25. In their tents they complained;<br>they did not heed the voice of the LORD. ^psalm-106-25
 
-25 In their tents they complained;
+26. So with raised hand he swore<br>he would destroy them in the desert, ^psalm-106-26
 
-they did not heed the voice of the LORD.
-
-26 So with raised hand he swore
-
-he would destroy them in the desert,
-
-27 And scatter their descendants among the nations,
-
-disperse them in foreign lands.
+27. And scatter their descendants among the nations,<br>disperse them in foreign lands. ^psalm-106-27
 
 #### VI
 
-28 They joined in the rites of Baal of Peor,
+28. They joined in the rites of Baal of Peor,<br>ate food sacrificed to the dead. ^psalm-106-28
 
-ate food sacrificed to the dead.
+29. They provoked him by their actions,<br>and a plague broke out among them. ^psalm-106-29
 
-29 They provoked him by their actions,
+30. Then Phinehas rose to intervene,<br>and the plague was brought to a halt. ^psalm-106-30
 
-and a plague broke out among them.
-
-30 Then Phinehas rose to intervene,
-
-and the plague was brought to a halt.
-
-31 This was counted for him as a righteous deed
-
-for all generations to come.
+31. This was counted for him as a righteous deed<br>for all generations to come. ^psalm-106-31
 
 #### VII
 
-32 At the waters of Meribah they angered God,
+32. At the waters of Meribah they angered God,<br>and Moses suffered because of them. ^psalm-106-32
 
-and Moses suffered because of them.
-
-33 They so embittered his spirit
-
-that rash words crossed his lips.
+33. They so embittered his spirit<br>that rash words crossed his lips. ^psalm-106-33
 
 #### VIII
 
-34 They did not destroy the peoples
+34. They did not destroy the peoples<br>as the LORD had commanded them, ^psalm-106-34
 
-as the LORD had commanded them,
+35. But mingled with the nations<br>and imitated their ways. ^psalm-106-35
 
-35 But mingled with the nations
+36. They served their idols<br>and were ensnared by them. ^psalm-106-36
 
-and imitated their ways.
+37. They sacrificed to demons<br>their own sons and daughters, ^psalm-106-37
 
-36 They served their idols
+38. Shedding innocent blood,<br>the blood of their own sons and daughters,<br>Whom they sacrificed to the idols of Canaan,<br>desecrating the land with bloodshed. ^psalm-106-38
 
-and were ensnared by them.
+39. They defiled themselves by their actions,<br>became adulterers by their conduct. ^psalm-106-39
 
-37 They sacrificed to demons
+40. So the LORD grew angry with his people,<br>abhorred his own heritage. ^psalm-106-40
 
-their own sons and daughters,
+41. He handed them over to the nations,<br>and their adversaries ruled over them. ^psalm-106-41
 
-38 Shedding innocent blood,
+42. Their enemies oppressed them,<br>kept them under subjection. ^psalm-106-42
 
-the blood of their own sons and daughters,
+43. Many times did he rescue them,<br>but they kept rebelling and scheming<br>and were brought low by their own guilt. ^psalm-106-43
 
-Whom they sacrificed to the idols of Canaan,
+44. Still God had regard for their affliction<br>when he heard their wailing. ^psalm-106-44
 
-desecrating the land with bloodshed.
+45. For their sake he remembered his covenant<br>and relented in his abundant mercy, ^psalm-106-45
 
-39 They defiled themselves by their actions,
-
-became adulterers by their conduct.
-
-40 So the LORD grew angry with his people,
-
-abhorred his own heritage.
-
-41 He handed them over to the nations,
-
-and their adversaries ruled over them.
-
-42 Their enemies oppressed them,
-
-kept them under subjection.
-
-43 Many times did he rescue them,
-
-but they kept rebelling and scheming
-
-and were brought low by their own guilt.
-
-44 Still God had regard for their affliction
-
-when he heard their wailing.
-
-45 For their sake he remembered his covenant
-
-and relented in his abundant mercy,
-
-46 Winning for them compassion
-
-from all who held them captive.
+46. Winning for them compassion<br>from all who held them captive. ^psalm-106-46
 
 ### C
 
-47 Save us, LORD, our God;
+47. Save us, LORD, our God;<br>gather us from among the nations<br>That we may give thanks to your holy name<br>and glory in praising you. ^psalm-106-47
 
-gather us from among the nations
-
-That we may give thanks to your holy name
-
-and glory in praising you.
-
-48 Blessed be the LORD, the God of Israel,
-
-from everlasting to everlasting!
-
-Let all the people say, Amen!
-
-Hallelujah!
+48. Blessed be the LORD, the God of Israel,<br>from everlasting to everlasting!<br>Let all the people say, Amen!<br>Hallelujah! ^psalm-106-48
 
 \* (Psalm 106) Israel is invited to praise the God whose mercy has always tempered judgment of Israel ([Ps 106:1] – [3]). The speaker, on behalf of all, seeks solidarity with the people, who can always count on God’s fidelity despite their sin ([Ps 106:4] – [5]). Confident of God’s mercy, the speaker invites national repentance ([Ps 106:6]) by reciting from Israel’s history eight instances of sin, judgment, and forgiveness. The sins are the rebellion at the Red Sea ([Ps 106:6] – [12]; see [Ex 14] – [15]), the craving for meat in the desert ([Ps 106:13] – [15]; see [Nm 11]), the challenge to Moses’ authority ([Ps 106:16] – [18]; see [Nm 16]), the golden calf episode ([Ps 106:19] – [23]; see [Ex 32] – [34]), the refusal to take Canaan by the southern route ([Ps 106:24] – [27]; see [Nm 13] – [14] and [Dt 1] – [2]), the rebellion at Baal-Peor ([Ps 106:28] – [31]; see [Nm 25:1] – [10]), the anger of Moses ([Ps 106:32] – [33]; see [Nm 20:1] – [13]), and mingling with the nations ([Ps 106:34] – [47]). The last, as suggested by its length and generalized language, may be the sin that invites the repentance of the present generation. The text gives the site of each sin: Egypt ([Ps 106:7]), the desert ([Ps 106:14]), the camp ([Ps 106:16]), Horeb ([Ps 106:19]), in their tents ([Ps 106:25]), Baal-Peor ([Ps 106:28]), the waters of Meribah ([Ps 106:32]), Canaan ([Ps 106:38]).
 

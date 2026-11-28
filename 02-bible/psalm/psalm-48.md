@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 48
 url: https://bible.usccb.org/bible/psalms/48
 aliases:
-  - Psalm 48
-  - psalm-48
+ - Psalm 48
+ - psalm-48
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,89 +20,45 @@ description: Psalms, Psalm 48
 
 ## The Splendor of the Invincible City
 
-1 A psalm of the Korahites. A song. ^psalm-48-1
+1. A psalm of the Korahites. A song. ^psalm-48-1
 
 ### I
 
-2 Great is the LORD and highly praised ^psalm-48-2
+2. Great is the LORD and highly praised<br>in the city of our God:<br>His holy mountain, ^psalm-48-2
 
-in the city of our God:
-
-His holy mountain,
-
-3 fairest of heights, ^psalm-48-3
-
-the joy of all the earth,
-
-Mount Zion, the heights of Zaphon,
-
-the city of the great king.
+3. fairest of heights,<br>the joy of all the earth,<br>Mount Zion, the heights of Zaphon,<br>the city of the great king. ^psalm-48-3
 
 ### II
 
-4 God is in its citadel, ^psalm-48-4
+4. God is in its citadel,<br>renowned as a stronghold. ^psalm-48-4
 
-renowned as a stronghold.
+5. See! The kings assembled,<br>together they advanced. ^psalm-48-5
 
-5 See! The kings assembled, ^psalm-48-5
+6. When they looked they were astounded;<br>terrified, they were put to flight! ^psalm-48-6
 
-together they advanced.
+7. Trembling seized them there,<br>anguish, like a woman’s labor, ^psalm-48-7
 
-6 When they looked they were astounded; ^psalm-48-6
-
-terrified, they were put to flight!
-
-7 Trembling seized them there, ^psalm-48-7
-
-anguish, like a woman’s labor,
-
-8 As when the east wind wrecks ^psalm-48-8
-
-the ships of Tarshish!
+8. As when the east wind wrecks<br>the ships of Tarshish! ^psalm-48-8
 
 ### III
 
-9 What we had heard we have now seen ^psalm-48-9
-
-in the city of the LORD of hosts,
-
-In the city of our God,
-
-which God establishes forever.
+9. What we had heard we have now seen<br>in the city of the LORD of hosts,<br>In the city of our God,<br>which God establishes forever. ^psalm-48-9
 
 *Selah*
 
-10 We ponder, O God, your mercy ^psalm-48-10
+10. We ponder, O God, your mercy<br>within your temple ^psalm-48-10
 
-within your temple
+11. Like your name, O God,<br>so is your praise to the ends of the earth.<br>Your right hand is fully victorious. ^psalm-48-11
 
-11 Like your name, O God, ^psalm-48-11
-
-so is your praise to the ends of the earth.
-
-Your right hand is fully victorious.
-
-12 Mount Zion is glad! ^psalm-48-12
-
-The daughters of Judah rejoice
-
-because of your judgments!
+12. Mount Zion is glad!<br>The daughters of Judah rejoice<br>because of your judgments! ^psalm-48-12
 
 ### IV
 
-13 Go about Zion, walk all around it, ^psalm-48-13
+13. Go about Zion, walk all around it,<br>note the number of its towers. ^psalm-48-13
 
-note the number of its towers.
+14. Consider the ramparts, examine its citadels,<br>that you may tell future generations: ^psalm-48-14
 
-14 Consider the ramparts, examine its citadels, ^psalm-48-14
-
-that you may tell future generations:
-
-15 That this is God, ^psalm-48-15
-
-our God for ever and ever.
-
-He will lead us until death.
+15. That this is God,<br>our God for ever and ever.<br>He will lead us until death. ^psalm-48-15
 
 \* (Psalm 48) A Zion hymn, praising the holy city as the invincible dwelling place of God. Unconquerable, it is an apt symbol of God who has defeated all enemies. After seven epithets describing the city ([Ps 48:2] – [3]), the Psalm describes the victory by the Divine Warrior over hostile kings ([Ps 48:4] – [8]). The second half proclaims the dominion of the God of Zion over all the earth ([Ps 48:9] – [12]) and invites pilgrims to announce that God is eternally invincible like Zion itself ([Ps 48:13] – [14]).
 

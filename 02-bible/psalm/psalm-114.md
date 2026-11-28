@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 114
 url: https://bible.usccb.org/bible/psalms/114
 aliases:
-  - Psalm 114
-  - psalm-114
+ - Psalm 114
+ - psalm-114
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,37 +20,21 @@ description: Psalms, Psalm 114
 
 ## The Lord’s Wonders at the Exodus
 
-1 When Israel came forth from Egypt,
+1. When Israel came forth from Egypt,<br>the house of Jacob from an alien people, ^psalm-114-1
 
-the house of Jacob from an alien people,
+2. Judah became God’s sanctuary,<br>Israel, God’s domain. ^psalm-114-2
 
-2 Judah became God’s sanctuary,
+3. The sea saw and fled;<br>the Jordan turned back. ^psalm-114-3
 
-Israel, God’s domain.
+4. The mountains skipped like rams;<br>the hills, like lambs. ^psalm-114-4
 
-3 The sea saw and fled;
+5. Why was it, sea, that you fled?<br>Jordan, that you turned back? ^psalm-114-5
 
-the Jordan turned back.
+6. Mountains, that you skipped like rams?<br>You hills, like lambs? ^psalm-114-6
 
-4 The mountains skipped like rams;
+7. Tremble, earth, before the Lord,<br>before the God of Jacob, ^psalm-114-7
 
-the hills, like lambs.
-
-5 Why was it, sea, that you fled?
-
-Jordan, that you turned back?
-
-6 Mountains, that you skipped like rams?
-
-You hills, like lambs?
-
-7 Tremble, earth, before the Lord,
-
-before the God of Jacob,
-
-8 Who turned the rock into pools of water,
-
-flint into a flowing spring.
+8. Who turned the rock into pools of water,<br>flint into a flowing spring. ^psalm-114-8
 
 \* (Psalm 114) A hymn celebrating Israel’s escape from Egypt, journey through the wilderness, and entry into the promised land, and the miracles of nature that bore witness to God’s presence in their midst. In the perspective of the Psalm, the people proceed directly from Egypt into the promised land ([Ps 114:1] – [2]). Sea and Jordan, which stood like soldiers barring the people from their land, flee before the mighty God as the earth recoils from the battle ([Ps 114:3] – [4]). The poet taunts the natural elements as one taunts defeated enemies ([Ps 114:5] – [6]).
 

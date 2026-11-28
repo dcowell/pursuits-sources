@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 112
 url: https://bible.usccb.org/bible/psalms/112
 aliases:
-  - Psalm 112
-  - psalm-112
+ - Psalm 112
+ - psalm-112
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,51 +20,25 @@ description: Psalms, Psalm 112
 
 ## The Blessings of the Just
 
-1 Hallelujah!
+1. Hallelujah!<br>Blessed the man who fears the LORD,<br>who greatly delights in his commands. ^psalm-112-1
 
-Blessed the man who fears the LORD,
+2. His descendants shall be mighty in the land,<br>a generation of the upright will be blessed. ^psalm-112-2
 
-who greatly delights in his commands.
+3. Wealth and riches shall be in his house;<br>his righteousness shall endure forever. ^psalm-112-3
 
-2 His descendants shall be mighty in the land,
+4. Light shines through the darkness for the upright;<br>gracious, compassionate, and righteous. ^psalm-112-4
 
-a generation of the upright will be blessed.
+5. It is good for the man gracious in lending,<br>who conducts his affairs with justice. ^psalm-112-5
 
-3 Wealth and riches shall be in his house;
+6. For he shall never be shaken;<br>the righteous shall be remembered forever. ^psalm-112-6
 
-his righteousness shall endure forever.
+7. He shall not fear an ill report;<br>his heart is steadfast, trusting the LORD. ^psalm-112-7
 
-4 Light shines through the darkness for the upright;
+8. His heart is tranquil, without fear,<br>till at last he looks down on his foes. ^psalm-112-8
 
-gracious, compassionate, and righteous.
+9. Lavishly he gives to the poor;<br>his righteousness shall endure forever;<br>his horn shall be exalted in honor. ^psalm-112-9
 
-5 It is good for the man gracious in lending,
-
-who conducts his affairs with justice.
-
-6 For he shall never be shaken;
-
-the righteous shall be remembered forever.
-
-7 He shall not fear an ill report;
-
-his heart is steadfast, trusting the LORD.
-
-8 His heart is tranquil, without fear,
-
-till at last he looks down on his foes.
-
-9 Lavishly he gives to the poor;
-
-his righteousness shall endure forever;
-
-his horn shall be exalted in honor.
-
-10 The wicked sees and is angry;
-
-gnashes his teeth and wastes away;
-
-the desire of the wicked come to nothing.
+10. The wicked sees and is angry;<br>gnashes his teeth and wastes away;<br>the desire of the wicked come to nothing. ^psalm-112-10
 
 \* (Psalm 112) An acrostic poem detailing the blessings received by those who remain close to God by obedience to the commandments. Among their blessings are children ([Ps 112:2]), wealth that enables them to be magnanimous ([Ps 112:3], [5], [9]), and virtue by which they encourage others ([Ps 112:4]). The just person is an affront to the wicked, whose hopes remain unfulfilled ([Ps 112:10]). The logic resembles [Ps 1]; [111].
 

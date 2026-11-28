@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 97
 url: https://bible.usccb.org/bible/psalms/97
 aliases:
-  - Psalm 97
-  - psalm-97
+ - Psalm 97
+ - psalm-97
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -22,61 +22,31 @@ description: Psalms, Psalm 97
 
 ### I
 
-1 The LORD is king; let the earth rejoice; ^psalm-97-1
+1. The LORD is king; let the earth rejoice;<br>let the many islands be glad. ^psalm-97-1
 
-let the many islands be glad.
+2. Cloud and darkness surround him;<br>justice and right are the foundation of his throne. ^psalm-97-2
 
-2 Cloud and darkness surround him; ^psalm-97-2
+3. Fire goes before him,<br>consuming his foes on every side. ^psalm-97-3
 
-justice and right are the foundation of his throne.
+4. His lightning illumines the world;<br>the earth sees and trembles. ^psalm-97-4
 
-3 Fire goes before him, ^psalm-97-3
+5. The mountains melt like wax before the LORD,<br>before the Lord of all the earth. ^psalm-97-5
 
-consuming his foes on every side.
-
-4 His lightning illumines the world; ^psalm-97-4
-
-the earth sees and trembles.
-
-5 The mountains melt like wax before the LORD, ^psalm-97-5
-
-before the Lord of all the earth.
-
-6 The heavens proclaim his justice; ^psalm-97-6
-
-all peoples see his glory.
+6. The heavens proclaim his justice;<br>all peoples see his glory. ^psalm-97-6
 
 ### II
 
-7 All who serve idols are put to shame, ^psalm-97-7
+7. All who serve idols are put to shame,<br>who glory in worthless things;<br>all gods bow down before him. ^psalm-97-7
 
-who glory in worthless things;
+8. Zion hears and is glad,<br>and the daughters of Judah rejoice<br>because of your judgments, O LORD. ^psalm-97-8
 
-all gods bow down before him.
+9. For you, LORD, are the Most High over all the earth,<br>exalted far above all gods. ^psalm-97-9
 
-8 Zion hears and is glad, ^psalm-97-8
+10. You who love the LORD, hate evil,<br>he protects the souls of the faithful,<br>rescues them from the hand of the wicked. ^psalm-97-10
 
-and the daughters of Judah rejoice
+11. Light dawns for the just,<br>and gladness for the honest of heart. ^psalm-97-11
 
-because of your judgments, O LORD.
-
-9 For you, LORD, are the Most High over all the earth, ^psalm-97-9
-
-exalted far above all gods.
-
-10 You who love the LORD, hate evil, ^psalm-97-10
-
-he protects the souls of the faithful,
-
-rescues them from the hand of the wicked.
-
-11 Light dawns for the just, ^psalm-97-11
-
-and gladness for the honest of heart.
-
-12 Rejoice in the LORD, you just, ^psalm-97-12
-
-and give thanks at the remembrance of his holiness.
+12. Rejoice in the LORD, you just,<br>and give thanks at the remembrance of his holiness. ^psalm-97-12
 
 \* (Psalm 97) The hymn begins with God appearing in a storm, a traditional picture of some ancient Near Eastern gods ([Ps 97:1] – [6]); cf. ([[psalm-18|Ps 18]]:8] – [16]; [Mi 1:3] – [4]; [Heb 3:3] – [15]. Israel rejoices in the overthrowing of idol worshipers and their gods ([Ps 97:7] – [9]) and the rewarding of the faithful righteous ([Ps 97:10] – [12]).
 

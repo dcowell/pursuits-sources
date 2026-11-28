@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 27
 url: https://bible.usccb.org/bible/psalms/27
 aliases:
-  - Psalm 27
-  - psalm-27
+ - Psalm 27
+ - psalm-27
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,111 +20,47 @@ description: Psalms, Psalm 27
 
 ## Trust in God
 
-1 Of David. ^psalm-27-1
+Of David.
 
 ### A
 
 #### I
 
-The LORD is my light and my salvation;
+1. The LORD is my light and my salvation;<br>whom should I fear?<br>The LORD is my life’s refuge;<br>of whom should I be afraid? ^psalm-27-1
 
-whom should I fear?
+2. When evildoers come at me<br>to devour my flesh,<br>These my enemies and foes<br>themselves stumble and fall. ^psalm-27-2
 
-The LORD is my life’s refuge;
-
-of whom should I be afraid?
-
-2 When evildoers come at me ^psalm-27-2
-
-to devour my flesh,
-
-These my enemies and foes
-
-themselves stumble and fall.
-
-3 Though an army encamp against me, ^psalm-27-3
-
-my heart does not fear;
-
-Though war be waged against me,
-
-even then do I trust.
+3. Though an army encamp against me,<br>my heart does not fear;<br>Though war be waged against me,<br>even then do I trust. ^psalm-27-3
 
 #### II
 
-4 One thing I ask of the LORD; ^psalm-27-4
+4. One thing I ask of the LORD;<br>this I seek:<br>To dwell in the LORD’s house<br>all the days of my life,<br>To gaze on the LORD’s beauty,<br>to visit his temple. ^psalm-27-4
 
-this I seek:
+5. For God will hide me in his shelter<br>in time of trouble,<br>He will conceal me in the cover of his tent;<br>and set me high upon a rock. ^psalm-27-5
 
-To dwell in the LORD’s house
-
-all the days of my life,
-
-To gaze on the LORD’s beauty,
-
-to visit his temple.
-
-5 For God will hide me in his shelter ^psalm-27-5
-
-in time of trouble,
-
-He will conceal me in the cover of his tent;
-
-and set me high upon a rock.
-
-6 Even now my head is held high ^psalm-27-6
-
-above my enemies on every side!
-
-I will offer in his tent
-
-sacrifices with shouts of joy;
-
-I will sing and chant praise to the LORD.
+6. Even now my head is held high<br>above my enemies on every side!<br>I will offer in his tent<br>sacrifices with shouts of joy;<br>I will sing and chant praise to the LORD. ^psalm-27-6
 
 ### B
 
 #### I
 
-7 Hear my voice, LORD, when I call; ^psalm-27-7
+7. Hear my voice, LORD, when I call;<br>have mercy on me and answer me. ^psalm-27-7
 
-have mercy on me and answer me.
+8. “Come,” says my heart, “seek his face”;<br>your face, LORD, do I seek! ^psalm-27-8
 
-8 “Come,” says my heart, “seek his face”; ^psalm-27-8
+9. Do not hide your face from me;<br>do not repel your servant in anger.<br>You are my salvation; do not cast me off;<br>do not forsake me, God my savior! ^psalm-27-9
 
-your face, LORD, do I seek!
-
-9 Do not hide your face from me; ^psalm-27-9
-
-do not repel your servant in anger.
-
-You are my salvation; do not cast me off;
-
-do not forsake me, God my savior!
-
-10 Even if my father and mother forsake me, ^psalm-27-10
-
-the LORD will take me in.
+10. Even if my father and mother forsake me,<br>the LORD will take me in. ^psalm-27-10
 
 #### II
 
-11 LORD, show me your way; ^psalm-27-11
+11. LORD, show me your way;<br>lead me on a level path<br>because of my enemies. ^psalm-27-11
 
-lead me on a level path
+12. Do not abandon me to the desire of my foes;<br>malicious and lying witnesses have risen against me. ^psalm-27-12
 
-because of my enemies.
+13. I believe I shall see the LORD’s goodness<br>in the land of the living. ^psalm-27-13
 
-12 Do not abandon me to the desire of my foes; ^psalm-27-12
-
-malicious and lying witnesses have risen against me.
-
-13 I believe I shall see the LORD’s goodness ^psalm-27-13
-
-in the land of the living.
-
-14 Wait for the LORD, take courage; ^psalm-27-14
-
-be stouthearted, wait for the LORD!
+14. Wait for the LORD, take courage;<br>be stouthearted, wait for the LORD! ^psalm-27-14
 
 \* (Psalm 27) Tradition has handed down the two sections of the Psalm (([[psalm-27|Ps 27]]:1] – [6]; [7] – [14]) as one Psalm, though each part could be understood as complete in itself. Asserting boundless hope that God will bring rescue (([[psalm-27|Ps 27]]:1] – [3]), the psalmist longs for the presence of God in the Temple, protection from all enemies (([[psalm-27|Ps 27]]:4] – [6]). In part B there is a clear shift in tone (([[psalm-27|Ps 27]]:7] – [12]); the climax of the poem comes with “I believe” (([[psalm-27|Ps 27]]:13]), echoing “I trust” (([[psalm-27|Ps 27]]:3]).
 

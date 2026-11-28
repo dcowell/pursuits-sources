@@ -1,15 +1,15 @@
----
+﻿---
 type: bible
 title: Psalm 22
 url: https://bible.usccb.org/bible/psalms/22
 aliases:
-  - Psalm 22
-  - psalm-22
+ - Psalm 22
+ - psalm-22
 tags:
-  - bible/chapter
-  - bible/old-testament
-  - bible/psalms
-  - graph/bible-ccc
+ - bible/chapter
+ - bible/old-testament
+ - bible/psalms
+ - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,171 +20,77 @@ description: Psalms, Psalm 22
 
 ## The Prayer of an Innocent Person
 
-1 For the leader; according to “The deer of the dawn.” A psalm of David. ^psalm-22-1
+1. For the leader; according to “The deer of the dawn.” A psalm of David. ^psalm-22-1
 
 ### I
 
-2 My God, my God, why have you abandoned me? ^psalm-22-2
+2. My God, my God, why have you abandoned me?<br>Why so far from my call for help,<br>from my cries of anguish? ^psalm-22-2
 
-Why so far from my call for help,
+3. My God, I call by day, but you do not answer;<br>by night, but I have no relief. ^psalm-22-3
 
-from my cries of anguish?
+4. Yet you are enthroned as the Holy One;<br>you are the glory of Israel. ^psalm-22-4
 
-3 My God, I call by day, but you do not answer; ^psalm-22-3
+5. In you our fathers trusted;<br>they trusted and you rescued them. ^psalm-22-5
 
-by night, but I have no relief.
+6. To you they cried out and they escaped;<br>in you they trusted and were not disappointed. ^psalm-22-6
 
-4 Yet you are enthroned as the Holy One; ^psalm-22-4
+7. But I am a worm, not a man,<br>scorned by men, despised by the people. ^psalm-22-7
 
-you are the glory of Israel.
+8. All who see me mock me;<br>they curl their lips and jeer;<br>they shake their heads at me: ^psalm-22-8
 
-5 In you our fathers trusted; ^psalm-22-5
+9. “He relied on the LORD —let him deliver him;<br>if he loves him, let him rescue him.” ^psalm-22-9
 
-they trusted and you rescued them.
+10. For you drew me forth from the womb,<br>made me safe at my mother’s breasts. ^psalm-22-10
 
-6 To you they cried out and they escaped; ^psalm-22-6
+11. Upon you I was thrust from the womb;<br>since my mother bore me you are my God. ^psalm-22-11
 
-in you they trusted and were not disappointed.
-
-7 But I am a worm, not a man, ^psalm-22-7
-
-scorned by men, despised by the people.
-
-8 All who see me mock me; ^psalm-22-8
-
-they curl their lips and jeer;
-
-they shake their heads at me:
-
-9 “He relied on the LORD —let him deliver him; ^psalm-22-9
-
-if he loves him, let him rescue him.”
-
-10 For you drew me forth from the womb, ^psalm-22-10
-
-made me safe at my mother’s breasts.
-
-11 Upon you I was thrust from the womb; ^psalm-22-11
-
-since my mother bore me you are my God.
-
-12 Do not stay far from me, ^psalm-22-12
-
-for trouble is near,
-
-and there is no one to help.
+12. Do not stay far from me,<br>for trouble is near,<br>and there is no one to help. ^psalm-22-12
 
 ### II
 
-13 Many bulls surround me; ^psalm-22-13
+13. Many bulls surround me;<br>fierce bulls of Bashan encircle me. ^psalm-22-13
 
-fierce bulls of Bashan encircle me.
+14. They open their mouths against me,<br>lions that rend and roar. ^psalm-22-14
 
-14 They open their mouths against me, ^psalm-22-14
+15. Like water my life drains away;<br>all my bones are disjointed.<br>My heart has become like wax,<br>it melts away within me. ^psalm-22-15
 
-lions that rend and roar.
+16. As dry as a potsherd is my throat;<br>my tongue cleaves to my palate;<br>you lay me in the dust of death. ^psalm-22-16
 
-15 Like water my life drains away; ^psalm-22-15
+17. Dogs surround me;<br>a pack of evildoers closes in on me.<br>They have pierced my hands and my feet ^psalm-22-17
 
-all my bones are disjointed.
+18. I can count all my bones.<br>They stare at me and gloat; ^psalm-22-18
 
-My heart has become like wax,
+19. they divide my garments among them;<br>for my clothing they cast lots. ^psalm-22-19
 
-it melts away within me.
+20. But you, LORD, do not stay far off;<br>my strength, come quickly to help me. ^psalm-22-20
 
-16 As dry as a potsherd is my throat; ^psalm-22-16
+21. Deliver my soul from the sword,<br>my life from the grip of the dog. ^psalm-22-21
 
-my tongue cleaves to my palate;
-
-you lay me in the dust of death.
-
-17 Dogs surround me; ^psalm-22-17
-
-a pack of evildoers closes in on me.
-
-They have pierced my hands and my feet
-
-18 I can count all my bones. ^psalm-22-18
-
-They stare at me and gloat;
-
-19 they divide my garments among them; ^psalm-22-19
-
-for my clothing they cast lots.
-
-20 But you, LORD, do not stay far off; ^psalm-22-20
-
-my strength, come quickly to help me.
-
-21 Deliver my soul from the sword, ^psalm-22-21
-
-my life from the grip of the dog.
-
-22 Save me from the lion’s mouth, ^psalm-22-22
-
-my poor life from the horns of wild bulls.
+22. Save me from the lion’s mouth,<br>my poor life from the horns of wild bulls. ^psalm-22-22
 
 ### III
 
-23 Then I will proclaim your name to my brethren; ^psalm-22-23
+23. Then I will proclaim your name to my brethren;<br>in the assembly I will praise you: ^psalm-22-23
 
-in the assembly I will praise you:
+24. “You who fear the LORD, give praise!<br>All descendants of Jacob, give honor;<br>show reverence, all descendants of Israel! ^psalm-22-24
 
-24 “You who fear the LORD, give praise! ^psalm-22-24
+25. For he has not spurned or disdained<br>the misery of this poor wretch,<br>Did not turn away from me,<br>but heard me when I cried out. ^psalm-22-25
 
-All descendants of Jacob, give honor;
+26. I will offer praise in the great assembly;<br>my vows I will fulfill before those who fear him. ^psalm-22-26
 
-show reverence, all descendants of Israel!
-
-25 For he has not spurned or disdained ^psalm-22-25
-
-the misery of this poor wretch,
-
-Did not turn away from me,
-
-but heard me when I cried out.
-
-26 I will offer praise in the great assembly; ^psalm-22-26
-
-my vows I will fulfill before those who fear him.
-
-27 The poor will eat their fill; ^psalm-22-27
-
-those who seek the LORD will offer praise.
-
-May your hearts enjoy life forever!”
+27. The poor will eat their fill;<br>those who seek the LORD will offer praise.<br>May your hearts enjoy life forever!” ^psalm-22-27
 
 ### IV
 
-28 All the ends of the earth ^psalm-22-28
+28. All the ends of the earth<br>will remember and turn to the LORD;<br>All the families of nations<br>will bow low before him. ^psalm-22-28
 
-will remember and turn to the LORD;
+29. For kingship belongs to the LORD,<br>the ruler over the nations. ^psalm-22-29
 
-All the families of nations
+30. All who sleep in the earth<br>will bow low before God;<br>All who have gone down into the dust<br>will kneel in homage. ^psalm-22-30
 
-will bow low before him.
+31. And I will live for the LORD;<br>my descendants will serve you. ^psalm-22-31
 
-29 For kingship belongs to the LORD, ^psalm-22-29
-
-the ruler over the nations.
-
-30 All who sleep in the earth ^psalm-22-30
-
-will bow low before God;
-
-All who have gone down into the dust
-
-will kneel in homage.
-
-31 And I will live for the LORD; ^psalm-22-31
-
-my descendants will serve you.
-
-32 The generation to come will be told of the Lord, ^psalm-22-32
-
-that they may proclaim to a people yet unborn
-
-the deliverance you have brought.
+32. The generation to come will be told of the Lord,<br>that they may proclaim to a people yet unborn<br>the deliverance you have brought. ^psalm-22-32
 
 \* (Psalm 22) A lament unusual in structure and in intensity of feeling. The psalmist’s present distress is contrasted with God’s past mercy in ([[psalm-22|Ps 22]]:2] – [12]. In ([[psalm-22|Ps 22]]:13] – [22] enemies surround the psalmist. The last third is an invitation to praise God (([[psalm-22|Ps 22]]:23] – [27]), becoming a universal chorus of praise (([[psalm-22|Ps 22]]:28] – [31]). The Psalm is important in the New Testament. Its opening words occur on the lips of the crucified Jesus (([[mark-15|Mk 15]]:34]; ([[matthew-27|Mt 27]]:46]), and several other verses are quoted, or at least alluded to, in the accounts of Jesus’ passion (([[matthew-27|Mt 27]]:35], [43]; [Jn 19:24]).
 
