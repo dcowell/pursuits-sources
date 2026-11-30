@@ -28,14 +28,14 @@ God loves Israel ([1:2] – [5]), but the people return that love poorly. Taking
 
 The Book of Malachi may be divided as follows:
 
-1 Israel Preferred to Edom ([1:2] – [5]) ^malachi-00-1
-2 Offense in Sacrifice and Priestly Duty ([1:6] – [2:9]) ^malachi-00-2
-3 Marriage and Divorce ([2:10] – [16]) ^malachi-00-3
-4 Purification and Just Judgment ([2:17]) ^malachi-00-4
-5 The Messenger of the Covenant ([3:1] – [5]) ^malachi-00-5
-6 Gifts for God, Blessings for the People ([3:6] – [12]) ^malachi-00-6
-7 The Need to Serve God ([3:13] – [21]) ^malachi-00-7
-8 Moses and Elijah ([3:22] – [24]) ^malachi-00-8
+1. Israel Preferred to Edom ([1:2] – [5]) ^malachi-00-1
+2. Offense in Sacrifice and Priestly Duty ([1:6] – [2:9]) ^malachi-00-2
+3. Marriage and Divorce ([2:10] – [16]) ^malachi-00-3
+4. Purification and Just Judgment ([2:17]) ^malachi-00-4
+5. The Messenger of the Covenant ([3:1] – [5]) ^malachi-00-5
+6. Gifts for God, Blessings for the People ([3:6] – [12]) ^malachi-00-6
+7. The Need to Serve God ([3:13] – [21]) ^malachi-00-7
+8. Moses and Elijah ([3:22] – [24]) ^malachi-00-8
 
 ---
 

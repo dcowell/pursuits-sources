@@ -22,39 +22,39 @@ description: 1 Timothy, Chapter 3
 
 **Qualifications of Various Ministers.**
 
-1 This saying is trustworthy: whoever aspires to the office of bishop desires a noble task. ^1-timothy-03-1
+1. This saying is trustworthy: whoever aspires to the office of bishop desires a noble task. ^1-timothy-03-1
 
-2 Therefore, a bishop must be irreproachable, married only once, temperate, self-controlled, decent, hospitable, able to teach, ^1-timothy-03-2
+2. Therefore, a bishop must be irreproachable, married only once, temperate, self-controlled, decent, hospitable, able to teach, ^1-timothy-03-2
 
-3 not a drunkard, not aggressive, but gentle, not contentious, not a lover of money. ^1-timothy-03-3
+3. not a drunkard, not aggressive, but gentle, not contentious, not a lover of money. ^1-timothy-03-3
 
-4 He must manage his own household well, keeping his children under control with perfect dignity; ^1-timothy-03-4
+4. He must manage his own household well, keeping his children under control with perfect dignity; ^1-timothy-03-4
 
-5 for if a man does not know how to manage his own household, how can he take care of the church of God? ^1-timothy-03-5
+5. for if a man does not know how to manage his own household, how can he take care of the church of God? ^1-timothy-03-5
 
-6 He should not be a recent convert, so that he may not become conceited and thus incur the devil’s punishment. ^1-timothy-03-6
+6. He should not be a recent convert, so that he may not become conceited and thus incur the devil’s punishment. ^1-timothy-03-6
 
-7 He must also have a good reputation among outsiders, so that he may not fall into disgrace, the devil’s trap. ^1-timothy-03-7
+7. He must also have a good reputation among outsiders, so that he may not fall into disgrace, the devil’s trap. ^1-timothy-03-7
 
-8 Similarly, deacons must be dignified, not deceitful, not addicted to drink, not greedy for sordid gain, ^1-timothy-03-8
+8. Similarly, deacons must be dignified, not deceitful, not addicted to drink, not greedy for sordid gain, ^1-timothy-03-8
 
-9 holding fast to the mystery of the faith with a clear conscience. ^1-timothy-03-9
+9. holding fast to the mystery of the faith with a clear conscience. ^1-timothy-03-9
 
-10 Moreover, they should be tested first; then, if there is nothing against them, let them serve as deacons. ^1-timothy-03-10
+10. Moreover, they should be tested first; then, if there is nothing against them, let them serve as deacons. ^1-timothy-03-10
 
-11 Women, similarly, should be dignified, not slanderers, but temperate and faithful in everything. ^1-timothy-03-11
+11. Women, similarly, should be dignified, not slanderers, but temperate and faithful in everything. ^1-timothy-03-11
 
-12 Deacons may be married only once and must manage their children and their households well. ^1-timothy-03-12
+12. Deacons may be married only once and must manage their children and their households well. ^1-timothy-03-12
 
-13 Thus those who serve well as deacons gain good standing and much confidence in their faith in Christ Jesus. ^1-timothy-03-13
+13. Thus those who serve well as deacons gain good standing and much confidence in their faith in Christ Jesus. ^1-timothy-03-13
 
 **The Mystery of Our Religion.**
 
-14 I am writing you about these matters, although I hope to visit you soon. ^1-timothy-03-14
+14. I am writing you about these matters, although I hope to visit you soon. ^1-timothy-03-14
 
-15 But if I should be delayed, you should know how to behave in the household of God, which is the church of the living God, the pillar and foundation of truth. ^1-timothy-03-15
+15. But if I should be delayed, you should know how to behave in the household of God, which is the church of the living God, the pillar and foundation of truth. ^1-timothy-03-15
 
-16 Undeniably great is the mystery of devotion,<br>Who was manifested in the flesh,<br>vindicated in the spirit,<br>seen by angels,<br>proclaimed to the Gentiles,<br>believed in throughout the world,<br>taken up in glory. ^1-timothy-03-16
+16. Undeniably great is the mystery of devotion,<br>Who was manifested in the flesh,<br>vindicated in the spirit,<br>seen by angels,<br>proclaimed to the Gentiles,<br>believed in throughout the world,<br>taken up in glory. ^1-timothy-03-16
 
 \* (3:1] – [7) The passage begins by commending those who aspire to the office of bishop (*episkopos*; see note on [Phil 1:1]) within the community, but this first sentence ([1 Tm 3:1]) may also imply a warning about the great responsibilities involved. The writer proceeds to list the qualifications required: personal stability and graciousness; talent for teaching ([1 Tm 3:2]); moderation in habits and temperament ([1 Tm 3:3]); managerial ability ([1 Tm 3:4]); and experience in Christian living ([1 Tm 3:5] – [6]). Moreover, the candidate’s previous life should provide no grounds for the charge that he did not previously practice what he now preaches. No list of qualifications for presbyters appears in 1 Timothy. The presbyter-bishops here and in Titus (see note on [Ti 1:5] – [9]) lack certain functions reserved here for Paul and Timothy.
 

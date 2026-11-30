@@ -22,25 +22,25 @@ description: Zechariah, Chapter 13
 
 **Oracles Concerning the End of False Prophecy.**
 
-1 On that day a fountain will be opened for the house of David and the inhabitants of Jerusalem, to purify from sin and uncleanness. ^zechariah-13-1
+1. On that day a fountain will be opened for the house of David and the inhabitants of Jerusalem, to purify from sin and uncleanness. ^zechariah-13-1
 
-2 On that day—oracle of the LORD of hosts—I will destroy the names of the idols from the land, so that they will be mentioned no more; I will also remove the prophets and the spirit of uncleanness from the land. ^zechariah-13-2
+2. On that day—oracle of the LORD of hosts—I will destroy the names of the idols from the land, so that they will be mentioned no more; I will also remove the prophets and the spirit of uncleanness from the land. ^zechariah-13-2
 
-3 If any still prophesy, their father and mother who bore them will say, “You will not live, because you have spoken a lie in the name of the LORD.” Their father and mother who bore them will thrust them through when they prophesy. ^zechariah-13-3
+3. If any still prophesy, their father and mother who bore them will say, “You will not live, because you have spoken a lie in the name of the LORD.” Their father and mother who bore them will thrust them through when they prophesy. ^zechariah-13-3
 
-4 On that day, all prophets will be ashamed of the visions they prophesy; and they will not put on the hairy mantle to mislead, ^zechariah-13-4
+4. On that day, all prophets will be ashamed of the visions they prophesy; and they will not put on the hairy mantle to mislead, ^zechariah-13-4
 
-5 but each will say, “I am not a prophet. I am a tiller of the soil, for I have owned land since my youth.” ^zechariah-13-5
+5. but each will say, “I am not a prophet. I am a tiller of the soil, for I have owned land since my youth.” ^zechariah-13-5
 
-6 And if anyone asks, “What are these wounds on your chest?” each will answer, “I received these wounds in the house of my friends.” ^zechariah-13-6
+6. And if anyone asks, “What are these wounds on your chest?” each will answer, “I received these wounds in the house of my friends.” ^zechariah-13-6
 
 ### The Song of the Sword
 
-7 Awake, O sword, against my shepherd,<br>against the one who is my associate<br>—oracle of the LORD of hosts.<br>Strike the shepherd<br>that the sheep may be scattered;<br>I will turn my hand against the little ones. ^zechariah-13-7
+7. Awake, O sword, against my shepherd,<br>against the one who is my associate<br>—oracle of the LORD of hosts.<br>Strike the shepherd<br>that the sheep may be scattered;<br>I will turn my hand against the little ones. ^zechariah-13-7
 
-8 In all the land—oracle of the LORD —<br>two thirds of them will be cut off and perish,<br>and one third will be left. ^zechariah-13-8
+8. In all the land—oracle of the LORD —<br>two thirds of them will be cut off and perish,<br>and one third will be left. ^zechariah-13-8
 
-9 I will bring the one third through the fire;<br>I will refine them as one refines silver,<br>and I will test them as one tests gold.<br>They will call upon my name, and I will answer them;<br>I will say, “They are my people,”<br>and they will say, “The LORD is my God.” ^zechariah-13-9
+9. I will bring the one third through the fire;<br>I will refine them as one refines silver,<br>and I will test them as one tests gold.<br>They will call upon my name, and I will answer them;<br>I will say, “They are my people,”<br>and they will say, “The LORD is my God.” ^zechariah-13-9
 
 \* (13:1] – [6) False prophecy is a major theme of Second Zechariah (chaps. [9] – [14]) and figures in many other passages ([10:1] – [2]; [11]; [12:10]). Problems of idolatry and false prophecy occurred in postexilic Judah as they had in preexilic times. The understanding of the role of the prophet as an intermediary was challenged because (1) there was no king in Jerusalem, and (2) the texts of earlier prophets were beginning to be accorded the authority of prophetic tradition.
 

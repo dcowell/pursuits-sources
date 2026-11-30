@@ -22,23 +22,23 @@ A psalm of David.
 
 ### I
 
-1 I sing of mercy and justice;<br>to you, LORD, I sing praise. ^psalm-101-1
+1. I sing of mercy and justice;<br>to you, LORD, I sing praise. ^psalm-101-1
 
-2 I study the way of integrity;<br>when will you come to me?<br>I act with integrity of heart<br>within my household. ^psalm-101-2
+2. I study the way of integrity;<br>when will you come to me?<br>I act with integrity of heart<br>within my household. ^psalm-101-2
 
-3 I do not allow into my presence anything base.<br>I hate wrongdoing;<br>I will have no part of it. ^psalm-101-3
+3. I do not allow into my presence anything base.<br>I hate wrongdoing;<br>I will have no part of it. ^psalm-101-3
 
-4 May the devious heart keep far from me;<br>the wicked I will not acknowledge. ^psalm-101-4
+4. May the devious heart keep far from me;<br>the wicked I will not acknowledge. ^psalm-101-4
 
-5 Whoever slanders a neighbor in secret<br>I will reduce to silence.<br>Haughty eyes and arrogant hearts<br>I cannot endure. ^psalm-101-5
+5. Whoever slanders a neighbor in secret<br>I will reduce to silence.<br>Haughty eyes and arrogant hearts<br>I cannot endure. ^psalm-101-5
 
 ### II
 
-6 I look to the faithful of the land<br>to sit at my side.<br>Whoever follows the way of integrity<br>is the one to enter my service. ^psalm-101-6
+6. I look to the faithful of the land<br>to sit at my side.<br>Whoever follows the way of integrity<br>is the one to enter my service. ^psalm-101-6
 
-7 No one who practices deceit<br>can remain within my house.<br>No one who speaks falsely<br>can last in my presence. ^psalm-101-7
+7. No one who practices deceit<br>can remain within my house.<br>No one who speaks falsely<br>can last in my presence. ^psalm-101-7
 
-8 Morning after morning I clear all the wicked from the land,<br>to rid the city of the LORD of all doers of evil. ^psalm-101-8
+8. Morning after morning I clear all the wicked from the land,<br>to rid the city of the LORD of all doers of evil. ^psalm-101-8
 
 \* (Psalm 101) The king, grateful at being God’s chosen ([Ps 101:1]), promises to be a ruler after God’s own heart ([Ps 101:2] – [3]), allowing into the royal service only the God-fearing ([Ps 101:3] – [8]).
 

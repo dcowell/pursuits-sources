@@ -22,145 +22,145 @@ description: Matthew, Chapter 13
 
 **The Parable of the Sower.**
 
-1 On that day, Jesus went out of the house and sat down by the sea. ^matthew-13-1
+1. On that day, Jesus went out of the house and sat down by the sea. ^matthew-13-1
 
-2 Such large crowds gathered around him that he got into a boat and sat down, and the whole crowd stood along the shore. ^matthew-13-2
+2. Such large crowds gathered around him that he got into a boat and sat down, and the whole crowd stood along the shore. ^matthew-13-2
 
-3 And he spoke to them at length in parables, saying: “A sower went out to sow. ^matthew-13-3
+3. And he spoke to them at length in parables, saying: “A sower went out to sow. ^matthew-13-3
 
-4 And as he sowed, some seed fell on the path, and birds came and ate it up. ^matthew-13-4
+4. And as he sowed, some seed fell on the path, and birds came and ate it up. ^matthew-13-4
 
-5 Some fell on rocky ground, where it had little soil. It sprang up at once because the soil was not deep, ^matthew-13-5
+5. Some fell on rocky ground, where it had little soil. It sprang up at once because the soil was not deep, ^matthew-13-5
 
-6 and when the sun rose it was scorched, and it withered for lack of roots. ^matthew-13-6
+6. and when the sun rose it was scorched, and it withered for lack of roots. ^matthew-13-6
 
-7 Some seed fell among thorns, and the thorns grew up and choked it. ^matthew-13-7
+7. Some seed fell among thorns, and the thorns grew up and choked it. ^matthew-13-7
 
-8 But some seed fell on rich soil, and produced fruit, a hundred or sixty or thirtyfold. ^matthew-13-8
+8. But some seed fell on rich soil, and produced fruit, a hundred or sixty or thirtyfold. ^matthew-13-8
 
-9 Whoever has ears ought to hear.” ^matthew-13-9
+9. Whoever has ears ought to hear.” ^matthew-13-9
 
 **The Purpose of Parables.**
 
-10 The disciples approached him and said, “Why do you speak to them in parables?” ^matthew-13-10
+10. The disciples approached him and said, “Why do you speak to them in parables?” ^matthew-13-10
 
-11 He said to them in reply, “Because knowledge of the mysteries of the kingdom of heaven has been granted to you, but to them it has not been granted. ^matthew-13-11
+11. He said to them in reply, “Because knowledge of the mysteries of the kingdom of heaven has been granted to you, but to them it has not been granted. ^matthew-13-11
 
-12 To anyone who has, more will be given and he will grow rich; from anyone who has not, even what he has will be taken away. ^matthew-13-12
+12. To anyone who has, more will be given and he will grow rich; from anyone who has not, even what he has will be taken away. ^matthew-13-12
 
-13 This is why I speak to them in parables, because ‘they look but do not see and hear but do not listen or understand.’ ^matthew-13-13
+13. This is why I speak to them in parables, because ‘they look but do not see and hear but do not listen or understand.’ ^matthew-13-13
 
-14 Isaiah’s prophecy is fulfilled in them, which says:<br>‘You shall indeed hear but not understand,<br>you shall indeed look but never see. ^matthew-13-14
+14. Isaiah’s prophecy is fulfilled in them, which says:<br>‘You shall indeed hear but not understand,<br>you shall indeed look but never see. ^matthew-13-14
 
-15 Gross is the heart of this people,<br>they will hardly hear with their ears, they have closed their eyes,<br>lest they see with their eyes<br>and hear with their ears<br>and understand with their heart and be converted,<br>and I heal them.’ ^matthew-13-15
+15. Gross is the heart of this people,<br>they will hardly hear with their ears, they have closed their eyes,<br>lest they see with their eyes<br>and hear with their ears<br>and understand with their heart and be converted,<br>and I heal them.’ ^matthew-13-15
 
 **The Privilege of Discipleship.**
 
-16 “But blessed are your eyes, because they see, and your ears, because they hear. ^matthew-13-16
+16. “But blessed are your eyes, because they see, and your ears, because they hear. ^matthew-13-16
 
-17 Amen, I say to you, many prophets and righteous people longed to see what you see but did not see it, and to hear what you hear but did not hear it. ^matthew-13-17
+17. Amen, I say to you, many prophets and righteous people longed to see what you see but did not see it, and to hear what you hear but did not hear it. ^matthew-13-17
 
 **The Explanation of the Parable of the Sower.**
 
-18 “Hear then the parable of the sower. ^matthew-13-18
+18. “Hear then the parable of the sower. ^matthew-13-18
 
-19 The seed sown on the path is the one who hears the word of the kingdom without understanding it, and the evil one comes and steals away what was sown in his heart. ^matthew-13-19
+19. The seed sown on the path is the one who hears the word of the kingdom without understanding it, and the evil one comes and steals away what was sown in his heart. ^matthew-13-19
 
-20 The seed sown on rocky ground is the one who hears the word and receives it at once with joy. ^matthew-13-20
+20. The seed sown on rocky ground is the one who hears the word and receives it at once with joy. ^matthew-13-20
 
-21 But he has no root and lasts only for a time. When some tribulation or persecution comes because of the word, he immediately falls away. ^matthew-13-21
+21. But he has no root and lasts only for a time. When some tribulation or persecution comes because of the word, he immediately falls away. ^matthew-13-21
 
-22 The seed sown among thorns is the one who hears the word, but then worldly anxiety and the lure of riches choke the word and it bears no fruit. ^matthew-13-22
+22. The seed sown among thorns is the one who hears the word, but then worldly anxiety and the lure of riches choke the word and it bears no fruit. ^matthew-13-22
 
-23 But the seed sown on rich soil is the one who hears the word and understands it, who indeed bears fruit and yields a hundred or sixty or thirtyfold.” ^matthew-13-23
+23. But the seed sown on rich soil is the one who hears the word and understands it, who indeed bears fruit and yields a hundred or sixty or thirtyfold.” ^matthew-13-23
 
 **The Parable of the Weeds Among the Wheat.**
 
-24 He proposed another parable to them. “The kingdom of heaven may be likened to a man who sowed good seed in his field. ^matthew-13-24
+24. He proposed another parable to them. “The kingdom of heaven may be likened to a man who sowed good seed in his field. ^matthew-13-24
 
-25 While everyone was asleep his enemy came and sowed weeds all through the wheat, and then went off. ^matthew-13-25
+25. While everyone was asleep his enemy came and sowed weeds all through the wheat, and then went off. ^matthew-13-25
 
-26 When the crop grew and bore fruit, the weeds appeared as well. ^matthew-13-26
+26. When the crop grew and bore fruit, the weeds appeared as well. ^matthew-13-26
 
-27 The slaves of the householder came to him and said, ‘Master, did you not sow good seed in your field? Where have the weeds come from?’ ^matthew-13-27
+27. The slaves of the householder came to him and said, ‘Master, did you not sow good seed in your field? Where have the weeds come from?’ ^matthew-13-27
 
-28 He answered, ‘An enemy has done this.’ His slaves said to him, ‘Do you want us to go and pull them up?’ ^matthew-13-28
+28. He answered, ‘An enemy has done this.’ His slaves said to him, ‘Do you want us to go and pull them up?’ ^matthew-13-28
 
-29 He replied, ‘No, if you pull up the weeds you might uproot the wheat along with them. ^matthew-13-29
+29. He replied, ‘No, if you pull up the weeds you might uproot the wheat along with them. ^matthew-13-29
 
-30 Let them grow together until harvest; then at harvest time I will say to the harvesters, “First collect the weeds and tie them in bundles for burning; but gather the wheat into my barn.”’” ^matthew-13-30
+30. Let them grow together until harvest; then at harvest time I will say to the harvesters, “First collect the weeds and tie them in bundles for burning; but gather the wheat into my barn.”’” ^matthew-13-30
 
 **The Parable of the Mustard Seed.**
 
-31 He proposed another parable to them. “The kingdom of heaven is like a mustard seed that a person took and sowed in a field. ^matthew-13-31
+31. He proposed another parable to them. “The kingdom of heaven is like a mustard seed that a person took and sowed in a field. ^matthew-13-31
 
-32 It is the smallest of all the seeds, yet when full-grown it is the largest of plants. It becomes a large bush, and the ‘birds of the sky come and dwell in its branches.’” ^matthew-13-32
+32. It is the smallest of all the seeds, yet when full-grown it is the largest of plants. It becomes a large bush, and the ‘birds of the sky come and dwell in its branches.’” ^matthew-13-32
 
 **The Parable of the Yeast.**
 
-33 He spoke to them another parable. “The kingdom of heaven is like yeast that a woman took and mixed with three measures of wheat flour until the whole batch was leavened.” ^matthew-13-33
+33. He spoke to them another parable. “The kingdom of heaven is like yeast that a woman took and mixed with three measures of wheat flour until the whole batch was leavened.” ^matthew-13-33
 
 **The Use of Parables.**
 
-34 All these things Jesus spoke to the crowds in parables. He spoke to them only in parables, ^matthew-13-34
+34. All these things Jesus spoke to the crowds in parables. He spoke to them only in parables, ^matthew-13-34
 
-35 to fulfill what had been said through the prophet:<br>“I will open my mouth in parables,<br>I will announce what has lain hidden from the foundation \[of the world\].” ^matthew-13-35
+35. to fulfill what had been said through the prophet:<br>“I will open my mouth in parables,<br>I will announce what has lain hidden from the foundation \[of the world\].” ^matthew-13-35
 
 **The Explanation of the Parable of the Weeds.**
 
-36 Then, dismissing the crowds, he went into the house. His disciples approached him and said, “Explain to us the parable of the weeds in the field.” ^matthew-13-36
+36. Then, dismissing the crowds, he went into the house. His disciples approached him and said, “Explain to us the parable of the weeds in the field.” ^matthew-13-36
 
-37 He said in reply, “He who sows good seed is the Son of Man, ^matthew-13-37
+37. He said in reply, “He who sows good seed is the Son of Man, ^matthew-13-37
 
-38 the field is the world, the good seed the children of the kingdom. The weeds are the children of the evil one, ^matthew-13-38
+38. the field is the world, the good seed the children of the kingdom. The weeds are the children of the evil one, ^matthew-13-38
 
-39 and the enemy who sows them is the devil. The harvest is the end of the age, and the harvesters are angels. ^matthew-13-39
+39. and the enemy who sows them is the devil. The harvest is the end of the age, and the harvesters are angels. ^matthew-13-39
 
-40 Just as weeds are collected and burned \[up\] with fire, so will it be at the end of the age. ^matthew-13-40
+40. Just as weeds are collected and burned \[up\] with fire, so will it be at the end of the age. ^matthew-13-40
 
-41 The Son of Man will send his angels, and they will collect out of his kingdom all who cause others to sin and all evildoers. ^matthew-13-41
+41. The Son of Man will send his angels, and they will collect out of his kingdom all who cause others to sin and all evildoers. ^matthew-13-41
 
-42 They will throw them into the fiery furnace, where there will be wailing and grinding of teeth. ^matthew-13-42
+42. They will throw them into the fiery furnace, where there will be wailing and grinding of teeth. ^matthew-13-42
 
-43 Then the righteous will shine like the sun in the kingdom of their Father. Whoever has ears ought to hear. ^matthew-13-43
+43. Then the righteous will shine like the sun in the kingdom of their Father. Whoever has ears ought to hear. ^matthew-13-43
 
 **More Parables.**
 
-44 “The kingdom of heaven is like a treasure buried in a field, which a person finds and hides again, and out of joy goes and sells all that he has and buys that field. ^matthew-13-44
+44. “The kingdom of heaven is like a treasure buried in a field, which a person finds and hides again, and out of joy goes and sells all that he has and buys that field. ^matthew-13-44
 
-45 Again, the kingdom of heaven is like a merchant searching for fine pearls. ^matthew-13-45
+45. Again, the kingdom of heaven is like a merchant searching for fine pearls. ^matthew-13-45
 
-46 When he finds a pearl of great price, he goes and sells all that he has and buys it. ^matthew-13-46
+46. When he finds a pearl of great price, he goes and sells all that he has and buys it. ^matthew-13-46
 
-47 Again, the kingdom of heaven is like a net thrown into the sea, which collects fish of every kind. ^matthew-13-47
+47. Again, the kingdom of heaven is like a net thrown into the sea, which collects fish of every kind. ^matthew-13-47
 
-48 When it is full they haul it ashore and sit down to put what is good into buckets. What is bad they throw away. ^matthew-13-48
+48. When it is full they haul it ashore and sit down to put what is good into buckets. What is bad they throw away. ^matthew-13-48
 
-49 Thus it will be at the end of the age. The angels will go out and separate the wicked from the righteous ^matthew-13-49
+49. Thus it will be at the end of the age. The angels will go out and separate the wicked from the righteous ^matthew-13-49
 
-50 and throw them into the fiery furnace, where there will be wailing and grinding of teeth. ^matthew-13-50
+50. and throw them into the fiery furnace, where there will be wailing and grinding of teeth. ^matthew-13-50
 
 **Treasures New and Old.**
 
-51 “Do you understand all these things?” They answered, “Yes.” ^matthew-13-51
+51. “Do you understand all these things?” They answered, “Yes.” ^matthew-13-51
 
-52 And he replied, “Then every scribe who has been instructed in the kingdom of heaven is like the head of a household who brings from his storeroom both the new and the old.” ^matthew-13-52
+52. And he replied, “Then every scribe who has been instructed in the kingdom of heaven is like the head of a household who brings from his storeroom both the new and the old.” ^matthew-13-52
 
-53 When Jesus finished these parables, he went away from there. ^matthew-13-53
+53. When Jesus finished these parables, he went away from there. ^matthew-13-53
 
 # V. Jesus, the Kingdom, and the Church
 
 **The Rejection at Nazareth.**
 
-54 He came to his native place and taught the people in their synagogue. They were astonished and said, “Where did this man get such wisdom and mighty deeds? ^matthew-13-54
+54. He came to his native place and taught the people in their synagogue. They were astonished and said, “Where did this man get such wisdom and mighty deeds? ^matthew-13-54
 
-55 Is he not the carpenter’s son? Is not his mother named Mary and his brothers James, Joseph, Simon, and Judas? ^matthew-13-55
+55. Is he not the carpenter’s son? Is not his mother named Mary and his brothers James, Joseph, Simon, and Judas? ^matthew-13-55
 
-56 Are not his sisters all with us? Where did this man get all this?” ^matthew-13-56
+56. Are not his sisters all with us? Where did this man get all this?” ^matthew-13-56
 
-57 And they took offense at him. But Jesus said to them, “A prophet is not without honor except in his native place and in his own house.” ^matthew-13-57
+57. And they took offense at him. But Jesus said to them, “A prophet is not without honor except in his native place and in his own house.” ^matthew-13-57
 
-58 And he did not work many mighty deeds there because of their lack of faith. ^matthew-13-58
+58. And he did not work many mighty deeds there because of their lack of faith. ^matthew-13-58
 
 \* (13:1] – [53) The discourse in parables is the third great discourse of Jesus in Matthew and constitutes the second part of the third book of the gospel. Matthew follows the Marcan outline (([[mark-04|Mk 4]]:1] – [35]) but has only two of Mark’s parables, the five others being from Q and M. In addition to the seven parables, the discourse gives the reason why Jesus uses this type of speech (([[matthew-13|Mt 13]]:10] – [15]), declares the blessedness of those who understand his teaching (([[matthew-13|Mt 13]]:16] – [17]), explains the parable of the sower (([[matthew-13|Mt 13]]:18] – [23]) and of the weeds (([[matthew-13|Mt 13]]:36] – [43]), and ends with a concluding statement to the disciples (([[matthew-13|Mt 13]]:51] – [52]).
 

@@ -20,39 +20,39 @@ description: Titus, Chapter 3
 
 ## Chapter 3
 
-1 Remind them to be under the control of magistrates and authorities, to be obedient, to be open to every good enterprise. ^titus-03-1
+1. Remind them to be under the control of magistrates and authorities, to be obedient, to be open to every good enterprise. ^titus-03-1
 
-2 They are to slander no one, to be peaceable, considerate, exercising all graciousness toward everyone. ^titus-03-2
+2. They are to slander no one, to be peaceable, considerate, exercising all graciousness toward everyone. ^titus-03-2
 
-3 For we ourselves were once foolish, disobedient, deluded, slaves to various desires and pleasures, living in malice and envy, hateful ourselves and hating one another. ^titus-03-3
+3. For we ourselves were once foolish, disobedient, deluded, slaves to various desires and pleasures, living in malice and envy, hateful ourselves and hating one another. ^titus-03-3
 
-4 But when the kindness and generous love<br>of God our savior appeared, ^titus-03-4
+4. But when the kindness and generous love<br>of God our savior appeared, ^titus-03-4
 
-5 not because of any righteous deeds we had done<br>but because of his mercy,<br>he saved us through the bath of rebirth<br>and renewal by the holy Spirit, ^titus-03-5
+5. not because of any righteous deeds we had done<br>but because of his mercy,<br>he saved us through the bath of rebirth<br>and renewal by the holy Spirit, ^titus-03-5
 
-6 whom he richly poured out on us<br>through Jesus Christ our savior, ^titus-03-6
+6. whom he richly poured out on us<br>through Jesus Christ our savior, ^titus-03-6
 
-7 so that we might be justified by his grace<br>and become heirs in hope of eternal life. ^titus-03-7
+7. so that we might be justified by his grace<br>and become heirs in hope of eternal life. ^titus-03-7
 
-8 This saying is trustworthy. ^titus-03-8
+8. This saying is trustworthy. ^titus-03-8
 
 **Advice to Titus.**I want you to insist on these points, that those who have believed in God be careful to devote themselves to good works; these are excellent and beneficial to others.
 
-9 Avoid foolish arguments, genealogies, rivalries, and quarrels about the law, for they are useless and futile. ^titus-03-9
+9. Avoid foolish arguments, genealogies, rivalries, and quarrels about the law, for they are useless and futile. ^titus-03-9
 
-10 After a first and second warning, break off contact with a heretic, ^titus-03-10
+10. After a first and second warning, break off contact with a heretic, ^titus-03-10
 
-11 realizing that such a person is perverted and sinful and stands self-condemned. ^titus-03-11
+11. realizing that such a person is perverted and sinful and stands self-condemned. ^titus-03-11
 
 **Directives, Greetings, and Blessing.**
 
-12 When I send Artemas to you, or Tychicus, try to join me at Nicopolis, where I have decided to spend the winter. ^titus-03-12
+12. When I send Artemas to you, or Tychicus, try to join me at Nicopolis, where I have decided to spend the winter. ^titus-03-12
 
-13 Send Zenas the lawyer and Apollos on their journey soon, and see to it that they have everything they need. ^titus-03-13
+13. Send Zenas the lawyer and Apollos on their journey soon, and see to it that they have everything they need. ^titus-03-13
 
-14 But let our people, too, learn to devote themselves to good works to supply urgent needs, so that they may not be unproductive. ^titus-03-14
+14. But let our people, too, learn to devote themselves to good works to supply urgent needs, so that they may not be unproductive. ^titus-03-14
 
-15 All who are with me send you greetings. Greet those who love us in the faith.<br>Grace be with all of you. ^titus-03-15
+15. All who are with me send you greetings. Greet those who love us in the faith.<br>Grace be with all of you. ^titus-03-15
 
 \* (3:1] – [8) The list of Christian duties continues from [Ti 2:9] – [10], undergirded again as in [Ti 2:11] – [13] by appeal to what God in Christ has done ([Ti 2:4] – [7]; cf. [Ti 2:11] – [14]). The spiritual renewal of the Cretans, signified in God’s merciful gift of baptism ([Ti 3:4] – [7]), should be reflected in their improved attitude toward civil authority and in their Christian relationship with all ([Ti 3:1] – [3]).
 

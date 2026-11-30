@@ -22,15 +22,15 @@ description: Hosea, Chapter 3
 
 **Hosea and His Wife Reunited.**
 
-1 Again the LORD said to me:<br>Go, love a woman<br>who is loved by her spouse but commits [[adultery]];<br>Just as the LORD loves the Israelites,<br>though they turn to other gods<br>and love raisin cakes. ^hosea-03-1
+1. Again the LORD said to me:<br>Go, love a woman<br>who is loved by her spouse but commits [[adultery]];<br>Just as the LORD loves the Israelites,<br>though they turn to other gods<br>and love raisin cakes. ^hosea-03-1
 
-2 So I acquired her for myself for fifteen pieces of silver and a homer and a lethech of barley. ^hosea-03-2
+2. So I acquired her for myself for fifteen pieces of silver and a homer and a lethech of barley. ^hosea-03-2
 
-3 Then I said to her:<br>“You will wait for me for many days;<br>you will not prostitute yourself<br>Or belong to any man;<br>I in turn will wait for you.” ^hosea-03-3
+3. Then I said to her:<br>“You will wait for me for many days;<br>you will not prostitute yourself<br>Or belong to any man;<br>I in turn will wait for you.” ^hosea-03-3
 
-4 For the Israelites will remain many days<br>without king or prince,<br>Without sacrifice or sacred pillar,<br>without ephod or household gods. ^hosea-03-4
+4. For the Israelites will remain many days<br>without king or prince,<br>Without sacrifice or sacred pillar,<br>without ephod or household gods. ^hosea-03-4
 
-5 Afterward the Israelites will turn back<br>and seek the LORD, their God,<br>and David, their king;<br>They will come trembling to the LORD<br>and to his bounty, in the last days. ^hosea-03-5
+5. Afterward the Israelites will turn back<br>and seek the LORD, their God,<br>and David, their king;<br>They will come trembling to the LORD<br>and to his bounty, in the last days. ^hosea-03-5
 
 \* (3:1] – [5) Just as the Lord is ready to take Israel back, Hosea takes his wife back. She must undergo a period of purification, just as Israel must experience purification before the restoration of the covenant relationship.
 

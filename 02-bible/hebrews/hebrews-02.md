@@ -22,43 +22,43 @@ description: Hebrews, Chapter 2
 
 **Exhortation to Faithfulness.**
 
-1 Therefore, we must attend all the more to what we have heard, so that we may not be carried away. ^hebrews-02-1
+1. Therefore, we must attend all the more to what we have heard, so that we may not be carried away. ^hebrews-02-1
 
-2 For if the word announced through angels proved firm, and every transgression and disobedience received its just recompense, ^hebrews-02-2
+2. For if the word announced through angels proved firm, and every transgression and disobedience received its just recompense, ^hebrews-02-2
 
-3 how shall we escape if we ignore so great a salvation? Announced originally through the Lord, it was confirmed for us by those who had heard. ^hebrews-02-3
+3. how shall we escape if we ignore so great a salvation? Announced originally through the Lord, it was confirmed for us by those who had heard. ^hebrews-02-3
 
-4 God added his testimony by signs, wonders, various acts of power, and distribution of the gifts of the holy Spirit according to his will. ^hebrews-02-4
+4. God added his testimony by signs, wonders, various acts of power, and distribution of the gifts of the holy Spirit according to his will. ^hebrews-02-4
 
 **Exaltation through Abasement.**
 
-5 For it was not to angels that he subjected the world to come, of which we are speaking. ^hebrews-02-5
+5. For it was not to angels that he subjected the world to come, of which we are speaking. ^hebrews-02-5
 
-6 Instead, someone has testified somewhere:<br>“What is man that you are mindful of him, or the son of man that you care for him? ^hebrews-02-6
+6. Instead, someone has testified somewhere:<br>“What is man that you are mindful of him, or the son of man that you care for him? ^hebrews-02-6
 
-7 You made him for a little while lower than the angels; you crowned him with glory and honor, ^hebrews-02-7
+7. You made him for a little while lower than the angels; you crowned him with glory and honor, ^hebrews-02-7
 
-8 subjecting all things under his feet.” In “subjecting” all things \[to him\], he left nothing not “subject to him.” Yet at present we do not see “all things subject to him,” ^hebrews-02-8
+8. subjecting all things under his feet.” In “subjecting” all things \[to him\], he left nothing not “subject to him.” Yet at present we do not see “all things subject to him,” ^hebrews-02-8
 
-9 but we do see Jesus “crowned with glory and honor” because he suffered death, he who “for a little while” was made “lower than the angels,” that by the grace of God he might taste death for everyone. ^hebrews-02-9
+9. but we do see Jesus “crowned with glory and honor” because he suffered death, he who “for a little while” was made “lower than the angels,” that by the grace of God he might taste death for everyone. ^hebrews-02-9
 
-10 For it was fitting that he, for whom and through whom all things exist, in bringing many children to glory, should make the leader to their salvation perfect through suffering. ^hebrews-02-10
+10. For it was fitting that he, for whom and through whom all things exist, in bringing many children to glory, should make the leader to their salvation perfect through suffering. ^hebrews-02-10
 
-11 He who consecrates and those who are being consecrated all have one origin. Therefore, he is not ashamed to call them “brothers,” ^hebrews-02-11
+11. He who consecrates and those who are being consecrated all have one origin. Therefore, he is not ashamed to call them “brothers,” ^hebrews-02-11
 
-12 saying: “I will proclaim your name to my brothers, in the midst of the assembly I will praise you”; ^hebrews-02-12
+12. saying: “I will proclaim your name to my brothers, in the midst of the assembly I will praise you”; ^hebrews-02-12
 
-13 and again: “I will put my trust in him”; and again: “Behold, I and the children God has given me.” ^hebrews-02-13
+13. and again: “I will put my trust in him”; and again: “Behold, I and the children God has given me.” ^hebrews-02-13
 
-14 Now since the children share in blood and flesh, he likewise shared in them, that through death he might destroy the one who has the power of death, that is, the devil, ^hebrews-02-14
+14. Now since the children share in blood and flesh, he likewise shared in them, that through death he might destroy the one who has the power of death, that is, the devil, ^hebrews-02-14
 
-15 and free those who through fear of death had been subject to slavery all their life. ^hebrews-02-15
+15. and free those who through fear of death had been subject to slavery all their life. ^hebrews-02-15
 
-16 Surely he did not help angels but rather the descendants of [[abraham|Abraham]]; ^hebrews-02-16
+16. Surely he did not help angels but rather the descendants of [[abraham|Abraham]]; ^hebrews-02-16
 
-17 therefore, he had to become like his brothers in every way, that he might be a merciful and faithful high priest before God to expiate the sins of the people. ^hebrews-02-17
+17. therefore, he had to become like his brothers in every way, that he might be a merciful and faithful high priest before God to expiate the sins of the people. ^hebrews-02-17
 
-18 Because he himself was tested through what he suffered, he is able to help those who are being tested. ^hebrews-02-18
+18. Because he himself was tested through what he suffered, he is able to help those who are being tested. ^hebrews-02-18
 
 \* (2:1] – [4) The author now makes a transition into exhortation, using an a fortiori argument (as at [Heb 7:21] – [22]; [9:13] – [14]; [10:28] – [29]; [12:25]). The word announced through angels ([Heb 2:2]), the Mosaic law, is contrasted with the more powerful word that Christians have received ([Heb 2:3] – [4]). Christ’s supremacy strengthens Christians against being carried away from their faith.
 

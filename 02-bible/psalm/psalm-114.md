@@ -20,21 +20,21 @@ description: Psalms, Psalm 114
 
 ## The Lord’s Wonders at the Exodus
 
-1 When Israel came forth from Egypt,<br>the house of Jacob from an alien people, ^psalm-114-1
+1. When Israel came forth from Egypt,<br>the house of Jacob from an alien people, ^psalm-114-1
 
-2 Judah became God’s sanctuary,<br>Israel, God’s domain. ^psalm-114-2
+2. Judah became God’s sanctuary,<br>Israel, God’s domain. ^psalm-114-2
 
-3 The sea saw and fled;<br>the Jordan turned back. ^psalm-114-3
+3. The sea saw and fled;<br>the Jordan turned back. ^psalm-114-3
 
-4 The mountains skipped like rams;<br>the hills, like lambs. ^psalm-114-4
+4. The mountains skipped like rams;<br>the hills, like lambs. ^psalm-114-4
 
-5 Why was it, sea, that you fled?<br>Jordan, that you turned back? ^psalm-114-5
+5. Why was it, sea, that you fled?<br>Jordan, that you turned back? ^psalm-114-5
 
-6 Mountains, that you skipped like rams?<br>You hills, like lambs? ^psalm-114-6
+6. Mountains, that you skipped like rams?<br>You hills, like lambs? ^psalm-114-6
 
-7 Tremble, earth, before the Lord,<br>before the God of Jacob, ^psalm-114-7
+7. Tremble, earth, before the Lord,<br>before the God of Jacob, ^psalm-114-7
 
-8 Who turned the rock into pools of water,<br>flint into a flowing spring. ^psalm-114-8
+8. Who turned the rock into pools of water,<br>flint into a flowing spring. ^psalm-114-8
 
 \* (Psalm 114) A hymn celebrating Israel’s escape from Egypt, journey through the wilderness, and entry into the promised land, and the miracles of nature that bore witness to God’s presence in their midst. In the perspective of the Psalm, the people proceed directly from Egypt into the promised land ([Ps 114:1] – [2]). Sea and Jordan, which stood like soldiers barring the people from their land, flee before the mighty God as the earth recoils from the battle ([Ps 114:3] – [4]). The poet taunts the natural elements as one taunts defeated enemies ([Ps 114:5] – [6]).
 

@@ -20,117 +20,117 @@ description: Acts of the Apostles, Chapter 13
 
 ## Chapter 13
 
-1 Now there were in the church at Antioch prophets and teachers: Barnabas, Symeon who was called Niger, Lucius of Cyrene, Manaen who was a close friend of Herod the tetrarch, and Saul. ^acts-of-the-apostles-13-1
+1. Now there were in the church at Antioch prophets and teachers: Barnabas, Symeon who was called Niger, Lucius of Cyrene, Manaen who was a close friend of Herod the tetrarch, and Saul. ^acts-of-the-apostles-13-1
 
-2 While they were worshiping the Lord and fasting, the holy Spirit said, “Set apart for me Barnabas and Saul for the work to which I have called them.” ^acts-of-the-apostles-13-2
+2. While they were worshiping the Lord and fasting, the holy Spirit said, “Set apart for me Barnabas and Saul for the work to which I have called them.” ^acts-of-the-apostles-13-2
 
-3 Then, completing their fasting and prayer, they laid hands on them and sent them off. ^acts-of-the-apostles-13-3
+3. Then, completing their fasting and prayer, they laid hands on them and sent them off. ^acts-of-the-apostles-13-3
 
 **First Mission Begins in Cyprus.**
 
-4 So they, sent forth by the holy Spirit, went down to Seleucia and from there sailed to Cyprus. ^acts-of-the-apostles-13-4
+4. So they, sent forth by the holy Spirit, went down to Seleucia and from there sailed to Cyprus. ^acts-of-the-apostles-13-4
 
-5 When they arrived in Salamis, they proclaimed the word of God in the Jewish synagogues. They had John also as their assistant. ^acts-of-the-apostles-13-5
+5. When they arrived in Salamis, they proclaimed the word of God in the Jewish synagogues. They had John also as their assistant. ^acts-of-the-apostles-13-5
 
-6 When they had traveled through the whole island as far as Paphos, they met a magician named Bar-Jesus who was a Jewish false prophet. ^acts-of-the-apostles-13-6
+6. When they had traveled through the whole island as far as Paphos, they met a magician named Bar-Jesus who was a Jewish false prophet. ^acts-of-the-apostles-13-6
 
-7 He was with the proconsul Sergius Paulus, a man of intelligence, who had summoned Barnabas and Saul and wanted to hear the word of God. ^acts-of-the-apostles-13-7
+7. He was with the proconsul Sergius Paulus, a man of intelligence, who had summoned Barnabas and Saul and wanted to hear the word of God. ^acts-of-the-apostles-13-7
 
-8 But Elymas the magician (for that is what his name means) opposed them in an attempt to turn the proconsul away from the faith. ^acts-of-the-apostles-13-8
+8. But Elymas the magician (for that is what his name means) opposed them in an attempt to turn the proconsul away from the faith. ^acts-of-the-apostles-13-8
 
-9 But Saul, also known as Paul, filled with the holy Spirit, looked intently at him ^acts-of-the-apostles-13-9
+9. But Saul, also known as Paul, filled with the holy Spirit, looked intently at him ^acts-of-the-apostles-13-9
 
-10 and said, “You son of the devil, you enemy of all that is right, full of every sort of deceit and fraud. Will you not stop twisting the straight paths of \[the\] Lord? ^acts-of-the-apostles-13-10
+10. and said, “You son of the devil, you enemy of all that is right, full of every sort of deceit and fraud. Will you not stop twisting the straight paths of \[the\] Lord? ^acts-of-the-apostles-13-10
 
-11 Even now the hand of the Lord is upon you. You will be blind, and unable to see the sun for a time.” Immediately a dark mist fell upon him, and he went about seeking people to lead him by the hand. ^acts-of-the-apostles-13-11
+11. Even now the hand of the Lord is upon you. You will be blind, and unable to see the sun for a time.” Immediately a dark mist fell upon him, and he went about seeking people to lead him by the hand. ^acts-of-the-apostles-13-11
 
-12 When the proconsul saw what had happened, he came to believe, for he was astonished by the teaching about the Lord. ^acts-of-the-apostles-13-12
+12. When the proconsul saw what had happened, he came to believe, for he was astonished by the teaching about the Lord. ^acts-of-the-apostles-13-12
 
 **Paul’s Arrival at Antioch in Pisidia.**
 
-13 From Paphos, Paul and his companions set sail and arrived at Perga in Pamphylia. But John left them and returned to Jerusalem. ^acts-of-the-apostles-13-13
+13. From Paphos, Paul and his companions set sail and arrived at Perga in Pamphylia. But John left them and returned to Jerusalem. ^acts-of-the-apostles-13-13
 
-14 They continued on from Perga and reached Antioch in Pisidia. On the sabbath they entered (into) the synagogue and took their seats. ^acts-of-the-apostles-13-14
+14. They continued on from Perga and reached Antioch in Pisidia. On the sabbath they entered (into) the synagogue and took their seats. ^acts-of-the-apostles-13-14
 
-15 After the reading of the law and the prophets, the synagogue officials sent word to them, “My brothers, if one of you has a word of exhortation for the people, please speak.” ^acts-of-the-apostles-13-15
+15. After the reading of the law and the prophets, the synagogue officials sent word to them, “My brothers, if one of you has a word of exhortation for the people, please speak.” ^acts-of-the-apostles-13-15
 
 **Paul’s Address in the Synagogue.**
 
-16 So Paul got up, motioned with his hand, and said, “Fellow Israelites and you others who are God-fearing, listen. ^acts-of-the-apostles-13-16
+16. So Paul got up, motioned with his hand, and said, “Fellow Israelites and you others who are God-fearing, listen. ^acts-of-the-apostles-13-16
 
-17 The God of this people Israel chose our ancestors and exalted the people during their sojourn in the land of Egypt. With uplifted arm he led them out of it ^acts-of-the-apostles-13-17
+17. The God of this people Israel chose our ancestors and exalted the people during their sojourn in the land of Egypt. With uplifted arm he led them out of it ^acts-of-the-apostles-13-17
 
-18 and for about forty years he put up with them in the desert. ^acts-of-the-apostles-13-18
+18. and for about forty years he put up with them in the desert. ^acts-of-the-apostles-13-18
 
-19 When he had destroyed seven nations in the land of Canaan, he gave them their land as an inheritance ^acts-of-the-apostles-13-19
+19. When he had destroyed seven nations in the land of Canaan, he gave them their land as an inheritance ^acts-of-the-apostles-13-19
 
-20 at the end of about four hundred and fifty years. After these things he provided judges up to Samuel \[the\] prophet. ^acts-of-the-apostles-13-20
+20. at the end of about four hundred and fifty years. After these things he provided judges up to Samuel \[the\] prophet. ^acts-of-the-apostles-13-20
 
-21 Then they asked for a king. God gave them Saul, son of Kish, a man from the tribe of Benjamin, for forty years. ^acts-of-the-apostles-13-21
+21. Then they asked for a king. God gave them Saul, son of Kish, a man from the tribe of Benjamin, for forty years. ^acts-of-the-apostles-13-21
 
-22 Then he removed him and raised up David as their king; of him he testified, ‘I have found David, son of Jesse, a man after my own heart; he will carry out my every wish.’ ^acts-of-the-apostles-13-22
+22. Then he removed him and raised up David as their king; of him he testified, ‘I have found David, son of Jesse, a man after my own heart; he will carry out my every wish.’ ^acts-of-the-apostles-13-22
 
-23 From this man’s descendants God, according to his promise, has brought to Israel a savior, Jesus. ^acts-of-the-apostles-13-23
+23. From this man’s descendants God, according to his promise, has brought to Israel a savior, Jesus. ^acts-of-the-apostles-13-23
 
-24 John heralded his coming by proclaiming a baptism of repentance to all the people of Israel; ^acts-of-the-apostles-13-24
+24. John heralded his coming by proclaiming a baptism of repentance to all the people of Israel; ^acts-of-the-apostles-13-24
 
-25 and as John was completing his course, he would say, ‘What do you suppose that I am? I am not he. Behold, one is coming after me; I am not worthy to unfasten the sandals of his feet.’ ^acts-of-the-apostles-13-25
+25. and as John was completing his course, he would say, ‘What do you suppose that I am? I am not he. Behold, one is coming after me; I am not worthy to unfasten the sandals of his feet.’ ^acts-of-the-apostles-13-25
 
-26 “My brothers, children of the family of [[abraham|Abraham]], and those others among you who are God-fearing, to us this word of salvation has been sent. ^acts-of-the-apostles-13-26
+26. “My brothers, children of the family of [[abraham|Abraham]], and those others among you who are God-fearing, to us this word of salvation has been sent. ^acts-of-the-apostles-13-26
 
-27 The inhabitants of Jerusalem and their leaders failed to recognize him, and by condemning him they fulfilled the oracles of the prophets that are read sabbath after sabbath. ^acts-of-the-apostles-13-27
+27. The inhabitants of Jerusalem and their leaders failed to recognize him, and by condemning him they fulfilled the oracles of the prophets that are read sabbath after sabbath. ^acts-of-the-apostles-13-27
 
-28 For even though they found no grounds for a death sentence, they asked Pilate to have him put to death, ^acts-of-the-apostles-13-28
+28. For even though they found no grounds for a death sentence, they asked Pilate to have him put to death, ^acts-of-the-apostles-13-28
 
-29 and when they had accomplished all that was written about him, they took him down from the tree and placed him in a tomb. ^acts-of-the-apostles-13-29
+29. and when they had accomplished all that was written about him, they took him down from the tree and placed him in a tomb. ^acts-of-the-apostles-13-29
 
-30 But God raised him from the dead, ^acts-of-the-apostles-13-30
+30. But God raised him from the dead, ^acts-of-the-apostles-13-30
 
-31 and for many days he appeared to those who had come up with him from Galilee to Jerusalem. These are \[now\] his witnesses before the people. ^acts-of-the-apostles-13-31
+31. and for many days he appeared to those who had come up with him from Galilee to Jerusalem. These are \[now\] his witnesses before the people. ^acts-of-the-apostles-13-31
 
-32 We ourselves are proclaiming this good news to you that what God promised our ancestors ^acts-of-the-apostles-13-32
+32. We ourselves are proclaiming this good news to you that what God promised our ancestors ^acts-of-the-apostles-13-32
 
-33 he has brought to fulfillment for us, (their) children, by raising up Jesus, as it is written in the second psalm, ‘You are my son; this day I have begotten you.’ ^acts-of-the-apostles-13-33
+33. he has brought to fulfillment for us, (their) children, by raising up Jesus, as it is written in the second psalm, ‘You are my son; this day I have begotten you.’ ^acts-of-the-apostles-13-33
 
-34 And that he raised him from the dead never to return to corruption he declared in this way, ‘I shall give you the benefits assured to David.’ ^acts-of-the-apostles-13-34
+34. And that he raised him from the dead never to return to corruption he declared in this way, ‘I shall give you the benefits assured to David.’ ^acts-of-the-apostles-13-34
 
-35 That is why he also says in another psalm, ‘You will not suffer your holy one to see corruption.’ ^acts-of-the-apostles-13-35
+35. That is why he also says in another psalm, ‘You will not suffer your holy one to see corruption.’ ^acts-of-the-apostles-13-35
 
-36 Now David, after he had served the will of God in his lifetime, fell asleep, was gathered to his ancestors, and did see corruption. ^acts-of-the-apostles-13-36
+36. Now David, after he had served the will of God in his lifetime, fell asleep, was gathered to his ancestors, and did see corruption. ^acts-of-the-apostles-13-36
 
-37 But the one whom God raised up did not see corruption. ^acts-of-the-apostles-13-37
+37. But the one whom God raised up did not see corruption. ^acts-of-the-apostles-13-37
 
-38 You must know, my brothers, that through him forgiveness of sins is being proclaimed to you, \[and\] in regard to everything from which you could not be justified under the law of Moses, ^acts-of-the-apostles-13-38
+38. You must know, my brothers, that through him forgiveness of sins is being proclaimed to you, \[and\] in regard to everything from which you could not be justified under the law of Moses, ^acts-of-the-apostles-13-38
 
-39 in him every believer is justified. ^acts-of-the-apostles-13-39
+39. in him every believer is justified. ^acts-of-the-apostles-13-39
 
-40 Be careful, then, that what was said in the prophets not come about: ^acts-of-the-apostles-13-40
+40. Be careful, then, that what was said in the prophets not come about: ^acts-of-the-apostles-13-40
 
-41 ‘Look on, you scoffers,<br>be amazed and disappear.<br>For I am doing a work in your days,<br>a work that you will never believe<br>even if someone tells you.’” ^acts-of-the-apostles-13-41
+41. ‘Look on, you scoffers,<br>be amazed and disappear.<br>For I am doing a work in your days,<br>a work that you will never believe<br>even if someone tells you.’” ^acts-of-the-apostles-13-41
 
-42 As they were leaving, they invited them to speak on these subjects the following sabbath. ^acts-of-the-apostles-13-42
+42. As they were leaving, they invited them to speak on these subjects the following sabbath. ^acts-of-the-apostles-13-42
 
-43 After the congregation had dispersed, many Jews and worshipers who were converts to Judaism followed Paul and Barnabas, who spoke to them and urged them to remain faithful to the grace of God. ^acts-of-the-apostles-13-43
+43. After the congregation had dispersed, many Jews and worshipers who were converts to Judaism followed Paul and Barnabas, who spoke to them and urged them to remain faithful to the grace of God. ^acts-of-the-apostles-13-43
 
 **Address to the Gentiles.**
 
-44 On the following sabbath almost the whole city gathered to hear the word of the Lord. ^acts-of-the-apostles-13-44
+44. On the following sabbath almost the whole city gathered to hear the word of the Lord. ^acts-of-the-apostles-13-44
 
-45 When the Jews saw the crowds, they were filled with jealousy and with violent abuse contradicted what Paul said. ^acts-of-the-apostles-13-45
+45. When the Jews saw the crowds, they were filled with jealousy and with violent abuse contradicted what Paul said. ^acts-of-the-apostles-13-45
 
-46 Both Paul and Barnabas spoke out boldly and said, “It was necessary that the word of God be spoken to you first, but since you reject it and condemn yourselves as unworthy of eternal life, we now turn to the Gentiles. ^acts-of-the-apostles-13-46
+46. Both Paul and Barnabas spoke out boldly and said, “It was necessary that the word of God be spoken to you first, but since you reject it and condemn yourselves as unworthy of eternal life, we now turn to the Gentiles. ^acts-of-the-apostles-13-46
 
-47 For so the Lord has commanded us, ‘I have made you a light to the Gentiles, that you may be an instrument of salvation to the ends of the earth.’” ^acts-of-the-apostles-13-47
+47. For so the Lord has commanded us, ‘I have made you a light to the Gentiles, that you may be an instrument of salvation to the ends of the earth.’” ^acts-of-the-apostles-13-47
 
-48 The Gentiles were delighted when they heard this and glorified the word of the Lord. All who were destined for eternal life came to believe, ^acts-of-the-apostles-13-48
+48. The Gentiles were delighted when they heard this and glorified the word of the Lord. All who were destined for eternal life came to believe, ^acts-of-the-apostles-13-48
 
-49 and the word of the Lord continued to spread through the whole region. ^acts-of-the-apostles-13-49
+49. and the word of the Lord continued to spread through the whole region. ^acts-of-the-apostles-13-49
 
-50 The Jews, however, incited the women of prominence who were worshipers and the leading men of the city, stirred up a persecution against Paul and Barnabas, and expelled them from their territory. ^acts-of-the-apostles-13-50
+50. The Jews, however, incited the women of prominence who were worshipers and the leading men of the city, stirred up a persecution against Paul and Barnabas, and expelled them from their territory. ^acts-of-the-apostles-13-50
 
-51 So they shook the dust from their feet in protest against them and went to Iconium. ^acts-of-the-apostles-13-51
+51. So they shook the dust from their feet in protest against them and went to Iconium. ^acts-of-the-apostles-13-51
 
-52 The disciples were filled with joy and the holy Spirit. ^acts-of-the-apostles-13-52
+52. The disciples were filled with joy and the holy Spirit. ^acts-of-the-apostles-13-52
 
 \* \[[13:1] – [3]\] The impulse for the first missionary effort in Asia Minor is ascribed to the prophets of the Antiochene community, under the inspiration of the holy Spirit. Just as the Jerusalem community had earlier been the center of missionary activity, so too Antioch becomes the center from which the missionaries Barnabas and Saul are sent out.
 

@@ -22,75 +22,75 @@ description: Jeremiah, Chapter 7
 
 **The Temple Sermon.**
 
-1 The word came to Jeremiah from the LORD: ^jeremiah-07-1
+1. The word came to Jeremiah from the LORD: ^jeremiah-07-1
 
-2 Stand at the gate of the house of the LORD and proclaim this message there: Hear the word of the LORD, all you of Judah who enter these gates to worship the LORD! ^jeremiah-07-2
+2. Stand at the gate of the house of the LORD and proclaim this message there: Hear the word of the LORD, all you of Judah who enter these gates to worship the LORD! ^jeremiah-07-2
 
-3 Thus says the LORD of hosts, the God of Israel: Reform your ways and your deeds so that I may dwell with you in this place. ^jeremiah-07-3
+3. Thus says the LORD of hosts, the God of Israel: Reform your ways and your deeds so that I may dwell with you in this place. ^jeremiah-07-3
 
-4 Do not put your trust in these deceptive words: “The temple of the LORD! The temple of the LORD! The temple of the LORD!” ^jeremiah-07-4
+4. Do not put your trust in these deceptive words: “The temple of the LORD! The temple of the LORD! The temple of the LORD!” ^jeremiah-07-4
 
-5 Only if you thoroughly reform your ways and your deeds; if each of you deals justly with your neighbor; ^jeremiah-07-5
+5. Only if you thoroughly reform your ways and your deeds; if each of you deals justly with your neighbor; ^jeremiah-07-5
 
-6 if you no longer oppress the alien, the orphan, and the widow; if you no longer shed innocent blood in this place or follow after other gods to your own harm, ^jeremiah-07-6
+6. if you no longer oppress the alien, the orphan, and the widow; if you no longer shed innocent blood in this place or follow after other gods to your own harm, ^jeremiah-07-6
 
-7 only then will I let you continue to dwell in this place, in the land I gave your ancestors long ago and forever. ^jeremiah-07-7
+7. only then will I let you continue to dwell in this place, in the land I gave your ancestors long ago and forever. ^jeremiah-07-7
 
-8 But look at you! You put your trust in deceptive words to your own loss! ^jeremiah-07-8
+8. But look at you! You put your trust in deceptive words to your own loss! ^jeremiah-07-8
 
-9 Do you think you can steal and murder, commit [[adultery]] and perjury, sacrifice to Baal, follow other gods that you do not know, ^jeremiah-07-9
+9. Do you think you can steal and murder, commit [[adultery]] and perjury, sacrifice to Baal, follow other gods that you do not know, ^jeremiah-07-9
 
-10 and then come and stand in my presence in this house, which bears my name, and say: “We are safe! We can commit all these abominations again!”? ^jeremiah-07-10
+10. and then come and stand in my presence in this house, which bears my name, and say: “We are safe! We can commit all these abominations again!”? ^jeremiah-07-10
 
-11 Has this house which bears my name become in your eyes a den of thieves? I have seen it for myself!—oracle of the LORD. ^jeremiah-07-11
+11. Has this house which bears my name become in your eyes a den of thieves? I have seen it for myself!—oracle of the LORD. ^jeremiah-07-11
 
-12 Go to my place at Shiloh, where I made my name dwell in the beginning. See what I did to it because of the wickedness of my people Israel. ^jeremiah-07-12
+12. Go to my place at Shiloh, where I made my name dwell in the beginning. See what I did to it because of the wickedness of my people Israel. ^jeremiah-07-12
 
-13 And now, because you have committed all these deeds—oracle of the LORD —because you did not listen, though I spoke to you untiringly, and because you did not answer, though I called you, ^jeremiah-07-13
+13. And now, because you have committed all these deeds—oracle of the LORD —because you did not listen, though I spoke to you untiringly, and because you did not answer, though I called you, ^jeremiah-07-13
 
-14 I will do to this house, which bears my name, in which you trust, and to the place which I gave you and your ancestors, exactly what I did to Shiloh. ^jeremiah-07-14
+14. I will do to this house, which bears my name, in which you trust, and to the place which I gave you and your ancestors, exactly what I did to Shiloh. ^jeremiah-07-14
 
-15 I will cast you out of my sight, as I cast away all your kindred, all the offspring of Ephraim. ^jeremiah-07-15
+15. I will cast you out of my sight, as I cast away all your kindred, all the offspring of Ephraim. ^jeremiah-07-15
 
 **Abuses in Worship.**
 
-16 You, now, must not intercede for this people! Do not raise a cry or prayer in their behalf! Do not press me, for I will not listen to you! ^jeremiah-07-16
+16. You, now, must not intercede for this people! Do not raise a cry or prayer in their behalf! Do not press me, for I will not listen to you! ^jeremiah-07-16
 
-17 Do you not see what they are doing in the cities of Judah, in the streets of Jerusalem? ^jeremiah-07-17
+17. Do you not see what they are doing in the cities of Judah, in the streets of Jerusalem? ^jeremiah-07-17
 
-18 The children gather wood, their fathers light the fire, and the women knead dough to make cakes for the Queen of Heaven, while libations are poured out to other gods—all to offend me! ^jeremiah-07-18
+18. The children gather wood, their fathers light the fire, and the women knead dough to make cakes for the Queen of Heaven, while libations are poured out to other gods—all to offend me! ^jeremiah-07-18
 
-19 Are they really offending me—oracle of the LORD —or rather themselves, to their own disgrace? ^jeremiah-07-19
+19. Are they really offending me—oracle of the LORD —or rather themselves, to their own disgrace? ^jeremiah-07-19
 
-20 Therefore, thus says the Lord G OD: my anger and my wrath will pour out upon this place, upon human being and beast, upon the trees of the field and the fruits of the earth; it will burn and not be quenched. ^jeremiah-07-20
+20. Therefore, thus says the Lord G OD: my anger and my wrath will pour out upon this place, upon human being and beast, upon the trees of the field and the fruits of the earth; it will burn and not be quenched. ^jeremiah-07-20
 
-21 Thus says the LORD of hosts, the God of Israel: Heap your burnt offerings upon your sacrifices; eat up the meat! ^jeremiah-07-21
+21. Thus says the LORD of hosts, the God of Israel: Heap your burnt offerings upon your sacrifices; eat up the meat! ^jeremiah-07-21
 
-22 In speaking to your ancestors on the day I brought them out of the land of Egypt, I gave them no command concerning burnt offering or sacrifice. ^jeremiah-07-22
+22. In speaking to your ancestors on the day I brought them out of the land of Egypt, I gave them no command concerning burnt offering or sacrifice. ^jeremiah-07-22
 
-23 This rather is what I commanded them: Listen to my voice; then I will be your God and you shall be my people. Walk exactly in the way I command you, so that you may prosper. ^jeremiah-07-23
+23. This rather is what I commanded them: Listen to my voice; then I will be your God and you shall be my people. Walk exactly in the way I command you, so that you may prosper. ^jeremiah-07-23
 
-24 But they did not listen to me, nor did they pay attention. They walked in the stubbornness of their evil hearts and turned their backs, not their faces, to me. ^jeremiah-07-24
+24. But they did not listen to me, nor did they pay attention. They walked in the stubbornness of their evil hearts and turned their backs, not their faces, to me. ^jeremiah-07-24
 
-25 From the day that your ancestors left the land of Egypt even to this day, I kept on sending all my servants the prophets to you. ^jeremiah-07-25
+25. From the day that your ancestors left the land of Egypt even to this day, I kept on sending all my servants the prophets to you. ^jeremiah-07-25
 
-26 Yet they have not listened to me nor have they paid attention; they have stiffened their necks and done worse than their ancestors. ^jeremiah-07-26
+26. Yet they have not listened to me nor have they paid attention; they have stiffened their necks and done worse than their ancestors. ^jeremiah-07-26
 
-27 When you speak all these words to them, they will not listen to you either. When you call to them, they will not answer you. ^jeremiah-07-27
+27. When you speak all these words to them, they will not listen to you either. When you call to them, they will not answer you. ^jeremiah-07-27
 
-28 Say to them: This is the nation which does not listen to the voice of the LORD, its God, or take correction. Faithfulness has disappeared; the word itself is banished from their speech. ^jeremiah-07-28
+28. Say to them: This is the nation which does not listen to the voice of the LORD, its God, or take correction. Faithfulness has disappeared; the word itself is banished from their speech. ^jeremiah-07-28
 
-29 Cut off your hair and throw it away!<br>on the heights raise a lament;<br>The LORD has indeed rejected and cast off<br>the generation that draws down his wrath. ^jeremiah-07-29
+29. Cut off your hair and throw it away!<br>on the heights raise a lament;<br>The LORD has indeed rejected and cast off<br>the generation that draws down his wrath. ^jeremiah-07-29
 
-30 The people of Judah have done what is evil in my eyes—oracle of the LORD. They have set up their detestable things in the house which bears my name, thereby defiling it. ^jeremiah-07-30
+30. The people of Judah have done what is evil in my eyes—oracle of the LORD. They have set up their detestable things in the house which bears my name, thereby defiling it. ^jeremiah-07-30
 
-31 In the Valley of Ben-hinnom they go on building the high places of Topheth to sacrifice their sons and daughters by fire, something I never commanded or considered. ^jeremiah-07-31
+31. In the Valley of Ben-hinnom they go on building the high places of Topheth to sacrifice their sons and daughters by fire, something I never commanded or considered. ^jeremiah-07-31
 
-32 Be assured! Days are coming—oracle of the LORD —when they will no longer say “Topheth” or “Valley of Ben-hinnom” but “Valley of Slaughter.” For want of space, Topheth will become burial ground. ^jeremiah-07-32
+32. Be assured! Days are coming—oracle of the LORD —when they will no longer say “Topheth” or “Valley of Ben-hinnom” but “Valley of Slaughter.” For want of space, Topheth will become burial ground. ^jeremiah-07-32
 
-33 The corpses of this people will be food for the birds of the sky and beasts of the earth, which no one will drive away. ^jeremiah-07-33
+33. The corpses of this people will be food for the birds of the sky and beasts of the earth, which no one will drive away. ^jeremiah-07-33
 
-34 I will silence the cry of joy, the cry of gladness, the voice of the bridegroom and the voice of the bride, in the cities of Judah and in the streets of Jerusalem; for the land will be turned to rubble. ^jeremiah-07-34
+34. I will silence the cry of joy, the cry of gladness, the voice of the bridegroom and the voice of the bride, in the cities of Judah and in the streets of Jerusalem; for the land will be turned to rubble. ^jeremiah-07-34
 
 \* (7:1] – [15) The Temple of the Lord will not guarantee safety against enemy invasion or any other misfortune.
 

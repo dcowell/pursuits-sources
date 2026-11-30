@@ -30,11 +30,11 @@ Paul, who is designated as the sole author at [Eph 1:1], is described in almost 
 
 The principal divisions of the Letter to the Ephesians are the following:
 
-1 Address ([1:1] – [14]) ^ephesians-00-1
-2 Unity of the Church in Christ ([1:15] – [2:22]) ^ephesians-00-2
-3 World Mission of the Church ([3:1] – [4:24]) ^ephesians-00-3
-4 Daily Conduct, an Expression of Unity ([4:25] – [6:20]) ^ephesians-00-4
-5 Conclusion ([6:21] – [24]) ^ephesians-00-5
+1. Address ([1:1] – [14]) ^ephesians-00-1
+2. Unity of the Church in Christ ([1:15] – [2:22]) ^ephesians-00-2
+3. World Mission of the Church ([3:1] – [4:24]) ^ephesians-00-3
+4. Daily Conduct, an Expression of Unity ([4:25] – [6:20]) ^ephesians-00-4
+5. Conclusion ([6:21] – [24]) ^ephesians-00-5
 
 # Ephesians – Chapter Index
 

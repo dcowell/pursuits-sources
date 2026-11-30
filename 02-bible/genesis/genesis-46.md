@@ -27,73 +27,73 @@ bible_chapter: "46"
 
 **Migration to Egypt.**
 
-1 Israel set out with all that was his. When he arrived at Beer-sheba, he offered sacrifices to the God of his father Isaac. ^genesis-46-1
+1. Israel set out with all that was his. When he arrived at Beer-sheba, he offered sacrifices to the God of his father Isaac. ^genesis-46-1
 
-2 There God, speaking to Israel in a vision by night, called: Jacob! Jacob! He answered, “Here I am.” ^genesis-46-2
+2. There God, speaking to Israel in a vision by night, called: Jacob! Jacob! He answered, “Here I am.” ^genesis-46-2
 
-3 Then he said: I am God, the God of your father. Do not be afraid to go down to Egypt, for there I will make you a great nation. ^genesis-46-3
+3. Then he said: I am God, the God of your father. Do not be afraid to go down to Egypt, for there I will make you a great nation. ^genesis-46-3
 
-4 I will go down to Egypt with you and I will also bring you back here, after Joseph has closed your eyes. ^genesis-46-4
+4. I will go down to Egypt with you and I will also bring you back here, after Joseph has closed your eyes. ^genesis-46-4
 
-5 So Jacob departed from Beer-sheba, and the sons of Israel put their father and their wives and children on the wagons that Pharaoh had sent to transport him. ^genesis-46-5
+5. So Jacob departed from Beer-sheba, and the sons of Israel put their father and their wives and children on the wagons that Pharaoh had sent to transport him. ^genesis-46-5
 
-6 They took with them their livestock and the possessions they had acquired in the land of Canaan. So Jacob and all his descendants came to Egypt. ^genesis-46-6
+6. They took with them their livestock and the possessions they had acquired in the land of Canaan. So Jacob and all his descendants came to Egypt. ^genesis-46-6
 
-7 His sons and his grandsons, his daughters and his granddaughters—all his descendants—he took with him to Egypt. ^genesis-46-7
+7. His sons and his grandsons, his daughters and his granddaughters—all his descendants—he took with him to Egypt. ^genesis-46-7
 
-8 These are the names of the Israelites, Jacob and his children, who came to Egypt.<br>Reuben, Jacob’s firstborn, ^genesis-46-8
+8. These are the names of the Israelites, Jacob and his children, who came to Egypt.<br>Reuben, Jacob’s firstborn, ^genesis-46-8
 
-9 and the sons of Reuben: Hanoch, Pallu, Hezron, and Carmi. ^genesis-46-9
+9. and the sons of Reuben: Hanoch, Pallu, Hezron, and Carmi. ^genesis-46-9
 
-10 The sons of Simeon: Jemuel, Jamin, Ohad, Jachin, Zohar, and Shaul, son of a Canaanite woman. ^genesis-46-10
+10. The sons of Simeon: Jemuel, Jamin, Ohad, Jachin, Zohar, and Shaul, son of a Canaanite woman. ^genesis-46-10
 
-11 The sons of Levi: Gershon, Kohath, and Merari. ^genesis-46-11
+11. The sons of Levi: Gershon, Kohath, and Merari. ^genesis-46-11
 
-12 The sons of Judah: Er, Onan, Shelah, Perez, and Zerah—but Er and Onan had died in the land of Canaan; and the sons of Perez were Hezron and Hamul. ^genesis-46-12
+12. The sons of Judah: Er, Onan, Shelah, Perez, and Zerah—but Er and Onan had died in the land of Canaan; and the sons of Perez were Hezron and Hamul. ^genesis-46-12
 
-13 The sons of Issachar: Tola, Puah, Jashub, and Shimron. ^genesis-46-13
+13. The sons of Issachar: Tola, Puah, Jashub, and Shimron. ^genesis-46-13
 
-14 The sons of Zebulun: Sered, Elon, and Jahleel. ^genesis-46-14
+14. The sons of Zebulun: Sered, Elon, and Jahleel. ^genesis-46-14
 
-15 These were the sons whom Leah bore to Jacob in Paddan-aram, along with his daughter Dinah—thirty-three persons in all, sons and daughters. ^genesis-46-15
+15. These were the sons whom Leah bore to Jacob in Paddan-aram, along with his daughter Dinah—thirty-three persons in all, sons and daughters. ^genesis-46-15
 
-16 The sons of Gad: Zephon, Haggi, Shuni, Ezbon, Eri, Arod, and Areli. ^genesis-46-16
+16. The sons of Gad: Zephon, Haggi, Shuni, Ezbon, Eri, Arod, and Areli. ^genesis-46-16
 
-17 The sons of Asher: Imnah, Ishvah, Ishvi, and Beriah, with their sister Serah; and the sons of Beriah: Heber and Malchiel. ^genesis-46-17
+17. The sons of Asher: Imnah, Ishvah, Ishvi, and Beriah, with their sister Serah; and the sons of Beriah: Heber and Malchiel. ^genesis-46-17
 
-18 These are the children of Zilpah, whom Laban had given to his daughter Leah; these she bore to Jacob—sixteen persons in all. ^genesis-46-18
+18. These are the children of Zilpah, whom Laban had given to his daughter Leah; these she bore to Jacob—sixteen persons in all. ^genesis-46-18
 
-19 The sons of Jacob’s wife Rachel: Joseph and Benjamin. ^genesis-46-19
+19. The sons of Jacob’s wife Rachel: Joseph and Benjamin. ^genesis-46-19
 
-20 In the land of Egypt Joseph became the father of Manasseh and Ephraim, whom Asenath, daughter of Potiphera, priest of Heliopolis, bore to him. ^genesis-46-20
+20. In the land of Egypt Joseph became the father of Manasseh and Ephraim, whom Asenath, daughter of Potiphera, priest of Heliopolis, bore to him. ^genesis-46-20
 
-21 The sons of Benjamin: Bela, Becher, Ashbel, Gera, Naaman, Ahiram, Shupham, Hupham, and Ard. ^genesis-46-21
+21. The sons of Benjamin: Bela, Becher, Ashbel, Gera, Naaman, Ahiram, Shupham, Hupham, and Ard. ^genesis-46-21
 
-22 These are the sons whom Rachel bore to Jacob—fourteen persons in all. ^genesis-46-22
+22. These are the sons whom Rachel bore to Jacob—fourteen persons in all. ^genesis-46-22
 
-23 The sons of Dan: Hushim. ^genesis-46-23
+23. The sons of Dan: Hushim. ^genesis-46-23
 
-24 The sons of Naphtali: Jahzeel, Guni, Jezer, and Shillem. ^genesis-46-24
+24. The sons of Naphtali: Jahzeel, Guni, Jezer, and Shillem. ^genesis-46-24
 
-25 These are the sons of Bilhah, whom Laban had given to his daughter Rachel; these she bore to Jacob—seven persons in all. ^genesis-46-25
+25. These are the sons of Bilhah, whom Laban had given to his daughter Rachel; these she bore to Jacob—seven persons in all. ^genesis-46-25
 
-26 Jacob’s people who came to Egypt—his direct descendants, not counting the wives of Jacob’s sons—numbered sixty-six persons in all. ^genesis-46-26
+26. Jacob’s people who came to Egypt—his direct descendants, not counting the wives of Jacob’s sons—numbered sixty-six persons in all. ^genesis-46-26
 
-27 Together with Joseph’s sons who were born to him in Egypt—two persons—all the people comprising the household of Jacob who had come to Egypt amounted to seventy persons in all. ^genesis-46-27
+27. Together with Joseph’s sons who were born to him in Egypt—two persons—all the people comprising the household of Jacob who had come to Egypt amounted to seventy persons in all. ^genesis-46-27
 
-28 Israel had sent Judah ahead to Joseph, so that he might meet him in Goshen. On his arrival in the region of Goshen, ^genesis-46-28
+28. Israel had sent Judah ahead to Joseph, so that he might meet him in Goshen. On his arrival in the region of Goshen, ^genesis-46-28
 
-29 Joseph prepared his chariot and went up to meet his father Israel in Goshen. As soon as Israel made his appearance, Joseph threw his arms around him and wept a long time on his shoulder. ^genesis-46-29
+29. Joseph prepared his chariot and went up to meet his father Israel in Goshen. As soon as Israel made his appearance, Joseph threw his arms around him and wept a long time on his shoulder. ^genesis-46-29
 
-30 And Israel said to Joseph, “At last I can die, now that I have seen for myself that you are still alive.” ^genesis-46-30
+30. And Israel said to Joseph, “At last I can die, now that I have seen for myself that you are still alive.” ^genesis-46-30
 
-31 Joseph then said to his brothers and his father’s household: “I will go up and inform Pharaoh, telling him: ‘My brothers and my father’s household, whose home is in the land of Canaan, have come to me. ^genesis-46-31
+31. Joseph then said to his brothers and his father’s household: “I will go up and inform Pharaoh, telling him: ‘My brothers and my father’s household, whose home is in the land of Canaan, have come to me. ^genesis-46-31
 
-32 The men are shepherds, having been owners of livestock; and they have brought with them their flocks and herds, as well as everything else they own.’ ^genesis-46-32
+32. The men are shepherds, having been owners of livestock; and they have brought with them their flocks and herds, as well as everything else they own.’ ^genesis-46-32
 
-33 So when Pharaoh summons you and asks what your occupation is, ^genesis-46-33
+33. So when Pharaoh summons you and asks what your occupation is, ^genesis-46-33
 
-34 you must answer, ‘We your servants, like our ancestors, have been owners of livestock from our youth until now,’ in order that you may stay in the region of Goshen, since all shepherds are abhorrent to the Egyptians.” ^genesis-46-34
+34. you must answer, ‘We your servants, like our ancestors, have been owners of livestock from our youth until now,’ in order that you may stay in the region of Goshen, since all shepherds are abhorrent to the Egyptians.” ^genesis-46-34
 
 \* (46:1] – [47:26) Jacob and his family settle in Egypt. Joseph’s economic policies.
 

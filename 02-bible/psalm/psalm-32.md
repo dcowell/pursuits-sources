@@ -24,39 +24,39 @@ Of David. A *maskil*.
 
 ### I
 
-1 Blessed is the one whose fault is removed,<br>whose sin is forgiven. ^psalm-32-1
+1. Blessed is the one whose fault is removed,<br>whose sin is forgiven. ^psalm-32-1
 
-2 Blessed is the man to whom the LORD imputes no guilt,<br>in whose spirit is no deceit. ^psalm-32-2
+2. Blessed is the man to whom the LORD imputes no guilt,<br>in whose spirit is no deceit. ^psalm-32-2
 
 ### II
 
-3 Because I kept silent, my bones wasted away;<br>I groaned all day long. ^psalm-32-3
+3. Because I kept silent, my bones wasted away;<br>I groaned all day long. ^psalm-32-3
 
-4 For day and night your hand was heavy upon me;<br>my strength withered as in dry summer heat. ^psalm-32-4
-
-*Selah*
-
-5 Then I declared my sin to you;<br>my guilt I did not hide.<br>I said, “I confess my transgression to the LORD,”<br>and you took away the guilt of my sin. ^psalm-32-5
+4. For day and night your hand was heavy upon me;<br>my strength withered as in dry summer heat. ^psalm-32-4
 
 *Selah*
 
-6 Therefore every loyal person should pray to you<br>in time of distress.<br>Though flood waters threaten,<br>they will never reach him. ^psalm-32-6
+5. Then I declared my sin to you;<br>my guilt I did not hide.<br>I said, “I confess my transgression to the LORD,”<br>and you took away the guilt of my sin. ^psalm-32-5
 
-7 You are my shelter; you guard me from distress;<br>with joyful shouts of deliverance you surround me. ^psalm-32-7
+*Selah*
+
+6. Therefore every loyal person should pray to you<br>in time of distress.<br>Though flood waters threaten,<br>they will never reach him. ^psalm-32-6
+
+7. You are my shelter; you guard me from distress;<br>with joyful shouts of deliverance you surround me. ^psalm-32-7
 
 *Selah*
 
 ### III
 
-8 I will instruct you and show you the way you should walk,<br>give you counsel with my eye upon you. ^psalm-32-8
+8. I will instruct you and show you the way you should walk,<br>give you counsel with my eye upon you. ^psalm-32-8
 
-9 Do not be like a horse or mule, without understanding;<br>with bit and bridle their temper is curbed,<br>else they will not come to you. ^psalm-32-9
+9. Do not be like a horse or mule, without understanding;<br>with bit and bridle their temper is curbed,<br>else they will not come to you. ^psalm-32-9
 
 ### IV
 
-10 Many are the sorrows of the wicked one,<br>but mercy surrounds the one who trusts in the LORD. ^psalm-32-10
+10. Many are the sorrows of the wicked one,<br>but mercy surrounds the one who trusts in the LORD. ^psalm-32-10
 
-11 Be glad in the LORD and rejoice, you righteous;<br>exult, all you upright of heart. ^psalm-32-11
+11. Be glad in the LORD and rejoice, you righteous;<br>exult, all you upright of heart. ^psalm-32-11
 
 \* (Psalm 32) An individual thanksgiving and the second of the seven Penitential Psalms (cf. [Ps 6]). The opening declaration—the forgiven are blessed ([Ps 32:1] – [2])—arises from the psalmist’s own experience. At one time the psalmist was stubborn and closed, a victim of sin’s power ([Ps 32:3] – [4]), and then became open to the forgiving God ([Ps 32:5] – [7]). Sin here, as often in the Bible, is not only the personal act of rebellion against God but also the consequences of that act—frustration and waning of vitality. Having been rescued, the psalmist can teach others the joys of justice and the folly of sin ([Ps 32:8] – [11]).
 

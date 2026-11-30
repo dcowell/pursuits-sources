@@ -20,75 +20,75 @@ description: Proverbs, Chapter 23
 
 ## Chapter 23
 
-1 When you sit down to dine with a ruler,<br>mark well the one who is before you; ^proverbs-23-1
+1. When you sit down to dine with a ruler,<br>mark well the one who is before you; ^proverbs-23-1
 
-2 Stick the knife in your gullet<br>if you have a ravenous appetite. ^proverbs-23-2
+2. Stick the knife in your gullet<br>if you have a ravenous appetite. ^proverbs-23-2
 
-3 Do not desire his delicacies;<br>it is food that deceives. ^proverbs-23-3
+3. Do not desire his delicacies;<br>it is food that deceives. ^proverbs-23-3
 
-4 Do not wear yourself out to gain wealth,<br>cease to be worried about it; ^proverbs-23-4
+4. Do not wear yourself out to gain wealth,<br>cease to be worried about it; ^proverbs-23-4
 
-5 When your glance flits to it, it is gone!<br>For assuredly it grows wings,<br>like the eagle that flies toward heaven. ^proverbs-23-5
+5. When your glance flits to it, it is gone!<br>For assuredly it grows wings,<br>like the eagle that flies toward heaven. ^proverbs-23-5
 
-6 Do not take food with unwilling hosts,<br>and do not desire their delicacies; ^proverbs-23-6
+6. Do not take food with unwilling hosts,<br>and do not desire their delicacies; ^proverbs-23-6
 
-7 For like something stuck in the throat is that food.<br>“Eat and drink,” they say to you,<br>but their hearts are not with you; ^proverbs-23-7
+7. For like something stuck in the throat is that food.<br>“Eat and drink,” they say to you,<br>but their hearts are not with you; ^proverbs-23-7
 
-8 The little you have eaten you will vomit up,<br>and you will have wasted your agreeable words. ^proverbs-23-8
+8. The little you have eaten you will vomit up,<br>and you will have wasted your agreeable words. ^proverbs-23-8
 
-9 Do not speak in the hearing of fools;<br>they will despise the wisdom of your words. ^proverbs-23-9
+9. Do not speak in the hearing of fools;<br>they will despise the wisdom of your words. ^proverbs-23-9
 
-10 Do not remove the ancient landmark,<br>nor invade the fields of the fatherless; ^proverbs-23-10
+10. Do not remove the ancient landmark,<br>nor invade the fields of the fatherless; ^proverbs-23-10
 
-11 For their redeemer is strong;<br>he will defend their cause against you. ^proverbs-23-11
+11. For their redeemer is strong;<br>he will defend their cause against you. ^proverbs-23-11
 
-12 Apply your heart to instruction,<br>and your ear to words of knowledge. ^proverbs-23-12
+12. Apply your heart to instruction,<br>and your ear to words of knowledge. ^proverbs-23-12
 
-13 Do not withhold discipline from youths;<br>if you beat them with the rod, they will not die. ^proverbs-23-13
+13. Do not withhold discipline from youths;<br>if you beat them with the rod, they will not die. ^proverbs-23-13
 
-14 Beat them with the rod,<br>and you will save them from Sheol. ^proverbs-23-14
+14. Beat them with the rod,<br>and you will save them from Sheol. ^proverbs-23-14
 
-15 My son, if your heart is wise,<br>my heart also will rejoice; ^proverbs-23-15
+15. My son, if your heart is wise,<br>my heart also will rejoice; ^proverbs-23-15
 
-16 And my inmost being will exult,<br>when your lips speak what is right. ^proverbs-23-16
+16. And my inmost being will exult,<br>when your lips speak what is right. ^proverbs-23-16
 
-17 Do not let your heart envy sinners,<br>but only those who always fear the LORD; ^proverbs-23-17
+17. Do not let your heart envy sinners,<br>but only those who always fear the LORD; ^proverbs-23-17
 
-18 For you will surely have a future,<br>and your hope will not be cut off. ^proverbs-23-18
+18. For you will surely have a future,<br>and your hope will not be cut off. ^proverbs-23-18
 
-19 Hear, my son, and be wise,<br>and guide your heart in the right way. ^proverbs-23-19
+19. Hear, my son, and be wise,<br>and guide your heart in the right way. ^proverbs-23-19
 
-20 Do not join with wine bibbers,<br>nor with those who glut themselves on meat. ^proverbs-23-20
+20. Do not join with wine bibbers,<br>nor with those who glut themselves on meat. ^proverbs-23-20
 
-21 For drunkards and gluttons come to poverty,<br>and lazing about clothes one in rags. ^proverbs-23-21
+21. For drunkards and gluttons come to poverty,<br>and lazing about clothes one in rags. ^proverbs-23-21
 
-22 Listen to your father who begot you,<br>do not despise your mother when she is old. ^proverbs-23-22
+22. Listen to your father who begot you,<br>do not despise your mother when she is old. ^proverbs-23-22
 
-23 Buy truth and do not sell:<br>wisdom, instruction, understanding! ^proverbs-23-23
+23. Buy truth and do not sell:<br>wisdom, instruction, understanding! ^proverbs-23-23
 
-24 The father of a just person will exult greatly;<br>whoever begets a wise son will rejoice in him. ^proverbs-23-24
+24. The father of a just person will exult greatly;<br>whoever begets a wise son will rejoice in him. ^proverbs-23-24
 
-25 Let your father and mother rejoice;<br>let her who bore you exult. ^proverbs-23-25
+25. Let your father and mother rejoice;<br>let her who bore you exult. ^proverbs-23-25
 
-26 My son, give me your heart,<br>and let your eyes keep to my ways, ^proverbs-23-26
+26. My son, give me your heart,<br>and let your eyes keep to my ways, ^proverbs-23-26
 
-27 For the harlot is a deep pit,<br>and the foreign woman a narrow well; ^proverbs-23-27
+27. For the harlot is a deep pit,<br>and the foreign woman a narrow well; ^proverbs-23-27
 
-28 Yes, she lies in wait like a robber,<br>and increases the number of the faithless. ^proverbs-23-28
+28. Yes, she lies in wait like a robber,<br>and increases the number of the faithless. ^proverbs-23-28
 
-29 Who scream? Who shout?<br>Who have strife? Who have anxiety?<br>Who have wounds for nothing?<br>Who have bleary eyes? ^proverbs-23-29
+29. Who scream? Who shout?<br>Who have strife? Who have anxiety?<br>Who have wounds for nothing?<br>Who have bleary eyes? ^proverbs-23-29
 
-30 Whoever linger long over wine,<br>whoever go around quaffing wine. ^proverbs-23-30
+30. Whoever linger long over wine,<br>whoever go around quaffing wine. ^proverbs-23-30
 
-31 Do not look on the wine when it is red,<br>when it sparkles in the cup.<br>It goes down smoothly, ^proverbs-23-31
+31. Do not look on the wine when it is red,<br>when it sparkles in the cup.<br>It goes down smoothly, ^proverbs-23-31
 
-32 but in the end it bites like a serpent,<br>and stings like an adder. ^proverbs-23-32
+32. but in the end it bites like a serpent,<br>and stings like an adder. ^proverbs-23-32
 
-33 Your eyes behold strange sights,<br>and your heart utters incoherent things; ^proverbs-23-33
+33. Your eyes behold strange sights,<br>and your heart utters incoherent things; ^proverbs-23-33
 
-34 You are like one sleeping on the high seas,<br>sprawled at the top of the mast. ^proverbs-23-34
+34. You are like one sleeping on the high seas,<br>sprawled at the top of the mast. ^proverbs-23-34
 
-35 “They struck me, but it did not pain me;<br>they beat me, but I did not feel it.<br>When can I get up,<br>when can I go out and get more?” ^proverbs-23-35
+35. “They struck me, but it did not pain me;<br>they beat me, but I did not feel it.<br>When can I get up,<br>when can I go out and get more?” ^proverbs-23-35
 
 \* (23:1] – [9) Four admonitions for someone aspiring to be a sage: be careful about advancing your career by socializing with the great (vv. [1] – [3]); avoid greed (vv. [4] – [5]); do not force yourself on an unwilling host (vv. [6] – [8]); do not waste your wisdom on those who cannot profit from it (v. [9]).
 

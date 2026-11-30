@@ -22,129 +22,129 @@ description: Luke, Chapter 23
 
 **Jesus Before Pilate.**
 
-1 Then the whole assembly of them arose and brought him before Pilate. ^luke-23-1
+1. Then the whole assembly of them arose and brought him before Pilate. ^luke-23-1
 
-2 They brought charges against him, saying, “We found this man misleading our people; he opposes the payment of taxes to Caesar and maintains that he is the Messiah, a king.” ^luke-23-2
+2. They brought charges against him, saying, “We found this man misleading our people; he opposes the payment of taxes to Caesar and maintains that he is the Messiah, a king.” ^luke-23-2
 
-3 Pilate asked him, “Are you the king of the Jews?” He said to him in reply, “You say so.” ^luke-23-3
+3. Pilate asked him, “Are you the king of the Jews?” He said to him in reply, “You say so.” ^luke-23-3
 
-4 Pilate then addressed the chief priests and the crowds, “I find this man not guilty.” ^luke-23-4
+4. Pilate then addressed the chief priests and the crowds, “I find this man not guilty.” ^luke-23-4
 
-5 But they were adamant and said, “He is inciting the people with his teaching throughout all Judea, from Galilee where he began even to here.” ^luke-23-5
+5. But they were adamant and said, “He is inciting the people with his teaching throughout all Judea, from Galilee where he began even to here.” ^luke-23-5
 
 **Jesus Before Herod.**
 
-6 On hearing this Pilate asked if the man was a Galilean; ^luke-23-6
+6. On hearing this Pilate asked if the man was a Galilean; ^luke-23-6
 
-7 and upon learning that he was under Herod’s jurisdiction, he sent him to Herod who was in Jerusalem at that time. ^luke-23-7
+7. and upon learning that he was under Herod’s jurisdiction, he sent him to Herod who was in Jerusalem at that time. ^luke-23-7
 
-8 Herod was very glad to see Jesus; he had been wanting to see him for a long time, for he had heard about him and had been hoping to see him perform some sign. ^luke-23-8
+8. Herod was very glad to see Jesus; he had been wanting to see him for a long time, for he had heard about him and had been hoping to see him perform some sign. ^luke-23-8
 
-9 He questioned him at length, but he gave him no answer. ^luke-23-9
+9. He questioned him at length, but he gave him no answer. ^luke-23-9
 
-10 The chief priests and scribes, meanwhile, stood by accusing him harshly. ^luke-23-10
+10. The chief priests and scribes, meanwhile, stood by accusing him harshly. ^luke-23-10
 
-11 \[Even\] Herod and his soldiers treated him contemptuously and mocked him, and after clothing him in resplendent garb, he sent him back to Pilate. ^luke-23-11
+11. \[Even\] Herod and his soldiers treated him contemptuously and mocked him, and after clothing him in resplendent garb, he sent him back to Pilate. ^luke-23-11
 
-12 Herod and Pilate became friends that very day, even though they had been enemies formerly. ^luke-23-12
+12. Herod and Pilate became friends that very day, even though they had been enemies formerly. ^luke-23-12
 
-13 Pilate then summoned the chief priests, the rulers, and the people ^luke-23-13
+13. Pilate then summoned the chief priests, the rulers, and the people ^luke-23-13
 
-14 and said to them, “You brought this man to me and accused him of inciting the people to revolt. I have conducted my investigation in your presence and have not found this man guilty of the charges you have brought against him, ^luke-23-14
+14. and said to them, “You brought this man to me and accused him of inciting the people to revolt. I have conducted my investigation in your presence and have not found this man guilty of the charges you have brought against him, ^luke-23-14
 
-15 nor did Herod, for he sent him back to us. So no capital crime has been committed by him. ^luke-23-15
+15. nor did Herod, for he sent him back to us. So no capital crime has been committed by him. ^luke-23-15
 
-16 Therefore I shall have him flogged and then release him.” ^luke-23-16
+16. Therefore I shall have him flogged and then release him.” ^luke-23-16
 
-17 * ^luke-23-17
+17. * ^luke-23-17
 
 **The Sentence of Death.**
 
-18 But all together they shouted out, “Away with this man! Release Barabbas to us.” ^luke-23-18
+18. But all together they shouted out, “Away with this man! Release Barabbas to us.” ^luke-23-18
 
-19 (Now Barabbas had been imprisoned for a rebellion that had taken place in the city and for murder.) ^luke-23-19
+19. (Now Barabbas had been imprisoned for a rebellion that had taken place in the city and for murder.) ^luke-23-19
 
-20 Again Pilate addressed them, still wishing to release Jesus, ^luke-23-20
+20. Again Pilate addressed them, still wishing to release Jesus, ^luke-23-20
 
-21 but they continued their shouting, “Crucify him! Crucify him!” ^luke-23-21
+21. but they continued their shouting, “Crucify him! Crucify him!” ^luke-23-21
 
-22 Pilate addressed them a third time, “What evil has this man done? I found him guilty of no capital crime. Therefore I shall have him flogged and then release him.” ^luke-23-22
+22. Pilate addressed them a third time, “What evil has this man done? I found him guilty of no capital crime. Therefore I shall have him flogged and then release him.” ^luke-23-22
 
-23 With loud shouts, however, they persisted in calling for his crucifixion, and their voices prevailed. ^luke-23-23
+23. With loud shouts, however, they persisted in calling for his crucifixion, and their voices prevailed. ^luke-23-23
 
-24 The verdict of Pilate was that their demand should be granted. ^luke-23-24
+24. The verdict of Pilate was that their demand should be granted. ^luke-23-24
 
-25 So he released the man who had been imprisoned for rebellion and murder, for whom they asked, and he handed Jesus over to them to deal with as they wished. ^luke-23-25
+25. So he released the man who had been imprisoned for rebellion and murder, for whom they asked, and he handed Jesus over to them to deal with as they wished. ^luke-23-25
 
 **The Way of the Cross.**
 
-26 As they led him away they took hold of a certain Simon, a Cyrenian, who was coming in from the country; and after laying the cross on him, they made him carry it behind Jesus. ^luke-23-26
+26. As they led him away they took hold of a certain Simon, a Cyrenian, who was coming in from the country; and after laying the cross on him, they made him carry it behind Jesus. ^luke-23-26
 
-27 A large crowd of people followed Jesus, including many women who mourned and lamented him. ^luke-23-27
+27. A large crowd of people followed Jesus, including many women who mourned and lamented him. ^luke-23-27
 
-28 Jesus turned to them and said, “Daughters of Jerusalem, do not weep for me; weep instead for yourselves and for your children, ^luke-23-28
+28. Jesus turned to them and said, “Daughters of Jerusalem, do not weep for me; weep instead for yourselves and for your children, ^luke-23-28
 
-29 for indeed, the days are coming when people will say, ‘Blessed are the barren, the wombs that never bore and the breasts that never nursed.’ ^luke-23-29
+29. for indeed, the days are coming when people will say, ‘Blessed are the barren, the wombs that never bore and the breasts that never nursed.’ ^luke-23-29
 
-30 At that time people will say to the mountains, ‘Fall upon us!’ and to the hills, ‘Cover us!’ ^luke-23-30
+30. At that time people will say to the mountains, ‘Fall upon us!’ and to the hills, ‘Cover us!’ ^luke-23-30
 
-31 for if these things are done when the wood is green what will happen when it is dry?” ^luke-23-31
+31. for if these things are done when the wood is green what will happen when it is dry?” ^luke-23-31
 
-32 Now two others, both criminals, were led away with him to be executed. ^luke-23-32
+32. Now two others, both criminals, were led away with him to be executed. ^luke-23-32
 
 **The Crucifixion.**
 
-33 When they came to the place called the Skull, they crucified him and the criminals there, one on his right, the other on his left. ^luke-23-33
+33. When they came to the place called the Skull, they crucified him and the criminals there, one on his right, the other on his left. ^luke-23-33
 
-34 \[Then Jesus said, “Father, forgive them, they know not what they do.”\] They divided his garments by casting lots. ^luke-23-34
+34. \[Then Jesus said, “Father, forgive them, they know not what they do.”\] They divided his garments by casting lots. ^luke-23-34
 
-35 The people stood by and watched; the rulers, meanwhile, sneered at him and said, “He saved others, let him save himself if he is the chosen one, the Messiah of God.” ^luke-23-35
+35. The people stood by and watched; the rulers, meanwhile, sneered at him and said, “He saved others, let him save himself if he is the chosen one, the Messiah of God.” ^luke-23-35
 
-36 Even the soldiers jeered at him. As they approached to offer him wine ^luke-23-36
+36. Even the soldiers jeered at him. As they approached to offer him wine ^luke-23-36
 
-37 they called out, “If you are King of the Jews, save yourself.” ^luke-23-37
+37. they called out, “If you are King of the Jews, save yourself.” ^luke-23-37
 
-38 Above him there was an inscription that read, “This is the King of the Jews.” ^luke-23-38
+38. Above him there was an inscription that read, “This is the King of the Jews.” ^luke-23-38
 
-39 Now one of the criminals hanging there reviled Jesus, saying, “Are you not the Messiah? Save yourself and us.” ^luke-23-39
+39. Now one of the criminals hanging there reviled Jesus, saying, “Are you not the Messiah? Save yourself and us.” ^luke-23-39
 
-40 The other, however, rebuking him, said in reply, “Have you no fear of God, for you are subject to the same condemnation? ^luke-23-40
+40. The other, however, rebuking him, said in reply, “Have you no fear of God, for you are subject to the same condemnation? ^luke-23-40
 
-41 And indeed, we have been condemned justly, for the sentence we received corresponds to our crimes, but this man has done nothing criminal.” ^luke-23-41
+41. And indeed, we have been condemned justly, for the sentence we received corresponds to our crimes, but this man has done nothing criminal.” ^luke-23-41
 
-42 Then he said, “Jesus, remember me when you come into your kingdom.” ^luke-23-42
+42. Then he said, “Jesus, remember me when you come into your kingdom.” ^luke-23-42
 
-43 He replied to him, “Amen, I say to you, today you will be with me in Paradise.” ^luke-23-43
+43. He replied to him, “Amen, I say to you, today you will be with me in Paradise.” ^luke-23-43
 
 **The Death of Jesus.**
 
-44 It was now about noon and darkness came over the whole land until three in the afternoon ^luke-23-44
+44. It was now about noon and darkness came over the whole land until three in the afternoon ^luke-23-44
 
-45 because of an eclipse of the sun. Then the veil of the temple was torn down the middle. ^luke-23-45
+45. because of an eclipse of the sun. Then the veil of the temple was torn down the middle. ^luke-23-45
 
-46 Jesus cried out in a loud voice, “Father, into your hands I commend my spirit”; and when he had said this he breathed his last. ^luke-23-46
+46. Jesus cried out in a loud voice, “Father, into your hands I commend my spirit”; and when he had said this he breathed his last. ^luke-23-46
 
-47 The centurion who witnessed what had happened glorified God and said, “This man was innocent beyond doubt.” ^luke-23-47
+47. The centurion who witnessed what had happened glorified God and said, “This man was innocent beyond doubt.” ^luke-23-47
 
-48 When all the people who had gathered for this spectacle saw what had happened, they returned home beating their breasts; ^luke-23-48
+48. When all the people who had gathered for this spectacle saw what had happened, they returned home beating their breasts; ^luke-23-48
 
-49 but all his acquaintances stood at a distance, including the women who had followed him from Galilee and saw these events. ^luke-23-49
+49. but all his acquaintances stood at a distance, including the women who had followed him from Galilee and saw these events. ^luke-23-49
 
 **The Burial of Jesus.**
 
-50 Now there was a virtuous and righteous man named Joseph who, though he was a member of the council, ^luke-23-50
+50. Now there was a virtuous and righteous man named Joseph who, though he was a member of the council, ^luke-23-50
 
-51 had not consented to their plan of action. He came from the Jewish town of Arimathea and was awaiting the kingdom of God. ^luke-23-51
+51. had not consented to their plan of action. He came from the Jewish town of Arimathea and was awaiting the kingdom of God. ^luke-23-51
 
-52 He went to Pilate and asked for the body of Jesus. ^luke-23-52
+52. He went to Pilate and asked for the body of Jesus. ^luke-23-52
 
-53 After he had taken the body down, he wrapped it in a linen cloth and laid him in a rock-hewn tomb in which no one had yet been buried. ^luke-23-53
+53. After he had taken the body down, he wrapped it in a linen cloth and laid him in a rock-hewn tomb in which no one had yet been buried. ^luke-23-53
 
-54 It was the day of preparation, and the sabbath was about to begin. ^luke-23-54
+54. It was the day of preparation, and the sabbath was about to begin. ^luke-23-54
 
-55 The women who had come from Galilee with him followed behind, and when they had seen the tomb and the way in which his body was laid in it, ^luke-23-55
+55. The women who had come from Galilee with him followed behind, and when they had seen the tomb and the way in which his body was laid in it, ^luke-23-55
 
-56 they returned and prepared spices and perfumed oils. Then they rested on the sabbath according to the commandment. ^luke-23-56
+56. they returned and prepared spices and perfumed oils. Then they rested on the sabbath according to the commandment. ^luke-23-56
 
 \* (23:1] – [5], [13] – [25) Twice Jesus is brought before Pilate in Luke’s account, and each time Pilate explicitly declares Jesus innocent of any wrongdoing (([[luke-23|Lk 23]]:4], [14], [22]). This stress on the innocence of Jesus before the Roman authorities is also characteristic of John’s gospel ([Jn 18:38]; [19:4], [6]). Luke presents the Jerusalem Jewish leaders as the ones who force the hand of the Roman authorities (([[luke-23|Lk 23]]:1] – [2], [5], [10], [13], [18], [21], [23] – [25]).
 

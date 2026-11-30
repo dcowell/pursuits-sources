@@ -22,25 +22,25 @@ description: Ezekiel, Chapter 2
 
 **Eating of the Scroll.**
 
-1 The voice said to me: Son of man, stand up! I wish to speak to you. ^ezekiel-02-1
+1. The voice said to me: Son of man, stand up! I wish to speak to you. ^ezekiel-02-1
 
-2 As he spoke to me, the spirit entered into me and set me on my feet, and I heard the one who was speaking ^ezekiel-02-2
+2. As he spoke to me, the spirit entered into me and set me on my feet, and I heard the one who was speaking ^ezekiel-02-2
 
-3 say to me: Son of man, I am sending you to the Israelites, a nation of rebels who have rebelled against me; they and their ancestors have been in revolt against me to this very day. ^ezekiel-02-3
+3. say to me: Son of man, I am sending you to the Israelites, a nation of rebels who have rebelled against me; they and their ancestors have been in revolt against me to this very day. ^ezekiel-02-3
 
-4 Their children are bold of face and stubborn of heart—to them I am sending you. You shall say to them: Thus says the Lord G OD. ^ezekiel-02-4
+4. Their children are bold of face and stubborn of heart—to them I am sending you. You shall say to them: Thus says the Lord G OD. ^ezekiel-02-4
 
-5 And whether they hear or resist—they are a rebellious house—they shall know that a prophet has been among them. ^ezekiel-02-5
+5. And whether they hear or resist—they are a rebellious house—they shall know that a prophet has been among them. ^ezekiel-02-5
 
-6 But as for you, son of man, do not fear them or their words. Do not fear, even though there are briers or thorns and you sit among scorpions. Do not be afraid of their words or be terrified by their looks for they are a rebellious house. ^ezekiel-02-6
+6. But as for you, son of man, do not fear them or their words. Do not fear, even though there are briers or thorns and you sit among scorpions. Do not be afraid of their words or be terrified by their looks for they are a rebellious house. ^ezekiel-02-6
 
-7 You must speak my words to them, whether they hear or resist, because they are rebellious. ^ezekiel-02-7
+7. You must speak my words to them, whether they hear or resist, because they are rebellious. ^ezekiel-02-7
 
-8 But you, son of man, hear me when I speak to you and do not rebel like this rebellious house. Open your mouth and eat what I am giving you. ^ezekiel-02-8
+8. But you, son of man, hear me when I speak to you and do not rebel like this rebellious house. Open your mouth and eat what I am giving you. ^ezekiel-02-8
 
-9 It was then I saw a hand stretched out to me; in it was a written scroll. ^ezekiel-02-9
+9. It was then I saw a hand stretched out to me; in it was a written scroll. ^ezekiel-02-9
 
-10 He unrolled it before me; it was covered with writing front and back. Written on it was: Lamentation, wailing, woe! ^ezekiel-02-10
+10. He unrolled it before me; it was covered with writing front and back. Written on it was: Lamentation, wailing, woe! ^ezekiel-02-10
 
 \* (2:1) Son of man: in Hebrew, “son/daughter of…” is a common idiom expressing affiliation in a group; in this case, “a human being.” The title is God’s habitual way of addressing the prophet throughout this book, probably used to emphasize the separation of the divine and the human.
 

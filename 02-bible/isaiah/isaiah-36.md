@@ -22,49 +22,49 @@ description: Isaiah, Chapter 36
 
 **Invasion of Sennacherib.**
 
-1 In the fourteenth year of King Hezekiah, Sennacherib, king of Assyria, went up against all the fortified cities of Judah and captured them. ^isaiah-36-1
+1. In the fourteenth year of King Hezekiah, Sennacherib, king of Assyria, went up against all the fortified cities of Judah and captured them. ^isaiah-36-1
 
-2 From Lachish the king of Assyria sent his commander with a great army to King Hezekiah in Jerusalem. When he stopped at the conduit of the upper pool, on the highway of the fuller’s field, ^isaiah-36-2
+2. From Lachish the king of Assyria sent his commander with a great army to King Hezekiah in Jerusalem. When he stopped at the conduit of the upper pool, on the highway of the fuller’s field, ^isaiah-36-2
 
-3 there came out to him the master of the palace, Eliakim, son of Hilkiah, and Shebna the scribe, and the chancellor, Joah, son of Asaph. ^isaiah-36-3
+3. there came out to him the master of the palace, Eliakim, son of Hilkiah, and Shebna the scribe, and the chancellor, Joah, son of Asaph. ^isaiah-36-3
 
-4 The commander said to them, “Tell Hezekiah: Thus says the great king, the king of Assyria: On what do you base this trust of yours? ^isaiah-36-4
+4. The commander said to them, “Tell Hezekiah: Thus says the great king, the king of Assyria: On what do you base this trust of yours? ^isaiah-36-4
 
-5 Do you think mere words substitute for strategy and might in war? In whom, then, do you place your trust, that you rebel against me? ^isaiah-36-5
+5. Do you think mere words substitute for strategy and might in war? In whom, then, do you place your trust, that you rebel against me? ^isaiah-36-5
 
-6 Do you trust in Egypt, that broken reed of a staff which pierces the hand of anyone who leans on it? That is what Pharaoh, king of Egypt, is to all who trust in him. ^isaiah-36-6
+6. Do you trust in Egypt, that broken reed of a staff which pierces the hand of anyone who leans on it? That is what Pharaoh, king of Egypt, is to all who trust in him. ^isaiah-36-6
 
-7 Or do you say to me: It is in the LORD, our God, we trust? Is it not he whose high places and altars Hezekiah has removed, commanding Judah and Jerusalem, ‘Worship before this altar’? ^isaiah-36-7
+7. Or do you say to me: It is in the LORD, our God, we trust? Is it not he whose high places and altars Hezekiah has removed, commanding Judah and Jerusalem, ‘Worship before this altar’? ^isaiah-36-7
 
-8 “Now, make a wager with my lord, the king of Assyria: I will give you two thousand horses, if you are able to put riders on them. ^isaiah-36-8
+8. “Now, make a wager with my lord, the king of Assyria: I will give you two thousand horses, if you are able to put riders on them. ^isaiah-36-8
 
-9 How then can you turn back even a captain, one of the least servants of my lord, trusting, as you do, in Egypt for chariots and horses? ^isaiah-36-9
+9. How then can you turn back even a captain, one of the least servants of my lord, trusting, as you do, in Egypt for chariots and horses? ^isaiah-36-9
 
-10 Did I come up to destroy this land without the LORD? The LORD himself said to me, Go up and destroy that land!” ^isaiah-36-10
+10. Did I come up to destroy this land without the LORD? The LORD himself said to me, Go up and destroy that land!” ^isaiah-36-10
 
-11 Then Eliakim and Shebna and Joah said to the commander, “Please speak to your servants in Aramaic; we understand it. Do not speak to us in the language of Judah within earshot of the people who are on the wall.” ^isaiah-36-11
+11. Then Eliakim and Shebna and Joah said to the commander, “Please speak to your servants in Aramaic; we understand it. Do not speak to us in the language of Judah within earshot of the people who are on the wall.” ^isaiah-36-11
 
-12 But the commander replied, “Was it to your lord and to you that my lord sent me to speak these words? Was it not rather to those sitting on the wall, who, with you, will have to eat their own excrement and drink their own urine?” ^isaiah-36-12
+12. But the commander replied, “Was it to your lord and to you that my lord sent me to speak these words? Was it not rather to those sitting on the wall, who, with you, will have to eat their own excrement and drink their own urine?” ^isaiah-36-12
 
-13 Then the commander stepped forward and cried out in a loud voice in the language of Judah, “Listen to the words of the great king, the king of Assyria. ^isaiah-36-13
+13. Then the commander stepped forward and cried out in a loud voice in the language of Judah, “Listen to the words of the great king, the king of Assyria. ^isaiah-36-13
 
-14 Thus says the king: Do not let Hezekiah deceive you, for he cannot rescue you. ^isaiah-36-14
+14. Thus says the king: Do not let Hezekiah deceive you, for he cannot rescue you. ^isaiah-36-14
 
-15 And do not let Hezekiah induce you to trust in the LORD, saying, ‘The LORD will surely rescue us, and this city will not be handed over to the king of Assyria.’ ^isaiah-36-15
+15. And do not let Hezekiah induce you to trust in the LORD, saying, ‘The LORD will surely rescue us, and this city will not be handed over to the king of Assyria.’ ^isaiah-36-15
 
-16 Do not listen to Hezekiah, for thus says the king of Assyria:<br>Make peace with me<br>and surrender to me!<br>Eat, each of you, from your vine,<br>each from your own fig tree.<br>Drink water, each from your own well, ^isaiah-36-16
+16. Do not listen to Hezekiah, for thus says the king of Assyria:<br>Make peace with me<br>and surrender to me!<br>Eat, each of you, from your vine,<br>each from your own fig tree.<br>Drink water, each from your own well, ^isaiah-36-16
 
-17 until I arrive and take you<br>to a land like your own,<br>A land of grain and wine,<br>a land of bread and vineyards. ^isaiah-36-17
+17. until I arrive and take you<br>to a land like your own,<br>A land of grain and wine,<br>a land of bread and vineyards. ^isaiah-36-17
 
-18 Do not let Hezekiah seduce you by saying, ‘The LORD will rescue us.’ Has any of the gods of the nations rescued his land from the power of the king of Assyria? ^isaiah-36-18
+18. Do not let Hezekiah seduce you by saying, ‘The LORD will rescue us.’ Has any of the gods of the nations rescued his land from the power of the king of Assyria? ^isaiah-36-18
 
-19 Where are the gods of Hamath and Arpad? Where are the gods of Sepharvaim? Where are the gods of Samaria? Have they saved Samaria from my power? ^isaiah-36-19
+19. Where are the gods of Hamath and Arpad? Where are the gods of Sepharvaim? Where are the gods of Samaria? Have they saved Samaria from my power? ^isaiah-36-19
 
-20 Who among all the gods of these lands ever rescued their land from my power, that the LORD should save Jerusalem from my power?” ^isaiah-36-20
+20. Who among all the gods of these lands ever rescued their land from my power, that the LORD should save Jerusalem from my power?” ^isaiah-36-20
 
-21 But they remained silent and did not answer at all, for the king’s command was, “Do not answer him.” ^isaiah-36-21
+21. But they remained silent and did not answer at all, for the king’s command was, “Do not answer him.” ^isaiah-36-21
 
-22 Then the master of the palace, Eliakim, son of Hilkiah, Shebna the scribe, and the chancellor Joah, son of Asaph, came to Hezekiah with their garments torn, and reported to him the words of the commander. ^isaiah-36-22
+22. Then the master of the palace, Eliakim, son of Hilkiah, Shebna the scribe, and the chancellor Joah, son of Asaph, came to Hezekiah with their garments torn, and reported to him the words of the commander. ^isaiah-36-22
 
 \* (36:1] – [39:8) Except for [38:9] – [20] (Hezekiah’s prayer of thanksgiving), this historical appendix describing the siege, etc., is paralleled in [[2-kings-18|2 Kgs 18]]:13 – [20:19], which, however, has certain details proper to itself. The events are also reflected in the cuneiform inscriptions of Sennacherib.
 

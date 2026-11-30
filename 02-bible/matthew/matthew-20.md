@@ -22,79 +22,79 @@ description: Matthew, Chapter 20
 
 **The Workers in the Vineyard.**
 
-1 “The kingdom of heaven is like a landowner who went out at dawn to hire laborers for his vineyard. ^matthew-20-1
+1. “The kingdom of heaven is like a landowner who went out at dawn to hire laborers for his vineyard. ^matthew-20-1
 
-2 After agreeing with them for the usual daily wage, he sent them into his vineyard. ^matthew-20-2
+2. After agreeing with them for the usual daily wage, he sent them into his vineyard. ^matthew-20-2
 
-3 Going out about nine o’clock, he saw others standing idle in the marketplace, ^matthew-20-3
+3. Going out about nine o’clock, he saw others standing idle in the marketplace, ^matthew-20-3
 
-4 and he said to them, ‘You too go into my vineyard, and I will give you what is just.’ ^matthew-20-4
+4. and he said to them, ‘You too go into my vineyard, and I will give you what is just.’ ^matthew-20-4
 
-5 So they went off. \[And\] he went out again around noon, and around three o’clock, and did likewise. ^matthew-20-5
+5. So they went off. \[And\] he went out again around noon, and around three o’clock, and did likewise. ^matthew-20-5
 
-6 Going out about five o’clock, he found others standing around, and said to them, ‘Why do you stand here idle all day?’ ^matthew-20-6
+6. Going out about five o’clock, he found others standing around, and said to them, ‘Why do you stand here idle all day?’ ^matthew-20-6
 
-7 They answered, ‘Because no one has hired us.’ He said to them, ‘You too go into my vineyard.’ ^matthew-20-7
+7. They answered, ‘Because no one has hired us.’ He said to them, ‘You too go into my vineyard.’ ^matthew-20-7
 
-8 When it was evening the owner of the vineyard said to his foreman, ‘Summon the laborers and give them their pay, beginning with the last and ending with the first.’ ^matthew-20-8
+8. When it was evening the owner of the vineyard said to his foreman, ‘Summon the laborers and give them their pay, beginning with the last and ending with the first.’ ^matthew-20-8
 
-9 When those who had started about five o’clock came, each received the usual daily wage. ^matthew-20-9
+9. When those who had started about five o’clock came, each received the usual daily wage. ^matthew-20-9
 
-10 So when the first came, they thought that they would receive more, but each of them also got the usual wage. ^matthew-20-10
+10. So when the first came, they thought that they would receive more, but each of them also got the usual wage. ^matthew-20-10
 
-11 And on receiving it they grumbled against the landowner, ^matthew-20-11
+11. And on receiving it they grumbled against the landowner, ^matthew-20-11
 
-12 saying, ‘These last ones worked only one hour, and you have made them equal to us, who bore the day’s burden and the heat.’ ^matthew-20-12
+12. saying, ‘These last ones worked only one hour, and you have made them equal to us, who bore the day’s burden and the heat.’ ^matthew-20-12
 
-13 He said to one of them in reply, ‘My friend, I am not cheating you. Did you not agree with me for the usual daily wage? ^matthew-20-13
+13. He said to one of them in reply, ‘My friend, I am not cheating you. Did you not agree with me for the usual daily wage? ^matthew-20-13
 
-14 Take what is yours and go. What if I wish to give this last one the same as you? ^matthew-20-14
+14. Take what is yours and go. What if I wish to give this last one the same as you? ^matthew-20-14
 
-15 \[Or\] am I not free to do as I wish with my own money? Are you envious because I am generous?’ ^matthew-20-15
+15. \[Or\] am I not free to do as I wish with my own money? Are you envious because I am generous?’ ^matthew-20-15
 
-16 Thus, the last will be first, and the first will be last.” ^matthew-20-16
+16. Thus, the last will be first, and the first will be last.” ^matthew-20-16
 
 **The Third Prediction of the Passion.**
 
-17 As Jesus was going up to Jerusalem, he took the twelve \[disciples\] aside by themselves, and said to them on the way, ^matthew-20-17
+17. As Jesus was going up to Jerusalem, he took the twelve \[disciples\] aside by themselves, and said to them on the way, ^matthew-20-17
 
-18 “Behold, we are going up to Jerusalem, and the Son of Man will be handed over to the chief priests and the scribes, and they will condemn him to death, ^matthew-20-18
+18. “Behold, we are going up to Jerusalem, and the Son of Man will be handed over to the chief priests and the scribes, and they will condemn him to death, ^matthew-20-18
 
-19 and hand him over to the Gentiles to be mocked and scourged and crucified, and he will be raised on the third day.” ^matthew-20-19
+19. and hand him over to the Gentiles to be mocked and scourged and crucified, and he will be raised on the third day.” ^matthew-20-19
 
 **The Request of James and John.**
 
-20 Then the mother of the sons of Zebedee approached him with her sons and did him homage, wishing to ask him for something. ^matthew-20-20
+20. Then the mother of the sons of Zebedee approached him with her sons and did him homage, wishing to ask him for something. ^matthew-20-20
 
-21 He said to her, “What do you wish?” She answered him, “Command that these two sons of mine sit, one at your right and the other at your left, in your kingdom.” ^matthew-20-21
+21. He said to her, “What do you wish?” She answered him, “Command that these two sons of mine sit, one at your right and the other at your left, in your kingdom.” ^matthew-20-21
 
-22 Jesus said in reply, “You do not know what you are asking. Can you drink the cup that I am going to drink?” They said to him, “We can.” ^matthew-20-22
+22. Jesus said in reply, “You do not know what you are asking. Can you drink the cup that I am going to drink?” They said to him, “We can.” ^matthew-20-22
 
-23 He replied, “My cup you will indeed drink, but to sit at my right and at my left \[, this\] is not mine to give but is for those for whom it has been prepared by my Father.” ^matthew-20-23
+23. He replied, “My cup you will indeed drink, but to sit at my right and at my left \[, this\] is not mine to give but is for those for whom it has been prepared by my Father.” ^matthew-20-23
 
-24 When the ten heard this, they became indignant at the two brothers. ^matthew-20-24
+24. When the ten heard this, they became indignant at the two brothers. ^matthew-20-24
 
-25 But Jesus summoned them and said, “You know that the rulers of the Gentiles lord it over them, and the great ones make their authority over them felt. ^matthew-20-25
+25. But Jesus summoned them and said, “You know that the rulers of the Gentiles lord it over them, and the great ones make their authority over them felt. ^matthew-20-25
 
-26 But it shall not be so among you. Rather, whoever wishes to be great among you shall be your servant; ^matthew-20-26
+26. But it shall not be so among you. Rather, whoever wishes to be great among you shall be your servant; ^matthew-20-26
 
-27 whoever wishes to be first among you shall be your slave. ^matthew-20-27
+27. whoever wishes to be first among you shall be your slave. ^matthew-20-27
 
-28 Just so, the Son of Man did not come to be served but to serve and to give his life as a ransom for many.” ^matthew-20-28
+28. Just so, the Son of Man did not come to be served but to serve and to give his life as a ransom for many.” ^matthew-20-28
 
 **The Healing of Two Blind Men.**
 
-29 As they left Jericho, a great crowd followed him. ^matthew-20-29
+29. As they left Jericho, a great crowd followed him. ^matthew-20-29
 
-30 Two blind men were sitting by the roadside, and when they heard that Jesus was passing by, they cried out, “\[Lord,\] Son of David, have pity on us!” ^matthew-20-30
+30. Two blind men were sitting by the roadside, and when they heard that Jesus was passing by, they cried out, “\[Lord,\] Son of David, have pity on us!” ^matthew-20-30
 
-31 The crowd warned them to be silent, but they called out all the more, “Lord, Son of David, have pity on us!” ^matthew-20-31
+31. The crowd warned them to be silent, but they called out all the more, “Lord, Son of David, have pity on us!” ^matthew-20-31
 
-32 Jesus stopped and called them and said, “What do you want me to do for you?” ^matthew-20-32
+32. Jesus stopped and called them and said, “What do you want me to do for you?” ^matthew-20-32
 
-33 They answered him, “Lord, let our eyes be opened.” ^matthew-20-33
+33. They answered him, “Lord, let our eyes be opened.” ^matthew-20-33
 
-34 Moved with pity, Jesus touched their eyes. Immediately they received their sight, and followed him. ^matthew-20-34
+34. Moved with pity, Jesus touched their eyes. Immediately they received their sight, and followed him. ^matthew-20-34
 
 \* (20:1] – [16) This parable is peculiar to Matthew. It is difficult to know whether the evangelist composed it or received it as part of his traditional material and, if the latter is the case, what its original reference was. In its present context its close association with ([[matthew-19|Mt 19]]:30] suggests that its teaching is the equality of all the disciples in the reward of inheriting eternal life.
 

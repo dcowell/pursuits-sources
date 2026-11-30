@@ -22,59 +22,59 @@ description: Leviticus, Chapter 20
 
 **Penalties for Various Sins.**
 
-1 The LORD said to Moses: ^leviticus-20-1
+1. The LORD said to Moses: ^leviticus-20-1
 
-2 Tell the Israelites: Anyone, whether an Israelite or an alien residing in Israel, who gives offspring to Molech shall be put to death. The people of the land shall stone that person. ^leviticus-20-2
+2. Tell the Israelites: Anyone, whether an Israelite or an alien residing in Israel, who gives offspring to Molech shall be put to death. The people of the land shall stone that person. ^leviticus-20-2
 
-3 I myself will turn against and cut off that individual from among the people; for in the giving of offspring to Molech, my sanctuary was defiled and my holy name was profaned. ^leviticus-20-3
+3. I myself will turn against and cut off that individual from among the people; for in the giving of offspring to Molech, my sanctuary was defiled and my holy name was profaned. ^leviticus-20-3
 
-4 If the people of the land condone the giving of offspring to Molech, by failing to put the wrongdoer to death, ^leviticus-20-4
+4. If the people of the land condone the giving of offspring to Molech, by failing to put the wrongdoer to death, ^leviticus-20-4
 
-5 I myself will turn against that individual and his or her family, and I will cut off from their people both the wrongdoer and all who follow this person by prostituting themselves with Molech. ^leviticus-20-5
+5. I myself will turn against that individual and his or her family, and I will cut off from their people both the wrongdoer and all who follow this person by prostituting themselves with Molech. ^leviticus-20-5
 
-6 Should anyone turn to ghosts and spirits and prostitute oneself with them, I will turn against that person and cut such a one off from among the people. ^leviticus-20-6
+6. Should anyone turn to ghosts and spirits and prostitute oneself with them, I will turn against that person and cut such a one off from among the people. ^leviticus-20-6
 
-7 Sanctify yourselves, then, and be holy; for I, the LORD, your God, am holy. ^leviticus-20-7
+7. Sanctify yourselves, then, and be holy; for I, the LORD, your God, am holy. ^leviticus-20-7
 
-8 Be careful, therefore, to observe my statutes. I, the LORD, make you holy. ^leviticus-20-8
+8. Be careful, therefore, to observe my statutes. I, the LORD, make you holy. ^leviticus-20-8
 
-9 Anyone who curses father or mother shall be put to death; and having cursed father or mother, such a one will bear the bloodguilt. ^leviticus-20-9
+9. Anyone who curses father or mother shall be put to death; and having cursed father or mother, such a one will bear the bloodguilt. ^leviticus-20-9
 
-10 If a man commits [[adultery|Adultery]] with his neighbor’s wife, both the adulterer and the adulteress shall be put to death. ^leviticus-20-10
+10. If a man commits [[adultery|Adultery]] with his neighbor’s wife, both the adulterer and the adulteress shall be put to death. ^leviticus-20-10
 
-11 If a man disgraces his father by lying with his father’s wife, the two of them shall be put to death; their bloodguilt is upon them. ^leviticus-20-11
+11. If a man disgraces his father by lying with his father’s wife, the two of them shall be put to death; their bloodguilt is upon them. ^leviticus-20-11
 
-12 If a man lies with his daughter-in-law, both of them shall be put to death; they have done what is perverse; their bloodguilt is upon them. ^leviticus-20-12
+12. If a man lies with his daughter-in-law, both of them shall be put to death; they have done what is perverse; their bloodguilt is upon them. ^leviticus-20-12
 
-13 If a man lies with a male as with a woman, they have committed an abomination; the two of them shall be put to death; their bloodguilt is upon them. ^leviticus-20-13
+13. If a man lies with a male as with a woman, they have committed an abomination; the two of them shall be put to death; their bloodguilt is upon them. ^leviticus-20-13
 
-14 If a man marries a woman and her mother also, that is shameful conduct; the man and the two women as well shall be burned to death, so that shamefulness may not be found among you. ^leviticus-20-14
+14. If a man marries a woman and her mother also, that is shameful conduct; the man and the two women as well shall be burned to death, so that shamefulness may not be found among you. ^leviticus-20-14
 
-15 If a man has sexual relations with an animal, the man shall be put to death, and you shall kill the animal. ^leviticus-20-15
+15. If a man has sexual relations with an animal, the man shall be put to death, and you shall kill the animal. ^leviticus-20-15
 
-16 If a woman goes up to any animal to mate with it, you shall kill the woman and the animal; they shall both be put to death; their bloodguilt is upon them. ^leviticus-20-16
+16. If a woman goes up to any animal to mate with it, you shall kill the woman and the animal; they shall both be put to death; their bloodguilt is upon them. ^leviticus-20-16
 
-17 If a man marries his sister, his father’s daughter or his mother’s daughter, and they have intercourse with each other, that is disgraceful; they shall be publicly cut off from the people; the man shall bear the penalty of having had intercourse with his own sister. ^leviticus-20-17
+17. If a man marries his sister, his father’s daughter or his mother’s daughter, and they have intercourse with each other, that is disgraceful; they shall be publicly cut off from the people; the man shall bear the penalty of having had intercourse with his own sister. ^leviticus-20-17
 
-18 If a man lies with a woman during her menstrual period and has intercourse with her, he has laid bare the source of her flow and she has uncovered it. The two of them shall be cut off from the people. ^leviticus-20-18
+18. If a man lies with a woman during her menstrual period and has intercourse with her, he has laid bare the source of her flow and she has uncovered it. The two of them shall be cut off from the people. ^leviticus-20-18
 
-19 You shall not have intercourse with your mother’s sister or your father’s sister, because that dishonors one’s own flesh; they shall bear their penalty. ^leviticus-20-19
+19. You shall not have intercourse with your mother’s sister or your father’s sister, because that dishonors one’s own flesh; they shall bear their penalty. ^leviticus-20-19
 
-20 If a man lies with his uncle’s wife, he disgraces his uncle; they shall bear the penalty; they shall die childless. ^leviticus-20-20
+20. If a man lies with his uncle’s wife, he disgraces his uncle; they shall bear the penalty; they shall die childless. ^leviticus-20-20
 
-21 If a man takes his brother’s wife, it is severe defilement and he has disgraced his brother; they shall be childless. ^leviticus-20-21
+21. If a man takes his brother’s wife, it is severe defilement and he has disgraced his brother; they shall be childless. ^leviticus-20-21
 
-22 Be careful to observe all my statutes and all my decrees; otherwise the land where I am bringing you to dwell will vomit you out. ^leviticus-20-22
+22. Be careful to observe all my statutes and all my decrees; otherwise the land where I am bringing you to dwell will vomit you out. ^leviticus-20-22
 
-23 Do not conform, therefore, to the customs of the nations whom I am driving out of your way, because all these things that they have done have filled me with disgust for them. ^leviticus-20-23
+23. Do not conform, therefore, to the customs of the nations whom I am driving out of your way, because all these things that they have done have filled me with disgust for them. ^leviticus-20-23
 
-24 But to you I have said: You shall take possession of their land. I am giving it to you to possess, a land flowing with milk and honey. I, the LORD, am your God, who have set you apart from other peoples. ^leviticus-20-24
+24. But to you I have said: You shall take possession of their land. I am giving it to you to possess, a land flowing with milk and honey. I, the LORD, am your God, who have set you apart from other peoples. ^leviticus-20-24
 
-25 You, too, must set apart, then, the clean animals from the unclean, and the clean birds from the unclean, so that you do not make yourselves detestable through any beast or bird or any creature which creeps on the ground that I have set apart for you as unclean. ^leviticus-20-25
+25. You, too, must set apart, then, the clean animals from the unclean, and the clean birds from the unclean, so that you do not make yourselves detestable through any beast or bird or any creature which creeps on the ground that I have set apart for you as unclean. ^leviticus-20-25
 
-26 To me, therefore, you shall be holy; for I, the LORD, am holy, and I have set you apart from other peoples to be my own. ^leviticus-20-26
+26. To me, therefore, you shall be holy; for I, the LORD, am holy, and I have set you apart from other peoples to be my own. ^leviticus-20-26
 
-27 A man or a woman who acts as a medium or clairvoyant shall be put to death. They shall be stoned to death; their bloodguilt is upon them. ^leviticus-20-27
+27. A man or a woman who acts as a medium or clairvoyant shall be put to death. They shall be stoned to death; their bloodguilt is upon them. ^leviticus-20-27
 
 \* (20:1] – [5) The term Molech may refer to a deity, perhaps with an underworld association, and the activity forbidden here may be connected with divination. Cf. [Dt 18:10]; [[2-kings-17|2 Kgs 17]]:17; [21:6]. In the kingdom of Judah the cult appears to have been practiced in the Valley of Hinnom, just outside Jerusalem on the west and south ([[2-kings-23|2 Kgs 23]]:10; [Jer 32:35]).
 

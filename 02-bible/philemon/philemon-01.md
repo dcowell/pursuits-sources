@@ -22,61 +22,61 @@ description: Philemon, the Letter to Philemon
 
 **Address and Greeting.**
 
-1 Paul, a prisoner for Christ Jesus, and Timothy our brother, to Philemon, our beloved and our co-worker, ^philemon-01-1
+1. Paul, a prisoner for Christ Jesus, and Timothy our brother, to Philemon, our beloved and our co-worker, ^philemon-01-1
 
-2 to Apphia our sister, to Archippus our fellow soldier, and to the church at your house. ^philemon-01-2
+2. to Apphia our sister, to Archippus our fellow soldier, and to the church at your house. ^philemon-01-2
 
-3 Grace to you and peace from God our Father and the Lord Jesus Christ. ^philemon-01-3
+3. Grace to you and peace from God our Father and the Lord Jesus Christ. ^philemon-01-3
 
 **Thanksgiving.**
 
-4 I give thanks to my God always, remembering you in my prayers, ^philemon-01-4
+4. I give thanks to my God always, remembering you in my prayers, ^philemon-01-4
 
-5 as I hear of the love and the faith you have in the Lord Jesus and for all the holy ones, ^philemon-01-5
+5. as I hear of the love and the faith you have in the Lord Jesus and for all the holy ones, ^philemon-01-5
 
-6 so that your partnership in the faith may become effective in recognizing every good there is in us that leads to Christ. ^philemon-01-6
+6. so that your partnership in the faith may become effective in recognizing every good there is in us that leads to Christ. ^philemon-01-6
 
 **Plea for Onesimus.**
 
-7 For I have experienced much joy and encouragement from your love, because the hearts of the holy ones have been refreshed by you, brother. ^philemon-01-7
+7. For I have experienced much joy and encouragement from your love, because the hearts of the holy ones have been refreshed by you, brother. ^philemon-01-7
 
-8 Therefore, although I have the full right in Christ to order you to do what is proper, ^philemon-01-8
+8. Therefore, although I have the full right in Christ to order you to do what is proper, ^philemon-01-8
 
-9 I rather urge you out of love, being as I am, Paul, an old man, and now also a prisoner for Christ Jesus. ^philemon-01-9
+9. I rather urge you out of love, being as I am, Paul, an old man, and now also a prisoner for Christ Jesus. ^philemon-01-9
 
-10 I urge you on behalf of my child Onesimus, whose father I have become in my imprisonment, ^philemon-01-10
+10. I urge you on behalf of my child Onesimus, whose father I have become in my imprisonment, ^philemon-01-10
 
-11 who was once useless to you but is now useful to \[both\] you and me. ^philemon-01-11
+11. who was once useless to you but is now useful to \[both\] you and me. ^philemon-01-11
 
-12 I am sending him, that is, my own heart, back to you. ^philemon-01-12
+12. I am sending him, that is, my own heart, back to you. ^philemon-01-12
 
-13 I should have liked to retain him for myself, so that he might serve me on your behalf in my imprisonment for the gospel, ^philemon-01-13
+13. I should have liked to retain him for myself, so that he might serve me on your behalf in my imprisonment for the gospel, ^philemon-01-13
 
-14 but I did not want to do anything without your consent, so that the good you do might not be forced but voluntary. ^philemon-01-14
+14. but I did not want to do anything without your consent, so that the good you do might not be forced but voluntary. ^philemon-01-14
 
-15 Perhaps this is why he was away from you for a while, that you might have him back forever, ^philemon-01-15
+15. Perhaps this is why he was away from you for a while, that you might have him back forever, ^philemon-01-15
 
-16 no longer as a slave but more than a slave, a brother, beloved especially to me, but even more so to you, as a man and in the Lord. ^philemon-01-16
+16. no longer as a slave but more than a slave, a brother, beloved especially to me, but even more so to you, as a man and in the Lord. ^philemon-01-16
 
-17 So if you regard me as a partner, welcome him as you would me. ^philemon-01-17
+17. So if you regard me as a partner, welcome him as you would me. ^philemon-01-17
 
-18 And if he has done you any injustice or owes you anything, charge it to me. ^philemon-01-18
+18. And if he has done you any injustice or owes you anything, charge it to me. ^philemon-01-18
 
-19 I, Paul, write this in my own hand: I will pay. May I not tell you that you owe me your very self. ^philemon-01-19
+19. I, Paul, write this in my own hand: I will pay. May I not tell you that you owe me your very self. ^philemon-01-19
 
-20 Yes, brother, may I profit from you in the Lord. Refresh my heart in Christ. ^philemon-01-20
+20. Yes, brother, may I profit from you in the Lord. Refresh my heart in Christ. ^philemon-01-20
 
-21 With trust in your compliance I write to you, knowing that you will do even more than I say. ^philemon-01-21
+21. With trust in your compliance I write to you, knowing that you will do even more than I say. ^philemon-01-21
 
-22 At the same time prepare a guest room for me, for I hope to be granted to you through your prayers. ^philemon-01-22
+22. At the same time prepare a guest room for me, for I hope to be granted to you through your prayers. ^philemon-01-22
 
 **Final Greetings.**
 
-23 Epaphras, my fellow prisoner in Christ Jesus, greets you, ^philemon-01-23
+23. Epaphras, my fellow prisoner in Christ Jesus, greets you, ^philemon-01-23
 
-24 as well as Mark, Aristarchus, Demas, and Luke, my co-workers. ^philemon-01-24
+24. as well as Mark, Aristarchus, Demas, and Luke, my co-workers. ^philemon-01-24
 
-25 The grace of the Lord Jesus Christ be with your spirit. ^philemon-01-25
+25. The grace of the Lord Jesus Christ be with your spirit. ^philemon-01-25
 
 \* (1) Prisoner: as often elsewhere (cf. Romans, 1 Corinthians, Galatians especially), the second word in Greek enunciates the theme and sets the tone of the letter. Here it is the prisoner appealing rather than the apostle commanding.
 

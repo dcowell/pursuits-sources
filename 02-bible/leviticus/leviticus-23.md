@@ -22,103 +22,103 @@ description: Leviticus, Chapter 23
 
 **Holy Days.**
 
-1 The LORD said to Moses: ^leviticus-23-1
+1. The LORD said to Moses: ^leviticus-23-1
 
-2 Speak to the Israelites and tell them: The following are the festivals of the LORD, which you shall declare holy days. These are my festivals: ^leviticus-23-2
+2. Speak to the Israelites and tell them: The following are the festivals of the LORD, which you shall declare holy days. These are my festivals: ^leviticus-23-2
 
-3 For six days work may be done; but the seventh day is a sabbath of complete rest, a declared holy day; you shall do no work. It is the LORD’s sabbath wherever you dwell. ^leviticus-23-3
+3. For six days work may be done; but the seventh day is a sabbath of complete rest, a declared holy day; you shall do no work. It is the LORD’s sabbath wherever you dwell. ^leviticus-23-3
 
 **Passover.**
 
-4 These are the festivals of the LORD, holy days which you shall declare at their proper time. ^leviticus-23-4
+4. These are the festivals of the LORD, holy days which you shall declare at their proper time. ^leviticus-23-4
 
-5 The Passover of the LORD falls on the fourteenth day of the first month, at the evening twilight. ^leviticus-23-5
+5. The Passover of the LORD falls on the fourteenth day of the first month, at the evening twilight. ^leviticus-23-5
 
-6 The fifteenth day of this month is the LORD’s feast of Unleavened Bread. For seven days you shall eat unleavened bread. ^leviticus-23-6
+6. The fifteenth day of this month is the LORD’s feast of Unleavened Bread. For seven days you shall eat unleavened bread. ^leviticus-23-6
 
-7 On the first of these days you will have a declared holy day; you shall do no heavy work. ^leviticus-23-7
+7. On the first of these days you will have a declared holy day; you shall do no heavy work. ^leviticus-23-7
 
-8 On each of the seven days you shall offer an oblation to the LORD. Then on the seventh day you will have a declared holy day; you shall do no heavy work. ^leviticus-23-8
+8. On each of the seven days you shall offer an oblation to the LORD. Then on the seventh day you will have a declared holy day; you shall do no heavy work. ^leviticus-23-8
 
-9 The LORD said to Moses: ^leviticus-23-9
+9. The LORD said to Moses: ^leviticus-23-9
 
-10 Speak to the Israelites and tell them: When you come into the land which I am giving you, and reap its harvest, you shall bring the first sheaf of your harvest to the priest, ^leviticus-23-10
+10. Speak to the Israelites and tell them: When you come into the land which I am giving you, and reap its harvest, you shall bring the first sheaf of your harvest to the priest, ^leviticus-23-10
 
-11 who shall elevate the sheaf before the LORD that it may be acceptable on your behalf. On the day after the sabbath the priest shall do this. ^leviticus-23-11
+11. who shall elevate the sheaf before the LORD that it may be acceptable on your behalf. On the day after the sabbath the priest shall do this. ^leviticus-23-11
 
-12 On this day, when your sheaf is elevated, you shall offer to the LORD for a burnt offering an unblemished yearling lamb. ^leviticus-23-12
+12. On this day, when your sheaf is elevated, you shall offer to the LORD for a burnt offering an unblemished yearling lamb. ^leviticus-23-12
 
-13 Its grain offering shall be two tenths of an ephah of bran flour mixed with oil, as a sweet-smelling oblation to the LORD; and its libation shall be a fourth of a hin of wine. ^leviticus-23-13
+13. Its grain offering shall be two tenths of an ephah of bran flour mixed with oil, as a sweet-smelling oblation to the LORD; and its libation shall be a fourth of a hin of wine. ^leviticus-23-13
 
-14 You shall not eat any bread or roasted grain or fresh kernels until this day, when you bring the offering for your God. This shall be a perpetual statute throughout your generations wherever you dwell. ^leviticus-23-14
+14. You shall not eat any bread or roasted grain or fresh kernels until this day, when you bring the offering for your God. This shall be a perpetual statute throughout your generations wherever you dwell. ^leviticus-23-14
 
 **Pentecost.**
 
-15 Beginning with the day after the sabbath, the day on which you bring the sheaf for elevation, you shall count seven full weeks; ^leviticus-23-15
+15. Beginning with the day after the sabbath, the day on which you bring the sheaf for elevation, you shall count seven full weeks; ^leviticus-23-15
 
-16 you shall count to the day after the seventh week, fifty days. Then you shall present a new grain offering to the LORD. ^leviticus-23-16
+16. you shall count to the day after the seventh week, fifty days. Then you shall present a new grain offering to the LORD. ^leviticus-23-16
 
-17 For the elevated offering of your first-ripened fruits to the LORD, you shall bring with you from wherever you live two loaves of bread made of two tenths of an ephah of bran flour and baked with leaven. ^leviticus-23-17
+17. For the elevated offering of your first-ripened fruits to the LORD, you shall bring with you from wherever you live two loaves of bread made of two tenths of an ephah of bran flour and baked with leaven. ^leviticus-23-17
 
-18 Besides the bread, you shall offer to the LORD a burnt offering of seven unblemished yearling lambs, one bull of the herd, and two rams, along with their grain offering and libations, as a sweet-smelling oblation to the LORD. ^leviticus-23-18
+18. Besides the bread, you shall offer to the LORD a burnt offering of seven unblemished yearling lambs, one bull of the herd, and two rams, along with their grain offering and libations, as a sweet-smelling oblation to the LORD. ^leviticus-23-18
 
-19 One male goat shall be sacrificed as a purification offering, and two yearling lambs as a communion sacrifice. ^leviticus-23-19
+19. One male goat shall be sacrificed as a purification offering, and two yearling lambs as a communion sacrifice. ^leviticus-23-19
 
-20 The priest shall elevate them—that is, the two lambs—with the bread of the first-ripened fruits as an elevated offering before the LORD; these shall be sacred to the LORD and belong to the priest. ^leviticus-23-20
+20. The priest shall elevate them—that is, the two lambs—with the bread of the first-ripened fruits as an elevated offering before the LORD; these shall be sacred to the LORD and belong to the priest. ^leviticus-23-20
 
-21 On this same day you shall make a proclamation: there shall be a declared holy day for you; no heavy work may be done. This shall be a perpetual statute through all your generations wherever you dwell. ^leviticus-23-21
+21. On this same day you shall make a proclamation: there shall be a declared holy day for you; no heavy work may be done. This shall be a perpetual statute through all your generations wherever you dwell. ^leviticus-23-21
 
-22 When you reap the harvest of your land, you shall not be so thorough that you reap the field to its very edge, nor shall you gather the gleanings of your harvest. These things you shall leave for the poor and the alien. I, the LORD, am your God. ^leviticus-23-22
+22. When you reap the harvest of your land, you shall not be so thorough that you reap the field to its very edge, nor shall you gather the gleanings of your harvest. These things you shall leave for the poor and the alien. I, the LORD, am your God. ^leviticus-23-22
 
 **New Year’s Day.**
 
-23 The LORD said to Moses: ^leviticus-23-23
+23. The LORD said to Moses: ^leviticus-23-23
 
-24 Tell the Israelites: On the first day of the seventh month you will have a sabbath rest, with trumpet blasts as a reminder, a declared holy day; ^leviticus-23-24
+24. Tell the Israelites: On the first day of the seventh month you will have a sabbath rest, with trumpet blasts as a reminder, a declared holy day; ^leviticus-23-24
 
-25 you shall do no heavy work, and you shall offer an oblation to the LORD. ^leviticus-23-25
+25. you shall do no heavy work, and you shall offer an oblation to the LORD. ^leviticus-23-25
 
 **The Day of Atonement.**
 
-26 The LORD said to Moses: ^leviticus-23-26
+26. The LORD said to Moses: ^leviticus-23-26
 
-27 Now the tenth day of this seventh month is the Day of Atonement. You will have a declared holy day. You shall humble yourselves and offer an oblation to the LORD. ^leviticus-23-27
+27. Now the tenth day of this seventh month is the Day of Atonement. You will have a declared holy day. You shall humble yourselves and offer an oblation to the LORD. ^leviticus-23-27
 
-28 On this day you shall not do any work, because it is the Day of Atonement, when atonement is made for you before the LORD, your God. ^leviticus-23-28
+28. On this day you shall not do any work, because it is the Day of Atonement, when atonement is made for you before the LORD, your God. ^leviticus-23-28
 
-29 Those who do not humble themselves on this day shall be cut off from the people. ^leviticus-23-29
+29. Those who do not humble themselves on this day shall be cut off from the people. ^leviticus-23-29
 
-30 If anyone does any work on this day, I will remove that person from the midst of the people. ^leviticus-23-30
+30. If anyone does any work on this day, I will remove that person from the midst of the people. ^leviticus-23-30
 
-31 You shall do no work; this is a perpetual statute throughout your generations wherever you dwell; ^leviticus-23-31
+31. You shall do no work; this is a perpetual statute throughout your generations wherever you dwell; ^leviticus-23-31
 
-32 it is a sabbath of complete rest for you. You shall humble yourselves. Beginning on the evening of the ninth of the month, you shall keep your sabbath from evening to evening. ^leviticus-23-32
+32. it is a sabbath of complete rest for you. You shall humble yourselves. Beginning on the evening of the ninth of the month, you shall keep your sabbath from evening to evening. ^leviticus-23-32
 
 **The Feast of Booths.**
 
-33 The LORD said to Moses: ^leviticus-23-33
+33. The LORD said to Moses: ^leviticus-23-33
 
-34 Tell the Israelites: The fifteenth day of this seventh month is the LORD’s feast of Booths, which shall continue for seven days. ^leviticus-23-34
+34. Tell the Israelites: The fifteenth day of this seventh month is the LORD’s feast of Booths, which shall continue for seven days. ^leviticus-23-34
 
-35 On the first day, a declared holy day, you shall do no heavy work. ^leviticus-23-35
+35. On the first day, a declared holy day, you shall do no heavy work. ^leviticus-23-35
 
-36 For seven days you shall offer an oblation to the LORD, and on the eighth day you will have a declared holy day. You shall offer an oblation to the LORD. It is the festival closing. You shall do no heavy work. ^leviticus-23-36
+36. For seven days you shall offer an oblation to the LORD, and on the eighth day you will have a declared holy day. You shall offer an oblation to the LORD. It is the festival closing. You shall do no heavy work. ^leviticus-23-36
 
-37 These, therefore, are the festivals of the LORD which you shall declare holy days, in order to offer as an oblation to the LORD burnt offerings and grain offerings, sacrifices and libations, as prescribed for each day, ^leviticus-23-37
+37. These, therefore, are the festivals of the LORD which you shall declare holy days, in order to offer as an oblation to the LORD burnt offerings and grain offerings, sacrifices and libations, as prescribed for each day, ^leviticus-23-37
 
-38 in addition to the LORD’s sabbaths, your donations, your various votive offerings, and the voluntary offerings that you present to the LORD. ^leviticus-23-38
+38. in addition to the LORD’s sabbaths, your donations, your various votive offerings, and the voluntary offerings that you present to the LORD. ^leviticus-23-38
 
-39 On the fifteenth day, then, of the seventh month, when you have gathered in the produce of the land, you shall celebrate the feast of the LORD for a whole week. The first and the eighth day shall be days of rest. ^leviticus-23-39
+39. On the fifteenth day, then, of the seventh month, when you have gathered in the produce of the land, you shall celebrate the feast of the LORD for a whole week. The first and the eighth day shall be days of rest. ^leviticus-23-39
 
-40 On the first day you shall gather fruit of majestic trees, branches of palms, and boughs of leafy trees and valley willows. Then for a week you shall make merry before the LORD, your God. ^leviticus-23-40
+40. On the first day you shall gather fruit of majestic trees, branches of palms, and boughs of leafy trees and valley willows. Then for a week you shall make merry before the LORD, your God. ^leviticus-23-40
 
-41 You shall keep this feast of the LORD for one whole week in the year. By perpetual statute throughout your generations in the seventh month of the year, you shall keep it. ^leviticus-23-41
+41. You shall keep this feast of the LORD for one whole week in the year. By perpetual statute throughout your generations in the seventh month of the year, you shall keep it. ^leviticus-23-41
 
-42 You shall dwell in booths for seven days; every native-born Israelite shall dwell in booths, ^leviticus-23-42
+42. You shall dwell in booths for seven days; every native-born Israelite shall dwell in booths, ^leviticus-23-42
 
-43 that your descendants may realize that, when I led the Israelites out of the land of Egypt, I made them dwell in booths. I, the LORD, am your God. ^leviticus-23-43
+43. that your descendants may realize that, when I led the Israelites out of the land of Egypt, I made them dwell in booths. I, the LORD, am your God. ^leviticus-23-43
 
-44 Thus did Moses announce to the Israelites the festivals of the LORD. ^leviticus-23-44
+44. Thus did Moses announce to the Israelites the festivals of the LORD. ^leviticus-23-44
 
 \* (23:1] – [44) This is paralleled by another calendar from the Priestly tradition, in [Nm 28] – [29]. Non-Priestly resumes of festal and holy observances are found in ([[exodus-23|Ex 23]]:10] – [17]; [34:18] – [24] and [Dt 16:1] – [17].
 

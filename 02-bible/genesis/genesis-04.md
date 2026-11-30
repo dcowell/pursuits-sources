@@ -27,59 +27,59 @@ bible_chapter: "04"
 
 **Cain and Abel.**
 
-1 The man had intercourse with his wife Eve, and she conceived and gave birth to Cain, saying, “I have produced a male child with the help of the LORD.” ^genesis-04-1
+1. The man had intercourse with his wife Eve, and she conceived and gave birth to Cain, saying, “I have produced a male child with the help of the LORD.” ^genesis-04-1
 
-2 Next she gave birth to his brother Abel. Abel became a herder of flocks, and Cain a tiller of the ground. ^genesis-04-2
+2. Next she gave birth to his brother Abel. Abel became a herder of flocks, and Cain a tiller of the ground. ^genesis-04-2
 
-3 In the course of time Cain brought an offering to the LORD from the fruit of the ground, ^genesis-04-3
+3. In the course of time Cain brought an offering to the LORD from the fruit of the ground, ^genesis-04-3
 
-4 while Abel, for his part, brought the fatty portion of the firstlings of his flock. The LORD looked with favor on Abel and his offering, ^genesis-04-4
+4. while Abel, for his part, brought the fatty portion of the firstlings of his flock. The LORD looked with favor on Abel and his offering, ^genesis-04-4
 
-5 but on Cain and his offering he did not look with favor. So Cain was very angry and dejected. ^genesis-04-5
+5. but on Cain and his offering he did not look with favor. So Cain was very angry and dejected. ^genesis-04-5
 
-6 Then the LORD said to Cain: Why are you angry? Why are you dejected? ^genesis-04-6
+6. Then the LORD said to Cain: Why are you angry? Why are you dejected? ^genesis-04-6
 
-7 If you act rightly, you will be accepted; but if not, sin lies in wait at the door: its urge is for you, yet you can rule over it. ^genesis-04-7
+7. If you act rightly, you will be accepted; but if not, sin lies in wait at the door: its urge is for you, yet you can rule over it. ^genesis-04-7
 
-8 Cain said to his brother Abel, “Let us go out in the field.” When they were in the field, Cain attacked his brother Abel and killed him. ^genesis-04-8
+8. Cain said to his brother Abel, “Let us go out in the field.” When they were in the field, Cain attacked his brother Abel and killed him. ^genesis-04-8
 
-9 Then the LORD asked Cain, Where is your brother Abel? He answered, “I do not know. Am I my brother’s keeper?” ^genesis-04-9
+9. Then the LORD asked Cain, Where is your brother Abel? He answered, “I do not know. Am I my brother’s keeper?” ^genesis-04-9
 
-10 God then said: What have you done? Your brother’s blood cries out to me from the ground! ^genesis-04-10
+10. God then said: What have you done? Your brother’s blood cries out to me from the ground! ^genesis-04-10
 
-11 Now you are banned from the ground that opened its mouth to receive your brother’s blood from your hand. ^genesis-04-11
+11. Now you are banned from the ground that opened its mouth to receive your brother’s blood from your hand. ^genesis-04-11
 
-12 If you till the ground, it shall no longer give you its produce. You shall become a constant wanderer on the earth. ^genesis-04-12
+12. If you till the ground, it shall no longer give you its produce. You shall become a constant wanderer on the earth. ^genesis-04-12
 
-13 Cain said to the LORD: “My punishment is too great to bear. ^genesis-04-13
+13. Cain said to the LORD: “My punishment is too great to bear. ^genesis-04-13
 
-14 Look, you have now banished me from the ground. I must avoid you and be a constant wanderer on the earth. Anyone may kill me at sight.” ^genesis-04-14
+14. Look, you have now banished me from the ground. I must avoid you and be a constant wanderer on the earth. Anyone may kill me at sight.” ^genesis-04-14
 
-15 Not so! the LORD said to him. If anyone kills Cain, Cain shall be avenged seven times. So the LORD put a mark on Cain, so that no one would kill him at sight. ^genesis-04-15
+15. Not so! the LORD said to him. If anyone kills Cain, Cain shall be avenged seven times. So the LORD put a mark on Cain, so that no one would kill him at sight. ^genesis-04-15
 
-16 Cain then left the LORD’s presence and settled in the land of Nod, east of Eden. ^genesis-04-16
+16. Cain then left the LORD’s presence and settled in the land of Nod, east of Eden. ^genesis-04-16
 
 **Descendants of Cain and Seth.**
 
-17 Cain had intercourse with his wife, and she conceived and bore Enoch. Cain also became the founder of a city, which he named after his son Enoch. ^genesis-04-17
+17. Cain had intercourse with his wife, and she conceived and bore Enoch. Cain also became the founder of a city, which he named after his son Enoch. ^genesis-04-17
 
-18 To Enoch was born Irad, and Irad became the father of Mehujael; Mehujael became the father of Methusael, and Methusael became the father of Lamech. ^genesis-04-18
+18. To Enoch was born Irad, and Irad became the father of Mehujael; Mehujael became the father of Methusael, and Methusael became the father of Lamech. ^genesis-04-18
 
-19 Lamech took two wives; the name of the first was Adah, and the name of the second Zillah. ^genesis-04-19
+19. Lamech took two wives; the name of the first was Adah, and the name of the second Zillah. ^genesis-04-19
 
-20 Adah gave birth to Jabal, who became the ancestor of those who dwell in tents and keep livestock. ^genesis-04-20
+20. Adah gave birth to Jabal, who became the ancestor of those who dwell in tents and keep livestock. ^genesis-04-20
 
-21 His brother’s name was Jubal, who became the ancestor of all who play the lyre and the reed pipe. ^genesis-04-21
+21. His brother’s name was Jubal, who became the ancestor of all who play the lyre and the reed pipe. ^genesis-04-21
 
-22 Zillah, on her part, gave birth to Tubalcain, the ancestor of all who forge instruments of bronze and iron. The sister of Tubalcain was Naamah. ^genesis-04-22
+22. Zillah, on her part, gave birth to Tubalcain, the ancestor of all who forge instruments of bronze and iron. The sister of Tubalcain was Naamah. ^genesis-04-22
 
-23 Lamech said to his wives:<br>“Adah and Zillah, hear my voice;<br>wives of Lamech, listen to my utterance:<br>I have killed a man for wounding me,<br>a young man for bruising me. ^genesis-04-23
+23. Lamech said to his wives:<br>“Adah and Zillah, hear my voice;<br>wives of Lamech, listen to my utterance:<br>I have killed a man for wounding me,<br>a young man for bruising me. ^genesis-04-23
 
-24 If Cain is avenged seven times,<br>then Lamech seventy-seven times.” ^genesis-04-24
+24. If Cain is avenged seven times,<br>then Lamech seventy-seven times.” ^genesis-04-24
 
-25 Adam again had intercourse with his wife, and she gave birth to a son whom she called Seth. “God has granted me another offspring in place of Abel,” she said, “because Cain killed him.” ^genesis-04-25
+25. Adam again had intercourse with his wife, and she gave birth to a son whom she called Seth. “God has granted me another offspring in place of Abel,” she said, “because Cain killed him.” ^genesis-04-25
 
-26 To Seth, in turn, a son was born, and he named him Enosh.<br>At that time people began to invoke the LORD by name. ^genesis-04-26
+26. To Seth, in turn, a son was born, and he named him Enosh.<br>At that time people began to invoke the LORD by name. ^genesis-04-26
 
 \* (4:1) The Hebrew name *qayin* (“Cain”) and the term *qaniti* (“I have produced”) present a wordplay that refers to metalworking; such wordplays are frequent in Genesis.
 

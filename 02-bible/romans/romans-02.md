@@ -22,67 +22,67 @@ description: romans-chapter 2
 
 **God’s Just Judgment.**
 
-1 Therefore, you are without excuse, every one of you who passes judgment. For by the standard by which you judge another you condemn yourself, since you, the judge, do the very same things. ^romans-02-1
+1. Therefore, you are without excuse, every one of you who passes judgment. For by the standard by which you judge another you condemn yourself, since you, the judge, do the very same things. ^romans-02-1
 
-2 We know that the judgment of God on those who do such things is true. ^romans-02-2
+2. We know that the judgment of God on those who do such things is true. ^romans-02-2
 
-3 Do you suppose, then, you who judge those who engage in such things and yet do them yourself, that you will escape the judgment of God? ^romans-02-3
+3. Do you suppose, then, you who judge those who engage in such things and yet do them yourself, that you will escape the judgment of God? ^romans-02-3
 
-4 Or do you hold his priceless kindness, forbearance, and patience in low esteem, unaware that the kindness of God would lead you to repentance? ^romans-02-4
+4. Or do you hold his priceless kindness, forbearance, and patience in low esteem, unaware that the kindness of God would lead you to repentance? ^romans-02-4
 
-5 By your stubbornness and impenitent heart, you are storing up wrath for yourself for the day of wrath and revelation of the just judgment of God, ^romans-02-5
+5. By your stubbornness and impenitent heart, you are storing up wrath for yourself for the day of wrath and revelation of the just judgment of God, ^romans-02-5
 
-6 who will repay everyone according to his works: ^romans-02-6
+6. who will repay everyone according to his works: ^romans-02-6
 
-7 eternal life to those who seek glory, honor, and immortality through perseverance in good works, ^romans-02-7
+7. eternal life to those who seek glory, honor, and immortality through perseverance in good works, ^romans-02-7
 
-8 but wrath and fury to those who selfishly disobey the truth and obey wickedness. ^romans-02-8
+8. but wrath and fury to those who selfishly disobey the truth and obey wickedness. ^romans-02-8
 
-9 Yes, affliction and distress will come upon every human being who does evil, Jew first and then Greek. ^romans-02-9
+9. Yes, affliction and distress will come upon every human being who does evil, Jew first and then Greek. ^romans-02-9
 
-10 But there will be glory, honor, and peace for everyone who does good, Jew first and then Greek. ^romans-02-10
+10. But there will be glory, honor, and peace for everyone who does good, Jew first and then Greek. ^romans-02-10
 
-11 There is no partiality with God. ^romans-02-11
+11. There is no partiality with God. ^romans-02-11
 
 **Judgment by the Interior Law.**
 
-12 All who sin outside the law will also perish without reference to it, and all who sin under the law will be judged in accordance with it. ^romans-02-12
+12. All who sin outside the law will also perish without reference to it, and all who sin under the law will be judged in accordance with it. ^romans-02-12
 
-13 For it is not those who hear the law who are just in the sight of God; rather, those who observe the law will be justified. ^romans-02-13
+13. For it is not those who hear the law who are just in the sight of God; rather, those who observe the law will be justified. ^romans-02-13
 
-14 For when the Gentiles who do not have the law by nature observe the prescriptions of the law, they are a law for themselves even though they do not have the law. ^romans-02-14
+14. For when the Gentiles who do not have the law by nature observe the prescriptions of the law, they are a law for themselves even though they do not have the law. ^romans-02-14
 
-15 They show that the demands of the law are written in their hearts, while their conscience also bears witness and their conflicting thoughts accuse or even defend them ^romans-02-15
+15. They show that the demands of the law are written in their hearts, while their conscience also bears witness and their conflicting thoughts accuse or even defend them ^romans-02-15
 
-16 on the day when, according to my gospel, God will judge people’s hidden works through Christ Jesus. ^romans-02-16
+16. on the day when, according to my gospel, God will judge people’s hidden works through Christ Jesus. ^romans-02-16
 
 **Judgment by the Mosaic Law.**
 
-17 Now if you call yourself a Jew and rely on the law and boast of God ^romans-02-17
+17. Now if you call yourself a Jew and rely on the law and boast of God ^romans-02-17
 
-18 and know his will and are able to discern what is important since you are instructed from the law, ^romans-02-18
+18. and know his will and are able to discern what is important since you are instructed from the law, ^romans-02-18
 
-19 and if you are confident that you are a guide for the blind and a light for those in darkness, ^romans-02-19
+19. and if you are confident that you are a guide for the blind and a light for those in darkness, ^romans-02-19
 
-20 that you are a trainer of the foolish and teacher of the simple, because in the law you have the formulation of knowledge and truth— ^romans-02-20
+20. that you are a trainer of the foolish and teacher of the simple, because in the law you have the formulation of knowledge and truth— ^romans-02-20
 
-21 then you who teach another, are you failing to teach yourself? You who preach against stealing, do you steal? ^romans-02-21
+21. then you who teach another, are you failing to teach yourself? You who preach against stealing, do you steal? ^romans-02-21
 
-22 You who forbid [[adultery]], do you commit [[adultery]]? You who detest idols, do you rob temples? ^romans-02-22
+22. You who forbid [[adultery]], do you commit [[adultery]]? You who detest idols, do you rob temples? ^romans-02-22
 
-23 You who boast of the law, do you dishonor God by breaking the law? ^romans-02-23
+23. You who boast of the law, do you dishonor God by breaking the law? ^romans-02-23
 
-24 For, as it is written, “Because of you the name of God is reviled among the Gentiles.” ^romans-02-24
+24. For, as it is written, “Because of you the name of God is reviled among the Gentiles.” ^romans-02-24
 
-25 Circumcision, to be sure, has value if you observe the law; but if you break the law, your circumcision has become uncircumcision. ^romans-02-25
+25. Circumcision, to be sure, has value if you observe the law; but if you break the law, your circumcision has become uncircumcision. ^romans-02-25
 
-26 Again, if an uncircumcised man keeps the precepts of the law, will he not be considered circumcised? ^romans-02-26
+26. Again, if an uncircumcised man keeps the precepts of the law, will he not be considered circumcised? ^romans-02-26
 
-27 Indeed, those who are physically uncircumcised but carry out the law will pass judgment on you, with your written law and circumcision, who break the law. ^romans-02-27
+27. Indeed, those who are physically uncircumcised but carry out the law will pass judgment on you, with your written law and circumcision, who break the law. ^romans-02-27
 
-28 One is not a Jew outwardly. True circumcision is not outward, in the flesh. ^romans-02-28
+28. One is not a Jew outwardly. True circumcision is not outward, in the flesh. ^romans-02-28
 
-29 Rather, one is a Jew inwardly, and circumcision is of the heart, in the spirit, not the letter; his praise is not from human beings but from God. ^romans-02-29
+29. Rather, one is a Jew inwardly, and circumcision is of the heart, in the spirit, not the letter; his praise is not from human beings but from God. ^romans-02-29
 
 \* (2:1] – [3:20) After his general indictment of the Gentile, Paul shows that in spite of special revelation Jews enjoy no advantage in moral status before God (([[romans-03|Rom 3]]:1] – [8]). With the entire human race now declared guilty before God (([[romans-03|Rom 3]]:9] – [20]), Paul will then be able to display the solution for the total problem: salvation through God’s redemptive work that is revealed in Christ Jesus for all who believe (([[romans-03|Rom 3]]:21] – [31]).
 

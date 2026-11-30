@@ -22,63 +22,63 @@ description: 1 Corinthians, Chapter 9
 
 **Paul’s Rights as an Apostle.**
 
-1 Am I not free? Am I not an apostle? Have I not seen Jesus our Lord? Are you not my work in the Lord? ^1-corinthians-09-1
+1. Am I not free? Am I not an apostle? Have I not seen Jesus our Lord? Are you not my work in the Lord? ^1-corinthians-09-1
 
-2 Although I may not be an apostle for others, certainly I am for you, for you are the seal of my apostleship in the Lord. ^1-corinthians-09-2
+2. Although I may not be an apostle for others, certainly I am for you, for you are the seal of my apostleship in the Lord. ^1-corinthians-09-2
 
-3 My defense against those who would pass judgment on me is this. ^1-corinthians-09-3
+3. My defense against those who would pass judgment on me is this. ^1-corinthians-09-3
 
-4 Do we not have the right to eat and drink? ^1-corinthians-09-4
+4. Do we not have the right to eat and drink? ^1-corinthians-09-4
 
-5 Do we not have the right to take along a Christian wife, as do the rest of the apostles, and the brothers of the Lord, and Cephas? ^1-corinthians-09-5
+5. Do we not have the right to take along a Christian wife, as do the rest of the apostles, and the brothers of the Lord, and Cephas? ^1-corinthians-09-5
 
-6 Or is it only myself and Barnabas who do not have the right not to work? ^1-corinthians-09-6
+6. Or is it only myself and Barnabas who do not have the right not to work? ^1-corinthians-09-6
 
-7 Who ever serves as a soldier at his own expense? Who plants a vineyard without eating its produce? Or who shepherds a flock without using some of the milk from the flock? ^1-corinthians-09-7
+7. Who ever serves as a soldier at his own expense? Who plants a vineyard without eating its produce? Or who shepherds a flock without using some of the milk from the flock? ^1-corinthians-09-7
 
-8 Am I saying this on human authority, or does not the law also speak of these things? ^1-corinthians-09-8
+8. Am I saying this on human authority, or does not the law also speak of these things? ^1-corinthians-09-8
 
-9 It is written in the law of Moses, “You shall not muzzle an ox while it is treading out the grain.” Is God concerned about oxen, ^1-corinthians-09-9
+9. It is written in the law of Moses, “You shall not muzzle an ox while it is treading out the grain.” Is God concerned about oxen, ^1-corinthians-09-9
 
-10 or is he not really speaking for our sake? It was written for our sake, because the plowman should plow in hope, and the thresher in hope of receiving a share.e ^1-corinthians-09-10
+10. or is he not really speaking for our sake? It was written for our sake, because the plowman should plow in hope, and the thresher in hope of receiving a share.e ^1-corinthians-09-10
 
-11 If we have sown spiritual seed for you, is it a great thing that we reap a material harvest from you? ^1-corinthians-09-11
+11. If we have sown spiritual seed for you, is it a great thing that we reap a material harvest from you? ^1-corinthians-09-11
 
-12 If others share this rightful claim on you, do not we still more? ^1-corinthians-09-12
+12. If others share this rightful claim on you, do not we still more? ^1-corinthians-09-12
 
 **Reason for Not Using His Rights.**Yet we have not used this right. On the contrary, we endure everything so as not to place an obstacle to the gospel of Christ.
 
-13 Do you not know that those who perform the temple services eat [what] belongs to the temple, and those who minister at the altar share in the sacrificial offerings? ^1-corinthians-09-13
+13. Do you not know that those who perform the temple services eat [what] belongs to the temple, and those who minister at the altar share in the sacrificial offerings? ^1-corinthians-09-13
 
-14 In the same way, the Lord ordered that those who preach the gospel should live by the gospel. ^1-corinthians-09-14
+14. In the same way, the Lord ordered that those who preach the gospel should live by the gospel. ^1-corinthians-09-14
 
-15 I have not used any of these rights, however, nor do I write this that it be done so in my case. I would rather die. Certainly no one is going to nullify my boast. ^1-corinthians-09-15
+15. I have not used any of these rights, however, nor do I write this that it be done so in my case. I would rather die. Certainly no one is going to nullify my boast. ^1-corinthians-09-15
 
-16 If I preach the gospel, this is no reason for me to boast, for an obligation has been imposed on me, and woe to me if I do not preach it! ^1-corinthians-09-16
+16. If I preach the gospel, this is no reason for me to boast, for an obligation has been imposed on me, and woe to me if I do not preach it! ^1-corinthians-09-16
 
-17 If I do so willingly, I have a recompense, but if unwillingly, then I have been entrusted with a stewardship. ^1-corinthians-09-17
+17. If I do so willingly, I have a recompense, but if unwillingly, then I have been entrusted with a stewardship. ^1-corinthians-09-17
 
-18 What then is my recompense? That, when I preach, I offer the gospel free of charge so as not to make full use of my right in the gospel. ^1-corinthians-09-18
+18. What then is my recompense? That, when I preach, I offer the gospel free of charge so as not to make full use of my right in the gospel. ^1-corinthians-09-18
 
 **All Things to All.**
 
-19 Although I am free in regard to all, I have made myself a slave to all so as to win over as many as possible. ^1-corinthians-09-19
+19. Although I am free in regard to all, I have made myself a slave to all so as to win over as many as possible. ^1-corinthians-09-19
 
-20 To the Jews I became like a Jew to win over Jews; to those under the law I became like one under the law—though I myself am not under the law—to win over those under the law. ^1-corinthians-09-20
+20. To the Jews I became like a Jew to win over Jews; to those under the law I became like one under the law—though I myself am not under the law—to win over those under the law. ^1-corinthians-09-20
 
-21 To those outside the law I became like one outside the law—though I am not outside God’s law but within the law of Christ—to win over those outside the law. ^1-corinthians-09-21
+21. To those outside the law I became like one outside the law—though I am not outside God’s law but within the law of Christ—to win over those outside the law. ^1-corinthians-09-21
 
-22 To the weak I became weak, to win over the weak. I have become all things to all, to save at least some. ^1-corinthians-09-22
+22. To the weak I became weak, to win over the weak. I have become all things to all, to save at least some. ^1-corinthians-09-22
 
-23 All this I do for the sake of the gospel, so that I too may have a share in it. ^1-corinthians-09-23
+23. All this I do for the sake of the gospel, so that I too may have a share in it. ^1-corinthians-09-23
 
-24 Do you not know that the runners in the stadium all run in the race, but only one wins the prize? Run so as to win. ^1-corinthians-09-24
+24. Do you not know that the runners in the stadium all run in the race, but only one wins the prize? Run so as to win. ^1-corinthians-09-24
 
-25 Every athlete exercises discipline in every way. They do it to win a perishable crown, but we an imperishable one. ^1-corinthians-09-25
+25. Every athlete exercises discipline in every way. They do it to win a perishable crown, but we an imperishable one. ^1-corinthians-09-25
 
-26 Thus I do not run aimlessly; I do not fight as if I were shadowboxing. ^1-corinthians-09-26
+26. Thus I do not run aimlessly; I do not fight as if I were shadowboxing. ^1-corinthians-09-26
 
-27 No, I drive my body and train it, for fear that, after having preached to others, I myself should be disqualified. ^1-corinthians-09-27
+27. No, I drive my body and train it, for fear that, after having preached to others, I myself should be disqualified. ^1-corinthians-09-27
 
 \* (9:1] – [27) This chapter is an emotionally charged expansion of Paul’s appeal to his own example in ([[1-corinthians-08|1 Cor 8]]:13]; its purpose is to reinforce the exhortation of ([[1-corinthians-08|1 Cor 8]]:9]. The two opening questions introduce the themes of Paul’s freedom and his apostleship (([[1-corinthians-09|1 Cor 9]]:1]), themes that the chapter will develop in reverse order, ([[1-corinthians-09|1 Cor 9]]:1] – [18] treating the question of his apostleship and the rights that flow from it, and ([[1-corinthians-09|1 Cor 9]]:19] – [27] exploring dialectically the nature of Paul’s freedom. The language is highly rhetorical, abounding in questions, wordplays, paradoxes, images, and appeals to authority and experience. The argument is unified by repetitions; its articulations are highlighted by inclusions and transitional verses.
 

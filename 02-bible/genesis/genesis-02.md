@@ -25,59 +25,59 @@ bible_chapter: "02"
 
 # Genesis, Chapter 2
 
-1 Thus the heavens and the earth and all their array were completed. ^genesis-02-1
+1. Thus the heavens and the earth and all their array were completed. ^genesis-02-1
 
-2 On the seventh day God completed the work he had been doing; he rested on the seventh day from all the work he had undertaken. ^genesis-02-2
+2. On the seventh day God completed the work he had been doing; he rested on the seventh day from all the work he had undertaken. ^genesis-02-2
 
-3 God blessed the seventh day and made it holy, because on it he rested from all the work he had done in creation. ^genesis-02-3
+3. God blessed the seventh day and made it holy, because on it he rested from all the work he had done in creation. ^genesis-02-3
 
 ## I. the Story of the Nations
 
 **The Garden of Eden.**
 
-4 This is the story of the heavens and the earth at their creation. When the LORD God made the earth and the heavens— ^genesis-02-4
+4. This is the story of the heavens and the earth at their creation. When the LORD God made the earth and the heavens— ^genesis-02-4
 
-5 there was no field shrub on earth and no grass of the field had sprouted, for the LORD God had sent no rain upon the earth and there was no man to till the ground, ^genesis-02-5
+5. there was no field shrub on earth and no grass of the field had sprouted, for the LORD God had sent no rain upon the earth and there was no man to till the ground, ^genesis-02-5
 
-6 but a stream was welling up out of the earth and watering all the surface of the ground— ^genesis-02-6
+6. but a stream was welling up out of the earth and watering all the surface of the ground— ^genesis-02-6
 
-7 then the LORD God formed the man out of the dust of the ground and blew into his nostrils the breath of life, and the man became a living being. ^genesis-02-7
+7. then the LORD God formed the man out of the dust of the ground and blew into his nostrils the breath of life, and the man became a living being. ^genesis-02-7
 
-8 The LORD God planted a garden in Eden, in the east, and placed there the man whom he had formed. ^genesis-02-8
+8. The LORD God planted a garden in Eden, in the east, and placed there the man whom he had formed. ^genesis-02-8
 
-9 Out of the ground the LORD God made grow every tree that was delightful to look at and good for food, with the tree of life in the middle of the garden and the tree of the knowledge of good and evil[ ^genesis-02-9
+9. Out of the ground the LORD God made grow every tree that was delightful to look at and good for food, with the tree of life in the middle of the garden and the tree of the knowledge of good and evil[ ^genesis-02-9
 
-10 A river rises in Eden to water the garden; beyond there it divides and becomes four branches. ^genesis-02-10
+10. A river rises in Eden to water the garden; beyond there it divides and becomes four branches. ^genesis-02-10
 
-11 The name of the first is the Pishon; it is the one that winds through the whole land of Havilah, where there is gold. ^genesis-02-11
+11. The name of the first is the Pishon; it is the one that winds through the whole land of Havilah, where there is gold. ^genesis-02-11
 
-12 The gold of that land is good; bdellium and lapis lazuli are also there. ^genesis-02-12
+12. The gold of that land is good; bdellium and lapis lazuli are also there. ^genesis-02-12
 
-13 The name of the second river is the Gihon; it is the one that winds all through the land of Cush. ^genesis-02-13
+13. The name of the second river is the Gihon; it is the one that winds all through the land of Cush. ^genesis-02-13
 
-14 The name of the third river is the Tigris; it is the one that flows east of Asshur. The fourth river is the Euphrates. ^genesis-02-14
+14. The name of the third river is the Tigris; it is the one that flows east of Asshur. The fourth river is the Euphrates. ^genesis-02-14
 
-15 The LORD God then took the man and settled him in the garden of Eden, to cultivate and care for it. ^genesis-02-15
+15. The LORD God then took the man and settled him in the garden of Eden, to cultivate and care for it. ^genesis-02-15
 
-16 The LORD God gave the man this order: You are free to eat from any of the trees of the garden ^genesis-02-16
+16. The LORD God gave the man this order: You are free to eat from any of the trees of the garden ^genesis-02-16
 
-17 except the tree of knowledge of good and evil. From that tree you shall not eat; when you eat from it you shall die. ^genesis-02-17
+17. except the tree of knowledge of good and evil. From that tree you shall not eat; when you eat from it you shall die. ^genesis-02-17
 
-18 The LORD God said: It is not good for the man to be alone. I will make a helper suited to him. ^genesis-02-18
+18. The LORD God said: It is not good for the man to be alone. I will make a helper suited to him. ^genesis-02-18
 
-19 So the LORD God formed out of the ground all the wild animals and all the birds of the air, and he brought them to the man to see what he would call them; whatever the man called each living creature was then its name. ^genesis-02-19
+19. So the LORD God formed out of the ground all the wild animals and all the birds of the air, and he brought them to the man to see what he would call them; whatever the man called each living creature was then its name. ^genesis-02-19
 
-20 The man gave names to all the tame animals, all the birds of the air, and all the wild animals; but none proved to be a helper suited to the man. ^genesis-02-20
+20. The man gave names to all the tame animals, all the birds of the air, and all the wild animals; but none proved to be a helper suited to the man. ^genesis-02-20
 
-21 So the LORD God cast a deep sleep on the man, and while he was asleep, he took out one of his ribs and closed up its place with flesh. ^genesis-02-21
+21. So the LORD God cast a deep sleep on the man, and while he was asleep, he took out one of his ribs and closed up its place with flesh. ^genesis-02-21
 
-22 The LORD God then built the rib that he had taken from the man into a woman. When he brought her to the man, ^genesis-02-22
+22. The LORD God then built the rib that he had taken from the man into a woman. When he brought her to the man, ^genesis-02-22
 
-23 the man said:<br>“This one, at last, is bone of my bones<br>and flesh of my flesh;<br>This one shall be called ‘woman,’<br>for out of man this one has been taken.” ^genesis-02-23
+23. the man said:<br>“This one, at last, is bone of my bones<br>and flesh of my flesh;<br>This one shall be called ‘woman,’<br>for out of man this one has been taken.” ^genesis-02-23
 
-24 That is why a man leaves his father and mother and clings to his wife, and the two of them become one body. ^genesis-02-24
+24. That is why a man leaves his father and mother and clings to his wife, and the two of them become one body. ^genesis-02-24
 
-25 The man and his wife were both naked, yet they felt no shame. ^genesis-02-25
+25. The man and his wife were both naked, yet they felt no shame. ^genesis-02-25
 
 \* (2:2) The mention of the seventh day, repeated in v. [3], is outside the series of six days and is thus the climax of the account. The focus of the account is God. The text does not actually institute the practice of keeping the Sabbath, for it would have been anachronistic to establish at this point a custom that was distinctively Israelite ([Ex 31:13], [16], [17]), but it lays the foundation for the later practice. Similarly, ancient creation accounts often ended with the construction of a temple where the newly created human race provided service to the gods who created them, but no temple is mentioned in this account. As was the case with the Sabbath, it would have been anachronistic to institute the temple at this point, for Israel did not yet exist. In [Ex 25] – [31] and [35] – [40], Israel builds the tabernacle, which is the precursor of the Temple of Solomon.
 

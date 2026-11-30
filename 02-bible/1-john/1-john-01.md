@@ -24,29 +24,29 @@ description: 1 John, Chapter 1
 
 **The Word of Life**
 
-1 What was from the beginning,<br>what we have heard,<br>what we have seen with our eyes,<br>what we looked upon<br>and touched with our hands<br>concerns the Word of life— ^1-john-01-1
+1. What was from the beginning,<br>what we have heard,<br>what we have seen with our eyes,<br>what we looked upon<br>and touched with our hands<br>concerns the Word of life— ^1-john-01-1
 
-2 for the life was made visible;<br>we have seen it and testify to it<br>and proclaim to you the eternal life<br>that was with the Father and was made visible to us— ^1-john-01-2
+2. for the life was made visible;<br>we have seen it and testify to it<br>and proclaim to you the eternal life<br>that was with the Father and was made visible to us— ^1-john-01-2
 
-3 what we have seen and heard<br>we proclaim now to you,<br>so that you too may have fellowship with us;<br>for our fellowship is with the Father<br>and with his Son, Jesus Christ. ^1-john-01-3
+3. what we have seen and heard<br>we proclaim now to you,<br>so that you too may have fellowship with us;<br>for our fellowship is with the Father<br>and with his Son, Jesus Christ. ^1-john-01-3
 
-4 We are writing this so that our joy may be complete. ^1-john-01-4
+4. We are writing this so that our joy may be complete. ^1-john-01-4
 
 # Ii. God as Light
 
 **God is Light.**
 
-5 Now this is the message that we have heard from him and proclaim to you: God is light, and in him there is no darkness at all. ^1-john-01-5
+5. Now this is the message that we have heard from him and proclaim to you: God is light, and in him there is no darkness at all. ^1-john-01-5
 
-6 If we say, “We have fellowship with him,” while we continue to walk in darkness, we lie and do not act in truth. ^1-john-01-6
+6. If we say, “We have fellowship with him,” while we continue to walk in darkness, we lie and do not act in truth. ^1-john-01-6
 
-7 But if we walk in the light as he is in the light, then we have fellowship with one another, and the blood of his Son Jesus cleanses us from all sin. ^1-john-01-7
+7. But if we walk in the light as he is in the light, then we have fellowship with one another, and the blood of his Son Jesus cleanses us from all sin. ^1-john-01-7
 
-8 If we say, “We are without sin,” we deceive ourselves, and the truth is not in us. ^1-john-01-8
+8. If we say, “We are without sin,” we deceive ourselves, and the truth is not in us. ^1-john-01-8
 
-9 If we acknowledge our sins, he is faithful and just and will forgive our sins and cleanse us from every wrongdoing. ^1-john-01-9
+9. If we acknowledge our sins, he is faithful and just and will forgive our sins and cleanse us from every wrongdoing. ^1-john-01-9
 
-10 If we say, “We have not sinned,” we make him a liar, and his word is not in us. ^1-john-01-10
+10. If we say, “We have not sinned,” we make him a liar, and his word is not in us. ^1-john-01-10
 
 \* (1:1] – [4) There is a striking parallel to the prologue of the gospel of John (([[john-01|Jn 1]]:1] – [18]), but the emphasis here is not on the preexistent Word but rather on the apostles’ witness to the incarnation of life by their experience of the historical Jesus. He is the Word of life (([[1-john-01|1 Jn 1]]:1]; cf. ([[john-01|Jn 1]]:4]), the eternal life that was with the Father and was made visible (([[1-john-01|1 Jn 1]]:2]; cf. ([[john-01|Jn 1]]:14]), and was heard, seen, looked upon, and touched by the apostles. The purpose of their teaching is to share that life, called fellowship…with the Father and with his Son, Jesus Christ, with those who receive their witness (([[1-john-01|1 Jn 1]]:3]; ([[john-01|Jn 1]]:14], [16]).
 

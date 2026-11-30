@@ -20,43 +20,43 @@ description: Ezekiel, Chapter 8
 
 ## Chapter 8
 
-1 In the sixth year, on the fifth day of the sixth month, as I was sitting in my house, with the elders of Judah sitting before me, the hand of the Lord G OD fell upon me there. ^ezekiel-08-1
+1. In the sixth year, on the fifth day of the sixth month, as I was sitting in my house, with the elders of Judah sitting before me, the hand of the Lord G OD fell upon me there. ^ezekiel-08-1
 
-2 I looked up and there was a figure that looked like a man. Downward from what looked like his waist, there was fire; from his waist upward, like the brilliance of polished bronze. ^ezekiel-08-2
+2. I looked up and there was a figure that looked like a man. Downward from what looked like his waist, there was fire; from his waist upward, like the brilliance of polished bronze. ^ezekiel-08-2
 
 **Vision of Abominations in the Temple.**
 
-3 He stretched out the form of a hand and seized me by the hair of my head. The spirit lifted me up between earth and heaven and brought me in divine vision to Jerusalem to the entrance of the inner gate facing north where the statue of jealousy that provokes jealousy stood. ^ezekiel-08-3
+3. He stretched out the form of a hand and seized me by the hair of my head. The spirit lifted me up between earth and heaven and brought me in divine vision to Jerusalem to the entrance of the inner gate facing north where the statue of jealousy that provokes jealousy stood. ^ezekiel-08-3
 
-4 There I saw the glory of the God of Israel, like the vision I had seen in the plain. ^ezekiel-08-4
+4. There I saw the glory of the God of Israel, like the vision I had seen in the plain. ^ezekiel-08-4
 
-5 He said to me: Son of man, lift your eyes to the north! I looked to the north and there in the entry north of the altar gate was this statue of jealousy. ^ezekiel-08-5
+5. He said to me: Son of man, lift your eyes to the north! I looked to the north and there in the entry north of the altar gate was this statue of jealousy. ^ezekiel-08-5
 
-6 He asked, Son of man, do you see what they are doing? Do you see the great abominations that the house of Israel is practicing here, so that I must depart from my sanctuary? You shall see even greater abominations! ^ezekiel-08-6
+6. He asked, Son of man, do you see what they are doing? Do you see the great abominations that the house of Israel is practicing here, so that I must depart from my sanctuary? You shall see even greater abominations! ^ezekiel-08-6
 
-7 Then he brought me to the entrance of the courtyard, and there I saw a hole in the wall. ^ezekiel-08-7
+7. Then he brought me to the entrance of the courtyard, and there I saw a hole in the wall. ^ezekiel-08-7
 
-8 Son of man, he ordered, dig through the wall. I dug through the wall—there was a doorway. ^ezekiel-08-8
+8. Son of man, he ordered, dig through the wall. I dug through the wall—there was a doorway. ^ezekiel-08-8
 
-9 Go in, he said to me, and see the evil abominations they are doing here. ^ezekiel-08-9
+9. Go in, he said to me, and see the evil abominations they are doing here. ^ezekiel-08-9
 
-10 I went in and looked—figures of all kinds of creeping things and loathsome beasts, all the idols of the house of Israel, pictured around the wall. ^ezekiel-08-10
+10. I went in and looked—figures of all kinds of creeping things and loathsome beasts, all the idols of the house of Israel, pictured around the wall. ^ezekiel-08-10
 
-11 Before them stood seventy of the elders of the house of Israel. Among them stood Jaazaniah, son of Shaphan, each with censer in hand; a cloud of incense drifted upward. ^ezekiel-08-11
+11. Before them stood seventy of the elders of the house of Israel. Among them stood Jaazaniah, son of Shaphan, each with censer in hand; a cloud of incense drifted upward. ^ezekiel-08-11
 
-12 Then he said to me: Do you see, son of man, what the elders of the house of Israel are doing in the dark, each in his idol chamber? They think: “The LORD cannot see us; the LORD has forsaken the land.” ^ezekiel-08-12
+12. Then he said to me: Do you see, son of man, what the elders of the house of Israel are doing in the dark, each in his idol chamber? They think: “The LORD cannot see us; the LORD has forsaken the land.” ^ezekiel-08-12
 
-13 He said: You will see them practicing even greater abominations. ^ezekiel-08-13
+13. He said: You will see them practicing even greater abominations. ^ezekiel-08-13
 
-14 Then he brought me to the entrance of the north gate of the house of the LORD. There women sat and wept for Tammuz. ^ezekiel-08-14
+14. Then he brought me to the entrance of the north gate of the house of the LORD. There women sat and wept for Tammuz. ^ezekiel-08-14
 
-15 He said to me: Do you see this, son of man? You will see other abominations, greater than these! ^ezekiel-08-15
+15. He said to me: Do you see this, son of man? You will see other abominations, greater than these! ^ezekiel-08-15
 
-16 Then he brought me into the inner court of the house of the LORD. There at the door of the LORD’s temple, between the porch and the altar, were about twenty-five men with their backs to the LORD’s temple and their faces toward the east; they were bowing eastward to the sun. ^ezekiel-08-16
+16. Then he brought me into the inner court of the house of the LORD. There at the door of the LORD’s temple, between the porch and the altar, were about twenty-five men with their backs to the LORD’s temple and their faces toward the east; they were bowing eastward to the sun. ^ezekiel-08-16
 
-17 He said: Do you see, son of man? Are the abominable things the house of Judah has done here so slight that they should also fill the land with violence, provoking me again and again? Now they are putting the branch to my nose! ^ezekiel-08-17
+17. He said: Do you see, son of man? Are the abominable things the house of Judah has done here so slight that they should also fill the land with violence, provoking me again and again? Now they are putting the branch to my nose! ^ezekiel-08-17
 
-18 Therefore I in turn will act furiously: my eye will not spare, nor will I take pity. Even if they cry out in a loud voice for me to hear, I shall not listen to them. ^ezekiel-08-18
+18. Therefore I in turn will act furiously: my eye will not spare, nor will I take pity. Even if they cry out in a loud voice for me to hear, I shall not listen to them. ^ezekiel-08-18
 
 \* (8:1) In the sixth year, on the fifth day of the sixth month: September, 592 B.C.
 

@@ -20,51 +20,51 @@ description: Obadiah, the Book of Obadiah
 
 ## Edom’s Fall Decreed
 
-1 The vision of Obadiah.<br>Thus says the Lord G OD concerning Edom:<br>We have heard a message from the LORD,<br>and a herald has been sent among the nations:<br>“Rise up, so we may go to war against it!” ^obadiah-01-1
+1. The vision of Obadiah.<br>Thus says the Lord G OD concerning Edom:<br>We have heard a message from the LORD,<br>and a herald has been sent among the nations:<br>“Rise up, so we may go to war against it!” ^obadiah-01-1
 
-2 Now I make you least among the nations;<br>you are utterly contemptible. ^obadiah-01-2
+2. Now I make you least among the nations;<br>you are utterly contemptible. ^obadiah-01-2
 
-3 The pride of your heart has deceived you—<br>you who dwell in mountain crevices,<br>in your lofty home,<br>Who say in your heart,<br>“Who will bring me down to earth?” ^obadiah-01-3
+3. The pride of your heart has deceived you—<br>you who dwell in mountain crevices,<br>in your lofty home,<br>Who say in your heart,<br>“Who will bring me down to earth?” ^obadiah-01-3
 
-4 Though you soar like the eagle,<br>and your nest is set among the stars,<br>From there I will bring you down—<br>oracle of the LORD. ^obadiah-01-4
+4. Though you soar like the eagle,<br>and your nest is set among the stars,<br>From there I will bring you down—<br>oracle of the LORD. ^obadiah-01-4
 
-5 If thieves came to you, robbers by night<br>—how you have been destroyed!—<br>would they not steal merely till they had enough?<br>If grape pickers came to you,<br>would they not leave some gleanings? ^obadiah-01-5
+5. If thieves came to you, robbers by night<br>—how you have been destroyed!—<br>would they not steal merely till they had enough?<br>If grape pickers came to you,<br>would they not leave some gleanings? ^obadiah-01-5
 
-6 How Esau has been searched out,<br>his treasures hunted down! ^obadiah-01-6
+6. How Esau has been searched out,<br>his treasures hunted down! ^obadiah-01-6
 
-7 To the border they have driven you—<br>all your allies;<br>Your partners have deceived you,<br>they have overpowered you;<br>Those who eat your bread<br>will replace you with foreigners,<br>who have no understanding. ^obadiah-01-7
+7. To the border they have driven you—<br>all your allies;<br>Your partners have deceived you,<br>they have overpowered you;<br>Those who eat your bread<br>will replace you with foreigners,<br>who have no understanding. ^obadiah-01-7
 
 ## Edom’s Betrayal of Judah
 
-8 On that day—oracle of the LORD —will I not<br>make the wise disappear from Edom,<br>and understanding from Mount Esau? ^obadiah-01-8
+8. On that day—oracle of the LORD —will I not<br>make the wise disappear from Edom,<br>and understanding from Mount Esau? ^obadiah-01-8
 
-9 Teman, your warriors will be terror-stricken,<br>so that everyone on Mount Esau will be cut down. ^obadiah-01-9
+9. Teman, your warriors will be terror-stricken,<br>so that everyone on Mount Esau will be cut down. ^obadiah-01-9
 
-10 Because of violence to your brother Jacob,<br>disgrace will cover you,<br>you will be done away with forever! ^obadiah-01-10
+10. Because of violence to your brother Jacob,<br>disgrace will cover you,<br>you will be done away with forever! ^obadiah-01-10
 
-11 On the day you stood by,<br>the day strangers carried off his possessions,<br>And foreigners entered his gates<br>and cast lots for Jerusalem,<br>you too were like one of them. ^obadiah-01-11
+11. On the day you stood by,<br>the day strangers carried off his possessions,<br>And foreigners entered his gates<br>and cast lots for Jerusalem,<br>you too were like one of them. ^obadiah-01-11
 
-12 Do not gloat over the day of your brother,<br>the day of his disaster;<br>Do not exult over the people of Judah<br>on the day of their ruin;<br>Do not speak haughtily<br>on the day of distress! ^obadiah-01-12
+12. Do not gloat over the day of your brother,<br>the day of his disaster;<br>Do not exult over the people of Judah<br>on the day of their ruin;<br>Do not speak haughtily<br>on the day of distress! ^obadiah-01-12
 
-13 Do not enter the gate of my people<br>on the day of their calamity;<br>Do not gloat—especially you—over his misfortune<br>on the day of his calamity;<br>Do not lay hands upon his possessions<br>on the day of his calamity! ^obadiah-01-13
+13. Do not enter the gate of my people<br>on the day of their calamity;<br>Do not gloat—especially you—over his misfortune<br>on the day of his calamity;<br>Do not lay hands upon his possessions<br>on the day of his calamity! ^obadiah-01-13
 
-14 Do not stand at the crossroads<br>to cut down his survivors;<br>Do not hand over his fugitives<br>on the day of distress! ^obadiah-01-14
+14. Do not stand at the crossroads<br>to cut down his survivors;<br>Do not hand over his fugitives<br>on the day of distress! ^obadiah-01-14
 
 ## Edom’s Fall and Judah’s Restoration
 
-15 Near is the day of the LORD<br>against all the nations!<br>As you have done, so will it be done to you,<br>your conduct will come back upon your own head; ^obadiah-01-15
+15. Near is the day of the LORD<br>against all the nations!<br>As you have done, so will it be done to you,<br>your conduct will come back upon your own head; ^obadiah-01-15
 
-16 As you drank upon my holy mountain,<br>so will all the nations drink continually.<br>Yes, they will drink and swallow,<br>and will become as though they had not been. ^obadiah-01-16
+16. As you drank upon my holy mountain,<br>so will all the nations drink continually.<br>Yes, they will drink and swallow,<br>and will become as though they had not been. ^obadiah-01-16
 
-17 But on Mount Zion there will be some who escape;<br>the mountain will be holy,<br>And the house of Jacob will take possession<br>of those who dispossessed them. ^obadiah-01-17
+17. But on Mount Zion there will be some who escape;<br>the mountain will be holy,<br>And the house of Jacob will take possession<br>of those who dispossessed them. ^obadiah-01-17
 
-18 The house of Jacob will be a fire,<br>the house of Joseph a flame,<br>and the house of Esau stubble.<br>They will set it ablaze and devour it;<br>none will survive of the house of Esau,<br>for the LORD has spoken. ^obadiah-01-18
+18. The house of Jacob will be a fire,<br>the house of Joseph a flame,<br>and the house of Esau stubble.<br>They will set it ablaze and devour it;<br>none will survive of the house of Esau,<br>for the LORD has spoken. ^obadiah-01-18
 
-19 They will take possession of the Negeb, Mount Esau, the Shephelah, and Philistia, possess the countryside of Ephraim, the countryside of Samaria, Benjamin, and Gilead. ^obadiah-01-19
+19. They will take possession of the Negeb, Mount Esau, the Shephelah, and Philistia, possess the countryside of Ephraim, the countryside of Samaria, Benjamin, and Gilead. ^obadiah-01-19
 
-20 The exiles of this Israelite army will possess the Canaanite land as far as Zarephath, and the exiles of Jerusalem who are in Sepharad will possess the cities of the Negeb. ^obadiah-01-20
+20. The exiles of this Israelite army will possess the Canaanite land as far as Zarephath, and the exiles of Jerusalem who are in Sepharad will possess the cities of the Negeb. ^obadiah-01-20
 
-21 And deliverers will ascend Mount Zion to rule Mount Esau, and the kingship shall be the LORD’s. ^obadiah-01-21
+21. And deliverers will ascend Mount Zion to rule Mount Esau, and the kingship shall be the LORD’s. ^obadiah-01-21
 
 \* (3) Edom occupied the mountains southeast of Israel and the Dead Sea.
 

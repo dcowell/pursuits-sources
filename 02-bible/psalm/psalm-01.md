@@ -22,19 +22,19 @@ description: Psalms, Psalm 1
 
 ### I
 
-1 Blessed is the man who does not walk<br>in the counsel of the wicked,<br>Nor stand in the way of sinners,<br>nor sit in company with scoffers. ^psalm-01-1
+1. Blessed is the man who does not walk<br>in the counsel of the wicked,<br>Nor stand in the way of sinners,<br>nor sit in company with scoffers. ^psalm-01-1
 
-2 Rather, the law of the LORD is his joy;<br>and on his law he meditates day and night. ^psalm-01-2
+2. Rather, the law of the LORD is his joy;<br>and on his law he meditates day and night. ^psalm-01-2
 
-3 He is like a tree<br>planted near streams of water,<br>that yields its fruit in season;<br>Its leaves never wither;<br>whatever he does prospers. ^psalm-01-3
+3. He is like a tree<br>planted near streams of water,<br>that yields its fruit in season;<br>Its leaves never wither;<br>whatever he does prospers. ^psalm-01-3
 
 ### II
 
-4 But not so are the wicked, not so!<br>They are like chaff driven by the wind. ^psalm-01-4
+4. But not so are the wicked, not so!<br>They are like chaff driven by the wind. ^psalm-01-4
 
-5 Therefore the wicked will not arise at the judgment,<br>nor will sinners in the assembly of the just. ^psalm-01-5
+5. Therefore the wicked will not arise at the judgment,<br>nor will sinners in the assembly of the just. ^psalm-01-5
 
-6 Because the LORD knows the way of the just,<br>but the way of the wicked leads to ruin. ^psalm-01-6
+6. Because the LORD knows the way of the just,<br>but the way of the wicked leads to ruin. ^psalm-01-6
 
 \* (Psalm 1) A preface to the whole Book of Psalms, contrasting with striking similes the destiny of the good and the wicked. The Psalm views life as activity, as choosing either the good or the bad. Each “way” brings its inevitable consequences. The wise through their good actions will experience rootedness and life, and the wicked, rootlessness and death.
 

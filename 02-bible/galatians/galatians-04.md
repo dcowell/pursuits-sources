@@ -22,73 +22,73 @@ description: Galatians, Chapter 4
 
 **God’s Free Children in Christ.**
 
-1 I mean that as long as the heir is not of age, he is no different from a slave, although he is the owner of everything, ^galatians-04-1
+1. I mean that as long as the heir is not of age, he is no different from a slave, although he is the owner of everything, ^galatians-04-1
 
-2 but he is under the supervision of guardians and administrators until the date set by his father. ^galatians-04-2
+2. but he is under the supervision of guardians and administrators until the date set by his father. ^galatians-04-2
 
-3 In the same way we also, when we were not of age, were enslaved to the elemental powers of the world. ^galatians-04-3
+3. In the same way we also, when we were not of age, were enslaved to the elemental powers of the world. ^galatians-04-3
 
-4 But when the fullness of time had come, God sent his Son, born of a woman, born under the law, ^galatians-04-4
+4. But when the fullness of time had come, God sent his Son, born of a woman, born under the law, ^galatians-04-4
 
-5 to ransom those under the law, so that we might receive adoption. ^galatians-04-5
+5. to ransom those under the law, so that we might receive adoption. ^galatians-04-5
 
-6 As proof that you are children, God sent the spirit of his Son into our hearts, crying out, “Abba, Father!” ^galatians-04-6
+6. As proof that you are children, God sent the spirit of his Son into our hearts, crying out, “Abba, Father!” ^galatians-04-6
 
-7 So you are no longer a slave but a child, and if a child then also an heir, through God. ^galatians-04-7
+7. So you are no longer a slave but a child, and if a child then also an heir, through God. ^galatians-04-7
 
 **Do Not Throw This Freedom Away.**
 
-8 At a time when you did not know God, you became slaves to things that by nature are not gods; ^galatians-04-8
+8. At a time when you did not know God, you became slaves to things that by nature are not gods; ^galatians-04-8
 
-9 but now that you have come to know God, or rather to be known by God, how can you turn back again to the weak and destitute elemental powers? Do you want to be slaves to them all over again? ^galatians-04-9
+9. but now that you have come to know God, or rather to be known by God, how can you turn back again to the weak and destitute elemental powers? Do you want to be slaves to them all over again? ^galatians-04-9
 
-10 You are observing days, months, seasons, and years. ^galatians-04-10
+10. You are observing days, months, seasons, and years. ^galatians-04-10
 
-11 I am afraid on your account that perhaps I have labored for you in vain. ^galatians-04-11
+11. I am afraid on your account that perhaps I have labored for you in vain. ^galatians-04-11
 
 **Appeal to Former Loyalty.**
 
-12 I implore you, brothers, be as I am, because I have also become as you are. You did me no wrong; ^galatians-04-12
+12. I implore you, brothers, be as I am, because I have also become as you are. You did me no wrong; ^galatians-04-12
 
-13 you know that it was because of a physical illness that I originally preached the gospel to you, ^galatians-04-13
+13. you know that it was because of a physical illness that I originally preached the gospel to you, ^galatians-04-13
 
-14 and you did not show disdain or contempt because of the trial caused you by my physical condition, but rather you received me as an angel of God, as Christ Jesus. ^galatians-04-14
+14. and you did not show disdain or contempt because of the trial caused you by my physical condition, but rather you received me as an angel of God, as Christ Jesus. ^galatians-04-14
 
-15 Where now is that blessedness of yours? Indeed, I can testify to you that, if it had been possible, you would have torn out your eyes and given them to me. ^galatians-04-15
+15. Where now is that blessedness of yours? Indeed, I can testify to you that, if it had been possible, you would have torn out your eyes and given them to me. ^galatians-04-15
 
-16 So now have I become your enemy by telling you the truth? ^galatians-04-16
+16. So now have I become your enemy by telling you the truth? ^galatians-04-16
 
-17 They show interest in you, but not in a good way; they want to isolate you, so that you may show interest in them. ^galatians-04-17
+17. They show interest in you, but not in a good way; they want to isolate you, so that you may show interest in them. ^galatians-04-17
 
-18 Now it is good to be shown interest for good reason at all times, and not only when I am with you. ^galatians-04-18
+18. Now it is good to be shown interest for good reason at all times, and not only when I am with you. ^galatians-04-18
 
-19 My children, for whom I am again in labor until Christ be formed in you! ^galatians-04-19
+19. My children, for whom I am again in labor until Christ be formed in you! ^galatians-04-19
 
-20 I would like to be with you now and to change my tone, for I am perplexed because of you. ^galatians-04-20
+20. I would like to be with you now and to change my tone, for I am perplexed because of you. ^galatians-04-20
 
 **An Allegory on Christian Freedom.**
 
-21 Tell me, you who want to be under the law, do you not listen to the law? ^galatians-04-21
+21. Tell me, you who want to be under the law, do you not listen to the law? ^galatians-04-21
 
-22 For it is written that [[abraham|Abraham]] had two sons, one by the slave woman and the other by the freeborn woman. ^galatians-04-22
+22. For it is written that [[abraham|Abraham]] had two sons, one by the slave woman and the other by the freeborn woman. ^galatians-04-22
 
-23 The son of the slave woman was born naturally, the son of the freeborn through a promise. ^galatians-04-23
+23. The son of the slave woman was born naturally, the son of the freeborn through a promise. ^galatians-04-23
 
-24 Now this is an allegory. These women represent two covenants. One was from Mount Sinai, bearing children for slavery; this is Hagar. ^galatians-04-24
+24. Now this is an allegory. These women represent two covenants. One was from Mount Sinai, bearing children for slavery; this is Hagar. ^galatians-04-24
 
-25 Hagar represents Sinai, a mountain in Arabia; it corresponds to the present Jerusalem, for she is in slavery along with her children. ^galatians-04-25
+25. Hagar represents Sinai, a mountain in Arabia; it corresponds to the present Jerusalem, for she is in slavery along with her children. ^galatians-04-25
 
-26 But the Jerusalem above is freeborn, and she is our mother. ^galatians-04-26
+26. But the Jerusalem above is freeborn, and she is our mother. ^galatians-04-26
 
-27 For it is written:<br>“Rejoice, you barren one who bore no children;<br>break forth and shout, you who were not in labor;<br>for more numerous are the children of the deserted one<br>than of her who has a husband.” ^galatians-04-27
+27. For it is written:<br>“Rejoice, you barren one who bore no children;<br>break forth and shout, you who were not in labor;<br>for more numerous are the children of the deserted one<br>than of her who has a husband.” ^galatians-04-27
 
-28 Now you, brothers, like Isaac, are children of the promise. ^galatians-04-28
+28. Now you, brothers, like Isaac, are children of the promise. ^galatians-04-28
 
-29 But just as then the child of the flesh persecuted the child of the spirit, it is the same now. ^galatians-04-29
+29. But just as then the child of the flesh persecuted the child of the spirit, it is the same now. ^galatians-04-29
 
-30 But what does the scripture say?<br>“Drive out the slave woman and her son!<br>For the son of the slave woman shall not share the inheritance with the son”<br>of the freeborn. ^galatians-04-30
+30. But what does the scripture say?<br>“Drive out the slave woman and her son!<br>For the son of the slave woman shall not share the inheritance with the son”<br>of the freeborn. ^galatians-04-30
 
-31 Therefore, brothers, we are children not of the slave woman but of the freeborn woman. ^galatians-04-31
+31. Therefore, brothers, we are children not of the slave woman but of the freeborn woman. ^galatians-04-31
 
 \* (4:1] – [7) What Paul has argued in [Gal 3:26] – [29] is now elaborated in terms of the Christian as the heir ([Gal 4:1], [7]; cf. [Gal 3:18], [29]) freed from control by others. Again, as in [Gal 3:2] – [5], the proof that Christians are children of God is the gift of the Spirit of Christ relating them intimately to God.
 

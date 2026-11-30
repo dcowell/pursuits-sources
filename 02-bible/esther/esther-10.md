@@ -22,11 +22,11 @@ description: esther-chapter 10
 
 **The Rise of Mordecai Completed.**
 
-1 King Ahasuerus levied a tax on the land and on the islands of the sea. ^esther-10-1
+1. King Ahasuerus levied a tax on the land and on the islands of the sea. ^esther-10-1
 
-2 All the acts of his power and valor, as well as a detailed account of the greatness of Mordecai, whom the king promoted, are recorded in the chronicles of the kings of Media and Persia. ^esther-10-2
+2. All the acts of his power and valor, as well as a detailed account of the greatness of Mordecai, whom the king promoted, are recorded in the chronicles of the kings of Media and Persia. ^esther-10-2
 
-3 The Jew Mordecai was next in rank to King Ahasuerus, in high standing among the Jews, popular with many of his kindred, seeking the good of his people and speaking out on behalf of the welfare of all its descendants. ^esther-10-3
+3. The Jew Mordecai was next in rank to King Ahasuerus, in high standing among the Jews, popular with many of his kindred, seeking the good of his people and speaking out on behalf of the welfare of all its descendants. ^esther-10-3
 
 a. (10:3) [[2-maccabees-15|2 Mc 15]]:14.
 

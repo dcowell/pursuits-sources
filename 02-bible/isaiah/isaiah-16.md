@@ -20,33 +20,33 @@ description: Isaiah, Chapter 16
 
 ## Chapter 16
 
-1 Send them forth, hugging the earth like reptiles,<br>from Sela across the desert,<br>to the mount of daughter Zion. ^isaiah-16-1
+1. Send them forth, hugging the earth like reptiles,<br>from Sela across the desert,<br>to the mount of daughter Zion. ^isaiah-16-1
 
-2 Like flushed birds,<br>like scattered nestlings,<br>Are the daughters of Moab<br>at the fords of the Arnon. ^isaiah-16-2
+2. Like flushed birds,<br>like scattered nestlings,<br>Are the daughters of Moab<br>at the fords of the Arnon. ^isaiah-16-2
 
-3 Offer counsel, take their part;<br>at high noon make your shade like the night;<br>Hide the outcasts,<br>do not betray the fugitives. ^isaiah-16-3
+3. Offer counsel, take their part;<br>at high noon make your shade like the night;<br>Hide the outcasts,<br>do not betray the fugitives. ^isaiah-16-3
 
-4 Let the outcasts of Moab live with you,<br>be their shelter from the destroyer.<br>When there is an end to the oppressor,<br>when destruction has ceased,<br>and the marauders have vanished from the land, ^isaiah-16-4
+4. Let the outcasts of Moab live with you,<br>be their shelter from the destroyer.<br>When there is an end to the oppressor,<br>when destruction has ceased,<br>and the marauders have vanished from the land, ^isaiah-16-4
 
-5 A throne shall be set up in mercy,<br>and on it shall sit in fidelity,<br>in David’s tent,<br>A judge upholding right,<br>prompt to do justice. ^isaiah-16-5
+5. A throne shall be set up in mercy,<br>and on it shall sit in fidelity,<br>in David’s tent,<br>A judge upholding right,<br>prompt to do justice. ^isaiah-16-5
 
-6 We have heard of the pride of Moab,<br>how very proud he is,<br>Of his haughtiness, pride, and arrogance<br>that his empty words do not match. ^isaiah-16-6
+6. We have heard of the pride of Moab,<br>how very proud he is,<br>Of his haughtiness, pride, and arrogance<br>that his empty words do not match. ^isaiah-16-6
 
-7 Therefore let Moab wail,<br>let everyone wail for Moab;<br>For the raisin cakes of Kir-hareseth<br>let them sigh, stricken with grief. ^isaiah-16-7
+7. Therefore let Moab wail,<br>let everyone wail for Moab;<br>For the raisin cakes of Kir-hareseth<br>let them sigh, stricken with grief. ^isaiah-16-7
 
-8 The terraced slopes of Heshbon languish,<br>the vines of Sibmah,<br>Whose clusters once overpowered<br>the lords of nations,<br>Reaching as far as Jazer<br>winding through the wilderness,<br>Whose branches spread forth,<br>crossing over the sea. ^isaiah-16-8
+8. The terraced slopes of Heshbon languish,<br>the vines of Sibmah,<br>Whose clusters once overpowered<br>the lords of nations,<br>Reaching as far as Jazer<br>winding through the wilderness,<br>Whose branches spread forth,<br>crossing over the sea. ^isaiah-16-8
 
-9 Therefore I weep with Jazer<br>for the vines of Sibmah;<br>I drench you with my tears,<br>Heshbon and Elealeh;<br>For on your summer fruits and harvests<br>the battle cry has fallen. ^isaiah-16-9
+9. Therefore I weep with Jazer<br>for the vines of Sibmah;<br>I drench you with my tears,<br>Heshbon and Elealeh;<br>For on your summer fruits and harvests<br>the battle cry has fallen. ^isaiah-16-9
 
-10 From the orchards are taken away<br>joy and gladness,<br>In the vineyards there is no singing,<br>no shout of joy;<br>In the wine presses no one treads grapes,<br>the vintage shout is stilled. ^isaiah-16-10
+10. From the orchards are taken away<br>joy and gladness,<br>In the vineyards there is no singing,<br>no shout of joy;<br>In the wine presses no one treads grapes,<br>the vintage shout is stilled. ^isaiah-16-10
 
-11 Therefore for Moab<br>my heart moans like a lyre,<br>my inmost being for Kir-hareseth. ^isaiah-16-11
+11. Therefore for Moab<br>my heart moans like a lyre,<br>my inmost being for Kir-hareseth. ^isaiah-16-11
 
-12 When Moab wears himself out on the high places,<br>and enters his sanctuary to pray,<br>it shall avail him nothing. ^isaiah-16-12
+12. When Moab wears himself out on the high places,<br>and enters his sanctuary to pray,<br>it shall avail him nothing. ^isaiah-16-12
 
-13 That is the word the LORD spoke against Moab in times past. ^isaiah-16-13
+13. That is the word the LORD spoke against Moab in times past. ^isaiah-16-13
 
-14 But now the LORD speaks: In three years, like the years of a hired laborer, the glory of Moab shall be empty despite all its great multitude; and the remnant shall be very small and weak. ^isaiah-16-14
+14. But now the LORD speaks: In three years, like the years of a hired laborer, the glory of Moab shall be empty despite all its great multitude; and the remnant shall be very small and weak. ^isaiah-16-14
 
 \* (16:1) Send them forth: the Hebrew text is disturbed; it could also be understood to refer to tribute (a lamb) sent from Moab to Zion, presumably to encourage the king to receive the Moabite refugees.
 

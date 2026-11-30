@@ -23,55 +23,55 @@ attachment: true
 
 **Warning to the Rich.**
 
-1 Come now, you rich, weep and wail over your impending miseries. ^james-05-1
+1. Come now, you rich, weep and wail over your impending miseries. ^james-05-1
 
-2 Your wealth has rotted away, your clothes have become moth-eaten, ^james-05-2
+2. Your wealth has rotted away, your clothes have become moth-eaten, ^james-05-2
 
-3 your gold and silver have corroded, and that corrosion will be a testimony against you; it will devour your flesh like a fire. You have stored up treasure for the last days. ^james-05-3
+3. your gold and silver have corroded, and that corrosion will be a testimony against you; it will devour your flesh like a fire. You have stored up treasure for the last days. ^james-05-3
 
-4 Behold, the wages you withheld from the workers who harvested your fields are crying aloud, and the cries of the harvesters have reached the ears of the Lord of hosts. ^james-05-4
+4. Behold, the wages you withheld from the workers who harvested your fields are crying aloud, and the cries of the harvesters have reached the ears of the Lord of hosts. ^james-05-4
 
-5 You have lived on earth in luxury and pleasure; you have fattened your hearts for the day of slaughter. ^james-05-5
+5. You have lived on earth in luxury and pleasure; you have fattened your hearts for the day of slaughter. ^james-05-5
 
-6 You have condemned; you have murdered the righteous one; he offers you no resistance. ^james-05-6
+6. You have condemned; you have murdered the righteous one; he offers you no resistance. ^james-05-6
 
 **Patience and Oaths.**
 
-7 Be patient, therefore, brothers, until the coming of the Lord. See how the farmer waits for the precious fruit of the earth, being patient with it until it receives the early and the late rains. ^james-05-7
+7. Be patient, therefore, brothers, until the coming of the Lord. See how the farmer waits for the precious fruit of the earth, being patient with it until it receives the early and the late rains. ^james-05-7
 
-8 You too must be patient. Make your hearts firm, because the coming of the Lord is at hand. ^james-05-8
+8. You too must be patient. Make your hearts firm, because the coming of the Lord is at hand. ^james-05-8
 
-9 Do not complain, brothers, about one another, that you may not be judged. Behold, the Judge is standing before the gates. ^james-05-9
+9. Do not complain, brothers, about one another, that you may not be judged. Behold, the Judge is standing before the gates. ^james-05-9
 
-10 Take as an example of hardship and patience, brothers, the prophets who spoke in the name of the Lord. ^james-05-10
+10. Take as an example of hardship and patience, brothers, the prophets who spoke in the name of the Lord. ^james-05-10
 
-11 Indeed we call blessed those who have persevered. You have heard of the perseverance of Job, and you have seen the purpose of the Lord, because “the Lord is compassionate and merciful.” ^james-05-11
+11. Indeed we call blessed those who have persevered. You have heard of the perseverance of Job, and you have seen the purpose of the Lord, because “the Lord is compassionate and merciful.” ^james-05-11
 
-12 But above all, my brothers, do not swear, either by heaven or by earth or with any other oath, but let your “Yes” mean “Yes” and your “No” mean “No,” that you may not incur condemnation. ^james-05-12
+12. But above all, my brothers, do not swear, either by heaven or by earth or with any other oath, but let your “Yes” mean “Yes” and your “No” mean “No,” that you may not incur condemnation. ^james-05-12
 
 # Iv. the Power of Prayer
 
 **[[anointing-of-the-sick|Anointing of the Sick]].**
 
-13 Is anyone among you suffering? He should pray. Is anyone in good spirits? He should sing praise. ^james-05-13
+13. Is anyone among you suffering? He should pray. Is anyone in good spirits? He should sing praise. ^james-05-13
 
-14 Is anyone among you sick? He should summon the presbyters of the church, and they should pray over him and anoint \[him\] with oil in the name of the Lord, ^james-05-14
+14. Is anyone among you sick? He should summon the presbyters of the church, and they should pray over him and anoint \[him\] with oil in the name of the Lord, ^james-05-14
 
-15 and the prayer of faith will save the sick person, and the Lord will raise him up. If he has committed any sins, he will be forgiven. ^james-05-15
+15. and the prayer of faith will save the sick person, and the Lord will raise him up. If he has committed any sins, he will be forgiven. ^james-05-15
 
 **Confession and Intercession.**
 
-16 Therefore, confess your sins to one another and pray for one another, that you may be healed. The fervent prayer of a righteous person is very powerful. ^james-05-16
+16. Therefore, confess your sins to one another and pray for one another, that you may be healed. The fervent prayer of a righteous person is very powerful. ^james-05-16
 
-17 Elijah was a human being like us; yet he prayed earnestly that it might not rain, and for three years and six months it did not rain upon the land. ^james-05-17
+17. Elijah was a human being like us; yet he prayed earnestly that it might not rain, and for three years and six months it did not rain upon the land. ^james-05-17
 
-18 Then he prayed again, and the sky gave rain and the earth produced its fruit. ^james-05-18
+18. Then he prayed again, and the sky gave rain and the earth produced its fruit. ^james-05-18
 
 **Conversion of Sinners.**
 
-19 My brothers, if anyone among you should stray from the truth and someone bring him back, ^james-05-19
+19. My brothers, if anyone among you should stray from the truth and someone bring him back, ^james-05-19
 
-20 he should know that whoever brings back a sinner from the error of his way will save his soul from death and will cover a multitude of sins. ^james-05-20
+20. he should know that whoever brings back a sinner from the error of his way will save his soul from death and will cover a multitude of sins. ^james-05-20
 
 \* \[[5:1] – [6) Continuing with the theme of the transitory character of life on earth, the author points out the impending ruin of the godless. He denounces the unjust rich, whose victims cry to heaven for judgment on their exploiters ([Jas 5:4] – [6]). The decay and corrosion of the costly garments and metals, which symbolize wealth, prove them worthless and portend the destruction of their possessors ([Jas 5:2] – [3]).
 

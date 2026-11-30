@@ -20,47 +20,47 @@ description: Hebrews, Chapter 6
 
 ## Chapter 6
 
-1 Therefore, let us leave behind the basic teaching about Christ and advance to maturity, without laying the foundation all over again: repentance from dead works and faith in God, ^hebrews-06-1
+1. Therefore, let us leave behind the basic teaching about Christ and advance to maturity, without laying the foundation all over again: repentance from dead works and faith in God, ^hebrews-06-1
 
-2 instruction about baptisms and laying on of hands, resurrection of the dead and eternal judgment. ^hebrews-06-2
+2. instruction about baptisms and laying on of hands, resurrection of the dead and eternal judgment. ^hebrews-06-2
 
-3 And we shall do this, if only God permits. ^hebrews-06-3
+3. And we shall do this, if only God permits. ^hebrews-06-3
 
-4 For it is impossible in the case of those who have once been enlightened and tasted the heavenly gift* and shared in the holy Spirit ^hebrews-06-4
+4. For it is impossible in the case of those who have once been enlightened and tasted the heavenly gift* and shared in the holy Spirit ^hebrews-06-4
 
-5 and tasted the good word of God and the powers of the age to come, ^hebrews-06-5
+5. and tasted the good word of God and the powers of the age to come, ^hebrews-06-5
 
-6 and then have fallen away, to bring them to repentance again, since they are recrucifying the Son of God for themselves and holding him up to contempt. ^hebrews-06-6
+6. and then have fallen away, to bring them to repentance again, since they are recrucifying the Son of God for themselves and holding him up to contempt. ^hebrews-06-6
 
-7 Ground that has absorbed the rain falling upon it repeatedly and brings forth crops useful to those for whom it is cultivated receives a blessing from God. ^hebrews-06-7
+7. Ground that has absorbed the rain falling upon it repeatedly and brings forth crops useful to those for whom it is cultivated receives a blessing from God. ^hebrews-06-7
 
-8 But if it produces thorns and thistles, it is rejected; it will soon be cursed and finally burned. ^hebrews-06-8
+8. But if it produces thorns and thistles, it is rejected; it will soon be cursed and finally burned. ^hebrews-06-8
 
-9 But we are sure in your regard, beloved, of better things related to salvation, even though we speak in this way. ^hebrews-06-9
+9. But we are sure in your regard, beloved, of better things related to salvation, even though we speak in this way. ^hebrews-06-9
 
-10 For God is not unjust so as to overlook your work and the love you have demonstrated for his name by having served and continuing to serve the holy ones. ^hebrews-06-10
+10. For God is not unjust so as to overlook your work and the love you have demonstrated for his name by having served and continuing to serve the holy ones. ^hebrews-06-10
 
-11 We earnestly desire each of you to demonstrate the same eagerness for the fulfillment of hope until the end, ^hebrews-06-11
+11. We earnestly desire each of you to demonstrate the same eagerness for the fulfillment of hope until the end, ^hebrews-06-11
 
-12 so that you may not become sluggish, but imitators of those who, through faith and patience, are inheriting the promises. ^hebrews-06-12
+12. so that you may not become sluggish, but imitators of those who, through faith and patience, are inheriting the promises. ^hebrews-06-12
 
 **God’s Promise Immutable.**
 
-13 When God made the promise to [[abraham|Abraham]], since he had no one greater by whom to swear, “he swore by himself,” ^hebrews-06-13
+13. When God made the promise to [[abraham|Abraham]], since he had no one greater by whom to swear, “he swore by himself,” ^hebrews-06-13
 
-14 and said, “I will indeed bless you and multiply” you. ^hebrews-06-14
+14. and said, “I will indeed bless you and multiply” you. ^hebrews-06-14
 
-15 And so, after patient waiting, he obtained the promise. ^hebrews-06-15
+15. And so, after patient waiting, he obtained the promise. ^hebrews-06-15
 
-16 Human beings swear by someone greater than themselves; for them an oath serves as a guarantee and puts an end to all argument. ^hebrews-06-16
+16. Human beings swear by someone greater than themselves; for them an oath serves as a guarantee and puts an end to all argument. ^hebrews-06-16
 
-17 So when God wanted to give the heirs of his promise an even clearer demonstration of the immutability of his purpose, he intervened with an oath, ^hebrews-06-17
+17. So when God wanted to give the heirs of his promise an even clearer demonstration of the immutability of his purpose, he intervened with an oath, ^hebrews-06-17
 
-18 so that by two immutable things, in which it was impossible for God to lie, we who have taken refuge might be strongly encouraged to hold fast to the hope that lies before us. ^hebrews-06-18
+18. so that by two immutable things, in which it was impossible for God to lie, we who have taken refuge might be strongly encouraged to hold fast to the hope that lies before us. ^hebrews-06-18
 
-19 This we have as an anchor of the soul, sure and firm, which reaches into the interior behind the veil, ^hebrews-06-19
+19. This we have as an anchor of the soul, sure and firm, which reaches into the interior behind the veil, ^hebrews-06-19
 
-20 where Jesus has entered on our behalf as forerunner, becoming high priest forever according to the order of Melchizedek. ^hebrews-06-20
+20. where Jesus has entered on our behalf as forerunner, becoming high priest forever according to the order of Melchizedek. ^hebrews-06-20
 
 \* (6:2) Instruction about baptisms: not simply about Christian baptism but about the difference between it and similar Jewish rites, such as proselyte baptism, John’s baptism, and the washings of the Qumran sectaries. Laying on of hands: in ([[acts-of-the-apostles-08|Acts 8]]:17]; [19:6] this rite effects the infusion of the holy Spirit; in ([[acts-of-the-apostles-06|Acts 6]]:6]; [13:3]; [1 Tm 4:14]; [5:22]; [2 Tm 1:6] it is a means of conferring some ministry or mission in the early Christian community.
 

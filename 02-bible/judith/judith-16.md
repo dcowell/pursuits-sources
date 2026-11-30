@@ -22,57 +22,57 @@ description: Judith, Chapter 16
 
 ### Judith’s Hymn of Deliverance
 
-1 And Judith sang:<br>“Strike up a song to my God with tambourines,<br>sing to the Lord with cymbals;<br>Improvise for him a new song,<br>exalt and acclaim his name. ^judith-16-1
+1. And Judith sang:<br>“Strike up a song to my God with tambourines,<br>sing to the Lord with cymbals;<br>Improvise for him a new song,<br>exalt and acclaim his name. ^judith-16-1
 
-2 For the Lord is a God who crushes wars;<br>he sets his encampment among his people;<br>he delivered me from the hands of my pursuers. ^judith-16-2
+2. For the Lord is a God who crushes wars;<br>he sets his encampment among his people;<br>he delivered me from the hands of my pursuers. ^judith-16-2
 
-3 “The Assyrian came from the mountains of the north,<br>with myriads of his forces he came;<br>Their numbers blocked the wadies,<br>their cavalry covered the hills. ^judith-16-3
+3. “The Assyrian came from the mountains of the north,<br>with myriads of his forces he came;<br>Their numbers blocked the wadies,<br>their cavalry covered the hills. ^judith-16-3
 
-4 He threatened to burn my territory,<br>put my youths to the sword,<br>Dash my infants to the ground,<br>seize my children as plunder.<br>And carry off my virgins as spoil. ^judith-16-4
+4. He threatened to burn my territory,<br>put my youths to the sword,<br>Dash my infants to the ground,<br>seize my children as plunder.<br>And carry off my virgins as spoil. ^judith-16-4
 
-5 “But the Lord Almighty thwarted them,<br>by the hand of a female! ^judith-16-5
+5. “But the Lord Almighty thwarted them,<br>by the hand of a female! ^judith-16-5
 
-6 Not by youths was their champion struck down,<br>nor did Titans bring him low,<br>nor did tall giants attack him;<br>But Judith, the daughter of Merari,<br>by the beauty of her face brought him down. ^judith-16-6
+6. Not by youths was their champion struck down,<br>nor did Titans bring him low,<br>nor did tall giants attack him;<br>But Judith, the daughter of Merari,<br>by the beauty of her face brought him down. ^judith-16-6
 
-7 She took off her widow’s garb<br>to raise up the afflicted in Israel.<br>She anointed her face with fragrant oil; ^judith-16-7
+7. She took off her widow’s garb<br>to raise up the afflicted in Israel.<br>She anointed her face with fragrant oil; ^judith-16-7
 
-8 fixed her hair with a diadem,<br>and put on a linen robe to beguile him. ^judith-16-8
+8. fixed her hair with a diadem,<br>and put on a linen robe to beguile him. ^judith-16-8
 
-9 Her sandals ravished his eyes,<br>her beauty captivated his mind,<br>the sword cut through his neck! ^judith-16-9
+9. Her sandals ravished his eyes,<br>her beauty captivated his mind,<br>the sword cut through his neck! ^judith-16-9
 
-10 “The Persians trembled at her boldness,<br>the Medes were daunted at her daring. ^judith-16-10
+10. “The Persians trembled at her boldness,<br>the Medes were daunted at her daring. ^judith-16-10
 
-11 When my lowly ones shouted,<br>and my weak ones cried out,<br>The enemy was terrified,<br>screamed and took to flight. ^judith-16-11
+11. When my lowly ones shouted,<br>and my weak ones cried out,<br>The enemy was terrified,<br>screamed and took to flight. ^judith-16-11
 
-12 Sons of maidservants pierced them through;<br>wounded them like deserters’ children.<br>They perished before the ranks of my Lord. ^judith-16-12
+12. Sons of maidservants pierced them through;<br>wounded them like deserters’ children.<br>They perished before the ranks of my Lord. ^judith-16-12
 
-13 “I will sing a new song to my God.<br>O Lord, great are you and glorious,<br>marvelous in power and unsurpassable. ^judith-16-13
+13. “I will sing a new song to my God.<br>O Lord, great are you and glorious,<br>marvelous in power and unsurpassable. ^judith-16-13
 
-14 Let your every creature serve you;<br>for you spoke, and they were made.<br>You sent forth your spirit, and it created them;<br>no one can resist your voice. ^judith-16-14
+14. Let your every creature serve you;<br>for you spoke, and they were made.<br>You sent forth your spirit, and it created them;<br>no one can resist your voice. ^judith-16-14
 
-15 For the mountains to their bases<br>are tossed with the waters;<br>the rocks, like wax, melt before your glance.<br>“But to those who fear you,<br>you will show mercy. ^judith-16-15
+15. For the mountains to their bases<br>are tossed with the waters;<br>the rocks, like wax, melt before your glance.<br>“But to those who fear you,<br>you will show mercy. ^judith-16-15
 
-16 Though the sweet fragrance of every sacrifice is a trifle,<br>and the fat of all burnt offerings but little in your sight,<br>one who fears the Lord is forever great. ^judith-16-16
+16. Though the sweet fragrance of every sacrifice is a trifle,<br>and the fat of all burnt offerings but little in your sight,<br>one who fears the Lord is forever great. ^judith-16-16
 
-17 “Woe to the nations that rise against my people!<br>the Lord Almighty will requite them;<br>in the day of judgment he will punish them:<br>He will send fire and worms into their flesh,<br>and they will weep and suffer forever.” ^judith-16-17
+17. “Woe to the nations that rise against my people!<br>the Lord Almighty will requite them;<br>in the day of judgment he will punish them:<br>He will send fire and worms into their flesh,<br>and they will weep and suffer forever.” ^judith-16-17
 
-18 When they arrived at Jerusalem, they worshiped God. As soon as the people were purified, they offered their burnt offerings, voluntary offerings, and donations. ^judith-16-18
+18. When they arrived at Jerusalem, they worshiped God. As soon as the people were purified, they offered their burnt offerings, voluntary offerings, and donations. ^judith-16-18
 
-19 Judith dedicated to God all the things of Holofernes that the people had given her, putting under the ban the canopy that she herself had taken from his bedchamber. ^judith-16-19
+19. Judith dedicated to God all the things of Holofernes that the people had given her, putting under the ban the canopy that she herself had taken from his bedchamber. ^judith-16-19
 
-20 For three months the people continued their celebration in Jerusalem before the sanctuary, and Judith remained with them. ^judith-16-20
+20. For three months the people continued their celebration in Jerusalem before the sanctuary, and Judith remained with them. ^judith-16-20
 
 **The Renown and Death of Judith.**
 
-21 When those days were over, all of them returned to their inheritance. Judith went back to Bethulia and remained on her estate. For the rest of her life she was renowned throughout the land. ^judith-16-21
+21. When those days were over, all of them returned to their inheritance. Judith went back to Bethulia and remained on her estate. For the rest of her life she was renowned throughout the land. ^judith-16-21
 
-22 Many wished to marry her, but she gave herself to no man all the days of her life from the time her husband, Manasseh, died and was gathered to his people. ^judith-16-22
+22. Many wished to marry her, but she gave herself to no man all the days of her life from the time her husband, Manasseh, died and was gathered to his people. ^judith-16-22
 
-23 Her fame continued to increase, and she lived in the house of her husband, reaching the advanced age of one hundred and five. She set her maid free. And when she died in Bethulia, they buried her in the cave of her husband, Manasseh; ^judith-16-23
+23. Her fame continued to increase, and she lived in the house of her husband, reaching the advanced age of one hundred and five. She set her maid free. And when she died in Bethulia, they buried her in the cave of her husband, Manasseh; ^judith-16-23
 
-24 and the house of Israel mourned her for seven days. Before she died, she distributed her property to the relatives of her husband, Manasseh, and to her own relatives. ^judith-16-24
+24. and the house of Israel mourned her for seven days. Before she died, she distributed her property to the relatives of her husband, Manasseh, and to her own relatives. ^judith-16-24
 
-25 During the lifetime of Judith and for a long time after her death, no one ever again spread terror among the Israelites. ^judith-16-25
+25. During the lifetime of Judith and for a long time after her death, no one ever again spread terror among the Israelites. ^judith-16-25
 
 \* (16:23) One hundred and five: long life was a sign of blessing (see [Jb 42:16]; [Prv 16:31]; [20:29]). The fact that the Maccabean period was one hundred and five years long (168–63 B.C.) may account for assigning this age to Judith.
 

@@ -28,9 +28,9 @@ The biblical sources for Nehemiah’s life and work are the autobiographical por
 
 The Book of Nehemiah is divided as follows:
 
-1 The Deeds of Nehemiah ([1:1] – [7:72]) ^nehemiah-00-1
-2 Promulgation of the Law ([8:1] – [10:40]) ^nehemiah-00-2
-3 Dedication of the Wall; Other Reforms ([11:1] – [13:31]) ^nehemiah-00-3
+1. The Deeds of Nehemiah ([1:1] – [7:72]) ^nehemiah-00-1
+2. Promulgation of the Law ([8:1] – [10:40]) ^nehemiah-00-2
+3. Dedication of the Wall; Other Reforms ([11:1] – [13:31]) ^nehemiah-00-3
 
 ---
 

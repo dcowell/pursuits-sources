@@ -20,37 +20,37 @@ description: Nahum, Chapter 1
 
 ## Chapter 1
 
-1 Oracle concerning Nineveh. The book of the vision of Nahum of Elkosh. ^nahum-01-1
+1. Oracle concerning Nineveh. The book of the vision of Nahum of Elkosh. ^nahum-01-1
 
 ### God’s Terrifying Appearance
 
-2 A jealous and avenging God is the LORD,<br>an avenger is the LORD, full of wrath;<br>The LORD takes vengeance on his adversaries,<br>and rages against his enemies; ^nahum-01-2
+2. A jealous and avenging God is the LORD,<br>an avenger is the LORD, full of wrath;<br>The LORD takes vengeance on his adversaries,<br>and rages against his enemies; ^nahum-01-2
 
-3 The LORD is slow to anger, yet great in power;<br>the LORD will not leave the guilty unpunished.<br>In stormwind and tempest he comes,<br>and clouds are the dust at his feet; ^nahum-01-3
+3. The LORD is slow to anger, yet great in power;<br>the LORD will not leave the guilty unpunished.<br>In stormwind and tempest he comes,<br>and clouds are the dust at his feet; ^nahum-01-3
 
-4 He roars at the sea and leaves it dry,<br>and all the rivers he dries up.<br>Laid low are Bashan and Carmel,<br>and the bloom of Lebanon withers; ^nahum-01-4
+4. He roars at the sea and leaves it dry,<br>and all the rivers he dries up.<br>Laid low are Bashan and Carmel,<br>and the bloom of Lebanon withers; ^nahum-01-4
 
-5 The mountains quake before him,<br>and the hills dissolve;<br>The earth is laid waste before him,<br>the world and all who dwell in it. ^nahum-01-5
+5. The mountains quake before him,<br>and the hills dissolve;<br>The earth is laid waste before him,<br>the world and all who dwell in it. ^nahum-01-5
 
-6 Before his wrath, who can stand firm,<br>and who can face his blazing anger?<br>His fury is poured out like fire,<br>and boulders break apart before him. ^nahum-01-6
+6. Before his wrath, who can stand firm,<br>and who can face his blazing anger?<br>His fury is poured out like fire,<br>and boulders break apart before him. ^nahum-01-6
 
-7 The LORD is good to those who wait for him,<br>a refuge on the day of distress,<br>Taking care of those who look to him for protection, ^nahum-01-7
+7. The LORD is good to those who wait for him,<br>a refuge on the day of distress,<br>Taking care of those who look to him for protection, ^nahum-01-7
 
-8 when the flood rages;<br>He makes an end of his opponents,<br>and pursues his enemies into darkness. ^nahum-01-8
+8. when the flood rages;<br>He makes an end of his opponents,<br>and pursues his enemies into darkness. ^nahum-01-8
 
 ### Nineveh’s Judgment and Judah’s Restoration
 
-9 What do you plot against the LORD,<br>the one about to bring total destruction?<br>No opponent rises a second time! ^nahum-01-9
+9. What do you plot against the LORD,<br>the one about to bring total destruction?<br>No opponent rises a second time! ^nahum-01-9
 
-10 Like a thorny thicket, they are tangled,<br>and like drunkards, they are drunk;<br>like dry stubble, they are utterly consumed. ^nahum-01-10
+10. Like a thorny thicket, they are tangled,<br>and like drunkards, they are drunk;<br>like dry stubble, they are utterly consumed. ^nahum-01-10
 
-11 From you has come<br>one plotting evil against the LORD,<br>one giving sinister counsel. ^nahum-01-11
+11. From you has come<br>one plotting evil against the LORD,<br>one giving sinister counsel. ^nahum-01-11
 
-12 Thus says the LORD:<br>though fully intact and so numerous,<br>they shall be mown down and disappear.<br>Though I have humbled you,<br>I will humble you no more. ^nahum-01-12
+12. Thus says the LORD:<br>though fully intact and so numerous,<br>they shall be mown down and disappear.<br>Though I have humbled you,<br>I will humble you no more. ^nahum-01-12
 
-13 Now I will break his yoke off of you,<br>and tear off your bonds. ^nahum-01-13
+13. Now I will break his yoke off of you,<br>and tear off your bonds. ^nahum-01-13
 
-14 The LORD has commanded regarding you:<br>no descendant will again bear your name;<br>From the house of your gods I will abolish<br>the carved and the molten image;<br>I will make your grave a dung heap. ^nahum-01-14
+14. The LORD has commanded regarding you:<br>no descendant will again bear your name;<br>From the house of your gods I will abolish<br>the carved and the molten image;<br>I will make your grave a dung heap. ^nahum-01-14
 
 \* (1:1) Oracle: (Heb. *Massa’*) a word used frequently to describe a prophetic statement against a foreign nation or occasionally Israel; it is used favorably for Israel in [Zec 12:1] and [Mal 1:1]. Nahum of Elkosh: Nahum means “comfort.” Elkosh is a clan or village of unknown location, perhaps in southern Judah.
 

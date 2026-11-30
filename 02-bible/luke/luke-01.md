@@ -20,179 +20,179 @@ description: Luke, Chapter 1
 
 ## Chapter 1
 
-1 Since many have undertaken to compile a narrative of the events that have been fulfilled among us, ^luke-01-1
+1. Since many have undertaken to compile a narrative of the events that have been fulfilled among us, ^luke-01-1
 
-2 just as those who were eyewitnesses from the beginning and ministers of the word have handed them down to us, ^luke-01-2
+2. just as those who were eyewitnesses from the beginning and ministers of the word have handed them down to us, ^luke-01-2
 
-3 I too have decided, after investigating everything accurately anew, to write it down in an orderly sequence for you, most excellent Theophilus, ^luke-01-3
+3. I too have decided, after investigating everything accurately anew, to write it down in an orderly sequence for you, most excellent Theophilus, ^luke-01-3
 
-4 so that you may realize the certainty of the teachings you have received. ^luke-01-4
+4. so that you may realize the certainty of the teachings you have received. ^luke-01-4
 
 # Ii. the Infancy Narrative
 
 **Announcement of the Birth of John.**
 
-5 In the days of Herod, King of Judea, there was a priest named Zechariah of the priestly division of Abijah; his wife was from the daughters of Aaron, and her name was Elizabeth. ^luke-01-5
+5. In the days of Herod, King of Judea, there was a priest named Zechariah of the priestly division of Abijah; his wife was from the daughters of Aaron, and her name was Elizabeth. ^luke-01-5
 
-6 Both were righteous in the eyes of God, observing all the commandments and ordinances of the Lord blamelessly. ^luke-01-6
+6. Both were righteous in the eyes of God, observing all the commandments and ordinances of the Lord blamelessly. ^luke-01-6
 
-7 But they had no child, because Elizabeth was barren and both were advanced in years. ^luke-01-7
+7. But they had no child, because Elizabeth was barren and both were advanced in years. ^luke-01-7
 
-8 Once when he was serving as priest in his division’s turn before God, ^luke-01-8
+8. Once when he was serving as priest in his division’s turn before God, ^luke-01-8
 
-9 according to the practice of the priestly service, he was chosen by lot to enter the sanctuary of the Lord to burn incense. ^luke-01-9
+9. according to the practice of the priestly service, he was chosen by lot to enter the sanctuary of the Lord to burn incense. ^luke-01-9
 
-10 Then, when the whole assembly of the people was praying outside at the hour of the incense offering, ^luke-01-10
+10. Then, when the whole assembly of the people was praying outside at the hour of the incense offering, ^luke-01-10
 
-11 the angel of the Lord appeared to him, standing at the right of the altar of incense. ^luke-01-11
+11. the angel of the Lord appeared to him, standing at the right of the altar of incense. ^luke-01-11
 
-12 Zechariah was troubled by what he saw, and fear came upon him. ^luke-01-12
+12. Zechariah was troubled by what he saw, and fear came upon him. ^luke-01-12
 
-13 But the angel said to him, “Do not be afraid, Zechariah, because your prayer has been heard. Your wife Elizabeth will bear you a son, and you shall name him John. ^luke-01-13
+13. But the angel said to him, “Do not be afraid, Zechariah, because your prayer has been heard. Your wife Elizabeth will bear you a son, and you shall name him John. ^luke-01-13
 
-14 And you will have joy and gladness, and many will rejoice at his birth, ^luke-01-14
+14. And you will have joy and gladness, and many will rejoice at his birth, ^luke-01-14
 
-15 for he will be great in the sight of \[the\] Lord. He will drink neither wine nor strong drink. He will be filled with the holy Spirit even from his mother’s womb, ^luke-01-15
+15. for he will be great in the sight of \[the\] Lord. He will drink neither wine nor strong drink. He will be filled with the holy Spirit even from his mother’s womb, ^luke-01-15
 
-16 and he will turn many of the children of Israel to the Lord their God. ^luke-01-16
+16. and he will turn many of the children of Israel to the Lord their God. ^luke-01-16
 
-17 He will go before him in the spirit and power of Elijah to turn the hearts of fathers toward children and the disobedient to the understanding of the righteous, to prepare a people fit for the Lord.” ^luke-01-17
+17. He will go before him in the spirit and power of Elijah to turn the hearts of fathers toward children and the disobedient to the understanding of the righteous, to prepare a people fit for the Lord.” ^luke-01-17
 
-18 Then Zechariah said to the angel, “How shall I know this? For I am an old man, and my wife is advanced in years.” ^luke-01-18
+18. Then Zechariah said to the angel, “How shall I know this? For I am an old man, and my wife is advanced in years.” ^luke-01-18
 
-19 And the angel said to him in reply, “I am Gabriel, who stand before God. I was sent to speak to you and to announce to you this good news. ^luke-01-19
+19. And the angel said to him in reply, “I am Gabriel, who stand before God. I was sent to speak to you and to announce to you this good news. ^luke-01-19
 
-20 But now you will be speechless and unable to talk until the day these things take place, because you did not believe my words, which will be fulfilled at their proper time.” ^luke-01-20
+20. But now you will be speechless and unable to talk until the day these things take place, because you did not believe my words, which will be fulfilled at their proper time.” ^luke-01-20
 
-21 Meanwhile the people were waiting for Zechariah and were amazed that he stayed so long in the sanctuary. ^luke-01-21
+21. Meanwhile the people were waiting for Zechariah and were amazed that he stayed so long in the sanctuary. ^luke-01-21
 
-22 But when he came out, he was unable to speak to them, and they realized that he had seen a vision in the sanctuary. He was gesturing to them but remained mute. ^luke-01-22
+22. But when he came out, he was unable to speak to them, and they realized that he had seen a vision in the sanctuary. He was gesturing to them but remained mute. ^luke-01-22
 
-23 Then, when his days of ministry were completed, he went home. ^luke-01-23
+23. Then, when his days of ministry were completed, he went home. ^luke-01-23
 
-24 After this time his wife Elizabeth conceived, and she went into seclusion for five months, saying, ^luke-01-24
+24. After this time his wife Elizabeth conceived, and she went into seclusion for five months, saying, ^luke-01-24
 
-25 “So has the Lord done for me at a time when he has seen fit to take away my disgrace before others.” ^luke-01-25
+25. “So has the Lord done for me at a time when he has seen fit to take away my disgrace before others.” ^luke-01-25
 
 **Announcement of the Birth of Jesus.**
 
-26 In the sixth month, the angel Gabriel was sent from God to a town of Galilee called Nazareth, ^luke-01-26
+26. In the sixth month, the angel Gabriel was sent from God to a town of Galilee called Nazareth, ^luke-01-26
 
-27 to a virgin betrothed to a man named Joseph, of the house of David, and the virgin’s name was Mary. ^luke-01-27
+27. to a virgin betrothed to a man named Joseph, of the house of David, and the virgin’s name was Mary. ^luke-01-27
 
-28 And coming to her, he said, “Hail, favored one! The Lord is with you.” ^luke-01-28
+28. And coming to her, he said, “Hail, favored one! The Lord is with you.” ^luke-01-28
 
-29 But she was greatly troubled at what was said and pondered what sort of greeting this might be. ^luke-01-29
+29. But she was greatly troubled at what was said and pondered what sort of greeting this might be. ^luke-01-29
 
-30 Then the angel said to her, “Do not be afraid, Mary, for you have found favor with God. ^luke-01-30
+30. Then the angel said to her, “Do not be afraid, Mary, for you have found favor with God. ^luke-01-30
 
-31 Behold, you will conceive in your womb and bear a son, and you shall name him Jesus. ^luke-01-31
+31. Behold, you will conceive in your womb and bear a son, and you shall name him Jesus. ^luke-01-31
 
-32 He will be great and will be called Son of the Most High, and the Lord God will give him the throne of David his father, ^luke-01-32
+32. He will be great and will be called Son of the Most High, and the Lord God will give him the throne of David his father, ^luke-01-32
 
-33 and he will rule over the house of Jacob forever, and of his kingdom there will be no end.” ^luke-01-33
+33. and he will rule over the house of Jacob forever, and of his kingdom there will be no end.” ^luke-01-33
 
-34 But Mary said to the angel, “How can this be, since I have no relations with a man?” ^luke-01-34
+34. But Mary said to the angel, “How can this be, since I have no relations with a man?” ^luke-01-34
 
-35 And the angel said to her in reply, “The holy Spirit will come upon you, and the power of the Most High will overshadow you. Therefore the child to be born will be called holy, the Son of God. ^luke-01-35
+35. And the angel said to her in reply, “The holy Spirit will come upon you, and the power of the Most High will overshadow you. Therefore the child to be born will be called holy, the Son of God. ^luke-01-35
 
-36 And behold, Elizabeth, your relative, has also conceived a son in her old age, and this is the sixth month for her who was called barren; ^luke-01-36
+36. And behold, Elizabeth, your relative, has also conceived a son in her old age, and this is the sixth month for her who was called barren; ^luke-01-36
 
-37 for nothing will be impossible for God.” ^luke-01-37
+37. for nothing will be impossible for God.” ^luke-01-37
 
-38 Mary said, “Behold, I am the handmaid of the Lord. May it be done to me according to your word.” Then the angel departed from her. ^luke-01-38
+38. Mary said, “Behold, I am the handmaid of the Lord. May it be done to me according to your word.” Then the angel departed from her. ^luke-01-38
 
 **Mary Visits Elizabeth.**
 
-39 During those days Mary set out and traveled to the hill country in haste to a town of Judah, ^luke-01-39
+39. During those days Mary set out and traveled to the hill country in haste to a town of Judah, ^luke-01-39
 
-40 where she entered the house of Zechariah and greeted Elizabeth. ^luke-01-40
+40. where she entered the house of Zechariah and greeted Elizabeth. ^luke-01-40
 
-41 When Elizabeth heard Mary’s greeting, the infant leaped in her womb, and Elizabeth, filled with the holy Spirit, ^luke-01-41
+41. When Elizabeth heard Mary’s greeting, the infant leaped in her womb, and Elizabeth, filled with the holy Spirit, ^luke-01-41
 
-42 cried out in a loud voice and said, “Most blessed are you among women, and blessed is the fruit of your womb. ^luke-01-42
+42. cried out in a loud voice and said, “Most blessed are you among women, and blessed is the fruit of your womb. ^luke-01-42
 
-43 And how does this happen to me, that the mother of my Lord should come to me? ^luke-01-43
+43. And how does this happen to me, that the mother of my Lord should come to me? ^luke-01-43
 
-44 For at the moment the sound of your greeting reached my ears, the infant in my womb leaped for joy. ^luke-01-44
+44. For at the moment the sound of your greeting reached my ears, the infant in my womb leaped for joy. ^luke-01-44
 
-45 Blessed are you who believed that what was spoken to you by the Lord would be fulfilled.” ^luke-01-45
+45. Blessed are you who believed that what was spoken to you by the Lord would be fulfilled.” ^luke-01-45
 
 **The Canticle of Mary.**
 
-46 And Mary said:<br>“My soul proclaims the greatness of the Lord; ^luke-01-46
+46. And Mary said:<br>“My soul proclaims the greatness of the Lord; ^luke-01-46
 
-47 my spirit rejoices in God my savior. ^luke-01-47
+47. my spirit rejoices in God my savior. ^luke-01-47
 
-48 For he has looked upon his handmaid’s lowliness;<br>behold, from now on will all ages call me blessed. ^luke-01-48
+48. For he has looked upon his handmaid’s lowliness;<br>behold, from now on will all ages call me blessed. ^luke-01-48
 
-49 The Mighty One has done great things for me,<br>and holy is his name. ^luke-01-49
+49. The Mighty One has done great things for me,<br>and holy is his name. ^luke-01-49
 
-50 His mercy is from age to age<br>to those who fear him. ^luke-01-50
+50. His mercy is from age to age<br>to those who fear him. ^luke-01-50
 
-51 He has shown might with his arm,<br>dispersed the arrogant of mind and heart. ^luke-01-51
+51. He has shown might with his arm,<br>dispersed the arrogant of mind and heart. ^luke-01-51
 
-52 He has thrown down the rulers from their thrones<br>but lifted up the lowly. ^luke-01-52
+52. He has thrown down the rulers from their thrones<br>but lifted up the lowly. ^luke-01-52
 
-53 The hungry he has filled with good things;<br>the rich he has sent away empty. ^luke-01-53
+53. The hungry he has filled with good things;<br>the rich he has sent away empty. ^luke-01-53
 
-54 He has helped Israel his servant,<br>remembering his mercy, ^luke-01-54
+54. He has helped Israel his servant,<br>remembering his mercy, ^luke-01-54
 
-55 according to his promise to our fathers,<br>to [[abraham|Abraham]] and to his descendants forever.” ^luke-01-55
+55. according to his promise to our fathers,<br>to [[abraham|Abraham]] and to his descendants forever.” ^luke-01-55
 
-56 Mary remained with her about three months and then returned to her home. ^luke-01-56
+56. Mary remained with her about three months and then returned to her home. ^luke-01-56
 
 **The Birth of John.**
 
-57 When the time arrived for Elizabeth to have her child she gave birth to a son. ^luke-01-57
+57. When the time arrived for Elizabeth to have her child she gave birth to a son. ^luke-01-57
 
-58 Her neighbors and relatives heard that the Lord had shown his great mercy toward her, and they rejoiced with her. ^luke-01-58
+58. Her neighbors and relatives heard that the Lord had shown his great mercy toward her, and they rejoiced with her. ^luke-01-58
 
-59 When they came on the eighth day to circumcise the child, they were going to call him Zechariah after his father, ^luke-01-59
+59. When they came on the eighth day to circumcise the child, they were going to call him Zechariah after his father, ^luke-01-59
 
-60 but his mother said in reply, “No. He will be called John.” ^luke-01-60
+60. but his mother said in reply, “No. He will be called John.” ^luke-01-60
 
-61 But they answered her, “There is no one among your relatives who has this name.” ^luke-01-61
+61. But they answered her, “There is no one among your relatives who has this name.” ^luke-01-61
 
-62 So they made signs, asking his father what he wished him to be called. ^luke-01-62
+62. So they made signs, asking his father what he wished him to be called. ^luke-01-62
 
-63 He asked for a tablet and wrote, “John is his name,” and all were amazed. ^luke-01-63
+63. He asked for a tablet and wrote, “John is his name,” and all were amazed. ^luke-01-63
 
-64 Immediately his mouth was opened, his tongue freed, and he spoke blessing God. ^luke-01-64
+64. Immediately his mouth was opened, his tongue freed, and he spoke blessing God. ^luke-01-64
 
-65 Then fear came upon all their neighbors, and all these matters were discussed throughout the hill country of Judea. ^luke-01-65
+65. Then fear came upon all their neighbors, and all these matters were discussed throughout the hill country of Judea. ^luke-01-65
 
-66 All who heard these things took them to heart, saying, “What, then, will this child be?” For surely the hand of the Lord was with him. ^luke-01-66
+66. All who heard these things took them to heart, saying, “What, then, will this child be?” For surely the hand of the Lord was with him. ^luke-01-66
 
 **The Canticle of Zechariah.**
 
-67 Then Zechariah his father, filled with the holy Spirit, prophesied, saying: ^luke-01-67
+67. Then Zechariah his father, filled with the holy Spirit, prophesied, saying: ^luke-01-67
 
-68 “Blessed be the Lord, the God of Israel,<br>for he has visited and brought redemption to his people. ^luke-01-68
+68. “Blessed be the Lord, the God of Israel,<br>for he has visited and brought redemption to his people. ^luke-01-68
 
-69 He has raised up a horn for our salvation<br>within the house of David his servant, ^luke-01-69
+69. He has raised up a horn for our salvation<br>within the house of David his servant, ^luke-01-69
 
-70 even as he promised through the mouth of his holy prophets from of old: ^luke-01-70
+70. even as he promised through the mouth of his holy prophets from of old: ^luke-01-70
 
-71 salvation from our enemies and from the hand of all who hate us, ^luke-01-71
+71. salvation from our enemies and from the hand of all who hate us, ^luke-01-71
 
-72 to show mercy to our fathers<br>and to be mindful of his holy covenant ^luke-01-72
+72. to show mercy to our fathers<br>and to be mindful of his holy covenant ^luke-01-72
 
-73 and of the oath he swore to [[abraham|Abraham]] our father,<br>and to grant us that, ^luke-01-73
+73. and of the oath he swore to [[abraham|Abraham]] our father,<br>and to grant us that, ^luke-01-73
 
-74 rescued from the hand of enemies,<br>without fear we might worship him ^luke-01-74
+74. rescued from the hand of enemies,<br>without fear we might worship him ^luke-01-74
 
-75 in holiness and righteousness<br>before him all our days. ^luke-01-75
+75. in holiness and righteousness<br>before him all our days. ^luke-01-75
 
-76 And you, child, will be called prophet of the Most High,<br>for you will go before the Lord to prepare his ways, ^luke-01-76
+76. And you, child, will be called prophet of the Most High,<br>for you will go before the Lord to prepare his ways, ^luke-01-76
 
-77 to give his people knowledge of salvation<br>through the forgiveness of their sins, ^luke-01-77
+77. to give his people knowledge of salvation<br>through the forgiveness of their sins, ^luke-01-77
 
-78 because of the tender mercy of our God<br>by which the daybreak from on high will visit us ^luke-01-78
+78. because of the tender mercy of our God<br>by which the daybreak from on high will visit us ^luke-01-78
 
-79 to shine on those who sit in darkness and death’s shadow,<br>to guide our feet into the path of peace.” ^luke-01-79
+79. to shine on those who sit in darkness and death’s shadow,<br>to guide our feet into the path of peace.” ^luke-01-79
 
-80 The child grew and became strong in spirit, and he was in the desert until the day of his manifestation to Israel. ^luke-01-80
+80. The child grew and became strong in spirit, and he was in the desert until the day of his manifestation to Israel. ^luke-01-80
 
 \* (1:1] – [4) The Gospel according to Luke is the only one of the synoptic gospels to begin with a literary prologue. Making use of a formal, literary construction and vocabulary, the author writes the prologue in imitation of Hellenistic Greek writers and, in so doing, relates his story about Jesus to contemporaneous Greek and Roman literature. Luke is not only interested in the words and deeds of Jesus, but also in the larger context of the birth, ministry, death, and resurrection of Jesus as the fulfillment of the promises of God in the Old Testament. As a second- or third-generation Christian, Luke acknowledges his debt to earlier eyewitnesses and ministers of the word, but claims that his contribution to this developing tradition is a complete and accurate account, told in an orderly manner, and intended to provide Theophilus (“friend of God,” literally) and other readers with certainty about earlier teachings they have received.
 

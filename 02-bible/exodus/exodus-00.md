@@ -26,14 +26,14 @@ These events made Israel a nation and confirmed their unique relationship with G
 
 The principal divisions of Exodus are:
 
-1 Introduction: The Oppression of the Israelites in Egypt ([1:1] – [2:22]) ^exodus-00-1
-2 The Call and Commission of Moses ([2:23] – [7:7]) ^exodus-00-2
-3 The Contest with Pharaoh ([7:8] – [13:16]) ^exodus-00-3
-4 The Deliverance of the Israelites from Pharaoh and Victory at the Sea ([13:17] – [15:21]) ^exodus-00-4
-5 The Journey in the Wilderness to Sinai ([15:22] – [18:27]) ^exodus-00-5
-6 Covenant and Legislation at Mount Sinai ([19:1] – [31:18]) ^exodus-00-6
-7 Israel’s [[apostasy]] and God’s Renewal of the Covenant ([32:1] – [34:35]) ^exodus-00-7
-8 The Building of the Tabernacle and the Descent of God’s Glory upon It ([35:1] – [40:38]) ^exodus-00-8
+1. Introduction: The Oppression of the Israelites in Egypt ([1:1] – [2:22]) ^exodus-00-1
+2. The Call and Commission of Moses ([2:23] – [7:7]) ^exodus-00-2
+3. The Contest with Pharaoh ([7:8] – [13:16]) ^exodus-00-3
+4. The Deliverance of the Israelites from Pharaoh and Victory at the Sea ([13:17] – [15:21]) ^exodus-00-4
+5. The Journey in the Wilderness to Sinai ([15:22] – [18:27]) ^exodus-00-5
+6. Covenant and Legislation at Mount Sinai ([19:1] – [31:18]) ^exodus-00-6
+7. Israel’s [[apostasy]] and God’s Renewal of the Covenant ([32:1] – [34:35]) ^exodus-00-7
+8. The Building of the Tabernacle and the Descent of God’s Glory upon It ([35:1] – [40:38]) ^exodus-00-8
 
 # Exodus – Chapter Index
 

@@ -22,57 +22,57 @@ description: 1 Samuel, Chapter 16
 
 **Samuel Is Sent to Bethlehem.**
 
-1 The LORD said to Samuel: How long will you grieve for Saul, whom I have rejected as king of Israel? Fill your horn with oil, and be on your way. I am sending you to Jesse of Bethlehem, for from among his sons I have decided on a king. ^1-samuel-16-1
+1. The LORD said to Samuel: How long will you grieve for Saul, whom I have rejected as king of Israel? Fill your horn with oil, and be on your way. I am sending you to Jesse of Bethlehem, for from among his sons I have decided on a king. ^1-samuel-16-1
 
-2 But Samuel replied: “How can I go? Saul will hear of it and kill me.” To this the LORD answered: Take a heifer along and say, “I have come to sacrifice to the LORD.” ^1-samuel-16-2
+2. But Samuel replied: “How can I go? Saul will hear of it and kill me.” To this the LORD answered: Take a heifer along and say, “I have come to sacrifice to the LORD.” ^1-samuel-16-2
 
-3 Invite Jesse to the sacrifice, and I myself will tell you what to do; you are to anoint for me the one I point out to you. ^1-samuel-16-3
+3. Invite Jesse to the sacrifice, and I myself will tell you what to do; you are to anoint for me the one I point out to you. ^1-samuel-16-3
 
 **Samuel Anoints David.**
 
-4 Samuel did as the LORD had commanded him. When he entered Bethlehem, the elders of the city came trembling to meet him and asked, “Is your visit peaceful, O seer?” ^1-samuel-16-4
+4. Samuel did as the LORD had commanded him. When he entered Bethlehem, the elders of the city came trembling to meet him and asked, “Is your visit peaceful, O seer?” ^1-samuel-16-4
 
-5 He replied: “Yes! I have come to sacrifice to the LORD. So purify yourselves and celebrate with me today.” He also had Jesse and his sons purify themselves and invited them to the sacrifice. ^1-samuel-16-5
+5. He replied: “Yes! I have come to sacrifice to the LORD. So purify yourselves and celebrate with me today.” He also had Jesse and his sons purify themselves and invited them to the sacrifice. ^1-samuel-16-5
 
-6 As they came, he looked at Eliab and thought, “Surely the anointed is here before the LORD.” ^1-samuel-16-6
+6. As they came, he looked at Eliab and thought, “Surely the anointed is here before the LORD.” ^1-samuel-16-6
 
-7 But the LORD said to Samuel: Do not judge from his appearance or from his lofty stature, because I have rejected him. God does not see as a mortal, who sees the appearance. The LORD looks into the heart. ^1-samuel-16-7
+7. But the LORD said to Samuel: Do not judge from his appearance or from his lofty stature, because I have rejected him. God does not see as a mortal, who sees the appearance. The LORD looks into the heart. ^1-samuel-16-7
 
-8 Then Jesse called Abinadab and presented him before Samuel, who said, “The LORD has not chosen him.” ^1-samuel-16-8
+8. Then Jesse called Abinadab and presented him before Samuel, who said, “The LORD has not chosen him.” ^1-samuel-16-8
 
-9 Next Jesse presented Shammah, but Samuel said, “The LORD has not chosen this one either.” ^1-samuel-16-9
+9. Next Jesse presented Shammah, but Samuel said, “The LORD has not chosen this one either.” ^1-samuel-16-9
 
-10 In the same way Jesse presented seven sons before Samuel, but Samuel said to Jesse, “The LORD has not chosen any one of these.” ^1-samuel-16-10
+10. In the same way Jesse presented seven sons before Samuel, but Samuel said to Jesse, “The LORD has not chosen any one of these.” ^1-samuel-16-10
 
-11 Then Samuel asked Jesse, “Are these all the sons you have?” Jesse replied, “There is still the youngest, but he is tending the sheep.” Samuel said to Jesse, “Send for him; we will not sit down to eat until he arrives here.” ^1-samuel-16-11
+11. Then Samuel asked Jesse, “Are these all the sons you have?” Jesse replied, “There is still the youngest, but he is tending the sheep.” Samuel said to Jesse, “Send for him; we will not sit down to eat until he arrives here.” ^1-samuel-16-11
 
-12 Jesse had the young man brought to them. He was ruddy, a youth with beautiful eyes, and good looking. The LORD said: There—anoint him, for this is the one! ^1-samuel-16-12
+12. Jesse had the young man brought to them. He was ruddy, a youth with beautiful eyes, and good looking. The LORD said: There—anoint him, for this is the one! ^1-samuel-16-12
 
-13 Then Samuel, with the horn of oil in hand, anointed him in the midst of his brothers, and from that day on, the spirit of the LORD rushed upon David. Then Samuel set out for Ramah. ^1-samuel-16-13
+13. Then Samuel, with the horn of oil in hand, anointed him in the midst of his brothers, and from that day on, the spirit of the LORD rushed upon David. Then Samuel set out for Ramah. ^1-samuel-16-13
 
 **David Wins Saul’s Approval.**
 
-14 The spirit of the LORD had departed from Saul, and he was tormented by an evil spirit from the LORD. ^1-samuel-16-14
+14. The spirit of the LORD had departed from Saul, and he was tormented by an evil spirit from the LORD. ^1-samuel-16-14
 
-15 So the servants of Saul said to him: “Look! An evil spirit from God is tormenting you. ^1-samuel-16-15
+15. So the servants of Saul said to him: “Look! An evil spirit from God is tormenting you. ^1-samuel-16-15
 
-16 If your lordship wilLORDer it, we, your servants here attending to you, will look for a man skilled in playing the harp. When the evil spirit from God comes upon you, he will play and you will feel better.” ^1-samuel-16-16
+16. If your lordship wilLORDer it, we, your servants here attending to you, will look for a man skilled in playing the harp. When the evil spirit from God comes upon you, he will play and you will feel better.” ^1-samuel-16-16
 
-17 Saul then told his servants, “Find me a good harpist and bring him to me.” ^1-samuel-16-17
+17. Saul then told his servants, “Find me a good harpist and bring him to me.” ^1-samuel-16-17
 
-18 One of the servants spoke up: “I have observed that a son of Jesse of Bethlehem is a skillful harpist. He is also a brave warrior, an able speaker, and a handsome young man. The LORD is certainly with him.” ^1-samuel-16-18
+18. One of the servants spoke up: “I have observed that a son of Jesse of Bethlehem is a skillful harpist. He is also a brave warrior, an able speaker, and a handsome young man. The LORD is certainly with him.” ^1-samuel-16-18
 
 **David Made Armor-Bearer.**
 
-19 Accordingly, Saul dispatched messengers to ask Jesse to send him his son David, who was with the flock. ^1-samuel-16-19
+19. Accordingly, Saul dispatched messengers to ask Jesse to send him his son David, who was with the flock. ^1-samuel-16-19
 
-20 Then Jesse took five loaves of bread, a skin of wine, and a young goat, and sent them to Saul with his son David. ^1-samuel-16-20
+20. Then Jesse took five loaves of bread, a skin of wine, and a young goat, and sent them to Saul with his son David. ^1-samuel-16-20
 
-21 Thus David came to Saul and entered his service. Saul became very fond of him and made him his armor-bearer. ^1-samuel-16-21
+21. Thus David came to Saul and entered his service. Saul became very fond of him and made him his armor-bearer. ^1-samuel-16-21
 
-22 Saul sent Jesse the message, “Let David stay in my service, for he meets with my approval.” ^1-samuel-16-22
+22. Saul sent Jesse the message, “Let David stay in my service, for he meets with my approval.” ^1-samuel-16-22
 
-23 Whenever the spirit from God came upon Saul, David would take the harp and play, and Saul would be relieved and feel better, for the evil spirit would leave him. ^1-samuel-16-23
+23. Whenever the spirit from God came upon Saul, David would take the harp and play, and Saul would be relieved and feel better, for the evil spirit would leave him. ^1-samuel-16-23
 
 \* (16:1) David is anointed two more times after Saul’s death ([2 Sm 2:4]; [5:3]). In [17:28], his brother Eliab is not aware of David’s selection. These repetitions and inconsistencies reflect the final editor’s use of multiple sources.
 

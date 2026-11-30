@@ -22,77 +22,77 @@ description: Ephesians, Chapter 4
 
 **Unity in the Body.**
 
-1 I, then, a prisoner for the Lord, urge you to live in a manner worthy of the call you have received, ^ephesians-04-1
+1. I, then, a prisoner for the Lord, urge you to live in a manner worthy of the call you have received, ^ephesians-04-1
 
-2 with all humility and gentleness, with patience, bearing with one another through love, ^ephesians-04-2
+2. with all humility and gentleness, with patience, bearing with one another through love, ^ephesians-04-2
 
-3 striving to preserve the unity of the spirit through the bond of peace: ^ephesians-04-3
+3. striving to preserve the unity of the spirit through the bond of peace: ^ephesians-04-3
 
-4 one body and one Spirit, as you were also called to the one hope of your call; ^ephesians-04-4
+4. one body and one Spirit, as you were also called to the one hope of your call; ^ephesians-04-4
 
-5 one Lord, one faith, one baptism; ^ephesians-04-5
+5. one Lord, one faith, one baptism; ^ephesians-04-5
 
-6 one God and Father of all, who is over all and through all and in all. ^ephesians-04-6
+6. one God and Father of all, who is over all and through all and in all. ^ephesians-04-6
 
 **Diversity of Gifts.**
 
-7 But grace was given to each of us according to the measure of Christ’s gift. ^ephesians-04-7
+7. But grace was given to each of us according to the measure of Christ’s gift. ^ephesians-04-7
 
-8 Therefore, it says: <br> “He ascended on high and took prisoners captive; <br> he gave gifts to men.” ^ephesians-04-8
+8. Therefore, it says: <br> “He ascended on high and took prisoners captive; <br> he gave gifts to men.” ^ephesians-04-8
 
-9 What does “he ascended” mean except that he also descended into the lower \[regions\] of the earth? ^ephesians-04-9
+9. What does “he ascended” mean except that he also descended into the lower \[regions\] of the earth? ^ephesians-04-9
 
-10 The one who descended is also the one who ascended far above all the heavens, that he might fill all things. ^ephesians-04-10
+10. The one who descended is also the one who ascended far above all the heavens, that he might fill all things. ^ephesians-04-10
 
-11 And he gave some as apostles, others as prophets, others as evangelists, others as pastors and teachers, ^ephesians-04-11
+11. And he gave some as apostles, others as prophets, others as evangelists, others as pastors and teachers, ^ephesians-04-11
 
-12 to equip the holy ones for the work of ministry, for building up the body of Christ, ^ephesians-04-12
+12. to equip the holy ones for the work of ministry, for building up the body of Christ, ^ephesians-04-12
 
-13 until we all attain to the unity of faith and knowledge of the Son of God, to mature manhood, to the extent of the full stature of Christ, ^ephesians-04-13
+13. until we all attain to the unity of faith and knowledge of the Son of God, to mature manhood, to the extent of the full stature of Christ, ^ephesians-04-13
 
-14 so that we may no longer be infants, tossed by waves and swept along by every wind of teaching arising from human trickery, from their cunning in the interests of deceitful scheming. ^ephesians-04-14
+14. so that we may no longer be infants, tossed by waves and swept along by every wind of teaching arising from human trickery, from their cunning in the interests of deceitful scheming. ^ephesians-04-14
 
-15 Rather, living the truth in love, we should grow in every way into him who is the head, Christ, ^ephesians-04-15
+15. Rather, living the truth in love, we should grow in every way into him who is the head, Christ, ^ephesians-04-15
 
-16 from whom the whole body, joined and held together by every supporting ligament, with the proper functioning of each part, brings about the body’s growth and builds itself up in love. ^ephesians-04-16
+16. from whom the whole body, joined and held together by every supporting ligament, with the proper functioning of each part, brings about the body’s growth and builds itself up in love. ^ephesians-04-16
 
 **Renewal in Christ.**
 
-17 So I declare and testify in the Lord that you must no longer live as the Gentiles do, in the futility of their minds; ^ephesians-04-17
+17. So I declare and testify in the Lord that you must no longer live as the Gentiles do, in the futility of their minds; ^ephesians-04-17
 
-18 darkened in understanding, alienated from the life of God because of their ignorance, because of their hardness of heart, ^ephesians-04-18
+18. darkened in understanding, alienated from the life of God because of their ignorance, because of their hardness of heart, ^ephesians-04-18
 
-19 they have become callous and have handed themselves over to licentiousness for the practice of every kind of impurity to excess. ^ephesians-04-19
+19. they have become callous and have handed themselves over to licentiousness for the practice of every kind of impurity to excess. ^ephesians-04-19
 
-20 That is not how you learned Christ, ^ephesians-04-20
+20. That is not how you learned Christ, ^ephesians-04-20
 
-21 assuming that you have heard of him and were taught in him, as truth is in Jesus, ^ephesians-04-21
+21. assuming that you have heard of him and were taught in him, as truth is in Jesus, ^ephesians-04-21
 
-22 that you should put away the old self of your former way of life, corrupted through deceitful desires, ^ephesians-04-22
+22. that you should put away the old self of your former way of life, corrupted through deceitful desires, ^ephesians-04-22
 
-23 and be renewed in the spirit of your minds, ^ephesians-04-23
+23. and be renewed in the spirit of your minds, ^ephesians-04-23
 
-24 and put on the new self, created in God’s way in righteousness and holiness of truth. ^ephesians-04-24
+24. and put on the new self, created in God’s way in righteousness and holiness of truth. ^ephesians-04-24
 
 # Iv. Daily Conduct, an Expression of Unity
 
 **Rules for the New Life.**
 
-25 Therefore, putting away falsehood, speak the truth, each one to his neighbor, for we are members one of another. ^ephesians-04-25
+25. Therefore, putting away falsehood, speak the truth, each one to his neighbor, for we are members one of another. ^ephesians-04-25
 
-26 Be angry but do not sin; do not let the sun set on your anger, ^ephesians-04-26
+26. Be angry but do not sin; do not let the sun set on your anger, ^ephesians-04-26
 
-27 and do not leave room for the devil. ^ephesians-04-27
+27. and do not leave room for the devil. ^ephesians-04-27
 
-28 The thief must no longer steal, but rather labor, doing honest work* with his [own] hands, so that he may have something to share with one in need. ^ephesians-04-28
+28. The thief must no longer steal, but rather labor, doing honest work* with his [own] hands, so that he may have something to share with one in need. ^ephesians-04-28
 
-29 No foul language should come out of your mouths, but only such as is good for needed edification, that it may impart grace to those who hear. ^ephesians-04-29
+29. No foul language should come out of your mouths, but only such as is good for needed edification, that it may impart grace to those who hear. ^ephesians-04-29
 
-30 And do not grieve the holy Spirit of God, with which you were sealed for the day of redemption. ^ephesians-04-30
+30. And do not grieve the holy Spirit of God, with which you were sealed for the day of redemption. ^ephesians-04-30
 
-31 All bitterness, fury, anger, shouting, and reviling must be removed from you, along with all malice. ^ephesians-04-31
+31. All bitterness, fury, anger, shouting, and reviling must be removed from you, along with all malice. ^ephesians-04-31
 
-32 \[And\] be kind to one another, compassionate, forgiving one another as God has forgiven you in Christ. ^ephesians-04-32
+32. \[And\] be kind to one another, compassionate, forgiving one another as God has forgiven you in Christ. ^ephesians-04-32
 
 \* (4:1] – [16) A general plea for unity in the church. Christians have been fashioned through the Spirit into a single harmonious religious community (one body, [Eph 4:4], [12]; cf. [Eph 4:16]), belonging to a single Lord (in contrast to the many gods of the pagan world), and by one way of salvation through faith, brought out especially by the significance of baptism ([Eph 4:1] – [6]; cf. [Rom 6:1] – [11]). But Christian unity is more than adherence to a common belief. It is manifested in the exalted Christ’s gifts to individuals to serve so as to make the community more Christlike ([Eph 4:11] – [16]). This teaching on Christ as the source of the gifts is introduced in [Eph 4:8] by a citation of [Ps 68:18], which depicts Yahweh triumphantly leading Israel to salvation in Jerusalem. It is here understood of Christ, ascending above all the heavens, the head of the church; through his redemptive death, resurrection, and ascension he has become the source of the church’s spiritual gifts. The “descent” of Christ ([Eph 4:9] – [10]) refers more probably to the incarnation (cf. [Phil 2:6] – [8]) than to Christ’s presence after his death in the world of the dead (cf. [1 Pt 3:19]).
 

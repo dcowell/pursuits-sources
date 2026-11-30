@@ -20,63 +20,63 @@ description: Proverbs, Chapter 19
 
 ## Chapter 19
 
-1 Better to be poor and walk in integrity<br>than rich and crooked in one’s ways. ^proverbs-19-1
+1. Better to be poor and walk in integrity<br>than rich and crooked in one’s ways. ^proverbs-19-1
 
-2 Desire without knowledge is not good;<br>and whoever acts hastily, blunders. ^proverbs-19-2
+2. Desire without knowledge is not good;<br>and whoever acts hastily, blunders. ^proverbs-19-2
 
-3 Their own folly leads people astray;<br>in their hearts they rage against the LORD. ^proverbs-19-3
+3. Their own folly leads people astray;<br>in their hearts they rage against the LORD. ^proverbs-19-3
 
-4 Wealth adds many friends,<br>but the poor are left friendless. ^proverbs-19-4
+4. Wealth adds many friends,<br>but the poor are left friendless. ^proverbs-19-4
 
-5 The false witness will not go unpunished,<br>and whoever utters lies will not escape. ^proverbs-19-5
+5. The false witness will not go unpunished,<br>and whoever utters lies will not escape. ^proverbs-19-5
 
-6 Many curry favor with a noble;<br>everybody is a friend of a gift giver. ^proverbs-19-6
+6. Many curry favor with a noble;<br>everybody is a friend of a gift giver. ^proverbs-19-6
 
-7 All the kin of the poor despise them;<br>how much more do their friends shun them! ^proverbs-19-7
+7. All the kin of the poor despise them;<br>how much more do their friends shun them! ^proverbs-19-7
 
-8 Those who gain sense truly love themselves;<br>those who preserve understanding will find success. ^proverbs-19-8
+8. Those who gain sense truly love themselves;<br>those who preserve understanding will find success. ^proverbs-19-8
 
-9 The false witness will not go unpunished,<br>and whoever utters lies will perish. ^proverbs-19-9
+9. The false witness will not go unpunished,<br>and whoever utters lies will perish. ^proverbs-19-9
 
-10 Luxury is not befitting a fool;<br>much less should a slave rule over princes. ^proverbs-19-10
+10. Luxury is not befitting a fool;<br>much less should a slave rule over princes. ^proverbs-19-10
 
-11 It is good sense to be slow to anger,<br>and an honor to overlook an offense. ^proverbs-19-11
+11. It is good sense to be slow to anger,<br>and an honor to overlook an offense. ^proverbs-19-11
 
-12 The king’s wrath is like the roar of a lion,<br>but his favor, like dew on the grass. ^proverbs-19-12
+12. The king’s wrath is like the roar of a lion,<br>but his favor, like dew on the grass. ^proverbs-19-12
 
-13 The foolish son is ruin to his father,<br>and a quarrelsome wife is water constantly dripping. ^proverbs-19-13
+13. The foolish son is ruin to his father,<br>and a quarrelsome wife is water constantly dripping. ^proverbs-19-13
 
-14 Home and possessions are an inheritance from parents,<br>but a prudent wife is from the LORD. ^proverbs-19-14
+14. Home and possessions are an inheritance from parents,<br>but a prudent wife is from the LORD. ^proverbs-19-14
 
-15 Laziness brings on deep sleep,<br>and the sluggard goes hungry. ^proverbs-19-15
+15. Laziness brings on deep sleep,<br>and the sluggard goes hungry. ^proverbs-19-15
 
-16 Those who keep commands keep their lives,<br>but those who despise these ways will die. ^proverbs-19-16
+16. Those who keep commands keep their lives,<br>but those who despise these ways will die. ^proverbs-19-16
 
-17 Whoever cares for the poor lends to the LORD,<br>who will pay back the sum in full. ^proverbs-19-17
+17. Whoever cares for the poor lends to the LORD,<br>who will pay back the sum in full. ^proverbs-19-17
 
-18 Discipline your son, for there is hope;<br>but do not be intent on his death. ^proverbs-19-18
+18. Discipline your son, for there is hope;<br>but do not be intent on his death. ^proverbs-19-18
 
-19 A wrathful person bears the penalty;<br>after one rescue, you will have it to do again. ^proverbs-19-19
+19. A wrathful person bears the penalty;<br>after one rescue, you will have it to do again. ^proverbs-19-19
 
-20 Listen to counsel and receive instruction,<br>that you may eventually become wise. ^proverbs-19-20
+20. Listen to counsel and receive instruction,<br>that you may eventually become wise. ^proverbs-19-20
 
-21 Many are the plans of the human heart,<br>but it is the decision of the LORD that endures. ^proverbs-19-21
+21. Many are the plans of the human heart,<br>but it is the decision of the LORD that endures. ^proverbs-19-21
 
-22 What is desired of a person is fidelity;<br>rather be poor than a liar. ^proverbs-19-22
+22. What is desired of a person is fidelity;<br>rather be poor than a liar. ^proverbs-19-22
 
-23 The fear of the LORD leads to life;<br>one eats and sleeps free from any harm. ^proverbs-19-23
+23. The fear of the LORD leads to life;<br>one eats and sleeps free from any harm. ^proverbs-19-23
 
-24 The sluggard buries a hand in the dish;<br>not even lifting it to the mouth. ^proverbs-19-24
+24. The sluggard buries a hand in the dish;<br>not even lifting it to the mouth. ^proverbs-19-24
 
-25 Beat a scoffer and the naive learn a lesson;<br>rebuke the intelligent and they gain knowledge. ^proverbs-19-25
+25. Beat a scoffer and the naive learn a lesson;<br>rebuke the intelligent and they gain knowledge. ^proverbs-19-25
 
-26 Whoever mistreats a father or drives away a mother,<br>is a shameless and disgraceful child. ^proverbs-19-26
+26. Whoever mistreats a father or drives away a mother,<br>is a shameless and disgraceful child. ^proverbs-19-26
 
-27 My son, stop attending to correction;<br>start straying from words of knowledge. ^proverbs-19-27
+27. My son, stop attending to correction;<br>start straying from words of knowledge. ^proverbs-19-27
 
-28 An unprincipled witness scoffs at justice,<br>and the mouth of the wicked pours out iniquity. ^proverbs-19-28
+28. An unprincipled witness scoffs at justice,<br>and the mouth of the wicked pours out iniquity. ^proverbs-19-28
 
-29 Rods are prepared for scoffers,<br>and blows for the backs of fools. ^proverbs-19-29
+29. Rods are prepared for scoffers,<br>and blows for the backs of fools. ^proverbs-19-29
 
 \* (19:2) When not guided by wisdom, appetite—or desire—is not good. “Running feet” (so the Hebrew) miss the mark, i.e., do not reach their destination.
 

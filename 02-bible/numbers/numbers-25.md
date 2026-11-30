@@ -22,45 +22,45 @@ description: Numbers, Chapter 25
 
 **Worship of Baal of Peor.**
 
-1 While Israel was living at Shittim, the people profaned themselves by prostituting themselves with the Moabite women. ^numbers-25-1
+1. While Israel was living at Shittim, the people profaned themselves by prostituting themselves with the Moabite women. ^numbers-25-1
 
-2 These then invited the people to the sacrifices of their god, and the people ate of the sacrifices and bowed down to their god. ^numbers-25-2
+2. These then invited the people to the sacrifices of their god, and the people ate of the sacrifices and bowed down to their god. ^numbers-25-2
 
-3 Israel thereby attached itself to the Baal of Peor, and the LORD’s anger flared up against Israel. ^numbers-25-3
+3. Israel thereby attached itself to the Baal of Peor, and the LORD’s anger flared up against Israel. ^numbers-25-3
 
-4 The LORD said to Moses: Gather all the leaders of the people, and publicly execute them before the LORD, that the blazing wrath of the LORD may turn away from Israel. ^numbers-25-4
+4. The LORD said to Moses: Gather all the leaders of the people, and publicly execute them before the LORD, that the blazing wrath of the LORD may turn away from Israel. ^numbers-25-4
 
-5 So Moses told the Israelite judges, “Each of you kill those of his men who have attached themselves to the Baal of Peor.” ^numbers-25-5
+5. So Moses told the Israelite judges, “Each of you kill those of his men who have attached themselves to the Baal of Peor.” ^numbers-25-5
 
 **Zeal of Phinehas.**
 
-6 At this a certain Israelite came and brought in a Midianite woman to his kindred in the view of Moses and of the whole Israelite community, while they were weeping at the entrance of the tent of meeting. ^numbers-25-6
+6. At this a certain Israelite came and brought in a Midianite woman to his kindred in the view of Moses and of the whole Israelite community, while they were weeping at the entrance of the tent of meeting. ^numbers-25-6
 
-7 When Phinehas, son of Eleazar, son of Aaron the priest, saw this, he rose up from the assembly, and taking a spear in his hand, ^numbers-25-7
+7. When Phinehas, son of Eleazar, son of Aaron the priest, saw this, he rose up from the assembly, and taking a spear in his hand, ^numbers-25-7
 
-8 followed the Israelite into the tent where he pierced the two of them, the Israelite and the woman. Thus the plague upon the Israelites was checked; ^numbers-25-8
+8. followed the Israelite into the tent where he pierced the two of them, the Israelite and the woman. Thus the plague upon the Israelites was checked; ^numbers-25-8
 
-9 but the dead from the plague were twenty-four thousand. ^numbers-25-9
+9. but the dead from the plague were twenty-four thousand. ^numbers-25-9
 
-10 Then the LORD said to Moses: ^numbers-25-10
+10. Then the LORD said to Moses: ^numbers-25-10
 
-11 Phinehas, son of Eleazar, son of Aaron the priest, has turned my anger from the Israelites by his being as jealous among them as I am; that is why I did not put an end to the Israelites in my jealousy. ^numbers-25-11
+11. Phinehas, son of Eleazar, son of Aaron the priest, has turned my anger from the Israelites by his being as jealous among them as I am; that is why I did not put an end to the Israelites in my jealousy. ^numbers-25-11
 
-12 Announce, therefore, that I hereby give him my covenant of peace, ^numbers-25-12
+12. Announce, therefore, that I hereby give him my covenant of peace, ^numbers-25-12
 
-13 which shall be for him and for his descendants after him the covenant of an everlasting priesthood, because he was jealous on behalf of his God and thus made expiation for the Israelites. ^numbers-25-13
+13. which shall be for him and for his descendants after him the covenant of an everlasting priesthood, because he was jealous on behalf of his God and thus made expiation for the Israelites. ^numbers-25-13
 
-14 The name of the slain Israelite, the one slain with the Midianite woman, was Zimri, son of Salu, prince of a Simeonite ancestral house. ^numbers-25-14
+14. The name of the slain Israelite, the one slain with the Midianite woman, was Zimri, son of Salu, prince of a Simeonite ancestral house. ^numbers-25-14
 
-15 The name of the slain Midianite woman was Cozbi, daughter of Zur, who was head of a clan, an ancestral house, in Midian. ^numbers-25-15
+15. The name of the slain Midianite woman was Cozbi, daughter of Zur, who was head of a clan, an ancestral house, in Midian. ^numbers-25-15
 
 **Vengeance on the Midianites.**
 
-16 The LORD then said to Moses: ^numbers-25-16
+16. The LORD then said to Moses: ^numbers-25-16
 
-17 Treat the Midianites as enemies and strike them, ^numbers-25-17
+17. Treat the Midianites as enemies and strike them, ^numbers-25-17
 
-18 for they have been your enemies by the deceitful dealings they had with you regarding Peor and their kinswoman Cozbi, the daughter of a Midianite prince, who was slain at the time of the plague because of Peor. ^numbers-25-18
+18. for they have been your enemies by the deceitful dealings they had with you regarding Peor and their kinswoman Cozbi, the daughter of a Midianite prince, who was slain at the time of the plague because of Peor. ^numbers-25-18
 
 \* (25:1) Shittim: the full name was Abel-shittim, a locality at the foot of the mountains in the northeastern corner of the plains of Moab ([33:49]). Prostituting themselves: the application to men of such traditional language for [[apostasy]] clearly suggests [[apostasy]] was taken to be an inevitable consequence of intermarriage with the Midianite women.
 

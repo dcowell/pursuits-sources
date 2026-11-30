@@ -22,65 +22,65 @@ description: Leviticus, Chapter 18
 
 **Laws Concerning Sexual Behavior.**
 
-1 The LORD said to Moses: ^leviticus-18-1
+1. The LORD said to Moses: ^leviticus-18-1
 
-2 Speak to the Israelites and tell them: I, the LORD, am your God. ^leviticus-18-2
+2. Speak to the Israelites and tell them: I, the LORD, am your God. ^leviticus-18-2
 
-3 You shall not do as they do in the land of Egypt, where you once lived, nor shall you do as they do in the land of Canaan, where I am bringing you; do not conform to their customs. ^leviticus-18-3
+3. You shall not do as they do in the land of Egypt, where you once lived, nor shall you do as they do in the land of Canaan, where I am bringing you; do not conform to their customs. ^leviticus-18-3
 
-4 My decrees you shall carry out, and my statutes you shall take care to follow. I, the LORD, am your God. ^leviticus-18-4
+4. My decrees you shall carry out, and my statutes you shall take care to follow. I, the LORD, am your God. ^leviticus-18-4
 
-5 Keep, then, my statutes and decrees, for the person who carries them out will find life through them. I am the LORD. ^leviticus-18-5
+5. Keep, then, my statutes and decrees, for the person who carries them out will find life through them. I am the LORD. ^leviticus-18-5
 
-6 None of you shall approach a close relative to have sexual intercourse. I am the LORD. ^leviticus-18-6
+6. None of you shall approach a close relative to have sexual intercourse. I am the LORD. ^leviticus-18-6
 
-7 You shall not disgrace your father by having intercourse with your mother. She is your own mother; you shall not have intercourse with her. ^leviticus-18-7
+7. You shall not disgrace your father by having intercourse with your mother. She is your own mother; you shall not have intercourse with her. ^leviticus-18-7
 
-8 You shall not have intercourse with your father’s wife, for that would be a disgrace to your father. ^leviticus-18-8
+8. You shall not have intercourse with your father’s wife, for that would be a disgrace to your father. ^leviticus-18-8
 
-9 You shall not have intercourse with your sister, your father’s daughter or your mother’s daughter, whether she was born in your own household or born elsewhere. ^leviticus-18-9
+9. You shall not have intercourse with your sister, your father’s daughter or your mother’s daughter, whether she was born in your own household or born elsewhere. ^leviticus-18-9
 
-10 You shall not have intercourse with your son’s daughter or with your daughter’s daughter, for that would be a disgrace to you. ^leviticus-18-10
+10. You shall not have intercourse with your son’s daughter or with your daughter’s daughter, for that would be a disgrace to you. ^leviticus-18-10
 
-11 You shall not have intercourse with the daughter whom your father’s wife bore to him in his household, since she, too, is your sister. ^leviticus-18-11
+11. You shall not have intercourse with the daughter whom your father’s wife bore to him in his household, since she, too, is your sister. ^leviticus-18-11
 
-12 You shall not have intercourse with your father’s sister, since she is your father’s relative. ^leviticus-18-12
+12. You shall not have intercourse with your father’s sister, since she is your father’s relative. ^leviticus-18-12
 
-13 You shall not have intercourse with your mother’s sister, since she is your mother’s relative. ^leviticus-18-13
+13. You shall not have intercourse with your mother’s sister, since she is your mother’s relative. ^leviticus-18-13
 
-14 You shall not disgrace your father’s brother by having sexual relations with his wife, since she, too, is your aunt. ^leviticus-18-14
+14. You shall not disgrace your father’s brother by having sexual relations with his wife, since she, too, is your aunt. ^leviticus-18-14
 
-15 You shall not have intercourse with your daughter-in-law; she is your son’s wife; you shall not have intercourse with her. ^leviticus-18-15
+15. You shall not have intercourse with your daughter-in-law; she is your son’s wife; you shall not have intercourse with her. ^leviticus-18-15
 
-16 You shall not have intercourse with your brother’s wife; that would be a disgrace to your brother. ^leviticus-18-16
+16. You shall not have intercourse with your brother’s wife; that would be a disgrace to your brother. ^leviticus-18-16
 
-17 You shall not have intercourse with a woman and also with her daughter, nor shall you marry and have intercourse with her son’s daughter or her daughter’s daughter; they are related to her. This would be shameful. ^leviticus-18-17
+17. You shall not have intercourse with a woman and also with her daughter, nor shall you marry and have intercourse with her son’s daughter or her daughter’s daughter; they are related to her. This would be shameful. ^leviticus-18-17
 
-18 While your wife is still living you shall not marry her sister as her rival and have intercourse with her. ^leviticus-18-18
+18. While your wife is still living you shall not marry her sister as her rival and have intercourse with her. ^leviticus-18-18
 
-19 You shall not approach a woman to have intercourse with her while she is in her menstrual uncleanness. ^leviticus-18-19
+19. You shall not approach a woman to have intercourse with her while she is in her menstrual uncleanness. ^leviticus-18-19
 
-20 You shall not have sexual relations with your neighbor’s wife, defiling yourself with her. ^leviticus-18-20
+20. You shall not have sexual relations with your neighbor’s wife, defiling yourself with her. ^leviticus-18-20
 
-21 You shall not offer any of your offspring for immolation to Molech, thus profaning the name of your God. I am the LORD. ^leviticus-18-21
+21. You shall not offer any of your offspring for immolation to Molech, thus profaning the name of your God. I am the LORD. ^leviticus-18-21
 
-22 You shall not lie with a male as with a woman; such a thing is an abomination. ^leviticus-18-22
+22. You shall not lie with a male as with a woman; such a thing is an abomination. ^leviticus-18-22
 
-23 You shall not have sexual relations with an animal, defiling yourself with it; nor shall a woman set herself in front of an animal to mate with it; that is perverse. ^leviticus-18-23
+23. You shall not have sexual relations with an animal, defiling yourself with it; nor shall a woman set herself in front of an animal to mate with it; that is perverse. ^leviticus-18-23
 
-24 Do not defile yourselves by any of these things, because by them the nations whom I am driving out of your way have defiled themselves. ^leviticus-18-24
+24. Do not defile yourselves by any of these things, because by them the nations whom I am driving out of your way have defiled themselves. ^leviticus-18-24
 
-25 And so the land has become defiled, and I have punished it for its wickedness, and the land has vomited out its inhabitants. ^leviticus-18-25
+25. And so the land has become defiled, and I have punished it for its wickedness, and the land has vomited out its inhabitants. ^leviticus-18-25
 
-26 You, however, must keep my statutes and decrees, avoiding all these abominations, both the natives and the aliens resident among you— ^leviticus-18-26
+26. You, however, must keep my statutes and decrees, avoiding all these abominations, both the natives and the aliens resident among you— ^leviticus-18-26
 
-27 because the previous inhabitants did all these abominations and the land became defiled; ^leviticus-18-27
+27. because the previous inhabitants did all these abominations and the land became defiled; ^leviticus-18-27
 
-28 otherwise the land will vomit you out also for having defiled it, just as it vomited out the nations before you. ^leviticus-18-28
+28. otherwise the land will vomit you out also for having defiled it, just as it vomited out the nations before you. ^leviticus-18-28
 
-29 For whoever does any of these abominations shall be cut off from the people. ^leviticus-18-29
+29. For whoever does any of these abominations shall be cut off from the people. ^leviticus-18-29
 
-30 Heed my charge, then, not to observe the abominable customs that have been observed before your time, and thus become impure by them. I, the LORD, am your God. ^leviticus-18-30
+30. Heed my charge, then, not to observe the abominable customs that have been observed before your time, and thus become impure by them. I, the LORD, am your God. ^leviticus-18-30
 
 \* (18:2) I, the LORD, am your God: this declaration appears frequently elsewhere throughout chaps. [17] – [26], sometimes with a statement of God’s holiness or his sanctifying activity. It emphasizes the importance of the laws and the relationship of the divine lawgiver to the people.
 

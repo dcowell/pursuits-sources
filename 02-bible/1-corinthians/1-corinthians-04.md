@@ -20,49 +20,49 @@ description: 1 Corinthians, Chapter 4
 
 ## Chapter 4
 
-1 Thus should one regard us: as servants of Christ and stewards of the mysteries of God. ^1-corinthians-04-1
+1. Thus should one regard us: as servants of Christ and stewards of the mysteries of God. ^1-corinthians-04-1
 
-2 Now it is of course required of stewards that they be found trustworthy. ^1-corinthians-04-2
+2. Now it is of course required of stewards that they be found trustworthy. ^1-corinthians-04-2
 
-3 It does not concern me in the least that I be judged by you or any human tribunal; I do not even pass judgment on myself; ^1-corinthians-04-3
+3. It does not concern me in the least that I be judged by you or any human tribunal; I do not even pass judgment on myself; ^1-corinthians-04-3
 
-4 I am not conscious of anything against me, but I do not thereby stand acquitted; the one who judges me is the Lord. ^1-corinthians-04-4
+4. I am not conscious of anything against me, but I do not thereby stand acquitted; the one who judges me is the Lord. ^1-corinthians-04-4
 
-5 Therefore, do not make any judgment before the appointed time, until the Lord comes, for he will bring to light what is hidden in darkness and will manifest the motives of our hearts, and then everyone will receive praise from God. ^1-corinthians-04-5
+5. Therefore, do not make any judgment before the appointed time, until the Lord comes, for he will bring to light what is hidden in darkness and will manifest the motives of our hearts, and then everyone will receive praise from God. ^1-corinthians-04-5
 
 **Paul’s Life as Pattern.**
 
-6 I have applied these things to myself and Apollos for your benefit, brothers, so that you may learn from us not to go beyond what is written, so that none of you will be inflated with pride in favor of one person over against another. ^1-corinthians-04-6
+6. I have applied these things to myself and Apollos for your benefit, brothers, so that you may learn from us not to go beyond what is written, so that none of you will be inflated with pride in favor of one person over against another. ^1-corinthians-04-6
 
-7 Who confers distinction upon you? What do you possess that you have not received? But if you have received it, why are you boasting as if you did not receive it? ^1-corinthians-04-7
+7. Who confers distinction upon you? What do you possess that you have not received? But if you have received it, why are you boasting as if you did not receive it? ^1-corinthians-04-7
 
-8 You are already satisfied; you have already grown rich; you have become kings without us! Indeed, I wish that you had become kings, so that we also might become kings with you. ^1-corinthians-04-8
+8. You are already satisfied; you have already grown rich; you have become kings without us! Indeed, I wish that you had become kings, so that we also might become kings with you. ^1-corinthians-04-8
 
-9 For as I see it, God has exhibited us apostles as the last of all, like people sentenced to death, since we have become a spectacle to the world, to angels and human beings alike. ^1-corinthians-04-9
+9. For as I see it, God has exhibited us apostles as the last of all, like people sentenced to death, since we have become a spectacle to the world, to angels and human beings alike. ^1-corinthians-04-9
 
-10 We are fools on Christ’s account, but you are wise in Christ; we are weak, but you are strong; you are held in honor, but we in disrepute. ^1-corinthians-04-10
+10. We are fools on Christ’s account, but you are wise in Christ; we are weak, but you are strong; you are held in honor, but we in disrepute. ^1-corinthians-04-10
 
-11 To this very hour we go hungry and thirsty, we are poorly clad and roughly treated, we wander about homeless ^1-corinthians-04-11
+11. To this very hour we go hungry and thirsty, we are poorly clad and roughly treated, we wander about homeless ^1-corinthians-04-11
 
-12 and we toil, working with our own hands. When ridiculed, we bless; when persecuted, we endure; ^1-corinthians-04-12
+12. and we toil, working with our own hands. When ridiculed, we bless; when persecuted, we endure; ^1-corinthians-04-12
 
-13 when slandered, we respond gently. We have become like the world’s rubbish, the scum of all, to this very moment. ^1-corinthians-04-13
+13. when slandered, we respond gently. We have become like the world’s rubbish, the scum of all, to this very moment. ^1-corinthians-04-13
 
-14 I am writing you this not to shame you, but to admonish you as my beloved children. ^1-corinthians-04-14
+14. I am writing you this not to shame you, but to admonish you as my beloved children. ^1-corinthians-04-14
 
-15 Even if you should have countless guides to Christ, yet you do not have many fathers, for I became your father in Christ Jesus through the gospel. ^1-corinthians-04-15
+15. Even if you should have countless guides to Christ, yet you do not have many fathers, for I became your father in Christ Jesus through the gospel. ^1-corinthians-04-15
 
-16 Therefore, I urge you, be imitators of me. ^1-corinthians-04-16
+16. Therefore, I urge you, be imitators of me. ^1-corinthians-04-16
 
-17 For this reason I am sending you Timothy, who is my beloved and faithful son in the Lord; he will remind you of my ways in Christ \[Jesus\], just as I teach them everywhere in every church. ^1-corinthians-04-17
+17. For this reason I am sending you Timothy, who is my beloved and faithful son in the Lord; he will remind you of my ways in Christ \[Jesus\], just as I teach them everywhere in every church. ^1-corinthians-04-17
 
-18 Some have become inflated with pride, as if I were not coming to you. ^1-corinthians-04-18
+18. Some have become inflated with pride, as if I were not coming to you. ^1-corinthians-04-18
 
-19 But I will come to you soon, if the Lord is willing, and I shall ascertain not the talk of these inflated people but their power. ^1-corinthians-04-19
+19. But I will come to you soon, if the Lord is willing, and I shall ascertain not the talk of these inflated people but their power. ^1-corinthians-04-19
 
-20 For the kingdom of God is not a matter of talk but of power. ^1-corinthians-04-20
+20. For the kingdom of God is not a matter of talk but of power. ^1-corinthians-04-20
 
-21 Which do you prefer? Shall I come to you with a rod, or with love and a gentle spirit? ^1-corinthians-04-21
+21. Which do you prefer? Shall I come to you with a rod, or with love and a gentle spirit? ^1-corinthians-04-21
 
 \* (4:6] – [21) This is an emotionally charged peroration to the discussion about divisions. It contains several exhortations and statements of Paul’s purpose in writing (cf. ([[1-corinthians-04|1 Cor 4]]:6], [14] – [17], [21]) that counterbalance the initial exhortation at ([[1-corinthians-01|1 Cor 1]]:10].
 

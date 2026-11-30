@@ -27,53 +27,53 @@ bible_chapter: "03"
 
 **Expulsion from Eden.**
 
-1 Now the snake was the most cunning of all the wild animals that the LORD God had made. He asked the woman, “Did God really say, ‘You shall not eat from any of the trees in the garden’?” ^genesis-03-1
+1. Now the snake was the most cunning of all the wild animals that the LORD God had made. He asked the woman, “Did God really say, ‘You shall not eat from any of the trees in the garden’?” ^genesis-03-1
 
-2 The woman answered the snake: “We may eat of the fruit of the trees in the garden; ^genesis-03-2
+2. The woman answered the snake: “We may eat of the fruit of the trees in the garden; ^genesis-03-2
 
-3 it is only about the fruit of the tree in the middle of the garden that God said, ‘You shall not eat it or even touch it, or else you will die.’” ^genesis-03-3
+3. it is only about the fruit of the tree in the middle of the garden that God said, ‘You shall not eat it or even touch it, or else you will die.’” ^genesis-03-3
 
-4 But the snake said to the woman: “You certainly will not die! ^genesis-03-4
+4. But the snake said to the woman: “You certainly will not die! ^genesis-03-4
 
-5 God knows well that when you eat of it your eyes will be opened and you will be like gods, who know good and evil.” ^genesis-03-5
+5. God knows well that when you eat of it your eyes will be opened and you will be like gods, who know good and evil.” ^genesis-03-5
 
-6 The woman saw that the tree was good for food and pleasing to the eyes, and the tree was desirable for gaining wisdom. So she took some of its fruit and ate it; and she also gave some to her husband, who was with her, and he ate it. ^genesis-03-6
+6. The woman saw that the tree was good for food and pleasing to the eyes, and the tree was desirable for gaining wisdom. So she took some of its fruit and ate it; and she also gave some to her husband, who was with her, and he ate it. ^genesis-03-6
 
-7 Then the eyes of both of them were opened, and they knew that they were naked; so they sewed fig leaves together and made loincloths for themselves. ^genesis-03-7
+7. Then the eyes of both of them were opened, and they knew that they were naked; so they sewed fig leaves together and made loincloths for themselves. ^genesis-03-7
 
-8 When they heard the sound of the LORD God walking about in the garden at the breezy time of the day, the man and his wife hid themselves from the LORD God among the trees of the garden. ^genesis-03-8
+8. When they heard the sound of the LORD God walking about in the garden at the breezy time of the day, the man and his wife hid themselves from the LORD God among the trees of the garden. ^genesis-03-8
 
-9 The LORD God then called to the man and asked him: Where are you? ^genesis-03-9
+9. The LORD God then called to the man and asked him: Where are you? ^genesis-03-9
 
-10 He answered, “I heard you in the garden; but I was afraid, because I was naked, so I hid.” ^genesis-03-10
+10. He answered, “I heard you in the garden; but I was afraid, because I was naked, so I hid.” ^genesis-03-10
 
-11 Then God asked: Who told you that you were naked? Have you eaten from the tree of which I had forbidden you to eat? ^genesis-03-11
+11. Then God asked: Who told you that you were naked? Have you eaten from the tree of which I had forbidden you to eat? ^genesis-03-11
 
-12 The man replied, “The woman whom you put here with me—she gave me fruit from the tree, so I ate it.” ^genesis-03-12
+12. The man replied, “The woman whom you put here with me—she gave me fruit from the tree, so I ate it.” ^genesis-03-12
 
-13 The LORD God then asked the woman: What is this you have done? The woman answered, “The snake tricked me, so I ate it.” ^genesis-03-13
+13. The LORD God then asked the woman: What is this you have done? The woman answered, “The snake tricked me, so I ate it.” ^genesis-03-13
 
-14 Then the LORD God said to the snake:<br>Because you have done this,<br>cursed are you<br>among all the animals, tame or wild;<br>On your belly you shall crawl,<br>and dust you shall eat<br>all the days of your life. ^genesis-03-14
+14. Then the LORD God said to the snake:<br>Because you have done this,<br>cursed are you<br>among all the animals, tame or wild;<br>On your belly you shall crawl,<br>and dust you shall eat<br>all the days of your life. ^genesis-03-14
 
-15 I will put enmity between you and the woman,<br>and between your offspring and hers;<br>They will strike at your head,<br>while you strike at their heel. ^genesis-03-15
+15. I will put enmity between you and the woman,<br>and between your offspring and hers;<br>They will strike at your head,<br>while you strike at their heel. ^genesis-03-15
 
-16 To the woman he said:<br>I will intensify your toil in childbearing;<br>in pain you shall bring forth children.<br>Yet your urge shall be for your husband,<br>and he shall rule over you. ^genesis-03-16
+16. To the woman he said:<br>I will intensify your toil in childbearing;<br>in pain you shall bring forth children.<br>Yet your urge shall be for your husband,<br>and he shall rule over you. ^genesis-03-16
 
-17 To the man he said: Because you listened to your wife and ate from the tree about which I commanded you, You shall not eat from it,<br>Cursed is the ground because of you!<br>In toil you shall eat its yield<br>all the days of your life. ^genesis-03-17
+17. To the man he said: Because you listened to your wife and ate from the tree about which I commanded you, You shall not eat from it,<br>Cursed is the ground because of you!<br>In toil you shall eat its yield<br>all the days of your life. ^genesis-03-17
 
-18 Thorns and thistles it shall bear for you,<br>and you shall eat the grass of the field. ^genesis-03-18
+18. Thorns and thistles it shall bear for you,<br>and you shall eat the grass of the field. ^genesis-03-18
 
-19 By the sweat of your brow<br>you shall eat bread,<br>Until you return to the ground,<br>from which you were taken;<br>For you are dust,<br>and to dust you shall return. ^genesis-03-19
+19. By the sweat of your brow<br>you shall eat bread,<br>Until you return to the ground,<br>from which you were taken;<br>For you are dust,<br>and to dust you shall return. ^genesis-03-19
 
-20 The man gave his wife the name “Eve,” because she was the mother of all the living. ^genesis-03-20
+20. The man gave his wife the name “Eve,” because she was the mother of all the living. ^genesis-03-20
 
-21 The LORD God made for the man and his wife garments of skin, with which he clothed them. ^genesis-03-21
+21. The LORD God made for the man and his wife garments of skin, with which he clothed them. ^genesis-03-21
 
-22 Then the LORD God said: See! The man has become like one of us, knowing good and evil! Now, what if he also reaches out his hand to take fruit from the tree of life, and eats of it and lives forever? ^genesis-03-22
+22. Then the LORD God said: See! The man has become like one of us, knowing good and evil! Now, what if he also reaches out his hand to take fruit from the tree of life, and eats of it and lives forever? ^genesis-03-22
 
-23 The LORD God therefore banished him from the garden of Eden, to till the ground from which he had been taken. ^genesis-03-23
+23. The LORD God therefore banished him from the garden of Eden, to till the ground from which he had been taken. ^genesis-03-23
 
-24 He expelled the man, stationing the cherubim and the fiery revolving sword east of the garden of Eden, to guard the way to the tree of life. ^genesis-03-24
+24. He expelled the man, stationing the cherubim and the fiery revolving sword east of the garden of Eden, to guard the way to the tree of life. ^genesis-03-24
 
 \* (3:1) Cunning: there is a play on the words for “naked” ([2:25]) and “cunning/wise” (Heb. *‘arum*). The couple seek to be “wise” but end up knowing that they are “naked.”
 

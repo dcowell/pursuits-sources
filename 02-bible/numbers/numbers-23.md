@@ -20,69 +20,69 @@ description: Numbers, Chapter 23
 
 ## Chapter 23
 
-1 Then Balaam said to Balak, “Build me seven altars here, and here prepare seven bulls and seven rams for me.” ^numbers-23-1
+1. Then Balaam said to Balak, “Build me seven altars here, and here prepare seven bulls and seven rams for me.” ^numbers-23-1
 
-2 So Balak did as Balaam had ordered, and Balak and Balaam offered a bull and a ram on each altar. ^numbers-23-2
+2. So Balak did as Balaam had ordered, and Balak and Balaam offered a bull and a ram on each altar. ^numbers-23-2
 
-3 Balaam said to Balak, “Stand here by your burnt offering while I go over there. Perhaps the LORD will meet me, and then I will tell you whatever he lets me see.” And so he went out on the barren height. ^numbers-23-3
+3. Balaam said to Balak, “Stand here by your burnt offering while I go over there. Perhaps the LORD will meet me, and then I will tell you whatever he lets me see.” And so he went out on the barren height. ^numbers-23-3
 
-4 Then God met Balaam, and Balak said to him: “I have erected the seven altars, and have offered a bull and a ram on each altar.” ^numbers-23-4
+4. Then God met Balaam, and Balak said to him: “I have erected the seven altars, and have offered a bull and a ram on each altar.” ^numbers-23-4
 
-5 The LORD put an utterance in Balaam’s mouth, and said: Go back to Balak, and speak accordingly. ^numbers-23-5
+5. The LORD put an utterance in Balaam’s mouth, and said: Go back to Balak, and speak accordingly. ^numbers-23-5
 
-6 So he went back to Balak, who was still standing by his burnt offering together with all the princes of Moab. ^numbers-23-6
+6. So he went back to Balak, who was still standing by his burnt offering together with all the princes of Moab. ^numbers-23-6
 
-7 Then Balaam recited his poem:<br>From Aram Balak has led me here,<br>Moab’s king, from the mountains of Qedem:<br>“Come, curse for me Jacob,<br>come, denounce Israel.” ^numbers-23-7
+7. Then Balaam recited his poem:<br>From Aram Balak has led me here,<br>Moab’s king, from the mountains of Qedem:<br>“Come, curse for me Jacob,<br>come, denounce Israel.” ^numbers-23-7
 
-8 How can I lay a curse on the one whom God has not cursed?<br>How denounce the one whom the LORD has not denounced? ^numbers-23-8
+8. How can I lay a curse on the one whom God has not cursed?<br>How denounce the one whom the LORD has not denounced? ^numbers-23-8
 
-9 For from the top of the crags I see him,<br>from the heights I behold him.<br>Here is a people that lives apart<br>and does not reckon itself among the nations. ^numbers-23-9
+9. For from the top of the crags I see him,<br>from the heights I behold him.<br>Here is a people that lives apart<br>and does not reckon itself among the nations. ^numbers-23-9
 
-10 Who has ever counted the dust of Jacob,<br>who numbered Israel’s dust-cloud?<br>May I die the death of the just,<br>may my end be like theirs! ^numbers-23-10
+10. Who has ever counted the dust of Jacob,<br>who numbered Israel’s dust-cloud?<br>May I die the death of the just,<br>may my end be like theirs! ^numbers-23-10
 
-11 “What have you done to me?” cried Balak to Balaam. “It was to lay a curse on my foes that I brought you here; but instead, you have blessed them!” ^numbers-23-11
+11. “What have you done to me?” cried Balak to Balaam. “It was to lay a curse on my foes that I brought you here; but instead, you have blessed them!” ^numbers-23-11
 
-12 Balaam replied, “Is it not what the LORD puts in my mouth that I take care to repeat?” ^numbers-23-12
+12. Balaam replied, “Is it not what the LORD puts in my mouth that I take care to repeat?” ^numbers-23-12
 
 **The Second Oracle.**
 
-13 Then Balak said to him, “Please come with me to another place from which you can see them; but you will see only some, not all of them, and from there lay a curse on them for me.” ^numbers-23-13
+13. Then Balak said to him, “Please come with me to another place from which you can see them; but you will see only some, not all of them, and from there lay a curse on them for me.” ^numbers-23-13
 
-14 So he brought him to a lookout post on the top of Pisgah, where he built seven altars and offered a bull and a ram on each of them. ^numbers-23-14
+14. So he brought him to a lookout post on the top of Pisgah, where he built seven altars and offered a bull and a ram on each of them. ^numbers-23-14
 
-15 Balaam then said to Balak, “Stand here by your burnt offering, while I seek a meeting over there.” ^numbers-23-15
+15. Balaam then said to Balak, “Stand here by your burnt offering, while I seek a meeting over there.” ^numbers-23-15
 
-16 Then the LORD met Balaam, and, having put an utterance in his mouth, said to him: Return to Balak, and speak accordingly. ^numbers-23-16
+16. Then the LORD met Balaam, and, having put an utterance in his mouth, said to him: Return to Balak, and speak accordingly. ^numbers-23-16
 
-17 So he went to Balak, who was still standing by his burnt offering together with the princes of Moab. When Balak asked him, “What did the LORD say?” ^numbers-23-17
+17. So he went to Balak, who was still standing by his burnt offering together with the princes of Moab. When Balak asked him, “What did the LORD say?” ^numbers-23-17
 
-18 Balaam recited his poem:<br>Rise, Balak, and listen;<br>give ear to my testimony, son of Zippor! ^numbers-23-18
+18. Balaam recited his poem:<br>Rise, Balak, and listen;<br>give ear to my testimony, son of Zippor! ^numbers-23-18
 
-19 God is not a human being who speaks falsely,<br>nor a mortal, who feels regret.<br>Is God one to speak and not act,<br>to decree and not bring it to pass? ^numbers-23-19
+19. God is not a human being who speaks falsely,<br>nor a mortal, who feels regret.<br>Is God one to speak and not act,<br>to decree and not bring it to pass? ^numbers-23-19
 
-20 I was summoned to bless;<br>I will bless; I cannot revoke it! ^numbers-23-20
+20. I was summoned to bless;<br>I will bless; I cannot revoke it! ^numbers-23-20
 
-21 Misfortune I do not see in Jacob,<br>nor do I see misery in Israel.<br>The LORD, their God, is with them;<br>among them is the war-cry of their King. ^numbers-23-21
+21. Misfortune I do not see in Jacob,<br>nor do I see misery in Israel.<br>The LORD, their God, is with them;<br>among them is the war-cry of their King. ^numbers-23-21
 
-22 They have the like of a wild ox’s horns:<br>God who brought them out of Egypt. ^numbers-23-22
+22. They have the like of a wild ox’s horns:<br>God who brought them out of Egypt. ^numbers-23-22
 
-23 No, there is no augury against Jacob,<br>nor divination against Israel.<br>Now it is said of Jacob,<br>of Israel, “Look what God has done!” ^numbers-23-23
+23. No, there is no augury against Jacob,<br>nor divination against Israel.<br>Now it is said of Jacob,<br>of Israel, “Look what God has done!” ^numbers-23-23
 
-24 Here is a people that rises up like a lioness,<br>and gets up like a lion;<br>It does not rest till it has devoured its prey<br>and has drunk the blood of the slain. ^numbers-23-24
+24. Here is a people that rises up like a lioness,<br>and gets up like a lion;<br>It does not rest till it has devoured its prey<br>and has drunk the blood of the slain. ^numbers-23-24
 
-25 “Neither lay a curse on them nor bless them,” said Balak to Balaam. ^numbers-23-25
+25. “Neither lay a curse on them nor bless them,” said Balak to Balaam. ^numbers-23-25
 
-26 But Balaam answered Balak, “Did I not tell you, ‘Everything the LORD tells me I must do’?” ^numbers-23-26
+26. But Balaam answered Balak, “Did I not tell you, ‘Everything the LORD tells me I must do’?” ^numbers-23-26
 
 **The Third Oracle.**
 
-27 Then Balak said to Balaam, “Come, let me bring you to another place; perhaps God will approve of your laying a curse on them for me from there.” ^numbers-23-27
+27. Then Balak said to Balaam, “Come, let me bring you to another place; perhaps God will approve of your laying a curse on them for me from there.” ^numbers-23-27
 
-28 So he took Balaam to the top of Peor, that overlooks Jeshimon. ^numbers-23-28
+28. So he took Balaam to the top of Peor, that overlooks Jeshimon. ^numbers-23-28
 
-29 Balaam then said to Balak, “Build me seven altars here; and here prepare for me seven bulls and seven rams.” ^numbers-23-29
+29. Balaam then said to Balak, “Build me seven altars here; and here prepare for me seven bulls and seven rams.” ^numbers-23-29
 
-30 And Balak did as Balaam had ordered, offering a bull and a ram on each altar. ^numbers-23-30
+30. And Balak did as Balaam had ordered, offering a bull and a ram on each altar. ^numbers-23-30
 
 \* (23:7) Aram: the ancient name of the region later known as Syria. The mountains of Qedem: Qedem is the name for a region in northern Syria. Qedem also means “eastern.” Perhaps this designates the low ranges in the Syrian desert. The “mountains of old” is also a possible translation.
 

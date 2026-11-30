@@ -22,49 +22,49 @@ description: Ephesians, Chapter 3
 
 **Commission to Preach God’s Plan.**
 
-1 Because of this, I, Paul, a prisoner of Christ \[Jesus\] for you Gentiles— ^ephesians-03-1
+1. Because of this, I, Paul, a prisoner of Christ \[Jesus\] for you Gentiles— ^ephesians-03-1
 
-2 if, as I suppose, you have heard of the stewardship of God’s grace that was given to me for your benefit, ^ephesians-03-2
+2. if, as I suppose, you have heard of the stewardship of God’s grace that was given to me for your benefit, ^ephesians-03-2
 
-3 \[namely, that\] the mystery was made known to me by revelation, as I have written briefly earlier. ^ephesians-03-3
+3. \[namely, that\] the mystery was made known to me by revelation, as I have written briefly earlier. ^ephesians-03-3
 
-4 When you read this you can understand my insight into the mystery of Christ, ^ephesians-03-4
+4. When you read this you can understand my insight into the mystery of Christ, ^ephesians-03-4
 
-5 which was not made known to human beings in other generations as it has now been revealed to his holy apostles and prophets by the Spirit, ^ephesians-03-5
+5. which was not made known to human beings in other generations as it has now been revealed to his holy apostles and prophets by the Spirit, ^ephesians-03-5
 
-6 that the Gentiles are coheirs, members of the same body, and copartners in the promise in Christ Jesus through the gospel. ^ephesians-03-6
+6. that the Gentiles are coheirs, members of the same body, and copartners in the promise in Christ Jesus through the gospel. ^ephesians-03-6
 
-7 Of this I became a minister by the gift of God’s grace that was granted me in accord with the exercise of his power. ^ephesians-03-7
+7. Of this I became a minister by the gift of God’s grace that was granted me in accord with the exercise of his power. ^ephesians-03-7
 
-8 To me, the very least of all the holy ones, this grace was given, to preach to the Gentiles the inscrutable riches of Christ, ^ephesians-03-8
+8. To me, the very least of all the holy ones, this grace was given, to preach to the Gentiles the inscrutable riches of Christ, ^ephesians-03-8
 
-9 and to bring to light \[for all\] what is the plan of the mystery hidden from ages past in God who created all things, ^ephesians-03-9
+9. and to bring to light \[for all\] what is the plan of the mystery hidden from ages past in God who created all things, ^ephesians-03-9
 
-10 so that the manifold wisdom of God might now be made known through the church to the principalities and authorities in the heavens. ^ephesians-03-10
+10. so that the manifold wisdom of God might now be made known through the church to the principalities and authorities in the heavens. ^ephesians-03-10
 
-11 This was according to the eternal purpose that he accomplished in Christ Jesus our Lord, ^ephesians-03-11
+11. This was according to the eternal purpose that he accomplished in Christ Jesus our Lord, ^ephesians-03-11
 
-12 in whom we have boldness of speech and confidence of access through faith in him. ^ephesians-03-12
+12. in whom we have boldness of speech and confidence of access through faith in him. ^ephesians-03-12
 
-13 So I ask you not to lose heart over my afflictions for you; this is your glory. ^ephesians-03-13
+13. So I ask you not to lose heart over my afflictions for you; this is your glory. ^ephesians-03-13
 
 **Prayer for the Readers.**
 
-14 For this reason I kneel before the Father, ^ephesians-03-14
+14. For this reason I kneel before the Father, ^ephesians-03-14
 
-15 from whom every family in heaven and on earth is named, ^ephesians-03-15
+15. from whom every family in heaven and on earth is named, ^ephesians-03-15
 
-16 that he may grant you in accord with the riches of his glory to be strengthened with power through his Spirit in the inner self, ^ephesians-03-16
+16. that he may grant you in accord with the riches of his glory to be strengthened with power through his Spirit in the inner self, ^ephesians-03-16
 
-17 and that Christ may dwell in your hearts through faith; that you, rooted and grounded in love, ^ephesians-03-17
+17. and that Christ may dwell in your hearts through faith; that you, rooted and grounded in love, ^ephesians-03-17
 
-18 may have strength to comprehend with all the holy ones what is the breadth and length and height and depth, ^ephesians-03-18
+18. may have strength to comprehend with all the holy ones what is the breadth and length and height and depth, ^ephesians-03-18
 
-19 and to know the love of Christ that surpasses knowledge, so that you may be filled with all the fullness of God. ^ephesians-03-19
+19. and to know the love of Christ that surpasses knowledge, so that you may be filled with all the fullness of God. ^ephesians-03-19
 
-20 Now to him who is able to accomplish far more than all we ask or imagine, by the power at work within us, ^ephesians-03-20
+20. Now to him who is able to accomplish far more than all we ask or imagine, by the power at work within us, ^ephesians-03-20
 
-21 to him be glory in the church and in Christ Jesus to all generations, forever and ever. Amen. ^ephesians-03-21
+21. to him be glory in the church and in Christ Jesus to all generations, forever and ever. Amen. ^ephesians-03-21
 
 \* (3:1] – [13) Paul reflects on his mission to the Gentiles. He alludes to his call and appointment to the apostolic office ([Eph 3:2] – [3]) and how his insight through revelation, as well as that of the other apostles and charismatic prophets in the church ([Eph 3:4] – [5]), has deepened understanding of God’s plan of salvation in Christ. Paul is the special herald ([Eph 3:7]) of a new promise to the Gentiles ([Eph 3:6]): that the divine plan includes them in the spiritual benefits promised to Israel. Not only is this unique apostolic role his; Paul also has been given the task of explaining to all the divine plan of salvation ([Eph 3:8] – [9]), once hidden. Through the church, God’s plan to save through Christ is becoming manifest to angelic beings ([Eph 3:10]; cf. [Eph 1:21]), in accord with God’s purpose ([Eph 3:11]). The fulfillment of the plan in Christ gives the whole church more confidence through faith in God ([Eph 3:12]). The readers of this letter are also thereby encouraged to greater confidence despite Paul’s imprisonment ([Eph 3:13]).
 

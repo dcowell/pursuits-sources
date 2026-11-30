@@ -22,49 +22,49 @@ description: Deuteronomy, Chapter 25
 
 **Limits on Punishments.**
 
-1 When there is a dispute and the parties draw near for judgment, and a decision is given, declaring one party in the right and the other in the wrong, ^deuteronomy-25-1
+1. When there is a dispute and the parties draw near for judgment, and a decision is given, declaring one party in the right and the other in the wrong, ^deuteronomy-25-1
 
-2 if the one in the wrong deserves whipping, the judge shall have him lie down and in the presence of the judge receive the number of lashes the crime warrants. ^deuteronomy-25-2
+2. if the one in the wrong deserves whipping, the judge shall have him lie down and in the presence of the judge receive the number of lashes the crime warrants. ^deuteronomy-25-2
 
-3 Forty lashes may be given, but no more; or else, if more lashes are added to these many blows, your brother will be degraded in your sight. ^deuteronomy-25-3
+3. Forty lashes may be given, but no more; or else, if more lashes are added to these many blows, your brother will be degraded in your sight. ^deuteronomy-25-3
 
 **Treatment of Oxen.**
 
-4 You shall not muzzle an ox when it treads out grain. ^deuteronomy-25-4
+4. You shall not muzzle an ox when it treads out grain. ^deuteronomy-25-4
 
 **Levirate Marriage.**
 
-5 When brothers live together and one of them dies without a son, the widow of the deceased shall not marry anyone outside the family; but her husband’s brother shall come to her, marrying her and performing the duty of a brother-in-law. ^deuteronomy-25-5
+5. When brothers live together and one of them dies without a son, the widow of the deceased shall not marry anyone outside the family; but her husband’s brother shall come to her, marrying her and performing the duty of a brother-in-law. ^deuteronomy-25-5
 
-6 The firstborn son she bears shall continue the name of the deceased brother, that his name may not be blotted out from Israel. ^deuteronomy-25-6
+6. The firstborn son she bears shall continue the name of the deceased brother, that his name may not be blotted out from Israel. ^deuteronomy-25-6
 
-7 But if a man does not want to marry his brother’s wife, she shall go up to the elders at the gate and say, “My brother-in-law refuses to perpetuate his brother’s name in Israel and does not intend to perform his duty toward me.” ^deuteronomy-25-7
+7. But if a man does not want to marry his brother’s wife, she shall go up to the elders at the gate and say, “My brother-in-law refuses to perpetuate his brother’s name in Israel and does not intend to perform his duty toward me.” ^deuteronomy-25-7
 
-8 Thereupon the elders of his city shall summon him and speak to him. If he persists in saying, “I do not want to marry her,” ^deuteronomy-25-8
+8. Thereupon the elders of his city shall summon him and speak to him. If he persists in saying, “I do not want to marry her,” ^deuteronomy-25-8
 
-9 his sister-in-law, in the presence of the elders, shall go up to him and strip his sandal from his foot and spit in his face, declaring, “This is how one should be treated who will not build up his brother’s family!” ^deuteronomy-25-9
+9. his sister-in-law, in the presence of the elders, shall go up to him and strip his sandal from his foot and spit in his face, declaring, “This is how one should be treated who will not build up his brother’s family!” ^deuteronomy-25-9
 
-10 And his name shall be called in Israel, “the house of the man stripped of his sandal.” ^deuteronomy-25-10
+10. And his name shall be called in Israel, “the house of the man stripped of his sandal.” ^deuteronomy-25-10
 
 **Various Precepts.**
 
-11 When two men are fighting and the wife of one intervenes to save her husband from the blows of his opponent, if she stretches out her hand and seizes the latter by his genitals, ^deuteronomy-25-11
+11. When two men are fighting and the wife of one intervenes to save her husband from the blows of his opponent, if she stretches out her hand and seizes the latter by his genitals, ^deuteronomy-25-11
 
-12 you shall chop off her hand; show no pity. ^deuteronomy-25-12
+12. you shall chop off her hand; show no pity. ^deuteronomy-25-12
 
-13 You shall not keep two differing weights in your bag, one heavy and the other light; ^deuteronomy-25-13
+13. You shall not keep two differing weights in your bag, one heavy and the other light; ^deuteronomy-25-13
 
-14 nor shall you keep two different ephahs in your house, one large and the other small. ^deuteronomy-25-14
+14. nor shall you keep two different ephahs in your house, one large and the other small. ^deuteronomy-25-14
 
-15 But use a full and just weight, a full and just ephah, so that you may have a long life on the land the LORD, your God, is giving you. ^deuteronomy-25-15
+15. But use a full and just weight, a full and just ephah, so that you may have a long life on the land the LORD, your God, is giving you. ^deuteronomy-25-15
 
-16 For everyone who does these things, everyone who does what is dishonest, is an abomination to the LORD, your God. ^deuteronomy-25-16
+16. For everyone who does these things, everyone who does what is dishonest, is an abomination to the LORD, your God. ^deuteronomy-25-16
 
-17 Bear in mind what Amalek did to you on the journey after you left Egypt, ^deuteronomy-25-17
+17. Bear in mind what Amalek did to you on the journey after you left Egypt, ^deuteronomy-25-17
 
-18 how he surprised you along the way, weak and weary as you were, and struck down at the rear all those who lagged behind; he did not fear God. ^deuteronomy-25-18
+18. how he surprised you along the way, weak and weary as you were, and struck down at the rear all those who lagged behind; he did not fear God. ^deuteronomy-25-18
 
-19 Therefore, when the LORD, your God, gives you rest from all your enemies round about in the land which the LORD, your God, is giving you to possess as a heritage, you shall blot out the memory of Amalek from under the heavens. Do not forget! ^deuteronomy-25-19
+19. Therefore, when the LORD, your God, gives you rest from all your enemies round about in the land which the LORD, your God, is giving you to possess as a heritage, you shall blot out the memory of Amalek from under the heavens. Do not forget! ^deuteronomy-25-19
 
 \* (25:3) Forty lashes: while the punishment is severe, the law seeks to limit it from being overly harsh and inhumane. Later Jewish practice limited the number to thirty-nine; cf. [2 Cor 11:24].
 

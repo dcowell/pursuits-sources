@@ -20,95 +20,95 @@ description: John, Chapter 19
 
 ## Chapter 19
 
-1 Then Pilate took Jesus and had him scourged. ^john-19-1
+1. Then Pilate took Jesus and had him scourged. ^john-19-1
 
-2 And the soldiers wove a crown out of thorns and placed it on his head, and clothed him in a purple cloak, ^john-19-2
+2. And the soldiers wove a crown out of thorns and placed it on his head, and clothed him in a purple cloak, ^john-19-2
 
-3 and they came to him and said, “Hail, King of the Jews!” And they struck him repeatedly. ^john-19-3
+3. and they came to him and said, “Hail, King of the Jews!” And they struck him repeatedly. ^john-19-3
 
-4 Once more Pilate went out and said to them, “Look, I am bringing him out to you, so that you may know that I find no guilt in him.” ^john-19-4
+4. Once more Pilate went out and said to them, “Look, I am bringing him out to you, so that you may know that I find no guilt in him.” ^john-19-4
 
-5 So Jesus came out, wearing the crown of thorns and the purple cloak. And he said to them, “Behold, the man!” ^john-19-5
+5. So Jesus came out, wearing the crown of thorns and the purple cloak. And he said to them, “Behold, the man!” ^john-19-5
 
-6 When the chief priests and the guards saw him they cried out, “Crucify him, crucify him!” Pilate said to them, “Take him yourselves and crucify him. I find no guilt in him.” ^john-19-6
+6. When the chief priests and the guards saw him they cried out, “Crucify him, crucify him!” Pilate said to them, “Take him yourselves and crucify him. I find no guilt in him.” ^john-19-6
 
-7 The Jews answered, “We have a law, and according to that law he ought to die, because he made himself the Son of God.” ^john-19-7
+7. The Jews answered, “We have a law, and according to that law he ought to die, because he made himself the Son of God.” ^john-19-7
 
-8 Now when Pilate heard this statement, he became even more afraid, ^john-19-8
+8. Now when Pilate heard this statement, he became even more afraid, ^john-19-8
 
-9 and went back into the praetorium and said to Jesus, “Where are you from?” Jesus did not answer him. ^john-19-9
+9. and went back into the praetorium and said to Jesus, “Where are you from?” Jesus did not answer him. ^john-19-9
 
-10 So Pilate said to him, “Do you not speak to me? Do you not know that I have power to release you and I have power to crucify you?” ^john-19-10
+10. So Pilate said to him, “Do you not speak to me? Do you not know that I have power to release you and I have power to crucify you?” ^john-19-10
 
-11 Jesus answered \[him\], “You would have no power over me if it had not been given to you from above. For this reason the one who handed me over to you has the greater sin.” ^john-19-11
+11. Jesus answered \[him\], “You would have no power over me if it had not been given to you from above. For this reason the one who handed me over to you has the greater sin.” ^john-19-11
 
-12 Consequently, Pilate tried to release him; but the Jews cried out, “If you release him, you are not a Friend of Caesar. Everyone who makes himself a king opposes Caesar.” ^john-19-12
+12. Consequently, Pilate tried to release him; but the Jews cried out, “If you release him, you are not a Friend of Caesar. Everyone who makes himself a king opposes Caesar.” ^john-19-12
 
-13 When Pilate heard these words he brought Jesus out and seated him on the judge’s bench in the place called Stone Pavement, in Hebrew, Gabbatha. ^john-19-13
+13. When Pilate heard these words he brought Jesus out and seated him on the judge’s bench in the place called Stone Pavement, in Hebrew, Gabbatha. ^john-19-13
 
-14 It was preparation day for Passover, and it was about noon. And he said to the Jews, “Behold, your king!” ^john-19-14
+14. It was preparation day for Passover, and it was about noon. And he said to the Jews, “Behold, your king!” ^john-19-14
 
-15 They cried out, “Take him away, take him away! Crucify him!” Pilate said to them, “Shall I crucify your king?” The chief priests answered, “We have no king but Caesar.” ^john-19-15
+15. They cried out, “Take him away, take him away! Crucify him!” Pilate said to them, “Shall I crucify your king?” The chief priests answered, “We have no king but Caesar.” ^john-19-15
 
-16 Then he handed him over to them to be crucified. ^john-19-16
+16. Then he handed him over to them to be crucified. ^john-19-16
 
 **The Crucifixion of Jesus.**So they took Jesus,
 
-17 and carrying the cross himself he went out to what is called the Place of the Skull, in Hebrew, Golgotha. ^john-19-17
+17. and carrying the cross himself he went out to what is called the Place of the Skull, in Hebrew, Golgotha. ^john-19-17
 
-18 There they crucified him, and with him two others, one on either side, with Jesus in the middle. ^john-19-18
+18. There they crucified him, and with him two others, one on either side, with Jesus in the middle. ^john-19-18
 
-19 Pilate also had an inscription written and put on the cross. It read, “Jesus the Nazorean, the King of the Jews.” ^john-19-19
+19. Pilate also had an inscription written and put on the cross. It read, “Jesus the Nazorean, the King of the Jews.” ^john-19-19
 
-20 Now many of the Jews read this inscription, because the place where Jesus was crucified was near the city; and it was written in Hebrew, Latin, and Greek. ^john-19-20
+20. Now many of the Jews read this inscription, because the place where Jesus was crucified was near the city; and it was written in Hebrew, Latin, and Greek. ^john-19-20
 
-21 So the chief priests of the Jews said to Pilate, “Do not write ‘The King of the Jews,’ but that he said, ‘I am the King of the Jews.’” ^john-19-21
+21. So the chief priests of the Jews said to Pilate, “Do not write ‘The King of the Jews,’ but that he said, ‘I am the King of the Jews.’” ^john-19-21
 
-22 Pilate answered, “What I have written, I have written.” ^john-19-22
+22. Pilate answered, “What I have written, I have written.” ^john-19-22
 
-23 When the soldiers had crucified Jesus, they took his clothes and divided them into four shares, a share for each soldier.l They also took his tunic, but the tunic was seamless, woven in one piece from the top down. ^john-19-23
+23. When the soldiers had crucified Jesus, they took his clothes and divided them into four shares, a share for each soldier.l They also took his tunic, but the tunic was seamless, woven in one piece from the top down. ^john-19-23
 
-24 So they said to one another, “Let’s not tear it, but cast lots for it to see whose it will be,” in order that the passage of scripture might be fulfilled \[that says\]:<br>“They divided my garments among them,<br>and for my vesture they cast lots.”<br>This is what the soldiers did. ^john-19-24
+24. So they said to one another, “Let’s not tear it, but cast lots for it to see whose it will be,” in order that the passage of scripture might be fulfilled \[that says\]:<br>“They divided my garments among them,<br>and for my vesture they cast lots.”<br>This is what the soldiers did. ^john-19-24
 
-25 Standing by the cross of Jesus were his mother and his mother’s sister, Mary the wife of Clopas, and Mary of Magdala. ^john-19-25
+25. Standing by the cross of Jesus were his mother and his mother’s sister, Mary the wife of Clopas, and Mary of Magdala. ^john-19-25
 
-26 When Jesus saw his mother and the disciple there whom he loved, he said to his mother, “Woman, behold, your son.” ^john-19-26
+26. When Jesus saw his mother and the disciple there whom he loved, he said to his mother, “Woman, behold, your son.” ^john-19-26
 
-27 Then he said to the disciple, “Behold, your mother.” And from that hour the disciple took her into his home. ^john-19-27
+27. Then he said to the disciple, “Behold, your mother.” And from that hour the disciple took her into his home. ^john-19-27
 
-28 After this, aware that everything was now finished, in order that the scripture might be fulfilled, Jesus said, “I thirst.” ^john-19-28
+28. After this, aware that everything was now finished, in order that the scripture might be fulfilled, Jesus said, “I thirst.” ^john-19-28
 
-29 There was a vessel filled with common wine. So they put a sponge soaked in wine on a sprig of hyssop and put it up to his mouth. ^john-19-29
+29. There was a vessel filled with common wine. So they put a sponge soaked in wine on a sprig of hyssop and put it up to his mouth. ^john-19-29
 
-30 When Jesus had taken the wine, he said, “It is finished.” And bowing his head, he handed over the spirit. ^john-19-30
+30. When Jesus had taken the wine, he said, “It is finished.” And bowing his head, he handed over the spirit. ^john-19-30
 
 **The Blood and Water.**
 
-31 Now since it was preparation day, in order that the bodies might not remain on the cross on the sabbath, for the sabbath day of that week was a solemn one, the Jews asked Pilate that their legs be broken and they be taken down. ^john-19-31
+31. Now since it was preparation day, in order that the bodies might not remain on the cross on the sabbath, for the sabbath day of that week was a solemn one, the Jews asked Pilate that their legs be broken and they be taken down. ^john-19-31
 
-32 So the soldiers came and broke the legs of the first and then of the other one who was crucified with Jesus. ^john-19-32
+32. So the soldiers came and broke the legs of the first and then of the other one who was crucified with Jesus. ^john-19-32
 
-33 But when they came to Jesus and saw that he was already dead, they did not break his legs, ^john-19-33
+33. But when they came to Jesus and saw that he was already dead, they did not break his legs, ^john-19-33
 
-34 but one soldier thrust his lance into his side, and immediately blood and water flowed out. ^john-19-34
+34. but one soldier thrust his lance into his side, and immediately blood and water flowed out. ^john-19-34
 
-35 An eyewitness has testified, and his testimony is true; he knows that he is speaking the truth, so that you also may \[come to\] believe. ^john-19-35
+35. An eyewitness has testified, and his testimony is true; he knows that he is speaking the truth, so that you also may \[come to\] believe. ^john-19-35
 
-36 For this happened so that the scripture passage might be fulfilled:<br>“Not a bone of it will be broken.” ^john-19-36
+36. For this happened so that the scripture passage might be fulfilled:<br>“Not a bone of it will be broken.” ^john-19-36
 
-37 And again another passage says:<br>“They will look upon him whom they have pierced.” ^john-19-37
+37. And again another passage says:<br>“They will look upon him whom they have pierced.” ^john-19-37
 
 **The Burial of Jesus.**
 
-38 After this, Joseph of Arimathea, secretly a disciple of Jesus for fear of the Jews, asked Pilate if he could remove the body of Jesus. And Pilate permitted it. So he came and took his body. ^john-19-38
+38. After this, Joseph of Arimathea, secretly a disciple of Jesus for fear of the Jews, asked Pilate if he could remove the body of Jesus. And Pilate permitted it. So he came and took his body. ^john-19-38
 
-39 Nicodemus, the one who had first come to him at night, also came bringing a mixture of myrrh and aloes weighing about one hundred pounds. ^john-19-39
+39. Nicodemus, the one who had first come to him at night, also came bringing a mixture of myrrh and aloes weighing about one hundred pounds. ^john-19-39
 
-40 They took the body of Jesus and bound it with burial cloths along with the spices, according to the Jewish burial custom. ^john-19-40
+40. They took the body of Jesus and bound it with burial cloths along with the spices, according to the Jewish burial custom. ^john-19-40
 
-41 Now in the place where he had been crucified there was a garden, and in the garden a new tomb, in which no one had yet been buried. ^john-19-41
+41. Now in the place where he had been crucified there was a garden, and in the garden a new tomb, in which no one had yet been buried. ^john-19-41
 
-42 So they laid Jesus there because of the Jewish preparation day; for the tomb was close by. ^john-19-42
+42. So they laid Jesus there because of the Jewish preparation day; for the tomb was close by. ^john-19-42
 
 \* (19:1) Luke places the mockery of Jesus at the midpoint in the trial when Jesus was sent to Herod. Mark and Matthew place the scourging and mockery at the end of the trial after the sentence of death. Scourging was an integral part of the crucifixion penalty.
 

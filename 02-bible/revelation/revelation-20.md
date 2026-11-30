@@ -22,37 +22,37 @@ description: Revelation, Chapter 20
 
 **The Thousand-year Reign.**
 
-1 Then I saw an angel come down from heaven, holding in his hand the key to the abyss and a heavy chain. ^revelation-20-1
+1. Then I saw an angel come down from heaven, holding in his hand the key to the abyss and a heavy chain. ^revelation-20-1
 
-2 He seized the dragon, the ancient serpent, which is the Devil or Satan, and tied it up for a thousand years ^revelation-20-2
+2. He seized the dragon, the ancient serpent, which is the Devil or Satan, and tied it up for a thousand years ^revelation-20-2
 
-3 and threw it into the abyss, which he locked over it and sealed, so that it could no longer lead the nations astray until the thousand years are completed. After this, it is to be released for a short time. ^revelation-20-3
+3. and threw it into the abyss, which he locked over it and sealed, so that it could no longer lead the nations astray until the thousand years are completed. After this, it is to be released for a short time. ^revelation-20-3
 
-4 Then I saw thrones; those who sat on them were entrusted with judgment. I also saw the souls of those who had been beheaded for their witness to Jesus and for the word of God, and who had not worshiped the beast or its image nor had accepted its mark on their foreheads or hands. They came to life and they reigned with Christ for a thousand years. ^revelation-20-4
+4. Then I saw thrones; those who sat on them were entrusted with judgment. I also saw the souls of those who had been beheaded for their witness to Jesus and for the word of God, and who had not worshiped the beast or its image nor had accepted its mark on their foreheads or hands. They came to life and they reigned with Christ for a thousand years. ^revelation-20-4
 
-5 The rest of the dead did not come to life until the thousand years were over. This is the first resurrection. ^revelation-20-5
+5. The rest of the dead did not come to life until the thousand years were over. This is the first resurrection. ^revelation-20-5
 
-6 Blessed and holy is the one who shares in the first resurrection. The second death has no power over these; they will be priests of God and of Christ, and they will reign with him for [the] thousand years. ^revelation-20-6
+6. Blessed and holy is the one who shares in the first resurrection. The second death has no power over these; they will be priests of God and of Christ, and they will reign with him for [the] thousand years. ^revelation-20-6
 
-7 When the thousand years are completed, Satan will be released from his prison. ^revelation-20-7
+7. When the thousand years are completed, Satan will be released from his prison. ^revelation-20-7
 
-8 He will go out to deceive the nations at the four corners of the earth, Gog and Magog, to gather them for battle; their number is like the sand of the sea. ^revelation-20-8
+8. He will go out to deceive the nations at the four corners of the earth, Gog and Magog, to gather them for battle; their number is like the sand of the sea. ^revelation-20-8
 
-9 They invaded the breadth of the earth and surrounded the camp of the holy ones and the beloved city. But fire came down from heaven and consumed them. ^revelation-20-9
+9. They invaded the breadth of the earth and surrounded the camp of the holy ones and the beloved city. But fire came down from heaven and consumed them. ^revelation-20-9
 
-10 The Devil who had led them astray was thrown into the pool of fire and sulfur, where the beast and the false prophet were. There they will be tormented day and night forever and ever. ^revelation-20-10
+10. The Devil who had led them astray was thrown into the pool of fire and sulfur, where the beast and the false prophet were. There they will be tormented day and night forever and ever. ^revelation-20-10
 
 **The Large White Throne.**
 
-11 Next I saw a large white throne and the one who was sitting on it. The earth and the sky fled from his presence and there was no place for them. ^revelation-20-11
+11. Next I saw a large white throne and the one who was sitting on it. The earth and the sky fled from his presence and there was no place for them. ^revelation-20-11
 
-12 I saw the dead, the great and the lowly, standing before the throne, and scrolls were opened. Then another scroll was opened, the book of life. The dead were judged according to their deeds, by what was written in the scrolls. ^revelation-20-12
+12. I saw the dead, the great and the lowly, standing before the throne, and scrolls were opened. Then another scroll was opened, the book of life. The dead were judged according to their deeds, by what was written in the scrolls. ^revelation-20-12
 
-13 The sea gave up its dead; then Death and Hades gave up their dead. All the dead were judged according to their deeds. ^revelation-20-13
+13. The sea gave up its dead; then Death and Hades gave up their dead. All the dead were judged according to their deeds. ^revelation-20-13
 
-14 Then Death and Hades were thrown into the pool of fire. (This pool of fire is the second death.) ^revelation-20-14
+14. Then Death and Hades were thrown into the pool of fire. (This pool of fire is the second death.) ^revelation-20-14
 
-15 Anyone whose name was not found written in the book of life was thrown into the pool of fire. ^revelation-20-15
+15. Anyone whose name was not found written in the book of life was thrown into the pool of fire. ^revelation-20-15
 
 \* (20:1] – [6) Like the other numerical values in this book, the thousand years are not to be taken literally; they symbolize the long period of time between the chaining up of Satan (a symbol for Christ’s resurrection-victory over death and the forces of evil) and the end of the world. During this time God’s people share in the glorious reign of God that is present to them by virtue of their baptismal victory over death and sin; cf. [Rom 6:1] – [8]; [Jn 5:24] – [25]; [16:33]; ([[1-john-03|1 Jn 3]]:14]; [Eph 2:1].
 

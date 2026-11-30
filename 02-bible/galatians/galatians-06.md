@@ -22,45 +22,45 @@ description: Galatians, Chapter 6
 
 **Life in the Community of Christ.**
 
-1 Brothers, even if a person is caught in some transgression, you who are spiritual should correct that one in a gentle spirit, looking to yourself, so that you also may not be tempted. ^galatians-06-1
+1. Brothers, even if a person is caught in some transgression, you who are spiritual should correct that one in a gentle spirit, looking to yourself, so that you also may not be tempted. ^galatians-06-1
 
-2 Bear one another’s burdens, and so you will fulfill the law of Christ. ^galatians-06-2
+2. Bear one another’s burdens, and so you will fulfill the law of Christ. ^galatians-06-2
 
-3 For if anyone thinks he is something when he is nothing, he is deluding himself. ^galatians-06-3
+3. For if anyone thinks he is something when he is nothing, he is deluding himself. ^galatians-06-3
 
-4 Each one must examine his own work, and then he will have reason to boast with regard to himself alone, and not with regard to someone else; ^galatians-06-4
+4. Each one must examine his own work, and then he will have reason to boast with regard to himself alone, and not with regard to someone else; ^galatians-06-4
 
-5 for each will bear his own load. ^galatians-06-5
+5. for each will bear his own load. ^galatians-06-5
 
-6 One who is being instructed in the word should share all good things with his instructor. ^galatians-06-6
+6. One who is being instructed in the word should share all good things with his instructor. ^galatians-06-6
 
-7 Make no mistake: God is not mocked, for a person will reap only what he sows, ^galatians-06-7
+7. Make no mistake: God is not mocked, for a person will reap only what he sows, ^galatians-06-7
 
-8 because the one who sows for his flesh will reap corruption from the flesh, but the one who sows for the spirit will reap eternal life from the spirit. ^galatians-06-8
+8. because the one who sows for his flesh will reap corruption from the flesh, but the one who sows for the spirit will reap eternal life from the spirit. ^galatians-06-8
 
-9 Let us not grow tired of doing good, for in due time we shall reap our harvest, if we do not give up. ^galatians-06-9
+9. Let us not grow tired of doing good, for in due time we shall reap our harvest, if we do not give up. ^galatians-06-9
 
-10 So then, while we have the opportunity, let us do good to all, but especially to those who belong to the family of the faith. ^galatians-06-10
+10. So then, while we have the opportunity, let us do good to all, but especially to those who belong to the family of the faith. ^galatians-06-10
 
 # Vi. Conclusion
 
 **Final Appeal.**
 
-11 See with what large letters I am writing to you in my own hand! ^galatians-06-11
+11. See with what large letters I am writing to you in my own hand! ^galatians-06-11
 
-12 It is those who want to make a good appearance in the flesh who are trying to compel you to have yourselves circumcised, only that they may not be persecuted for the cross of Christ. ^galatians-06-12
+12. It is those who want to make a good appearance in the flesh who are trying to compel you to have yourselves circumcised, only that they may not be persecuted for the cross of Christ. ^galatians-06-12
 
-13 Not even those having themselves circumcised observe the law themselves; they only want you to be circumcised so that they may boast of your flesh. ^galatians-06-13
+13. Not even those having themselves circumcised observe the law themselves; they only want you to be circumcised so that they may boast of your flesh. ^galatians-06-13
 
-14 But may I never boast except in the cross of our Lord Jesus Christ, through which the world has been crucified to me, and I to the world. ^galatians-06-14
+14. But may I never boast except in the cross of our Lord Jesus Christ, through which the world has been crucified to me, and I to the world. ^galatians-06-14
 
-15 For neither does circumcision mean anything, nor does uncircumcision, but only a new creation. ^galatians-06-15
+15. For neither does circumcision mean anything, nor does uncircumcision, but only a new creation. ^galatians-06-15
 
-16 Peace and mercy be to all who follow this rule and to the Israel of God. ^galatians-06-16
+16. Peace and mercy be to all who follow this rule and to the Israel of God. ^galatians-06-16
 
-17 From now on, let no one make troubles for me; for I bear the marks of Jesus on my body. ^galatians-06-17
+17. From now on, let no one make troubles for me; for I bear the marks of Jesus on my body. ^galatians-06-17
 
-18 The grace of our Lord Jesus Christ be with your spirit, brothers. Amen. ^galatians-06-18
+18. The grace of our Lord Jesus Christ be with your spirit, brothers. Amen. ^galatians-06-18
 
 \* (6:1] – [10) The ethical exhortations begun at [Gal 5:1] continue with a variety of admonitions to the community (brothers: see note on [Gal 1:2]). Nearly every sentence contains a separate item of practical advice; the faith and freedom of the gospel underlie each maxim. Tensions and temptation within communal life have previously been addressed in [Gal 5:15], [26] and [Gal 6:1] continues with a case in which a person is caught in some transgression such as those in [Gal 5:19] – [21]; cf. [Gal 2:17].
 

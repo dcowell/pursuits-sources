@@ -22,71 +22,71 @@ description: sirach-chapter 17
 
 ### Creation of Human Beings
 
-1 The Lord created human beings from the earth,<br>and makes them return to earth again. ^sirach-17-1
+1. The Lord created human beings from the earth,<br>and makes them return to earth again. ^sirach-17-1
 
-2 A limited number of days he gave them,<br>but granted them authority over everything on earth. ^sirach-17-2
+2. A limited number of days he gave them,<br>but granted them authority over everything on earth. ^sirach-17-2
 
-3 He endowed them with strength like his own,<br>and made them in his image. ^sirach-17-3
+3. He endowed them with strength like his own,<br>and made them in his image. ^sirach-17-3
 
-4 He put fear of them in all flesh,<br>and gave them dominion over beasts and birds. ^sirach-17-4
+4. He put fear of them in all flesh,<br>and gave them dominion over beasts and birds. ^sirach-17-4
 
-5 * ^sirach-17-5
+5. * ^sirach-17-5
 
-6 Discernment, tongues, and eyes,<br>ears, and a mind for thinking he gave them. ^sirach-17-6
+6. Discernment, tongues, and eyes,<br>ears, and a mind for thinking he gave them. ^sirach-17-6
 
-7 With knowledge and understanding he filled them;<br>good and evil he showed them. ^sirach-17-7
+7. With knowledge and understanding he filled them;<br>good and evil he showed them. ^sirach-17-7
 
-8 He put fear of him into their hearts<br>to show them the grandeur of his works, ^sirach-17-8
+8. He put fear of him into their hearts<br>to show them the grandeur of his works, ^sirach-17-8
 
-9 That they might describe the wonders of his deeds ^sirach-17-9
+9. That they might describe the wonders of his deeds ^sirach-17-9
 
-10 and praise his holy name. ^sirach-17-10
+10. and praise his holy name. ^sirach-17-10
 
-11 He set before them knowledge,<br>and allotted to them the law of life. ^sirach-17-11
+11. He set before them knowledge,<br>and allotted to them the law of life. ^sirach-17-11
 
-12 An everlasting covenant he made with them,<br>and his commandments he revealed to them. ^sirach-17-12
+12. An everlasting covenant he made with them,<br>and his commandments he revealed to them. ^sirach-17-12
 
-13 His majestic glory their eyes beheld,<br>his glorious voice their ears heard. ^sirach-17-13
+13. His majestic glory their eyes beheld,<br>his glorious voice their ears heard. ^sirach-17-13
 
-14 He said to them, “Avoid all evil”;<br>to each of them he gave precepts about their neighbor. ^sirach-17-14
+14. He said to them, “Avoid all evil”;<br>to each of them he gave precepts about their neighbor. ^sirach-17-14
 
-15 Their ways are ever known to him,<br>they cannot be hidden from his eyes. ^sirach-17-15
+15. Their ways are ever known to him,<br>they cannot be hidden from his eyes. ^sirach-17-15
 
-16 * ^sirach-17-16
+16. * ^sirach-17-16
 
-17 Over every nation he appointed a ruler,<br>but Israel is the Lord’s own portion. ^sirach-17-17
+17. Over every nation he appointed a ruler,<br>but Israel is the Lord’s own portion. ^sirach-17-17
 
-18 * ^sirach-17-18
+18. * ^sirach-17-18
 
-19 All their works are clear as the sun to him,<br>and his eyes are ever upon their ways. ^sirach-17-19
+19. All their works are clear as the sun to him,<br>and his eyes are ever upon their ways. ^sirach-17-19
 
-20 Their iniquities cannot be hidden from him;<br>all their sins are before the Lord. ^sirach-17-20
+20. Their iniquities cannot be hidden from him;<br>all their sins are before the Lord. ^sirach-17-20
 
-21 * ^sirach-17-21
+21. * ^sirach-17-21
 
-22 Human goodness is like a signet ring with God,<br>and virtue he keeps like the apple of his eye. ^sirach-17-22
+22. Human goodness is like a signet ring with God,<br>and virtue he keeps like the apple of his eye. ^sirach-17-22
 
-23 Later he will rise up and repay them,<br>requiting each one as they deserve. ^sirach-17-23
+23. Later he will rise up and repay them,<br>requiting each one as they deserve. ^sirach-17-23
 
 ### Appeal for a Return to God
 
-24 But to the penitent he provides a way back<br>and encourages those who are losing hope! ^sirach-17-24
+24. But to the penitent he provides a way back<br>and encourages those who are losing hope! ^sirach-17-24
 
-25 Turn back to the Lord and give up your sins,<br>pray before him and make your offenses few. ^sirach-17-25
+25. Turn back to the Lord and give up your sins,<br>pray before him and make your offenses few. ^sirach-17-25
 
-26 Turn again to the Most High and away from iniquity,<br>and hate intensely what he loathes. ^sirach-17-26
+26. Turn again to the Most High and away from iniquity,<br>and hate intensely what he loathes. ^sirach-17-26
 
-27 Who in Sheol can glorify the Most High<br>in place of the living who offer their praise? ^sirach-17-27
+27. Who in Sheol can glorify the Most High<br>in place of the living who offer their praise? ^sirach-17-27
 
-28 The dead can no more give praise than those who have never lived;<br>they who are alive and well glorify the Lord. ^sirach-17-28
+28. The dead can no more give praise than those who have never lived;<br>they who are alive and well glorify the Lord. ^sirach-17-28
 
-29 How great is the mercy of the Lord,<br>and his forgiveness for those who return to him! ^sirach-17-29
+29. How great is the mercy of the Lord,<br>and his forgiveness for those who return to him! ^sirach-17-29
 
-30 For not everything is within human reach,<br>since human beings are not immortal. ^sirach-17-30
+30. For not everything is within human reach,<br>since human beings are not immortal. ^sirach-17-30
 
-31 Is anything brighter than the sun? Yet it can be eclipsed.<br>How worthless then the thoughts of flesh and blood! ^sirach-17-31
+31. Is anything brighter than the sun? Yet it can be eclipsed.<br>How worthless then the thoughts of flesh and blood! ^sirach-17-31
 
-32 God holds accountable the hosts of highest heaven,<br>while all mortals are dust and ashes.<br>† (17:4) Other ancient texts read as v. 5:<br>They received the use of the Lord’s five faculties;<br>of mind, the sixth, he granted them a share,<br>as also of speech, the seventh, the interpreter of his actions. ^sirach-17-32
+32. God holds accountable the hosts of highest heaven,<br>while all mortals are dust and ashes.<br>† (17:4) Other ancient texts read as v. 5:<br>They received the use of the Lord’s five faculties;<br>of mind, the sixth, he granted them a share,<br>as also of speech, the seventh, the interpreter of his actions. ^sirach-17-32
 
 \* (17:12) An everlasting covenant…his commandments: God made several covenants, e.g., [Gn 9:8] – [17]; [15:17] – [21]; [17:1] – [22], entered into with humankind, especially on Mount Sinai, where the people saw God’s glory and heard his voice (v. [13]; cf. ([[exodus-19|Ex 19]]:16] – [24:18]).
 

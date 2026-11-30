@@ -20,25 +20,25 @@ description: Psalms, Psalm 8
 
 ## Divine Majesty and Human Dignity
 
-1 For the leader; “upon the *gittith*.” A psalm of David. ^psalm-08-1
+1. For the leader; “upon the *gittith*.” A psalm of David. ^psalm-08-1
 
-2 O LORD, our Lord,<br>how awesome is your name through all the earth!<br>I will sing of your majesty above the heavens ^psalm-08-2
+2. O LORD, our Lord,<br>how awesome is your name through all the earth!<br>I will sing of your majesty above the heavens ^psalm-08-2
 
-3 with the mouths of babes and infants.<br>You have established a bulwark against your foes,<br>to silence enemy and avenger. ^psalm-08-3
+3. with the mouths of babes and infants.<br>You have established a bulwark against your foes,<br>to silence enemy and avenger. ^psalm-08-3
 
-4 When I see your heavens, the work of your fingers,<br>the moon and stars that you set in place— ^psalm-08-4
+4. When I see your heavens, the work of your fingers,<br>the moon and stars that you set in place— ^psalm-08-4
 
-5 What is man that you are mindful of him,<br>and a son of man that you care for him? ^psalm-08-5
+5. What is man that you are mindful of him,<br>and a son of man that you care for him? ^psalm-08-5
 
-6 Yet you have made him little less than a god,<br>crowned him with glory and honor. ^psalm-08-6
+6. Yet you have made him little less than a god,<br>crowned him with glory and honor. ^psalm-08-6
 
-7 You have given him rule over the works of your hands,<br>put all things at his feet: ^psalm-08-7
+7. You have given him rule over the works of your hands,<br>put all things at his feet: ^psalm-08-7
 
-8 All sheep and oxen,<br>even the beasts of the field, ^psalm-08-8
+8. All sheep and oxen,<br>even the beasts of the field, ^psalm-08-8
 
-9 The birds of the air, the fish of the sea,<br>and whatever swims the paths of the seas. ^psalm-08-9
+9. The birds of the air, the fish of the sea,<br>and whatever swims the paths of the seas. ^psalm-08-9
 
-10 O LORD, our Lord,<br>how awesome is your name through all the earth! ^psalm-08-10
+10. O LORD, our Lord,<br>how awesome is your name through all the earth! ^psalm-08-10
 
 \* (Psalm 8) While marvelling at the limitless grandeur of God (([[psalm-08|Ps 8]]:2] – [3]), the psalmist is struck first by the smallness of human beings in creation (([[psalm-08|Ps 8]]:4] – [5]), and then by the royal dignity and power that God has graciously bestowed upon them (([[psalm-08|Ps 8]]:6] – [9]).
 

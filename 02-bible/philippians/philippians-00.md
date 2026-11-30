@@ -36,14 +36,14 @@ This beautiful letter is rich in insights into Paul’s theology and his apostol
 
 The principal divisions of the Letter to the Philippians are the following:
 
-1 Address ([1:1] – [11]) ^philippians-00-1
-2 Progress of the Gospel ([1:12] – [26]) ^philippians-00-2
-3 Instructions for the Community ([1:27] – [2:18]) ^philippians-00-3
-4 Travel Plans of Paul and His Assistants ([2:19] – [3:1]) ^philippians-00-4
-5 Polemic: Righteousness and the Goal in Christ ([3:2] – [21]) ^philippians-00-5
-6 Instructions for the Community ([4:1] – [9]) ^philippians-00-6
-7 Gratitude for the Philippians’ Generosity ([4:10] – [20]) ^philippians-00-7
-8 Farewell ([4:21] – [23]) ^philippians-00-8
+1. Address ([1:1] – [11]) ^philippians-00-1
+2. Progress of the Gospel ([1:12] – [26]) ^philippians-00-2
+3. Instructions for the Community ([1:27] – [2:18]) ^philippians-00-3
+4. Travel Plans of Paul and His Assistants ([2:19] – [3:1]) ^philippians-00-4
+5. Polemic: Righteousness and the Goal in Christ ([3:2] – [21]) ^philippians-00-5
+6. Instructions for the Community ([4:1] – [9]) ^philippians-00-6
+7. Gratitude for the Philippians’ Generosity ([4:10] – [20]) ^philippians-00-7
+8. Farewell ([4:21] – [23]) ^philippians-00-8
 
 ---
 

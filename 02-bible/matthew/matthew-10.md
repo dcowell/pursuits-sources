@@ -22,101 +22,101 @@ description: Matthew, Chapter 10
 
 **The Mission of the Twelve.**
 
-1 Then he summoned his twelve disciples and gave them authority over unclean spirits to drive them out and to cure every disease and every illness. ^matthew-10-1
+1. Then he summoned his twelve disciples and gave them authority over unclean spirits to drive them out and to cure every disease and every illness. ^matthew-10-1
 
-2 The names of the twelve apostles are these: first, Simon called Peter, and his brother Andrew; James, the son of Zebedee, and his brother John; ^matthew-10-2
+2. The names of the twelve apostles are these: first, Simon called Peter, and his brother Andrew; James, the son of Zebedee, and his brother John; ^matthew-10-2
 
-3 Philip and Bartholomew, Thomas and Matthew the tax collector; James, the son of Alphaeus, and Thaddeus; ^matthew-10-3
+3. Philip and Bartholomew, Thomas and Matthew the tax collector; James, the son of Alphaeus, and Thaddeus; ^matthew-10-3
 
-4 Simon the Cananean, and Judas Iscariot who betrayed him. ^matthew-10-4
+4. Simon the Cananean, and Judas Iscariot who betrayed him. ^matthew-10-4
 
 **The Commissioning of the Twelve.**
 
-5 Jesus sent out these twelve after instructing them thus, “Do not go into pagan territory or enter a Samaritan town. ^matthew-10-5
+5. Jesus sent out these twelve after instructing them thus, “Do not go into pagan territory or enter a Samaritan town. ^matthew-10-5
 
-6 Go rather to the lost sheep of the house of Israel. ^matthew-10-6
+6. Go rather to the lost sheep of the house of Israel. ^matthew-10-6
 
-7 As you go, make this proclamation: ‘The kingdom of heaven is at hand.’ ^matthew-10-7
+7. As you go, make this proclamation: ‘The kingdom of heaven is at hand.’ ^matthew-10-7
 
-8 Cure the sick, raise the dead, cleanse lepers, drive out demons. Without cost you have received; without cost you are to give. ^matthew-10-8
+8. Cure the sick, raise the dead, cleanse lepers, drive out demons. Without cost you have received; without cost you are to give. ^matthew-10-8
 
-9 Do not take gold or silver or copper for your belts; ^matthew-10-9
+9. Do not take gold or silver or copper for your belts; ^matthew-10-9
 
-10 no sack for the journey, or a second tunic, or sandals, or walking stick. The laborer deserves his keep. ^matthew-10-10
+10. no sack for the journey, or a second tunic, or sandals, or walking stick. The laborer deserves his keep. ^matthew-10-10
 
-11 Whatever town or village you enter, look for a worthy person in it, and stay there until you leave. ^matthew-10-11
+11. Whatever town or village you enter, look for a worthy person in it, and stay there until you leave. ^matthew-10-11
 
-12 As you enter a house, wish it peace. ^matthew-10-12
+12. As you enter a house, wish it peace. ^matthew-10-12
 
-13 If the house is worthy, let your peace come upon it; if not, let your peace return to you. ^matthew-10-13
+13. If the house is worthy, let your peace come upon it; if not, let your peace return to you. ^matthew-10-13
 
-14 Whoever will not receive you or listen to your words—go outside that house or town and shake the dust from your feet. ^matthew-10-14
+14. Whoever will not receive you or listen to your words—go outside that house or town and shake the dust from your feet. ^matthew-10-14
 
-15 Amen, I say to you, it will be more tolerable for the land of Sodom and Gomorrah on the day of judgment than for that town. ^matthew-10-15
+15. Amen, I say to you, it will be more tolerable for the land of Sodom and Gomorrah on the day of judgment than for that town. ^matthew-10-15
 
 **Coming Persecutions.**
 
-16 “Behold, I am sending you like sheep in the midst of wolves; so be shrewd as serpents and simple as doves. ^matthew-10-16
+16. “Behold, I am sending you like sheep in the midst of wolves; so be shrewd as serpents and simple as doves. ^matthew-10-16
 
-17 But beware of people, for they will hand you over to courts and scourge you in their synagogues, ^matthew-10-17
+17. But beware of people, for they will hand you over to courts and scourge you in their synagogues, ^matthew-10-17
 
-18 and you will be led before governors and kings for my sake as a witness before them and the pagans. ^matthew-10-18
+18. and you will be led before governors and kings for my sake as a witness before them and the pagans. ^matthew-10-18
 
-19 When they hand you over, do not worry about how you are to speak or what you are to say. You will be given at that moment what you are to say. ^matthew-10-19
+19. When they hand you over, do not worry about how you are to speak or what you are to say. You will be given at that moment what you are to say. ^matthew-10-19
 
-20 For it will not be you who speak but the Spirit of your Father speaking through you. ^matthew-10-20
+20. For it will not be you who speak but the Spirit of your Father speaking through you. ^matthew-10-20
 
-21 Brother will hand over brother to death, and the father his child; children will rise up against parents and have them put to death. ^matthew-10-21
+21. Brother will hand over brother to death, and the father his child; children will rise up against parents and have them put to death. ^matthew-10-21
 
 ***22 You will be hated by all because of my name, but whoever endures to the end will be saved. ^613f0e***
 
-23 When they persecute you in one town, flee to another. Amen, I say to you, you will not finish the towns of Israel before the Son of Man comes. ^matthew-10-23
+23. When they persecute you in one town, flee to another. Amen, I say to you, you will not finish the towns of Israel before the Son of Man comes. ^matthew-10-23
 
-24 No disciple is above his teacher, no slave above his master. ^matthew-10-24
+24. No disciple is above his teacher, no slave above his master. ^matthew-10-24
 
-25 It is enough for the disciple that he become like his teacher, for the slave that he become like his master. If they have called the master of the house Beelzebul, how much more those of his household! ^matthew-10-25
+25. It is enough for the disciple that he become like his teacher, for the slave that he become like his master. If they have called the master of the house Beelzebul, how much more those of his household! ^matthew-10-25
 
 **Courage Under Persecution.**
 
-26 “Therefore do not be afraid of them. Nothing is concealed that will not be revealed, nor secret that will not be known. ^matthew-10-26
+26. “Therefore do not be afraid of them. Nothing is concealed that will not be revealed, nor secret that will not be known. ^matthew-10-26
 
-27 What I say to you in the darkness, speak in the light; what you hear whispered, proclaim on the housetops. ^matthew-10-27
+27. What I say to you in the darkness, speak in the light; what you hear whispered, proclaim on the housetops. ^matthew-10-27
 
-28 And do not be afraid of those who kill the body but cannot kill the soul; rather, be afraid of the one who can destroy both soul and body in Gehenna. ^matthew-10-28
+28. And do not be afraid of those who kill the body but cannot kill the soul; rather, be afraid of the one who can destroy both soul and body in Gehenna. ^matthew-10-28
 
-29 Are not two sparrows sold for a small coin? Yet not one of them falls to the ground without your Father’s knowledge. ^matthew-10-29
+29. Are not two sparrows sold for a small coin? Yet not one of them falls to the ground without your Father’s knowledge. ^matthew-10-29
 
-30 Even all the hairs of your head are counted. ^matthew-10-30
+30. Even all the hairs of your head are counted. ^matthew-10-30
 
-31 So do not be afraid; you are worth more than many sparrows. ^matthew-10-31
+31. So do not be afraid; you are worth more than many sparrows. ^matthew-10-31
 
-32 Everyone who acknowledges me before others I will acknowledge before my heavenly Father. ^matthew-10-32
+32. Everyone who acknowledges me before others I will acknowledge before my heavenly Father. ^matthew-10-32
 
-33 But whoever denies me before others, I will deny before my heavenly Father. ^matthew-10-33
+33. But whoever denies me before others, I will deny before my heavenly Father. ^matthew-10-33
 
 **Jesus: A Cause of Division.**
 
-34 “Do not think that I have come to bring peace upon the earth. I have come to bring not peace but the sword. ^matthew-10-34
+34. “Do not think that I have come to bring peace upon the earth. I have come to bring not peace but the sword. ^matthew-10-34
 
-35 For I have come to set<br>a man ‘against his father,<br>a daughter against her mother,<br>and a daughter-in-law against her mother-in-law; ^matthew-10-35
+35. For I have come to set<br>a man ‘against his father,<br>a daughter against her mother,<br>and a daughter-in-law against her mother-in-law; ^matthew-10-35
 
-36 and one’s enemies will be those of his household.’ ^matthew-10-36
+36. and one’s enemies will be those of his household.’ ^matthew-10-36
 
 **The Conditions of Discipleship.**
 
-37 “Whoever loves father or mother more than me is not worthy of me, and whoever loves son or daughter more than me is not worthy of me; ^matthew-10-37
+37. “Whoever loves father or mother more than me is not worthy of me, and whoever loves son or daughter more than me is not worthy of me; ^matthew-10-37
 
-38 and whoever does not take up his cross and follow after me is not worthy of me. ^matthew-10-38
+38. and whoever does not take up his cross and follow after me is not worthy of me. ^matthew-10-38
 
-39 Whoever finds his life will lose it, and whoever loses his life for my sake will find it. ^matthew-10-39
+39. Whoever finds his life will lose it, and whoever loses his life for my sake will find it. ^matthew-10-39
 
 **Rewards.**
 
-40 “Whoever receives you receives me, and whoever receives me receives the one who sent me. ^matthew-10-40
+40. “Whoever receives you receives me, and whoever receives me receives the one who sent me. ^matthew-10-40
 
-41 Whoever receives a prophet because he is a prophet will receive a prophet’s reward, and whoever receives a righteous man because he is righteous will receive a righteous man’s reward. ^matthew-10-41
+41. Whoever receives a prophet because he is a prophet will receive a prophet’s reward, and whoever receives a righteous man because he is righteous will receive a righteous man’s reward. ^matthew-10-41
 
-42 And whoever gives only a cup of cold water to one of these little ones to drink because he is a disciple—amen, I say to you, he will surely not lose his reward.” ^matthew-10-42
+42. And whoever gives only a cup of cold water to one of these little ones to drink because he is a disciple—amen, I say to you, he will surely not lose his reward.” ^matthew-10-42
 
 \* (10:1] – [11:1) After an introductory narrative ([[matthew-10|Mt 10]]:1] – [4]), the second of the discourses of the gospel. It deals with the mission now to be undertaken by the disciples ([[matthew-10|Mt 10]]:5] – [15]), but the perspective broadens and includes the missionary activity of the church between the time of the resurrection and the parousia.
 

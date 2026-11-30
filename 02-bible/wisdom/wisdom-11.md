@@ -20,67 +20,67 @@ description: Wisdom, Chapter 11
 
 ## Chapter 11
 
-1 She prospered their affairs through the holy prophet. ^wisdom-11-1
+1. She prospered their affairs through the holy prophet. ^wisdom-11-1
 
 # Iii. Special Providence of God During the Exodus
 
 ## Introduction
 
-2 They journeyed through the uninhabited desert,<br>and in lonely places they pitched their tents; ^wisdom-11-2
+2. They journeyed through the uninhabited desert,<br>and in lonely places they pitched their tents; ^wisdom-11-2
 
-3 they withstood enemies and warded off their foes. ^wisdom-11-3
+3. they withstood enemies and warded off their foes. ^wisdom-11-3
 
-4 When they thirsted, they called upon you,<br>and water was given them from the sheer rock,<br>a quenching of their thirst from the hard stone. ^wisdom-11-4
+4. When they thirsted, they called upon you,<br>and water was given them from the sheer rock,<br>a quenching of their thirst from the hard stone. ^wisdom-11-4
 
-5 For by the things through which their foes were punished<br>they in their need were benefited. ^wisdom-11-5
+5. For by the things through which their foes were punished<br>they in their need were benefited. ^wisdom-11-5
 
 ## First Example: Water Punishes the Egyptians and Benefits the Israelites
 
-6 Instead of a river’s perennial source,<br>troubled with impure blood ^wisdom-11-6
+6. Instead of a river’s perennial source,<br>troubled with impure blood ^wisdom-11-6
 
-7 as a rebuke to the decree for the slaying of infants,<br>You gave them abundant water beyond their hope, ^wisdom-11-7
+7. as a rebuke to the decree for the slaying of infants,<br>You gave them abundant water beyond their hope, ^wisdom-11-7
 
-8 after you had shown by the thirst they experienced<br>how you punished their adversaries. ^wisdom-11-8
+8. after you had shown by the thirst they experienced<br>how you punished their adversaries. ^wisdom-11-8
 
-9 For when they had been tried, though only mildly chastised,<br>they recognized how the wicked, condemned in anger, were being tormented. ^wisdom-11-9
+9. For when they had been tried, though only mildly chastised,<br>they recognized how the wicked, condemned in anger, were being tormented. ^wisdom-11-9
 
-10 You tested your own people, admonishing them as a father;<br>but as a stern king you probed and condemned the wicked. ^wisdom-11-10
+10. You tested your own people, admonishing them as a father;<br>but as a stern king you probed and condemned the wicked. ^wisdom-11-10
 
-11 Those near and far were equally afflicted: ^wisdom-11-11
+11. Those near and far were equally afflicted: ^wisdom-11-11
 
-12 for a twofold grief took hold of them<br>and a groaning at the remembrance of the ones who had departed. ^wisdom-11-12
+12. for a twofold grief took hold of them<br>and a groaning at the remembrance of the ones who had departed. ^wisdom-11-12
 
-13 For when they heard that the cause of their own torments<br>was a benefit to these others, they recognized the Lord. ^wisdom-11-13
+13. For when they heard that the cause of their own torments<br>was a benefit to these others, they recognized the Lord. ^wisdom-11-13
 
-14 For though they had mocked and rejected him who had been cast out and abandoned long ago,<br>in the final outcome, they marveled at him,<br>since their thirst proved unlike that of the righteous. ^wisdom-11-14
+14. For though they had mocked and rejected him who had been cast out and abandoned long ago,<br>in the final outcome, they marveled at him,<br>since their thirst proved unlike that of the righteous. ^wisdom-11-14
 
 ## Second Example: Animals Punish the Egyptians and Benefit the Israelites
 
-15 In return for their senseless, wicked thoughts,<br>which misled them into worshiping dumb serpents and worthless insects,<br>You sent upon them swarms of dumb creatures for vengeance; ^wisdom-11-15
+15. In return for their senseless, wicked thoughts,<br>which misled them into worshiping dumb serpents and worthless insects,<br>You sent upon them swarms of dumb creatures for vengeance; ^wisdom-11-15
 
-16 that they might recognize that one is punished by the very things through which one sins. ^wisdom-11-16
+16. that they might recognize that one is punished by the very things through which one sins. ^wisdom-11-16
 
 ## Digression on God’s Mercy
 
-17 For not without means was your almighty hand,<br>that had fashioned the universe from formless matter,<br>to send upon them many bears or fierce lions, ^wisdom-11-17
+17. For not without means was your almighty hand,<br>that had fashioned the universe from formless matter,<br>to send upon them many bears or fierce lions, ^wisdom-11-17
 
-18 Or newly created, wrathful, unknown beasts<br>breathing forth fiery breath,<br>Or pouring out roaring smoke,<br>or flashing terrible sparks from their eyes. ^wisdom-11-18
+18. Or newly created, wrathful, unknown beasts<br>breathing forth fiery breath,<br>Or pouring out roaring smoke,<br>or flashing terrible sparks from their eyes. ^wisdom-11-18
 
-19 Not only could these attack and completely destroy them;<br>even their frightful appearance itself could slay. ^wisdom-11-19
+19. Not only could these attack and completely destroy them;<br>even their frightful appearance itself could slay. ^wisdom-11-19
 
-20 Even without these, they could have been killed at a single blast,<br>pursued by justice<br>and winnowed by your mighty spirit.<br>But you have disposed all things by measure and number and weight. ^wisdom-11-20
+20. Even without these, they could have been killed at a single blast,<br>pursued by justice<br>and winnowed by your mighty spirit.<br>But you have disposed all things by measure and number and weight. ^wisdom-11-20
 
-21 For great strength is always present with you;<br>who can resist the might of your arm? ^wisdom-11-21
+21. For great strength is always present with you;<br>who can resist the might of your arm? ^wisdom-11-21
 
-22 Indeed, before you the whole universe is like a grain from a balance,<br>or a drop of morning dew come down upon the earth. ^wisdom-11-22
+22. Indeed, before you the whole universe is like a grain from a balance,<br>or a drop of morning dew come down upon the earth. ^wisdom-11-22
 
-23 But you have mercy on all, because you can do all things;<br>and you overlook sins for the sake of repentance. ^wisdom-11-23
+23. But you have mercy on all, because you can do all things;<br>and you overlook sins for the sake of repentance. ^wisdom-11-23
 
-24 For you love all things that are<br>and loathe nothing that you have made;<br>for you would not fashion what you hate. ^wisdom-11-24
+24. For you love all things that are<br>and loathe nothing that you have made;<br>for you would not fashion what you hate. ^wisdom-11-24
 
-25 How could a thing remain, unless you willed it;<br>or be preserved, had it not been called forth by you? ^wisdom-11-25
+25. How could a thing remain, unless you willed it;<br>or be preserved, had it not been called forth by you? ^wisdom-11-25
 
-26 But you spare all things, because they are yours,<br>O Ruler and Lover of souls,<br>12:1 for your imperishable spirit is in all things! ^wisdom-11-26
+26. But you spare all things, because they are yours,<br>O Ruler and Lover of souls,<br>12:1 for your imperishable spirit is in all things! ^wisdom-11-26
 
 \* (11:2] – [19:22) Few verses in chaps. [11] – [19] can be fully understood without consulting the passages in the Pentateuch which are indicated in the cross-references. The theme of this part of the book is expressed in v. [5] and is illustrated in the following chapters by five examples drawn from Exodus events.
 

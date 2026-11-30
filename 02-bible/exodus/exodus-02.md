@@ -22,61 +22,61 @@ description: Exodus, Chapter 2
 
 **Birth and Adoption of Moses.**
 
-1 Now a man of the house of Levi married a Levite woman, ^exodus-02-1
+1. Now a man of the house of Levi married a Levite woman, ^exodus-02-1
 
-2 and the woman conceived and bore a son. Seeing what a fine child he was, she hid him for three months. ^exodus-02-2
+2. and the woman conceived and bore a son. Seeing what a fine child he was, she hid him for three months. ^exodus-02-2
 
-3 But when she could no longer hide him, she took a papyrus basket, daubed it with bitumen and pitch, and putting the child in it, placed it among the reeds on the bank of the Nile. ^exodus-02-3
+3. But when she could no longer hide him, she took a papyrus basket, daubed it with bitumen and pitch, and putting the child in it, placed it among the reeds on the bank of the Nile. ^exodus-02-3
 
-4 His sister stationed herself at a distance to find out what would happen to him. ^exodus-02-4
+4. His sister stationed herself at a distance to find out what would happen to him. ^exodus-02-4
 
-5 Then Pharaoh’s daughter came down to bathe at the Nile, while her attendants walked along the bank of the Nile. Noticing the basket among the reeds, she sent her handmaid to fetch it. ^exodus-02-5
+5. Then Pharaoh’s daughter came down to bathe at the Nile, while her attendants walked along the bank of the Nile. Noticing the basket among the reeds, she sent her handmaid to fetch it. ^exodus-02-5
 
-6 On opening it, she looked, and there was a baby boy crying! She was moved with pity for him and said, “It is one of the Hebrews’ children.” ^exodus-02-6
+6. On opening it, she looked, and there was a baby boy crying! She was moved with pity for him and said, “It is one of the Hebrews’ children.” ^exodus-02-6
 
-7 Then his sister asked Pharaoh’s daughter, “Shall I go and summon a Hebrew woman to nurse the child for you?” ^exodus-02-7
+7. Then his sister asked Pharaoh’s daughter, “Shall I go and summon a Hebrew woman to nurse the child for you?” ^exodus-02-7
 
-8 Pharaoh’s daughter answered her, “Go.” So the young woman went and called the child’s own mother. ^exodus-02-8
+8. Pharaoh’s daughter answered her, “Go.” So the young woman went and called the child’s own mother. ^exodus-02-8
 
-9 Pharaoh’s daughter said to her, “Take this child and nurse him for me, and I will pay your wages.” So the woman took the child and nursed him. ^exodus-02-9
+9. Pharaoh’s daughter said to her, “Take this child and nurse him for me, and I will pay your wages.” So the woman took the child and nursed him. ^exodus-02-9
 
-10 When the child grew, she brought him to Pharaoh’s daughter, and he became her son. She named him Moses; for she said, “I drew him out of the water.” ^exodus-02-10
+10. When the child grew, she brought him to Pharaoh’s daughter, and he became her son. She named him Moses; for she said, “I drew him out of the water.” ^exodus-02-10
 
 **Moses’ Flight to Midian.**
 
-11 On one occasion, after Moses had grown up, when he had gone out to his kinsmen and witnessed their forced labor, he saw an Egyptian striking a Hebrew, one of his own kinsmen. ^exodus-02-11
+11. On one occasion, after Moses had grown up, when he had gone out to his kinsmen and witnessed their forced labor, he saw an Egyptian striking a Hebrew, one of his own kinsmen. ^exodus-02-11
 
-12 Looking about and seeing no one, he struck down the Egyptian and hid him in the sand. ^exodus-02-12
+12. Looking about and seeing no one, he struck down the Egyptian and hid him in the sand. ^exodus-02-12
 
-13 The next day he went out again, and now two Hebrews were fighting! So he asked the culprit, “Why are you striking your companion?” ^exodus-02-13
+13. The next day he went out again, and now two Hebrews were fighting! So he asked the culprit, “Why are you striking your companion?” ^exodus-02-13
 
-14 But he replied, “Who has appointed you ruler and judge over us? Are you thinking of killing me as you killed the Egyptian?” Then Moses became afraid and thought, “The affair must certainly be known.” ^exodus-02-14
+14. But he replied, “Who has appointed you ruler and judge over us? Are you thinking of killing me as you killed the Egyptian?” Then Moses became afraid and thought, “The affair must certainly be known.” ^exodus-02-14
 
-15 When Pharaoh heard of the affair, he sought to kill Moses. But Moses fled from Pharaoh and went to the land of Midian. There he sat down by a well. ^exodus-02-15
+15. When Pharaoh heard of the affair, he sought to kill Moses. But Moses fled from Pharaoh and went to the land of Midian. There he sat down by a well. ^exodus-02-15
 
-16 Now the priest of Midian had seven daughters, and they came to draw water and fill the troughs to water their father’s flock. ^exodus-02-16
+16. Now the priest of Midian had seven daughters, and they came to draw water and fill the troughs to water their father’s flock. ^exodus-02-16
 
-17 But shepherds came and drove them away. So Moses rose up in their defense and watered their flock. ^exodus-02-17
+17. But shepherds came and drove them away. So Moses rose up in their defense and watered their flock. ^exodus-02-17
 
-18 When they returned to their father Reuel, he said to them, “How is it you have returned so soon today?” ^exodus-02-18
+18. When they returned to their father Reuel, he said to them, “How is it you have returned so soon today?” ^exodus-02-18
 
-19 They answered, “An Egyptian delivered us from the shepherds. He even drew water for us and watered the flock!” ^exodus-02-19
+19. They answered, “An Egyptian delivered us from the shepherds. He even drew water for us and watered the flock!” ^exodus-02-19
 
-20 “Where is he?” he asked his daughters. “Why did you leave the man there? Invite him to have something to eat.” ^exodus-02-20
+20. “Where is he?” he asked his daughters. “Why did you leave the man there? Invite him to have something to eat.” ^exodus-02-20
 
-21 Moses agreed to stay with him, and the man gave Moses his daughter Zipporah in marriage. ^exodus-02-21
+21. Moses agreed to stay with him, and the man gave Moses his daughter Zipporah in marriage. ^exodus-02-21
 
-22 She conceived and bore a son, whom he named Gershom; for he said, “I am a stranger residing in a foreign land.” ^exodus-02-22
+22. She conceived and bore a son, whom he named Gershom; for he said, “I am a stranger residing in a foreign land.” ^exodus-02-22
 
 # Ii. the Call and Commission of Moses
 
 **The Burning Bush.**
 
-23 A long time passed, during which the king of Egypt died. The Israelites groaned under their bondage and cried out, and from their bondage their cry for help went up to God. ^exodus-02-23
+23. A long time passed, during which the king of Egypt died. The Israelites groaned under their bondage and cried out, and from their bondage their cry for help went up to God. ^exodus-02-23
 
-24 God heard their moaning and God was mindful of his covenant with [[abraham|Abraham]], Isaac and Jacob. ^exodus-02-24
+24. God heard their moaning and God was mindful of his covenant with [[abraham|Abraham]], Isaac and Jacob. ^exodus-02-24
 
-25 God saw the Israelites, and God knew…. ^exodus-02-25
+25. God saw the Israelites, and God knew…. ^exodus-02-25
 
 \* (2:1) Now a man: the chapter begins abruptly, without names for the man or woman (in contrast to the midwives of [1:15]), who in [6:20] are identified as Amram and Jochebed.
 

@@ -22,49 +22,49 @@ description: Isaiah, Chapter 13
 
 **Babylon.**
 
-1 An oracle concerning Babylon; a vision of Isaiah, son of Amoz. ^isaiah-13-1
+1. An oracle concerning Babylon; a vision of Isaiah, son of Amoz. ^isaiah-13-1
 
-2 Upon the bare mountains set up a signal;<br>cry out to them,<br>Beckon for them to enter<br>the gates of the nobles. ^isaiah-13-2
+2. Upon the bare mountains set up a signal;<br>cry out to them,<br>Beckon for them to enter<br>the gates of the nobles. ^isaiah-13-2
 
-3 I have commanded my consecrated ones,<br>I have summoned my warriors,<br>eager and bold to carry out my anger. ^isaiah-13-3
+3. I have commanded my consecrated ones,<br>I have summoned my warriors,<br>eager and bold to carry out my anger. ^isaiah-13-3
 
-4 Listen! the rumble on the mountains:<br>that of an immense throng!<br>Listen! the noise of kingdoms, nations assembled!<br>The LORD of hosts is mustering<br>an army for battle. ^isaiah-13-4
+4. Listen! the rumble on the mountains:<br>that of an immense throng!<br>Listen! the noise of kingdoms, nations assembled!<br>The LORD of hosts is mustering<br>an army for battle. ^isaiah-13-4
 
-5 They come from a far-off country,<br>and from the end of the heavens,<br>The LORD and the instruments of his wrath,<br>to destroy all the land. ^isaiah-13-5
+5. They come from a far-off country,<br>and from the end of the heavens,<br>The LORD and the instruments of his wrath,<br>to destroy all the land. ^isaiah-13-5
 
-6 Howl, for the day of the LORD is near;<br>as destruction from the Almighty it comes. ^isaiah-13-6
+6. Howl, for the day of the LORD is near;<br>as destruction from the Almighty it comes. ^isaiah-13-6
 
-7 Therefore all hands fall helpless,<br>every human heart melts, ^isaiah-13-7
+7. Therefore all hands fall helpless,<br>every human heart melts, ^isaiah-13-7
 
-8 and they are terrified,<br>Pangs and sorrows take hold of them,<br>like a woman in labor they writhe;<br>They look aghast at each other,<br>their faces aflame. ^isaiah-13-8
+8. and they are terrified,<br>Pangs and sorrows take hold of them,<br>like a woman in labor they writhe;<br>They look aghast at each other,<br>their faces aflame. ^isaiah-13-8
 
-9 Indeed, the day of the LORD comes,<br>cruel, with wrath and burning anger;<br>To lay waste the land<br>and destroy the sinners within it! ^isaiah-13-9
+9. Indeed, the day of the LORD comes,<br>cruel, with wrath and burning anger;<br>To lay waste the land<br>and destroy the sinners within it! ^isaiah-13-9
 
-10 The stars of the heavens and their constellations<br>will send forth no light;<br>The sun will be dark at its rising,<br>and the moon will not give its light. ^isaiah-13-10
+10. The stars of the heavens and their constellations<br>will send forth no light;<br>The sun will be dark at its rising,<br>and the moon will not give its light. ^isaiah-13-10
 
-11 Thus I will punish the world for its evil<br>and the wicked for their guilt.<br>I will put an end to the pride of the arrogant,<br>the insolence of tyrants I will humble. ^isaiah-13-11
+11. Thus I will punish the world for its evil<br>and the wicked for their guilt.<br>I will put an end to the pride of the arrogant,<br>the insolence of tyrants I will humble. ^isaiah-13-11
 
-12 I will make mortals more rare than pure gold,<br>human beings, than the gold of Ophir. ^isaiah-13-12
+12. I will make mortals more rare than pure gold,<br>human beings, than the gold of Ophir. ^isaiah-13-12
 
-13 For this I will make the heavens tremble<br>and the earth shall be shaken from its place,<br>At the wrath of the LORD of hosts<br>on the day of his burning anger. ^isaiah-13-13
+13. For this I will make the heavens tremble<br>and the earth shall be shaken from its place,<br>At the wrath of the LORD of hosts<br>on the day of his burning anger. ^isaiah-13-13
 
-14 Like a hunted gazelle,<br>or a flock that no one gathers,<br>They shall turn each to their own people<br>and flee each to their own land. ^isaiah-13-14
+14. Like a hunted gazelle,<br>or a flock that no one gathers,<br>They shall turn each to their own people<br>and flee each to their own land. ^isaiah-13-14
 
-15 Everyone who is taken shall be run through;<br>and everyone who is caught shall fall by the sword. ^isaiah-13-15
+15. Everyone who is taken shall be run through;<br>and everyone who is caught shall fall by the sword. ^isaiah-13-15
 
-16 Their infants shall be dashed to pieces in their sight;<br>their houses shall be plundered<br>and their wives ravished. ^isaiah-13-16
+16. Their infants shall be dashed to pieces in their sight;<br>their houses shall be plundered<br>and their wives ravished. ^isaiah-13-16
 
-17 I am stirring up against them the Medes,<br>who think nothing of silver<br>and take no delight in gold. ^isaiah-13-17
+17. I am stirring up against them the Medes,<br>who think nothing of silver<br>and take no delight in gold. ^isaiah-13-17
 
-18 With their bows they shall shatter the young men,<br>And the fruit of the womb they shall not spare,<br>nor shall their eye take pity on children. ^isaiah-13-18
+18. With their bows they shall shatter the young men,<br>And the fruit of the womb they shall not spare,<br>nor shall their eye take pity on children. ^isaiah-13-18
 
-19 And Babylon, the jewel of kingdoms,<br>the glory and pride of the Chaldeans,<br>Shall become like Sodom and Gomorrah,<br>overthrown by God. ^isaiah-13-19
+19. And Babylon, the jewel of kingdoms,<br>the glory and pride of the Chaldeans,<br>Shall become like Sodom and Gomorrah,<br>overthrown by God. ^isaiah-13-19
 
-20 It shall never be inhabited,<br>nor dwelt in, from age to age;<br>Arabians shall not pitch their tents there,<br>nor shepherds rest their flocks there. ^isaiah-13-20
+20. It shall never be inhabited,<br>nor dwelt in, from age to age;<br>Arabians shall not pitch their tents there,<br>nor shepherds rest their flocks there. ^isaiah-13-20
 
-21 But desert demons shall rest there<br>and owls shall fill the houses;<br>There ostriches shall dwell,<br>and satyrs shall dance. ^isaiah-13-21
+21. But desert demons shall rest there<br>and owls shall fill the houses;<br>There ostriches shall dwell,<br>and satyrs shall dance. ^isaiah-13-21
 
-22 Wild dogs shall dwell in its castles,<br>and jackals in its luxurious palaces.<br>Its time is near at hand<br>and its days shall not be prolonged. ^isaiah-13-22
+22. Wild dogs shall dwell in its castles,<br>and jackals in its luxurious palaces.<br>Its time is near at hand<br>and its days shall not be prolonged. ^isaiah-13-22
 
 \* (13:1] – [23:18) These chapters, which probably existed at one time as an independent collection, consist primarily of oracles from various sources against foreign nations. While some of the material is Isaianic, in many cases it has been reworked by later editors or writers.
 

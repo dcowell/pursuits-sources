@@ -22,119 +22,119 @@ description: Luke, Chapter 2
 
 **The Birth of Jesus.**
 
-1 In those days a decree went out from Caesar Augustus that the whole world should be enrolled. ^luke-02-1
+1. In those days a decree went out from Caesar Augustus that the whole world should be enrolled. ^luke-02-1
 
-2 This was the first enrollment, when Quirinius was governor of Syria. ^luke-02-2
+2. This was the first enrollment, when Quirinius was governor of Syria. ^luke-02-2
 
-3 So all went to be enrolled, each to his own town. ^luke-02-3
+3. So all went to be enrolled, each to his own town. ^luke-02-3
 
-4 And Joseph too went up from Galilee from the town of Nazareth to Judea, to the city of David that is called Bethlehem, because he was of the house and family of David, ^luke-02-4
+4. And Joseph too went up from Galilee from the town of Nazareth to Judea, to the city of David that is called Bethlehem, because he was of the house and family of David, ^luke-02-4
 
-5 to be enrolled with Mary, his betrothed, who was with child. ^luke-02-5
+5. to be enrolled with Mary, his betrothed, who was with child. ^luke-02-5
 
-6 While they were there, the time came for her to have her child, ^luke-02-6
+6. While they were there, the time came for her to have her child, ^luke-02-6
 
-7 and she gave birth to her firstborn son. She wrapped him in swaddling clothes and laid him in a manger, because there was no room for them in the inn. ^luke-02-7
+7. and she gave birth to her firstborn son. She wrapped him in swaddling clothes and laid him in a manger, because there was no room for them in the inn. ^luke-02-7
 
-8 Now there were shepherds in that region living in the fields and keeping the night watch over their flock. ^luke-02-8
+8. Now there were shepherds in that region living in the fields and keeping the night watch over their flock. ^luke-02-8
 
-9 The angel of the Lord appeared to them and the glory of the Lord shone around them, and they were struck with great fear. ^luke-02-9
+9. The angel of the Lord appeared to them and the glory of the Lord shone around them, and they were struck with great fear. ^luke-02-9
 
-10 The angel said to them, “Do not be afraid; for behold, I proclaim to you good news of great joy that will be for all the people. ^luke-02-10
+10. The angel said to them, “Do not be afraid; for behold, I proclaim to you good news of great joy that will be for all the people. ^luke-02-10
 
-11 For today in the city of David a savior has been born for you who is Messiah and Lord. ^luke-02-11
+11. For today in the city of David a savior has been born for you who is Messiah and Lord. ^luke-02-11
 
-12 And this will be a sign for you: you will find an infant wrapped in swaddling clothes and lying in a manger.” ^luke-02-12
+12. And this will be a sign for you: you will find an infant wrapped in swaddling clothes and lying in a manger.” ^luke-02-12
 
-13 And suddenly there was a multitude of the heavenly host with the angel, praising God and saying: ^luke-02-13
+13. And suddenly there was a multitude of the heavenly host with the angel, praising God and saying: ^luke-02-13
 
-14 “Glory to God in the highest<br>and on earth peace to those on whom his favor rests.” ^luke-02-14
+14. “Glory to God in the highest<br>and on earth peace to those on whom his favor rests.” ^luke-02-14
 
 **The Visit of the Shepherds.**
 
-15 When the angels went away from them to heaven, the shepherds said to one another, “Let us go, then, to Bethlehem to see this thing that has taken place, which the Lord has made known to us.” ^luke-02-15
+15. When the angels went away from them to heaven, the shepherds said to one another, “Let us go, then, to Bethlehem to see this thing that has taken place, which the Lord has made known to us.” ^luke-02-15
 
-16 So they went in haste and found Mary and Joseph, and the infant lying in the manger. ^luke-02-16
+16. So they went in haste and found Mary and Joseph, and the infant lying in the manger. ^luke-02-16
 
-17 When they saw this, they made known the message that had been told them about this child. ^luke-02-17
+17. When they saw this, they made known the message that had been told them about this child. ^luke-02-17
 
-18 All who heard it were amazed by what had been told them by the shepherds. ^luke-02-18
+18. All who heard it were amazed by what had been told them by the shepherds. ^luke-02-18
 
-19 And Mary kept all these things, reflecting on them in her heart. ^luke-02-19
+19. And Mary kept all these things, reflecting on them in her heart. ^luke-02-19
 
-20 Then the shepherds returned, glorifying and praising God for all they had heard and seen, just as it had been told to them. ^luke-02-20
+20. Then the shepherds returned, glorifying and praising God for all they had heard and seen, just as it had been told to them. ^luke-02-20
 
 **The Circumcision and Naming of Jesus.**
 
-21 When eight days were completed for his circumcision, he was named Jesus, the name given him by the angel before he was conceived in the womb. ^luke-02-21
+21. When eight days were completed for his circumcision, he was named Jesus, the name given him by the angel before he was conceived in the womb. ^luke-02-21
 
 **The Presentation in the Temple.**
 
-22 When the days were completed for their purification according to the law of Moses, they took him up to Jerusalem to present him to the Lord, ^luke-02-22
+22. When the days were completed for their purification according to the law of Moses, they took him up to Jerusalem to present him to the Lord, ^luke-02-22
 
-23 just as it is written in the law of the Lord, “Every male that opens the womb shall be consecrated to the Lord,” ^luke-02-23
+23. just as it is written in the law of the Lord, “Every male that opens the womb shall be consecrated to the Lord,” ^luke-02-23
 
-24 and to offer the sacrifice of “a pair of turtledoves or two young pigeons,” in accordance with the dictate in the law of the Lord. ^luke-02-24
+24. and to offer the sacrifice of “a pair of turtledoves or two young pigeons,” in accordance with the dictate in the law of the Lord. ^luke-02-24
 
-25 Now there was a man in Jerusalem whose name was Simeon. This man was righteous and devout, awaiting the consolation of Israel, and the holy Spirit was upon him. ^luke-02-25
+25. Now there was a man in Jerusalem whose name was Simeon. This man was righteous and devout, awaiting the consolation of Israel, and the holy Spirit was upon him. ^luke-02-25
 
-26 It had been revealed to him by the holy Spirit that he should not see death before he had seen the Messiah of the Lord. ^luke-02-26
+26. It had been revealed to him by the holy Spirit that he should not see death before he had seen the Messiah of the Lord. ^luke-02-26
 
-27 He came in the Spirit into the temple; and when the parents brought in the child Jesus to perform the custom of the law in regard to him, ^luke-02-27
+27. He came in the Spirit into the temple; and when the parents brought in the child Jesus to perform the custom of the law in regard to him, ^luke-02-27
 
-28 he took him into his arms and blessed God, saying: ^luke-02-28
+28. he took him into his arms and blessed God, saying: ^luke-02-28
 
-29 “Now, Master, you may let your servant go<br>in peace, according to your word, ^luke-02-29
+29. “Now, Master, you may let your servant go<br>in peace, according to your word, ^luke-02-29
 
-30 for my eyes have seen your salvation, ^luke-02-30
+30. for my eyes have seen your salvation, ^luke-02-30
 
-31 which you prepared in sight of all the peoples, ^luke-02-31
+31. which you prepared in sight of all the peoples, ^luke-02-31
 
-32 a light for revelation to the Gentiles,<br>and glory for your people Israel.” ^luke-02-32
+32. a light for revelation to the Gentiles,<br>and glory for your people Israel.” ^luke-02-32
 
-33 The child’s father and mother were amazed at what was said about him; ^luke-02-33
+33. The child’s father and mother were amazed at what was said about him; ^luke-02-33
 
-34 and Simeon blessed them and said to Mary his mother, “Behold, this child is destined for the fall and rise of many in Israel, and to be a sign that will be contradicted ^luke-02-34
+34. and Simeon blessed them and said to Mary his mother, “Behold, this child is destined for the fall and rise of many in Israel, and to be a sign that will be contradicted ^luke-02-34
 
-35 (and you yourself a sword will pierce) so that the thoughts of many hearts may be revealed.” ^luke-02-35
+35. (and you yourself a sword will pierce) so that the thoughts of many hearts may be revealed.” ^luke-02-35
 
-36 There was also a prophetess, Anna, the daughter of Phanuel, of the tribe of Asher. She was advanced in years, having lived seven years with her husband after her marriage, ^luke-02-36
+36. There was also a prophetess, Anna, the daughter of Phanuel, of the tribe of Asher. She was advanced in years, having lived seven years with her husband after her marriage, ^luke-02-36
 
-37 and then as a widow until she was eighty-four. She never left the temple, but worshiped night and day with fasting and prayer. ^luke-02-37
+37. and then as a widow until she was eighty-four. She never left the temple, but worshiped night and day with fasting and prayer. ^luke-02-37
 
-38 And coming forward at that very time, she gave thanks to God and spoke about the child to all who were awaiting the redemption of Jerusalem. ^luke-02-38
+38. And coming forward at that very time, she gave thanks to God and spoke about the child to all who were awaiting the redemption of Jerusalem. ^luke-02-38
 
 **The Return to Nazareth.**
 
-39 When they had fulfilled all the prescriptions of the law of the Lord, they returned to Galilee, to their own town of Nazareth. ^luke-02-39
+39. When they had fulfilled all the prescriptions of the law of the Lord, they returned to Galilee, to their own town of Nazareth. ^luke-02-39
 
-40 The child grew and became strong, filled with wisdom; and the favor of God was upon him. ^luke-02-40
+40. The child grew and became strong, filled with wisdom; and the favor of God was upon him. ^luke-02-40
 
 **The Boy Jesus in the Temple.**
 
-41 Each year his parents went to Jerusalem for the feast of Passover, ^luke-02-41
+41. Each year his parents went to Jerusalem for the feast of Passover, ^luke-02-41
 
-42 and when he was twelve years old, they went up according to festival custom. ^luke-02-42
+42. and when he was twelve years old, they went up according to festival custom. ^luke-02-42
 
-43 After they had completed its days, as they were returning, the boy Jesus remained behind in Jerusalem, but his parents did not know it. ^luke-02-43
+43. After they had completed its days, as they were returning, the boy Jesus remained behind in Jerusalem, but his parents did not know it. ^luke-02-43
 
-44 Thinking that he was in the caravan, they journeyed for a day and looked for him among their relatives and acquaintances, ^luke-02-44
+44. Thinking that he was in the caravan, they journeyed for a day and looked for him among their relatives and acquaintances, ^luke-02-44
 
-45 but not finding him, they returned to Jerusalem to look for him. ^luke-02-45
+45. but not finding him, they returned to Jerusalem to look for him. ^luke-02-45
 
-46 After three days they found him in the temple, sitting in the midst of the teachers, listening to them and asking them questions, ^luke-02-46
+46. After three days they found him in the temple, sitting in the midst of the teachers, listening to them and asking them questions, ^luke-02-46
 
-47 and all who heard him were astounded at his understanding and his answers. ^luke-02-47
+47. and all who heard him were astounded at his understanding and his answers. ^luke-02-47
 
-48 When his parents saw him, they were astonished, and his mother said to him, “Son, why have you done this to us? Your father and I have been looking for you with great anxiety.” ^luke-02-48
+48. When his parents saw him, they were astonished, and his mother said to him, “Son, why have you done this to us? Your father and I have been looking for you with great anxiety.” ^luke-02-48
 
-49 And he said to them, “Why were you looking for me? Did you not know that I must be in my Father’s house?” ^luke-02-49
+49. And he said to them, “Why were you looking for me? Did you not know that I must be in my Father’s house?” ^luke-02-49
 
-50 But they did not understand what he said to them. ^luke-02-50
+50. But they did not understand what he said to them. ^luke-02-50
 
-51 He went down with them and came to Nazareth, and was obedient to them; and his mother kept all these things in her heart. ^luke-02-51
+51. He went down with them and came to Nazareth, and was obedient to them; and his mother kept all these things in her heart. ^luke-02-51
 
-52 And Jesus advanced \[in\] wisdom and age and favor before God and man. ^luke-02-52
+52. And Jesus advanced \[in\] wisdom and age and favor before God and man. ^luke-02-52
 
 \* (2:1] – [2) Although universal registrations of Roman citizens are attested in 28 B.C., 8 B.C., and A.D. 14 and enrollments in individual provinces of those who are not Roman citizens are also attested, such a universal census of the Roman world under Caesar Augustus is unknown outside the New Testament. Moreover, there are notorious historical problems connected with Luke’s dating the census when Quirinius was governor of Syria, and the various attempts to resolve the difficulties have proved unsuccessful. P. Sulpicius Quirinius became legate of the province of Syria in A.D. 6–7 when Judea was annexed to the province of Syria. At that time, a provincial census of Judea was taken up. If Quirinius had been legate of Syria previously, it would have to have been before 10 B.C. because the various legates of Syria from 10 B.C. to 4 B.C. (the death of Herod) are known, and such a dating for an earlier census under Quirinius would create additional problems for dating the beginning of Jesus’ ministry (([[luke-03| [[luke-03|Lk 3]]:]]:1], [23]). A previous legateship after 4 B.C. (and before A.D. 6) would not fit with the dating of Jesus’ birth in the days of Herod (([[luke-01|Lk 1]]:5]; ([[matthew-02|Mt 2]]:1]). Luke may simply be combining Jesus’ birth in Bethlehem with his vague recollection of a census under Quirinius (see also ([[acts-of-the-apostles-05|Acts 5]]:37]) to underline the significance of this birth for the whole Roman world: through this child born in Bethlehem peace and salvation come to the empire.
 

@@ -22,27 +22,27 @@ description: Joshua, Chapter 16
 
 **The Joseph Tribes.**
 
-1 The lot that fell to the Josephites extended from the Jordan at Jericho to the waters of Jericho east of the wilderness; then the boundary went up from Jericho to the heights at Bethel. ^joshua-16-1
+1. The lot that fell to the Josephites extended from the Jordan at Jericho to the waters of Jericho east of the wilderness; then the boundary went up from Jericho to the heights at Bethel. ^joshua-16-1
 
-2 Leaving Bethel for Luz, it crossed the ridge to the border of the Archites at Ataroth, ^joshua-16-2
+2. Leaving Bethel for Luz, it crossed the ridge to the border of the Archites at Ataroth, ^joshua-16-2
 
-3 and descended westward to the border of the Japhletites, to that of the Lower Beth-horon, and to Gezer, and from there to the sea. ^joshua-16-3
+3. and descended westward to the border of the Japhletites, to that of the Lower Beth-horon, and to Gezer, and from there to the sea. ^joshua-16-3
 
 **Ephraim.**
 
-4 Within the heritage of Manasseh and Ephraim, sons of Joseph, ^joshua-16-4
+4. Within the heritage of Manasseh and Ephraim, sons of Joseph, ^joshua-16-4
 
-5 the dividing line for the heritage of the Ephraimites by their clans ran from east of Ataroth-addar to Upper Beth-horon ^joshua-16-5
+5. the dividing line for the heritage of the Ephraimites by their clans ran from east of Ataroth-addar to Upper Beth-horon ^joshua-16-5
 
-6 and thence to the sea. From Michmethath on the north, their boundary curved eastward around Taanath-shiloh, and continued east of it to Janoah; ^joshua-16-6
+6. and thence to the sea. From Michmethath on the north, their boundary curved eastward around Taanath-shiloh, and continued east of it to Janoah; ^joshua-16-6
 
-7 from there it descended to Ataroth and Naarah, and reaching Jericho, it ended at the Jordan. ^joshua-16-7
+7. from there it descended to Ataroth and Naarah, and reaching Jericho, it ended at the Jordan. ^joshua-16-7
 
-8 From Tappuah the boundary ran westward to the Wadi Kanah and ended at the sea. This was the heritage of the Ephraimites by their clans, ^joshua-16-8
+8. From Tappuah the boundary ran westward to the Wadi Kanah and ended at the sea. This was the heritage of the Ephraimites by their clans, ^joshua-16-8
 
-9 including the villages that belonged to each city set aside for the Ephraimites within the heritage of the Manassites. ^joshua-16-9
+9. including the villages that belonged to each city set aside for the Ephraimites within the heritage of the Manassites. ^joshua-16-9
 
-10 But they did not dispossess the Canaanites living in Gezer; they live within Ephraim to the present day, though they have been put to forced labor. ^joshua-16-10
+10. But they did not dispossess the Canaanites living in Gezer; they live within Ephraim to the present day, though they have been put to forced labor. ^joshua-16-10
 
 \* (16:1] – [17:18) After the boundaries and cities of Judah, the most important tribe, are given, the land of the next most important group, the two Joseph tribes of Ephraim and Manasseh, is described, though it was separated from Judah by the territories of Benjamin ([18:11] – [20]) and Dan ([19:40] – [48]).
 

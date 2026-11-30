@@ -22,21 +22,21 @@ description: Leviticus, Chapter 12
 
 ** Uncleanness of Childbirth.**
 
-1 The LORD said to Moses: ^leviticus-12-1
+1. The LORD said to Moses: ^leviticus-12-1
 
-2 Tell the Israelites: When a woman has a child, giving birth to a boy, she shall be unclean* for seven days, with the same uncleanness as during her menstrual period. ^leviticus-12-2
+2. Tell the Israelites: When a woman has a child, giving birth to a boy, she shall be unclean* for seven days, with the same uncleanness as during her menstrual period. ^leviticus-12-2
 
-3 On the eighth day, the flesh of the boy’s foreskin shall be circumcised, ^leviticus-12-3
+3. On the eighth day, the flesh of the boy’s foreskin shall be circumcised, ^leviticus-12-3
 
-4 and then she shall spend thirty-three days more in a state of blood purity; she shall not touch anything sacred nor enter the sanctuary till the days of her purification are fulfilled. ^leviticus-12-4
+4. and then she shall spend thirty-three days more in a state of blood purity; she shall not touch anything sacred nor enter the sanctuary till the days of her purification are fulfilled. ^leviticus-12-4
 
-5 If she gives birth to a girl, for fourteen days she shall be as unclean as during her menstrual period, after which she shall spend sixty-six days* in a state of blood purity. ^leviticus-12-5
+5. If she gives birth to a girl, for fourteen days she shall be as unclean as during her menstrual period, after which she shall spend sixty-six days* in a state of blood purity. ^leviticus-12-5
 
-6 When the days of her purification for a son or for a daughter are fulfilled, she shall bring to the priest at the entrance of the tent of meeting a yearling lamb for a burnt offering and a pigeon or a turtledove for a purification offering. ^leviticus-12-6
+6. When the days of her purification for a son or for a daughter are fulfilled, she shall bring to the priest at the entrance of the tent of meeting a yearling lamb for a burnt offering and a pigeon or a turtledove for a purification offering. ^leviticus-12-6
 
-7 The priest shall offer them before the LORD to make atonement for her, and thus she will be clean again after her flow of blood. Such is the ritual for the woman who gives birth to a child, male or female. ^leviticus-12-7
+7. The priest shall offer them before the LORD to make atonement for her, and thus she will be clean again after her flow of blood. Such is the ritual for the woman who gives birth to a child, male or female. ^leviticus-12-7
 
-8 If, however, she cannot afford a lamb, she may take two turtledoves or two pigeons, the one for a burnt offering and the other for a purification offering. The priest shall make atonement for her, and thus she will again be clean. ^leviticus-12-8
+8. If, however, she cannot afford a lamb, she may take two turtledoves or two pigeons, the one for a burnt offering and the other for a purification offering. The priest shall make atonement for her, and thus she will again be clean. ^leviticus-12-8
 
 * [12:2–5] The mother has two stages of uncleanness or impurity: the first where her uncleanness is as severe as during her menstrual period and is contagious to profane persons and objects (cf. 15:19–24), and the second where she does not contaminate persons and objects but is still impure to what is holy, such as the sanctuary (12:4) or sacrifices. The implication is that in the second stage she may resume sexual relations with her husband (which would be prohibited in the first stage according to 18:19).
 

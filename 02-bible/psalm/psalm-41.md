@@ -20,39 +20,39 @@ description: Psalms, Psalm 41
 
 ## Thanksgiving After Sickness
 
-1 For the leader. A psalm of David. ^psalm-41-1
+1. For the leader. A psalm of David. ^psalm-41-1
 
 ### I
 
-2 Blessed the one concerned for the poor;<br>on a day of misfortune, the LORD delivers him. ^psalm-41-2
+2. Blessed the one concerned for the poor;<br>on a day of misfortune, the LORD delivers him. ^psalm-41-2
 
-3 The LORD keeps and preserves him,<br>makes him blessed in the land,<br>and does not betray him to his enemies. ^psalm-41-3
+3. The LORD keeps and preserves him,<br>makes him blessed in the land,<br>and does not betray him to his enemies. ^psalm-41-3
 
-4 The LORD sustains him on his sickbed,<br>you turn down his bedding whenever he is ill. ^psalm-41-4
+4. The LORD sustains him on his sickbed,<br>you turn down his bedding whenever he is ill. ^psalm-41-4
 
 ### II
 
-5 Even I have said, “LORD, take note of me;<br>heal me, although I have sinned against you. ^psalm-41-5
+5. Even I have said, “LORD, take note of me;<br>heal me, although I have sinned against you. ^psalm-41-5
 
-6 My enemies say bad things against me:<br>‘When will he die and his name be forgotten?’ ^psalm-41-6
+6. My enemies say bad things against me:<br>‘When will he die and his name be forgotten?’ ^psalm-41-6
 
-7 When someone comes to visit me, he speaks without sincerity.<br>His heart stores up malice;<br>when he leaves, he gossips. ^psalm-41-7
+7. When someone comes to visit me, he speaks without sincerity.<br>His heart stores up malice;<br>when he leaves, he gossips. ^psalm-41-7
 
-8 All those who hate me whisper together against me;<br>they imagine the worst about me: ^psalm-41-8
+8. All those who hate me whisper together against me;<br>they imagine the worst about me: ^psalm-41-8
 
-9 ‘He has had ruin poured over him;<br>that one lying down will never rise again.’ ^psalm-41-9
+9. ‘He has had ruin poured over him;<br>that one lying down will never rise again.’ ^psalm-41-9
 
-10 Even my trusted friend,<br>who ate my bread,<br>has raised his heel against me. ^psalm-41-10
+10. Even my trusted friend,<br>who ate my bread,<br>has raised his heel against me. ^psalm-41-10
 
 ### III
 
-11 “But you, LORD, take note of me to raise me up<br>that I may repay them.” ^psalm-41-11
+11. “But you, LORD, take note of me to raise me up<br>that I may repay them.” ^psalm-41-11
 
-12 By this I will know you are pleased with me,<br>that my enemy no longer shouts in triumph over me. ^psalm-41-12
+12. By this I will know you are pleased with me,<br>that my enemy no longer shouts in triumph over me. ^psalm-41-12
 
-13 In my integrity may you support me<br>and let me stand in your presence forever. ^psalm-41-13
+13. In my integrity may you support me<br>and let me stand in your presence forever. ^psalm-41-13
 
-14 Blessed be the LORD, the God of Israel,<br>from all eternity and forever.<br>Amen. Amen. ^psalm-41-14
+14. Blessed be the LORD, the God of Israel,<br>from all eternity and forever.<br>Amen. Amen. ^psalm-41-14
 
 \* (Psalm 41) A thanksgiving for rescue from illness ([Ps 41:4], [5], [9]). Many people, even friends, have interpreted the illness as a divine punishment for sin and have ostracized the psalmist ([Ps 41:5] – [11]). The healing shows the return of God’s favor and rebukes the psalmist’s detractors ([Ps 41:12] – [13]).
 

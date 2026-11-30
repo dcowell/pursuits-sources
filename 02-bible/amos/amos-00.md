@@ -30,12 +30,12 @@ Amos’s message stands as one of the most powerful voices ever to challenge hyp
 
 The Book of Amos may be divided as follows:
 
-1 Editorial Introduction ([1:1] – [2]) ^amos-00-1
-2 Oracles Against the Nations ([1:3] – [2:16]) ^amos-00-2
-3 Threefold Summons to Hear the Word of the Lord ([3:1] – [5:9]) ^amos-00-3
-4 Three Woes ([5:7] – [6:14]) ^amos-00-4
-5 Symbolic Visions ([7:1] – [9:10]) ^amos-00-5
-6 Epilogue: Restoration Under a Davidic King ([9:11] – [15]) ^amos-00-6
+1. Editorial Introduction ([1:1] – [2]) ^amos-00-1
+2. Oracles Against the Nations ([1:3] – [2:16]) ^amos-00-2
+3. Threefold Summons to Hear the Word of the Lord ([3:1] – [5:9]) ^amos-00-3
+4. Three Woes ([5:7] – [6:14]) ^amos-00-4
+5. Symbolic Visions ([7:1] – [9:10]) ^amos-00-5
+6. Epilogue: Restoration Under a Davidic King ([9:11] – [15]) ^amos-00-6
 
 # Amos – Chapter Index
 

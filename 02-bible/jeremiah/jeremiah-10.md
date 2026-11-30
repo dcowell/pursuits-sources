@@ -22,59 +22,59 @@ description: Jeremiah, Chapter 10
 
 **The Folly of Idolatry.**
 
-1 Hear the word the LORD speaks to you, house of Israel. ^jeremiah-10-1
+1. Hear the word the LORD speaks to you, house of Israel. ^jeremiah-10-1
 
-2 Thus says the LORD:<br>Do not learn the ways of the nations,<br>and have no fear of the signs in the heavens,<br>even though the nations fear them. ^jeremiah-10-2
+2. Thus says the LORD:<br>Do not learn the ways of the nations,<br>and have no fear of the signs in the heavens,<br>even though the nations fear them. ^jeremiah-10-2
 
-3 For the carvings of the nations are nonentities,<br>wood cut from the forest,<br>Fashioned by artisans with the adze, ^jeremiah-10-3
+3. For the carvings of the nations are nonentities,<br>wood cut from the forest,<br>Fashioned by artisans with the adze, ^jeremiah-10-3
 
-4 adorned with silver and gold.<br>With nails and hammers they are fastened,<br>so they do not fall. ^jeremiah-10-4
+4. adorned with silver and gold.<br>With nails and hammers they are fastened,<br>so they do not fall. ^jeremiah-10-4
 
-5 Like a scarecrow in a cucumber field are they,<br>they cannot speak;<br>They must be carried about,<br>for they cannot walk.<br>Do not fear them, they can do no harm,<br>neither can they do good. ^jeremiah-10-5
+5. Like a scarecrow in a cucumber field are they,<br>they cannot speak;<br>They must be carried about,<br>for they cannot walk.<br>Do not fear them, they can do no harm,<br>neither can they do good. ^jeremiah-10-5
 
-6 No one is like you, LORD,<br>you are great,<br>great and mighty is your name. ^jeremiah-10-6
+6. No one is like you, LORD,<br>you are great,<br>great and mighty is your name. ^jeremiah-10-6
 
-7 Who would not fear you,<br>King of the nations,<br>for it is your due!<br>Among all the wisest of the nations,<br>and in all their domains,<br>there is none like you. ^jeremiah-10-7
+7. Who would not fear you,<br>King of the nations,<br>for it is your due!<br>Among all the wisest of the nations,<br>and in all their domains,<br>there is none like you. ^jeremiah-10-7
 
-8 One and all they are stupid and senseless,<br>the instruction from nonentities—only wood! ^jeremiah-10-8
+8. One and all they are stupid and senseless,<br>the instruction from nonentities—only wood! ^jeremiah-10-8
 
-9 Silver plates brought from Tarshish,<br>and gold from Ophir,<br>The work of the artisan<br>and the handiwork of the smelter,<br>Clothed with violet and purple—<br>all of them the work of skilled workers. ^jeremiah-10-9
+9. Silver plates brought from Tarshish,<br>and gold from Ophir,<br>The work of the artisan<br>and the handiwork of the smelter,<br>Clothed with violet and purple—<br>all of them the work of skilled workers. ^jeremiah-10-9
 
-10 The LORD is truly God,<br>he is the living God, the eternal King,<br>Before whose anger the earth quakes,<br>whose wrath the nations cannot endure. ^jeremiah-10-10
+10. The LORD is truly God,<br>he is the living God, the eternal King,<br>Before whose anger the earth quakes,<br>whose wrath the nations cannot endure. ^jeremiah-10-10
 
-11 Thus shall you say of them: The gods that did not make heaven and earth—let these perish from earth and from beneath heaven! ^jeremiah-10-11
+11. Thus shall you say of them: The gods that did not make heaven and earth—let these perish from earth and from beneath heaven! ^jeremiah-10-11
 
-12 The one who made the earth by his power,<br>established the world by his wisdom,<br>and by his skill stretched out the heavens. ^jeremiah-10-12
+12. The one who made the earth by his power,<br>established the world by his wisdom,<br>and by his skill stretched out the heavens. ^jeremiah-10-12
 
-13 When he thunders, the waters in the heavens roar,<br>and he brings up clouds from the end of the earth,<br>Makes lightning flash in the rain,<br>and brings forth the wind from his storehouses. ^jeremiah-10-13
+13. When he thunders, the waters in the heavens roar,<br>and he brings up clouds from the end of the earth,<br>Makes lightning flash in the rain,<br>and brings forth the wind from his storehouses. ^jeremiah-10-13
 
-14 Everyone is too stupid to know;<br>every artisan is put to shame by his idol:<br>He has molded a fraud,<br>without breath of life. ^jeremiah-10-14
+14. Everyone is too stupid to know;<br>every artisan is put to shame by his idol:<br>He has molded a fraud,<br>without breath of life. ^jeremiah-10-14
 
-15 They are nothing, objects of ridicule;<br>they will perish in their time of punishment. ^jeremiah-10-15
+15. They are nothing, objects of ridicule;<br>they will perish in their time of punishment. ^jeremiah-10-15
 
-16 Jacob’s portion is nothing like them:<br>for he is the maker of everything!<br>Israel is his very own tribe,<br>LORD of hosts is his name. ^jeremiah-10-16
+16. Jacob’s portion is nothing like them:<br>for he is the maker of everything!<br>Israel is his very own tribe,<br>LORD of hosts is his name. ^jeremiah-10-16
 
 ### Abandonment of Judah
 
-17 Gather up your bundle from the land,<br>City living under siege! ^jeremiah-10-17
+17. Gather up your bundle from the land,<br>City living under siege! ^jeremiah-10-17
 
-18 For thus says the LORD:<br>Now, at this time<br>I will sling away the inhabitants of the land;<br>I will hem them in,<br>that they may be taken. ^jeremiah-10-18
+18. For thus says the LORD:<br>Now, at this time<br>I will sling away the inhabitants of the land;<br>I will hem them in,<br>that they may be taken. ^jeremiah-10-18
 
-19 Woe is me! I am undone,<br>my wound is beyond healing.<br>Yet I had thought:<br>if I make light of my sickness, I can bear it. ^jeremiah-10-19
+19. Woe is me! I am undone,<br>my wound is beyond healing.<br>Yet I had thought:<br>if I make light of my sickness, I can bear it. ^jeremiah-10-19
 
-20 My tent is ruined,<br>all its cords are severed.<br>My children have left me, they are no more:<br>no one to pitch my tent,<br>no one to raise its curtains. ^jeremiah-10-20
+20. My tent is ruined,<br>all its cords are severed.<br>My children have left me, they are no more:<br>no one to pitch my tent,<br>no one to raise its curtains. ^jeremiah-10-20
 
-21 How stupid are the shepherds!<br>The LORD they have not sought;<br>For this reason they have failed,<br>and all their flocks scattered. ^jeremiah-10-21
+21. How stupid are the shepherds!<br>The LORD they have not sought;<br>For this reason they have failed,<br>and all their flocks scattered. ^jeremiah-10-21
 
-22 Listen! a rumor! here it comes,<br>a great commotion from the land of the north:<br>To make the cities of Judah a desolation,<br>the haunt of jackals. ^jeremiah-10-22
+22. Listen! a rumor! here it comes,<br>a great commotion from the land of the north:<br>To make the cities of Judah a desolation,<br>the haunt of jackals. ^jeremiah-10-22
 
 ### Prayer of Jeremiah
 
-23 I know, LORD,<br>that no one chooses their way,<br>Nor determines their course<br>nor directs their own step. ^jeremiah-10-23
+23. I know, LORD,<br>that no one chooses their way,<br>Nor determines their course<br>nor directs their own step. ^jeremiah-10-23
 
-24 Correct me, LORD, but with equity,<br>not in anger, lest you diminish me. ^jeremiah-10-24
+24. Correct me, LORD, but with equity,<br>not in anger, lest you diminish me. ^jeremiah-10-24
 
-25 Pour out your wrath on the nations that do not know you,<br>on the tribes that do not call your name;<br>For they have utterly devoured Jacob,<br>and laid waste his home. ^jeremiah-10-25
+25. Pour out your wrath on the nations that do not know you,<br>on the tribes that do not call your name;<br>For they have utterly devoured Jacob,<br>and laid waste his home. ^jeremiah-10-25
 
 \* (10:2) Signs in the heavens: phenomena in the sky, such as eclipses or comets, used to predict disasters.
 

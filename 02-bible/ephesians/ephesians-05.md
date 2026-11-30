@@ -20,75 +20,75 @@ description: Ephesians, Chapter 5
 
 ## Chapter 5
 
-1 So be imitators of God, as beloved children, ^ephesians-05-1
+1. So be imitators of God, as beloved children, ^ephesians-05-1
 
-2 and live in love, as Christ loved us and handed himself over for us as a sacrificial offering to God for a fragrant aroma. ^ephesians-05-2
+2. and live in love, as Christ loved us and handed himself over for us as a sacrificial offering to God for a fragrant aroma. ^ephesians-05-2
 
-3 Immorality or any impurity or greed must not even be mentioned among you, as is fitting among holy ones, ^ephesians-05-3
+3. Immorality or any impurity or greed must not even be mentioned among you, as is fitting among holy ones, ^ephesians-05-3
 
-4 no obscenity or silly or suggestive talk, which is out of place, but instead, thanksgiving. ^ephesians-05-4
+4. no obscenity or silly or suggestive talk, which is out of place, but instead, thanksgiving. ^ephesians-05-4
 
-5 Be sure of this, that no immoral or impure or greedy person, that is, an idolater, has any inheritance in the kingdom of Christ and of God. ^ephesians-05-5
+5. Be sure of this, that no immoral or impure or greedy person, that is, an idolater, has any inheritance in the kingdom of Christ and of God. ^ephesians-05-5
 
 **Duty to Live in the Light.**
 
-6 Let no one deceive you with empty arguments, for because of these things the wrath of God is coming upon the disobedient. ^ephesians-05-6
+6. Let no one deceive you with empty arguments, for because of these things the wrath of God is coming upon the disobedient. ^ephesians-05-6
 
-7 So do not be associated with them. ^ephesians-05-7
+7. So do not be associated with them. ^ephesians-05-7
 
-8 For you were once darkness, but now you are light in the Lord. Live as children of light, ^ephesians-05-8
+8. For you were once darkness, but now you are light in the Lord. Live as children of light, ^ephesians-05-8
 
-9 for light produces every kind of goodness and righteousness and truth. ^ephesians-05-9
+9. for light produces every kind of goodness and righteousness and truth. ^ephesians-05-9
 
-10 Try to learn what is pleasing to the Lord. ^ephesians-05-10
+10. Try to learn what is pleasing to the Lord. ^ephesians-05-10
 
-11 Take no part in the fruitless works of darkness; rather expose them, ^ephesians-05-11
+11. Take no part in the fruitless works of darkness; rather expose them, ^ephesians-05-11
 
-12 for it is shameful even to mention the things done by them in secret; ^ephesians-05-12
+12. for it is shameful even to mention the things done by them in secret; ^ephesians-05-12
 
-13 but everything exposed by the light becomes visible, ^ephesians-05-13
+13. but everything exposed by the light becomes visible, ^ephesians-05-13
 
-14 for everything that becomes visible is light. Therefore, it says:<br>“Awake, O sleeper,<br>and arise from the dead,<br>and Christ will give you light.” ^ephesians-05-14
+14. for everything that becomes visible is light. Therefore, it says:<br>“Awake, O sleeper,<br>and arise from the dead,<br>and Christ will give you light.” ^ephesians-05-14
 
-15 Watch carefully then how you live, not as foolish persons but as wise, ^ephesians-05-15
+15. Watch carefully then how you live, not as foolish persons but as wise, ^ephesians-05-15
 
-16 making the most of the opportunity, because the days are evil. ^ephesians-05-16
+16. making the most of the opportunity, because the days are evil. ^ephesians-05-16
 
-17 Therefore, do not continue in ignorance, but try to understand what is the will of the Lord. ^ephesians-05-17
+17. Therefore, do not continue in ignorance, but try to understand what is the will of the Lord. ^ephesians-05-17
 
-18 And do not get drunk on wine, in which lies debauchery, but be filled with the Spirit, ^ephesians-05-18
+18. And do not get drunk on wine, in which lies debauchery, but be filled with the Spirit, ^ephesians-05-18
 
-19 addressing one another \[in\] psalms and hymns and spiritual songs, singing and playing to the Lord in your hearts, ^ephesians-05-19
+19. addressing one another \[in\] psalms and hymns and spiritual songs, singing and playing to the Lord in your hearts, ^ephesians-05-19
 
-20 giving thanks always and for everything in the name of our Lord Jesus Christ to God the Father. ^ephesians-05-20
+20. giving thanks always and for everything in the name of our Lord Jesus Christ to God the Father. ^ephesians-05-20
 
 **Wives and Husbands.**
 
-21 Be subordinate to one another out of reverence for Christ. ^ephesians-05-21
+21. Be subordinate to one another out of reverence for Christ. ^ephesians-05-21
 
-22 Wives should be subordinate to their husbands as to the Lord. ^ephesians-05-22
+22. Wives should be subordinate to their husbands as to the Lord. ^ephesians-05-22
 
-23 For the husband is head of his wife just as Christ is head of the church, he himself the savior of the body. ^ephesians-05-23
+23. For the husband is head of his wife just as Christ is head of the church, he himself the savior of the body. ^ephesians-05-23
 
-24 As the church is subordinate to Christ, so wives should be subordinate to their husbands in everything. ^ephesians-05-24
+24. As the church is subordinate to Christ, so wives should be subordinate to their husbands in everything. ^ephesians-05-24
 
-25 Husbands, love your wives, even as Christ loved the church and handed himself over for her ^ephesians-05-25
+25. Husbands, love your wives, even as Christ loved the church and handed himself over for her ^ephesians-05-25
 
-26 to sanctify her, cleansing her by the bath of water with the word, ^ephesians-05-26
+26. to sanctify her, cleansing her by the bath of water with the word, ^ephesians-05-26
 
-27 that he might present to himself the church in splendor, without spot or wrinkle or any such thing, that she might be holy and without blemish. ^ephesians-05-27
+27. that he might present to himself the church in splendor, without spot or wrinkle or any such thing, that she might be holy and without blemish. ^ephesians-05-27
 
-28 So \[also\] husbands should love their wives as their own bodies. He who loves his wife loves himself. ^ephesians-05-28
+28. So \[also\] husbands should love their wives as their own bodies. He who loves his wife loves himself. ^ephesians-05-28
 
-29 For no one hates his own flesh but rather nourishes and cherishes it, even as Christ does the church, ^ephesians-05-29
+29. For no one hates his own flesh but rather nourishes and cherishes it, even as Christ does the church, ^ephesians-05-29
 
-30 because we are members of his body. ^ephesians-05-30
+30. because we are members of his body. ^ephesians-05-30
 
-31 “For this reason a man shall leave \[his\] father and \[his\] mother<br>and be joined to his wife,<br>and the two shall become one flesh.” ^ephesians-05-31
+31. “For this reason a man shall leave \[his\] father and \[his\] mother<br>and be joined to his wife,<br>and the two shall become one flesh.” ^ephesians-05-31
 
-32 This is a great mystery, but I speak in reference to Christ and the church. ^ephesians-05-32
+32. This is a great mystery, but I speak in reference to Christ and the church. ^ephesians-05-32
 
-33 In any case, each one of you should love his wife as himself, and the wife should respect her husband. ^ephesians-05-33
+33. In any case, each one of you should love his wife as himself, and the wife should respect her husband. ^ephesians-05-33
 
 \* (5:1) Imitators of God: in forgiving ([Eph 4:32]) and in loving (as exhibited in how Christ loved us).
 

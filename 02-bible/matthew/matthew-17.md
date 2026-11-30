@@ -22,67 +22,67 @@ description: Matthew, Chapter 17
 
 **The Transfiguration of Jesus.**
 
-1 After six days Jesus took Peter, James, and John his brother, and led them up a high mountain by themselves. ^matthew-17-1
+1. After six days Jesus took Peter, James, and John his brother, and led them up a high mountain by themselves. ^matthew-17-1
 
-2 And he was transfigured before them; his face shone like the sun and his clothes became white as light. ^matthew-17-2
+2. And he was transfigured before them; his face shone like the sun and his clothes became white as light. ^matthew-17-2
 
-3 And behold, Moses and Elijah appeared to them, conversing with him. ^matthew-17-3
+3. And behold, Moses and Elijah appeared to them, conversing with him. ^matthew-17-3
 
-4 Then Peter said to Jesus in reply, “Lord, it is good that we are here. If you wish, I will make three tents here, one for you, one for Moses, and one for Elijah.” ^matthew-17-4
+4. Then Peter said to Jesus in reply, “Lord, it is good that we are here. If you wish, I will make three tents here, one for you, one for Moses, and one for Elijah.” ^matthew-17-4
 
-5 While he was still speaking, behold, a bright cloud cast a shadow over them, then from the cloud came a voice that said, “This is my beloved Son, with whom I am well pleased; listen to him.” ^matthew-17-5
+5. While he was still speaking, behold, a bright cloud cast a shadow over them, then from the cloud came a voice that said, “This is my beloved Son, with whom I am well pleased; listen to him.” ^matthew-17-5
 
-6 When the disciples heard this, they fell prostrate and were very much afraid. ^matthew-17-6
+6. When the disciples heard this, they fell prostrate and were very much afraid. ^matthew-17-6
 
-7 But Jesus came and touched them, saying, “Rise, and do not be afraid.” ^matthew-17-7
+7. But Jesus came and touched them, saying, “Rise, and do not be afraid.” ^matthew-17-7
 
-8 And when the disciples raised their eyes, they saw no one else but Jesus alone. ^matthew-17-8
+8. And when the disciples raised their eyes, they saw no one else but Jesus alone. ^matthew-17-8
 
 **The Coming of Elijah.**
 
-9 As they were coming down from the mountain, Jesus charged them, “Do not tell the vision to anyone until the Son of Man has been raised from the dead.” ^matthew-17-9
+9. As they were coming down from the mountain, Jesus charged them, “Do not tell the vision to anyone until the Son of Man has been raised from the dead.” ^matthew-17-9
 
-10 Then the disciples asked him, “Why do the scribes say that Elijah must come first?” ^matthew-17-10
+10. Then the disciples asked him, “Why do the scribes say that Elijah must come first?” ^matthew-17-10
 
-11 He said in reply, “Elijah will indeed come and restore all things; ^matthew-17-11
+11. He said in reply, “Elijah will indeed come and restore all things; ^matthew-17-11
 
-12 but I tell you that Elijah has already come, and they did not recognize him but did to him whatever they pleased. So also will the Son of Man suffer at their hands.” ^matthew-17-12
+12. but I tell you that Elijah has already come, and they did not recognize him but did to him whatever they pleased. So also will the Son of Man suffer at their hands.” ^matthew-17-12
 
-13 Then the disciples understood that he was speaking to them of John the Baptist. ^matthew-17-13
+13. Then the disciples understood that he was speaking to them of John the Baptist. ^matthew-17-13
 
 **The Healing of a Boy with a Demon.**
 
-14 When they came to the crowd a man approached, knelt down before him, ^matthew-17-14
+14. When they came to the crowd a man approached, knelt down before him, ^matthew-17-14
 
-15 and said, “Lord, have pity on my son, for he is a lunatic and suffers severely; often he falls into fire, and often into water. ^matthew-17-15
+15. and said, “Lord, have pity on my son, for he is a lunatic and suffers severely; often he falls into fire, and often into water. ^matthew-17-15
 
-16 I brought him to your disciples, but they could not cure him.” ^matthew-17-16
+16. I brought him to your disciples, but they could not cure him.” ^matthew-17-16
 
-17 Jesus said in reply, “O faithless and perverse generation, how long will I be with you? How long will I endure you? Bring him here to me.” ^matthew-17-17
+17. Jesus said in reply, “O faithless and perverse generation, how long will I be with you? How long will I endure you? Bring him here to me.” ^matthew-17-17
 
-18 Jesus rebuked him and the demon came out of him, and from that hour the boy was cured. ^matthew-17-18
+18. Jesus rebuked him and the demon came out of him, and from that hour the boy was cured. ^matthew-17-18
 
-19 Then the disciples approached Jesus in private and said, “Why could we not drive it out?” ^matthew-17-19
+19. Then the disciples approached Jesus in private and said, “Why could we not drive it out?” ^matthew-17-19
 
-20 He said to them, “Because of your little faith. Amen, I say to you, if you have faith the size of a mustard seed, you will say to this mountain, ‘Move from here to there,’ and it will move. Nothing will be impossible for you.”\[ ^matthew-17-20
+20. He said to them, “Because of your little faith. Amen, I say to you, if you have faith the size of a mustard seed, you will say to this mountain, ‘Move from here to there,’ and it will move. Nothing will be impossible for you.”\[ ^matthew-17-20
 
-21 * ^matthew-17-21
+21. * ^matthew-17-21
 
 **The Second Prediction of the Passion.**
 
-22 As they were gathering in Galilee, Jesus said to them, “The Son of Man is to be handed over to men, ^matthew-17-22
+22. As they were gathering in Galilee, Jesus said to them, “The Son of Man is to be handed over to men, ^matthew-17-22
 
-23 and they will kill him, and he will be raised on the third day.” And they were overwhelmed with grief. ^matthew-17-23
+23. and they will kill him, and he will be raised on the third day.” And they were overwhelmed with grief. ^matthew-17-23
 
 **Payment of the Temple Tax.**
 
-24 When they came to Capernaum, the collectors of the temple tax approached Peter and said, “Doesn’t your teacher pay the temple tax?” ^matthew-17-24
+24. When they came to Capernaum, the collectors of the temple tax approached Peter and said, “Doesn’t your teacher pay the temple tax?” ^matthew-17-24
 
-25 “Yes,” he said. When he came into the house, before he had time to speak, Jesus asked him, “What is your opinion, Simon? From whom do the kings of the earth take tolls or census tax? From their subjects or from foreigners?” ^matthew-17-25
+25. “Yes,” he said. When he came into the house, before he had time to speak, Jesus asked him, “What is your opinion, Simon? From whom do the kings of the earth take tolls or census tax? From their subjects or from foreigners?” ^matthew-17-25
 
-26 When he said, “From foreigners,” Jesus said to him, “Then the subjects are exempt. ^matthew-17-26
+26. When he said, “From foreigners,” Jesus said to him, “Then the subjects are exempt. ^matthew-17-26
 
-27 But that we may not offend them, go to the sea, drop in a hook, and take the first fish that comes up. Open its mouth and you will find a coin worth twice the temple tax. Give that to them for me and for you.” ^matthew-17-27
+27. But that we may not offend them, go to the sea, drop in a hook, and take the first fish that comes up. Open its mouth and you will find a coin worth twice the temple tax. Give that to them for me and for you.” ^matthew-17-27
 
 \* (17:1] – [8) The account of the transfiguration confirms that Jesus is the Son of God (([[matthew-17|Mt 17]]:5]) and points to fulfillment of the prediction that he will come in his Father’s glory at the end of the age (([[matthew-16|Mt 16]]:27]). It has been explained by some as a resurrection appearance retrojected into the time of Jesus’ ministry, but that is not probable since the account lacks many of the usual elements of the resurrection-appearance narratives. It draws upon motifs from the Old Testament and noncanonical Jewish apocalyptic literature that express the presence of the heavenly and the divine, e.g., brilliant light, white garments, and the overshadowing cloud.
 

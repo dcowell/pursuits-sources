@@ -34,11 +34,11 @@ The characteristic and highly recognizable language and theology of Deuteronomy 
 
 The book presents three discourses by Moses, as follows:
 
-1 First Address ([1:1] – [4:43]) ^deuteronomy-00-1
-2 Second Address ([4:44] – [28:69]) ^deuteronomy-00-2
-1 The Lord’s Covenant with Israel ([4:44] – [11:32])<br>	2. The Deuteronomic Code ([12:1] – [28:69]) ^deuteronomy-00-1
-4 Third Address ([29:1] – [33:29]) ^deuteronomy-00-4
-5 The Death of Moses ([34:1] – [12]) ^deuteronomy-00-5
+1. First Address ([1:1] – [4:43]) ^deuteronomy-00-1
+2. Second Address ([4:44] – [28:69]) ^deuteronomy-00-2
+1. The Lord’s Covenant with Israel ([4:44] – [11:32])<br>	2. The Deuteronomic Code ([12:1] – [28:69]) ^deuteronomy-00-1
+4. Third Address ([29:1] – [33:29]) ^deuteronomy-00-4
+5. The Death of Moses ([34:1] – [12]) ^deuteronomy-00-5
 
 # Deuteronomy – Chapter Index
 

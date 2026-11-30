@@ -22,119 +22,119 @@ description: Matthew, Chapter 24
 
 **The Destruction of the Temple Foretold.**
 
-1 Jesus left the temple area and was going away, when his disciples approached him to point out the temple buildings. ^matthew-24-1
+1. Jesus left the temple area and was going away, when his disciples approached him to point out the temple buildings. ^matthew-24-1
 
-2 He said to them in reply, “You see all these things, do you not? Amen, I say to you, there will not be left here a stone upon another stone that will not be thrown down.” ^matthew-24-2
+2. He said to them in reply, “You see all these things, do you not? Amen, I say to you, there will not be left here a stone upon another stone that will not be thrown down.” ^matthew-24-2
 
 **The Beginning of Calamities.**
 
-3 As he was sitting on the Mount of Olives, the disciples approached him privately and said, “Tell us, when will this happen, and what sign will there be of your coming, and of the end of the age?” ^matthew-24-3
+3. As he was sitting on the Mount of Olives, the disciples approached him privately and said, “Tell us, when will this happen, and what sign will there be of your coming, and of the end of the age?” ^matthew-24-3
 
-4 Jesus said to them in reply, “See that no one deceives you. ^matthew-24-4
+4. Jesus said to them in reply, “See that no one deceives you. ^matthew-24-4
 
-5 For many will come in my name, saying, ‘I am the Messiah,’ and they will deceive many. ^matthew-24-5
+5. For many will come in my name, saying, ‘I am the Messiah,’ and they will deceive many. ^matthew-24-5
 
-6 You will hear of wars and reports of wars; see that you are not alarmed, for these things must happen, but it will not yet be the end. ^matthew-24-6
+6. You will hear of wars and reports of wars; see that you are not alarmed, for these things must happen, but it will not yet be the end. ^matthew-24-6
 
-7 Nation will rise against nation, and kingdom against kingdom; there will be famines and earthquakes from place to place. ^matthew-24-7
+7. Nation will rise against nation, and kingdom against kingdom; there will be famines and earthquakes from place to place. ^matthew-24-7
 
-8 All these are the beginning of the labor pains. ^matthew-24-8
+8. All these are the beginning of the labor pains. ^matthew-24-8
 
-9 Then they will hand you over to persecution, and they will kill you. You will be hated by all nations because of my name. ^matthew-24-9
+9. Then they will hand you over to persecution, and they will kill you. You will be hated by all nations because of my name. ^matthew-24-9
 
-10 And then many will be led into sin; they will betray and hate one another. ^matthew-24-10
+10. And then many will be led into sin; they will betray and hate one another. ^matthew-24-10
 
-11 Many false prophets will arise and deceive many; ^matthew-24-11
+11. Many false prophets will arise and deceive many; ^matthew-24-11
 
-12 and because of the increase of evildoing, the love of many will grow cold. ^matthew-24-12
+12. and because of the increase of evildoing, the love of many will grow cold. ^matthew-24-12
 
-13 But the one who perseveres to the end will be saved. ^matthew-24-13
+13. But the one who perseveres to the end will be saved. ^matthew-24-13
 
-14 And this gospel of the kingdom will be preached throughout the world as a witness to all nations, and then the end will come. ^matthew-24-14
+14. And this gospel of the kingdom will be preached throughout the world as a witness to all nations, and then the end will come. ^matthew-24-14
 
 **The Great Tribulation.**
 
-15 “When you see the desolating abomination spoken of through Daniel the prophet standing in the holy place (let the reader understand), ^matthew-24-15
+15. “When you see the desolating abomination spoken of through Daniel the prophet standing in the holy place (let the reader understand), ^matthew-24-15
 
-16 then those in Judea must flee to the mountains, ^matthew-24-16
+16. then those in Judea must flee to the mountains, ^matthew-24-16
 
-17 a person on the housetop must not go down to get things out of his house, ^matthew-24-17
+17. a person on the housetop must not go down to get things out of his house, ^matthew-24-17
 
-18 a person in the field must not return to get his cloak. ^matthew-24-18
+18. a person in the field must not return to get his cloak. ^matthew-24-18
 
-19 Woe to pregnant women and nursing mothers in those days. ^matthew-24-19
+19. Woe to pregnant women and nursing mothers in those days. ^matthew-24-19
 
-20 Pray that your flight not be in winter or on the sabbath, ^matthew-24-20
+20. Pray that your flight not be in winter or on the sabbath, ^matthew-24-20
 
-21 for at that time there will be great tribulation, such as has not been since the beginning of the world until now, nor ever will be. ^matthew-24-21
+21. for at that time there will be great tribulation, such as has not been since the beginning of the world until now, nor ever will be. ^matthew-24-21
 
-22 And if those days had not been shortened, no one would be saved; but for the sake of the elect they will be shortened. ^matthew-24-22
+22. And if those days had not been shortened, no one would be saved; but for the sake of the elect they will be shortened. ^matthew-24-22
 
-23 If anyone says to you then, ‘Look, here is the Messiah!’ or, ‘There he is!’ do not believe it. ^matthew-24-23
+23. If anyone says to you then, ‘Look, here is the Messiah!’ or, ‘There he is!’ do not believe it. ^matthew-24-23
 
-24 False messiahs and false prophets will arise, and they will perform signs and wonders so great as to deceive, if that were possible, even the elect. ^matthew-24-24
+24. False messiahs and false prophets will arise, and they will perform signs and wonders so great as to deceive, if that were possible, even the elect. ^matthew-24-24
 
-25 Behold, I have told it to you beforehand. ^matthew-24-25
+25. Behold, I have told it to you beforehand. ^matthew-24-25
 
-26 So if they say to you, ‘He is in the desert,’ do not go out there; if they say, ‘He is in the inner rooms,’ do not believe it. ^matthew-24-26
+26. So if they say to you, ‘He is in the desert,’ do not go out there; if they say, ‘He is in the inner rooms,’ do not believe it. ^matthew-24-26
 
-27 For just as lightning comes from the east and is seen as far as the west, so will the coming of the Son of Man be. ^matthew-24-27
+27. For just as lightning comes from the east and is seen as far as the west, so will the coming of the Son of Man be. ^matthew-24-27
 
-28 Wherever the corpse is, there the vultures will gather. ^matthew-24-28
+28. Wherever the corpse is, there the vultures will gather. ^matthew-24-28
 
 **The Coming of the Son of Man.**
 
-29 “Immediately after the tribulation of those days,<br>the sun will be darkened,<br>and the moon will not give its light,<br>and the stars will fall from the sky,<br>and the powers of the heavens will be shaken. ^matthew-24-29
+29. “Immediately after the tribulation of those days,<br>the sun will be darkened,<br>and the moon will not give its light,<br>and the stars will fall from the sky,<br>and the powers of the heavens will be shaken. ^matthew-24-29
 
-30 And then the sign of the Son of Man will appear in heaven, and all the tribes of the earth will mourn, and they will see the Son of Man coming upon the clouds of heaven with power and great glory. ^matthew-24-30
+30. And then the sign of the Son of Man will appear in heaven, and all the tribes of the earth will mourn, and they will see the Son of Man coming upon the clouds of heaven with power and great glory. ^matthew-24-30
 
-31 And he will send out his angels with a trumpet blast, and they will gather his elect from the four winds, from one end of the heavens to the other. ^matthew-24-31
+31. And he will send out his angels with a trumpet blast, and they will gather his elect from the four winds, from one end of the heavens to the other. ^matthew-24-31
 
 **The Lesson of the Fig Tree.**
 
-32 “Learn a lesson from the fig tree. When its branch becomes tender and sprouts leaves, you know that summer is near. ^matthew-24-32
+32. “Learn a lesson from the fig tree. When its branch becomes tender and sprouts leaves, you know that summer is near. ^matthew-24-32
 
-33 In the same way, when you see all these things, know that he is near, at the gates. ^matthew-24-33
+33. In the same way, when you see all these things, know that he is near, at the gates. ^matthew-24-33
 
-34 Amen, I say to you, this generation will not pass away until all these things have taken place. ^matthew-24-34
+34. Amen, I say to you, this generation will not pass away until all these things have taken place. ^matthew-24-34
 
-35 Heaven and earth will pass away, but my words will not pass away. ^matthew-24-35
+35. Heaven and earth will pass away, but my words will not pass away. ^matthew-24-35
 
 **The Unknown Day and Hour.**
 
-36 “But of that day and hour no one knows, neither the angels of heaven, nor the Son, but the Father alone. ^matthew-24-36
+36. “But of that day and hour no one knows, neither the angels of heaven, nor the Son, but the Father alone. ^matthew-24-36
 
-37 For as it was in the days of Noah, so it will be at the coming of the Son of Man. ^matthew-24-37
+37. For as it was in the days of Noah, so it will be at the coming of the Son of Man. ^matthew-24-37
 
-38 In \[those\] days before the flood, they were eating and drinking, marrying and giving in marriage, up to the day that Noah entered the ark. ^matthew-24-38
+38. In \[those\] days before the flood, they were eating and drinking, marrying and giving in marriage, up to the day that Noah entered the ark. ^matthew-24-38
 
-39 They did not know until the flood came and carried them all away. So will it be \[also\] at the coming of the Son of Man. ^matthew-24-39
+39. They did not know until the flood came and carried them all away. So will it be \[also\] at the coming of the Son of Man. ^matthew-24-39
 
-40 Two men will be out in the field; one will be taken, and one will be left. ^matthew-24-40
+40. Two men will be out in the field; one will be taken, and one will be left. ^matthew-24-40
 
-41 Two women will be grinding at the mill; one will be taken, and one will be left. ^matthew-24-41
+41. Two women will be grinding at the mill; one will be taken, and one will be left. ^matthew-24-41
 
-42 Therefore, stay awake! For you do not know on which day your Lord will come. ^matthew-24-42
+42. Therefore, stay awake! For you do not know on which day your Lord will come. ^matthew-24-42
 
-43 Be sure of this: if the master of the house had known the hour of night when the thief was coming, he would have stayed awake and not let his house be broken into. ^matthew-24-43
+43. Be sure of this: if the master of the house had known the hour of night when the thief was coming, he would have stayed awake and not let his house be broken into. ^matthew-24-43
 
-44 So too, you also must be prepared, for at an hour you do not expect, the Son of Man will come. ^matthew-24-44
+44. So too, you also must be prepared, for at an hour you do not expect, the Son of Man will come. ^matthew-24-44
 
 **The Faithful or the Unfaithful Servant.**
 
-45 “Who, then, is the faithful and prudent servant, whom the master has put in charge of his household to distribute to them their food at the proper time? ^matthew-24-45
+45. “Who, then, is the faithful and prudent servant, whom the master has put in charge of his household to distribute to them their food at the proper time? ^matthew-24-45
 
-46 Blessed is that servant whom his master on his arrival finds doing so. ^matthew-24-46
+46. Blessed is that servant whom his master on his arrival finds doing so. ^matthew-24-46
 
-47 Amen, I say to you, he will put him in charge of all his property. ^matthew-24-47
+47. Amen, I say to you, he will put him in charge of all his property. ^matthew-24-47
 
-48 But if that wicked servant says to himself, ‘My master is long delayed,’ ^matthew-24-48
+48. But if that wicked servant says to himself, ‘My master is long delayed,’ ^matthew-24-48
 
-49 and begins to beat his fellow servants, and eat and drink with drunkards, ^matthew-24-49
+49. and begins to beat his fellow servants, and eat and drink with drunkards, ^matthew-24-49
 
-50 the servant’s master will come on an unexpected day and at an unknown hour ^matthew-24-50
+50. the servant’s master will come on an unexpected day and at an unknown hour ^matthew-24-50
 
-51 and will punish him severely and assign him a place with the hypocrites, where there will be wailing and grinding of teeth. ^matthew-24-51
+51. and will punish him severely and assign him a place with the hypocrites, where there will be wailing and grinding of teeth. ^matthew-24-51
 
 \* (24:1] – [25:46) The discourse of the fifth book, the last of the five around which the gospel is structured. It is called the “eschatological” discourse since it deals with the coming of the new age (the *eschaton*) in its fullness, with events that will precede it, and with how the disciples are to conduct themselves while awaiting an event that is as certain as its exact time is unknown to all but the Father (([[matthew-24|Mt 24]]:36]). The discourse may be divided into two parts, ([[matthew-24|Mt 24]]:1] – [44] and ([[matthew-24|Mt 24]]:45] – [25:46]. In the first, Matthew follows his Marcan source (([[mark-13|Mk 13]]:1] – [37]) closely. The second is drawn from Q and from the evangelist’s own traditional material. Both parts show Matthew’s editing of his sources by deletions, additions, and modifications. The vigilant waiting that is emphasized in the second part does not mean a cessation of ordinary activity and concentration only on what is to come, but a faithful accomplishment of duties at hand, with awareness that the end, for which the disciples must always be ready, will entail the great judgment by which the everlasting destiny of all will be determined.
 

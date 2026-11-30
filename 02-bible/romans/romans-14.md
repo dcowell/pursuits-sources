@@ -22,53 +22,53 @@ description: romans-chapter 14
 
 **To Live and Die for Christ.**
 
-1 Welcome anyone who is weak in faith, but not for disputes over opinions. ^romans-14-1
+1. Welcome anyone who is weak in faith, but not for disputes over opinions. ^romans-14-1
 
-2 One person believes that one may eat anything, while the weak person eats only vegetables. ^romans-14-2
+2. One person believes that one may eat anything, while the weak person eats only vegetables. ^romans-14-2
 
-3 The one who eats must not despise the one who abstains, and the one who abstains must not pass judgment on the one who eats; for God has welcomed him. ^romans-14-3
+3. The one who eats must not despise the one who abstains, and the one who abstains must not pass judgment on the one who eats; for God has welcomed him. ^romans-14-3
 
-4 Who are you to pass judgment on someone else’s servant? Before his own master he stands or falls. And he will be upheld, for the Lord is able to make him stand. ^romans-14-4
+4. Who are you to pass judgment on someone else’s servant? Before his own master he stands or falls. And he will be upheld, for the Lord is able to make him stand. ^romans-14-4
 
-5 \[For\] one person considers one day more important than another, while another person considers all days alike. Let everyone be fully persuaded in his own mind. ^romans-14-5
+5. \[For\] one person considers one day more important than another, while another person considers all days alike. Let everyone be fully persuaded in his own mind. ^romans-14-5
 
-6 Whoever observes the day, observes it for the Lord. Also whoever eats, eats for the Lord, since he gives thanks to God; while whoever abstains, abstains for the Lord and gives thanks to God. ^romans-14-6
+6. Whoever observes the day, observes it for the Lord. Also whoever eats, eats for the Lord, since he gives thanks to God; while whoever abstains, abstains for the Lord and gives thanks to God. ^romans-14-6
 
-7 None of us lives for oneself, and no one dies for oneself. ^romans-14-7
+7. None of us lives for oneself, and no one dies for oneself. ^romans-14-7
 
-8 For if we live, we live for the Lord, and if we die, we die for the Lord; so then, whether we live or die, we are the Lord’s. ^romans-14-8
+8. For if we live, we live for the Lord, and if we die, we die for the Lord; so then, whether we live or die, we are the Lord’s. ^romans-14-8
 
-9 For this is why Christ died and came to life, that he might be Lord of both the dead and the living. ^romans-14-9
+9. For this is why Christ died and came to life, that he might be Lord of both the dead and the living. ^romans-14-9
 
-10 Why then do you judge your brother? Or you, why do you look down on your brother? For we shall all stand before the judgment seat of God; ^romans-14-10
+10. Why then do you judge your brother? Or you, why do you look down on your brother? For we shall all stand before the judgment seat of God; ^romans-14-10
 
-11 for it is written:<br>“As I live, says the Lord, every knee shall bend before me,<br>and every tongue shall give praise to God.” ^romans-14-11
+11. for it is written:<br>“As I live, says the Lord, every knee shall bend before me,<br>and every tongue shall give praise to God.” ^romans-14-11
 
-12 So \[then\] each of us shall give an account of himself \[to God\]. ^romans-14-12
+12. So \[then\] each of us shall give an account of himself \[to God\]. ^romans-14-12
 
 **Consideration for the Weak Conscience.**
 
-13 Then let us no longer judge one another, but rather resolve never to put a stumbling block or hindrance in the way of a brother. ^romans-14-13
+13. Then let us no longer judge one another, but rather resolve never to put a stumbling block or hindrance in the way of a brother. ^romans-14-13
 
-14 I know and am convinced in the Lord Jesus that nothing is unclean in itself; still, it is unclean for someone who thinks it unclean. ^romans-14-14
+14. I know and am convinced in the Lord Jesus that nothing is unclean in itself; still, it is unclean for someone who thinks it unclean. ^romans-14-14
 
-15 If your brother is being hurt by what you eat, your conduct is no longer in accord with love. Do not because of your food destroy him for whom Christ died. ^romans-14-15
+15. If your brother is being hurt by what you eat, your conduct is no longer in accord with love. Do not because of your food destroy him for whom Christ died. ^romans-14-15
 
-16 So do not let your good be reviled. ^romans-14-16
+16. So do not let your good be reviled. ^romans-14-16
 
-17 For the kingdom of God is not a matter of food and drink, but of righteousness, peace, and joy in the holy Spirit; ^romans-14-17
+17. For the kingdom of God is not a matter of food and drink, but of righteousness, peace, and joy in the holy Spirit; ^romans-14-17
 
-18 whoever serves Christ in this way is pleasing to God and approved by others. ^romans-14-18
+18. whoever serves Christ in this way is pleasing to God and approved by others. ^romans-14-18
 
-19 Let us then pursue what leads to peace and to building up one another. ^romans-14-19
+19. Let us then pursue what leads to peace and to building up one another. ^romans-14-19
 
-20 For the sake of food, do not destroy the work of God. Everything is indeed clean, but it is wrong for anyone to become a stumbling block by eating; ^romans-14-20
+20. For the sake of food, do not destroy the work of God. Everything is indeed clean, but it is wrong for anyone to become a stumbling block by eating; ^romans-14-20
 
-21 it is good not to eat meat or drink wine or do anything that causes your brother to stumble. ^romans-14-21
+21. it is good not to eat meat or drink wine or do anything that causes your brother to stumble. ^romans-14-21
 
-22 Keep the faith \[that\] you have to yourself in the presence of God; blessed is the one who does not condemn himself for what he approves. ^romans-14-22
+22. Keep the faith \[that\] you have to yourself in the presence of God; blessed is the one who does not condemn himself for what he approves. ^romans-14-22
 
-23 But whoever has doubts is condemned if he eats, because this is not from faith; for whatever is not from faith is sin. ^romans-14-23
+23. But whoever has doubts is condemned if he eats, because this is not from faith; for whatever is not from faith is sin. ^romans-14-23
 
 \* (14:1] – [15:6) Since Christ spells termination of the law, which included observance of specific days and festivals as well as dietary instruction, the jettisoning of long-practiced customs was traumatic for many Christians brought up under the Mosaic code. Although Paul acknowledges that in principle no food is a source of moral contamination ([Rom 14:14]), he recommends that the consciences of Christians who are scrupulous in this regard be respected by other Christians ([Rom 14:21]). On the other hand, those who have scruples are not to sit in judgment on those who know that the gospel has liberated them from such ordinances ([Rom 14:10]). See [1 Cor 8]; [10].
 

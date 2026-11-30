@@ -24,73 +24,73 @@ description: 1 John, Chapter 2
 
 **Christ and His Commandments.**
 
-1 My children, I am writing this to you so that you may not commit sin. But if anyone does sin, we have an Advocate with the Father, Jesus Christ the righteous one. ^1-john-02-1
+1. My children, I am writing this to you so that you may not commit sin. But if anyone does sin, we have an Advocate with the Father, Jesus Christ the righteous one. ^1-john-02-1
 
-2 He is expiation for our sins, and not for our sins only but for those of the whole world. ^1-john-02-2
+2. He is expiation for our sins, and not for our sins only but for those of the whole world. ^1-john-02-2
 
-3 The way we may be sure that we know him is to keep his commandments. ^1-john-02-3
+3. The way we may be sure that we know him is to keep his commandments. ^1-john-02-3
 
-4 Whoever says, “I know him,” but does not keep his commandments is a liar, and the truth is not in him. ^1-john-02-4
+4. Whoever says, “I know him,” but does not keep his commandments is a liar, and the truth is not in him. ^1-john-02-4
 
-5 But whoever keeps his word, the love of God is truly perfected in him. This is the way we may know that we are in union with him: ^1-john-02-5
+5. But whoever keeps his word, the love of God is truly perfected in him. This is the way we may know that we are in union with him: ^1-john-02-5
 
-6 whoever claims to abide in him ought to live \[just\] as he lived. ^1-john-02-6
+6. whoever claims to abide in him ought to live \[just\] as he lived. ^1-john-02-6
 
 **The New Commandment.**
 
-7 Beloved, I am writing no new commandment to you but an old commandment that you had from the beginning. The old commandment is the word that you have heard. ^1-john-02-7
+7. Beloved, I am writing no new commandment to you but an old commandment that you had from the beginning. The old commandment is the word that you have heard. ^1-john-02-7
 
-8 And yet I do write a new commandment to you, which holds true in him and among you, for the darkness is passing away, and the true light is already shining. ^1-john-02-8
+8. And yet I do write a new commandment to you, which holds true in him and among you, for the darkness is passing away, and the true light is already shining. ^1-john-02-8
 
-9 Whoever says he is in the light, yet hates his brother, is still in the darkness. ^1-john-02-9
+9. Whoever says he is in the light, yet hates his brother, is still in the darkness. ^1-john-02-9
 
-10 Whoever loves his brother remains in the light, and there is nothing in him to cause a fall. ^1-john-02-10
+10. Whoever loves his brother remains in the light, and there is nothing in him to cause a fall. ^1-john-02-10
 
-11 Whoever hates his brother is in darkness; he walks in darkness and does not know where he is going because the darkness has blinded his eyes. ^1-john-02-11
+11. Whoever hates his brother is in darkness; he walks in darkness and does not know where he is going because the darkness has blinded his eyes. ^1-john-02-11
 
 **Members of the Community.**
 
-12 I am writing to you, children, because your sins have been forgiven for his name’s sake. ^1-john-02-12
+12. I am writing to you, children, because your sins have been forgiven for his name’s sake. ^1-john-02-12
 
-13 I am writing to you, fathers, because you know him who is from the beginning.<br>I am writing to you, young men, because you have conquered the evil one. ^1-john-02-13
+13. I am writing to you, fathers, because you know him who is from the beginning.<br>I am writing to you, young men, because you have conquered the evil one. ^1-john-02-13
 
-14 I write to you, children, because you know the Father.<br>I write to you, fathers, because you know him who is from the beginning.<br>I write to you, young men, because you are strong and the word of God remains in you, and you have conquered the evil one. ^1-john-02-14
+14. I write to you, children, because you know the Father.<br>I write to you, fathers, because you know him who is from the beginning.<br>I write to you, young men, because you are strong and the word of God remains in you, and you have conquered the evil one. ^1-john-02-14
 
-15 Do not love the world or the things of the world. If anyone loves the world, the love of the Father is not in him. ^1-john-02-15
+15. Do not love the world or the things of the world. If anyone loves the world, the love of the Father is not in him. ^1-john-02-15
 
-16 For all that is in the world, sensual lust, enticement for the eyes, and a pretentious life, is not from the Father but is from the world. ^1-john-02-16
+16. For all that is in the world, sensual lust, enticement for the eyes, and a pretentious life, is not from the Father but is from the world. ^1-john-02-16
 
-17 Yet the world and its enticement are passing away. But whoever does the will of God remains forever. ^1-john-02-17
+17. Yet the world and its enticement are passing away. But whoever does the will of God remains forever. ^1-john-02-17
 
 **Antichrists.**
 
-18 Children, it is the last hour; and just as you heard that the antichrist was coming, so now many antichrists have appeared. Thus we know this is the last hour. ^1-john-02-18
+18. Children, it is the last hour; and just as you heard that the antichrist was coming, so now many antichrists have appeared. Thus we know this is the last hour. ^1-john-02-18
 
-19 They went out from us, but they were not really of our number; if they had been, they would have remained with us. Their desertion shows that none of them was of our number. ^1-john-02-19
+19. They went out from us, but they were not really of our number; if they had been, they would have remained with us. Their desertion shows that none of them was of our number. ^1-john-02-19
 
-20 But you have the anointing that comes from the holy one, and you all have knowledge. ^1-john-02-20
+20. But you have the anointing that comes from the holy one, and you all have knowledge. ^1-john-02-20
 
-21 I write to you not because you do not know the truth but because you do, and because every lie is alien to the truth. ^1-john-02-21
+21. I write to you not because you do not know the truth but because you do, and because every lie is alien to the truth. ^1-john-02-21
 
-22 Who is the liar? Whoever denies that Jesus is the Christ. Whoever denies the Father and the Son, this is the antichrist. ^1-john-02-22
+22. Who is the liar? Whoever denies that Jesus is the Christ. Whoever denies the Father and the Son, this is the antichrist. ^1-john-02-22
 
-23 No one who denies the Son has the Father, but whoever confesses the Son has the Father as well. ^1-john-02-23
+23. No one who denies the Son has the Father, but whoever confesses the Son has the Father as well. ^1-john-02-23
 
 **Life from God’s Anointing.**
 
-24 Let what you heard from the beginning remain in you. If what you heard from the beginning remains in you, then you will remain in the Son and in the Father. ^1-john-02-24
+24. Let what you heard from the beginning remain in you. If what you heard from the beginning remains in you, then you will remain in the Son and in the Father. ^1-john-02-24
 
-25 And this is the promise that he made us: eternal life. ^1-john-02-25
+25. And this is the promise that he made us: eternal life. ^1-john-02-25
 
-26 I write you these things about those who would deceive you. ^1-john-02-26
+26. I write you these things about those who would deceive you. ^1-john-02-26
 
-27 As for you, the anointing that you received from him remains in you, so that you do not need anyone to teach you. But his anointing teaches you about everything and is true and not false; just as it taught you, remain in him. ^1-john-02-27
+27. As for you, the anointing that you received from him remains in you, so that you do not need anyone to teach you. But his anointing teaches you about everything and is true and not false; just as it taught you, remain in him. ^1-john-02-27
 
 **Children of God.**
 
-28 And now, children, remain in him, so that when he appears we may have confidence and not be put to shame by him at his coming. ^1-john-02-28
+28. And now, children, remain in him, so that when he appears we may have confidence and not be put to shame by him at his coming. ^1-john-02-28
 
-29 If you consider that he is righteous, you also know that everyone who acts in righteousness is begotten by him. ^1-john-02-29
+29. If you consider that he is righteous, you also know that everyone who acts in righteousness is begotten by him. ^1-john-02-29
 
 \* (2:1) Children: like the term “beloved,” this is an expression of pastoral love (cf. [Jn 13:33]; [21:5]; ([[1-corinthians-04|1 Cor 4]]:14]). Advocate: for the use of the term, see [Jn 14:16]. Forgiveness of sin is assured through Christ’s intercession and expiation or “offering”; the death of Christ effected the removal of sin.
 

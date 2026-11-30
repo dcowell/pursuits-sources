@@ -22,81 +22,81 @@ description: exodus-chapter 16
 
 **The Wilderness of Sin.**
 
-1 Having set out from Elim, the whole Israelite community came into the wilderness of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after their departure from the land of Egypt. ^exodus-16-1
+1. Having set out from Elim, the whole Israelite community came into the wilderness of Sin, which is between Elim and Sinai, on the fifteenth day of the second month after their departure from the land of Egypt. ^exodus-16-1
 
-2 Here in the wilderness the whole Israelite community grumbled against Moses and Aaron. ^exodus-16-2
+2. Here in the wilderness the whole Israelite community grumbled against Moses and Aaron. ^exodus-16-2
 
-3 The Israelites said to them, “If only we had died at the LORD’s hand in the land of Egypt, as we sat by our kettles of meat and ate our fill of bread! But you have led us into this wilderness to make this whole assembly die of famine!” ^exodus-16-3
+3. The Israelites said to them, “If only we had died at the LORD’s hand in the land of Egypt, as we sat by our kettles of meat and ate our fill of bread! But you have led us into this wilderness to make this whole assembly die of famine!” ^exodus-16-3
 
 **The Quail and the Manna.**
 
-4 Then the LORD said to Moses: I am going to rain down bread from heaven for you. Each day the people are to go out and gather their daily portion; thus will I test them, to see whether they follow my instructions or not. ^exodus-16-4
+4. Then the LORD said to Moses: I am going to rain down bread from heaven for you. Each day the people are to go out and gather their daily portion; thus will I test them, to see whether they follow my instructions or not. ^exodus-16-4
 
-5 On the sixth day, however, when they prepare what they bring in, let it be twice as much as they gather on the other days. ^exodus-16-5
+5. On the sixth day, however, when they prepare what they bring in, let it be twice as much as they gather on the other days. ^exodus-16-5
 
-6 So Moses and Aaron told all the Israelites, “At evening you will know that it was the LORD who brought you out of the land of Egypt; ^exodus-16-6
+6. So Moses and Aaron told all the Israelites, “At evening you will know that it was the LORD who brought you out of the land of Egypt; ^exodus-16-6
 
-7 and in the morning you will see the glory of the LORD, when he hears your grumbling against him. But who are we that you should grumble against us?” ^exodus-16-7
+7. and in the morning you will see the glory of the LORD, when he hears your grumbling against him. But who are we that you should grumble against us?” ^exodus-16-7
 
-8 And Moses said, “When the LORD gives you meat to eat in the evening and in the morning your fill of bread, and hears the grumbling you utter against him, who then are we? Your grumbling is not against us, but against the LORD.” ^exodus-16-8
+8. And Moses said, “When the LORD gives you meat to eat in the evening and in the morning your fill of bread, and hears the grumbling you utter against him, who then are we? Your grumbling is not against us, but against the LORD.” ^exodus-16-8
 
-9 Then Moses said to Aaron, “Tell the whole Israelite community: Approach the LORD, for he has heard your grumbling.” ^exodus-16-9
+9. Then Moses said to Aaron, “Tell the whole Israelite community: Approach the LORD, for he has heard your grumbling.” ^exodus-16-9
 
-10 But while Aaron was speaking to the whole Israelite community, they turned in the direction of the wilderness, and there the glory of the LORD appeared in the cloud! ^exodus-16-10
+10. But while Aaron was speaking to the whole Israelite community, they turned in the direction of the wilderness, and there the glory of the LORD appeared in the cloud! ^exodus-16-10
 
-11 The LORD said to Moses: ^exodus-16-11
+11. The LORD said to Moses: ^exodus-16-11
 
-12 I have heard the grumbling of the Israelites. Tell them: In the evening twilight you will eat meat, and in the morning you will have your fill of bread, and then you will know that I, the LORD, am your God. ^exodus-16-12
+12. I have heard the grumbling of the Israelites. Tell them: In the evening twilight you will eat meat, and in the morning you will have your fill of bread, and then you will know that I, the LORD, am your God. ^exodus-16-12
 
-13 In the evening, quail came up and covered the camp. In the morning there was a layer of dew all about the camp, ^exodus-16-13
+13. In the evening, quail came up and covered the camp. In the morning there was a layer of dew all about the camp, ^exodus-16-13
 
-14 and when the layer of dew evaporated, fine flakes were on the surface of the wilderness, fine flakes like hoarfrost on the ground. ^exodus-16-14
+14. and when the layer of dew evaporated, fine flakes were on the surface of the wilderness, fine flakes like hoarfrost on the ground. ^exodus-16-14
 
-15 On seeing it, the Israelites asked one another, “What is this?” for they did not know what it was. But Moses told them, “It is the bread which the LORD has given you to eat. ^exodus-16-15
+15. On seeing it, the Israelites asked one another, “What is this?” for they did not know what it was. But Moses told them, “It is the bread which the LORD has given you to eat. ^exodus-16-15
 
 **Regulations Regarding the Manna.**
 
-16 “Now, this is what the LORD has commanded. Gather as much of it as each needs to eat, an omer for each person for as many of you as there are, each of you providing for those in your own tent.” ^exodus-16-16
+16. “Now, this is what the LORD has commanded. Gather as much of it as each needs to eat, an omer for each person for as many of you as there are, each of you providing for those in your own tent.” ^exodus-16-16
 
-17 The Israelites did so. Some gathered a large and some a small amount. ^exodus-16-17
+17. The Israelites did so. Some gathered a large and some a small amount. ^exodus-16-17
 
-18 But when they measured it out by the omer, the one who had gathered a large amount did not have too much, and the one who had gathered a small amount did not have too little. They gathered as much as each needed to eat. ^exodus-16-18
+18. But when they measured it out by the omer, the one who had gathered a large amount did not have too much, and the one who had gathered a small amount did not have too little. They gathered as much as each needed to eat. ^exodus-16-18
 
-19 Moses said to them, “Let no one leave any of it over until morning.” ^exodus-16-19
+19. Moses said to them, “Let no one leave any of it over until morning.” ^exodus-16-19
 
-20 But they did not listen to Moses, and some kept a part of it over until morning, and it became wormy and stank. Therefore Moses was angry with them. ^exodus-16-20
+20. But they did not listen to Moses, and some kept a part of it over until morning, and it became wormy and stank. Therefore Moses was angry with them. ^exodus-16-20
 
-21 Morning after morning they gathered it, as much as each needed to eat; but when the sun grew hot, it melted away. ^exodus-16-21
+21. Morning after morning they gathered it, as much as each needed to eat; but when the sun grew hot, it melted away. ^exodus-16-21
 
-22 On the sixth day they gathered twice as much food, two omers for each person. When all the leaders of the community came and reported this to Moses, ^exodus-16-22
+22. On the sixth day they gathered twice as much food, two omers for each person. When all the leaders of the community came and reported this to Moses, ^exodus-16-22
 
-23 he told them, “That is what the LORD has prescribed. Tomorrow is a day of rest, a holy sabbath of the LORD. Whatever you want to bake, bake; whatever you want to boil, boil; but whatever is left put away and keep until the morning.” ^exodus-16-23
+23. he told them, “That is what the LORD has prescribed. Tomorrow is a day of rest, a holy sabbath of the LORD. Whatever you want to bake, bake; whatever you want to boil, boil; but whatever is left put away and keep until the morning.” ^exodus-16-23
 
-24 When they put it away until the morning, as Moses commanded, it did not stink nor were there worms in it. ^exodus-16-24
+24. When they put it away until the morning, as Moses commanded, it did not stink nor were there worms in it. ^exodus-16-24
 
-25 Moses then said, “Eat it today, for today is the sabbath of the LORD. Today you will not find any in the field. ^exodus-16-25
+25. Moses then said, “Eat it today, for today is the sabbath of the LORD. Today you will not find any in the field. ^exodus-16-25
 
-26 Six days you will gather it, but on the seventh day, the sabbath, it will not be there.” ^exodus-16-26
+26. Six days you will gather it, but on the seventh day, the sabbath, it will not be there.” ^exodus-16-26
 
-27 Still, on the seventh day some of the people went out to gather it, but they did not find any. ^exodus-16-27
+27. Still, on the seventh day some of the people went out to gather it, but they did not find any. ^exodus-16-27
 
-28 Then the LORD said to Moses: How long will you refuse to keep my commandments and my instructions? ^exodus-16-28
+28. Then the LORD said to Moses: How long will you refuse to keep my commandments and my instructions? ^exodus-16-28
 
-29 Take note! The LORD has given you the sabbath. That is why on the sixth day he gives you food for two days. Each of you stay where you are and let no one go out on the seventh day. ^exodus-16-29
+29. Take note! The LORD has given you the sabbath. That is why on the sixth day he gives you food for two days. Each of you stay where you are and let no one go out on the seventh day. ^exodus-16-29
 
-30 After that the people rested on the seventh day. ^exodus-16-30
+30. After that the people rested on the seventh day. ^exodus-16-30
 
-31 The house of Israel named this food manna. It was like coriander seed, white, and it tasted like wafers made with honey. ^exodus-16-31
+31. The house of Israel named this food manna. It was like coriander seed, white, and it tasted like wafers made with honey. ^exodus-16-31
 
-32 Moses said, “This is what the LORD has commanded. Keep a full omer of it for your future generations, so that they may see the food I gave you to eat in the wilderness when I brought you out of the land of Egypt.” ^exodus-16-32
+32. Moses said, “This is what the LORD has commanded. Keep a full omer of it for your future generations, so that they may see the food I gave you to eat in the wilderness when I brought you out of the land of Egypt.” ^exodus-16-32
 
-33 Moses then told Aaron, “Take a jar and put a full omer of manna in it. Then place it before the LORD to keep it for your future generations.” ^exodus-16-33
+33. Moses then told Aaron, “Take a jar and put a full omer of manna in it. Then place it before the LORD to keep it for your future generations.” ^exodus-16-33
 
-34 As the LORD had commanded Moses, Aaron placed it in front of the covenant to keep it. ^exodus-16-34
+34. As the LORD had commanded Moses, Aaron placed it in front of the covenant to keep it. ^exodus-16-34
 
-35 The Israelites ate the manna for forty years, until they came to settled land; they ate the manna until they came to the borders of Canaan. ^exodus-16-35
+35. The Israelites ate the manna for forty years, until they came to settled land; they ate the manna until they came to the borders of Canaan. ^exodus-16-35
 
-36 (An omer is one tenth of an ephah.) ^exodus-16-36
+36. (An omer is one tenth of an ephah.) ^exodus-16-36
 
 \* (16:1) On the fifteenth day of the second month: just one full month after their departure from Egypt. Cf. [12:2], [51]; [Nm 33:3] – [4]. The Septuagint takes the date to be the beginning of the Israelites’ grumbling.
 

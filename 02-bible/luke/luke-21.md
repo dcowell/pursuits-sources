@@ -22,97 +22,97 @@ description: luke-chapter 21
 
 **The Poor Widow’s Contribution.**
 
-1 When he looked up he saw some wealthy people putting their offerings into the treasury ^luke-21-1
+1. When he looked up he saw some wealthy people putting their offerings into the treasury ^luke-21-1
 
-2 and he noticed a poor widow putting in two small coins. ^luke-21-2
+2. and he noticed a poor widow putting in two small coins. ^luke-21-2
 
-3 He said, “I tell you truly, this poor widow put in more than all the rest; ^luke-21-3
+3. He said, “I tell you truly, this poor widow put in more than all the rest; ^luke-21-3
 
-4 for those others have all made offerings from their surplus wealth, but she, from her poverty, has offered her whole livelihood.” ^luke-21-4
+4. for those others have all made offerings from their surplus wealth, but she, from her poverty, has offered her whole livelihood.” ^luke-21-4
 
 **The Destruction of the Temple Foretold.**
 
-5 While some people were speaking about how the temple was adorned with costly stones and votive offerings, he said, ^luke-21-5
+5. While some people were speaking about how the temple was adorned with costly stones and votive offerings, he said, ^luke-21-5
 
-6 “All that you see here—the days will come when there will not be left a stone upon another stone that will not be thrown down.” ^luke-21-6
+6. “All that you see here—the days will come when there will not be left a stone upon another stone that will not be thrown down.” ^luke-21-6
 
 **The Signs of the End.**
 
-7 Then they asked him, “Teacher, when will this happen? And what sign will there be when all these things are about to happen?” ^luke-21-7
+7. Then they asked him, “Teacher, when will this happen? And what sign will there be when all these things are about to happen?” ^luke-21-7
 
-8 He answered, “See that you not be deceived, for many will come in my name, saying, ‘I am he,’ and ‘The time has come.’ Do not follow them! ^luke-21-8
+8. He answered, “See that you not be deceived, for many will come in my name, saying, ‘I am he,’ and ‘The time has come.’ Do not follow them! ^luke-21-8
 
-9 When you hear of wars and insurrections, do not be terrified; for such things must happen first, but it will not immediately be the end.” ^luke-21-9
+9. When you hear of wars and insurrections, do not be terrified; for such things must happen first, but it will not immediately be the end.” ^luke-21-9
 
-10 Then he said to them, “Nation will rise against nation, and kingdom against kingdom. ^luke-21-10
+10. Then he said to them, “Nation will rise against nation, and kingdom against kingdom. ^luke-21-10
 
-11 There will be powerful earthquakes, famines, and plagues from place to place; and awesome sights and mighty signs will come from the sky. ^luke-21-11
+11. There will be powerful earthquakes, famines, and plagues from place to place; and awesome sights and mighty signs will come from the sky. ^luke-21-11
 
 **The Coming Persecution.**
 
-12 “Before all this happens, however, they will seize and persecute you, they will hand you over to the synagogues and to prisons, and they will have you led before kings and governors because of my name. ^luke-21-12
+12. “Before all this happens, however, they will seize and persecute you, they will hand you over to the synagogues and to prisons, and they will have you led before kings and governors because of my name. ^luke-21-12
 
-13 It will lead to your giving testimony. ^luke-21-13
+13. It will lead to your giving testimony. ^luke-21-13
 
-14 Remember, you are not to prepare your defense beforehand, ^luke-21-14
+14. Remember, you are not to prepare your defense beforehand, ^luke-21-14
 
-15 for I myself shall give you a wisdom in speaking that all your adversaries will be powerless to resist or refute. ^luke-21-15
+15. for I myself shall give you a wisdom in speaking that all your adversaries will be powerless to resist or refute. ^luke-21-15
 
-16 You will even be handed over by parents, brothers, relatives, and friends, and they will put some of you to death. ^luke-21-16
+16. You will even be handed over by parents, brothers, relatives, and friends, and they will put some of you to death. ^luke-21-16
 
-17 You will be hated by all because of my name, ^luke-21-17
+17. You will be hated by all because of my name, ^luke-21-17
 
-18 but not a hair on your head will be destroyed. ^luke-21-18
+18. but not a hair on your head will be destroyed. ^luke-21-18
 
-19 By your perseverance you will secure your lives. ^luke-21-19
+19. By your perseverance you will secure your lives. ^luke-21-19
 
 **The Great Tribulation.**
 
-20 “When you see Jerusalem surrounded by armies, know that its desolation is at hand. ^luke-21-20
+20. “When you see Jerusalem surrounded by armies, know that its desolation is at hand. ^luke-21-20
 
-21 Then those in Judea must flee to the mountains. Let those within the city escape from it, and let those in the countryside not enter the city, ^luke-21-21
+21. Then those in Judea must flee to the mountains. Let those within the city escape from it, and let those in the countryside not enter the city, ^luke-21-21
 
-22 for these days are the time of punishment when all the scriptures are fulfilled. ^luke-21-22
+22. for these days are the time of punishment when all the scriptures are fulfilled. ^luke-21-22
 
-23 Woe to pregnant women and nursing mothers in those days, for a terrible calamity will come upon the earth and a wrathful judgment upon this people. ^luke-21-23
+23. Woe to pregnant women and nursing mothers in those days, for a terrible calamity will come upon the earth and a wrathful judgment upon this people. ^luke-21-23
 
-24 They will fall by the edge of the sword and be taken as captives to all the Gentiles; and Jerusalem will be trampled underfoot by the Gentiles until the times of the Gentiles are fulfilled. ^luke-21-24
+24. They will fall by the edge of the sword and be taken as captives to all the Gentiles; and Jerusalem will be trampled underfoot by the Gentiles until the times of the Gentiles are fulfilled. ^luke-21-24
 
 **The Coming of the Son of Man.**
 
-25 “There will be signs in the sun, the moon, and the stars, and on earth nations will be in dismay, perplexed by the roaring of the sea and the waves. ^luke-21-25
+25. “There will be signs in the sun, the moon, and the stars, and on earth nations will be in dismay, perplexed by the roaring of the sea and the waves. ^luke-21-25
 
-26 People will die of fright in anticipation of what is coming upon the world, for the powers of the heavens will be shaken. ^luke-21-26
+26. People will die of fright in anticipation of what is coming upon the world, for the powers of the heavens will be shaken. ^luke-21-26
 
-27 And then they will see the Son of Man coming in a cloud with power and great glory. ^luke-21-27
+27. And then they will see the Son of Man coming in a cloud with power and great glory. ^luke-21-27
 
-28 But when these signs begin to happen, stand erect and raise your heads because your redemption is at hand.” ^luke-21-28
+28. But when these signs begin to happen, stand erect and raise your heads because your redemption is at hand.” ^luke-21-28
 
 **The Lesson of the Fig Tree.**
 
-29 He taught them a lesson. “Consider the fig tree and all the other trees. ^luke-21-29
+29. He taught them a lesson. “Consider the fig tree and all the other trees. ^luke-21-29
 
-30 When their buds burst open, you see for yourselves and know that summer is now near; ^luke-21-30
+30. When their buds burst open, you see for yourselves and know that summer is now near; ^luke-21-30
 
-31 in the same way, when you see these things happening, know that the kingdom of God is near. ^luke-21-31
+31. in the same way, when you see these things happening, know that the kingdom of God is near. ^luke-21-31
 
-32 Amen, I say to you, this generation will not pass away until all these things have taken place. ^luke-21-32
+32. Amen, I say to you, this generation will not pass away until all these things have taken place. ^luke-21-32
 
-33 Heaven and earth will pass away, but my words will not pass away. ^luke-21-33
+33. Heaven and earth will pass away, but my words will not pass away. ^luke-21-33
 
 **Exhortation to Be Vigilant.**
 
-34 “Beware that your hearts do not become drowsy from carousing and drunkenness and the anxieties of daily life, and that day catch you by surprise ^luke-21-34
+34. “Beware that your hearts do not become drowsy from carousing and drunkenness and the anxieties of daily life, and that day catch you by surprise ^luke-21-34
 
-35 like a trap. For that day will assault everyone who lives on the face of the earth. ^luke-21-35
+35. like a trap. For that day will assault everyone who lives on the face of the earth. ^luke-21-35
 
-36 Be vigilant at all times and pray that you have the strength to escape the tribulations that are imminent and to stand before the Son of Man.” ^luke-21-36
+36. Be vigilant at all times and pray that you have the strength to escape the tribulations that are imminent and to stand before the Son of Man.” ^luke-21-36
 
 **Ministry in Jerusalem.**
 
-37 During the day, Jesus was teaching in the temple area, but at night he would leave and stay at the place called the Mount of Olives. ^luke-21-37
+37. During the day, Jesus was teaching in the temple area, but at night he would leave and stay at the place called the Mount of Olives. ^luke-21-37
 
-38 And all the people would get up early each morning to listen to him in the temple area. ^luke-21-38
+38. And all the people would get up early each morning to listen to him in the temple area. ^luke-21-38
 
 \* (21:1] – [4) The widow is another example of the poor ones in this gospel whose detachment from material possessions and dependence on God leads to their blessedness (([[luke-06||Lk 6]]:20]). Her simple offering provides a striking contrast to the pride and pretentiousness of the scribes denounced in the preceding section (([[luke-20|Lk 20]]:45] – [47]). The story is taken from ([[mark-12|Mk 12]]:41] – [44].
 

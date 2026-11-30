@@ -22,59 +22,59 @@ description: Philippians, Chapter 3
 
 **Concluding Admonitions.**
 
-1 Finally, my brothers, rejoice in the Lord. Writing the same things to you is no burden for me but is a safeguard for you. ^philippians-03-1
+1. Finally, my brothers, rejoice in the Lord. Writing the same things to you is no burden for me but is a safeguard for you. ^philippians-03-1
 
 # V. Polemic: Righteousness and the Goal in Christ
 
 **Against Legalistic Teachers.**
 
-2 Beware of the dogs! Beware of the evil workers! Beware of the mutilation! ^philippians-03-2
+2. Beware of the dogs! Beware of the evil workers! Beware of the mutilation! ^philippians-03-2
 
-3 For we are the circumcision, we who worship through the Spirit of God, who boast in Christ Jesus and do not put our confidence in flesh, ^philippians-03-3
+3. For we are the circumcision, we who worship through the Spirit of God, who boast in Christ Jesus and do not put our confidence in flesh, ^philippians-03-3
 
-4 although I myself have grounds for confidence even in the flesh. ^philippians-03-4
+4. although I myself have grounds for confidence even in the flesh. ^philippians-03-4
 
 **Paul’s Autobiography.**If anyone else thinks he can be confident in flesh, all the more can I.
 
-5 Circumcised on the eighth day, of the race of Israel, of the tribe of Benjamin, a Hebrew of Hebrew parentage, in observance of the law a Pharisee, ^philippians-03-5
+5. Circumcised on the eighth day, of the race of Israel, of the tribe of Benjamin, a Hebrew of Hebrew parentage, in observance of the law a Pharisee, ^philippians-03-5
 
-6 in zeal I persecuted the church, in righteousness based on the law I was blameless. ^philippians-03-6
+6. in zeal I persecuted the church, in righteousness based on the law I was blameless. ^philippians-03-6
 
 **Righteousness from God.**
 
-7 \[But\] whatever gains I had, these I have come to consider a loss because of Christ. ^philippians-03-7
+7. \[But\] whatever gains I had, these I have come to consider a loss because of Christ. ^philippians-03-7
 
-8 More than that, I even consider everything as a loss because of the supreme good of knowing Christ Jesus my Lord. For his sake I have accepted the loss of all things and I consider them so much rubbish, that I may gain Christ ^philippians-03-8
+8. More than that, I even consider everything as a loss because of the supreme good of knowing Christ Jesus my Lord. For his sake I have accepted the loss of all things and I consider them so much rubbish, that I may gain Christ ^philippians-03-8
 
-9 and be found in him, not having any righteousness of my own based on the law but that which comes through faith in Christ, the righteousness from God, depending on faith ^philippians-03-9
+9. and be found in him, not having any righteousness of my own based on the law but that which comes through faith in Christ, the righteousness from God, depending on faith ^philippians-03-9
 
-10 to know him and the power of his resurrection and \[the\] sharing of his sufferings by being conformed to his death, ^philippians-03-10
+10. to know him and the power of his resurrection and \[the\] sharing of his sufferings by being conformed to his death, ^philippians-03-10
 
-11 if somehow I may attain the resurrection from the dead. ^philippians-03-11
+11. if somehow I may attain the resurrection from the dead. ^philippians-03-11
 
 **Forward in Christ.**
 
-12 It is not that I have already taken hold of it or have already attained perfect maturity, but I continue my pursuit in hope that I may possess it, since I have indeed been taken possession of by Christ \[Jesus\]. ^philippians-03-12
+12. It is not that I have already taken hold of it or have already attained perfect maturity, but I continue my pursuit in hope that I may possess it, since I have indeed been taken possession of by Christ \[Jesus\]. ^philippians-03-12
 
-13 Brothers, I for my part do not consider myself to have taken possession. Just one thing: forgetting what lies behind but straining forward to what lies ahead, ^philippians-03-13
+13. Brothers, I for my part do not consider myself to have taken possession. Just one thing: forgetting what lies behind but straining forward to what lies ahead, ^philippians-03-13
 
-14 I continue my pursuit toward the goal, the prize of God’s upward calling, in Christ Jesus. ^philippians-03-14
+14. I continue my pursuit toward the goal, the prize of God’s upward calling, in Christ Jesus. ^philippians-03-14
 
-15 Let us, then, who are “perfectly mature” adopt this attitude. And if you have a different attitude, this too God will reveal to you. ^philippians-03-15
+15. Let us, then, who are “perfectly mature” adopt this attitude. And if you have a different attitude, this too God will reveal to you. ^philippians-03-15
 
-16 Only, with regard to what we have attained, continue on the same course. ^philippians-03-16
+16. Only, with regard to what we have attained, continue on the same course. ^philippians-03-16
 
 **Wrong Conduct and Our Goal.**
 
-17 Join with others in being imitators of me, brothers, and observe those who thus conduct themselves according to the model you have in us. ^philippians-03-17
+17. Join with others in being imitators of me, brothers, and observe those who thus conduct themselves according to the model you have in us. ^philippians-03-17
 
-18 For many, as I have often told you and now tell you even in tears, conduct themselves as enemies of the cross of Christ. ^philippians-03-18
+18. For many, as I have often told you and now tell you even in tears, conduct themselves as enemies of the cross of Christ. ^philippians-03-18
 
-19 Their end is destruction. Their God is their stomach; their glory is in their “shame.” Their minds are occupied with earthly things. ^philippians-03-19
+19. Their end is destruction. Their God is their stomach; their glory is in their “shame.” Their minds are occupied with earthly things. ^philippians-03-19
 
-20 But our citizenship is in heaven, and from it we also await a savior, the Lord Jesus Christ. ^philippians-03-20
+20. But our citizenship is in heaven, and from it we also await a savior, the Lord Jesus Christ. ^philippians-03-20
 
-21 He will change our lowly body to conform with his glorified body by the power that enables him also to bring all things into subjection to himself. ^philippians-03-21
+21. He will change our lowly body to conform with his glorified body by the power that enables him also to bring all things into subjection to himself. ^philippians-03-21
 
 \* (3:1) Finally…rejoice: the adverb often signals the close of a letter; cf. [Phil 4:8]; [2 Cor 13:11]. While the verb could also be translated “good-bye” or “farewell,” although it is never so used in Greek epistolography, the theme of joy has been frequent in the letter ([Phil 1:18]; [2:2], [18]); note also [Phil 4:4] and the addition of “always” there as evidence for the meaning “rejoice.” To write the same things may refer to what Paul has previously taught in Philippi or to what he has just written or to what follows.
 

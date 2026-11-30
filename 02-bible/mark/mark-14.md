@@ -22,169 +22,169 @@ description: Mark, Chapter 14
 
 **The Conspiracy Against Jesus.**
 
-1 The Passover and the Feast of Unleavened Bread were to take place in two days’ time. So the chief priests and the scribes were seeking a way to arrest him by treachery and put him to death. ^mark-14-1
+1. The Passover and the Feast of Unleavened Bread were to take place in two days’ time. So the chief priests and the scribes were seeking a way to arrest him by treachery and put him to death. ^mark-14-1
 
-2 They said, “Not during the festival, for fear that there may be a riot among the people.” ^mark-14-2
+2. They said, “Not during the festival, for fear that there may be a riot among the people.” ^mark-14-2
 
 **The Anointing at Bethany.**
 
-3 When he was in Bethany reclining at table in the house of Simon the leper, a woman came with an alabaster jar of perfumed oil, costly genuine spikenard. She broke the alabaster jar and poured it on his head. ^mark-14-3
+3. When he was in Bethany reclining at table in the house of Simon the leper, a woman came with an alabaster jar of perfumed oil, costly genuine spikenard. She broke the alabaster jar and poured it on his head. ^mark-14-3
 
-4 There were some who were indignant. “Why has there been this waste of perfumed oil? ^mark-14-4
+4. There were some who were indignant. “Why has there been this waste of perfumed oil? ^mark-14-4
 
-5 It could have been sold for more than three hundred days’ wages and the money given to the poor.” They were infuriated with her. ^mark-14-5
+5. It could have been sold for more than three hundred days’ wages and the money given to the poor.” They were infuriated with her. ^mark-14-5
 
-6 Jesus said, “Let her alone. Why do you make trouble for her? She has done a good thing for me. ^mark-14-6
+6. Jesus said, “Let her alone. Why do you make trouble for her? She has done a good thing for me. ^mark-14-6
 
-7 The poor you will always have with you, and whenever you wish you can do good to them, but you will not always have me. ^mark-14-7
+7. The poor you will always have with you, and whenever you wish you can do good to them, but you will not always have me. ^mark-14-7
 
-8 She has done what she could. She has anticipated anointing my body for burial. ^mark-14-8
+8. She has done what she could. She has anticipated anointing my body for burial. ^mark-14-8
 
-9 Amen, I say to you, wherever the gospel is proclaimed to the whole world, what she has done will be told in memory of her.” ^mark-14-9
+9. Amen, I say to you, wherever the gospel is proclaimed to the whole world, what she has done will be told in memory of her.” ^mark-14-9
 
 **The Betrayal by Judas.**
 
-10 Then Judas Iscariot, one of the Twelve, went off to the chief priests to hand him over to them. ^mark-14-10
+10. Then Judas Iscariot, one of the Twelve, went off to the chief priests to hand him over to them. ^mark-14-10
 
-11 When they heard him they were pleased and promised to pay him money. Then he looked for an opportunity to hand him over. ^mark-14-11
+11. When they heard him they were pleased and promised to pay him money. Then he looked for an opportunity to hand him over. ^mark-14-11
 
 **Preparations for the Passover.**
 
-12 On the first day of the Feast of Unleavened Bread, when they sacrificed the Passover lamb, his disciples said to him, “Where do you want us to go and prepare for you to eat the Passover?” ^mark-14-12
+12. On the first day of the Feast of Unleavened Bread, when they sacrificed the Passover lamb, his disciples said to him, “Where do you want us to go and prepare for you to eat the Passover?” ^mark-14-12
 
-13 He sent two of his disciples and said to them, “Go into the city and a man will meet you, carrying a jar of water. Follow him. ^mark-14-13
+13. He sent two of his disciples and said to them, “Go into the city and a man will meet you, carrying a jar of water. Follow him. ^mark-14-13
 
-14 Wherever he enters, say to the master of the house, ‘The Teacher says, “Where is my guest room where I may eat the Passover with my disciples?”’ ^mark-14-14
+14. Wherever he enters, say to the master of the house, ‘The Teacher says, “Where is my guest room where I may eat the Passover with my disciples?”’ ^mark-14-14
 
-15 Then he will show you a large upper room furnished and ready. Make the preparations for us there.” ^mark-14-15
+15. Then he will show you a large upper room furnished and ready. Make the preparations for us there.” ^mark-14-15
 
-16 The disciples then went off, entered the city, and found it just as he had told them; and they prepared the Passover. ^mark-14-16
+16. The disciples then went off, entered the city, and found it just as he had told them; and they prepared the Passover. ^mark-14-16
 
 **The Betrayer.**
 
-17 When it was evening, he came with the Twelve. ^mark-14-17
+17. When it was evening, he came with the Twelve. ^mark-14-17
 
-18 And as they reclined at table and were eating, Jesus said, “Amen, I say to you, one of you will betray me, one who is eating with me.” ^mark-14-18
+18. And as they reclined at table and were eating, Jesus said, “Amen, I say to you, one of you will betray me, one who is eating with me.” ^mark-14-18
 
-19 They began to be distressed and to say to him, one by one, “Surely it is not I?” ^mark-14-19
+19. They began to be distressed and to say to him, one by one, “Surely it is not I?” ^mark-14-19
 
-20 He said to them, “One of the Twelve, the one who dips with me into the dish. ^mark-14-20
+20. He said to them, “One of the Twelve, the one who dips with me into the dish. ^mark-14-20
 
-21 For the Son of Man indeed goes, as it is written of him, but woe to that man by whom the Son of Man is betrayed. It would be better for that man if he had never been born.” ^mark-14-21
+21. For the Son of Man indeed goes, as it is written of him, but woe to that man by whom the Son of Man is betrayed. It would be better for that man if he had never been born.” ^mark-14-21
 
 **The Lord’s Supper.**
 
-22 While they were eating, he took bread, said the blessing, broke it, and gave it to them, and said, “Take it; this is my body.” ^mark-14-22
+22. While they were eating, he took bread, said the blessing, broke it, and gave it to them, and said, “Take it; this is my body.” ^mark-14-22
 
-23 Then he took a cup, gave thanks, and gave it to them, and they all drank from it. ^mark-14-23
+23. Then he took a cup, gave thanks, and gave it to them, and they all drank from it. ^mark-14-23
 
-24 He said to them, “This is my blood of the covenant, which will be shed for many. ^mark-14-24
+24. He said to them, “This is my blood of the covenant, which will be shed for many. ^mark-14-24
 
-25 Amen, I say to you, I shall not drink again the fruit of the vine until the day when I drink it new in the kingdom of God.” ^mark-14-25
+25. Amen, I say to you, I shall not drink again the fruit of the vine until the day when I drink it new in the kingdom of God.” ^mark-14-25
 
-26 Then, after singing a hymn, they went out to the Mount of Olives. ^mark-14-26
+26. Then, after singing a hymn, they went out to the Mount of Olives. ^mark-14-26
 
 **Peter’s Denial Foretold.**
 
-27 Then Jesus said to them, “All of you will have your faith shaken, for it is written:<br>‘I will strike the shepherd,<br>and the sheep will be dispersed.’ ^mark-14-27
+27. Then Jesus said to them, “All of you will have your faith shaken, for it is written:<br>‘I will strike the shepherd,<br>and the sheep will be dispersed.’ ^mark-14-27
 
-28 But after I have been raised up, I shall go before you to Galilee.” ^mark-14-28
+28. But after I have been raised up, I shall go before you to Galilee.” ^mark-14-28
 
-29 Peter said to him, “Even though all should have their faith shaken, mine will not be.” ^mark-14-29
+29. Peter said to him, “Even though all should have their faith shaken, mine will not be.” ^mark-14-29
 
-30 Then Jesus said to him, “Amen, I say to you, this very night before the cock crows twice you will deny me three times.” ^mark-14-30
+30. Then Jesus said to him, “Amen, I say to you, this very night before the cock crows twice you will deny me three times.” ^mark-14-30
 
-31 But he vehemently replied, “Even though I should have to die with you, I will not deny you.” And they all spoke similarly. ^mark-14-31
+31. But he vehemently replied, “Even though I should have to die with you, I will not deny you.” And they all spoke similarly. ^mark-14-31
 
 **The Agony in the Garden.**
 
-32 Then they came to a place named Gethsemane, and he said to his disciples, “Sit here while I pray.” ^mark-14-32
+32. Then they came to a place named Gethsemane, and he said to his disciples, “Sit here while I pray.” ^mark-14-32
 
-33 He took with him Peter, James, and John, and began to be troubled and distressed. ^mark-14-33
+33. He took with him Peter, James, and John, and began to be troubled and distressed. ^mark-14-33
 
-34 Then he said to them, “My soul is sorrowful even to death. Remain here and keep watch.” ^mark-14-34
+34. Then he said to them, “My soul is sorrowful even to death. Remain here and keep watch.” ^mark-14-34
 
-35 He advanced a little and fell to the ground and prayed that if it were possible the hour might pass by him; ^mark-14-35
+35. He advanced a little and fell to the ground and prayed that if it were possible the hour might pass by him; ^mark-14-35
 
-36 he said, “Abba, Father, all things are possible to you. Take this cup away from me, but not what I will but what you will.” ^mark-14-36
+36. he said, “Abba, Father, all things are possible to you. Take this cup away from me, but not what I will but what you will.” ^mark-14-36
 
-37 When he returned he found them asleep. He said to Peter, “Simon, are you asleep? Could you not keep watch for one hour? ^mark-14-37
+37. When he returned he found them asleep. He said to Peter, “Simon, are you asleep? Could you not keep watch for one hour? ^mark-14-37
 
-38 Watch and pray that you may not undergo the test. The spirit is willing but the flesh is weak.” ^mark-14-38
+38. Watch and pray that you may not undergo the test. The spirit is willing but the flesh is weak.” ^mark-14-38
 
-39 Withdrawing again, he prayed, saying the same thing. ^mark-14-39
+39. Withdrawing again, he prayed, saying the same thing. ^mark-14-39
 
-40 Then he returned once more and found them asleep, for they could not keep their eyes open and did not know what to answer him. ^mark-14-40
+40. Then he returned once more and found them asleep, for they could not keep their eyes open and did not know what to answer him. ^mark-14-40
 
-41 He returned a third time and said to them, “Are you still sleeping and taking your rest? It is enough. The hour has come. Behold, the Son of Man is to be handed over to sinners. ^mark-14-41
+41. He returned a third time and said to them, “Are you still sleeping and taking your rest? It is enough. The hour has come. Behold, the Son of Man is to be handed over to sinners. ^mark-14-41
 
-42 Get up, let us go. See, my betrayer is at hand.” ^mark-14-42
+42. Get up, let us go. See, my betrayer is at hand.” ^mark-14-42
 
 **The Betrayal and Arrest of Jesus.**
 
-43 Then, while he was still speaking, Judas, one of the Twelve, arrived, accompanied by a crowd with swords and clubs who had come from the chief priests, the scribes, and the elders. ^mark-14-43
+43. Then, while he was still speaking, Judas, one of the Twelve, arrived, accompanied by a crowd with swords and clubs who had come from the chief priests, the scribes, and the elders. ^mark-14-43
 
-44 His betrayer had arranged a signal with them, saying, “The man I shall kiss is the one; arrest him and lead him away securely.” ^mark-14-44
+44. His betrayer had arranged a signal with them, saying, “The man I shall kiss is the one; arrest him and lead him away securely.” ^mark-14-44
 
-45 He came and immediately went over to him and said, “Rabbi.” And he kissed him. ^mark-14-45
+45. He came and immediately went over to him and said, “Rabbi.” And he kissed him. ^mark-14-45
 
-46 At this they laid hands on him and arrested him. ^mark-14-46
+46. At this they laid hands on him and arrested him. ^mark-14-46
 
-47 One of the bystanders drew his sword, struck the high priest’s servant, and cut off his ear. ^mark-14-47
+47. One of the bystanders drew his sword, struck the high priest’s servant, and cut off his ear. ^mark-14-47
 
-48 Jesus said to them in reply, “Have you come out as against a robber, with swords and clubs, to seize me? ^mark-14-48
+48. Jesus said to them in reply, “Have you come out as against a robber, with swords and clubs, to seize me? ^mark-14-48
 
-49 Day after day I was with you teaching in the temple area, yet you did not arrest me; but that the scriptures may be fulfilled.” ^mark-14-49
+49. Day after day I was with you teaching in the temple area, yet you did not arrest me; but that the scriptures may be fulfilled.” ^mark-14-49
 
-50 And they all left him and fled. ^mark-14-50
+50. And they all left him and fled. ^mark-14-50
 
-51 Now a young man followed him wearing nothing but a linen cloth about his body. They seized him, ^mark-14-51
+51. Now a young man followed him wearing nothing but a linen cloth about his body. They seized him, ^mark-14-51
 
-52 but he left the cloth behind and ran off naked. ^mark-14-52
+52. but he left the cloth behind and ran off naked. ^mark-14-52
 
 **Jesus Before the Sanhedrin.**
 
-53 They led Jesus away to the high priest, and all the chief priests and the elders and the scribes came together. ^mark-14-53
+53. They led Jesus away to the high priest, and all the chief priests and the elders and the scribes came together. ^mark-14-53
 
-54 Peter followed him at a distance into the high priest’s courtyard and was seated with the guards, warming himself at the fire. ^mark-14-54
+54. Peter followed him at a distance into the high priest’s courtyard and was seated with the guards, warming himself at the fire. ^mark-14-54
 
-55 The chief priests and the entire Sanhedrin kept trying to obtain testimony against Jesus in order to put him to death, but they found none. ^mark-14-55
+55. The chief priests and the entire Sanhedrin kept trying to obtain testimony against Jesus in order to put him to death, but they found none. ^mark-14-55
 
-56 Many gave false witness against him, but their testimony did not agree. ^mark-14-56
+56. Many gave false witness against him, but their testimony did not agree. ^mark-14-56
 
-57 Some took the stand and testified falsely against him, alleging, ^mark-14-57
+57. Some took the stand and testified falsely against him, alleging, ^mark-14-57
 
-58 “We heard him say, ‘I will destroy this temple made with hands and within three days I will build another not made with hands.’” ^mark-14-58
+58. “We heard him say, ‘I will destroy this temple made with hands and within three days I will build another not made with hands.’” ^mark-14-58
 
-59 Even so their testimony did not agree. ^mark-14-59
+59. Even so their testimony did not agree. ^mark-14-59
 
-60 The high priest rose before the assembly and questioned Jesus, saying, “Have you no answer? What are these men testifying against you?” ^mark-14-60
+60. The high priest rose before the assembly and questioned Jesus, saying, “Have you no answer? What are these men testifying against you?” ^mark-14-60
 
-61 But he was silent and answered nothing. Again the high priest asked him and said to him, “Are you the Messiah, the son of the Blessed One?” ^mark-14-61
+61. But he was silent and answered nothing. Again the high priest asked him and said to him, “Are you the Messiah, the son of the Blessed One?” ^mark-14-61
 
-62 Then Jesus answered, “I am;<br>and ‘you will see the Son of Man<br>seated at the right hand of the Power<br>and coming with the clouds of heaven.’” ^mark-14-62
+62. Then Jesus answered, “I am;<br>and ‘you will see the Son of Man<br>seated at the right hand of the Power<br>and coming with the clouds of heaven.’” ^mark-14-62
 
-63 At that the high priest tore his garments and said, “What further need have we of witnesses? ^mark-14-63
+63. At that the high priest tore his garments and said, “What further need have we of witnesses? ^mark-14-63
 
-64 You have heard the blasphemy. What do you think?” They all condemned him as deserving to die. ^mark-14-64
+64. You have heard the blasphemy. What do you think?” They all condemned him as deserving to die. ^mark-14-64
 
-65 Some began to spit on him. They blindfolded him and struck him and said to him, “Prophesy!” And the guards greeted him with blows. ^mark-14-65
+65. Some began to spit on him. They blindfolded him and struck him and said to him, “Prophesy!” And the guards greeted him with blows. ^mark-14-65
 
 **Peter’s Denial of Jesus.**
 
-66 While Peter was below in the courtyard, one of the high priest’s maids came along. ^mark-14-66
+66. While Peter was below in the courtyard, one of the high priest’s maids came along. ^mark-14-66
 
-67 Seeing Peter warming himself, she looked intently at him and said, “You too were with the Nazarene, Jesus.” ^mark-14-67
+67. Seeing Peter warming himself, she looked intently at him and said, “You too were with the Nazarene, Jesus.” ^mark-14-67
 
-68 But he denied it saying, “I neither know nor understand what you are talking about.” So he went out into the outer court. \[Then the cock crowed.\] ^mark-14-68
+68. But he denied it saying, “I neither know nor understand what you are talking about.” So he went out into the outer court. \[Then the cock crowed.\] ^mark-14-68
 
-69 The maid saw him and began again to say to the bystanders, “This man is one of them.” ^mark-14-69
+69. The maid saw him and began again to say to the bystanders, “This man is one of them.” ^mark-14-69
 
-70 Once again he denied it. A little later the bystanders said to Peter once more, “Surely you are one of them; for you too are a Galilean.” ^mark-14-70
+70. Once again he denied it. A little later the bystanders said to Peter once more, “Surely you are one of them; for you too are a Galilean.” ^mark-14-70
 
-71 He began to curse and to swear, “I do not know this man about whom you are talking.” ^mark-14-71
+71. He began to curse and to swear, “I do not know this man about whom you are talking.” ^mark-14-71
 
-72 And immediately a cock crowed a second time. Then Peter remembered the word that Jesus had said to him, “Before the cock crows twice you will deny me three times.” He broke down and wept. ^mark-14-72
+72. And immediately a cock crowed a second time. Then Peter remembered the word that Jesus had said to him, “Before the cock crows twice you will deny me three times.” He broke down and wept. ^mark-14-72
 
 \* (14:1] – [16:8) In the movement of Mark’s gospel the cross is depicted as Jesus’ way to glory in accordance with the divine will. Thus the passion narrative is seen as the climax of Jesus’ ministry.
 

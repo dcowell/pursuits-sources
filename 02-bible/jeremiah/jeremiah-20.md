@@ -20,43 +20,43 @@ description: Jeremiah, Chapter 20
 
 ## Chapter 20
 
-1 Now the priest Pashhur, son of Immer, chief officer in the house of the LORD, heard Jeremiah prophesying these things. ^jeremiah-20-1
+1. Now the priest Pashhur, son of Immer, chief officer in the house of the LORD, heard Jeremiah prophesying these things. ^jeremiah-20-1
 
-2 So he struck the prophet and put him in the stocks at the upper Gate of Benjamin in the house of the LORD. ^jeremiah-20-2
+2. So he struck the prophet and put him in the stocks at the upper Gate of Benjamin in the house of the LORD. ^jeremiah-20-2
 
-3 The next morning, after Pashhur had released Jeremiah from the stocks, the prophet said to him: “Instead of Pashhur, the LORD names you ‘Terror on every side.’ ^jeremiah-20-3
+3. The next morning, after Pashhur had released Jeremiah from the stocks, the prophet said to him: “Instead of Pashhur, the LORD names you ‘Terror on every side.’ ^jeremiah-20-3
 
-4 For thus says the LORD: Indeed, I will hand you over to terror, you and all your friends. Your own eyes shall see them fall by the sword of their enemies. All Judah I will hand over to the power of the king of Babylon, who shall take them captive to Babylon or strike them down with the sword. ^jeremiah-20-4
+4. For thus says the LORD: Indeed, I will hand you over to terror, you and all your friends. Your own eyes shall see them fall by the sword of their enemies. All Judah I will hand over to the power of the king of Babylon, who shall take them captive to Babylon or strike them down with the sword. ^jeremiah-20-4
 
-5 All the wealth of this city, all its resources and its valuables, all the treasures of the kings of Judah, I will hand over to their enemies, who will plunder it and carry it away to Babylon. ^jeremiah-20-5
+5. All the wealth of this city, all its resources and its valuables, all the treasures of the kings of Judah, I will hand over to their enemies, who will plunder it and carry it away to Babylon. ^jeremiah-20-5
 
-6 You, Pashhur, and all the members of your household shall go into exile. To Babylon you shall go; there you shall die and be buried, you and all your friends, because you have prophesied lies to them.” ^jeremiah-20-6
+6. You, Pashhur, and all the members of your household shall go into exile. To Babylon you shall go; there you shall die and be buried, you and all your friends, because you have prophesied lies to them.” ^jeremiah-20-6
 
 ### Jeremiah’s Interior Crisis
 
-7 You seduced me, LORD, and I let myself be seduced;<br>you were too strong for me, and you prevailed.<br>All day long I am an object of laughter;<br>everyone mocks me. ^jeremiah-20-7
+7. You seduced me, LORD, and I let myself be seduced;<br>you were too strong for me, and you prevailed.<br>All day long I am an object of laughter;<br>everyone mocks me. ^jeremiah-20-7
 
-8 Whenever I speak, I must cry out,<br>violence and outrage I proclaim;<br>The word of the LORD has brought me<br>reproach and derision all day long. ^jeremiah-20-8
+8. Whenever I speak, I must cry out,<br>violence and outrage I proclaim;<br>The word of the LORD has brought me<br>reproach and derision all day long. ^jeremiah-20-8
 
-9 I say I will not mention him,<br>I will no longer speak in his name.<br>But then it is as if fire is burning in my heart,<br>imprisoned in my bones;<br>I grow weary holding back,<br>I cannot! ^jeremiah-20-9
+9. I say I will not mention him,<br>I will no longer speak in his name.<br>But then it is as if fire is burning in my heart,<br>imprisoned in my bones;<br>I grow weary holding back,<br>I cannot! ^jeremiah-20-9
 
-10 Yes, I hear the whisperings of many:<br>“Terror on every side!<br>Denounce! let us denounce him!”<br>All those who were my friends<br>are on the watch for any misstep of mine.<br>“Perhaps he can be tricked; then we will prevail,<br>and take our revenge on him.” ^jeremiah-20-10
+10. Yes, I hear the whisperings of many:<br>“Terror on every side!<br>Denounce! let us denounce him!”<br>All those who were my friends<br>are on the watch for any misstep of mine.<br>“Perhaps he can be tricked; then we will prevail,<br>and take our revenge on him.” ^jeremiah-20-10
 
-11 But the LORD is with me, like a mighty champion:<br>my persecutors will stumble, they will not prevail.<br>In their failure they will be put to utter shame,<br>to lasting, unforgettable confusion. ^jeremiah-20-11
+11. But the LORD is with me, like a mighty champion:<br>my persecutors will stumble, they will not prevail.<br>In their failure they will be put to utter shame,<br>to lasting, unforgettable confusion. ^jeremiah-20-11
 
-12 LORD of hosts, you test the just,<br>you see mind and heart,<br>Let me see the vengeance you take on them,<br>for to you I have entrusted my cause. ^jeremiah-20-12
+12. LORD of hosts, you test the just,<br>you see mind and heart,<br>Let me see the vengeance you take on them,<br>for to you I have entrusted my cause. ^jeremiah-20-12
 
-13 Sing to the LORD,<br>praise the LORD,<br>For he has rescued the life of the poor<br>from the power of the evildoers! ^jeremiah-20-13
+13. Sing to the LORD,<br>praise the LORD,<br>For he has rescued the life of the poor<br>from the power of the evildoers! ^jeremiah-20-13
 
-14 Cursed be the day<br>on which I was born!<br>May the day my mother gave me birth<br>never be blessed! ^jeremiah-20-14
+14. Cursed be the day<br>on which I was born!<br>May the day my mother gave me birth<br>never be blessed! ^jeremiah-20-14
 
-15 Cursed be the one who brought the news<br>to my father,<br>“A child, a son, has been born to you!”<br>filling him with great joy. ^jeremiah-20-15
+15. Cursed be the one who brought the news<br>to my father,<br>“A child, a son, has been born to you!”<br>filling him with great joy. ^jeremiah-20-15
 
-16 Let that man be like the cities<br>which the LORD relentlessly overthrew;<br>Let him hear war cries in the morning,<br>battle alarms at noonday, ^jeremiah-20-16
+16. Let that man be like the cities<br>which the LORD relentlessly overthrew;<br>Let him hear war cries in the morning,<br>battle alarms at noonday, ^jeremiah-20-16
 
-17 because he did not kill me in the womb!<br>Then my mother would have been my grave,<br>her womb confining me forever. ^jeremiah-20-17
+17. because he did not kill me in the womb!<br>Then my mother would have been my grave,<br>her womb confining me forever. ^jeremiah-20-17
 
-18 Why did I come forth from the womb,<br>to see sorrow and pain,<br>to end my days in shame? ^jeremiah-20-18
+18. Why did I come forth from the womb,<br>to see sorrow and pain,<br>to end my days in shame? ^jeremiah-20-18
 
 \* (20:1) Chief officer in the house of the LORD: head of the Temple police; cf. [29:26]. By entering the Temple court ([19:14]), Jeremiah had put himself under Pashhur’s jurisdiction.
 

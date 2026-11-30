@@ -22,119 +22,119 @@ description: Matthew, Chapter 5
 
 **The Sermon on the Mount.**
 
-1 When he saw the crowds, he went up the mountain, and after he had sat down, his disciples came to him. ^matthew-05-1
+1. When he saw the crowds, he went up the mountain, and after he had sat down, his disciples came to him. ^matthew-05-1
 
-2 He began to teach them, saying: ^matthew-05-2
+2. He began to teach them, saying: ^matthew-05-2
 
 ### The [[pursuits-texts/01-glossary/beatitudes|Beatitudes]]
 
-3 “Blessed are the poor in spirit,<br>for theirs is the kingdom of heaven. ^matthew-05-3
+3. “Blessed are the poor in spirit,<br>for theirs is the kingdom of heaven. ^matthew-05-3
 
-4 Blessed are they who mourn,<br>for they will be comforted. ^matthew-05-4
+4. Blessed are they who mourn,<br>for they will be comforted. ^matthew-05-4
 
-5 Blessed are the meek,<br>for they will inherit the land. ^matthew-05-5
+5. Blessed are the meek,<br>for they will inherit the land. ^matthew-05-5
 
-6 Blessed are they who hunger and thirst for righteousness,<br>for they will be satisfied. ^matthew-05-6
+6. Blessed are they who hunger and thirst for righteousness,<br>for they will be satisfied. ^matthew-05-6
 
-7 Blessed are the merciful,<br>for they will be shown mercy. ^matthew-05-7
+7. Blessed are the merciful,<br>for they will be shown mercy. ^matthew-05-7
 
-8 Blessed are the clean of heart,<br>for they will see God. ^matthew-05-8
+8. Blessed are the clean of heart,<br>for they will see God. ^matthew-05-8
 
-9 Blessed are the peacemakers,<br>for they will be called children of God. ^matthew-05-9
+9. Blessed are the peacemakers,<br>for they will be called children of God. ^matthew-05-9
 
-10 Blessed are they who are persecuted for the sake of righteousness,<br>for theirs is the kingdom of heaven. ^matthew-05-10
+10. Blessed are they who are persecuted for the sake of righteousness,<br>for theirs is the kingdom of heaven. ^matthew-05-10
 
-11 Blessed are you when they insult you and persecute you and utter every kind of evil against you \[falsely\] because of me. ^matthew-05-11
+11. Blessed are you when they insult you and persecute you and utter every kind of evil against you \[falsely\] because of me. ^matthew-05-11
 
-12 Rejoice and be glad, for your reward will be great in heaven. Thus they persecuted the prophets who were before you. ^matthew-05-12
+12. Rejoice and be glad, for your reward will be great in heaven. Thus they persecuted the prophets who were before you. ^matthew-05-12
 
 **The Similes of Salt and Light.**
 
-13 “You are the salt of the earth. But if salt loses its taste, with what can it be seasoned? It is no longer good for anything but to be thrown out and trampled underfoot. ^matthew-05-13
+13. “You are the salt of the earth. But if salt loses its taste, with what can it be seasoned? It is no longer good for anything but to be thrown out and trampled underfoot. ^matthew-05-13
 
-14 You are the light of the world. A city set on a mountain cannot be hidden. ^matthew-05-14
+14. You are the light of the world. A city set on a mountain cannot be hidden. ^matthew-05-14
 
-15 Nor do they light a lamp and then put it under a bushel basket; it is set on a lampstand, where it gives light to all in the house. ^matthew-05-15
+15. Nor do they light a lamp and then put it under a bushel basket; it is set on a lampstand, where it gives light to all in the house. ^matthew-05-15
 
-16 Just so, your light must shine before others, that they may see your good deeds and glorify your heavenly Father. ^matthew-05-16
+16. Just so, your light must shine before others, that they may see your good deeds and glorify your heavenly Father. ^matthew-05-16
 
 **Teaching About the Law.**
 
-17 “Do not think that I have come to abolish the law or the prophets. I have come not to abolish but to fulfill. ^matthew-05-17
+17. “Do not think that I have come to abolish the law or the prophets. I have come not to abolish but to fulfill. ^matthew-05-17
 
-18 Amen, I say to you, until heaven and earth pass away, not the smallest letter or the smallest part of a letter will pass from the law, until all things have taken place. ^matthew-05-18
+18. Amen, I say to you, until heaven and earth pass away, not the smallest letter or the smallest part of a letter will pass from the law, until all things have taken place. ^matthew-05-18
 
-19 Therefore, whoever breaks one of the least of these commandments and teaches others to do so will be called least in the kingdom of heaven. But whoever obeys and teaches these commandments will be called greatest in the kingdom of heaven. ^matthew-05-19
+19. Therefore, whoever breaks one of the least of these commandments and teaches others to do so will be called least in the kingdom of heaven. But whoever obeys and teaches these commandments will be called greatest in the kingdom of heaven. ^matthew-05-19
 
-20 ***I tell you, unless your righteousness surpasses that of the scribes and Pharisees, you will not enter into the kingdom of heaven***. ^matthew-05-20
+20. ***I tell you, unless your righteousness surpasses that of the scribes and Pharisees, you will not enter into the kingdom of heaven***. ^matthew-05-20
 
 **Teaching About Anger.**
 
-21 “You have heard that it was said to your ancestors, ‘You shall not kill; and whoever kills will be liable to judgment.’ ^matthew-05-21
+21. “You have heard that it was said to your ancestors, ‘You shall not kill; and whoever kills will be liable to judgment.’ ^matthew-05-21
 
-22 But I say to you, whoever is angry with his brother will be liable to judgment, and whoever says to his brother, ‘Raqa,’ will be answerable to the Sanhedrin, and whoever says, ‘You fool,’ will be liable to fiery Gehenna. ^matthew-05-22
+22. But I say to you, whoever is angry with his brother will be liable to judgment, and whoever says to his brother, ‘Raqa,’ will be answerable to the Sanhedrin, and whoever says, ‘You fool,’ will be liable to fiery Gehenna. ^matthew-05-22
 
-23 Therefore, if you bring your gift to the altar, and there recall that your brother has anything against you, ^matthew-05-23
+23. Therefore, if you bring your gift to the altar, and there recall that your brother has anything against you, ^matthew-05-23
 
-24 leave your gift there at the altar, go first and be reconciled with your brother, and then come and offer your gift. ^matthew-05-24
+24. leave your gift there at the altar, go first and be reconciled with your brother, and then come and offer your gift. ^matthew-05-24
 
-25 Settle with your opponent quickly while on the way to court with him. Otherwise your opponent will hand you over to the judge, and the judge will hand you over to the guard, and you will be thrown into prison. ^matthew-05-25
+25. Settle with your opponent quickly while on the way to court with him. Otherwise your opponent will hand you over to the judge, and the judge will hand you over to the guard, and you will be thrown into prison. ^matthew-05-25
 
-26 Amen, I say to you, you will not be released until you have paid the last penny. ^matthew-05-26
+26. Amen, I say to you, you will not be released until you have paid the last penny. ^matthew-05-26
 
 **Teaching About [[adultery]].**
 
-27 “You have heard that it was said, ‘You shall not commit [[adultery]].’ ^matthew-05-27
+27. “You have heard that it was said, ‘You shall not commit [[adultery]].’ ^matthew-05-27
 
-28 But I say to you, everyone who looks at a woman with lust has already committed [[adultery]] with her in his heart. ^matthew-05-28
+28. But I say to you, everyone who looks at a woman with lust has already committed [[adultery]] with her in his heart. ^matthew-05-28
 
-29 If your right eye causes you to sin, tear it out and throw it away. It is better for you to lose one of your members than to have your whole body thrown into Gehenna. ^matthew-05-29
+29. If your right eye causes you to sin, tear it out and throw it away. It is better for you to lose one of your members than to have your whole body thrown into Gehenna. ^matthew-05-29
 
-30 And if your right hand causes you to sin, cut it off and throw it away. It is better for you to lose one of your members than to have your whole body go into Gehenna. ^matthew-05-30
+30. And if your right hand causes you to sin, cut it off and throw it away. It is better for you to lose one of your members than to have your whole body go into Gehenna. ^matthew-05-30
 
 **Teaching About Divorce.**
 
-31 “It was also said, ‘Whoever divorces his wife must give her a bill of divorce.’ ^matthew-05-31
+31. “It was also said, ‘Whoever divorces his wife must give her a bill of divorce.’ ^matthew-05-31
 
-32 But I say to you, whoever divorces his wife (unless the marriage is unlawful) causes her to commit [[adultery]], and whoever marries a divorced woman commits [[adultery]]. ^matthew-05-32
+32. But I say to you, whoever divorces his wife (unless the marriage is unlawful) causes her to commit [[adultery]], and whoever marries a divorced woman commits [[adultery]]. ^matthew-05-32
 
 **Teaching About Oaths.**
 
-33 “Again you have heard that it was said to your ancestors, ‘Do not take a false oath, but make good to the Lord all that you vow.’ ^matthew-05-33
+33. “Again you have heard that it was said to your ancestors, ‘Do not take a false oath, but make good to the Lord all that you vow.’ ^matthew-05-33
 
-34 But I say to you, do not swear at all; not by heaven, for it is God’s throne; ^matthew-05-34
+34. But I say to you, do not swear at all; not by heaven, for it is God’s throne; ^matthew-05-34
 
-35 nor by the earth, for it is his footstool; nor by Jerusalem, for it is the city of the great King. ^matthew-05-35
+35. nor by the earth, for it is his footstool; nor by Jerusalem, for it is the city of the great King. ^matthew-05-35
 
-36 Do not swear by your head, for you cannot make a single hair white or black. ^matthew-05-36
+36. Do not swear by your head, for you cannot make a single hair white or black. ^matthew-05-36
 
-37 Let your ‘Yes’ mean ‘Yes,’ and your ‘No’ mean ‘No.’ Anything more is from the evil one. ^matthew-05-37
+37. Let your ‘Yes’ mean ‘Yes,’ and your ‘No’ mean ‘No.’ Anything more is from the evil one. ^matthew-05-37
 
 **Teaching About Retaliation.**
 
-38 “You have heard that it was said, ‘An eye for an eye and a tooth for a tooth.’ ^matthew-05-38
+38. “You have heard that it was said, ‘An eye for an eye and a tooth for a tooth.’ ^matthew-05-38
 
-39 But I say to you, offer no resistance to one who is evil. When someone strikes you on \[your\] right cheek, turn the other one to him as well. ^matthew-05-39
+39. But I say to you, offer no resistance to one who is evil. When someone strikes you on \[your\] right cheek, turn the other one to him as well. ^matthew-05-39
 
-40 If anyone wants to go to law with you over your tunic, hand him your cloak as well. ^matthew-05-40
+40. If anyone wants to go to law with you over your tunic, hand him your cloak as well. ^matthew-05-40
 
-41 Should anyone press you into service for one mile, go with him for two miles. ^matthew-05-41
+41. Should anyone press you into service for one mile, go with him for two miles. ^matthew-05-41
 
-42 Give to the one who asks of you, and do not turn your back on one who wants to borrow. ^matthew-05-42
+42. Give to the one who asks of you, and do not turn your back on one who wants to borrow. ^matthew-05-42
 
 **Love of Enemies.**
 
-43 “You have heard that it was said, ‘You shall love your neighbor and hate your enemy.’ ^matthew-05-43
+43. “You have heard that it was said, ‘You shall love your neighbor and hate your enemy.’ ^matthew-05-43
 
-44 But I say to you, love your enemies, and pray for those who persecute you, ^matthew-05-44
+44. But I say to you, love your enemies, and pray for those who persecute you, ^matthew-05-44
 
-45 that you may be children of your heavenly Father, for he makes his sun rise on the bad and the good, and causes rain to fall on the just and the unjust. ^matthew-05-45
+45. that you may be children of your heavenly Father, for he makes his sun rise on the bad and the good, and causes rain to fall on the just and the unjust. ^matthew-05-45
 
-46 For if you love those who love you, what recompense will you have? Do not the tax collectors do the same? ^matthew-05-46
+46. For if you love those who love you, what recompense will you have? Do not the tax collectors do the same? ^matthew-05-46
 
-47 And if you greet your brothers only, what is unusual about that? Do not the pagans do the same? ^matthew-05-47
+47. And if you greet your brothers only, what is unusual about that? Do not the pagans do the same? ^matthew-05-47
 
-48 So be perfect, just as your heavenly Father is perfect. ^matthew-05-48
+48. So be perfect, just as your heavenly Father is perfect. ^matthew-05-48
 
 ---
 

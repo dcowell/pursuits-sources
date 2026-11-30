@@ -22,49 +22,49 @@ description: Matthew, Chapter 28
 
 **The Resurrection of Jesus.**
 
-1 After the sabbath, as the first day of the week was dawning, Mary Magdalene and the other Mary came to see the tomb. ^matthew-28-1
+1. After the sabbath, as the first day of the week was dawning, Mary Magdalene and the other Mary came to see the tomb. ^matthew-28-1
 
-2 And behold, there was a great earthquake; for an angel of the Lord descended from heaven, approached, rolled back the stone, and sat upon it. ^matthew-28-2
+2. And behold, there was a great earthquake; for an angel of the Lord descended from heaven, approached, rolled back the stone, and sat upon it. ^matthew-28-2
 
-3 His appearance was like lightning and his clothing was white as snow. ^matthew-28-3
+3. His appearance was like lightning and his clothing was white as snow. ^matthew-28-3
 
-4 The guards were shaken with fear of him and became like dead men. ^matthew-28-4
+4. The guards were shaken with fear of him and became like dead men. ^matthew-28-4
 
-5 Then the angel said to the women in reply, “Do not be afraid! I know that you are seeking Jesus the crucified. ^matthew-28-5
+5. Then the angel said to the women in reply, “Do not be afraid! I know that you are seeking Jesus the crucified. ^matthew-28-5
 
-6 He is not here, for he has been raised just as he said. Come and see the place where he lay. ^matthew-28-6
+6. He is not here, for he has been raised just as he said. Come and see the place where he lay. ^matthew-28-6
 
-7 Then go quickly and tell his disciples, ‘He has been raised from the dead, and he is going before you to Galilee; there you will see him.’ Behold, I have told you.” ^matthew-28-7
+7. Then go quickly and tell his disciples, ‘He has been raised from the dead, and he is going before you to Galilee; there you will see him.’ Behold, I have told you.” ^matthew-28-7
 
-8 Then they went away quickly from the tomb, fearful yet overjoyed, and ran to announce this to his disciples. ^matthew-28-8
+8. Then they went away quickly from the tomb, fearful yet overjoyed, and ran to announce this to his disciples. ^matthew-28-8
 
-9 And behold, Jesus met them on their way and greeted them. They approached, embraced his feet, and did him homage. ^matthew-28-9
+9. And behold, Jesus met them on their way and greeted them. They approached, embraced his feet, and did him homage. ^matthew-28-9
 
-10 Then Jesus said to them, “Do not be afraid. Go tell my brothers to go to Galilee, and there they will see me.” ^matthew-28-10
+10. Then Jesus said to them, “Do not be afraid. Go tell my brothers to go to Galilee, and there they will see me.” ^matthew-28-10
 
 **The Report of the Guard.**
 
-11 While they were going, some of the guard went into the city and told the chief priests all that had happened. ^matthew-28-11
+11. While they were going, some of the guard went into the city and told the chief priests all that had happened. ^matthew-28-11
 
-12 They assembled with the elders and took counsel; then they gave a large sum of money to the soldiers, ^matthew-28-12
+12. They assembled with the elders and took counsel; then they gave a large sum of money to the soldiers, ^matthew-28-12
 
-13 telling them, “You are to say, ‘His disciples came by night and stole him while we were asleep.’ ^matthew-28-13
+13. telling them, “You are to say, ‘His disciples came by night and stole him while we were asleep.’ ^matthew-28-13
 
-14 And if this gets to the ears of the governor, we will satisfy \[him\] and keep you out of trouble.” ^matthew-28-14
+14. And if this gets to the ears of the governor, we will satisfy \[him\] and keep you out of trouble.” ^matthew-28-14
 
-15 The soldiers took the money and did as they were instructed. And this story has circulated among the Jews to the present \[day\]. ^matthew-28-15
+15. The soldiers took the money and did as they were instructed. And this story has circulated among the Jews to the present \[day\]. ^matthew-28-15
 
 **The Commissioning of the Disciples.**
 
-16 The eleven disciples went to Galilee, to the mountain to which Jesus had ordered them. ^matthew-28-16
+16. The eleven disciples went to Galilee, to the mountain to which Jesus had ordered them. ^matthew-28-16
 
-17 When they saw him, they worshiped, but they doubted. ^matthew-28-17
+17. When they saw him, they worshiped, but they doubted. ^matthew-28-17
 
-18 Then Jesus approached and said to them, “All power in heaven and on earth has been given to me. ^matthew-28-18
+18. Then Jesus approached and said to them, “All power in heaven and on earth has been given to me. ^matthew-28-18
 
-19 Go, therefore, and make disciples of all nations, baptizing them in the name of the Father, and of the Son, and of the holy Spirit, ^matthew-28-19
+19. Go, therefore, and make disciples of all nations, baptizing them in the name of the Father, and of the Son, and of the holy Spirit, ^matthew-28-19
 
-20 teaching them to observe all that I have commanded you. And behold, I am with you always, until the end of the age.” ^matthew-28-20
+20. teaching them to observe all that I have commanded you. And behold, I am with you always, until the end of the age.” ^matthew-28-20
 
 \* (28:1] – [20) Except for ([[matthew-28|Mt 28]]:1] – [8] based on ([[mark-16|Mk 16]]:1] – [8], the material of this final chapter is peculiar to Matthew. Even where he follows Mark, Matthew has altered his source so greatly that a very different impression is given from that of the Marcan account. The two points that are common to the resurrection testimony of all the gospels are that the tomb of Jesus had been found empty and that the risen Jesus had appeared to certain persons, or, in the original form of Mark, that such an appearance was promised as soon to take place (see ([[mark-16|Mk 16]]:7]). On this central and all-important basis, Matthew has constructed an account that interprets the resurrection as the turning of the ages (([[matthew-28|Mt 28]]:2] – [4]), shows the Jewish opposition to Jesus as continuing to the present in the claim that the resurrection is a deception perpetrated by the disciples who stole his body from the tomb (([[matthew-28|Mt 28]]:11] – [15]), and marks a new stage in the mission of the disciples once limited to Israel ([[matthew-10|Mt 10]]:5] – [6]); now they are to make disciples of all nations. In this work they will be strengthened by the presence of the exalted Son of Man, who will be with them until the kingdom comes in fullness at the end of the age (([[matthew-28|Mt 28]]:16] – [20]).
 

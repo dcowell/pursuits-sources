@@ -27,79 +27,79 @@ bible_chapter: "25"
 
 **Abraham’s Sons by Keturah.**
 
-1 Abraham took another wife, whose name was Keturah. ^genesis-25-1
+1. Abraham took another wife, whose name was Keturah. ^genesis-25-1
 
-2 She bore him Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah. ^genesis-25-2
+2. She bore him Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah. ^genesis-25-2
 
-3 Jokshan became the father of Sheba and Dedan. The descendants of Dedan were the Asshurim, the Letushim, and the Leummim. ^genesis-25-3
+3. Jokshan became the father of Sheba and Dedan. The descendants of Dedan were the Asshurim, the Letushim, and the Leummim. ^genesis-25-3
 
-4 The descendants of Midian were Ephah, Epher, Hanoch, Abida, and Eldaah. All of these were descendants of Keturah. ^genesis-25-4
+4. The descendants of Midian were Ephah, Epher, Hanoch, Abida, and Eldaah. All of these were descendants of Keturah. ^genesis-25-4
 
-5 Abraham gave everything that he owned to his son Isaac. ^genesis-25-5
+5. Abraham gave everything that he owned to his son Isaac. ^genesis-25-5
 
-6 To the sons of his concubines, however, he gave gifts while he was still living, as he sent them away eastward, to the land of Kedem, away from his son Isaac. ^genesis-25-6
+6. To the sons of his concubines, however, he gave gifts while he was still living, as he sent them away eastward, to the land of Kedem, away from his son Isaac. ^genesis-25-6
 
 **Death of Abraham.**
 
-7 The whole span of Abraham’s life was one hundred and seventy-five years. ^genesis-25-7
+7. The whole span of Abraham’s life was one hundred and seventy-five years. ^genesis-25-7
 
-8 Then he breathed his last, dying at a ripe old age, grown old after a full life; and he was gathered to his people. ^genesis-25-8
+8. Then he breathed his last, dying at a ripe old age, grown old after a full life; and he was gathered to his people. ^genesis-25-8
 
-9 His sons Isaac and Ishmael buried him in the cave of Machpelah, in the field of Ephron, son of Zohar the Hittite, which faces Mamre, ^genesis-25-9
+9. His sons Isaac and Ishmael buried him in the cave of Machpelah, in the field of Ephron, son of Zohar the Hittite, which faces Mamre, ^genesis-25-9
 
-10 the field that Abraham had bought from the Hittites; there he was buried next to his wife Sarah. ^genesis-25-10
+10. the field that Abraham had bought from the Hittites; there he was buried next to his wife Sarah. ^genesis-25-10
 
-11 After the death of Abraham, God blessed his son Isaac, who lived near Beer-lahai-roi. ^genesis-25-11
+11. After the death of Abraham, God blessed his son Isaac, who lived near Beer-lahai-roi. ^genesis-25-11
 
 **Descendants of Ishmael.**
 
-12 These are the descendants of Abraham’s son Ishmael, whom Hagar the Egyptian, Sarah’s slave, bore to Abraham. ^genesis-25-12
+12. These are the descendants of Abraham’s son Ishmael, whom Hagar the Egyptian, Sarah’s slave, bore to Abraham. ^genesis-25-12
 
-13 These are the names of Ishmael’s sons, listed in the order of their birth: Ishmael’s firstborn Nebaioth, Kedar, Adbeel, Mibsam, ^genesis-25-13
+13. These are the names of Ishmael’s sons, listed in the order of their birth: Ishmael’s firstborn Nebaioth, Kedar, Adbeel, Mibsam, ^genesis-25-13
 
-14 Mishma, Dumah, Massa, ^genesis-25-14
+14. Mishma, Dumah, Massa, ^genesis-25-14
 
-15 Hadad, Tema, Jetur, Naphish, and Kedemah. ^genesis-25-15
+15. Hadad, Tema, Jetur, Naphish, and Kedemah. ^genesis-25-15
 
-16 These are the sons of Ishmael, their names by their villages and encampments; twelve chieftains of as many tribal groups. ^genesis-25-16
+16. These are the sons of Ishmael, their names by their villages and encampments; twelve chieftains of as many tribal groups. ^genesis-25-16
 
-17 The span of Ishmael’s life was one hundred and thirty-seven years. After he had breathed his last and died, he was gathered to his people. ^genesis-25-17
+17. The span of Ishmael’s life was one hundred and thirty-seven years. After he had breathed his last and died, he was gathered to his people. ^genesis-25-17
 
-18 The Ishmaelites ranged from Havilah, by Shur, which is on the border of Egypt, all the way to Asshur; and they pitched camp alongside their various kindred. ^genesis-25-18
+18. The Ishmaelites ranged from Havilah, by Shur, which is on the border of Egypt, all the way to Asshur; and they pitched camp alongside their various kindred. ^genesis-25-18
 
 **Birth of Esau and Jacob.**
 
-19 These are the descendants of Isaac, son of Abraham; Abraham begot Isaac. ^genesis-25-19
+19. These are the descendants of Isaac, son of Abraham; Abraham begot Isaac. ^genesis-25-19
 
-20 Isaac was forty years old when he married Rebekah, the daughter of Bethuel the Aramean of Paddan-aram and the sister of Laban the Aramean. ^genesis-25-20
+20. Isaac was forty years old when he married Rebekah, the daughter of Bethuel the Aramean of Paddan-aram and the sister of Laban the Aramean. ^genesis-25-20
 
-21 Isaac entreated the LORD on behalf of his wife, since she was sterile. The LORD heard his entreaty, and his wife Rebekah became pregnant. ^genesis-25-21
+21. Isaac entreated the LORD on behalf of his wife, since she was sterile. The LORD heard his entreaty, and his wife Rebekah became pregnant. ^genesis-25-21
 
-22 But the children jostled each other in the womb so much that she exclaimed, “If it is like this, why go on living!” She went to consult the LORD, ^genesis-25-22
+22. But the children jostled each other in the womb so much that she exclaimed, “If it is like this, why go on living!” She went to consult the LORD, ^genesis-25-22
 
-23 and the LORD answered her:<br>Two nations are in your womb,<br>two peoples are separating while still within you;<br>But one will be stronger than the other,<br>and the older will serve the younger. ^genesis-25-23
+23. and the LORD answered her:<br>Two nations are in your womb,<br>two peoples are separating while still within you;<br>But one will be stronger than the other,<br>and the older will serve the younger. ^genesis-25-23
 
-24 When the time of her delivery came, there were twins in her womb. ^genesis-25-24
+24. When the time of her delivery came, there were twins in her womb. ^genesis-25-24
 
-25 The first to emerge was reddish, and his whole body was like a hairy mantle; so they named him Esau. ^genesis-25-25
+25. The first to emerge was reddish, and his whole body was like a hairy mantle; so they named him Esau. ^genesis-25-25
 
-26 Next his brother came out, gripping Esau’s heel; so he was named Jacob. Isaac was sixty years old when they were born. ^genesis-25-26
+26. Next his brother came out, gripping Esau’s heel; so he was named Jacob. Isaac was sixty years old when they were born. ^genesis-25-26
 
-27 When the boys grew up, Esau became a skillful hunter, a man of the open country; whereas Jacob was a simple man, who stayed among the tents. ^genesis-25-27
+27. When the boys grew up, Esau became a skillful hunter, a man of the open country; whereas Jacob was a simple man, who stayed among the tents. ^genesis-25-27
 
-28 Isaac preferred Esau, because he was fond of game; but Rebekah preferred Jacob. ^genesis-25-28
+28. Isaac preferred Esau, because he was fond of game; but Rebekah preferred Jacob. ^genesis-25-28
 
-29 Once, when Jacob was cooking a stew, Esau came in from the open country, famished. ^genesis-25-29
+29. Once, when Jacob was cooking a stew, Esau came in from the open country, famished. ^genesis-25-29
 
-30 He said to Jacob, “Let me gulp down some of that red stuff; I am famished.” That is why he was called Edom. ^genesis-25-30
+30. He said to Jacob, “Let me gulp down some of that red stuff; I am famished.” That is why he was called Edom. ^genesis-25-30
 
-31 But Jacob replied, “First sell me your right as firstborn.” ^genesis-25-31
+31. But Jacob replied, “First sell me your right as firstborn.” ^genesis-25-31
 
-32 “Look,” said Esau, “I am on the point of dying. What good is the right as firstborn to me?” ^genesis-25-32
+32. “Look,” said Esau, “I am on the point of dying. What good is the right as firstborn to me?” ^genesis-25-32
 
-33 But Jacob said, “Swear to me first!” So he sold Jacob his right as firstborn under oath. ^genesis-25-33
+33. But Jacob said, “Swear to me first!” So he sold Jacob his right as firstborn under oath. ^genesis-25-33
 
-34 Jacob then gave him some bread and the lentil stew; and Esau ate, drank, got up, and went his way. So Esau treated his right as firstborn with disdain. ^genesis-25-34
+34. Jacob then gave him some bread and the lentil stew; and Esau ate, drank, got up, and went his way. So Esau treated his right as firstborn with disdain. ^genesis-25-34
 
 \* (25:1] – [11) As with the story of Terah in [11:27] – [32], this section lists all the descendants of Abraham as a means of concluding the story. The Jacob story ends similarly with the listing of the twelve sons ([35:22] – [26]), the death of Isaac ([35:27] – [29]), and the descendants of Esau (chap. [36]). Abraham took another wife: though mentioned here, Abraham’s marriage to a “concubine,” or wife of secondary rank, is not to be understood as happening chronologically after the events narrated in the preceding chapter.
 

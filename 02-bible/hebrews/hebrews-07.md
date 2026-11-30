@@ -22,61 +22,61 @@ description: Hebrews, Chapter 7
 
 **Melchizedek, a Type of Christ.**
 
-1 This “Melchizedek, king of Salem and priest of God Most High,” “met [[abraham|Abraham]] as he returned from his defeat of the kings” and “blessed him.” ^hebrews-07-1
+1. This “Melchizedek, king of Salem and priest of God Most High,” “met [[abraham|Abraham]] as he returned from his defeat of the kings” and “blessed him.” ^hebrews-07-1
 
-2 And [[abraham|Abraham]] apportioned to him “a tenth of everything.” His name first means righteous king, and he was also “king of Salem,” that is, king of peace. ^hebrews-07-2
+2. And [[abraham|Abraham]] apportioned to him “a tenth of everything.” His name first means righteous king, and he was also “king of Salem,” that is, king of peace. ^hebrews-07-2
 
-3 Without father, mother, or ancestry, without beginning of days or end of life, thus made to resemble the Son of God, he remains a priest forever. ^hebrews-07-3
+3. Without father, mother, or ancestry, without beginning of days or end of life, thus made to resemble the Son of God, he remains a priest forever. ^hebrews-07-3
 
-4 See how great he is to whom the patriarch “[[abraham|Abraham]] \[indeed\] gave a tenth” of his spoils. ^hebrews-07-4
+4. See how great he is to whom the patriarch “[[abraham|Abraham]] \[indeed\] gave a tenth” of his spoils. ^hebrews-07-4
 
-5 The descendants of Levi who receive the office of priesthood have a commandment according to the law to exact tithes from the people, that is, from their brothers, although they also have come from the loins of [[abraham|Abraham]]. ^hebrews-07-5
+5. The descendants of Levi who receive the office of priesthood have a commandment according to the law to exact tithes from the people, that is, from their brothers, although they also have come from the loins of [[abraham|Abraham]]. ^hebrews-07-5
 
-6 But he who was not of their ancestry received tithes from [[abraham|Abraham]] and blessed him who had received the promises. ^hebrews-07-6
+6. But he who was not of their ancestry received tithes from [[abraham|Abraham]] and blessed him who had received the promises. ^hebrews-07-6
 
-7 Unquestionably, a lesser person is blessed by a greater. ^hebrews-07-7
+7. Unquestionably, a lesser person is blessed by a greater. ^hebrews-07-7
 
-8 In the one case, mortal men receive tithes; in the other, a man of whom it is testified that he lives on. ^hebrews-07-8
+8. In the one case, mortal men receive tithes; in the other, a man of whom it is testified that he lives on. ^hebrews-07-8
 
-9 One might even say that Levi himself, who receives tithes, was tithed through [[abraham|Abraham]], ^hebrews-07-9
+9. One might even say that Levi himself, who receives tithes, was tithed through [[abraham|Abraham]], ^hebrews-07-9
 
-10 for he was still in his father’s loins when Melchizedek met him. ^hebrews-07-10
+10. for he was still in his father’s loins when Melchizedek met him. ^hebrews-07-10
 
-11 If, then, perfection came through the levitical priesthood, on the basis of which the people received the law, what need would there still have been for another priest to arise according to the order of Melchizedek, and not reckoned according to the order of Aaron? ^hebrews-07-11
+11. If, then, perfection came through the levitical priesthood, on the basis of which the people received the law, what need would there still have been for another priest to arise according to the order of Melchizedek, and not reckoned according to the order of Aaron? ^hebrews-07-11
 
-12 When there is a change of priesthood, there is necessarily a change of law as well. ^hebrews-07-12
+12. When there is a change of priesthood, there is necessarily a change of law as well. ^hebrews-07-12
 
-13 Now he of whom these things are said belonged to a different tribe, of which no member ever officiated at the altar. ^hebrews-07-13
+13. Now he of whom these things are said belonged to a different tribe, of which no member ever officiated at the altar. ^hebrews-07-13
 
-14 It is clear that our Lord arose from Judah, and in regard to that tribe Moses said nothing about priests. ^hebrews-07-14
+14. It is clear that our Lord arose from Judah, and in regard to that tribe Moses said nothing about priests. ^hebrews-07-14
 
-15 It is even more obvious if another priest is raised up after the likeness of Melchizedek, ^hebrews-07-15
+15. It is even more obvious if another priest is raised up after the likeness of Melchizedek, ^hebrews-07-15
 
-16 who has become so, not by a law expressed in a commandment concerning physical descent but by the power of a life that cannot be destroyed. ^hebrews-07-16
+16. who has become so, not by a law expressed in a commandment concerning physical descent but by the power of a life that cannot be destroyed. ^hebrews-07-16
 
-17 For it is testified:<br>“You are a priest forever<br>according to the order of Melchizedek.” ^hebrews-07-17
+17. For it is testified:<br>“You are a priest forever<br>according to the order of Melchizedek.” ^hebrews-07-17
 
-18 On the one hand, a former commandment is annulled because of its weakness and uselessness, ^hebrews-07-18
+18. On the one hand, a former commandment is annulled because of its weakness and uselessness, ^hebrews-07-18
 
-19 for the law brought nothing to perfection; on the other hand, a better hope is introduced, through which we draw near to God. ^hebrews-07-19
+19. for the law brought nothing to perfection; on the other hand, a better hope is introduced, through which we draw near to God. ^hebrews-07-19
 
-20 And to the degree that this happened not without the taking of an oath—for others became priests without an oath, ^hebrews-07-20
+20. And to the degree that this happened not without the taking of an oath—for others became priests without an oath, ^hebrews-07-20
 
-21 but he with an oath, through the one who said to him:<br>“The Lord has sworn, and he will not repent:<br>‘You are a priest forever’”— ^hebrews-07-21
+21. but he with an oath, through the one who said to him:<br>“The Lord has sworn, and he will not repent:<br>‘You are a priest forever’”— ^hebrews-07-21
 
-22 to that same degree has Jesus \[also\] become the guarantee of an \[even\] better covenant. ^hebrews-07-22
+22. to that same degree has Jesus \[also\] become the guarantee of an \[even\] better covenant. ^hebrews-07-22
 
-23 Those priests were many because they were prevented by death from remaining in office, ^hebrews-07-23
+23. Those priests were many because they were prevented by death from remaining in office, ^hebrews-07-23
 
-24 but he, because he remains forever, has a priesthood that does not pass away. ^hebrews-07-24
+24. but he, because he remains forever, has a priesthood that does not pass away. ^hebrews-07-24
 
-25 Therefore, he is always able to save those who approach God through him, since he lives forever to make intercession for them. ^hebrews-07-25
+25. Therefore, he is always able to save those who approach God through him, since he lives forever to make intercession for them. ^hebrews-07-25
 
-26 It was fitting that we should have such a high priest: holy, innocent, undefiled, separated from sinners, higher than the heavens. ^hebrews-07-26
+26. It was fitting that we should have such a high priest: holy, innocent, undefiled, separated from sinners, higher than the heavens. ^hebrews-07-26
 
-27 He has no need, as did the high priests, to offer sacrifice day after day, first for his own sins and then for those of the people; he did that once for all when he offered himself. ^hebrews-07-27
+27. He has no need, as did the high priests, to offer sacrifice day after day, first for his own sins and then for those of the people; he did that once for all when he offered himself. ^hebrews-07-27
 
-28 For the law appoints men subject to weakness to be high priests, but the word of the oath, which was taken after the law, appoints a son, who has been made perfect forever. ^hebrews-07-28
+28. For the law appoints men subject to weakness to be high priests, but the word of the oath, which was taken after the law, appoints a son, who has been made perfect forever. ^hebrews-07-28
 
 \* (7:1] – [3) Recalling the meeting between Melchizedek and [[abraham|Abraham]] described in [[genesis-14|Gen 14]]:17 – [20], the author enhances the significance of this priest by providing the popular etymological meaning of his name and that of the city over which he ruled ([Heb 7:2]). Since Genesis gives no information on the parentage or the death of Melchizedek, he is seen here as a type of Christ, representing a priesthood that is unique and eternal ([Heb 7:3]).
 

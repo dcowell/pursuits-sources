@@ -20,75 +20,75 @@ description: Proverbs, Chapter 24
 
 ## Chapter 24
 
-1 Do not envy the wicked,<br>nor desire to be with them; ^proverbs-24-1
+1. Do not envy the wicked,<br>nor desire to be with them; ^proverbs-24-1
 
-2 For their hearts plot violence,<br>and their lips speak of foul play. ^proverbs-24-2
+2. For their hearts plot violence,<br>and their lips speak of foul play. ^proverbs-24-2
 
-3 By wisdom a house is built,<br>by understanding it is established; ^proverbs-24-3
+3. By wisdom a house is built,<br>by understanding it is established; ^proverbs-24-3
 
-4 And by knowledge its rooms are filled<br>with every precious and pleasing possession. ^proverbs-24-4
+4. And by knowledge its rooms are filled<br>with every precious and pleasing possession. ^proverbs-24-4
 
-5 The wise are more powerful than the strong,<br>and the learned, than the mighty, ^proverbs-24-5
+5. The wise are more powerful than the strong,<br>and the learned, than the mighty, ^proverbs-24-5
 
-6 For by strategy war is waged,<br>and victory depends on many counselors. ^proverbs-24-6
+6. For by strategy war is waged,<br>and victory depends on many counselors. ^proverbs-24-6
 
-7 Wise words are beyond fools’ reach,<br>in the assembly they do not open their mouth; ^proverbs-24-7
+7. Wise words are beyond fools’ reach,<br>in the assembly they do not open their mouth; ^proverbs-24-7
 
-8 As they calculate how to do evil,<br>people brand them troublemakers. ^proverbs-24-8
+8. As they calculate how to do evil,<br>people brand them troublemakers. ^proverbs-24-8
 
-9 The scheme of a fool gains no acceptance,<br>the scoffer is an abomination to the community. ^proverbs-24-9
+9. The scheme of a fool gains no acceptance,<br>the scoffer is an abomination to the community. ^proverbs-24-9
 
-10 Did you fail in a day of adversity,<br>did your strength fall short? ^proverbs-24-10
+10. Did you fail in a day of adversity,<br>did your strength fall short? ^proverbs-24-10
 
-11 Did you fail to rescue those who were being dragged off to death,<br>those tottering, those near death, ^proverbs-24-11
+11. Did you fail to rescue those who were being dragged off to death,<br>those tottering, those near death, ^proverbs-24-11
 
-12 because you said, “We didn’t know about it”?<br>Surely, the Searcher of hearts knows<br>and will repay all according to their deeds. ^proverbs-24-12
+12. because you said, “We didn’t know about it”?<br>Surely, the Searcher of hearts knows<br>and will repay all according to their deeds. ^proverbs-24-12
 
-13 If you eat honey, my son, because it is good,<br>if pure honey is sweet to your taste, ^proverbs-24-13
+13. If you eat honey, my son, because it is good,<br>if pure honey is sweet to your taste, ^proverbs-24-13
 
-14 Such, you must know, is wisdom to your soul.<br>If you find it, you will have a future,<br>and your hope will not be cut off. ^proverbs-24-14
+14. Such, you must know, is wisdom to your soul.<br>If you find it, you will have a future,<br>and your hope will not be cut off. ^proverbs-24-14
 
-15 Do not lie in wait at the abode of the just,<br>do not ravage their dwelling places; ^proverbs-24-15
+15. Do not lie in wait at the abode of the just,<br>do not ravage their dwelling places; ^proverbs-24-15
 
-16 Though the just fall seven times, they rise again,<br>but the wicked stumble from only one mishap. ^proverbs-24-16
+16. Though the just fall seven times, they rise again,<br>but the wicked stumble from only one mishap. ^proverbs-24-16
 
-17 Do not rejoice when your enemies fall,<br>and when they stumble, do not let your heart exult, ^proverbs-24-17
+17. Do not rejoice when your enemies fall,<br>and when they stumble, do not let your heart exult, ^proverbs-24-17
 
-18 Lest the LORD see it, be displeased with you,<br>and withdraw his wrath from your enemies. ^proverbs-24-18
+18. Lest the LORD see it, be displeased with you,<br>and withdraw his wrath from your enemies. ^proverbs-24-18
 
-19 Do not be provoked at evildoers,<br>do not envy the wicked; ^proverbs-24-19
+19. Do not be provoked at evildoers,<br>do not envy the wicked; ^proverbs-24-19
 
-20 For the evil have no future,<br>the lamp of the wicked will be put out. ^proverbs-24-20
+20. For the evil have no future,<br>the lamp of the wicked will be put out. ^proverbs-24-20
 
-21 My son, fear the LORD and the king;<br>have nothing to do with those who hate them; ^proverbs-24-21
+21. My son, fear the LORD and the king;<br>have nothing to do with those who hate them; ^proverbs-24-21
 
-22 For disaster will issue suddenly,<br>and calamity from them both, who knows when? ^proverbs-24-22
+22. For disaster will issue suddenly,<br>and calamity from them both, who knows when? ^proverbs-24-22
 
 # V. Further Sayings of the Wise
 
-23 These also are Words of the Wise:<br>To show partiality in judgment is not good. ^proverbs-24-23
+23. These also are Words of the Wise:<br>To show partiality in judgment is not good. ^proverbs-24-23
 
-24 Whoever says to the guilty party, “You are innocent,”<br>will be cursed by nations, scorned by peoples; ^proverbs-24-24
+24. Whoever says to the guilty party, “You are innocent,”<br>will be cursed by nations, scorned by peoples; ^proverbs-24-24
 
-25 But those who render just verdicts will fare well,<br>and on them will come the blessing of prosperity. ^proverbs-24-25
+25. But those who render just verdicts will fare well,<br>and on them will come the blessing of prosperity. ^proverbs-24-25
 
-26 An honest reply—<br>a kiss on the lips. ^proverbs-24-26
+26. An honest reply—<br>a kiss on the lips. ^proverbs-24-26
 
-27 Complete your outdoor tasks,<br>and arrange your work in the field;<br>afterward you can build your house. ^proverbs-24-27
+27. Complete your outdoor tasks,<br>and arrange your work in the field;<br>afterward you can build your house. ^proverbs-24-27
 
-28 Do not testify falsely against your neighbor<br>and so deceive with your lips. ^proverbs-24-28
+28. Do not testify falsely against your neighbor<br>and so deceive with your lips. ^proverbs-24-28
 
-29 Do not say, “As they did to me, so will I do to them;<br>I will repay them according to their deeds.” ^proverbs-24-29
+29. Do not say, “As they did to me, so will I do to them;<br>I will repay them according to their deeds.” ^proverbs-24-29
 
-30 I passed by the field of a sluggard,<br>by the vineyard of one with no sense; ^proverbs-24-30
+30. I passed by the field of a sluggard,<br>by the vineyard of one with no sense; ^proverbs-24-30
 
-31 It was all overgrown with thistles;<br>its surface was covered with nettles,<br>and its stone wall broken down. ^proverbs-24-31
+31. It was all overgrown with thistles;<br>its surface was covered with nettles,<br>and its stone wall broken down. ^proverbs-24-31
 
-32 As I gazed at it, I reflected;<br>I saw and learned a lesson: ^proverbs-24-32
+32. As I gazed at it, I reflected;<br>I saw and learned a lesson: ^proverbs-24-32
 
-33 A little sleep, a little slumber,<br>a little folding of the arms to rest— ^proverbs-24-33
+33. A little sleep, a little slumber,<br>a little folding of the arms to rest— ^proverbs-24-33
 
-34 Then poverty will come upon you like a robber,<br>and want like a brigand. ^proverbs-24-34
+34. Then poverty will come upon you like a robber,<br>and want like a brigand. ^proverbs-24-34
 
 \* (24:1] – [22) A new section ([24:1] – [14])—on the fates of the wicked and foolish—begins with a warning not to take the foolish as role models. The same admonition is repeated in [23:17] – [18] and [24:19] – [20]. In [24:1], the verb means “to be jealous, zealous; to emulate.” The motive stated in the other passages—the wicked have no future—is indirectly stated here.
 

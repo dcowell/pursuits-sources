@@ -22,33 +22,33 @@ description: 1 Corinthians, Chapter 8
 
 **Knowledge Insufficient.**
 
-1 Now in regard to meat sacrificed to idols: we realize that “all of us have knowledge”; knowledge inflates with pride, but love builds up. ^1-corinthians-08-1
+1. Now in regard to meat sacrificed to idols: we realize that “all of us have knowledge”; knowledge inflates with pride, but love builds up. ^1-corinthians-08-1
 
-2 If anyone supposes he knows something, he does not yet know as he ought to know. ^1-corinthians-08-2
+2. If anyone supposes he knows something, he does not yet know as he ought to know. ^1-corinthians-08-2
 
-3 But if one loves God, one is known by him. ^1-corinthians-08-3
+3. But if one loves God, one is known by him. ^1-corinthians-08-3
 
-4 So about the eating of meat sacrificed to idols: we know that “there is no idol in the world,” and that “there is no God but one.” ^1-corinthians-08-4
+4. So about the eating of meat sacrificed to idols: we know that “there is no idol in the world,” and that “there is no God but one.” ^1-corinthians-08-4
 
-5 Indeed, even though there are so-called gods in heaven and on earth (there are, to be sure, many “gods” and many “lords”), ^1-corinthians-08-5
+5. Indeed, even though there are so-called gods in heaven and on earth (there are, to be sure, many “gods” and many “lords”), ^1-corinthians-08-5
 
-6 yet for us there is<br>one God, the Father,<br>from whom all things are and for whom we exist,<br>and one Lord, Jesus Christ,<br>through whom all things are and through whom we exist. ^1-corinthians-08-6
+6. yet for us there is<br>one God, the Father,<br>from whom all things are and for whom we exist,<br>and one Lord, Jesus Christ,<br>through whom all things are and through whom we exist. ^1-corinthians-08-6
 
 **Practical Rules.**
 
-7 But not all have this knowledge. There are some who have been so used to idolatry up until now that, when they eat meat sacrificed to idols, their conscience, which is weak, is defiled. ^1-corinthians-08-7
+7. But not all have this knowledge. There are some who have been so used to idolatry up until now that, when they eat meat sacrificed to idols, their conscience, which is weak, is defiled. ^1-corinthians-08-7
 
-8 Now food will not bring us closer to God. We are no worse off if we do not eat, nor are we better off if we do. ^1-corinthians-08-8
+8. Now food will not bring us closer to God. We are no worse off if we do not eat, nor are we better off if we do. ^1-corinthians-08-8
 
-9 But make sure that this liberty of yours in no way becomes a stumbling block to the weak. ^1-corinthians-08-9
+9. But make sure that this liberty of yours in no way becomes a stumbling block to the weak. ^1-corinthians-08-9
 
-10 If someone sees you, with your knowledge, reclining at table in the temple of an idol, may not his conscience too, weak as it is, be “built up” to eat the meat sacrificed to idols? ^1-corinthians-08-10
+10. If someone sees you, with your knowledge, reclining at table in the temple of an idol, may not his conscience too, weak as it is, be “built up” to eat the meat sacrificed to idols? ^1-corinthians-08-10
 
-11 Thus through your knowledge, the weak person is brought to destruction, the brother for whom Christ died. ^1-corinthians-08-11
+11. Thus through your knowledge, the weak person is brought to destruction, the brother for whom Christ died. ^1-corinthians-08-11
 
-12 When you sin in this way against your brothers and wound their consciences, weak as they are, you are sinning against Christ. ^1-corinthians-08-12
+12. When you sin in this way against your brothers and wound their consciences, weak as they are, you are sinning against Christ. ^1-corinthians-08-12
 
-13 Therefore, if food causes my brother to sin, I will never eat meat again, so that I may not cause my brother to sin. ^1-corinthians-08-13
+13. Therefore, if food causes my brother to sin, I will never eat meat again, so that I may not cause my brother to sin. ^1-corinthians-08-13
 
 \* (8:1] – [11:1) The Corinthians’ second question concerns meat that has been sacrificed to idols; in this area they were exhibiting a disordered sense of liberation that Paul here tries to rectify. These chapters contain a sustained and unified argument that illustrates Paul’s method of theological reflection on a moral dilemma. Although the problem with which he is dealing is dated, the guidelines for moral decisions that he offers are of lasting validity. Essentially Paul urges them to take a communitarian rather than an individualistic view of their Christian freedom. Many decisions that they consider pertinent only to their private relationship with God have, in fact, social consequences. Nor can moral decisions be determined by merely theoretical considerations; they must be based on concrete circumstances, specifically on the value and needs of other individuals and on mutual responsibility within the community. Paul here introduces the theme of “building up” (*oikodomē*), i.e., of contributing by individual action to the welfare and growth of the community. This theme will be further developed in [1 Cor 14]; see note on [1 Cor 14:3b] – [5]. Several years later Paul would again deal with the problem of meat sacrificed to idols in [Rom 14:1] – [15:6].
 

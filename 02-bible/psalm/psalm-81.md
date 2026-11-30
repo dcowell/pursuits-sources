@@ -20,45 +20,45 @@ description: Psalms, Psalm 81
 
 ## An Admonition to Fidelity
 
-1 For the leader; “upon the *gittith*.” Of Asaph. ^psalm-81-1
+1. For the leader; “upon the *gittith*.” Of Asaph. ^psalm-81-1
 
 ### I
 
-2 Sing joyfully to God our strength;<br>raise loud shouts to the God of Jacob! ^psalm-81-2
+2. Sing joyfully to God our strength;<br>raise loud shouts to the God of Jacob! ^psalm-81-2
 
-3 Take up a melody, sound the timbrel,<br>the pleasant lyre with a harp. ^psalm-81-3
+3. Take up a melody, sound the timbrel,<br>the pleasant lyre with a harp. ^psalm-81-3
 
-4 Blow the shofar at the new moon,<br>at the full moon, on our solemn feast. ^psalm-81-4
+4. Blow the shofar at the new moon,<br>at the full moon, on our solemn feast. ^psalm-81-4
 
-5 For this is a law for Israel,<br>an edict of the God of Jacob, ^psalm-81-5
+5. For this is a law for Israel,<br>an edict of the God of Jacob, ^psalm-81-5
 
-6 He made it a decree for Joseph<br>when he came out of the land of Egypt. ^psalm-81-6
+6. He made it a decree for Joseph<br>when he came out of the land of Egypt. ^psalm-81-6
 
 ### II
 
-7 I heard a tongue I did not know:<br>“I removed his shoulder from the burden;<br>his hands moved away from the basket. ^psalm-81-7
+7. I heard a tongue I did not know:<br>“I removed his shoulder from the burden;<br>his hands moved away from the basket. ^psalm-81-7
 
-8 In distress you called and I rescued you;<br>I answered you in secret with thunder;<br>At the waters of Meribah I tested you: ^psalm-81-8
+8. In distress you called and I rescued you;<br>I answered you in secret with thunder;<br>At the waters of Meribah I tested you: ^psalm-81-8
 
 *Selah*
 
-9 ‘Listen, my people, I will testify against you<br>If only you will listen to me, Israel! ^psalm-81-9
+9. ‘Listen, my people, I will testify against you<br>If only you will listen to me, Israel! ^psalm-81-9
 
-10 There shall be no foreign god among you;<br>you shall not bow down to an alien god. ^psalm-81-10
+10. There shall be no foreign god among you;<br>you shall not bow down to an alien god. ^psalm-81-10
 
-11 ‘I am the LORD your God,<br>who brought you up from the land of Egypt.<br>Open wide your mouth that I may fill it.’ ^psalm-81-11
+11. ‘I am the LORD your God,<br>who brought you up from the land of Egypt.<br>Open wide your mouth that I may fill it.’ ^psalm-81-11
 
-12 But my people did not listen to my words;<br>Israel would not submit to me. ^psalm-81-12
+12. But my people did not listen to my words;<br>Israel would not submit to me. ^psalm-81-12
 
-13 So I thrust them away to the hardness of their heart;<br>‘Let them walk in their own machinations.’ ^psalm-81-13
+13. So I thrust them away to the hardness of their heart;<br>‘Let them walk in their own machinations.’ ^psalm-81-13
 
-14 O that my people would listen to me,<br>that Israel would walk in my ways, ^psalm-81-14
+14. O that my people would listen to me,<br>that Israel would walk in my ways, ^psalm-81-14
 
-15 In a moment I would humble their foes,<br>and turn back my hand against their oppressors. ^psalm-81-15
+15. In a moment I would humble their foes,<br>and turn back my hand against their oppressors. ^psalm-81-15
 
-16 Those who hate the LORD will try flattering him,<br>but their fate is fixed forever. ^psalm-81-16
+16. Those who hate the LORD will try flattering him,<br>but their fate is fixed forever. ^psalm-81-16
 
-17 But Israel I will feed with the finest wheat,<br>I will satisfy them with honey from the rock.” ^psalm-81-17
+17. But Israel I will feed with the finest wheat,<br>I will satisfy them with honey from the rock.” ^psalm-81-17
 
 \* (Psalm 81) At a pilgrimage feast, probably harvest in the fall, the people assemble in the Temple in accord with the Sinai ordinances ([Ps 81:2] – [6]). They hear a divine word (mediated by a Temple speaker) telling how God rescued them from slavery in Egypt ([Ps 81:7] – [9]), gave them the fundamental commandment of fidelity ([Ps 81:9] – [11]), which would bring punishment if they refused to obey ([Ps 81:12] – [13]). But if Israel repents, God will be with them once again, bestowing protection and fertility ([Ps 81:14] – [16]).
 

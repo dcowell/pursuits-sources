@@ -22,77 +22,77 @@ description: exodus-chapter 32
 
 **The Golden Calf.**
 
-1 When the people saw that Moses was delayed in coming down from the mountain, they gathered around Aaron and said to him, “Come, make us a god who will go before us; as for that man Moses who brought us out of the land of Egypt, we do not know what has happened to him.” ^exodus-32-1
+1. When the people saw that Moses was delayed in coming down from the mountain, they gathered around Aaron and said to him, “Come, make us a god who will go before us; as for that man Moses who brought us out of the land of Egypt, we do not know what has happened to him.” ^exodus-32-1
 
-2 Aaron replied, “Take off the golden earrings that your wives, your sons, and your daughters are wearing, and bring them to me.” ^exodus-32-2
+2. Aaron replied, “Take off the golden earrings that your wives, your sons, and your daughters are wearing, and bring them to me.” ^exodus-32-2
 
-3 So all the people took off their earrings and brought them to Aaron. ^exodus-32-3
+3. So all the people took off their earrings and brought them to Aaron. ^exodus-32-3
 
-4 He received their offering, and fashioning it with a tool, made a molten calf. Then they cried out, “These are your gods, Israel, who brought you up from the land of Egypt.” ^exodus-32-4
+4. He received their offering, and fashioning it with a tool, made a molten calf. Then they cried out, “These are your gods, Israel, who brought you up from the land of Egypt.” ^exodus-32-4
 
-5 On seeing this, Aaron built an altar in front of the calf and proclaimed, “Tomorrow is a feast of the LORD.” ^exodus-32-5
+5. On seeing this, Aaron built an altar in front of the calf and proclaimed, “Tomorrow is a feast of the LORD.” ^exodus-32-5
 
-6 Early the next day the people sacrificed burnt offerings and brought communion sacrifices. Then they sat down to eat and drink, and rose up to revel. ^exodus-32-6
+6. Early the next day the people sacrificed burnt offerings and brought communion sacrifices. Then they sat down to eat and drink, and rose up to revel. ^exodus-32-6
 
-7 Then the LORD said to Moses: Go down at once because your people, whom you brought out of the land of Egypt, have acted corruptly. ^exodus-32-7
+7. Then the LORD said to Moses: Go down at once because your people, whom you brought out of the land of Egypt, have acted corruptly. ^exodus-32-7
 
-8 They have quickly turned aside from the way I commanded them, making for themselves a molten calf and bowing down to it, sacrificing to it and crying out, “These are your gods, Israel, who brought you up from the land of Egypt!” ^exodus-32-8
+8. They have quickly turned aside from the way I commanded them, making for themselves a molten calf and bowing down to it, sacrificing to it and crying out, “These are your gods, Israel, who brought you up from the land of Egypt!” ^exodus-32-8
 
-9 I have seen this people, how stiff-necked they are, continued the LORD to Moses. ^exodus-32-9
+9. I have seen this people, how stiff-necked they are, continued the LORD to Moses. ^exodus-32-9
 
-10 Let me alone, then, that my anger may burn against them to consume them. Then I will make of you a great nation. ^exodus-32-10
+10. Let me alone, then, that my anger may burn against them to consume them. Then I will make of you a great nation. ^exodus-32-10
 
-11 But Moses implored the LORD, his God, saying, “Why, O LORD, should your anger burn against your people, whom you brought out of the land of Egypt with great power and with a strong hand? ^exodus-32-11
+11. But Moses implored the LORD, his God, saying, “Why, O LORD, should your anger burn against your people, whom you brought out of the land of Egypt with great power and with a strong hand? ^exodus-32-11
 
-12 Why should the Egyptians say, ‘With evil intent he brought them out, that he might kill them in the mountains and wipe them off the face of the earth’? Turn from your burning wrath; change your mind about punishing your people. ^exodus-32-12
+12. Why should the Egyptians say, ‘With evil intent he brought them out, that he might kill them in the mountains and wipe them off the face of the earth’? Turn from your burning wrath; change your mind about punishing your people. ^exodus-32-12
 
-13 Remember your servants [[abraham|Abraham]], Isaac, and Israel, and how you swore to them by your own self, saying, ‘I will make your descendants as numerous as the stars in the sky; and all this land that I promised, I will give your descendants as their perpetual heritage.’” ^exodus-32-13
+13. Remember your servants [[abraham|Abraham]], Isaac, and Israel, and how you swore to them by your own self, saying, ‘I will make your descendants as numerous as the stars in the sky; and all this land that I promised, I will give your descendants as their perpetual heritage.’” ^exodus-32-13
 
-14 So the LORD changed his mind about the punishment he had threatened to inflict on his people. ^exodus-32-14
+14. So the LORD changed his mind about the punishment he had threatened to inflict on his people. ^exodus-32-14
 
-15 Moses then turned and came down the mountain with the two tablets of the covenant in his hands, tablets that were written on both sides, front and back. ^exodus-32-15
+15. Moses then turned and came down the mountain with the two tablets of the covenant in his hands, tablets that were written on both sides, front and back. ^exodus-32-15
 
-16 The tablets were made by God; the writing was the writing of God, engraved on the tablets. ^exodus-32-16
+16. The tablets were made by God; the writing was the writing of God, engraved on the tablets. ^exodus-32-16
 
-17 Now, when Joshua heard the noise of the people shouting, he said to Moses, “That sounds like a battle in the camp.” ^exodus-32-17
+17. Now, when Joshua heard the noise of the people shouting, he said to Moses, “That sounds like a battle in the camp.” ^exodus-32-17
 
-18 But Moses answered,<br>“It is not the noise of victory,<br>it is not the noise of defeat;<br>the sound I hear is singing.” ^exodus-32-18
+18. But Moses answered,<br>“It is not the noise of victory,<br>it is not the noise of defeat;<br>the sound I hear is singing.” ^exodus-32-18
 
-19 As he drew near the camp, he saw the calf and the dancing. Then Moses’ anger burned, and he threw the tablets down and broke them on the base of the mountain. ^exodus-32-19
+19. As he drew near the camp, he saw the calf and the dancing. Then Moses’ anger burned, and he threw the tablets down and broke them on the base of the mountain. ^exodus-32-19
 
-20 Taking the calf they had made, he burned it in the fire and then ground it down to powder, which he scattered on the water and made the Israelites drink. ^exodus-32-20
+20. Taking the calf they had made, he burned it in the fire and then ground it down to powder, which he scattered on the water and made the Israelites drink. ^exodus-32-20
 
-21 Moses asked Aaron, “What did this people do to you that you should lead them into a grave sin?” ^exodus-32-21
+21. Moses asked Aaron, “What did this people do to you that you should lead them into a grave sin?” ^exodus-32-21
 
-22 Aaron replied, “Do not let my lord be angry. You know how the people are prone to evil. ^exodus-32-22
+22. Aaron replied, “Do not let my lord be angry. You know how the people are prone to evil. ^exodus-32-22
 
-23 They said to me, ‘Make us a god to go before us; as for this man Moses who brought us out of the land of Egypt, we do not know what has happened to him.’ ^exodus-32-23
+23. They said to me, ‘Make us a god to go before us; as for this man Moses who brought us out of the land of Egypt, we do not know what has happened to him.’ ^exodus-32-23
 
-24 So I told them, ‘Whoever is wearing gold, take it off.’ They gave it to me, and I threw it into the fire, and this calf came out.” ^exodus-32-24
+24. So I told them, ‘Whoever is wearing gold, take it off.’ They gave it to me, and I threw it into the fire, and this calf came out.” ^exodus-32-24
 
-25 Moses saw that the people were running wild because Aaron had lost control—to the secret delight of their foes. ^exodus-32-25
+25. Moses saw that the people were running wild because Aaron had lost control—to the secret delight of their foes. ^exodus-32-25
 
-26 Moses stood at the gate of the camp and shouted, “Whoever is for the LORD, come to me!” All the Levites then rallied to him, ^exodus-32-26
+26. Moses stood at the gate of the camp and shouted, “Whoever is for the LORD, come to me!” All the Levites then rallied to him, ^exodus-32-26
 
-27 and he told them, “Thus says the LORD, the God of Israel: Each of you put your sword on your hip! Go back and forth through the camp, from gate to gate, and kill your brothers, your friends, your neighbors!” ^exodus-32-27
+27. and he told them, “Thus says the LORD, the God of Israel: Each of you put your sword on your hip! Go back and forth through the camp, from gate to gate, and kill your brothers, your friends, your neighbors!” ^exodus-32-27
 
-28 The Levites did as Moses had commanded, and that day about three thousand of the people fell. ^exodus-32-28
+28. The Levites did as Moses had commanded, and that day about three thousand of the people fell. ^exodus-32-28
 
-29 Then Moses said, “Today you are installed as priests for the LORD, for you went against your own sons and brothers, to bring a blessing upon yourselves this day.” ^exodus-32-29
+29. Then Moses said, “Today you are installed as priests for the LORD, for you went against your own sons and brothers, to bring a blessing upon yourselves this day.” ^exodus-32-29
 
 **The Atonement.**
 
-30 On the next day Moses said to the people, “You have committed a grave sin. Now I will go up to the LORD; perhaps I may be able to make atonement for your sin.” ^exodus-32-30
+30. On the next day Moses said to the people, “You have committed a grave sin. Now I will go up to the LORD; perhaps I may be able to make atonement for your sin.” ^exodus-32-30
 
-31 So Moses returned to the LORD and said, “Ah, this people has committed a grave sin in making a god of gold for themselves! ^exodus-32-31
+31. So Moses returned to the LORD and said, “Ah, this people has committed a grave sin in making a god of gold for themselves! ^exodus-32-31
 
-32 Now if you would only forgive their sin! But if you will not, then blot me out of the book that you have written.” ^exodus-32-32
+32. Now if you would only forgive their sin! But if you will not, then blot me out of the book that you have written.” ^exodus-32-32
 
-33 The LORD answered Moses: Only the one who has sinned against me will I blot out of my book. ^exodus-32-33
+33. The LORD answered Moses: Only the one who has sinned against me will I blot out of my book. ^exodus-32-33
 
-34 Now, go and lead the people where I have told you. See, my angel will go before you. When it is time for me to punish, I will punish them for their sin. ^exodus-32-34
+34. Now, go and lead the people where I have told you. See, my angel will go before you. When it is time for me to punish, I will punish them for their sin. ^exodus-32-34
 
-35 Thus the LORD struck the people for making the calf, the one that Aaron made. ^exodus-32-35
+35. Thus the LORD struck the people for making the calf, the one that Aaron made. ^exodus-32-35
 
 \* (32:4] – [5) Who brought you…a feast of the LORD: it seems that the golden calf was intended as an image, not of another god, but of the Lord, whose strength was symbolized by the strength of a young bull. The Israelites, however, had been forbidden to represent the Lord under any visible form. Cf. [20:4]. In the tenth century Jeroboam made golden calves for the shrines at Bethel and Dan, presumably to function as thrones for the Lord as the ark did in Jerusalem (see [[1-kings-12|1 Kgs 12]]:27 – [30]).
 

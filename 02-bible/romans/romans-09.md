@@ -22,77 +22,77 @@ description: romans-chapter 9
 
 **Paul’s Love for Israel.**
 
-1 I speak the truth in Christ, I do not lie; my conscience joins with the holy Spirit in bearing me witness ^romans-09-1
+1. I speak the truth in Christ, I do not lie; my conscience joins with the holy Spirit in bearing me witness ^romans-09-1
 
-2 that I have great sorrow and constant anguish in my heart. ^romans-09-2
+2. that I have great sorrow and constant anguish in my heart. ^romans-09-2
 
-3 For I could wish that I myself were accursed and separated from Christ for the sake of my brothers, my kin according to the flesh. ^romans-09-3
+3. For I could wish that I myself were accursed and separated from Christ for the sake of my brothers, my kin according to the flesh. ^romans-09-3
 
-4 They are Israelites; theirs the adoption, the glory, the covenants, the giving of the law, the worship, and the promises; ^romans-09-4
+4. They are Israelites; theirs the adoption, the glory, the covenants, the giving of the law, the worship, and the promises; ^romans-09-4
 
-5 theirs the patriarchs, and from them, according to the flesh, is the Messiah. God who is over all be blessed forever. Amen. ^romans-09-5
+5. theirs the patriarchs, and from them, according to the flesh, is the Messiah. God who is over all be blessed forever. Amen. ^romans-09-5
 
 **God’s Free Choice.**
 
-6 But it is not that the word of God has failed. For not all who are of Israel are Israel, ^romans-09-6
+6. But it is not that the word of God has failed. For not all who are of Israel are Israel, ^romans-09-6
 
-7 nor are they all children of [[abraham|Abraham]] because they are his descendants; but “It is through Isaac that descendants shall bear your name.” ^romans-09-7
+7. nor are they all children of [[abraham|Abraham]] because they are his descendants; but “It is through Isaac that descendants shall bear your name.” ^romans-09-7
 
-8 This means that it is not the children of the flesh who are the children of God, but the children of the promise are counted as descendants. ^romans-09-8
+8. This means that it is not the children of the flesh who are the children of God, but the children of the promise are counted as descendants. ^romans-09-8
 
-9 For this is the wording of the promise, “About this time I shall return and Sarah will have a son.” ^romans-09-9
+9. For this is the wording of the promise, “About this time I shall return and Sarah will have a son.” ^romans-09-9
 
-10 And not only that, but also when Rebecca had conceived children by one husband, our father Isaac— ^romans-09-10
+10. And not only that, but also when Rebecca had conceived children by one husband, our father Isaac— ^romans-09-10
 
-11 before they had yet been born or had done anything, good or bad, in order that God’s elective plan might continue, ^romans-09-11
+11. before they had yet been born or had done anything, good or bad, in order that God’s elective plan might continue, ^romans-09-11
 
-12 not by works but by his call—she was told, “The older shall serve the younger.” ^romans-09-12
+12. not by works but by his call—she was told, “The older shall serve the younger.” ^romans-09-12
 
-13 As it is written:<br>“I loved Jacob<br>but hated Esau.” ^romans-09-13
+13. As it is written:<br>“I loved Jacob<br>but hated Esau.” ^romans-09-13
 
-14 What then are we to say? Is there injustice on the part of God? Of course not! ^romans-09-14
+14. What then are we to say? Is there injustice on the part of God? Of course not! ^romans-09-14
 
-15 For he says to Moses:<br>“I will show mercy to whom I will,<br>I will take pity on whom I will.” ^romans-09-15
+15. For he says to Moses:<br>“I will show mercy to whom I will,<br>I will take pity on whom I will.” ^romans-09-15
 
-16 So it depends not upon a person’s will or exertion, but upon God, who shows mercy. ^romans-09-16
+16. So it depends not upon a person’s will or exertion, but upon God, who shows mercy. ^romans-09-16
 
-17 For the scripture says to Pharaoh, “This is why I have raised you up, to show my power through you that my name may be proclaimed throughout the earth.” ^romans-09-17
+17. For the scripture says to Pharaoh, “This is why I have raised you up, to show my power through you that my name may be proclaimed throughout the earth.” ^romans-09-17
 
-18 Consequently, he has mercy upon whom he wills, and he hardens whom he wills. ^romans-09-18
+18. Consequently, he has mercy upon whom he wills, and he hardens whom he wills. ^romans-09-18
 
-19 You will say to me then, “Why (then) does he still find fault? For who can oppose his will?” ^romans-09-19
+19. You will say to me then, “Why (then) does he still find fault? For who can oppose his will?” ^romans-09-19
 
-20 But who indeed are you, a human being, to talk back to God? Will what is made say to its maker, “Why have you created me so?” ^romans-09-20
+20. But who indeed are you, a human being, to talk back to God? Will what is made say to its maker, “Why have you created me so?” ^romans-09-20
 
-21 Or does not the potter have a right over the clay, to make out of the same lump one vessel for a noble purpose and another for an ignoble one? ^romans-09-21
+21. Or does not the potter have a right over the clay, to make out of the same lump one vessel for a noble purpose and another for an ignoble one? ^romans-09-21
 
-22 What if God, wishing to show his wrath and make known his power, has endured with much patience the vessels of wrath made for destruction? ^romans-09-22
+22. What if God, wishing to show his wrath and make known his power, has endured with much patience the vessels of wrath made for destruction? ^romans-09-22
 
-23 This was to make known the riches of his glory to the vessels of mercy, which he has prepared previously for glory, ^romans-09-23
+23. This was to make known the riches of his glory to the vessels of mercy, which he has prepared previously for glory, ^romans-09-23
 
-24 namely, us whom he has called, not only from the Jews but also from the Gentiles. ^romans-09-24
+24. namely, us whom he has called, not only from the Jews but also from the Gentiles. ^romans-09-24
 
 **Witness of the Prophets.**
 
-25 As indeed he says in Hosea:<br>“Those who were not my people I will call ‘my people,’<br>and her who was not beloved I will call ‘beloved.’ ^romans-09-25
+25. As indeed he says in Hosea:<br>“Those who were not my people I will call ‘my people,’<br>and her who was not beloved I will call ‘beloved.’ ^romans-09-25
 
-26 And in the very place where it was said to them, ‘You are not my people,’<br>there they shall be called children of the living God.” ^romans-09-26
+26. And in the very place where it was said to them, ‘You are not my people,’<br>there they shall be called children of the living God.” ^romans-09-26
 
-27 And Isaiah cries out concerning Israel, “Though the number of the Israelites were like the sand of the sea, only a remnant will be saved; ^romans-09-27
+27. And Isaiah cries out concerning Israel, “Though the number of the Israelites were like the sand of the sea, only a remnant will be saved; ^romans-09-27
 
-28 for decisively and quickly will the Lord execute sentence upon the earth.” ^romans-09-28
+28. for decisively and quickly will the Lord execute sentence upon the earth.” ^romans-09-28
 
-29 And as Isaiah predicted:<br>“Unless the Lord of hosts had left us descendants,<br>we would have become like Sodom<br>and have been made like Gomorrah.” ^romans-09-29
+29. And as Isaiah predicted:<br>“Unless the Lord of hosts had left us descendants,<br>we would have become like Sodom<br>and have been made like Gomorrah.” ^romans-09-29
 
 **Righteousness Based on Faith.**
 
-30 What then shall we say? That Gentiles, who did not pursue righteousness, have achieved it, that is, righteousness that comes from faith; ^romans-09-30
+30. What then shall we say? That Gentiles, who did not pursue righteousness, have achieved it, that is, righteousness that comes from faith; ^romans-09-30
 
-31 but that Israel, who pursued the law of righteousness, did not attain to that law? ^romans-09-31
+31. but that Israel, who pursued the law of righteousness, did not attain to that law? ^romans-09-31
 
-32 Why not? Because they did it not by faith, but as if it could be done by works. They stumbled over the stone that causes stumbling, ^romans-09-32
+32. Why not? Because they did it not by faith, but as if it could be done by works. They stumbled over the stone that causes stumbling, ^romans-09-32
 
-33 as it is written:<br>“Behold, I am laying a stone in Zion<br>that will make people stumble<br>and a rock that will make them fall,<br>and whoever believes in him shall not be put to shame.” ^romans-09-33
+33. as it is written:<br>“Behold, I am laying a stone in Zion<br>that will make people stumble<br>and a rock that will make them fall,<br>and whoever believes in him shall not be put to shame.” ^romans-09-33
 
 \* (9:1] – [11:36) Israel’s unbelief and its rejection of Jesus as savior astonished and puzzled Christians. It constituted a serious problem for them in view of God’s specific preparation of Israel for the advent of the Messiah. Paul addresses himself here to the essential question of how the divine plan could be frustrated by Israel’s unbelief. At the same time, he discourages both complacency and anxiety on the part of Gentiles. To those who might boast of their superior advantage over Jews, he warns that their enjoyment of the blessings assigned to Israel can be terminated. To those who might anxiously ask, “How can we be sure that Israel’s fate will not be ours?” he replies that only unbelief can deprive one of salvation.
 

@@ -22,103 +22,103 @@ description: Luke, Chapter 18
 
 **The Parable of the Persistent Widow.**
 
-1 Then he told them a parable about the necessity for them to pray always without becoming weary. He said, ^luke-18-1
+1. Then he told them a parable about the necessity for them to pray always without becoming weary. He said, ^luke-18-1
 
-2 “There was a judge in a certain town who neither feared God nor respected any human being. ^luke-18-2
+2. “There was a judge in a certain town who neither feared God nor respected any human being. ^luke-18-2
 
-3 And a widow in that town used to come to him and say, ‘Render a just decision for me against my adversary.’ ^luke-18-3
+3. And a widow in that town used to come to him and say, ‘Render a just decision for me against my adversary.’ ^luke-18-3
 
-4 For a long time the judge was unwilling, but eventually he thought, ‘While it is true that I neither fear God nor respect any human being, ^luke-18-4
+4. For a long time the judge was unwilling, but eventually he thought, ‘While it is true that I neither fear God nor respect any human being, ^luke-18-4
 
-5 because this widow keeps bothering me I shall deliver a just decision for her lest she finally come and strike me.’” ^luke-18-5
+5. because this widow keeps bothering me I shall deliver a just decision for her lest she finally come and strike me.’” ^luke-18-5
 
-6 The Lord said, “Pay attention to what the dishonest judge says. ^luke-18-6
+6. The Lord said, “Pay attention to what the dishonest judge says. ^luke-18-6
 
-7 Will not God then secure the rights of his chosen ones who call out to him day and night? Will he be slow to answer them? ^luke-18-7
+7. Will not God then secure the rights of his chosen ones who call out to him day and night? Will he be slow to answer them? ^luke-18-7
 
-8 I tell you, he will see to it that justice is done for them speedily. But when the Son of Man comes, will he find faith on earth?” ^luke-18-8
+8. I tell you, he will see to it that justice is done for them speedily. But when the Son of Man comes, will he find faith on earth?” ^luke-18-8
 
 **The Parable of the Pharisee and the Tax Collector.**
 
-9 He then addressed this parable to those who were convinced of their own righteousness and despised everyone else. ^luke-18-9
+9. He then addressed this parable to those who were convinced of their own righteousness and despised everyone else. ^luke-18-9
 
-10 “Two people went up to the temple area to pray; one was a Pharisee and the other was a tax collector. ^luke-18-10
+10. “Two people went up to the temple area to pray; one was a Pharisee and the other was a tax collector. ^luke-18-10
 
-11 The Pharisee took up his position and spoke this prayer to himself, ‘O God, I thank you that I am not like the rest of humanity—greedy, dishonest, adulterous—or even like this tax collector. ^luke-18-11
+11. The Pharisee took up his position and spoke this prayer to himself, ‘O God, I thank you that I am not like the rest of humanity—greedy, dishonest, adulterous—or even like this tax collector. ^luke-18-11
 
-12 I fast twice a week, and I pay tithes on my whole income.’ ^luke-18-12
+12. I fast twice a week, and I pay tithes on my whole income.’ ^luke-18-12
 
-13 But the tax collector stood off at a distance and would not even raise his eyes to heaven but beat his breast and prayed, ‘O God, be merciful to me a sinner.’ ^luke-18-13
+13. But the tax collector stood off at a distance and would not even raise his eyes to heaven but beat his breast and prayed, ‘O God, be merciful to me a sinner.’ ^luke-18-13
 
-14 I tell you, the latter went home justified, not the former; for everyone who exalts himself will be humbled, and the one who humbles himself will be exalted.” ^luke-18-14
+14. I tell you, the latter went home justified, not the former; for everyone who exalts himself will be humbled, and the one who humbles himself will be exalted.” ^luke-18-14
 
 **Saying on Children and the Kingdom.**
 
-15 People were bringing even infants to him that he might touch them, and when the disciples saw this, they rebuked them. ^luke-18-15
+15. People were bringing even infants to him that he might touch them, and when the disciples saw this, they rebuked them. ^luke-18-15
 
-16 Jesus, however, called the children to himself and said, “Let the children come to me and do not prevent them; for the kingdom of God belongs to such as these. ^luke-18-16
+16. Jesus, however, called the children to himself and said, “Let the children come to me and do not prevent them; for the kingdom of God belongs to such as these. ^luke-18-16
 
-17 Amen, I say to you, whoever does not accept the kingdom of God like a child will not enter it.” ^luke-18-17
+17. Amen, I say to you, whoever does not accept the kingdom of God like a child will not enter it.” ^luke-18-17
 
 **The Rich Official.**
 
-18 An official asked him this question, “Good teacher, what must I do to inherit eternal life?” ^luke-18-18
+18. An official asked him this question, “Good teacher, what must I do to inherit eternal life?” ^luke-18-18
 
-19 Jesus answered him, “Why do you call me good? No one is good but God alone. ^luke-18-19
+19. Jesus answered him, “Why do you call me good? No one is good but God alone. ^luke-18-19
 
-20 You know the commandments, ‘You shall not commit [[adultery]]; you shall not kill; you shall not steal; you shall not bear false witness; honor your father and your mother.’” ^luke-18-20
+20. You know the commandments, ‘You shall not commit [[adultery]]; you shall not kill; you shall not steal; you shall not bear false witness; honor your father and your mother.’” ^luke-18-20
 
-21 And he replied, “All of these I have observed from my youth.” ^luke-18-21
+21. And he replied, “All of these I have observed from my youth.” ^luke-18-21
 
-22 When Jesus heard this he said to him, “There is still one thing left for you: sell all that you have and distribute it to the poor, and you will have a treasure in heaven. Then come, follow me.” ^luke-18-22
+22. When Jesus heard this he said to him, “There is still one thing left for you: sell all that you have and distribute it to the poor, and you will have a treasure in heaven. Then come, follow me.” ^luke-18-22
 
-23 But when he heard this he became quite sad, for he was very rich. ^luke-18-23
+23. But when he heard this he became quite sad, for he was very rich. ^luke-18-23
 
 **On Riches and Renunciation.**
 
-24 Jesus looked at him \[now sad\] and said, “How hard it is for those who have wealth to enter the kingdom of God! ^luke-18-24
+24. Jesus looked at him \[now sad\] and said, “How hard it is for those who have wealth to enter the kingdom of God! ^luke-18-24
 
-25 For it is easier for a camel to pass through the eye of a needle than for a rich person to enter the kingdom of God.” ^luke-18-25
+25. For it is easier for a camel to pass through the eye of a needle than for a rich person to enter the kingdom of God.” ^luke-18-25
 
-26 Those who heard this said, “Then who can be saved?” ^luke-18-26
+26. Those who heard this said, “Then who can be saved?” ^luke-18-26
 
-27 And he said, “What is impossible for human beings is possible for God.” ^luke-18-27
+27. And he said, “What is impossible for human beings is possible for God.” ^luke-18-27
 
-28 Then Peter said, “We have given up our possessions and followed you.” ^luke-18-28
+28. Then Peter said, “We have given up our possessions and followed you.” ^luke-18-28
 
-29 He said to them, “Amen, I say to you, there is no one who has given up house or wife or brothers or parents or children for the sake of the kingdom of God ^luke-18-29
+29. He said to them, “Amen, I say to you, there is no one who has given up house or wife or brothers or parents or children for the sake of the kingdom of God ^luke-18-29
 
-30 who will not receive \[back\] an overabundant return in this present age and eternal life in the age to come.” ^luke-18-30
+30. who will not receive \[back\] an overabundant return in this present age and eternal life in the age to come.” ^luke-18-30
 
 **The Third Prediction of the Passion.**
 
-31 Then he took the Twelve aside and said to them, “Behold, we are going up to Jerusalem and everything written by the prophets about the Son of Man will be fulfilled. ^luke-18-31
+31. Then he took the Twelve aside and said to them, “Behold, we are going up to Jerusalem and everything written by the prophets about the Son of Man will be fulfilled. ^luke-18-31
 
-32 He will be handed over to the Gentiles and he will be mocked and insulted and spat upon; ^luke-18-32
+32. He will be handed over to the Gentiles and he will be mocked and insulted and spat upon; ^luke-18-32
 
-33 and after they have scourged him they will kill him, but on the third day he will rise.” ^luke-18-33
+33. and after they have scourged him they will kill him, but on the third day he will rise.” ^luke-18-33
 
-34 But they understood nothing of this; the word remained hidden from them and they failed to comprehend what he said. ^luke-18-34
+34. But they understood nothing of this; the word remained hidden from them and they failed to comprehend what he said. ^luke-18-34
 
 **The Healing of the Blind Beggar.**
 
-35 Now as he approached Jericho a blind man was sitting by the roadside begging, ^luke-18-35
+35. Now as he approached Jericho a blind man was sitting by the roadside begging, ^luke-18-35
 
-36 and hearing a crowd going by, he inquired what was happening. ^luke-18-36
+36. and hearing a crowd going by, he inquired what was happening. ^luke-18-36
 
-37 They told him, “Jesus of Nazareth is passing by.” ^luke-18-37
+37. They told him, “Jesus of Nazareth is passing by.” ^luke-18-37
 
-38 He shouted, “Jesus, Son of David, have pity on me!” ^luke-18-38
+38. He shouted, “Jesus, Son of David, have pity on me!” ^luke-18-38
 
-39 The people walking in front rebuked him, telling him to be silent, but he kept calling out all the more, “Son of David, have pity on me!” ^luke-18-39
+39. The people walking in front rebuked him, telling him to be silent, but he kept calling out all the more, “Son of David, have pity on me!” ^luke-18-39
 
-40 Then Jesus stopped and ordered that he be brought to him; and when he came near, Jesus asked him, ^luke-18-40
+40. Then Jesus stopped and ordered that he be brought to him; and when he came near, Jesus asked him, ^luke-18-40
 
-41 “What do you want me to do for you?” He replied, “Lord, please let me see.” ^luke-18-41
+41. “What do you want me to do for you?” He replied, “Lord, please let me see.” ^luke-18-41
 
-42 Jesus told him, “Have sight; your faith has saved you.” ^luke-18-42
+42. Jesus told him, “Have sight; your faith has saved you.” ^luke-18-42
 
-43 He immediately received his sight and followed him, giving glory to God. When they saw this, all the people gave praise to God. ^luke-18-43
+43. He immediately received his sight and followed him, giving glory to God. When they saw this, all the people gave praise to God. ^luke-18-43
 
 \* (18:1] – [14) The particularly Lucan material in the travel narrative concludes with two parables on prayer. The first (([[luke-18|Lk 18]]:1] – [8]) teaches the disciples the need of persistent prayer so that they not fall victims to [[apostasy]] (([[luke-18|Lk 18]]:8]). The second (([[luke-18|Lk 18]]:9] – [14]) condemns the self-righteous, critical attitude of the Pharisee and teaches that the fundamental attitude of the Christian disciple must be the recognition of sinfulness and complete dependence on God’s graciousness. The second parable recalls the story of the pardoning of the sinful woman (([[luke-07|Lk 7]]:36] – [50]) where a similar contrast is presented between the critical attitude of the Pharisee Simon and the love shown by the pardoned sinner.
 

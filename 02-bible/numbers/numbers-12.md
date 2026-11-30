@@ -22,39 +22,39 @@ description: Numbers, Chapter 12
 
 **Jealousy of Aaron and Miriam.**
 
-1 Miriam and Aaron spoke against Moses on the pretext of the Cushite woman he had married; for he had in fact married a Cushite woman. ^numbers-12-1
+1. Miriam and Aaron spoke against Moses on the pretext of the Cushite woman he had married; for he had in fact married a Cushite woman. ^numbers-12-1
 
-2 They complained, “Is it through Moses alone that the LORD has spoken? Has he not spoken through us also?” And the LORD heard this. ^numbers-12-2
+2. They complained, “Is it through Moses alone that the LORD has spoken? Has he not spoken through us also?” And the LORD heard this. ^numbers-12-2
 
-3 Now the man Moses was very humble, more than anyone else on earth. ^numbers-12-3
+3. Now the man Moses was very humble, more than anyone else on earth. ^numbers-12-3
 
-4 So at once the LORD said to Moses and Aaron and Miriam: Come out, you three, to the tent of meeting. And the three of them went. ^numbers-12-4
+4. So at once the LORD said to Moses and Aaron and Miriam: Come out, you three, to the tent of meeting. And the three of them went. ^numbers-12-4
 
-5 Then the LORD came down in a column of cloud, and standing at the entrance of the tent, called, “Aaron and Miriam.” When both came forward, ^numbers-12-5
+5. Then the LORD came down in a column of cloud, and standing at the entrance of the tent, called, “Aaron and Miriam.” When both came forward, ^numbers-12-5
 
-6 the LORD said: Now listen to my words:<br>If there are prophets among you,<br>in visions I reveal myself to them,<br>in dreams I speak to them; ^numbers-12-6
+6. the LORD said: Now listen to my words:<br>If there are prophets among you,<br>in visions I reveal myself to them,<br>in dreams I speak to them; ^numbers-12-6
 
-7 Not so with my servant Moses!<br>Throughout my house he is worthy of trust: ^numbers-12-7
+7. Not so with my servant Moses!<br>Throughout my house he is worthy of trust: ^numbers-12-7
 
-8 face to face I speak to him,<br>plainly and not in riddles.<br>The likeness of the LORD he beholds.<br>Why, then, do you not fear to speak against my servant Moses? ^numbers-12-8
+8. face to face I speak to him,<br>plainly and not in riddles.<br>The likeness of the LORD he beholds.<br>Why, then, do you not fear to speak against my servant Moses? ^numbers-12-8
 
-9 And so the LORD’s wrath flared against them, and he departed. ^numbers-12-9
+9. And so the LORD’s wrath flared against them, and he departed. ^numbers-12-9
 
 **Miriam’s Punishment.**
 
-10 Now the cloud withdrew from the tent, and there was Miriam, stricken with a scaly infection, white as snow! When Aaron turned toward Miriam and saw her stricken with snow-white scales, ^numbers-12-10
+10. Now the cloud withdrew from the tent, and there was Miriam, stricken with a scaly infection, white as snow! When Aaron turned toward Miriam and saw her stricken with snow-white scales, ^numbers-12-10
 
-11 he said to Moses, “Ah, my lord! Please do not charge us with the sin that we have foolishly committed! ^numbers-12-11
+11. he said to Moses, “Ah, my lord! Please do not charge us with the sin that we have foolishly committed! ^numbers-12-11
 
-12 Do not let her be like the stillborn baby that comes forth from its mother’s womb with its flesh half consumed.” ^numbers-12-12
+12. Do not let her be like the stillborn baby that comes forth from its mother’s womb with its flesh half consumed.” ^numbers-12-12
 
-13 Then Moses cried to the LORD, “Please, not this! Please, heal her!” ^numbers-12-13
+13. Then Moses cried to the LORD, “Please, not this! Please, heal her!” ^numbers-12-13
 
-14 But the LORD answered Moses: Suppose her father had spit in her face, would she not bear her shame for seven days? Let her be confined outside the camp for seven days; afterwards she may be brought back. ^numbers-12-14
+14. But the LORD answered Moses: Suppose her father had spit in her face, would she not bear her shame for seven days? Let her be confined outside the camp for seven days; afterwards she may be brought back. ^numbers-12-14
 
-15 So Miriam was confined outside the camp for seven days, and the people did not start out again until she was brought back. ^numbers-12-15
+15. So Miriam was confined outside the camp for seven days, and the people did not start out again until she was brought back. ^numbers-12-15
 
-16 After that the people set out from Hazeroth and encamped in the wilderness of Paran. ^numbers-12-16
+16. After that the people set out from Hazeroth and encamped in the wilderness of Paran. ^numbers-12-16
 
 \* (12:1) Cushite woman: apparently Zipporah, the Midianite, is meant; cf. ([[exodus-02|Ex 2]]:21].
 

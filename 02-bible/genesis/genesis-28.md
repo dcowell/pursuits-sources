@@ -25,51 +25,51 @@ bible_chapter: "28"
 
 # Genesis, Chapter 28
 
-1 Isaac therefore summoned Jacob and blessed him, charging him: “You shall not marry a Canaanite woman! ^genesis-28-1
+1. Isaac therefore summoned Jacob and blessed him, charging him: “You shall not marry a Canaanite woman! ^genesis-28-1
 
-2 Go now to Paddan-aram, to the home of your mother’s father Bethuel, and there choose a wife for yourself from among the daughters of Laban, your mother’s brother. ^genesis-28-2
+2. Go now to Paddan-aram, to the home of your mother’s father Bethuel, and there choose a wife for yourself from among the daughters of Laban, your mother’s brother. ^genesis-28-2
 
-3 May God Almighty bless you and make you fertile, multiply you that you may become an assembly of peoples. ^genesis-28-3
+3. May God Almighty bless you and make you fertile, multiply you that you may become an assembly of peoples. ^genesis-28-3
 
-4 May God extend to you and your descendants the blessing of [[abraham|Abraham]], so that you may gain possession of the land where you are residing, which he assigned to [[abraham|Abraham]].” ^genesis-28-4
+4. May God extend to you and your descendants the blessing of [[abraham|Abraham]], so that you may gain possession of the land where you are residing, which he assigned to [[abraham|Abraham]].” ^genesis-28-4
 
-5 Then Isaac sent Jacob on his way; he went to Paddan-aram, to Laban, son of Bethuel the Aramean, and brother of Rebekah, the mother of Jacob and Esau. ^genesis-28-5
+5. Then Isaac sent Jacob on his way; he went to Paddan-aram, to Laban, son of Bethuel the Aramean, and brother of Rebekah, the mother of Jacob and Esau. ^genesis-28-5
 
-6 Esau noted that Isaac had blessed Jacob when he sent him to Paddan-aram to get himself a wife there, and that, as he gave him his blessing, he charged him, “You shall not marry a Canaanite woman,” ^genesis-28-6
+6. Esau noted that Isaac had blessed Jacob when he sent him to Paddan-aram to get himself a wife there, and that, as he gave him his blessing, he charged him, “You shall not marry a Canaanite woman,” ^genesis-28-6
 
-7 and that Jacob had obeyed his father and mother and gone to Paddan-aram. ^genesis-28-7
+7. and that Jacob had obeyed his father and mother and gone to Paddan-aram. ^genesis-28-7
 
-8 Esau realized how displeasing the Canaanite women were to his father Isaac, ^genesis-28-8
+8. Esau realized how displeasing the Canaanite women were to his father Isaac, ^genesis-28-8
 
-9 so Esau went to Ishmael, and in addition to the wives he had, married Mahalath, the daughter of [[abraham|Abraham]]’s son Ishmael and sister of Nebaioth. ^genesis-28-9
+9. so Esau went to Ishmael, and in addition to the wives he had, married Mahalath, the daughter of [[abraham|Abraham]]’s son Ishmael and sister of Nebaioth. ^genesis-28-9
 
 **Jacob’s Dream at Bethel.**
 
-10 Jacob departed from Beer-sheba and proceeded toward Haran. ^genesis-28-10
+10. Jacob departed from Beer-sheba and proceeded toward Haran. ^genesis-28-10
 
-11 When he came upon a certain place, he stopped there for the night, since the sun had already set. Taking one of the stones at the place, he put it under his head and lay down in that place. ^genesis-28-11
+11. When he came upon a certain place, he stopped there for the night, since the sun had already set. Taking one of the stones at the place, he put it under his head and lay down in that place. ^genesis-28-11
 
-12 Then he had a dream: a stairway rested on the ground, with its top reaching to the heavens; and God’s angels were going up and down on it. ^genesis-28-12
+12. Then he had a dream: a stairway rested on the ground, with its top reaching to the heavens; and God’s angels were going up and down on it. ^genesis-28-12
 
-13 And there was the LORD standing beside him and saying: I am the LORD, the God of [[abraham|Abraham]] your father and the God of Isaac; the land on which you are lying I will give to you and your descendants. ^genesis-28-13
+13. And there was the LORD standing beside him and saying: I am the LORD, the God of [[abraham|Abraham]] your father and the God of Isaac; the land on which you are lying I will give to you and your descendants. ^genesis-28-13
 
-14 Your descendants will be like the dust of the earth, and through them you will spread to the west and the east, to the north and the south. In you and your descendants all the families of the earth will find blessing. ^genesis-28-14
+14. Your descendants will be like the dust of the earth, and through them you will spread to the west and the east, to the north and the south. In you and your descendants all the families of the earth will find blessing. ^genesis-28-14
 
-15 I am with you and will protect you wherever you go, and bring you back to this land. I will never leave you until I have done what I promised you. ^genesis-28-15
+15. I am with you and will protect you wherever you go, and bring you back to this land. I will never leave you until I have done what I promised you. ^genesis-28-15
 
-16 When Jacob awoke from his sleep, he said, “Truly, the LORD is in this place and I did not know it!” ^genesis-28-16
+16. When Jacob awoke from his sleep, he said, “Truly, the LORD is in this place and I did not know it!” ^genesis-28-16
 
-17 He was afraid and said: “How awesome this place is! This is nothing else but the house of God, the gateway to heaven!” ^genesis-28-17
+17. He was afraid and said: “How awesome this place is! This is nothing else but the house of God, the gateway to heaven!” ^genesis-28-17
 
-18 Early the next morning Jacob took the stone that he had put under his head, set it up as a sacred pillar, and poured oil on top of it. ^genesis-28-18
+18. Early the next morning Jacob took the stone that he had put under his head, set it up as a sacred pillar, and poured oil on top of it. ^genesis-28-18
 
-19 He named that place Bethel, whereas the former name of the town had been Luz. ^genesis-28-19
+19. He named that place Bethel, whereas the former name of the town had been Luz. ^genesis-28-19
 
-20 Jacob then made this vow: “If God will be with me and protect me on this journey I am making and give me food to eat and clothes to wear, ^genesis-28-20
+20. Jacob then made this vow: “If God will be with me and protect me on this journey I am making and give me food to eat and clothes to wear, ^genesis-28-20
 
-21 and I come back safely to my father’s house, the LORD will be my God. ^genesis-28-21
+21. and I come back safely to my father’s house, the LORD will be my God. ^genesis-28-21
 
-22 This stone that I have set up as a sacred pillar will be the house of God. Of everything you give me, I will return a tenth part to you without fail.” ^genesis-28-22
+22. This stone that I have set up as a sacred pillar will be the house of God. Of everything you give me, I will return a tenth part to you without fail.” ^genesis-28-22
 
 \* (28:1] – [9) A glimpse of Rebekah’s shrewdness is provided by [27:42] – [28:2]. She is aware of Esau’s murderous plot against Jacob ([27:42] – [45]) but realizes the episode of the stolen blessing is still painful to Isaac; she therefore uses another motive to persuade Isaac to send Jacob away—he must marry within the family (endogamy), unlike Esau. Esau, unreflective as usual, realizes too late he also should marry within the family but, significantly, marries from [[abraham|Abraham]]’s rejected line. At this point in the story, Jacob (and his mother) have taken the blessing for themselves. Their actions have put Jacob in a precarious position: he must flee the land because of his brother’s murderous intent and find a wife in a far country. One might ask how God’s blessing can be given to such an unworthy schemer. There is a biblical pattern of preferring the younger brother or sister over the older—Isaac over Ishmael, Jacob over Esau, Rachel over Leah, Joseph over his older brothers, Ephraim over Manasseh ([Gn 48:14]), David over his older brothers.
 

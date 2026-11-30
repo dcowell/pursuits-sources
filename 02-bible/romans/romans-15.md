@@ -22,79 +22,79 @@ description: romans-chapter 15
 
 **Patience and Self-Denial.**
 
-1 We who are strong ought to put up with the failings of the weak and not to please ourselves; ^romans-15-1
+1. We who are strong ought to put up with the failings of the weak and not to please ourselves; ^romans-15-1
 
-2 let each of us please our neighbor for the good, for building up. ^romans-15-2
+2. let each of us please our neighbor for the good, for building up. ^romans-15-2
 
-3 For Christ did not please himself; but, as it is written, “The insults of those who insult you fall upon me.” ^romans-15-3
+3. For Christ did not please himself; but, as it is written, “The insults of those who insult you fall upon me.” ^romans-15-3
 
-4 For whatever was written previously was written for our instruction, that by endurance and by the encouragement of the scriptures we might have hope. ^romans-15-4
+4. For whatever was written previously was written for our instruction, that by endurance and by the encouragement of the scriptures we might have hope. ^romans-15-4
 
-5 May the God of endurance and encouragement grant you to think in harmony with one another, in keeping with Christ Jesus, ^romans-15-5
+5. May the God of endurance and encouragement grant you to think in harmony with one another, in keeping with Christ Jesus, ^romans-15-5
 
-6 that with one accord you may with one voice glorify the God and Father of our Lord Jesus Christ. ^romans-15-6
+6. that with one accord you may with one voice glorify the God and Father of our Lord Jesus Christ. ^romans-15-6
 
 **God’s Fidelity and Mercy.**
 
-7 Welcome one another, then, as Christ welcomed you, for the glory of God. ^romans-15-7
+7. Welcome one another, then, as Christ welcomed you, for the glory of God. ^romans-15-7
 
-8 For I say that Christ became a minister of the circumcised to show God’s truthfulness, to confirm the promises to the patriarchs, ^romans-15-8
+8. For I say that Christ became a minister of the circumcised to show God’s truthfulness, to confirm the promises to the patriarchs, ^romans-15-8
 
-9 but so that the Gentiles might glorify God for his mercy. As it is written:<br>“Therefore, I will praise you among the Gentiles<br>and sing praises to your name.” ^romans-15-9
+9. but so that the Gentiles might glorify God for his mercy. As it is written:<br>“Therefore, I will praise you among the Gentiles<br>and sing praises to your name.” ^romans-15-9
 
-10 And again it says:<br>“Rejoice, O Gentiles, with his people.” ^romans-15-10
+10. And again it says:<br>“Rejoice, O Gentiles, with his people.” ^romans-15-10
 
-11 And again:<br>“Praise the Lord, all you Gentiles,<br>and let all the peoples praise him.” ^romans-15-11
+11. And again:<br>“Praise the Lord, all you Gentiles,<br>and let all the peoples praise him.” ^romans-15-11
 
-12 And again Isaiah says:<br>“The root of Jesse shall come,<br>raised up to rule the Gentiles;<br>in him shall the Gentiles hope.” ^romans-15-12
+12. And again Isaiah says:<br>“The root of Jesse shall come,<br>raised up to rule the Gentiles;<br>in him shall the Gentiles hope.” ^romans-15-12
 
-13 May the God of hope fill you with all joy and peace in believing, so that you may abound in hope by the power of the holy Spirit. ^romans-15-13
+13. May the God of hope fill you with all joy and peace in believing, so that you may abound in hope by the power of the holy Spirit. ^romans-15-13
 
 # Vii. Conclusion
 
 **Apostle to the Gentiles.**
 
-14 I myself am convinced about you, my brothers, that you yourselves are full of goodness, filled with all knowledge, and able to admonish one another. ^romans-15-14
+14. I myself am convinced about you, my brothers, that you yourselves are full of goodness, filled with all knowledge, and able to admonish one another. ^romans-15-14
 
-15 But I have written to you rather boldly in some respects to remind you, because of the grace given me by God ^romans-15-15
+15. But I have written to you rather boldly in some respects to remind you, because of the grace given me by God ^romans-15-15
 
-16 to be a minister of Christ Jesus to the Gentiles in performing the priestly service of the gospel of God, so that the offering up of the Gentiles may be acceptable, sanctified by the holy Spirit. ^romans-15-16
+16. to be a minister of Christ Jesus to the Gentiles in performing the priestly service of the gospel of God, so that the offering up of the Gentiles may be acceptable, sanctified by the holy Spirit. ^romans-15-16
 
-17 In Christ Jesus, then, I have reason to boast in what pertains to God. ^romans-15-17
+17. In Christ Jesus, then, I have reason to boast in what pertains to God. ^romans-15-17
 
-18 For I will not dare to speak of anything except what Christ has accomplished through me to lead the Gentiles to obedience by word and deed, ^romans-15-18
+18. For I will not dare to speak of anything except what Christ has accomplished through me to lead the Gentiles to obedience by word and deed, ^romans-15-18
 
-19 by the power of signs and wonders, by the power of the Spirit \[of God\], so that from Jerusalem all the way around to Illyricum I have finished preaching the gospel of Christ. ^romans-15-19
+19. by the power of signs and wonders, by the power of the Spirit \[of God\], so that from Jerusalem all the way around to Illyricum I have finished preaching the gospel of Christ. ^romans-15-19
 
-20 Thus I aspire to proclaim the gospel not where Christ has already been named, so that I do not build on another’s foundation, ^romans-15-20
+20. Thus I aspire to proclaim the gospel not where Christ has already been named, so that I do not build on another’s foundation, ^romans-15-20
 
-21 but as it is written:<br>“Those who have never been told of him shall see,<br>and those who have never heard of him shall understand.” ^romans-15-21
+21. but as it is written:<br>“Those who have never been told of him shall see,<br>and those who have never heard of him shall understand.” ^romans-15-21
 
 **Paul’s Plans; Need for Prayers.**
 
-22 That is why I have so often been prevented from coming to you. ^romans-15-22
+22. That is why I have so often been prevented from coming to you. ^romans-15-22
 
-23 But now, since I no longer have any opportunity in these regions and since I have desired to come to you for many years, ^romans-15-23
+23. But now, since I no longer have any opportunity in these regions and since I have desired to come to you for many years, ^romans-15-23
 
-24 I hope to see you in passing as I go to Spain and to be sent on my way there by you, after I have enjoyed being with you for a time. ^romans-15-24
+24. I hope to see you in passing as I go to Spain and to be sent on my way there by you, after I have enjoyed being with you for a time. ^romans-15-24
 
-25 Now, however, I am going to Jerusalem to minister to the holy ones. ^romans-15-25
+25. Now, however, I am going to Jerusalem to minister to the holy ones. ^romans-15-25
 
-26 For Macedonia and Achaia have decided to make some contribution for the poor among the holy ones in Jerusalem; ^romans-15-26
+26. For Macedonia and Achaia have decided to make some contribution for the poor among the holy ones in Jerusalem; ^romans-15-26
 
-27 they decided to do it, and in fact they are indebted to them, for if the Gentiles have come to share in their spiritual blessings, they ought also to serve them in material blessings. ^romans-15-27
+27. they decided to do it, and in fact they are indebted to them, for if the Gentiles have come to share in their spiritual blessings, they ought also to serve them in material blessings. ^romans-15-27
 
-28 So when I have completed this and safely handed over this contribution to them, I shall set out by way of you to Spain; ^romans-15-28
+28. So when I have completed this and safely handed over this contribution to them, I shall set out by way of you to Spain; ^romans-15-28
 
-29 and I know that in coming to you I shall come in the fullness of Christ’s blessing. ^romans-15-29
+29. and I know that in coming to you I shall come in the fullness of Christ’s blessing. ^romans-15-29
 
-30 I urge you, \[brothers,\] by our Lord Jesus Christ and by the love of the Spirit, to join me in the struggle by your prayers to God on my behalf, ^romans-15-30
+30. I urge you, \[brothers,\] by our Lord Jesus Christ and by the love of the Spirit, to join me in the struggle by your prayers to God on my behalf, ^romans-15-30
 
-31 that I may be delivered from the disobedient in Judea, and that my ministry for Jerusalem may be acceptable to the holy ones, ^romans-15-31
+31. that I may be delivered from the disobedient in Judea, and that my ministry for Jerusalem may be acceptable to the holy ones, ^romans-15-31
 
-32 so that I may come to you with joy by the will of God and be refreshed together with you. ^romans-15-32
+32. so that I may come to you with joy by the will of God and be refreshed together with you. ^romans-15-32
 
-33 The God of peace be with all of you. Amen. ^romans-15-33
+33. The God of peace be with all of you. Amen. ^romans-15-33
 
 \* (15:3) Liberation from the law of Moses does not make the scriptures of the old covenant irrelevant. Much consolation and motivation for Christian living can be derived from the Old Testament, as in the citation from [Ps 69:10]. Because this psalm is quoted several times in the New Testament, it has been called indirectly messianic.
 

@@ -20,55 +20,55 @@ description: Proverbs, Chapter 13
 
 ## Chapter 13
 
-1 A wise son loves correction,<br>but the scoffer heeds no rebuke. ^proverbs-13-1
+1. A wise son loves correction,<br>but the scoffer heeds no rebuke. ^proverbs-13-1
 
-2 From the fruit of the mouth one enjoys good things,<br>but from the throat of the treacherous comes violence. ^proverbs-13-2
+2. From the fruit of the mouth one enjoys good things,<br>but from the throat of the treacherous comes violence. ^proverbs-13-2
 
-3 Those who guard their mouths preserve themselves;<br>those who open wide their lips bring ruin. ^proverbs-13-3
+3. Those who guard their mouths preserve themselves;<br>those who open wide their lips bring ruin. ^proverbs-13-3
 
-4 The appetite of the sluggard craves but has nothing,<br>but the appetite of the diligent is amply satisfied. ^proverbs-13-4
+4. The appetite of the sluggard craves but has nothing,<br>but the appetite of the diligent is amply satisfied. ^proverbs-13-4
 
-5 The just hate deceitful words,<br>but the wicked are odious and disgraceful. ^proverbs-13-5
+5. The just hate deceitful words,<br>but the wicked are odious and disgraceful. ^proverbs-13-5
 
-6 Justice guards one who walks honestly,<br>but sin leads the wicked astray. ^proverbs-13-6
+6. Justice guards one who walks honestly,<br>but sin leads the wicked astray. ^proverbs-13-6
 
-7 One acts rich but has nothing;<br>another acts poor but has great wealth. ^proverbs-13-7
+7. One acts rich but has nothing;<br>another acts poor but has great wealth. ^proverbs-13-7
 
-8 People’s riches serve as ransom for their lives,<br>but the poor do not even hear a threat. ^proverbs-13-8
+8. People’s riches serve as ransom for their lives,<br>but the poor do not even hear a threat. ^proverbs-13-8
 
-9 The light of the just gives joy,<br>but the lamp of the wicked goes out. ^proverbs-13-9
+9. The light of the just gives joy,<br>but the lamp of the wicked goes out. ^proverbs-13-9
 
-10 The stupid sow discord by their insolence,<br>but wisdom is with those who take counsel. ^proverbs-13-10
+10. The stupid sow discord by their insolence,<br>but wisdom is with those who take counsel. ^proverbs-13-10
 
-11 Wealth won quickly dwindles away,<br>but gathered little by little, it grows. ^proverbs-13-11
+11. Wealth won quickly dwindles away,<br>but gathered little by little, it grows. ^proverbs-13-11
 
-12 Hope deferred makes the heart sick,<br>but a wish fulfilled is a tree of life. ^proverbs-13-12
+12. Hope deferred makes the heart sick,<br>but a wish fulfilled is a tree of life. ^proverbs-13-12
 
-13 Whoever despises the word must pay for it,<br>but whoever reveres the command will be rewarded. ^proverbs-13-13
+13. Whoever despises the word must pay for it,<br>but whoever reveres the command will be rewarded. ^proverbs-13-13
 
-14 The teaching of the wise is a fountain of life,<br>turning one from the snares of death. ^proverbs-13-14
+14. The teaching of the wise is a fountain of life,<br>turning one from the snares of death. ^proverbs-13-14
 
-15 Good sense brings favor,<br>but the way of the faithless is their ruin. ^proverbs-13-15
+15. Good sense brings favor,<br>but the way of the faithless is their ruin. ^proverbs-13-15
 
-16 The shrewd always act prudently<br>but the foolish parade folly. ^proverbs-13-16
+16. The shrewd always act prudently<br>but the foolish parade folly. ^proverbs-13-16
 
-17 A wicked messenger brings on disaster,<br>but a trustworthy envoy is a healing remedy. ^proverbs-13-17
+17. A wicked messenger brings on disaster,<br>but a trustworthy envoy is a healing remedy. ^proverbs-13-17
 
-18 Poverty and shame befall those who let go of discipline,<br>but those who hold on to reproof receive honor. ^proverbs-13-18
+18. Poverty and shame befall those who let go of discipline,<br>but those who hold on to reproof receive honor. ^proverbs-13-18
 
-19 Desire fulfilled delights the soul,<br>but turning from evil is an abomination to fools. ^proverbs-13-19
+19. Desire fulfilled delights the soul,<br>but turning from evil is an abomination to fools. ^proverbs-13-19
 
-20 Walk with the wise and you become wise,<br>but the companion of fools fares badly. ^proverbs-13-20
+20. Walk with the wise and you become wise,<br>but the companion of fools fares badly. ^proverbs-13-20
 
-21 Misfortune pursues sinners,<br>but the just shall be recompensed with good. ^proverbs-13-21
+21. Misfortune pursues sinners,<br>but the just shall be recompensed with good. ^proverbs-13-21
 
-22 The good leave an inheritance to their children’s children,<br>but the wealth of the sinner is stored up for the just. ^proverbs-13-22
+22. The good leave an inheritance to their children’s children,<br>but the wealth of the sinner is stored up for the just. ^proverbs-13-22
 
-23 The tillage of the poor yields abundant food,<br>but possessions are swept away for lack of justice. ^proverbs-13-23
+23. The tillage of the poor yields abundant food,<br>but possessions are swept away for lack of justice. ^proverbs-13-23
 
-24 Whoever spares the rod hates the child,<br>but whoever loves will apply discipline. ^proverbs-13-24
+24. Whoever spares the rod hates the child,<br>but whoever loves will apply discipline. ^proverbs-13-24
 
-25 When the just eat, their hunger is appeased;<br>but the belly of the wicked suffers want. ^proverbs-13-25
+25. When the just eat, their hunger is appeased;<br>but the belly of the wicked suffers want. ^proverbs-13-25
 
 \* (13:1) Another in the series on the household, this one on the relation of parents and children. See under [10:1]. The scoffer in Proverbs condemns discipline and thus can never become wise. Wise adult children advertise to the community what they received from their parents, for children become wise through a dialectical process involving the parents. A foolish adult child witnesses to foolish parents.
 

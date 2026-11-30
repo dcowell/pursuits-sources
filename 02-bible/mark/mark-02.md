@@ -22,67 +22,67 @@ description: Mark, Chapter 2
 
 **The Healing of a Paralytic.**
 
-1 When Jesus returned to Capernaum after some days, it became known that he was at home. ^mark-02-1
+1. When Jesus returned to Capernaum after some days, it became known that he was at home. ^mark-02-1
 
-2 Many gathered together so that there was no longer room for them, not even around the door, and he preached the word to them. ^mark-02-2
+2. Many gathered together so that there was no longer room for them, not even around the door, and he preached the word to them. ^mark-02-2
 
-3 They came bringing to him a paralytic carried by four men. ^mark-02-3
+3. They came bringing to him a paralytic carried by four men. ^mark-02-3
 
-4 Unable to get near Jesus because of the crowd, they opened up the roof above him. After they had broken through, they let down the mat on which the paralytic was lying. ^mark-02-4
+4. Unable to get near Jesus because of the crowd, they opened up the roof above him. After they had broken through, they let down the mat on which the paralytic was lying. ^mark-02-4
 
-5 When Jesus saw their faith, he said to the paralytic, “Child, your sins are forgiven.” ^mark-02-5
+5. When Jesus saw their faith, he said to the paralytic, “Child, your sins are forgiven.” ^mark-02-5
 
-6 Now some of the scribes were sitting there asking themselves, ^mark-02-6
+6. Now some of the scribes were sitting there asking themselves, ^mark-02-6
 
-7 “Why does this man speak that way? He is blaspheming. Who but God alone can forgive sins?” ^mark-02-7
+7. “Why does this man speak that way? He is blaspheming. Who but God alone can forgive sins?” ^mark-02-7
 
-8 Jesus immediately knew in his mind what they were thinking to themselves, so he said, “Why are you thinking such things in your hearts? ^mark-02-8
+8. Jesus immediately knew in his mind what they were thinking to themselves, so he said, “Why are you thinking such things in your hearts? ^mark-02-8
 
-9 Which is easier, to say to the paralytic, ‘Your sins are forgiven,’ or to say, ‘Rise, pick up your mat and walk’? ^mark-02-9
+9. Which is easier, to say to the paralytic, ‘Your sins are forgiven,’ or to say, ‘Rise, pick up your mat and walk’? ^mark-02-9
 
-10 But that you may know that the Son of Man has authority to forgive sins on earth”— ^mark-02-10
+10. But that you may know that the Son of Man has authority to forgive sins on earth”— ^mark-02-10
 
-11 he said to the paralytic, “I say to you, rise, pick up your mat, and go home.” ^mark-02-11
+11. he said to the paralytic, “I say to you, rise, pick up your mat, and go home.” ^mark-02-11
 
-12 He rose, picked up his mat at once, and went away in the sight of everyone. They were all astounded and glorified God, saying, “We have never seen anything like this.” ^mark-02-12
+12. He rose, picked up his mat at once, and went away in the sight of everyone. They were all astounded and glorified God, saying, “We have never seen anything like this.” ^mark-02-12
 
 **The Call of Levi.**
 
-13 Once again he went out along the sea. All the crowd came to him and he taught them. ^mark-02-13
+13. Once again he went out along the sea. All the crowd came to him and he taught them. ^mark-02-13
 
-14 As he passed by, he saw Levi, son of Alphaeus, sitting at the customs post. He said to him, “Follow me.” And he got up and followed him. ^mark-02-14
+14. As he passed by, he saw Levi, son of Alphaeus, sitting at the customs post. He said to him, “Follow me.” And he got up and followed him. ^mark-02-14
 
-15 While he was at table in his house, many tax collectors and sinners sat with Jesus and his disciples; for there were many who followed him. ^mark-02-15
+15. While he was at table in his house, many tax collectors and sinners sat with Jesus and his disciples; for there were many who followed him. ^mark-02-15
 
-16 Some scribes who were Pharisees saw that he was eating with sinners and tax collectors and said to his disciples, “Why does he eat with tax collectors and sinners?” ^mark-02-16
+16. Some scribes who were Pharisees saw that he was eating with sinners and tax collectors and said to his disciples, “Why does he eat with tax collectors and sinners?” ^mark-02-16
 
-17 Jesus heard this and said to them \[that\], “Those who are well do not need a physician, but the sick do. I did not come to call the righteous but sinners.” ^mark-02-17
+17. Jesus heard this and said to them \[that\], “Those who are well do not need a physician, but the sick do. I did not come to call the righteous but sinners.” ^mark-02-17
 
 **The Question About Fasting.**
 
-18 The disciples of John and of the Pharisees were accustomed to fast. People came to him and objected, “Why do the disciples of John and the disciples of the Pharisees fast, but your disciples do not fast?” ^mark-02-18
+18. The disciples of John and of the Pharisees were accustomed to fast. People came to him and objected, “Why do the disciples of John and the disciples of the Pharisees fast, but your disciples do not fast?” ^mark-02-18
 
-19 Jesus answered them, “Can the wedding guests fast while the bridegroom is with them? As long as they have the bridegroom with them they cannot fast. ^mark-02-19
+19. Jesus answered them, “Can the wedding guests fast while the bridegroom is with them? As long as they have the bridegroom with them they cannot fast. ^mark-02-19
 
-20 But the days will come when the bridegroom is taken away from them, and then they will fast on that day. ^mark-02-20
+20. But the days will come when the bridegroom is taken away from them, and then they will fast on that day. ^mark-02-20
 
-21 No one sews a piece of unshrunken cloth on an old cloak. If he does, its fullness pulls away, the new from the old, and the tear gets worse. ^mark-02-21
+21. No one sews a piece of unshrunken cloth on an old cloak. If he does, its fullness pulls away, the new from the old, and the tear gets worse. ^mark-02-21
 
-22 Likewise, no one pours new wine into old wineskins. Otherwise, the wine will burst the skins, and both the wine and the skins are ruined. Rather, new wine is poured into fresh wineskins.” ^mark-02-22
+22. Likewise, no one pours new wine into old wineskins. Otherwise, the wine will burst the skins, and both the wine and the skins are ruined. Rather, new wine is poured into fresh wineskins.” ^mark-02-22
 
 **The Disciples and the Sabbath.**
 
-23 As he was passing through a field of grain on the sabbath, his disciples began to make a path while picking the heads of grain. ^mark-02-23
+23. As he was passing through a field of grain on the sabbath, his disciples began to make a path while picking the heads of grain. ^mark-02-23
 
-24 At this the Pharisees said to him, “Look, why are they doing what is unlawful on the sabbath?” ^mark-02-24
+24. At this the Pharisees said to him, “Look, why are they doing what is unlawful on the sabbath?” ^mark-02-24
 
-25 He said to them, “Have you never read what David did when he was in need and he and his companions were hungry? ^mark-02-25
+25. He said to them, “Have you never read what David did when he was in need and he and his companions were hungry? ^mark-02-25
 
-26 How he went into the house of God when Abiathar was high priest and ate the bread of offering that only the priests could lawfully eat, and shared it with his companions?” ^mark-02-26
+26. How he went into the house of God when Abiathar was high priest and ate the bread of offering that only the priests could lawfully eat, and shared it with his companions?” ^mark-02-26
 
-27 Then he said to them, “The sabbath was made for man, not man for the sabbath. ^mark-02-27
+27. Then he said to them, “The sabbath was made for man, not man for the sabbath. ^mark-02-27
 
-28 That is why the Son of Man is lord even of the sabbath.” ^mark-02-28
+28. That is why the Son of Man is lord even of the sabbath.” ^mark-02-28
 
 \* (2:1] – [3:6) This section relates a series of conflicts between Jesus and the scribes and Pharisees in which the growing opposition of the latter leads to their plot to put Jesus to death (([[mark-03|Mk 3]]:6]).
 

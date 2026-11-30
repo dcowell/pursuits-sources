@@ -38,12 +38,11 @@ The Greek version of the book dates from ca. 116 to 48 B.C. (see note on [F:11])
 
 The book may be divided as follows:
 
-1 Prologue ([A:1] – [17]) ^esther-00-1
-2 Esther Becomes Queen ([1:1] – [2:23]) ^esther-00-2
-3 Haman’s Plot Against the Jews ([3:1] – [13]; [B:1] – [7]; [3:14] – [15]) ^esther-00-3
-4 Esther and Mordecai Plead for Help ([4:1] – [17]; [C:1] – [D:16]; [5:1] – [5]) ^esther-00-4
-5 Haman’s Downfall ([5:6] – [8:2]) ^esther-00-5
-6 The Jewish Victory and the Feast of Purim ([8:3] – [12]; [E:1] – [24]; [8:13] – [9:23]) ^esther-00-6
+1. Prologue ([A:1] – [17]) ^esther-00-1
+2. Esther Becomes Queen ([1:1] – [2:23]) ^esther-00-2
+3. Haman’s Plot Against the Jews ([3:1] – [13]; [B:1] – [7]; [3:14] – [15]) ^esther-00-3
+4. Esther and Mordecai Plead for Help ([4:1] – [17]; [C:1] – [D:16]; [5:1] – [5]) ^esther-00-4
+5. Haman’s Downfall ([5:6] – [8:2]) ^esther-00-5
 | --- | --- | --- |
 | 13:1–7 | \= | [B:1] – [7] after [3:13]. |
 | 13:8—15:3–19 | \= | [C:1] – [D:16] after [4:17]. |

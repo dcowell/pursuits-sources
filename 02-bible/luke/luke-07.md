@@ -22,113 +22,113 @@ description: Luke, Chapter 7
 
 **The Healing of a Centurion’s Slave.**
 
-1 When he had finished all his words to the people, he entered Capernaum. ^luke-07-1
+1. When he had finished all his words to the people, he entered Capernaum. ^luke-07-1
 
-2 A centurion there had a slave who was ill and about to die, and he was valuable to him. ^luke-07-2
+2. A centurion there had a slave who was ill and about to die, and he was valuable to him. ^luke-07-2
 
-3 When he heard about Jesus, he sent elders of the Jews to him, asking him to come and save the life of his slave. ^luke-07-3
+3. When he heard about Jesus, he sent elders of the Jews to him, asking him to come and save the life of his slave. ^luke-07-3
 
-4 They approached Jesus and strongly urged him to come, saying, “He deserves to have you do this for him, ^luke-07-4
+4. They approached Jesus and strongly urged him to come, saying, “He deserves to have you do this for him, ^luke-07-4
 
-5 for he loves our nation and he built the synagogue for us.” ^luke-07-5
+5. for he loves our nation and he built the synagogue for us.” ^luke-07-5
 
-6 And Jesus went with them, but when he was only a short distance from the house, the centurion sent friends to tell him, “Lord, do not trouble yourself, for I am not worthy to have you enter under my roof. ^luke-07-6
+6. And Jesus went with them, but when he was only a short distance from the house, the centurion sent friends to tell him, “Lord, do not trouble yourself, for I am not worthy to have you enter under my roof. ^luke-07-6
 
-7 Therefore, I did not consider myself worthy to come to you; but say the word and let my servant be healed. ^luke-07-7
+7. Therefore, I did not consider myself worthy to come to you; but say the word and let my servant be healed. ^luke-07-7
 
-8 For I too am a person subject to authority, with soldiers subject to me. And I say to one, ‘Go,’ and he goes; and to another, ‘Come here,’ and he comes; and to my slave, ‘Do this,’ and he does it.” ^luke-07-8
+8. For I too am a person subject to authority, with soldiers subject to me. And I say to one, ‘Go,’ and he goes; and to another, ‘Come here,’ and he comes; and to my slave, ‘Do this,’ and he does it.” ^luke-07-8
 
-9 When Jesus heard this he was amazed at him and, turning, said to the crowd following him, “I tell you, not even in Israel have I found such faith.” ^luke-07-9
+9. When Jesus heard this he was amazed at him and, turning, said to the crowd following him, “I tell you, not even in Israel have I found such faith.” ^luke-07-9
 
-10 When the messengers returned to the house, they found the slave in good health. ^luke-07-10
+10. When the messengers returned to the house, they found the slave in good health. ^luke-07-10
 
 **Raising of the Widow’s Son.**
 
-11 Soon afterward he journeyed to a city called Nain, and his disciples and a large crowd accompanied him. ^luke-07-11
+11. Soon afterward he journeyed to a city called Nain, and his disciples and a large crowd accompanied him. ^luke-07-11
 
-12 As he drew near to the gate of the city, a man who had died was being carried out, the only son of his mother, and she was a widow. A large crowd from the city was with her. ^luke-07-12
+12. As he drew near to the gate of the city, a man who had died was being carried out, the only son of his mother, and she was a widow. A large crowd from the city was with her. ^luke-07-12
 
-13 When the Lord saw her, he was moved with pity for her and said to her, “Do not weep.” ^luke-07-13
+13. When the Lord saw her, he was moved with pity for her and said to her, “Do not weep.” ^luke-07-13
 
-14 He stepped forward and touched the coffin; at this the bearers halted, and he said, “Young man, I tell you, arise!” ^luke-07-14
+14. He stepped forward and touched the coffin; at this the bearers halted, and he said, “Young man, I tell you, arise!” ^luke-07-14
 
-15 The dead man sat up and began to speak, and Jesus gave him to his mother. ^luke-07-15
+15. The dead man sat up and began to speak, and Jesus gave him to his mother. ^luke-07-15
 
-16 Fear seized them all, and they glorified God, exclaiming, “A great prophet has arisen in our midst,” and “God has visited his people.” ^luke-07-16
+16. Fear seized them all, and they glorified God, exclaiming, “A great prophet has arisen in our midst,” and “God has visited his people.” ^luke-07-16
 
-17 This report about him spread through the whole of Judea and in all the surrounding region. ^luke-07-17
+17. This report about him spread through the whole of Judea and in all the surrounding region. ^luke-07-17
 
 **The Messengers from John the Baptist.**
 
-18 The disciples of John told him about all these things. John summoned two of his disciples ^luke-07-18
+18. The disciples of John told him about all these things. John summoned two of his disciples ^luke-07-18
 
-19 and sent them to the Lord to ask, “Are you the one who is to come, or should we look for another?” ^luke-07-19
+19. and sent them to the Lord to ask, “Are you the one who is to come, or should we look for another?” ^luke-07-19
 
-20 When the men came to him, they said, “John the Baptist has sent us to you to ask, ‘Are you the one who is to come, or should we look for another?’” ^luke-07-20
+20. When the men came to him, they said, “John the Baptist has sent us to you to ask, ‘Are you the one who is to come, or should we look for another?’” ^luke-07-20
 
-21 At that time he cured many of their diseases, sufferings, and evil spirits; he also granted sight to many who were blind. ^luke-07-21
+21. At that time he cured many of their diseases, sufferings, and evil spirits; he also granted sight to many who were blind. ^luke-07-21
 
-22 And he said to them in reply, “Go and tell John what you have seen and heard: the blind regain their sight, the lame walk, lepers are cleansed, the deaf hear, the dead are raised, the poor have the good news proclaimed to them. ^luke-07-22
+22. And he said to them in reply, “Go and tell John what you have seen and heard: the blind regain their sight, the lame walk, lepers are cleansed, the deaf hear, the dead are raised, the poor have the good news proclaimed to them. ^luke-07-22
 
-23 And blessed is the one who takes no offense at me.” ^luke-07-23
+23. And blessed is the one who takes no offense at me.” ^luke-07-23
 
 **Jesus’ Testimony to John.**
 
-24 When the messengers of John had left, Jesus began to speak to the crowds about John. “What did you go out to the desert to see—a reed swayed by the wind? ^luke-07-24
+24. When the messengers of John had left, Jesus began to speak to the crowds about John. “What did you go out to the desert to see—a reed swayed by the wind? ^luke-07-24
 
-25 Then what did you go out to see? Someone dressed in fine garments? Those who dress luxuriously and live sumptuously are found in royal palaces. ^luke-07-25
+25. Then what did you go out to see? Someone dressed in fine garments? Those who dress luxuriously and live sumptuously are found in royal palaces. ^luke-07-25
 
-26 Then what did you go out to see? A prophet? Yes, I tell you, and more than a prophet. ^luke-07-26
+26. Then what did you go out to see? A prophet? Yes, I tell you, and more than a prophet. ^luke-07-26
 
-27 This is the one about whom scripture says:<br>‘Behold, I am sending my messenger ahead of you,<br>he will prepare your way before you.’ ^luke-07-27
+27. This is the one about whom scripture says:<br>‘Behold, I am sending my messenger ahead of you,<br>he will prepare your way before you.’ ^luke-07-27
 
-28 I tell you, among those born of women, no one is greater than John; yet the least in the kingdom of God is greater than he.” ^luke-07-28
+28. I tell you, among those born of women, no one is greater than John; yet the least in the kingdom of God is greater than he.” ^luke-07-28
 
-29 (All the people who listened, including the tax collectors, and who were baptized with the baptism of John, acknowledged the righteousness of God; ^luke-07-29
+29. (All the people who listened, including the tax collectors, and who were baptized with the baptism of John, acknowledged the righteousness of God; ^luke-07-29
 
-30 but the Pharisees and scholars of the law, who were not baptized by him, rejected the plan of God for themselves.) ^luke-07-30
+30. but the Pharisees and scholars of the law, who were not baptized by him, rejected the plan of God for themselves.) ^luke-07-30
 
-31 “Then to what shall I compare the people of this generation? What are they like? ^luke-07-31
+31. “Then to what shall I compare the people of this generation? What are they like? ^luke-07-31
 
-32 They are like children who sit in the marketplace and call to one another,<br>‘We played the flute for you, but you did not dance.<br>We sang a dirge, but you did not weep.’ ^luke-07-32
+32. They are like children who sit in the marketplace and call to one another,<br>‘We played the flute for you, but you did not dance.<br>We sang a dirge, but you did not weep.’ ^luke-07-32
 
-33 For John the Baptist came neither eating food nor drinking wine, and you said, ‘He is possessed by a demon.’ ^luke-07-33
+33. For John the Baptist came neither eating food nor drinking wine, and you said, ‘He is possessed by a demon.’ ^luke-07-33
 
-34 The Son of Man came eating and drinking and you said, ‘Look, he is a glutton and a drunkard, a friend of tax collectors and sinners.’ ^luke-07-34
+34. The Son of Man came eating and drinking and you said, ‘Look, he is a glutton and a drunkard, a friend of tax collectors and sinners.’ ^luke-07-34
 
-35 But wisdom is vindicated by all her children.” ^luke-07-35
+35. But wisdom is vindicated by all her children.” ^luke-07-35
 
 **The Pardon of the Sinful Woman.**
 
-36 A Pharisee invited him to dine with him, and he entered the Pharisee’s house and reclined at table. ^luke-07-36
+36. A Pharisee invited him to dine with him, and he entered the Pharisee’s house and reclined at table. ^luke-07-36
 
-37 Now there was a sinful woman in the city who learned that he was at table in the house of the Pharisee. Bringing an alabaster flask of ointment, ^luke-07-37
+37. Now there was a sinful woman in the city who learned that he was at table in the house of the Pharisee. Bringing an alabaster flask of ointment, ^luke-07-37
 
-38 she stood behind him at his feet weeping and began to bathe his feet with her tears. Then she wiped them with her hair, kissed them, and anointed them with the ointment. ^luke-07-38
+38. she stood behind him at his feet weeping and began to bathe his feet with her tears. Then she wiped them with her hair, kissed them, and anointed them with the ointment. ^luke-07-38
 
-39 When the Pharisee who had invited him saw this he said to himself, “If this man were a prophet, he would know who and what sort of woman this is who is touching him, that she is a sinner.” ^luke-07-39
+39. When the Pharisee who had invited him saw this he said to himself, “If this man were a prophet, he would know who and what sort of woman this is who is touching him, that she is a sinner.” ^luke-07-39
 
-40 Jesus said to him in reply, “Simon, I have something to say to you.” “Tell me, teacher,” he said. ^luke-07-40
+40. Jesus said to him in reply, “Simon, I have something to say to you.” “Tell me, teacher,” he said. ^luke-07-40
 
-41 “Two people were in debt to a certain creditor; one owed five hundred days’ wages and the other owed fifty. ^luke-07-41
+41. “Two people were in debt to a certain creditor; one owed five hundred days’ wages and the other owed fifty. ^luke-07-41
 
-42 Since they were unable to repay the debt, he forgave it for both. Which of them will love him more?” ^luke-07-42
+42. Since they were unable to repay the debt, he forgave it for both. Which of them will love him more?” ^luke-07-42
 
-43 Simon said in reply, “The one, I suppose, whose larger debt was forgiven.” He said to him, “You have judged rightly.” ^luke-07-43
+43. Simon said in reply, “The one, I suppose, whose larger debt was forgiven.” He said to him, “You have judged rightly.” ^luke-07-43
 
-44 Then he turned to the woman and said to Simon, “Do you see this woman? When I entered your house, you did not give me water for my feet, but she has bathed them with her tears and wiped them with her hair. ^luke-07-44
+44. Then he turned to the woman and said to Simon, “Do you see this woman? When I entered your house, you did not give me water for my feet, but she has bathed them with her tears and wiped them with her hair. ^luke-07-44
 
-45 You did not give me a kiss, but she has not ceased kissing my feet since the time I entered. ^luke-07-45
+45. You did not give me a kiss, but she has not ceased kissing my feet since the time I entered. ^luke-07-45
 
-46 You did not anoint my head with oil, but she anointed my feet with ointment. ^luke-07-46
+46. You did not anoint my head with oil, but she anointed my feet with ointment. ^luke-07-46
 
-47 So I tell you, her many sins have been forgiven; hence, she has shown great love. But the one to whom little is forgiven, loves little.” ^luke-07-47
+47. So I tell you, her many sins have been forgiven; hence, she has shown great love. But the one to whom little is forgiven, loves little.” ^luke-07-47
 
-48 He said to her, “Your sins are forgiven.” ^luke-07-48
+48. He said to her, “Your sins are forgiven.” ^luke-07-48
 
-49 The others at table said to themselves, “Who is this who even forgives sins?” ^luke-07-49
+49. The others at table said to themselves, “Who is this who even forgives sins?” ^luke-07-49
 
-50 But he said to the woman, “Your faith has saved you; go in peace.” ^luke-07-50
+50. But he said to the woman, “Your faith has saved you; go in peace.” ^luke-07-50
 
 \* (7:1] – [8:3) The episodes in this section present a series of reactions to the Galilean ministry of Jesus and reflect some of Luke’s particular interests: the faith of a Gentile (([[luke-07|Lk 7]]:1] – [10]); the prophet Jesus’ concern for a widowed mother (([[luke-07|Lk 7]]:11] – [17]); the ministry of Jesus directed to the afflicted and unfortunate of [Is 61:1] (([[luke-07|Lk 7]]:18] – [23]); the relation between John and Jesus and their role in God’s plan for salvation (([[luke-07|Lk 7]]:24] – [35]); a forgiven sinner’s manifestation of love (([[luke-07|Lk 7]]:36] – [50]); the association of women with the ministry of Jesus (([[luke-08|Lk 8]]:1] – [3]).
 

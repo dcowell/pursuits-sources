@@ -20,85 +20,85 @@ description: 1 Samuel, Chapter 2
 
 ## Chapter 2
 
-1 And Hannah prayed:<br>“My heart exults in the LORD,<br>my horn is exalted by my God.<br>I have swallowed up my enemies;<br>I rejoice in your victory. ^1-samuel-02-1
+1. And Hannah prayed:<br>“My heart exults in the LORD,<br>my horn is exalted by my God.<br>I have swallowed up my enemies;<br>I rejoice in your victory. ^1-samuel-02-1
 
-2 There is no Holy One like the LORD;<br>there is no Rock like our God. ^1-samuel-02-2
+2. There is no Holy One like the LORD;<br>there is no Rock like our God. ^1-samuel-02-2
 
-3 Speak boastfully no longer,<br>Do not let arrogance issue from your mouths.<br>For an all-knowing God is the LORD,<br>a God who weighs actions. ^1-samuel-02-3
+3. Speak boastfully no longer,<br>Do not let arrogance issue from your mouths.<br>For an all-knowing God is the LORD,<br>a God who weighs actions. ^1-samuel-02-3
 
-4 “The bows of the mighty are broken,<br>while the tottering gird on strength. ^1-samuel-02-4
+4. “The bows of the mighty are broken,<br>while the tottering gird on strength. ^1-samuel-02-4
 
-5 The well-fed hire themselves out for bread,<br>while the hungry no longer have to toil.<br>The barren wife bears seven sons,<br>while the mother of many languishes. ^1-samuel-02-5
+5. The well-fed hire themselves out for bread,<br>while the hungry no longer have to toil.<br>The barren wife bears seven sons,<br>while the mother of many languishes. ^1-samuel-02-5
 
-6 “The LORD puts to death and gives life,<br>casts down to Sheol and brings up again. ^1-samuel-02-6
+6. “The LORD puts to death and gives life,<br>casts down to Sheol and brings up again. ^1-samuel-02-6
 
-7 The LORD makes poor and makes rich,<br>humbles, and also exalts. ^1-samuel-02-7
+7. The LORD makes poor and makes rich,<br>humbles, and also exalts. ^1-samuel-02-7
 
-8 He raises the needy from the dust;<br>from the ash heap lifts up the poor,<br>To seat them with nobles<br>and make a glorious throne their heritage.<br>“For the pillars of the earth are the LORD’s,<br>and he has set the world upon them. ^1-samuel-02-8
+8. He raises the needy from the dust;<br>from the ash heap lifts up the poor,<br>To seat them with nobles<br>and make a glorious throne their heritage.<br>“For the pillars of the earth are the LORD’s,<br>and he has set the world upon them. ^1-samuel-02-8
 
-9 He guards the footsteps of his faithful ones,<br>but the wicked shall perish in the darkness;<br>for not by strength does one prevail. ^1-samuel-02-9
+9. He guards the footsteps of his faithful ones,<br>but the wicked shall perish in the darkness;<br>for not by strength does one prevail. ^1-samuel-02-9
 
-10 The LORD’s foes shall be shattered;<br>the Most High in heaven thunders;<br>the LORD judges the ends of the earth.<br>May he give strength to his king,<br>and exalt the horn of his anointed!” ^1-samuel-02-10
+10. The LORD’s foes shall be shattered;<br>the Most High in heaven thunders;<br>the LORD judges the ends of the earth.<br>May he give strength to his king,<br>and exalt the horn of his anointed!” ^1-samuel-02-10
 
-11 When Elkanah returned home to Ramah, the child remained in the service of the LORD under the priest Eli. ^1-samuel-02-11
+11. When Elkanah returned home to Ramah, the child remained in the service of the LORD under the priest Eli. ^1-samuel-02-11
 
 **Wickedness of Eli’s Sons.**
 
-12 Now the sons of Eli were wicked; they had respect neither for the LORD ^1-samuel-02-12
+12. Now the sons of Eli were wicked; they had respect neither for the LORD ^1-samuel-02-12
 
-13 nor for the priests’ duties toward the people. When someone offered a sacrifice, the priest’s servant would come with a three-pronged fork, while the meat was still boiling, ^1-samuel-02-13
+13. nor for the priests’ duties toward the people. When someone offered a sacrifice, the priest’s servant would come with a three-pronged fork, while the meat was still boiling, ^1-samuel-02-13
 
-14 and would thrust it into the basin, kettle, caldron, or pot. Whatever the fork brought up, the priest would take for himself. They treated all the Israelites who came to the sanctuary at Shiloh in this way. ^1-samuel-02-14
+14. and would thrust it into the basin, kettle, caldron, or pot. Whatever the fork brought up, the priest would take for himself. They treated all the Israelites who came to the sanctuary at Shiloh in this way. ^1-samuel-02-14
 
-15 In fact, even before the fat was burned, the priest’s servant would come and say to the one offering the sacrifice, “Give me some meat to roast for the priest. He will not accept boiled meat from you, only raw meat.” ^1-samuel-02-15
+15. In fact, even before the fat was burned, the priest’s servant would come and say to the one offering the sacrifice, “Give me some meat to roast for the priest. He will not accept boiled meat from you, only raw meat.” ^1-samuel-02-15
 
-16 And if this one protested, “Let the fat be burned first, then take whatever you wish,” he would reply, “No, give it to me now, or else I will take it by force.” ^1-samuel-02-16
+16. And if this one protested, “Let the fat be burned first, then take whatever you wish,” he would reply, “No, give it to me now, or else I will take it by force.” ^1-samuel-02-16
 
-17 Thus the young men sinned grievously in the presence of the LORD, treating the offerings to the LORD with disdain. ^1-samuel-02-17
+17. Thus the young men sinned grievously in the presence of the LORD, treating the offerings to the LORD with disdain. ^1-samuel-02-17
 
 **The Lord Rewards Hannah.**
 
-18 Meanwhile the boy Samuel, wearing a linen ephod, was serving in the presence of the LORD. ^1-samuel-02-18
+18. Meanwhile the boy Samuel, wearing a linen ephod, was serving in the presence of the LORD. ^1-samuel-02-18
 
-19 His mother used to make a little garment for him, which she would bring him each time she went up with her husband to offer the customary sacrifice. ^1-samuel-02-19
+19. His mother used to make a little garment for him, which she would bring him each time she went up with her husband to offer the customary sacrifice. ^1-samuel-02-19
 
-20 And Eli would bless Elkanah and his wife, as they were leaving for home. He would say, “May the LORD repay you with children from this woman for the gift she has made to the LORD!” ^1-samuel-02-20
+20. And Eli would bless Elkanah and his wife, as they were leaving for home. He would say, “May the LORD repay you with children from this woman for the gift she has made to the LORD!” ^1-samuel-02-20
 
-21 The LORD favored Hannah so that she conceived and gave birth to three more sons and two daughters, while young Samuel grew up in the service of the LORD. ^1-samuel-02-21
+21. The LORD favored Hannah so that she conceived and gave birth to three more sons and two daughters, while young Samuel grew up in the service of the LORD. ^1-samuel-02-21
 
 **Eli’s Futile Rebuke.**
 
-22 When Eli was very old, he kept hearing how his sons were treating all Israel, and that they were behaving promiscuously with the women serving at the entry of the meeting tent. ^1-samuel-02-22
+22. When Eli was very old, he kept hearing how his sons were treating all Israel, and that they were behaving promiscuously with the women serving at the entry of the meeting tent. ^1-samuel-02-22
 
-23 So he said to them: “Why are you doing such things? I hear from everyone that your behavior is depraved. ^1-samuel-02-23
+23. So he said to them: “Why are you doing such things? I hear from everyone that your behavior is depraved. ^1-samuel-02-23
 
-24 Stop this, my sons! The report that I hear the LORD’s people spreading is not good. ^1-samuel-02-24
+24. Stop this, my sons! The report that I hear the LORD’s people spreading is not good. ^1-samuel-02-24
 
-25 If someone sins against another, anyone can intercede for the sinner with the LORD; but if anyone sins against the LORD, who can intercede for the sinner?” But they disregarded their father’s warning, since the LORD wanted them dead. ^1-samuel-02-25
+25. If someone sins against another, anyone can intercede for the sinner with the LORD; but if anyone sins against the LORD, who can intercede for the sinner?” But they disregarded their father’s warning, since the LORD wanted them dead. ^1-samuel-02-25
 
-26 Meanwhile, young Samuel was growing in stature and in worth in the estimation of the LORD and the people. ^1-samuel-02-26
+26. Meanwhile, young Samuel was growing in stature and in worth in the estimation of the LORD and the people. ^1-samuel-02-26
 
 **The Fate of Eli’s House.**
 
-27 A man of God came to Eli and said to him: “Thus says the LORD: I went so far as to reveal myself to your father’s house when they were in Egypt as slaves to the house of Pharaoh. ^1-samuel-02-27
+27. A man of God came to Eli and said to him: “Thus says the LORD: I went so far as to reveal myself to your father’s house when they were in Egypt as slaves to the house of Pharaoh. ^1-samuel-02-27
 
-28 I chose them out of all the tribes of Israel to be my priests, to go up to my altar, to burn incense, and to wear the ephod in my presence; and I assigned all the fire offerings of the Israelites to your father’s house. ^1-samuel-02-28
+28. I chose them out of all the tribes of Israel to be my priests, to go up to my altar, to burn incense, and to wear the ephod in my presence; and I assigned all the fire offerings of the Israelites to your father’s house. ^1-samuel-02-28
 
-29 Why do you stare greedily at my sacrifices and at the offerings that I have prescribed? Why do you honor your sons more than you honor me, fattening yourselves with the choicest part of every offering of my people Israel? ^1-samuel-02-29
+29. Why do you stare greedily at my sacrifices and at the offerings that I have prescribed? Why do you honor your sons more than you honor me, fattening yourselves with the choicest part of every offering of my people Israel? ^1-samuel-02-29
 
-30 This, therefore, is the oracle of the LORD, the God of Israel: I said in the past that your family and your father’s house should minister in my presence forever. But now—oracle of the LORD: Far be it from me! I will honor those who honor me, but those who despise me shall be cursed. ^1-samuel-02-30
+30. This, therefore, is the oracle of the LORD, the God of Israel: I said in the past that your family and your father’s house should minister in my presence forever. But now—oracle of the LORD: Far be it from me! I will honor those who honor me, but those who despise me shall be cursed. ^1-samuel-02-30
 
-31 Yes, the days are coming when I will break your strength and the strength of your father’s house, so that no one in your family lives to old age. ^1-samuel-02-31
+31. Yes, the days are coming when I will break your strength and the strength of your father’s house, so that no one in your family lives to old age. ^1-samuel-02-31
 
-32 You shall witness, like a disappointed rival, all the benefits enjoyed by Israel, but no member of your household shall ever grow old. ^1-samuel-02-32
+32. You shall witness, like a disappointed rival, all the benefits enjoyed by Israel, but no member of your household shall ever grow old. ^1-samuel-02-32
 
-33 I will leave you one man at my altar to wear out his eyes and waste his strength, but the rest of your family shall die by the sword. ^1-samuel-02-33
+33. I will leave you one man at my altar to wear out his eyes and waste his strength, but the rest of your family shall die by the sword. ^1-samuel-02-33
 
-34 This is a sign for you—what happens to your two sons, Hophni and Phinehas. Both of them will die on the same day. ^1-samuel-02-34
+34. This is a sign for you—what happens to your two sons, Hophni and Phinehas. Both of them will die on the same day. ^1-samuel-02-34
 
-35 I will choose a faithful priest who shall do what I have in heart and mind. I will establish a lasting house for him and he shall serve in the presence of my anointed forever. ^1-samuel-02-35
+35. I will choose a faithful priest who shall do what I have in heart and mind. I will establish a lasting house for him and he shall serve in the presence of my anointed forever. ^1-samuel-02-35
 
-36 Then whoever is left of your family will grovel before him for a piece of silver or a loaf of bread, saying: Please assign me a priestly function, that I may have a crust of bread to eat.” ^1-samuel-02-36
+36. Then whoever is left of your family will grovel before him for a piece of silver or a loaf of bread, saying: Please assign me a priestly function, that I may have a crust of bread to eat.” ^1-samuel-02-36
 
 \* (2:1] – [10) Hannah appeals to a God who maintains order by keeping human affairs in balance, reversing the fortunes of the arrogant, who, like Peninnah, boast of their good fortune (vv. [1], [3], [9]) at the expense of those like Hannah who receive less from the Lord. Hannah’s admission places her among the faithful who trust that God will execute justice on their behalf. The reference “his king... his anointed” (v. [10]) recalls the final sentence of the Book of Judges and introduces the kingship theme that dominates the Books of Samuel.
 

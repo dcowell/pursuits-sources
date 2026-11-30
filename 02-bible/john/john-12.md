@@ -22,115 +22,115 @@ description: John, Chapter 12
 
 **The Anointing at Bethany.**
 
-1 Six days before Passover Jesus came to Bethany, where Lazarus was, whom Jesus had raised from the dead. ^john-12-1
+1. Six days before Passover Jesus came to Bethany, where Lazarus was, whom Jesus had raised from the dead. ^john-12-1
 
-2 They gave a dinner for him there, and Martha served, while Lazarus was one of those reclining at table with him. ^john-12-2
+2. They gave a dinner for him there, and Martha served, while Lazarus was one of those reclining at table with him. ^john-12-2
 
-3 Mary took a liter of costly perfumed oil made from genuine aromatic nard and anointed the feet of Jesus and dried them with her hair; the house was filled with the fragrance of the oil. ^john-12-3
+3. Mary took a liter of costly perfumed oil made from genuine aromatic nard and anointed the feet of Jesus and dried them with her hair; the house was filled with the fragrance of the oil. ^john-12-3
 
-4 Then Judas the Iscariot, one \[of\] his disciples, and the one who would betray him, said, ^john-12-4
+4. Then Judas the Iscariot, one \[of\] his disciples, and the one who would betray him, said, ^john-12-4
 
-5 “Why was this oil not sold for three hundred days’ wages and given to the poor?” ^john-12-5
+5. “Why was this oil not sold for three hundred days’ wages and given to the poor?” ^john-12-5
 
-6 He said this not because he cared about the poor but because he was a thief and held the money bag and used to steal the contributions. ^john-12-6
+6. He said this not because he cared about the poor but because he was a thief and held the money bag and used to steal the contributions. ^john-12-6
 
-7 So Jesus said, “Leave her alone. Let her keep this for the day of my burial. ^john-12-7
+7. So Jesus said, “Leave her alone. Let her keep this for the day of my burial. ^john-12-7
 
-8 You always have the poor with you, but you do not always have me.” ^john-12-8
+8. You always have the poor with you, but you do not always have me.” ^john-12-8
 
-9 \[The\] large crowd of the Jews found out that he was there and came, not only because of Jesus, but also to see Lazarus, whom he had raised from the dead. ^john-12-9
+9. \[The\] large crowd of the Jews found out that he was there and came, not only because of Jesus, but also to see Lazarus, whom he had raised from the dead. ^john-12-9
 
-10 And the chief priests plotted to kill Lazarus too, ^john-12-10
+10. And the chief priests plotted to kill Lazarus too, ^john-12-10
 
-11 because many of the Jews were turning away and believing in Jesus because of him. ^john-12-11
+11. because many of the Jews were turning away and believing in Jesus because of him. ^john-12-11
 
 **The Entry into Jerusalem.**
 
-12 On the next day, when the great crowd that had come to the feast heard that Jesus was coming to Jerusalem, ^john-12-12
+12. On the next day, when the great crowd that had come to the feast heard that Jesus was coming to Jerusalem, ^john-12-12
 
-13 they took palm branches and went out to meet him, and cried out:<br>“Hosanna!<br>Blessed is he who comes in the name of the Lord, ^john-12-13
+13. they took palm branches and went out to meet him, and cried out:<br>“Hosanna!<br>Blessed is he who comes in the name of the Lord, ^john-12-13
 
 \[even\] the king of Israel.”
 
-14 Jesus found an ass and sat upon it, as is written: ^john-12-14
+14. Jesus found an ass and sat upon it, as is written: ^john-12-14
 
-15 “Fear no more, O daughter Zion;<br>see, your king comes, seated upon an ass’s colt.” ^john-12-15
+15. “Fear no more, O daughter Zion;<br>see, your king comes, seated upon an ass’s colt.” ^john-12-15
 
-16 His disciples did not understand this at first, but when Jesus had been glorified they remembered that these things were written about him and that they had done this for him. ^john-12-16
+16. His disciples did not understand this at first, but when Jesus had been glorified they remembered that these things were written about him and that they had done this for him. ^john-12-16
 
-17 So the crowd that was with him when he called Lazarus from the tomb and raised him from death continued to testify. ^john-12-17
+17. So the crowd that was with him when he called Lazarus from the tomb and raised him from death continued to testify. ^john-12-17
 
-18 This was \[also\] why the crowd went to meet him, because they heard that he had done this sign. ^john-12-18
+18. This was \[also\] why the crowd went to meet him, because they heard that he had done this sign. ^john-12-18
 
-19 So the Pharisees said to one another, “You see that you are gaining nothing. Look, the whole world has gone after him.” ^john-12-19
+19. So the Pharisees said to one another, “You see that you are gaining nothing. Look, the whole world has gone after him.” ^john-12-19
 
 **The Coming of Jesus’ Hour.**
 
-20 Now there were some Greeks among those who had come up to worship at the feast. ^john-12-20
+20. Now there were some Greeks among those who had come up to worship at the feast. ^john-12-20
 
-21 They came to Philip, who was from Bethsaida in Galilee, and asked him, “Sir, we would like to see Jesus.” ^john-12-21
+21. They came to Philip, who was from Bethsaida in Galilee, and asked him, “Sir, we would like to see Jesus.” ^john-12-21
 
-22 Philip went and told Andrew; then Andrew and Philip went and told Jesus. ^john-12-22
+22. Philip went and told Andrew; then Andrew and Philip went and told Jesus. ^john-12-22
 
-23 Jesus answered them, “The hour has come for the Son of Man to be glorified. ^john-12-23
+23. Jesus answered them, “The hour has come for the Son of Man to be glorified. ^john-12-23
 
-24 Amen, amen, I say to you, unless a grain of wheat falls to the ground and dies, it remains just a grain of wheat; but if it dies, it produces much fruit. ^john-12-24
+24. Amen, amen, I say to you, unless a grain of wheat falls to the ground and dies, it remains just a grain of wheat; but if it dies, it produces much fruit. ^john-12-24
 
-25 Whoever loves his life loses it, and whoever hates his life in this world will preserve it for eternal life. ^john-12-25
+25. Whoever loves his life loses it, and whoever hates his life in this world will preserve it for eternal life. ^john-12-25
 
-26 Whoever serves me must follow me, and where I am, there also will my servant be. The Father will honor whoever serves me. ^john-12-26
+26. Whoever serves me must follow me, and where I am, there also will my servant be. The Father will honor whoever serves me. ^john-12-26
 
-27 “I am troubled now. Yet what should I say? ‘Father, save me from this hour’? But it was for this purpose that I came to this hour. ^john-12-27
+27. “I am troubled now. Yet what should I say? ‘Father, save me from this hour’? But it was for this purpose that I came to this hour. ^john-12-27
 
-28 Father, glorify your name.” Then a voice came from heaven, “I have glorified it and will glorify it again.” ^john-12-28
+28. Father, glorify your name.” Then a voice came from heaven, “I have glorified it and will glorify it again.” ^john-12-28
 
-29 The crowd there heard it and said it was thunder; but others said, “An angel has spoken to him.” ^john-12-29
+29. The crowd there heard it and said it was thunder; but others said, “An angel has spoken to him.” ^john-12-29
 
-30 Jesus answered and said, “This voice did not come for my sake but for yours. ^john-12-30
+30. Jesus answered and said, “This voice did not come for my sake but for yours. ^john-12-30
 
-31 Now is the time of judgment on this world; now the ruler of this world will be driven out. ^john-12-31
+31. Now is the time of judgment on this world; now the ruler of this world will be driven out. ^john-12-31
 
-32 And when I am lifted up from the earth, I will draw everyone to myself.” ^john-12-32
+32. And when I am lifted up from the earth, I will draw everyone to myself.” ^john-12-32
 
-33 He said this indicating the kind of death he would die. ^john-12-33
+33. He said this indicating the kind of death he would die. ^john-12-33
 
-34 So the crowd answered him, “We have heard from the law that the Messiah remains forever. Then how can you say that the Son of Man must be lifted up? Who is this Son of Man?” ^john-12-34
+34. So the crowd answered him, “We have heard from the law that the Messiah remains forever. Then how can you say that the Son of Man must be lifted up? Who is this Son of Man?” ^john-12-34
 
-35 Jesus said to them, “The light will be among you only a little while. Walk while you have the light, so that darkness may not overcome you. Whoever walks in the dark does not know where he is going. ^john-12-35
+35. Jesus said to them, “The light will be among you only a little while. Walk while you have the light, so that darkness may not overcome you. Whoever walks in the dark does not know where he is going. ^john-12-35
 
-36 While you have the light, believe in the light, so that you may become children of the light.” ^john-12-36
+36. While you have the light, believe in the light, so that you may become children of the light.” ^john-12-36
 
 **Unbelief and Belief among the Jews.**After he had said this, Jesus left and hid from them.
 
-37 Although he had performed so many signs in their presence they did not believe in him, ^john-12-37
+37. Although he had performed so many signs in their presence they did not believe in him, ^john-12-37
 
-38 in order that the word which Isaiah the prophet spoke might be fulfilled:<br>“Lord, who has believed our preaching,<br>to whom has the might of the Lord been revealed?” ^john-12-38
+38. in order that the word which Isaiah the prophet spoke might be fulfilled:<br>“Lord, who has believed our preaching,<br>to whom has the might of the Lord been revealed?” ^john-12-38
 
-39 For this reason they could not believe, because again Isaiah said: ^john-12-39
+39. For this reason they could not believe, because again Isaiah said: ^john-12-39
 
-40 “He blinded their eyes<br>and hardened their heart,<br>so that they might not see with their eyes<br>and understand with their heart and be converted,<br>and I would heal them.” ^john-12-40
+40. “He blinded their eyes<br>and hardened their heart,<br>so that they might not see with their eyes<br>and understand with their heart and be converted,<br>and I would heal them.” ^john-12-40
 
-41 Isaiah said this because he saw his glory and spoke about him. ^john-12-41
+41. Isaiah said this because he saw his glory and spoke about him. ^john-12-41
 
-42 Nevertheless, many, even among the authorities, believed in him, but because of the Pharisees they did not acknowledge it openly in order not to be expelled from the synagogue. ^john-12-42
+42. Nevertheless, many, even among the authorities, believed in him, but because of the Pharisees they did not acknowledge it openly in order not to be expelled from the synagogue. ^john-12-42
 
-43 For they preferred human praise to the glory of God. ^john-12-43
+43. For they preferred human praise to the glory of God. ^john-12-43
 
 **Recapitulation.**
 
-44 Jesus cried out and said, “Whoever believes in me believes not only in me but also in the one who sent me, ^john-12-44
+44. Jesus cried out and said, “Whoever believes in me believes not only in me but also in the one who sent me, ^john-12-44
 
-45 and whoever sees me sees the one who sent me. ^john-12-45
+45. and whoever sees me sees the one who sent me. ^john-12-45
 
-46 I came into the world as light, so that everyone who believes in me might not remain in darkness. ^john-12-46
+46. I came into the world as light, so that everyone who believes in me might not remain in darkness. ^john-12-46
 
-47 And if anyone hears my words and does not observe them, I do not condemn him, for I did not come to condemn the world but to save the world. ^john-12-47
+47. And if anyone hears my words and does not observe them, I do not condemn him, for I did not come to condemn the world but to save the world. ^john-12-47
 
-48 Whoever rejects me and does not accept my words has something to judge him: the word that I spoke, it will condemn him on the last day, ^john-12-48
+48. Whoever rejects me and does not accept my words has something to judge him: the word that I spoke, it will condemn him on the last day, ^john-12-48
 
-49 because I did not speak on my own, but the Father who sent me commanded me what to say and speak. ^john-12-49
+49. because I did not speak on my own, but the Father who sent me commanded me what to say and speak. ^john-12-49
 
-50 And I know that his commandment is eternal life. So what I say, I say as the Father told me.” ^john-12-50
+50. And I know that his commandment is eternal life. So what I say, I say as the Father told me.” ^john-12-50
 
 \* (12:1] – [8) This is probably the same scene of anointing found in ([[mark-14|Mk 14]]:3] – [9] (see note there) and ([[matthew-26|Mt 26]]:6] – [13]. The anointing by a penitent woman in ([[luke-07|Lk 7]]:36] – [38] is different. Details from these various episodes have become interchanged.
 

@@ -22,73 +22,73 @@ description: Philippians, Chapter 2
 
 **Plea for Unity and Humility.**
 
-1 If there is any encouragement in Christ, any solace in love, any participation in the Spirit, any compassion and mercy, ^philippians-02-1
+1. If there is any encouragement in Christ, any solace in love, any participation in the Spirit, any compassion and mercy, ^philippians-02-1
 
-2 complete my joy by being of the same mind, with the same love, united in heart, thinking one thing. ^philippians-02-2
+2. complete my joy by being of the same mind, with the same love, united in heart, thinking one thing. ^philippians-02-2
 
-3 Do nothing out of selfishness or out of vainglory; rather, humbly regard others as more important than yourselves, ^philippians-02-3
+3. Do nothing out of selfishness or out of vainglory; rather, humbly regard others as more important than yourselves, ^philippians-02-3
 
-4 each looking out not for his own interests, but \[also\] everyone for those of others. ^philippians-02-4
+4. each looking out not for his own interests, but \[also\] everyone for those of others. ^philippians-02-4
 
-5 Have among yourselves the same attitude that is also yours in Christ Jesus, ^philippians-02-5
+5. Have among yourselves the same attitude that is also yours in Christ Jesus, ^philippians-02-5
 
-6 Who, though he was in the form of God,<br>did not regard equality with God something to be grasped. ^philippians-02-6
+6. Who, though he was in the form of God,<br>did not regard equality with God something to be grasped. ^philippians-02-6
 
-7 Rather, he emptied himself,<br>taking the form of a slave,<br>coming in human likeness;<br>and found human in appearance, ^philippians-02-7
+7. Rather, he emptied himself,<br>taking the form of a slave,<br>coming in human likeness;<br>and found human in appearance, ^philippians-02-7
 
-8 he humbled himself,<br>becoming obedient to death, even death on a cross. ^philippians-02-8
+8. he humbled himself,<br>becoming obedient to death, even death on a cross. ^philippians-02-8
 
-9 Because of this, God greatly exalted him<br>and bestowed on him the name<br>that is above every name, ^philippians-02-9
+9. Because of this, God greatly exalted him<br>and bestowed on him the name<br>that is above every name, ^philippians-02-9
 
-10 that at the name of Jesus<br>every knee should bend,<br>of those in heaven and on earth and under the earth, ^philippians-02-10
+10. that at the name of Jesus<br>every knee should bend,<br>of those in heaven and on earth and under the earth, ^philippians-02-10
 
-11 and every tongue confess that<br>Jesus Christ is Lord,<br>to the glory of God the Father. ^philippians-02-11
+11. and every tongue confess that<br>Jesus Christ is Lord,<br>to the glory of God the Father. ^philippians-02-11
 
 **Obedience and Service in the World.**
 
-12 So then, my beloved, obedient as you have always been, not only when I am present but all the more now when I am absent, work out your salvation with fear and trembling. ^philippians-02-12
+12. So then, my beloved, obedient as you have always been, not only when I am present but all the more now when I am absent, work out your salvation with fear and trembling. ^philippians-02-12
 
-13 For God is the one who, for his good purpose, works in you both to desire and to work. ^philippians-02-13
+13. For God is the one who, for his good purpose, works in you both to desire and to work. ^philippians-02-13
 
-14 Do everything without grumbling or questioning, ^philippians-02-14
+14. Do everything without grumbling or questioning, ^philippians-02-14
 
-15 that you may be blameless and innocent, children of God without blemish in the midst of a crooked and perverse generation, among whom you shine like lights in the world, ^philippians-02-15
+15. that you may be blameless and innocent, children of God without blemish in the midst of a crooked and perverse generation, among whom you shine like lights in the world, ^philippians-02-15
 
-16 as you hold on to the word of life, so that my boast for the day of Christ may be that I did not run in vain or labor in vain. ^philippians-02-16
+16. as you hold on to the word of life, so that my boast for the day of Christ may be that I did not run in vain or labor in vain. ^philippians-02-16
 
-17 But, even if I am poured out as a libation* upon the sacrificial service of your faith, I rejoice and share my joy with all of you. ^philippians-02-17
+17. But, even if I am poured out as a libation* upon the sacrificial service of your faith, I rejoice and share my joy with all of you. ^philippians-02-17
 
-18 In the same way you also should rejoice and share your joy with me. ^philippians-02-18
+18. In the same way you also should rejoice and share your joy with me. ^philippians-02-18
 
 # Iv. Travel Plans of Paul and His Assistants
 
 **Timothy and Paul.**
 
-19 I hope, in the Lord Jesus, to send Timothy to you soon, so that I too may be heartened by hearing news of you. ^philippians-02-19
+19. I hope, in the Lord Jesus, to send Timothy to you soon, so that I too may be heartened by hearing news of you. ^philippians-02-19
 
-20 For I have no one comparable to him for genuine interest in whatever concerns you. ^philippians-02-20
+20. For I have no one comparable to him for genuine interest in whatever concerns you. ^philippians-02-20
 
-21 For they all seek their own interests, not those of Jesus Christ. ^philippians-02-21
+21. For they all seek their own interests, not those of Jesus Christ. ^philippians-02-21
 
-22 But you know his worth, how as a child with a father he served along with me in the cause of the gospel. ^philippians-02-22
+22. But you know his worth, how as a child with a father he served along with me in the cause of the gospel. ^philippians-02-22
 
-23 He it is, then, whom I hope to send as soon as I see how things go with me, ^philippians-02-23
+23. He it is, then, whom I hope to send as soon as I see how things go with me, ^philippians-02-23
 
-24 but I am confident in the Lord that I myself will also come soon. ^philippians-02-24
+24. but I am confident in the Lord that I myself will also come soon. ^philippians-02-24
 
 **Epaphroditus.**
 
-25 With regard to Epaphroditus, my brother and co-worker and fellow soldier, your messenger and minister in my need, I consider it necessary to send him to you. ^philippians-02-25
+25. With regard to Epaphroditus, my brother and co-worker and fellow soldier, your messenger and minister in my need, I consider it necessary to send him to you. ^philippians-02-25
 
-26 For he has been longing for all of you and was distressed because you heard that he was ill. ^philippians-02-26
+26. For he has been longing for all of you and was distressed because you heard that he was ill. ^philippians-02-26
 
-27 He was indeed ill, close to death; but God had mercy on him, not just on him but also on me, so that I might not have sorrow upon sorrow. ^philippians-02-27
+27. He was indeed ill, close to death; but God had mercy on him, not just on him but also on me, so that I might not have sorrow upon sorrow. ^philippians-02-27
 
-28 I send him therefore with the greater eagerness, so that, on seeing him, you may rejoice again, and I may have less anxiety. ^philippians-02-28
+28. I send him therefore with the greater eagerness, so that, on seeing him, you may rejoice again, and I may have less anxiety. ^philippians-02-28
 
-29 Welcome him then in the Lord with all joy and hold such people in esteem, ^philippians-02-29
+29. Welcome him then in the Lord with all joy and hold such people in esteem, ^philippians-02-29
 
-30 because for the sake of the work of Christ he came close to death, risking his life to make up for those services to me that you could not perform. ^philippians-02-30
+30. because for the sake of the work of Christ he came close to death, risking his life to make up for those services to me that you could not perform. ^philippians-02-30
 
 \* (2:1] – [11) The admonition to likemindedness and unity ([Phil 2:2] – [5]) is based on the believers’ threefold experience with Christ, God’s love, and the Spirit. The appeal to humility ([Phil 2:3]) and to obedience ([Phil 2:12]) is rooted in christology, specifically in a statement about Christ Jesus ([Phil 2:6] – [11]) and his humbling of self and obedience to the point of death ([Phil 2:8]).
 

@@ -22,37 +22,37 @@ description: Judith, Chapter 4
 
 **Israel Prepares for War.**
 
-1 When the Israelites who lived in Judea heard of all that Holofernes, the ranking general of Nebuchadnezzar king of the Assyrians, had done to the nations, and how he had looted all their shrines and utterly destroyed them, ^judith-04-1
+1. When the Israelites who lived in Judea heard of all that Holofernes, the ranking general of Nebuchadnezzar king of the Assyrians, had done to the nations, and how he had looted all their shrines and utterly destroyed them, ^judith-04-1
 
-2 they were in very great fear of him, and greatly alarmed for Jerusalem and the temple of the Lord, their God. ^judith-04-2
+2. they were in very great fear of him, and greatly alarmed for Jerusalem and the temple of the Lord, their God. ^judith-04-2
 
-3 Now, they had only recently returned from exile, and all the people of Judea were just now reunited, and the vessels, the altar, and the temple had been purified from profanation. ^judith-04-3
+3. Now, they had only recently returned from exile, and all the people of Judea were just now reunited, and the vessels, the altar, and the temple had been purified from profanation. ^judith-04-3
 
-4 So they sent word to the whole region of Samaria, to Kona, Beth-horon, Belmain, and Jericho, to Choba and Aesora, and to the valley of Salem. ^judith-04-4
+4. So they sent word to the whole region of Samaria, to Kona, Beth-horon, Belmain, and Jericho, to Choba and Aesora, and to the valley of Salem. ^judith-04-4
 
-5 The people there secured all the high hilltops, fortified the villages on them, and since their fields had recently been harvested, stored up provisions in preparation for war. ^judith-04-5
+5. The people there secured all the high hilltops, fortified the villages on them, and since their fields had recently been harvested, stored up provisions in preparation for war. ^judith-04-5
 
-6 Joakim, who was high priest in Jerusalem in those days, wrote to the inhabitants of Bethulia and Betomesthaim, which is opposite Esdraelon, facing the plain near Dothan, ^judith-04-6
+6. Joakim, who was high priest in Jerusalem in those days, wrote to the inhabitants of Bethulia and Betomesthaim, which is opposite Esdraelon, facing the plain near Dothan, ^judith-04-6
 
-7 and instructed them to keep firm hold of the mountain passes, since these offered access to Judea. It would be easy to stop those advancing, as the approach was only wide enough for two at a time. ^judith-04-7
+7. and instructed them to keep firm hold of the mountain passes, since these offered access to Judea. It would be easy to stop those advancing, as the approach was only wide enough for two at a time. ^judith-04-7
 
-8 The Israelites carried out the orders given them by Joakim, the high priest, and the senate of the whole people of Israel, in session in Jerusalem. ^judith-04-8
+8. The Israelites carried out the orders given them by Joakim, the high priest, and the senate of the whole people of Israel, in session in Jerusalem. ^judith-04-8
 
 **Israel at Prayer.**
 
-9 All the men of Israel cried to God with great fervor and humbled themselves. ^judith-04-9
+9. All the men of Israel cried to God with great fervor and humbled themselves. ^judith-04-9
 
-10 They, along with their wives, and children, and domestic animals, every resident alien, hired worker, and purchased slave, girded themselves with sackcloth. ^judith-04-10
+10. They, along with their wives, and children, and domestic animals, every resident alien, hired worker, and purchased slave, girded themselves with sackcloth. ^judith-04-10
 
-11 And all the Israelite men, women, and children who lived in Jerusalem fell prostrate in front of the temple and sprinkled ashes on their heads, spreading out their sackcloth before the Lord. ^judith-04-11
+11. And all the Israelite men, women, and children who lived in Jerusalem fell prostrate in front of the temple and sprinkled ashes on their heads, spreading out their sackcloth before the Lord. ^judith-04-11
 
-12 The altar, too, they draped in sackcloth; and with one accord they cried out fervently to the God of Israel not to allow their children to be seized, their wives to be taken captive, the cities of their inheritance to be ruined, or the sanctuary to be profaned and mocked for the nations to gloat over. ^judith-04-12
+12. The altar, too, they draped in sackcloth; and with one accord they cried out fervently to the God of Israel not to allow their children to be seized, their wives to be taken captive, the cities of their inheritance to be ruined, or the sanctuary to be profaned and mocked for the nations to gloat over. ^judith-04-12
 
-13 The Lord heard their cry and saw their distress. The people continued fasting for many days throughout Judea and before the sanctuary of the Lord Almighty in Jerusalem. ^judith-04-13
+13. The Lord heard their cry and saw their distress. The people continued fasting for many days throughout Judea and before the sanctuary of the Lord Almighty in Jerusalem. ^judith-04-13
 
-14 Also girded with sackcloth, Joakim, the high priest, and all the priests in attendance before the Lord, and those who ministered to the Lord offered the daily burnt offering, the votive offerings, and the voluntary offerings of the people. ^judith-04-14
+14. Also girded with sackcloth, Joakim, the high priest, and all the priests in attendance before the Lord, and those who ministered to the Lord offered the daily burnt offering, the votive offerings, and the voluntary offerings of the people. ^judith-04-14
 
-15 With ashes upon their turbans, they cried to the Lord with all their strength to look with favor on the whole house of Israel. ^judith-04-15
+15. With ashes upon their turbans, they cried to the Lord with all their strength to look with favor on the whole house of Israel. ^judith-04-15
 
 \* (4:1] – [7:32) In this section the focus narrows to Judea and specifically the little town of Bethulia. The scenes alternate between the Assyrian camp ([5:1] – [6:13]; [7:1] – [3], [6] – [18]) and Judea/Bethulia ([4:1] – [15]; [6:14] – [21]; [7:4] – [5], [19] – [32]).
 

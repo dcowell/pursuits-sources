@@ -22,59 +22,59 @@ description: 1 Samuel, Chapter 26
 
 **David Spares Saul Again.**
 
-1 Men from Ziph came to Saul in Gibeah, reporting that David was hiding on the hill of Hachilah at the edge of Jeshimon. ^1-samuel-26-1
+1. Men from Ziph came to Saul in Gibeah, reporting that David was hiding on the hill of Hachilah at the edge of Jeshimon. ^1-samuel-26-1
 
-2 So Saul went down to the wilderness of Ziph with three thousand of the best warriors of Israel, to search for David in the wilderness of Ziph. ^1-samuel-26-2
+2. So Saul went down to the wilderness of Ziph with three thousand of the best warriors of Israel, to search for David in the wilderness of Ziph. ^1-samuel-26-2
 
-3 Saul camped beside the road on the hill of Hachilah, at the edge of Jeshimon. David, who was living in the wilderness, saw that Saul had come into the wilderness after him ^1-samuel-26-3
+3. Saul camped beside the road on the hill of Hachilah, at the edge of Jeshimon. David, who was living in the wilderness, saw that Saul had come into the wilderness after him ^1-samuel-26-3
 
-4 and sent out scouts, who confirmed Saul’s arrival. ^1-samuel-26-4
+4. and sent out scouts, who confirmed Saul’s arrival. ^1-samuel-26-4
 
-5 David then went to the place where Saul was encamped and saw the spot where Saul and his general, Abner, son of Ner, had their sleeping quarters. Saul was lying within the camp, and all his soldiers were bivouacked around him. ^1-samuel-26-5
+5. David then went to the place where Saul was encamped and saw the spot where Saul and his general, Abner, son of Ner, had their sleeping quarters. Saul was lying within the camp, and all his soldiers were bivouacked around him. ^1-samuel-26-5
 
-6 David asked Ahimelech the Hittite, and Abishai, son of Zeruiah and brother of Joab, “Who will go down into the camp with me to Saul?” Abishai replied, “I will.” ^1-samuel-26-6
+6. David asked Ahimelech the Hittite, and Abishai, son of Zeruiah and brother of Joab, “Who will go down into the camp with me to Saul?” Abishai replied, “I will.” ^1-samuel-26-6
 
-7 So David and Abishai reached Saul’s soldiers by night, and there was Saul lying asleep within the camp, his spear thrust into the ground at his head and Abner and his troops sleeping around him. ^1-samuel-26-7
+7. So David and Abishai reached Saul’s soldiers by night, and there was Saul lying asleep within the camp, his spear thrust into the ground at his head and Abner and his troops sleeping around him. ^1-samuel-26-7
 
-8 Abishai whispered to David: “God has delivered your enemy into your hand today. Let me nail him to the ground with one thrust of the spear; I will not need to strike him twice!” ^1-samuel-26-8
+8. Abishai whispered to David: “God has delivered your enemy into your hand today. Let me nail him to the ground with one thrust of the spear; I will not need to strike him twice!” ^1-samuel-26-8
 
-9 But David said to Abishai, “Do not harm him, for who can lay a hand on the LORD’s anointed and remain innocent? ^1-samuel-26-9
+9. But David said to Abishai, “Do not harm him, for who can lay a hand on the LORD’s anointed and remain innocent? ^1-samuel-26-9
 
-10 As the LORD lives,” David declared, “only the LORD can strike him: either when the time comes for him to die, or when he goes out and perishes in battle. ^1-samuel-26-10
+10. As the LORD lives,” David declared, “only the LORD can strike him: either when the time comes for him to die, or when he goes out and perishes in battle. ^1-samuel-26-10
 
-11 But the LORD forbid that I lay a hand on the LORD’s anointed! Now take the spear at his head and the water jug, and let us be on our way.” ^1-samuel-26-11
+11. But the LORD forbid that I lay a hand on the LORD’s anointed! Now take the spear at his head and the water jug, and let us be on our way.” ^1-samuel-26-11
 
-12 So David took the spear and the water jug from their place at Saul’s head, and they withdrew without anyone seeing or knowing or awakening. All remained asleep, because a deep slumber from the LORD had fallen upon them. ^1-samuel-26-12
+12. So David took the spear and the water jug from their place at Saul’s head, and they withdrew without anyone seeing or knowing or awakening. All remained asleep, because a deep slumber from the LORD had fallen upon them. ^1-samuel-26-12
 
 **David Taunts Abner.**
 
-13 Crossing over to an opposite slope, David stood on a distant hilltop. With a great distance between them ^1-samuel-26-13
+13. Crossing over to an opposite slope, David stood on a distant hilltop. With a great distance between them ^1-samuel-26-13
 
-14 David called to the army and to Abner, son of Ner, “Will you not answer, Abner?” Then Abner shouted back, “Who is it that calls me?” ^1-samuel-26-14
+14. David called to the army and to Abner, son of Ner, “Will you not answer, Abner?” Then Abner shouted back, “Who is it that calls me?” ^1-samuel-26-14
 
-15 David said to Abner: “Are you not a man? Who in Israel is your equal? Why were you not guarding your lord the king when one of his subjects came to assassinate the king, your lord? ^1-samuel-26-15
+15. David said to Abner: “Are you not a man? Who in Israel is your equal? Why were you not guarding your lord the king when one of his subjects came to assassinate the king, your lord? ^1-samuel-26-15
 
-16 What you have done is not right. As the LORD lives, you people deserve death because you have not guarded your lord, the anointed of the LORD. Go, look: where are the king’s spear and the water jug that was at his head?” ^1-samuel-26-16
+16. What you have done is not right. As the LORD lives, you people deserve death because you have not guarded your lord, the anointed of the LORD. Go, look: where are the king’s spear and the water jug that was at his head?” ^1-samuel-26-16
 
 **Saul Admits His Guilt.**
 
-17 Saul recognized David’s voice and asked, “Is that your voice, David my son?” David answered, “Yes, my lord the king.” ^1-samuel-26-17
+17. Saul recognized David’s voice and asked, “Is that your voice, David my son?” David answered, “Yes, my lord the king.” ^1-samuel-26-17
 
-18 He continued: “Why does my lord pursue his servant? What have I done? What evil am I planning? ^1-samuel-26-18
+18. He continued: “Why does my lord pursue his servant? What have I done? What evil am I planning? ^1-samuel-26-18
 
-19 Please, now, let my lord the king listen to the words of his servant. If the LORD has incited you against me, may an offering please the LORD. But if it is the people who have done so, may they be cursed before the LORD. They have driven me away so that today I have no share in the LORD’s heritage,* but am told: ‘Go serve other gods!’ ^1-samuel-26-19
+19. Please, now, let my lord the king listen to the words of his servant. If the LORD has incited you against me, may an offering please the LORD. But if it is the people who have done so, may they be cursed before the LORD. They have driven me away so that today I have no share in the LORD’s heritage,* but am told: ‘Go serve other gods!’ ^1-samuel-26-19
 
-20 Do not let my blood spill on the ground far from the presence of the LORD. For the king of Israel has come out to seek a single flea as if he were hunting partridge in the mountains.” ^1-samuel-26-20
+20. Do not let my blood spill on the ground far from the presence of the LORD. For the king of Israel has come out to seek a single flea as if he were hunting partridge in the mountains.” ^1-samuel-26-20
 
-21 Then Saul said: “I have done wrong. Come back, David, my son! I will not harm you again, because you considered my life precious today even though I have been a fool and have made a serious mistake.” ^1-samuel-26-21
+21. Then Saul said: “I have done wrong. Come back, David, my son! I will not harm you again, because you considered my life precious today even though I have been a fool and have made a serious mistake.” ^1-samuel-26-21
 
-22 But David answered: “Here is the king’s spear. Let an attendant come over to get it. ^1-samuel-26-22
+22. But David answered: “Here is the king’s spear. Let an attendant come over to get it. ^1-samuel-26-22
 
-23 The LORD repays everyone’s righteousness and faithfulness. Although the LORD delivered you into my hands today, I could not lay a hand on the LORD’s anointed. ^1-samuel-26-23
+23. The LORD repays everyone’s righteousness and faithfulness. Although the LORD delivered you into my hands today, I could not lay a hand on the LORD’s anointed. ^1-samuel-26-23
 
-24 Just as I regarded your life as precious today, so may the LORD regard my life as precious and deliver me from all dangers.” ^1-samuel-26-24
+24. Just as I regarded your life as precious today, so may the LORD regard my life as precious and deliver me from all dangers.” ^1-samuel-26-24
 
-25 Then Saul said to David: “Blessed are you, my son David! You shall certainly succeed in whatever you undertake.” David went his way, and Saul returned to his place. ^1-samuel-26-25
+25. Then Saul said to David: “Blessed are you, my son David! You shall certainly succeed in whatever you undertake.” David went his way, and Saul returned to his place. ^1-samuel-26-25
 
 \* (26:1) The second account of David sparing Saul’s life; cf. note on [24:1].
 

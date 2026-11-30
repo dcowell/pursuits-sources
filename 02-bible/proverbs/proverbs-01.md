@@ -22,57 +22,57 @@ description: Proverbs, Chapter 1
 
 ### Purpose of the Proverbs of Solomon
 
-1 The proverbs of Solomon, the son of David,<br>king of Israel: ^proverbs-01-1
+1. The proverbs of Solomon, the son of David,<br>king of Israel: ^proverbs-01-1
 
-2 That people may know wisdom and discipline,<br>may understand intelligent sayings; ^proverbs-01-2
+2. That people may know wisdom and discipline,<br>may understand intelligent sayings; ^proverbs-01-2
 
-3 May receive instruction in wise conduct,<br>in what is right, just and fair; ^proverbs-01-3
+3. May receive instruction in wise conduct,<br>in what is right, just and fair; ^proverbs-01-3
 
-4 That resourcefulness may be imparted to the naive,<br>knowledge and discretion to the young. ^proverbs-01-4
+4. That resourcefulness may be imparted to the naive,<br>knowledge and discretion to the young. ^proverbs-01-4
 
-5 The wise by hearing them will advance in learning,<br>the intelligent will gain sound guidance, ^proverbs-01-5
+5. The wise by hearing them will advance in learning,<br>the intelligent will gain sound guidance, ^proverbs-01-5
 
-6 To comprehend proverb and byword,<br>the words of the wise and their riddles. ^proverbs-01-6
+6. To comprehend proverb and byword,<br>the words of the wise and their riddles. ^proverbs-01-6
 
-7 Fear of the LORD is the beginning of knowledge;<br>fools despise wisdom and discipline. ^proverbs-01-7
+7. Fear of the LORD is the beginning of knowledge;<br>fools despise wisdom and discipline. ^proverbs-01-7
 
 # Ii. Instructions of Parents and of Woman Wisdom
 
 ## The Path of the Wicked: Greed and Violence
 
-8 Hear, my son, your father’s instruction,<br>and reject not your mother’s teaching; ^proverbs-01-8
+8. Hear, my son, your father’s instruction,<br>and reject not your mother’s teaching; ^proverbs-01-8
 
-9 A graceful diadem will they be for your head;<br>a pendant for your neck. ^proverbs-01-9
+9. A graceful diadem will they be for your head;<br>a pendant for your neck. ^proverbs-01-9
 
-10 My son, should sinners entice you, ^proverbs-01-10
+10. My son, should sinners entice you, ^proverbs-01-10
 
-11 do not go if they say, “Come along with us!<br>Let us lie in wait for blood,<br>unprovoked, let us trap the innocent; ^proverbs-01-11
+11. do not go if they say, “Come along with us!<br>Let us lie in wait for blood,<br>unprovoked, let us trap the innocent; ^proverbs-01-11
 
-12 Let us swallow them alive, like Sheol,<br>whole, like those who go down to the pit! ^proverbs-01-12
+12. Let us swallow them alive, like Sheol,<br>whole, like those who go down to the pit! ^proverbs-01-12
 
-13 All kinds of precious wealth shall we gain,<br>we shall fill our houses with booty; ^proverbs-01-13
+13. All kinds of precious wealth shall we gain,<br>we shall fill our houses with booty; ^proverbs-01-13
 
-14 Cast in your lot with us,<br>we shall all have one purse!” ^proverbs-01-14
+14. Cast in your lot with us,<br>we shall all have one purse!” ^proverbs-01-14
 
-15 My son, do not walk in the way with them,<br>hold back your foot from their path! ^proverbs-01-15
+15. My son, do not walk in the way with them,<br>hold back your foot from their path! ^proverbs-01-15
 
-16 \[For their feet run to evil,<br>they hasten to shed blood.\] ^proverbs-01-16
+16. \[For their feet run to evil,<br>they hasten to shed blood.\] ^proverbs-01-16
 
-17 In vain a net is spread<br>right under the eyes of any bird— ^proverbs-01-17
+17. In vain a net is spread<br>right under the eyes of any bird— ^proverbs-01-17
 
-18 They lie in wait for their own blood,<br>they set a trap for their own lives. ^proverbs-01-18
+18. They lie in wait for their own blood,<br>they set a trap for their own lives. ^proverbs-01-18
 
-19 This is the way of everyone greedy for loot:<br>it takes away their lives. ^proverbs-01-19
+19. This is the way of everyone greedy for loot:<br>it takes away their lives. ^proverbs-01-19
 
 ## Wisdom in Person Gives a Warning
 
-20 Wisdom cries aloud in the street,<br>in the open squares she raises her voice; ^proverbs-01-20
+20. Wisdom cries aloud in the street,<br>in the open squares she raises her voice; ^proverbs-01-20
 
-21 Down the crowded ways she calls out,<br>at the city gates she utters her words: ^proverbs-01-21
+21. Down the crowded ways she calls out,<br>at the city gates she utters her words: ^proverbs-01-21
 
-22 “How long, you naive ones, will you love naivete, ^proverbs-01-22
+22. “How long, you naive ones, will you love naivete, ^proverbs-01-22
 
-23 How long will you turn away at my reproof? ^proverbs-01-23
+23. How long will you turn away at my reproof? ^proverbs-01-23
 
 \[The arrogant delight in their arrogance,
 
@@ -82,25 +82,25 @@ Lo! I will pour out to you my spirit,
 
 I will acquaint you with my words:
 
-24 ‘Because I called and you refused,<br>extended my hand and no one took notice; ^proverbs-01-24
+24. ‘Because I called and you refused,<br>extended my hand and no one took notice; ^proverbs-01-24
 
-25 Because you disdained all my counsel,<br>and my reproof you ignored— ^proverbs-01-25
+25. Because you disdained all my counsel,<br>and my reproof you ignored— ^proverbs-01-25
 
-26 I, in my turn, will laugh at your doom;<br>will mock when terror overtakes you; ^proverbs-01-26
+26. I, in my turn, will laugh at your doom;<br>will mock when terror overtakes you; ^proverbs-01-26
 
-27 When terror comes upon you like a storm,<br>and your doom approaches like a whirlwind;<br>when distress and anguish befall you.’ ^proverbs-01-27
+27. When terror comes upon you like a storm,<br>and your doom approaches like a whirlwind;<br>when distress and anguish befall you.’ ^proverbs-01-27
 
-28 Then they will call me, but I will not answer;<br>they will seek me, but will not find me, ^proverbs-01-28
+28. Then they will call me, but I will not answer;<br>they will seek me, but will not find me, ^proverbs-01-28
 
-29 Because they hated knowledge,<br>and the fear of the LORD they did not choose. ^proverbs-01-29
+29. Because they hated knowledge,<br>and the fear of the LORD they did not choose. ^proverbs-01-29
 
-30 They ignored my counsel,<br>they spurned all my reproof; ^proverbs-01-30
+30. They ignored my counsel,<br>they spurned all my reproof; ^proverbs-01-30
 
-31 Well, then, they shall eat the fruit of their own way,<br>and with their own devices be glutted. ^proverbs-01-31
+31. Well, then, they shall eat the fruit of their own way,<br>and with their own devices be glutted. ^proverbs-01-31
 
-32 For the straying of the naive kills them,<br>the smugness of fools destroys them. ^proverbs-01-32
+32. For the straying of the naive kills them,<br>the smugness of fools destroys them. ^proverbs-01-32
 
-33 But whoever obeys me dwells in security,<br>in peace, without fear of harm.” ^proverbs-01-33
+33. But whoever obeys me dwells in security,<br>in peace, without fear of harm.” ^proverbs-01-33
 
 \* (1:1] – [7) The prologue explains the purpose of the book. The book has a sapiential, ethical, and religious dimension: to bring the inexperienced to knowledge and right conduct, to increase the facility of those already wise for interpreting proverbs, parables and riddles, and to encourage the fulfillment of one’s duties to God.
 

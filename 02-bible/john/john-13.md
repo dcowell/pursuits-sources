@@ -22,87 +22,87 @@ description: John, Chapter 13
 
 **The Washing of the Disciples’ Feet.**
 
-1 Before the feast of Passover, Jesus knew that his hour had come to pass from this world to the Father. He loved his own in the world and he loved them to the end. ^john-13-1
+1. Before the feast of Passover, Jesus knew that his hour had come to pass from this world to the Father. He loved his own in the world and he loved them to the end. ^john-13-1
 
-2 The devil had already induced Judas, son of Simon the Iscariot, to hand him over. So, during supper, ^john-13-2
+2. The devil had already induced Judas, son of Simon the Iscariot, to hand him over. So, during supper, ^john-13-2
 
-3 fully aware that the Father had put everything into his power and that he had come from God and was returning to God, ^john-13-3
+3. fully aware that the Father had put everything into his power and that he had come from God and was returning to God, ^john-13-3
 
-4 he rose from supper and took off his outer garments. He took a towel and tied it around his waist. ^john-13-4
+4. he rose from supper and took off his outer garments. He took a towel and tied it around his waist. ^john-13-4
 
-5 Then he poured water into a basin and began to wash the disciples’ feet and dry them with the towel around his waist. ^john-13-5
+5. Then he poured water into a basin and began to wash the disciples’ feet and dry them with the towel around his waist. ^john-13-5
 
-6 He came to Simon Peter, who said to him, “Master, are you going to wash my feet?” ^john-13-6
+6. He came to Simon Peter, who said to him, “Master, are you going to wash my feet?” ^john-13-6
 
-7 Jesus answered and said to him, “What I am doing, you do not understand now, but you will understand later.” ^john-13-7
+7. Jesus answered and said to him, “What I am doing, you do not understand now, but you will understand later.” ^john-13-7
 
-8 Peter said to him, “You will never wash my feet.” Jesus answered him, “Unless I wash you, you will have no inheritance with me.” ^john-13-8
+8. Peter said to him, “You will never wash my feet.” Jesus answered him, “Unless I wash you, you will have no inheritance with me.” ^john-13-8
 
-9 Simon Peter said to him, “Master, then not only my feet, but my hands and head as well.” ^john-13-9
+9. Simon Peter said to him, “Master, then not only my feet, but my hands and head as well.” ^john-13-9
 
-10 Jesus said to him, “Whoever has bathed has no need except to have his feet washed, for he is clean all over; so you are clean, but not all.” ^john-13-10
+10. Jesus said to him, “Whoever has bathed has no need except to have his feet washed, for he is clean all over; so you are clean, but not all.” ^john-13-10
 
-11 For he knew who would betray him; for this reason, he said, “Not all of you are clean.” ^john-13-11
+11. For he knew who would betray him; for this reason, he said, “Not all of you are clean.” ^john-13-11
 
-12 So when he had washed their feet and put his garments back on and reclined at table again, he said to them, “Do you realize what I have done for you? ^john-13-12
+12. So when he had washed their feet and put his garments back on and reclined at table again, he said to them, “Do you realize what I have done for you? ^john-13-12
 
-13 You call me ‘teacher’ and ‘master,’ and rightly so, for indeed I am. ^john-13-13
+13. You call me ‘teacher’ and ‘master,’ and rightly so, for indeed I am. ^john-13-13
 
-14 I, therefore, the master and teacher, have washed your feet, you ought to wash one another’s feet. ^john-13-14
+14. I, therefore, the master and teacher, have washed your feet, you ought to wash one another’s feet. ^john-13-14
 
-15 I have given you a model to follow, so that as I have done for you, you should also do. ^john-13-15
+15. I have given you a model to follow, so that as I have done for you, you should also do. ^john-13-15
 
-16 Amen, amen, I say to you, no slave is greater than his master nor any messenger greater than the one who sent him. ^john-13-16
+16. Amen, amen, I say to you, no slave is greater than his master nor any messenger greater than the one who sent him. ^john-13-16
 
-17 If you understand this, blessed are you if you do it. ^john-13-17
+17. If you understand this, blessed are you if you do it. ^john-13-17
 
-18 I am not speaking of all of you. I know those whom I have chosen. But so that the scripture might be fulfilled, ‘The one who ate my food has raised his heel against me.’ ^john-13-18
+18. I am not speaking of all of you. I know those whom I have chosen. But so that the scripture might be fulfilled, ‘The one who ate my food has raised his heel against me.’ ^john-13-18
 
-19 From now on I am telling you before it happens, so that when it happens you may believe that I AM. ^john-13-19
+19. From now on I am telling you before it happens, so that when it happens you may believe that I AM. ^john-13-19
 
-20 Amen, amen, I say to you, whoever receives the one I send receives me, and whoever receives me receives the one who sent me.” ^john-13-20
+20. Amen, amen, I say to you, whoever receives the one I send receives me, and whoever receives me receives the one who sent me.” ^john-13-20
 
 **Announcement of Judas’s Betrayal.**
 
-21 When he had said this, Jesus was deeply troubled and testified, “Amen, amen, I say to you, one of you will betray me.” ^john-13-21
+21. When he had said this, Jesus was deeply troubled and testified, “Amen, amen, I say to you, one of you will betray me.” ^john-13-21
 
-22 The disciples looked at one another, at a loss as to whom he meant. ^john-13-22
+22. The disciples looked at one another, at a loss as to whom he meant. ^john-13-22
 
-23 One of his disciples, the one whom Jesus loved, was reclining at Jesus’ side. ^john-13-23
+23. One of his disciples, the one whom Jesus loved, was reclining at Jesus’ side. ^john-13-23
 
-24 So Simon Peter nodded to him to find out whom he meant. ^john-13-24
+24. So Simon Peter nodded to him to find out whom he meant. ^john-13-24
 
-25 He leaned back against Jesus’ chest and said to him, “Master, who is it?” ^john-13-25
+25. He leaned back against Jesus’ chest and said to him, “Master, who is it?” ^john-13-25
 
-26 Jesus answered, “It is the one to whom I hand the morsel after I have dipped it.” So he dipped the morsel and \[took it and\] handed it to Judas, son of Simon the Iscariot. ^john-13-26
+26. Jesus answered, “It is the one to whom I hand the morsel after I have dipped it.” So he dipped the morsel and \[took it and\] handed it to Judas, son of Simon the Iscariot. ^john-13-26
 
-27 After he took the morsel, Satan entered him. So Jesus said to him, “What you are going to do, do quickly.” ^john-13-27
+27. After he took the morsel, Satan entered him. So Jesus said to him, “What you are going to do, do quickly.” ^john-13-27
 
-28 \[Now\] none of those reclining at table realized why he said this to him. ^john-13-28
+28. \[Now\] none of those reclining at table realized why he said this to him. ^john-13-28
 
-29 Some thought that since Judas kept the money bag, Jesus had told him, “Buy what we need for the feast,” or to give something to the poor. ^john-13-29
+29. Some thought that since Judas kept the money bag, Jesus had told him, “Buy what we need for the feast,” or to give something to the poor. ^john-13-29
 
-30 So he took the morsel and left at once. And it was night. ^john-13-30
+30. So he took the morsel and left at once. And it was night. ^john-13-30
 
 **The New Commandment.**
 
-31 When he had left, Jesus said, “Now is the Son of Man glorified, and God is glorified in him. ^john-13-31
+31. When he had left, Jesus said, “Now is the Son of Man glorified, and God is glorified in him. ^john-13-31
 
-32 \[If God is glorified in him,\] God will also glorify him in himself, and he will glorify him at once. ^john-13-32
+32. \[If God is glorified in him,\] God will also glorify him in himself, and he will glorify him at once. ^john-13-32
 
-33 My children, I will be with you only a little while longer. You will look for me, and as I told the Jews, ‘Where I go you cannot come,’ so now I say it to you. ^john-13-33
+33. My children, I will be with you only a little while longer. You will look for me, and as I told the Jews, ‘Where I go you cannot come,’ so now I say it to you. ^john-13-33
 
-34 I give you a new commandment: love one another. As I have loved you, so you also should love one another. ^john-13-34
+34. I give you a new commandment: love one another. As I have loved you, so you also should love one another. ^john-13-34
 
-35 This is how all will know that you are my disciples, if you have love for one another.” ^john-13-35
+35. This is how all will know that you are my disciples, if you have love for one another.” ^john-13-35
 
 **Peter’s Denial Predicted.**
 
-36 Simon Peter said to him, “Master, where are you going?” Jesus answered [him], “Where I am going, you cannot follow me now, though you will follow later.” ^john-13-36
+36. Simon Peter said to him, “Master, where are you going?” Jesus answered [him], “Where I am going, you cannot follow me now, though you will follow later.” ^john-13-36
 
-37 Peter said to him, “Master, why can’t I follow you now? I will lay down my life for you.” ^john-13-37
+37. Peter said to him, “Master, why can’t I follow you now? I will lay down my life for you.” ^john-13-37
 
-38 Jesus answered, “Will you lay down your life for me? Amen, amen, I say to you, the cock will not crow before you deny me three times.” ^john-13-38
+38. Jesus answered, “Will you lay down your life for me? Amen, amen, I say to you, the cock will not crow before you deny me three times.” ^john-13-38
 
 \* (13:1] – [19:42) The Book of Glory. There is a major break here; the word “sign” is used again only in [Jn 20:30]. In this phase of Jesus’ return to the Father, the discourses ([Jn 13] – [17]) precede the traditional narrative of the passion ([Jn 18] – [20]) to interpret them for the Christian reader. This is the only extended example of esoteric teaching of disciples in John.
 

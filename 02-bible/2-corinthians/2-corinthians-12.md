@@ -20,51 +20,51 @@ description: 2 Corinthians, Chapter 12
 
 ## Chapter 12
 
-1 I must boast; not that it is profitable, but I will go on to visions and revelations of the Lord. ^2-corinthians-12-1
+1. I must boast; not that it is profitable, but I will go on to visions and revelations of the Lord. ^2-corinthians-12-1
 
-2 I know someone in Christ who, fourteen years ago (whether in the body or out of the body I do not know, God knows), was caught up to the third heaven. ^2-corinthians-12-2
+2. I know someone in Christ who, fourteen years ago (whether in the body or out of the body I do not know, God knows), was caught up to the third heaven. ^2-corinthians-12-2
 
-3 And I know that this person (whether in the body or out of the body I do not know, God knows) ^2-corinthians-12-3
+3. And I know that this person (whether in the body or out of the body I do not know, God knows) ^2-corinthians-12-3
 
-4 was caught up into Paradise and heard ineffable things, which no one may utter. ^2-corinthians-12-4
+4. was caught up into Paradise and heard ineffable things, which no one may utter. ^2-corinthians-12-4
 
-5 About this person I will boast, but about myself I will not boast, except about my weaknesses. ^2-corinthians-12-5
+5. About this person I will boast, but about myself I will not boast, except about my weaknesses. ^2-corinthians-12-5
 
-6 Although if I should wish to boast, I would not be foolish, for I would be telling the truth. But I refrain, so that no one may think more of me than what he sees in me or hears from me ^2-corinthians-12-6
+6. Although if I should wish to boast, I would not be foolish, for I would be telling the truth. But I refrain, so that no one may think more of me than what he sees in me or hears from me ^2-corinthians-12-6
 
-7 because of the abundance of the revelations. Therefore, that I might not become too elated, a thorn in the flesh was given to me, an angel of Satan, to beat me, to keep me from being too elated. ^2-corinthians-12-7
+7. because of the abundance of the revelations. Therefore, that I might not become too elated, a thorn in the flesh was given to me, an angel of Satan, to beat me, to keep me from being too elated. ^2-corinthians-12-7
 
-8 Three times I begged the Lord about this, that it might leave me, ^2-corinthians-12-8
+8. Three times I begged the Lord about this, that it might leave me, ^2-corinthians-12-8
 
-9 but he said to me, “My grace is sufficient for you, for power is made perfect in weakness.” I will rather boast most gladly of my weaknesses, in order that the power of Christ may dwell with me. ^2-corinthians-12-9
+9. but he said to me, “My grace is sufficient for you, for power is made perfect in weakness.” I will rather boast most gladly of my weaknesses, in order that the power of Christ may dwell with me. ^2-corinthians-12-9
 
-10 Therefore, I am content with weaknesses, insults, hardships, persecutions, and constraints, for the sake of Christ; for when I am weak, then I am strong. ^2-corinthians-12-10
+10. Therefore, I am content with weaknesses, insults, hardships, persecutions, and constraints, for the sake of Christ; for when I am weak, then I am strong. ^2-corinthians-12-10
 
 **Selfless Concern for the Church.**
 
-11 I have been foolish. You compelled me, for I ought to have been commended by you. For I am in no way inferior to these “superapostles,” even though I am nothing. ^2-corinthians-12-11
+11. I have been foolish. You compelled me, for I ought to have been commended by you. For I am in no way inferior to these “superapostles,” even though I am nothing. ^2-corinthians-12-11
 
-12 The signs of an apostle were performed among you with all endurance, signs and wonders, and mighty deeds. ^2-corinthians-12-12
+12. The signs of an apostle were performed among you with all endurance, signs and wonders, and mighty deeds. ^2-corinthians-12-12
 
-13 In what way were you less privileged than the rest of the churches, except that on my part I did not burden you? Forgive me this wrong! ^2-corinthians-12-13
+13. In what way were you less privileged than the rest of the churches, except that on my part I did not burden you? Forgive me this wrong! ^2-corinthians-12-13
 
-14 Now I am ready to come to you this third time. And I will not be a burden, for I want not what is yours, but you. Children ought not to save for their parents, but parents for their children. ^2-corinthians-12-14
+14. Now I am ready to come to you this third time. And I will not be a burden, for I want not what is yours, but you. Children ought not to save for their parents, but parents for their children. ^2-corinthians-12-14
 
-15 I will most gladly spend and be utterly spent for your sakes. If I love you more, am I to be loved less? ^2-corinthians-12-15
+15. I will most gladly spend and be utterly spent for your sakes. If I love you more, am I to be loved less? ^2-corinthians-12-15
 
-16 But granted that I myself did not burden you, yet I was crafty and got the better of you by deceit. ^2-corinthians-12-16
+16. But granted that I myself did not burden you, yet I was crafty and got the better of you by deceit. ^2-corinthians-12-16
 
-17 Did I take advantage of you through any of those I sent to you? ^2-corinthians-12-17
+17. Did I take advantage of you through any of those I sent to you? ^2-corinthians-12-17
 
-18 I urged Titus to go and sent the brother with him. Did Titus take advantage of you? Did we not walk in the same spirit? And in the same steps? ^2-corinthians-12-18
+18. I urged Titus to go and sent the brother with him. Did Titus take advantage of you? Did we not walk in the same spirit? And in the same steps? ^2-corinthians-12-18
 
 **Final Warnings and Appeals.**
 
-19 Have you been thinking all along that we are defending ourselves before you? In the sight of God we are speaking in Christ, and all for building you up, beloved. ^2-corinthians-12-19
+19. Have you been thinking all along that we are defending ourselves before you? In the sight of God we are speaking in Christ, and all for building you up, beloved. ^2-corinthians-12-19
 
-20 For I fear that when I come I may find you not such as I wish, and that you may find me not as you wish; that there may be rivalry, jealousy, fury, selfishness, slander, gossip, conceit, and disorder. ^2-corinthians-12-20
+20. For I fear that when I come I may find you not such as I wish, and that you may find me not as you wish; that there may be rivalry, jealousy, fury, selfishness, slander, gossip, conceit, and disorder. ^2-corinthians-12-20
 
-21 I fear that when I come again my God may humiliate me before you, and I may have to mourn over many of those who sinned earlier and have not repented of the impurity, immorality, and licentiousness they practiced. ^2-corinthians-12-21
+21. I fear that when I come again my God may humiliate me before you, and I may have to mourn over many of those who sinned earlier and have not repented of the impurity, immorality, and licentiousness they practiced. ^2-corinthians-12-21
 
 \* (12:1] – [4) In the body or out of the body: he seemed no longer confined to bodily conditions, but he does not claim to understand the mechanics of the experience. Caught up: i.e., in ecstasy. The third heaven…Paradise: ancient cosmologies depicted a multitiered universe. Jewish intertestamental literature contains much speculation about the number of heavens. Seven is the number usually mentioned, but the Testament of Levi (2:7–10; 3:1–4) speaks of three; God himself dwelt in the third of these. Without giving us any clear picture of the cosmos, Paul indicates a mental journey to a nonearthly space, set apart by God, in which secrets were revealed to him. Ineffable things: i.e., privileged knowledge, which it was not possible or permitted to divulge.
 

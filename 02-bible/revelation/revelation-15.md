@@ -22,21 +22,21 @@ description: Revelation, Chapter 15
 
 **The Seven Last Plagues.**
 
-1 Then I saw in heaven another sign, great and awe-inspiring: seven angels with the seven last plagues, for through them God’s fury is accomplished. ^revelation-15-1
+1. Then I saw in heaven another sign, great and awe-inspiring: seven angels with the seven last plagues, for through them God’s fury is accomplished. ^revelation-15-1
 
-2 Then I saw something like a sea of glass mingled with fire. On the sea of glass were standing those who had won the victory over the beast and its image and the number that signified its name. They were holding God’s harps, ^revelation-15-2
+2. Then I saw something like a sea of glass mingled with fire. On the sea of glass were standing those who had won the victory over the beast and its image and the number that signified its name. They were holding God’s harps, ^revelation-15-2
 
-3 and they sang the song of Moses, the servant of God, and the song of the Lamb:<br>“Great and wonderful are your works,<br>Lord God almighty.<br>Just and true are your ways,<br>O king of the nations. ^revelation-15-3
+3. and they sang the song of Moses, the servant of God, and the song of the Lamb:<br>“Great and wonderful are your works,<br>Lord God almighty.<br>Just and true are your ways,<br>O king of the nations. ^revelation-15-3
 
-4 Who will not fear you, Lord,<br>or glorify your name?<br>For you alone are holy.<br>All the nations will come<br>and worship before you,<br>for your righteous acts have been revealed.” ^revelation-15-4
+4. Who will not fear you, Lord,<br>or glorify your name?<br>For you alone are holy.<br>All the nations will come<br>and worship before you,<br>for your righteous acts have been revealed.” ^revelation-15-4
 
-5 After this I had another vision. The temple that is the heavenly tent of testimony opened, ^revelation-15-5
+5. After this I had another vision. The temple that is the heavenly tent of testimony opened, ^revelation-15-5
 
-6 and the seven angels with the seven plagues came out of the temple. They were dressed in clean white linen, with a gold sash around their chests. ^revelation-15-6
+6. and the seven angels with the seven plagues came out of the temple. They were dressed in clean white linen, with a gold sash around their chests. ^revelation-15-6
 
-7 One of the four living creatures gave the seven angels seven gold bowls filled with the fury of God, who lives forever and ever. ^revelation-15-7
+7. One of the four living creatures gave the seven angels seven gold bowls filled with the fury of God, who lives forever and ever. ^revelation-15-7
 
-8 Then the temple became so filled with the smoke from God’s glory and might that no one could enter it until the seven plagues of the seven angels had been accomplished. ^revelation-15-8
+8. Then the temple became so filled with the smoke from God’s glory and might that no one could enter it until the seven plagues of the seven angels had been accomplished. ^revelation-15-8
 
 \* (15:1] – [16:21) The seven bowls, the third and last group of seven after the seven seals and the seven trumpets, foreshadow the final cataclysm. Again, the series is introduced by a heavenly prelude, in which the victors over the beast sing the canticle of Moses ([Rv 15:2] – [4]).
 

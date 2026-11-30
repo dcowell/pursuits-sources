@@ -22,49 +22,49 @@ description: Lamentations, Chapter 2
 
 ### The Lord’s Wrath and Zion’s Ruin
 
-1 How the Lord in his wrath<br>has abhorred daughter Zion,<br>Casting down from heaven to earth<br>the glory of Israel,<br>Not remembering his footstool<br>on the day of his wrath! ^lamentations-02-1
+1. How the Lord in his wrath<br>has abhorred daughter Zion,<br>Casting down from heaven to earth<br>the glory of Israel,<br>Not remembering his footstool<br>on the day of his wrath! ^lamentations-02-1
 
-2 The Lord has devoured without pity<br>all of Jacob’s dwellings;<br>In his fury he has razed<br>daughter Judah’s defenses,<br>Has brought to the ground in dishonor<br>a kingdom and its princes. ^lamentations-02-2
+2. The Lord has devoured without pity<br>all of Jacob’s dwellings;<br>In his fury he has razed<br>daughter Judah’s defenses,<br>Has brought to the ground in dishonor<br>a kingdom and its princes. ^lamentations-02-2
 
-3 In blazing wrath, he cut down entirely<br>the horn of Israel;<br>He withdrew the support of his right hand<br>when the enemy approached;<br>He burned against Jacob like a blazing fire<br>that consumes everything in its path. ^lamentations-02-3
+3. In blazing wrath, he cut down entirely<br>the horn of Israel;<br>He withdrew the support of his right hand<br>when the enemy approached;<br>He burned against Jacob like a blazing fire<br>that consumes everything in its path. ^lamentations-02-3
 
-4 He bent his bow like an enemy;<br>the arrow in his right hand<br>Like a foe, he killed<br>all those held precious;<br>On the tent of daughter Zion<br>he poured out his wrath like fire. ^lamentations-02-4
+4. He bent his bow like an enemy;<br>the arrow in his right hand<br>Like a foe, he killed<br>all those held precious;<br>On the tent of daughter Zion<br>he poured out his wrath like fire. ^lamentations-02-4
 
-5 The Lord has become the enemy,<br>he has devoured Israel:<br>Devoured all its strongholds,<br>destroyed its defenses,<br>Multiplied moaning and groaning<br>throughout daughter Judah. ^lamentations-02-5
+5. The Lord has become the enemy,<br>he has devoured Israel:<br>Devoured all its strongholds,<br>destroyed its defenses,<br>Multiplied moaning and groaning<br>throughout daughter Judah. ^lamentations-02-5
 
-6 He laid waste his booth like a garden,<br>destroyed his shrine;<br>The LORD has blotted out in Zion<br>feast day and sabbath,<br>Has scorned in fierce wrath<br>king and priest. ^lamentations-02-6
+6. He laid waste his booth like a garden,<br>destroyed his shrine;<br>The LORD has blotted out in Zion<br>feast day and sabbath,<br>Has scorned in fierce wrath<br>king and priest. ^lamentations-02-6
 
-7 The Lord has rejected his altar,<br>spurned his sanctuary;<br>He has handed over to the enemy<br>the walls of its strongholds.<br>They shout in the house of the LORD<br>as on a feast day. ^lamentations-02-7
+7. The Lord has rejected his altar,<br>spurned his sanctuary;<br>He has handed over to the enemy<br>the walls of its strongholds.<br>They shout in the house of the LORD<br>as on a feast day. ^lamentations-02-7
 
-8 The LORD was bent on destroying<br>the wall of daughter Zion:<br>He stretched out the measuring line;<br>did not hesitate to devour,<br>Brought grief on rampart and wall<br>till both succumbed. ^lamentations-02-8
+8. The LORD was bent on destroying<br>the wall of daughter Zion:<br>He stretched out the measuring line;<br>did not hesitate to devour,<br>Brought grief on rampart and wall<br>till both succumbed. ^lamentations-02-8
 
-9 Her gates sank into the ground;<br>he smashed her bars to bits.<br>Her king and her princes are among the nations;<br>instruction is wanting,<br>Even her prophets do not obtain<br>any vision from the LORD. ^lamentations-02-9
+9. Her gates sank into the ground;<br>he smashed her bars to bits.<br>Her king and her princes are among the nations;<br>instruction is wanting,<br>Even her prophets do not obtain<br>any vision from the LORD. ^lamentations-02-9
 
-10 The elders of daughter Zion<br>sit silently on the ground;<br>They cast dust on their heads<br>and dress in sackcloth;<br>The young women of Jerusalem<br>bow their heads to the ground. ^lamentations-02-10
+10. The elders of daughter Zion<br>sit silently on the ground;<br>They cast dust on their heads<br>and dress in sackcloth;<br>The young women of Jerusalem<br>bow their heads to the ground. ^lamentations-02-10
 
-11 My eyes are spent with tears,<br>my stomach churns;<br>My bile is poured out on the ground<br>at the brokenness of the daughter of my people,<br>As children and infants collapse<br>in the streets of the town. ^lamentations-02-11
+11. My eyes are spent with tears,<br>my stomach churns;<br>My bile is poured out on the ground<br>at the brokenness of the daughter of my people,<br>As children and infants collapse<br>in the streets of the town. ^lamentations-02-11
 
-12 They cry out to their mothers,<br>“Where is bread and wine?”<br>As they faint away like the wounded<br>in the streets of the city,<br>As their life is poured out<br>in their mothers’ arms. ^lamentations-02-12
+12. They cry out to their mothers,<br>“Where is bread and wine?”<br>As they faint away like the wounded<br>in the streets of the city,<br>As their life is poured out<br>in their mothers’ arms. ^lamentations-02-12
 
-13 To what can I compare you—to what can I liken you—<br>O daughter Jerusalem?<br>What example can I give in order to comfort you,<br>virgin daughter Zion?<br>For your breach is vast as the sea;<br>who could heal you? ^lamentations-02-13
+13. To what can I compare you—to what can I liken you—<br>O daughter Jerusalem?<br>What example can I give in order to comfort you,<br>virgin daughter Zion?<br>For your breach is vast as the sea;<br>who could heal you? ^lamentations-02-13
 
-14 Your prophets provided you visions<br>of whitewashed illusion;<br>They did not lay bare your guilt,<br>in order to restore your fortunes;<br>They saw for you only oracles<br>of empty deceit. ^lamentations-02-14
+14. Your prophets provided you visions<br>of whitewashed illusion;<br>They did not lay bare your guilt,<br>in order to restore your fortunes;<br>They saw for you only oracles<br>of empty deceit. ^lamentations-02-14
 
-15 All who pass by on the road,<br>clap their hands at you;<br>They hiss and wag their heads<br>over daughter Jerusalem:<br>“Is this the city they used to call<br>perfect in beauty and joy of all the earth?” ^lamentations-02-15
+15. All who pass by on the road,<br>clap their hands at you;<br>They hiss and wag their heads<br>over daughter Jerusalem:<br>“Is this the city they used to call<br>perfect in beauty and joy of all the earth?” ^lamentations-02-15
 
-16 They open their mouths against you,<br>all your enemies;<br>They hiss and gnash their teeth,<br>saying, “We have devoured her!<br>How we have waited for this day—<br>we have lived to see it!” ^lamentations-02-16
+16. They open their mouths against you,<br>all your enemies;<br>They hiss and gnash their teeth,<br>saying, “We have devoured her!<br>How we have waited for this day—<br>we have lived to see it!” ^lamentations-02-16
 
-17 The LORD has done what he planned.<br>He has fulfilled the threat<br>Decreed from days of old,<br>destroying without pity!<br>He let the enemy gloat over you<br>and exalted the horn of your foes. ^lamentations-02-17
+17. The LORD has done what he planned.<br>He has fulfilled the threat<br>Decreed from days of old,<br>destroying without pity!<br>He let the enemy gloat over you<br>and exalted the horn of your foes. ^lamentations-02-17
 
-18 Cry out to the Lord from your heart,<br>wall of daughter Zion!<br>Let your tears flow like a torrent<br>day and night;<br>Give yourself no rest,<br>no relief for your eyes. ^lamentations-02-18
+18. Cry out to the Lord from your heart,<br>wall of daughter Zion!<br>Let your tears flow like a torrent<br>day and night;<br>Give yourself no rest,<br>no relief for your eyes. ^lamentations-02-18
 
-19 Rise up! Wail in the night,<br>at the start of every watch;<br>Pour out your heart like water<br>before the Lord;<br>Lift up your hands to him<br>for the lives of your children,<br>Who collapse from hunger<br>at the corner of every street. ^lamentations-02-19
+19. Rise up! Wail in the night,<br>at the start of every watch;<br>Pour out your heart like water<br>before the Lord;<br>Lift up your hands to him<br>for the lives of your children,<br>Who collapse from hunger<br>at the corner of every street. ^lamentations-02-19
 
-20 “Look, O LORD, and pay attention:<br>to whom have you been so ruthless?<br>Must women eat their own offspring,<br>the very children they have borne?<br>Are priest and prophet to be slain<br>in the sanctuary of the Lord? ^lamentations-02-20
+20. “Look, O LORD, and pay attention:<br>to whom have you been so ruthless?<br>Must women eat their own offspring,<br>the very children they have borne?<br>Are priest and prophet to be slain<br>in the sanctuary of the Lord? ^lamentations-02-20
 
-21 They lie on the ground in the streets,<br>young and old alike;<br>Both my young women and young men<br>are cut down by the sword;<br>You killed them on the day of your wrath,<br>slaughtered without pity. ^lamentations-02-21
+21. They lie on the ground in the streets,<br>young and old alike;<br>Both my young women and young men<br>are cut down by the sword;<br>You killed them on the day of your wrath,<br>slaughtered without pity. ^lamentations-02-21
 
-22 You summoned as to a feast day<br>terrors on every side;<br>On the day of the LORD’s wrath,<br>none survived or escaped.<br>Those I have borne and nurtured,<br>my enemy has utterly destroyed.” ^lamentations-02-22
+22. You summoned as to a feast day<br>terrors on every side;<br>On the day of the LORD’s wrath,<br>none survived or escaped.<br>Those I have borne and nurtured,<br>my enemy has utterly destroyed.” ^lamentations-02-22
 
 \* (2:1] – [22) This chapter continues to move between the voice of the poet (vv. [1] – [20]) and that of personified Zion (vv. [20] – [22]). The persona of the poet, first portrayed in chap. [1] as a detached observer recounting both the desolation as well as the sins of the city, becomes in this chapter an advocate for Zion in her appeal to the Lord and never once mentions her sins.
 

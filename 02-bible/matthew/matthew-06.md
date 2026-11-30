@@ -22,87 +22,87 @@ description: Matthew, Chapter 6
 
 **Teaching About [[almsgiving]].**
 
-1 “\[But\] take care not to perform righteous deeds in order that people may see them; otherwise, you will have no recompense from your heavenly Father. ^matthew-06-1
+1. “\[But\] take care not to perform righteous deeds in order that people may see them; otherwise, you will have no recompense from your heavenly Father. ^matthew-06-1
 
-2 When you give alms, do not blow a trumpet before you, as the hypocrites do in the synagogues and in the streets to win the praise of others. Amen, I say to you, they have received their reward. ^matthew-06-2
+2. When you give alms, do not blow a trumpet before you, as the hypocrites do in the synagogues and in the streets to win the praise of others. Amen, I say to you, they have received their reward. ^matthew-06-2
 
-3 But when you give alms, do not let your left hand know what your right is doing, ^matthew-06-3
+3. But when you give alms, do not let your left hand know what your right is doing, ^matthew-06-3
 
-4 so that your [[almsgiving]] may be secret. And your Father who sees in secret will repay you. ^matthew-06-4
+4. so that your [[almsgiving]] may be secret. And your Father who sees in secret will repay you. ^matthew-06-4
 
 **Teaching About Prayer.**
 
-5 “When you pray, do not be like the hypocrites, who love to stand and pray in the synagogues and on street corners so that others may see them. Amen, I say to you, they have received their reward. ^matthew-06-5
+5. “When you pray, do not be like the hypocrites, who love to stand and pray in the synagogues and on street corners so that others may see them. Amen, I say to you, they have received their reward. ^matthew-06-5
 
-6 But when you pray, go to your inner room, close the door, and pray to your Father in secret. And your Father who sees in secret will repay you. ^matthew-06-6
+6. But when you pray, go to your inner room, close the door, and pray to your Father in secret. And your Father who sees in secret will repay you. ^matthew-06-6
 
-7 In praying, do not babble like the pagans, who think that they will be heard because of their many words. ^matthew-06-7
+7. In praying, do not babble like the pagans, who think that they will be heard because of their many words. ^matthew-06-7
 
-8 Do not be like them. Your Father knows what you need before you ask him. ^matthew-06-8
+8. Do not be like them. Your Father knows what you need before you ask him. ^matthew-06-8
 
 **The Lord’s Prayer.**
 
-9 “This is how you are to pray:<br>Our Father in heaven,<br>hallowed be your name, ^matthew-06-9
+9. “This is how you are to pray:<br>Our Father in heaven,<br>hallowed be your name, ^matthew-06-9
 
-10 your kingdom come,<br>your will be done,<br>on earth as in heaven. ^matthew-06-10
+10. your kingdom come,<br>your will be done,<br>on earth as in heaven. ^matthew-06-10
 
-11 Give us today our daily bread; ^matthew-06-11
+11. Give us today our daily bread; ^matthew-06-11
 
-12 and forgive us our debts,<br>as we forgive our debtors; ^matthew-06-12
+12. and forgive us our debts,<br>as we forgive our debtors; ^matthew-06-12
 
-13 and do not subject us to the final test,<br>but deliver us from the evil one. ^matthew-06-13
+13. and do not subject us to the final test,<br>but deliver us from the evil one. ^matthew-06-13
 
-14 If you forgive others their transgressions, your heavenly Father will forgive you. ^matthew-06-14
+14. If you forgive others their transgressions, your heavenly Father will forgive you. ^matthew-06-14
 
-15 But if you do not forgive others, neither will your Father forgive your transgressions. ^matthew-06-15
+15. But if you do not forgive others, neither will your Father forgive your transgressions. ^matthew-06-15
 
 **Teaching About Fasting.**
 
-16 “When you fast, do not look gloomy like the hypocrites. They neglect their appearance, so that they may appear to others to be fasting. Amen, I say to you, they have received their reward. ^matthew-06-16
+16. “When you fast, do not look gloomy like the hypocrites. They neglect their appearance, so that they may appear to others to be fasting. Amen, I say to you, they have received their reward. ^matthew-06-16
 
-17 But when you fast, anoint your head and wash your face, ^matthew-06-17
+17. But when you fast, anoint your head and wash your face, ^matthew-06-17
 
-18 so that you may not appear to others to be fasting, except to your Father who is hidden. And your Father who sees what is hidden will repay you. ^matthew-06-18
+18. so that you may not appear to others to be fasting, except to your Father who is hidden. And your Father who sees what is hidden will repay you. ^matthew-06-18
 
 **Treasure in Heaven.**
 
-19 “Do not store up for yourselves treasures on earth, where moth and decay destroy, and thieves break in and steal. ^matthew-06-19
+19. “Do not store up for yourselves treasures on earth, where moth and decay destroy, and thieves break in and steal. ^matthew-06-19
 
-20 But store up treasures in heaven, where neither moth nor decay destroys, nor thieves break in and steal. ^matthew-06-20
+20. But store up treasures in heaven, where neither moth nor decay destroys, nor thieves break in and steal. ^matthew-06-20
 
-21 For where your treasure is, there also will your heart be. ^matthew-06-21
+21. For where your treasure is, there also will your heart be. ^matthew-06-21
 
 **The Light of the Body.**
 
-22 “The lamp of the body is the eye. If your eye is sound, your whole body will be filled with light; ^matthew-06-22
+22. “The lamp of the body is the eye. If your eye is sound, your whole body will be filled with light; ^matthew-06-22
 
-23 but if your eye is bad, your whole body will be in darkness. And if the light in you is darkness, how great will the darkness be. ^matthew-06-23
+23. but if your eye is bad, your whole body will be in darkness. And if the light in you is darkness, how great will the darkness be. ^matthew-06-23
 
 **God and Money.**
 
-24 “No one can serve two masters. He will either hate one and love the other, or be devoted to one and despise the other. You cannot serve God and mammon. ^matthew-06-24
+24. “No one can serve two masters. He will either hate one and love the other, or be devoted to one and despise the other. You cannot serve God and mammon. ^matthew-06-24
 
 **Dependence on God.**
 
-25 “Therefore I tell you, do not worry about your life, what you will eat \[or drink\], or about your body, what you will wear. Is not life more than food and the body more than clothing? ^matthew-06-25
+25. “Therefore I tell you, do not worry about your life, what you will eat \[or drink\], or about your body, what you will wear. Is not life more than food and the body more than clothing? ^matthew-06-25
 
-26 Look at the birds in the sky; they do not sow or reap, they gather nothing into barns, yet your heavenly Father feeds them. Are not you more important than they? ^matthew-06-26
+26. Look at the birds in the sky; they do not sow or reap, they gather nothing into barns, yet your heavenly Father feeds them. Are not you more important than they? ^matthew-06-26
 
-27 Can any of you by worrying add a single moment to your life-span? ^matthew-06-27
+27. Can any of you by worrying add a single moment to your life-span? ^matthew-06-27
 
-28 Why are you anxious about clothes? Learn from the way the wild flowers grow. They do not work or spin. ^matthew-06-28
+28. Why are you anxious about clothes? Learn from the way the wild flowers grow. They do not work or spin. ^matthew-06-28
 
-29 But I tell you that not even Solomon in all his splendor was clothed like one of them. ^matthew-06-29
+29. But I tell you that not even Solomon in all his splendor was clothed like one of them. ^matthew-06-29
 
-30 If God so clothes the grass of the field, which grows today and is thrown into the oven tomorrow, will he not much more provide for you, O you of little faith? ^matthew-06-30
+30. If God so clothes the grass of the field, which grows today and is thrown into the oven tomorrow, will he not much more provide for you, O you of little faith? ^matthew-06-30
 
-31 So do not worry and say, ‘What are we to eat?’ or ‘What are we to drink?’ or ‘What are we to wear?’ ^matthew-06-31
+31. So do not worry and say, ‘What are we to eat?’ or ‘What are we to drink?’ or ‘What are we to wear?’ ^matthew-06-31
 
-32 All these things the pagans seek. Your heavenly Father knows that you need them all. ^matthew-06-32
+32. All these things the pagans seek. Your heavenly Father knows that you need them all. ^matthew-06-32
 
-33 But seek first the kingdom \[of God\] and his righteousness, and all these things will be given you besides. ^matthew-06-33
+33. But seek first the kingdom \[of God\] and his righteousness, and all these things will be given you besides. ^matthew-06-33
 
-34 Do not worry about tomorrow; tomorrow will take care of itself. Sufficient for a day is its own evil. ^matthew-06-34
+34. Do not worry about tomorrow; tomorrow will take care of itself. Sufficient for a day is its own evil. ^matthew-06-34
 
 \* (6:1] – [18) The sermon continues with a warning against doing good in order to be seen and gives three examples, [[almsgiving]] (([[matthew-06|Mt 6]]:2] – [4]), prayer (([[matthew-06|Mt 6]]:5] – [15]), and fasting (([[matthew-06|Mt 6]]:16] – [18]). In each, the conduct of the hypocrites (([[matthew-06|Mt 6]]:2]) is contrasted with that demanded of the disciples. The sayings about reward found here and elsewhere (([[matthew-05|Mt 5]]:12], [46]; [10:41] – [42]) show that this is a genuine element of Christian moral exhortation. Possibly to underline the difference between the Christian idea of reward and that of the hypocrites, the evangelist uses two different Greek verbs to express the rewarding of the disciples and that of the hypocrites; in the latter case it is the verb *apechō*, a commercial term for giving a receipt for what has been paid in full (([[matthew-06|Mt 6]]:2], [5], [16]).
 

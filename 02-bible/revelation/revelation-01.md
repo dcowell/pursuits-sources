@@ -20,51 +20,51 @@ description: Revelation, Chapter 1
 
 ## Chapter 1
 
-1 The revelation of Jesus Christ, which God gave to him, to show his servants what must happen soon. He made it known by sending his angel to his servant John, ^revelation-01-1
+1. The revelation of Jesus Christ, which God gave to him, to show his servants what must happen soon. He made it known by sending his angel to his servant John, ^revelation-01-1
 
-2 who gives witness to the word of God and to the testimony of Jesus Christ by reporting what he saw. ^revelation-01-2
+2. who gives witness to the word of God and to the testimony of Jesus Christ by reporting what he saw. ^revelation-01-2
 
-3 Blessed is the one who reads aloud and blessed are those who listen to this prophetic message and heed what is written in it, for the appointed time is near. ^revelation-01-3
+3. Blessed is the one who reads aloud and blessed are those who listen to this prophetic message and heed what is written in it, for the appointed time is near. ^revelation-01-3
 
 # Ii. Letters to the Churches of Asia
 
 **Greeting.**
 
-4 John, to the seven churches in Asia: grace to you and peace from him who is and who was and who is to come, and from the seven spirits before his throne, ^revelation-01-4
+4. John, to the seven churches in Asia: grace to you and peace from him who is and who was and who is to come, and from the seven spirits before his throne, ^revelation-01-4
 
-5 and from Jesus Christ, the faithful witness, the firstborn of the dead and ruler of the kings of the earth. To him who loves us and has freed us from our sins by his blood, ^revelation-01-5
+5. and from Jesus Christ, the faithful witness, the firstborn of the dead and ruler of the kings of the earth. To him who loves us and has freed us from our sins by his blood, ^revelation-01-5
 
-6 who has made us into a kingdom, priests for his God and Father, to him be glory and power forever \[and ever\]. Amen. ^revelation-01-6
+6. who has made us into a kingdom, priests for his God and Father, to him be glory and power forever \[and ever\]. Amen. ^revelation-01-6
 
-7 Behold, he is coming amid the clouds,<br>and every eye will see him,<br>even those who pierced him.<br>All the peoples of the earth will lament him.<br>Yes. Amen. ^revelation-01-7
+7. Behold, he is coming amid the clouds,<br>and every eye will see him,<br>even those who pierced him.<br>All the peoples of the earth will lament him.<br>Yes. Amen. ^revelation-01-7
 
-8 “I am the Alpha and the Omega,” says the Lord God, “the one who is and who was and who is to come, the almighty.” ^revelation-01-8
+8. “I am the Alpha and the Omega,” says the Lord God, “the one who is and who was and who is to come, the almighty.” ^revelation-01-8
 
 **The First Vision.**
 
-9 I, John, your brother, who share with you the distress, the kingdom, and the endurance we have in Jesus, found myself on the island called Patmos* because I proclaimed God’s word and gave testimony to Jesus. ^revelation-01-9
+9. I, John, your brother, who share with you the distress, the kingdom, and the endurance we have in Jesus, found myself on the island called Patmos* because I proclaimed God’s word and gave testimony to Jesus. ^revelation-01-9
 
-10 I was caught up in spirit on the Lord’s day and heard behind me a voice as loud as a trumpet, ^revelation-01-10
+10. I was caught up in spirit on the Lord’s day and heard behind me a voice as loud as a trumpet, ^revelation-01-10
 
-11 which said, “Write on a scroll what you see and send it to the seven churches: to Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and Laodicea.” ^revelation-01-11
+11. which said, “Write on a scroll what you see and send it to the seven churches: to Ephesus, Smyrna, Pergamum, Thyatira, Sardis, Philadelphia, and Laodicea.” ^revelation-01-11
 
-12 Then I turned to see whose voice it was that spoke to me, and when I turned, I saw seven gold lampstands ^revelation-01-12
+12. Then I turned to see whose voice it was that spoke to me, and when I turned, I saw seven gold lampstands ^revelation-01-12
 
-13 and in the midst of the lampstands one like a son of man, wearing an ankle-length robe, with a gold sash around his chest. ^revelation-01-13
+13. and in the midst of the lampstands one like a son of man, wearing an ankle-length robe, with a gold sash around his chest. ^revelation-01-13
 
-14 The hair of his head was as white as white wool or as snow, and his eyes were like a fiery flame. ^revelation-01-14
+14. The hair of his head was as white as white wool or as snow, and his eyes were like a fiery flame. ^revelation-01-14
 
-15 His feet were like polished brass refined in a furnace, and his voice was like the sound of rushing water. ^revelation-01-15
+15. His feet were like polished brass refined in a furnace, and his voice was like the sound of rushing water. ^revelation-01-15
 
-16 In his right hand he held seven stars. A sharp two-edged sword came out of his mouth, and his face shone like the sun at its brightest. ^revelation-01-16
+16. In his right hand he held seven stars. A sharp two-edged sword came out of his mouth, and his face shone like the sun at its brightest. ^revelation-01-16
 
-17 When I caught sight of him, I fell down at his feet as though dead. He touched me with his right hand and said, “Do not be afraid. I am the first and the last, ^revelation-01-17
+17. When I caught sight of him, I fell down at his feet as though dead. He touched me with his right hand and said, “Do not be afraid. I am the first and the last, ^revelation-01-17
 
-18 the one who lives. Once I was dead, but now I am alive forever and ever. I hold the keys to death and the netherworld. ^revelation-01-18
+18. the one who lives. Once I was dead, but now I am alive forever and ever. I hold the keys to death and the netherworld. ^revelation-01-18
 
-19 Write down, therefore, what you have seen, and what is happening, and what will happen afterwards. ^revelation-01-19
+19. Write down, therefore, what you have seen, and what is happening, and what will happen afterwards. ^revelation-01-19
 
-20 This is the secret meaning of the seven stars you saw in my right hand, and of the seven gold lampstands: the seven stars are the angels of the seven churches, and the seven lampstands are the seven churches. ^revelation-01-20
+20. This is the secret meaning of the seven stars you saw in my right hand, and of the seven gold lampstands: the seven stars are the angels of the seven churches, and the seven lampstands are the seven churches. ^revelation-01-20
 
 \* (1:1] – [3) This prologue describes the source, contents, and audience of the book and forms an inclusion with the epilogue ([Rv 22:6] – [21]), with its similar themes and expressions.
 

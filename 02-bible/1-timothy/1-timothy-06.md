@@ -22,57 +22,57 @@ description: 1 Timothy, Chapter 6
 
 **Rules for Slaves.**
 
-1 Those who are under the yoke of slavery must regard their masters as worthy of full respect, so that the name of God and our teaching may not suffer abuse. ^1-timothy-06-1
+1. Those who are under the yoke of slavery must regard their masters as worthy of full respect, so that the name of God and our teaching may not suffer abuse. ^1-timothy-06-1
 
-2 Those whose masters are believers must not take advantage of them because they are brothers but must give better service because those who will profit from their work are believers and are beloved. ^1-timothy-06-2
+2. Those whose masters are believers must not take advantage of them because they are brothers but must give better service because those who will profit from their work are believers and are beloved. ^1-timothy-06-2
 
 # V. False Teaching and True Wealth
 
 **Teach and Urge These Things.**
 
-3 Whoever teaches something different and does not agree with the sound words of our Lord Jesus Christ and the religious teaching ^1-timothy-06-3
+3. Whoever teaches something different and does not agree with the sound words of our Lord Jesus Christ and the religious teaching ^1-timothy-06-3
 
-4 is conceited, understanding nothing, and has a morbid disposition for arguments and verbal disputes. From these come envy, rivalry, insults, evil suspicions, ^1-timothy-06-4
+4. is conceited, understanding nothing, and has a morbid disposition for arguments and verbal disputes. From these come envy, rivalry, insults, evil suspicions, ^1-timothy-06-4
 
-5 and mutual friction among people with corrupted minds, who are deprived of the truth, supposing religion to be a means of gain. ^1-timothy-06-5
+5. and mutual friction among people with corrupted minds, who are deprived of the truth, supposing religion to be a means of gain. ^1-timothy-06-5
 
-6 Indeed, religion with contentment is a great gain. ^1-timothy-06-6
+6. Indeed, religion with contentment is a great gain. ^1-timothy-06-6
 
-7 For we brought nothing into the world, just as we shall not be able to take anything out of it. ^1-timothy-06-7
+7. For we brought nothing into the world, just as we shall not be able to take anything out of it. ^1-timothy-06-7
 
-8 If we have food and clothing, we shall be content with that. ^1-timothy-06-8
+8. If we have food and clothing, we shall be content with that. ^1-timothy-06-8
 
-9 Those who want to be rich are falling into temptation and into a trap and into many foolish and harmful desires, which plunge them into ruin and destruction. ^1-timothy-06-9
+9. Those who want to be rich are falling into temptation and into a trap and into many foolish and harmful desires, which plunge them into ruin and destruction. ^1-timothy-06-9
 
-10 For the love of money is the root of all evils, and some people in their desire for it have strayed from the faith and have pierced themselves with many pains. ^1-timothy-06-10
+10. For the love of money is the root of all evils, and some people in their desire for it have strayed from the faith and have pierced themselves with many pains. ^1-timothy-06-10
 
 **Exhortations to Timothy.**
 
-11 But you, man of God, avoid all this. Instead, pursue righteousness, devotion, faith, love, patience, and gentleness. ^1-timothy-06-11
+11. But you, man of God, avoid all this. Instead, pursue righteousness, devotion, faith, love, patience, and gentleness. ^1-timothy-06-11
 
-12 Compete well for the faith. Lay hold of eternal life, to which you were called when you made the noble confession in the presence of many witnesses. ^1-timothy-06-12
+12. Compete well for the faith. Lay hold of eternal life, to which you were called when you made the noble confession in the presence of many witnesses. ^1-timothy-06-12
 
-13 I charge \[you\] before God, who gives life to all things, and before Christ Jesus, who gave testimony under Pontius Pilate for the noble confession, ^1-timothy-06-13
+13. I charge \[you\] before God, who gives life to all things, and before Christ Jesus, who gave testimony under Pontius Pilate for the noble confession, ^1-timothy-06-13
 
-14 to keep the commandment without stain or reproach until the appearance of our Lord Jesus Christ ^1-timothy-06-14
+14. to keep the commandment without stain or reproach until the appearance of our Lord Jesus Christ ^1-timothy-06-14
 
-15 that the blessed and only ruler will make manifest at the proper time, the King of kings and Lord of lords, ^1-timothy-06-15
+15. that the blessed and only ruler will make manifest at the proper time, the King of kings and Lord of lords, ^1-timothy-06-15
 
-16 who alone has immortality, who dwells in unapproachable light, and whom no human being has seen or can see. To him be honor and eternal power. Amen. ^1-timothy-06-16
+16. who alone has immortality, who dwells in unapproachable light, and whom no human being has seen or can see. To him be honor and eternal power. Amen. ^1-timothy-06-16
 
 **Right Use of Wealth.**
 
-17 Tell the rich in the present age not to be proud and not to rely on so uncertain a thing as wealth but rather on God, who richly provides us with all things for our enjoyment. ^1-timothy-06-17
+17. Tell the rich in the present age not to be proud and not to rely on so uncertain a thing as wealth but rather on God, who richly provides us with all things for our enjoyment. ^1-timothy-06-17
 
-18 Tell them to do good, to be rich in good works, to be generous, ready to share, ^1-timothy-06-18
+18. Tell them to do good, to be rich in good works, to be generous, ready to share, ^1-timothy-06-18
 
-19 thus accumulating as treasure a good foundation for the future, so as to win the life that is true life. ^1-timothy-06-19
+19. thus accumulating as treasure a good foundation for the future, so as to win the life that is true life. ^1-timothy-06-19
 
 # Vi. Final Recommendation and Warning
 
-20 O Timothy, guard what has been entrusted to you. Avoid profane babbling and the absurdities of so-called knowledge. ^1-timothy-06-20
+20. O Timothy, guard what has been entrusted to you. Avoid profane babbling and the absurdities of so-called knowledge. ^1-timothy-06-20
 
-21 By professing it, some people have deviated from the faith.<br>Grace be with all of you. ^1-timothy-06-21
+21. By professing it, some people have deviated from the faith.<br>Grace be with all of you. ^1-timothy-06-21
 
 \* (6:1] – [2) Compare the tables for household duties, such as that of [Col 3:18] – [4:1]. Domestic relationships derive new meaning from the Christian faith.
 

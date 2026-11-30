@@ -22,71 +22,71 @@ description: 1 Chronicles, Chapter 29
 
 **Offerings for the Temple.**
 
-1 King David then said to the whole assembly: “My son Solomon, whom alone God has chosen, is still young and inexperienced; the work, however, is great, for this palace is not meant for human beings, but for the LORD God. ^1-chronicles-29-1
+1. King David then said to the whole assembly: “My son Solomon, whom alone God has chosen, is still young and inexperienced; the work, however, is great, for this palace is not meant for human beings, but for the LORD God. ^1-chronicles-29-1
 
-2 For this reason I have stored up for the house of my God, as far as I was able, gold for what will be made of gold, silver for what will be made of silver, bronze for what will be made of bronze, iron for what will be made of iron, wood for what will be made of wood, onyx stones and settings for them, carnelian and mosaic stones, every other kind of precious stone, and great quantities of marble. ^1-chronicles-29-2
+2. For this reason I have stored up for the house of my God, as far as I was able, gold for what will be made of gold, silver for what will be made of silver, bronze for what will be made of bronze, iron for what will be made of iron, wood for what will be made of wood, onyx stones and settings for them, carnelian and mosaic stones, every other kind of precious stone, and great quantities of marble. ^1-chronicles-29-2
 
-3 But now, because of the delight I take in the house of my God, in addition to all that I stored up for the holy house, I give to the house of my God my personal fortune in gold and silver: ^1-chronicles-29-3
+3. But now, because of the delight I take in the house of my God, in addition to all that I stored up for the holy house, I give to the house of my God my personal fortune in gold and silver: ^1-chronicles-29-3
 
-4 three thousand talents of Ophir gold, and seven thousand talents of refined silver, for overlaying the walls of the rooms, ^1-chronicles-29-4
+4. three thousand talents of Ophir gold, and seven thousand talents of refined silver, for overlaying the walls of the rooms, ^1-chronicles-29-4
 
-5 for the various utensils to be made of gold and silver, and for every work that is to be done by artisans. Now, who else will contribute generously and consecrate themselves this day to the LORD?” ^1-chronicles-29-5
+5. for the various utensils to be made of gold and silver, and for every work that is to be done by artisans. Now, who else will contribute generously and consecrate themselves this day to the LORD?” ^1-chronicles-29-5
 
-6 Then the heads of the families, the tribal commanders of Israel, the commanders of thousands and of hundreds, and those who had command of the king’s affairs came forward willingly ^1-chronicles-29-6
+6. Then the heads of the families, the tribal commanders of Israel, the commanders of thousands and of hundreds, and those who had command of the king’s affairs came forward willingly ^1-chronicles-29-6
 
-7 and contributed for the service of the house of God five thousand talents and ten thousand darics of gold, ten thousand talents of silver, eighteen thousand talents of bronze, and one hundred thousand talents of iron. ^1-chronicles-29-7
+7. and contributed for the service of the house of God five thousand talents and ten thousand darics of gold, ten thousand talents of silver, eighteen thousand talents of bronze, and one hundred thousand talents of iron. ^1-chronicles-29-7
 
-8 Those who had precious stones gave them into the keeping of Jehiel the Gershonite for the treasury of the house of the LORD. ^1-chronicles-29-8
+8. Those who had precious stones gave them into the keeping of Jehiel the Gershonite for the treasury of the house of the LORD. ^1-chronicles-29-8
 
-9 The people rejoiced over these free-will offerings, for they had been contributed to the LORD wholeheartedly. King David also rejoiced greatly. ^1-chronicles-29-9
+9. The people rejoiced over these free-will offerings, for they had been contributed to the LORD wholeheartedly. King David also rejoiced greatly. ^1-chronicles-29-9
 
 **David’s Prayer.**
 
-10 Then David blessed the LORD in the sight of the whole assembly. David said:<br>“Blessed are you, LORD,<br>God of Israel our father,<br>from eternity to eternity. ^1-chronicles-29-10
+10. Then David blessed the LORD in the sight of the whole assembly. David said:<br>“Blessed are you, LORD,<br>God of Israel our father,<br>from eternity to eternity. ^1-chronicles-29-10
 
-11 Yours, LORD, are greatness and might,<br>majesty, victory, and splendor.<br>For all in heaven and on earth is yours;<br>yours, LORD, is kingship;<br>you are exalted as head over all. ^1-chronicles-29-11
+11. Yours, LORD, are greatness and might,<br>majesty, victory, and splendor.<br>For all in heaven and on earth is yours;<br>yours, LORD, is kingship;<br>you are exalted as head over all. ^1-chronicles-29-11
 
-12 Riches and glory are from you,<br>and you have dominion over all.<br>In your hand are power and might;<br>it is yours to give greatness and strength to all. ^1-chronicles-29-12
+12. Riches and glory are from you,<br>and you have dominion over all.<br>In your hand are power and might;<br>it is yours to give greatness and strength to all. ^1-chronicles-29-12
 
-13 Therefore, our God, we give you thanks<br>and we praise the majesty of your name. ^1-chronicles-29-13
+13. Therefore, our God, we give you thanks<br>and we praise the majesty of your name. ^1-chronicles-29-13
 
-14 “But who am I, and who are my people, that we should have the means to contribute so freely? For everything is from you, and what we give is what we have from you. ^1-chronicles-29-14
+14. “But who am I, and who are my people, that we should have the means to contribute so freely? For everything is from you, and what we give is what we have from you. ^1-chronicles-29-14
 
-15 For before you we are strangers and travelers, like all our ancestors. Our days on earth are like a shadow, without a future. ^1-chronicles-29-15
+15. For before you we are strangers and travelers, like all our ancestors. Our days on earth are like a shadow, without a future. ^1-chronicles-29-15
 
-16 LORD our God, all this wealth that we have brought together to build you a house for your holy name comes from you and is entirely yours. ^1-chronicles-29-16
+16. LORD our God, all this wealth that we have brought together to build you a house for your holy name comes from you and is entirely yours. ^1-chronicles-29-16
 
-17 I know, my God, that you put hearts to the test and that you take pleasure in integrity. With a whole heart I have willingly given all these things, and now with joy I have seen your people here present also giving to you generously. ^1-chronicles-29-17
+17. I know, my God, that you put hearts to the test and that you take pleasure in integrity. With a whole heart I have willingly given all these things, and now with joy I have seen your people here present also giving to you generously. ^1-chronicles-29-17
 
-18 LORD, God of our ancestors [[abraham|Abraham]], Isaac, and Israel, keep such thoughts in the hearts and minds of your people forever, and direct their hearts toward you. ^1-chronicles-29-18
+18. LORD, God of our ancestors [[abraham|Abraham]], Isaac, and Israel, keep such thoughts in the hearts and minds of your people forever, and direct their hearts toward you. ^1-chronicles-29-18
 
-19 Give to my son Solomon a wholehearted desire to keep your commandments, precepts, and statutes, that he may carry out all these plans and build the palace for which I have made preparation.” ^1-chronicles-29-19
+19. Give to my son Solomon a wholehearted desire to keep your commandments, precepts, and statutes, that he may carry out all these plans and build the palace for which I have made preparation.” ^1-chronicles-29-19
 
-20 Then David told the whole assembly, “Now bless the LORD your God!” And the whole assembly blessed the LORD, the God of their ancestors, bowing down in homage before the LORD and before the king. ^1-chronicles-29-20
+20. Then David told the whole assembly, “Now bless the LORD your God!” And the whole assembly blessed the LORD, the God of their ancestors, bowing down in homage before the LORD and before the king. ^1-chronicles-29-20
 
-21 On the following day they brought sacrifices and burnt offerings to the LORD, a thousand bulls, a thousand rams, and a thousand lambs, together with their libations and many other sacrifices for all Israel; ^1-chronicles-29-21
+21. On the following day they brought sacrifices and burnt offerings to the LORD, a thousand bulls, a thousand rams, and a thousand lambs, together with their libations and many other sacrifices for all Israel; ^1-chronicles-29-21
 
-22 and on that day they ate and drank in the LORD’s presence with great rejoicing. ^1-chronicles-29-22
+22. and on that day they ate and drank in the LORD’s presence with great rejoicing. ^1-chronicles-29-22
 
 **Solomon Anointed.**Then for a second time they proclaimed David’s son Solomon king, and they anointed him for the LORD as ruler, and Zadok as priest.
 
-23 Thereafter Solomon sat on the throne of the LORD as king succeeding his father David; he prospered, and all Israel obeyed him. ^1-chronicles-29-23
+23. Thereafter Solomon sat on the throne of the LORD as king succeeding his father David; he prospered, and all Israel obeyed him. ^1-chronicles-29-23
 
-24 All the commanders and warriors, and also all the other sons of King David, swore allegiance to King Solomon. ^1-chronicles-29-24
+24. All the commanders and warriors, and also all the other sons of King David, swore allegiance to King Solomon. ^1-chronicles-29-24
 
-25 And the LORD exalted Solomon greatly in the eyes of all Israel, giving him a glorious reign such as had not been enjoyed by any king over Israel before him. ^1-chronicles-29-25
+25. And the LORD exalted Solomon greatly in the eyes of all Israel, giving him a glorious reign such as had not been enjoyed by any king over Israel before him. ^1-chronicles-29-25
 
 **David’s Death.**
 
-26 Thus David, the son of Jesse, had reigned over all Israel. ^1-chronicles-29-26
+26. Thus David, the son of Jesse, had reigned over all Israel. ^1-chronicles-29-26
 
-27 He was king over Israel for forty years: he was king seven years in Hebron and thirty-three years in Jerusalem. ^1-chronicles-29-27
+27. He was king over Israel for forty years: he was king seven years in Hebron and thirty-three years in Jerusalem. ^1-chronicles-29-27
 
-28 He died at a ripe old age, rich in years and wealth and glory, and his son Solomon succeeded him as king. ^1-chronicles-29-28
+28. He died at a ripe old age, rich in years and wealth and glory, and his son Solomon succeeded him as king. ^1-chronicles-29-28
 
-29 Now the deeds of King David, first and last, are recorded in the history of Samuel the seer, the history of Nathan the prophet, and the history of Gad the seer, ^1-chronicles-29-29
+29. Now the deeds of King David, first and last, are recorded in the history of Samuel the seer, the history of Nathan the prophet, and the history of Gad the seer, ^1-chronicles-29-29
 
-30 together with the particulars of his reign and valor, and of the events that affected him and all Israel and all the kingdoms of the earth. ^1-chronicles-29-30
+30. together with the particulars of his reign and valor, and of the events that affected him and all Israel and all the kingdoms of the earth. ^1-chronicles-29-30
 
 \* \[[29:22]\] For a second time: the first time is in [23:1] where David appoints Solomon his successor. Now there is a solemn public ratification of that appointment.
 

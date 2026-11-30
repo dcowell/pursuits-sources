@@ -20,41 +20,41 @@ description: Psalms, Psalm 60
 
 ## Lament After Defeat in Battle
 
-1 For the leader; according to “The Lily of....” A *miktam* of David (for teaching), ^psalm-60-1
+1. For the leader; according to “The Lily of....” A *miktam* of David (for teaching), ^psalm-60-1
 
-2 when he fought against Aram-Naharaim and Aram-Zobah; and Joab, coming back, killed twelve thousand Edomites in the Valley of Salt. ^psalm-60-2
+2. when he fought against Aram-Naharaim and Aram-Zobah; and Joab, coming back, killed twelve thousand Edomites in the Valley of Salt. ^psalm-60-2
 
 ### I
 
-3 O God, you rejected us, broke our defenses;<br>you were angry but now revive us. ^psalm-60-3
+3. O God, you rejected us, broke our defenses;<br>you were angry but now revive us. ^psalm-60-3
 
-4 You rocked the earth, split it open;<br>repair the cracks for it totters. ^psalm-60-4
+4. You rocked the earth, split it open;<br>repair the cracks for it totters. ^psalm-60-4
 
-5 You made your people go through hardship,<br>made us stagger from the wine you gave us. ^psalm-60-5
+5. You made your people go through hardship,<br>made us stagger from the wine you gave us. ^psalm-60-5
 
-6 Raise up a banner for those who revere you,<br>a refuge for them out of bow shot. ^psalm-60-6
+6. Raise up a banner for those who revere you,<br>a refuge for them out of bow shot. ^psalm-60-6
 
 *Selah*
 
-7 Help with your right hand and answer us<br>that your loved ones may escape. ^psalm-60-7
+7. Help with your right hand and answer us<br>that your loved ones may escape. ^psalm-60-7
 
 ### II
 
-8 In the sanctuary God promised:<br>“I will exult, will apportion Shechem;<br>the valley of Succoth I will measure out. ^psalm-60-8
+8. In the sanctuary God promised:<br>“I will exult, will apportion Shechem;<br>the valley of Succoth I will measure out. ^psalm-60-8
 
-9 Gilead is mine, mine is Manasseh;<br>Ephraim is the helmet for my head,<br>Judah, my own scepter. ^psalm-60-9
+9. Gilead is mine, mine is Manasseh;<br>Ephraim is the helmet for my head,<br>Judah, my own scepter. ^psalm-60-9
 
-10 Moab is my washbowl;<br>upon Edom I cast my sandal.<br>I will triumph over Philistia.” ^psalm-60-10
+10. Moab is my washbowl;<br>upon Edom I cast my sandal.<br>I will triumph over Philistia.” ^psalm-60-10
 
 ### III
 
-11 Who will bring me to the fortified city?<br>Who will lead me into Edom? ^psalm-60-11
+11. Who will bring me to the fortified city?<br>Who will lead me into Edom? ^psalm-60-11
 
-12 Was it not you who rejected us, God?<br>Do you no longer march with our armies? ^psalm-60-12
+12. Was it not you who rejected us, God?<br>Do you no longer march with our armies? ^psalm-60-12
 
-13 Give us aid against the foe;<br>worthless is human help. ^psalm-60-13
+13. Give us aid against the foe;<br>worthless is human help. ^psalm-60-13
 
-14 We will triumph with the help of God,<br>who will trample down our foes. ^psalm-60-14
+14. We will triumph with the help of God,<br>who will trample down our foes. ^psalm-60-14
 
 \* (Psalm 60) The community complains that God has let the enemy win the battle ([Ps 60:3] – [5]) and asks for an assurance of victory ([Ps 60:6] – [7]). In the oracle God affirms ownership of the land; the invasion of other nations is not permanent and will be reversed ultimately ([Ps 60:8] – [10]). With renewed confidence, the community resolves to fight again ([Ps 60:11]). The opening lament is picked up again ([Ps 60:12]), but this time with new awareness of God’s power and human limitation.
 

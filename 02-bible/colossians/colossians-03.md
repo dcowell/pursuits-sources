@@ -22,61 +22,61 @@ description: Colossians, Chapter 3
 
 **Mystical Death and Resurrection.**
 
-1 If then you were raised with Christ, seek what is above, where Christ is seated at the right hand of God. ^colossians-03-1
+1. If then you were raised with Christ, seek what is above, where Christ is seated at the right hand of God. ^colossians-03-1
 
-2 Think of what is above, not of what is on earth. ^colossians-03-2
+2. Think of what is above, not of what is on earth. ^colossians-03-2
 
-3 For you have died, and your life is hidden with Christ in God. ^colossians-03-3
+3. For you have died, and your life is hidden with Christ in God. ^colossians-03-3
 
-4 When Christ your life appears, then you too will appear with him in glory. ^colossians-03-4
+4. When Christ your life appears, then you too will appear with him in glory. ^colossians-03-4
 
 **Renunciation of Vice.**
 
-5 Put to death, then, the parts of you that are earthly: immorality, impurity, passion, evil desire, and the greed that is idolatry. ^colossians-03-5
+5. Put to death, then, the parts of you that are earthly: immorality, impurity, passion, evil desire, and the greed that is idolatry. ^colossians-03-5
 
-6 Because of these the wrath of God is coming \[upon the disobedient\]. ^colossians-03-6
+6. Because of these the wrath of God is coming \[upon the disobedient\]. ^colossians-03-6
 
-7 By these you too once conducted yourselves, when you lived in that way. ^colossians-03-7
+7. By these you too once conducted yourselves, when you lived in that way. ^colossians-03-7
 
-8 But now you must put them all away: anger, fury, malice, slander, and obscene language out of your mouths. ^colossians-03-8
+8. But now you must put them all away: anger, fury, malice, slander, and obscene language out of your mouths. ^colossians-03-8
 
-9 Stop lying to one another, since you have taken off the old self with its practices ^colossians-03-9
+9. Stop lying to one another, since you have taken off the old self with its practices ^colossians-03-9
 
-10 and have put on the new self, which is being renewed, for knowledge, in the image of its creator. ^colossians-03-10
+10. and have put on the new self, which is being renewed, for knowledge, in the image of its creator. ^colossians-03-10
 
-11 Here there is not Greek and Jew, circumcision and uncircumcision, barbarian, Scythian, slave, free; but Christ is all and in all. ^colossians-03-11
+11. Here there is not Greek and Jew, circumcision and uncircumcision, barbarian, Scythian, slave, free; but Christ is all and in all. ^colossians-03-11
 
-12 Put on then, as God’s chosen ones, holy and beloved, heartfelt compassion, kindness, humility, gentleness, and patience, ^colossians-03-12
+12. Put on then, as God’s chosen ones, holy and beloved, heartfelt compassion, kindness, humility, gentleness, and patience, ^colossians-03-12
 
-13 bearing with one another and forgiving one another, if one has a grievance against another; as the Lord has forgiven you, so must you also do. ^colossians-03-13
+13. bearing with one another and forgiving one another, if one has a grievance against another; as the Lord has forgiven you, so must you also do. ^colossians-03-13
 
-14 And over all these put on love, that is, the bond of perfection. ^colossians-03-14
+14. And over all these put on love, that is, the bond of perfection. ^colossians-03-14
 
-15 And let the peace of Christ control your hearts, the peace into which you were also called in one body. And be thankful. ^colossians-03-15
+15. And let the peace of Christ control your hearts, the peace into which you were also called in one body. And be thankful. ^colossians-03-15
 
-16 Let the word of Christ dwell in you richly, as in all wisdom you teach and admonish one another, singing psalms, hymns, and spiritual songs with gratitude in your hearts to God. ^colossians-03-16
+16. Let the word of Christ dwell in you richly, as in all wisdom you teach and admonish one another, singing psalms, hymns, and spiritual songs with gratitude in your hearts to God. ^colossians-03-16
 
-17 And whatever you do, in word or in deed, do everything in the name of the Lord Jesus, giving thanks to God the Father through him. ^colossians-03-17
+17. And whatever you do, in word or in deed, do everything in the name of the Lord Jesus, giving thanks to God the Father through him. ^colossians-03-17
 
 **The Christian Family.**
 
-18 Wives, be subordinate to your husbands, as is proper in the Lord. ^colossians-03-18
+18. Wives, be subordinate to your husbands, as is proper in the Lord. ^colossians-03-18
 
-19 Husbands, love your wives, and avoid any bitterness toward them. ^colossians-03-19
+19. Husbands, love your wives, and avoid any bitterness toward them. ^colossians-03-19
 
-20 Children, obey your parents in everything, for this is pleasing to the Lord. ^colossians-03-20
+20. Children, obey your parents in everything, for this is pleasing to the Lord. ^colossians-03-20
 
-21 Fathers, do not provoke your children, so they may not become discouraged. ^colossians-03-21
+21. Fathers, do not provoke your children, so they may not become discouraged. ^colossians-03-21
 
 **Slaves and Masters.**
 
-22 Slaves, obey your human masters in everything, not only when being watched, as currying favor, but in simplicity of heart, fearing the Lord. ^colossians-03-22
+22. Slaves, obey your human masters in everything, not only when being watched, as currying favor, but in simplicity of heart, fearing the Lord. ^colossians-03-22
 
-23 Whatever you do, do from the heart, as for the Lord and not for others, ^colossians-03-23
+23. Whatever you do, do from the heart, as for the Lord and not for others, ^colossians-03-23
 
-24 knowing that you will receive from the Lord the due payment of the inheritance; be slaves of the Lord Christ. ^colossians-03-24
+24. knowing that you will receive from the Lord the due payment of the inheritance; be slaves of the Lord Christ. ^colossians-03-24
 
-25 For the wrongdoer will receive recompense for the wrong he committed, and there is no partiality. ^colossians-03-25
+25. For the wrongdoer will receive recompense for the wrong he committed, and there is no partiality. ^colossians-03-25
 
 \* (3:1] – [4) By retaining the message of the gospel that the risen, living Christ is the source of their salvation, the Colossians will be free from false religious evaluations of the things of the world ([Col 3:1] – [2]). They have died to these; but one day when Christ…appears, they will live with Christ in the presence of God ([Col 3:3] – [4]).
 

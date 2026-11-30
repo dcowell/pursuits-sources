@@ -24,17 +24,17 @@ A psalm of David.
 
 ### I
 
-1 LORD, who may abide in your tent?<br>Who may dwell on your holy mountain? ^psalm-15-1
+1. LORD, who may abide in your tent?<br>Who may dwell on your holy mountain? ^psalm-15-1
 
 ### II
 
-2 Whoever walks without blame,<br>doing what is right,<br>speaking truth from the heart; ^psalm-15-2
+2. Whoever walks without blame,<br>doing what is right,<br>speaking truth from the heart; ^psalm-15-2
 
-3 Who does not slander with his tongue,<br>does no harm to a friend,<br>never defames a neighbor; ^psalm-15-3
+3. Who does not slander with his tongue,<br>does no harm to a friend,<br>never defames a neighbor; ^psalm-15-3
 
-4 Who disdains the wicked,<br>but honors those who fear the LORD;<br>Who keeps an oath despite the cost, ^psalm-15-4
+4. Who disdains the wicked,<br>but honors those who fear the LORD;<br>Who keeps an oath despite the cost, ^psalm-15-4
 
-5 lends no money at interest,<br>accepts no bribe against the innocent. ^psalm-15-5
+5. lends no money at interest,<br>accepts no bribe against the innocent. ^psalm-15-5
 
 ### III
 

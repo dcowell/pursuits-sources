@@ -28,12 +28,12 @@ Two important events frame Habakkuk’s prophecy: the great Babylonian (Chaldean
 
 The book may be divided as follows:
 
-1 Habakkuk’s First Complaint ([1:2] – [4]) ^habakkuk-00-1
-2 God’s Response ([1:5] – [11]) ^habakkuk-00-2
-3 Habakkuk’s Second Complaint ([1:12] – [2:1]) ^habakkuk-00-3
-4 God’s Response ([2:2] – [4]) ^habakkuk-00-4
-5 Sayings Against Tyrants ([2:5] – [20]) ^habakkuk-00-5
-6 Hymn About God’s Reign ([3:1] – [19]) ^habakkuk-00-6
+1. Habakkuk’s First Complaint ([1:2] – [4]) ^habakkuk-00-1
+2. God’s Response ([1:5] – [11]) ^habakkuk-00-2
+3. Habakkuk’s Second Complaint ([1:12] – [2:1]) ^habakkuk-00-3
+4. God’s Response ([2:2] – [4]) ^habakkuk-00-4
+5. Sayings Against Tyrants ([2:5] – [20]) ^habakkuk-00-5
+6. Hymn About God’s Reign ([3:1] – [19]) ^habakkuk-00-6
 
 ---
 

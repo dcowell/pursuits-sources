@@ -22,167 +22,167 @@ description: Luke, Chapter 22
 
 **The Conspiracy Against Jesus.**
 
-1 Now the feast of Unleavened Bread, called the Passover, was drawing near, ^luke-22-1
+1. Now the feast of Unleavened Bread, called the Passover, was drawing near, ^luke-22-1
 
-2 and the chief priests and the scribes were seeking a way to put him to death, for they were afraid of the people. ^luke-22-2
+2. and the chief priests and the scribes were seeking a way to put him to death, for they were afraid of the people. ^luke-22-2
 
-3 Then Satan entered into Judas, the one surnamed Iscariot, who was counted among the Twelve, ^luke-22-3
+3. Then Satan entered into Judas, the one surnamed Iscariot, who was counted among the Twelve, ^luke-22-3
 
-4 and he went to the chief priests and temple guards to discuss a plan for handing him over to them. ^luke-22-4
+4. and he went to the chief priests and temple guards to discuss a plan for handing him over to them. ^luke-22-4
 
-5 They were pleased and agreed to pay him money. ^luke-22-5
+5. They were pleased and agreed to pay him money. ^luke-22-5
 
-6 He accepted their offer and sought a favorable opportunity to hand him over to them in the absence of a crowd. ^luke-22-6
+6. He accepted their offer and sought a favorable opportunity to hand him over to them in the absence of a crowd. ^luke-22-6
 
 **Preparations for the Passover.**
 
-7 When the day of the feast of Unleavened Bread arrived, the day for sacrificing the Passover lamb, ^luke-22-7
+7. When the day of the feast of Unleavened Bread arrived, the day for sacrificing the Passover lamb, ^luke-22-7
 
-8 he sent out Peter and John, instructing them, “Go and make preparations for us to eat the Passover.” ^luke-22-8
+8. he sent out Peter and John, instructing them, “Go and make preparations for us to eat the Passover.” ^luke-22-8
 
-9 They asked him, “Where do you want us to make the preparations?” ^luke-22-9
+9. They asked him, “Where do you want us to make the preparations?” ^luke-22-9
 
-10 And he answered them, “When you go into the city, a man will meet you carrying a jar of water. Follow him into the house that he enters ^luke-22-10
+10. And he answered them, “When you go into the city, a man will meet you carrying a jar of water. Follow him into the house that he enters ^luke-22-10
 
-11 and say to the master of the house, ‘The teacher says to you, “Where is the guest room where I may eat the Passover with my disciples?”’ ^luke-22-11
+11. and say to the master of the house, ‘The teacher says to you, “Where is the guest room where I may eat the Passover with my disciples?”’ ^luke-22-11
 
-12 He will show you a large upper room that is furnished. Make the preparations there.” ^luke-22-12
+12. He will show you a large upper room that is furnished. Make the preparations there.” ^luke-22-12
 
-13 Then they went off and found everything exactly as he had told them, and there they prepared the Passover. ^luke-22-13
+13. Then they went off and found everything exactly as he had told them, and there they prepared the Passover. ^luke-22-13
 
 **The Last Supper.**
 
-14 When the hour came, he took his place at table with the apostles. ^luke-22-14
+14. When the hour came, he took his place at table with the apostles. ^luke-22-14
 
-15 He said to them, “I have eagerly desired to eat this Passover with you before I suffer, ^luke-22-15
+15. He said to them, “I have eagerly desired to eat this Passover with you before I suffer, ^luke-22-15
 
-16 for, I tell you, I shall not eat it \[again\] until there is fulfillment in the kingdom of God.” ^luke-22-16
+16. for, I tell you, I shall not eat it \[again\] until there is fulfillment in the kingdom of God.” ^luke-22-16
 
-17 Then he took a cup, gave thanks, and said, “Take this and share it among yourselves; ^luke-22-17
+17. Then he took a cup, gave thanks, and said, “Take this and share it among yourselves; ^luke-22-17
 
-18 for I tell you \[that\] from this time on I shall not drink of the fruit of the vine until the kingdom of God comes.” ^luke-22-18
+18. for I tell you \[that\] from this time on I shall not drink of the fruit of the vine until the kingdom of God comes.” ^luke-22-18
 
-19 Then he took the bread, said the blessing, broke it, and gave it to them, saying, “This is my body, which will be given for you; do this in memory of me.” ^luke-22-19
+19. Then he took the bread, said the blessing, broke it, and gave it to them, saying, “This is my body, which will be given for you; do this in memory of me.” ^luke-22-19
 
-20 And likewise the cup after they had eaten, saying, “This cup is the new covenant in my blood, which will be shed for you. ^luke-22-20
+20. And likewise the cup after they had eaten, saying, “This cup is the new covenant in my blood, which will be shed for you. ^luke-22-20
 
 **The Betrayal Foretold.**
 
-21 “And yet behold, the hand of the one who is to betray me is with me on the table; ^luke-22-21
+21. “And yet behold, the hand of the one who is to betray me is with me on the table; ^luke-22-21
 
-22 for the Son of Man indeed goes as it has been determined; but woe to that man by whom he is betrayed.” ^luke-22-22
+22. for the Son of Man indeed goes as it has been determined; but woe to that man by whom he is betrayed.” ^luke-22-22
 
-23 And they began to debate among themselves who among them would do such a deed. ^luke-22-23
+23. And they began to debate among themselves who among them would do such a deed. ^luke-22-23
 
 **The Role of the Disciples.**
 
-24 Then an argument broke out among them about which of them should be regarded as the greatest. ^luke-22-24
+24. Then an argument broke out among them about which of them should be regarded as the greatest. ^luke-22-24
 
-25 He said to them, “The kings of the Gentiles lord it over them and those in authority over them are addressed as ‘Benefactors’; ^luke-22-25
+25. He said to them, “The kings of the Gentiles lord it over them and those in authority over them are addressed as ‘Benefactors’; ^luke-22-25
 
-26 but among you it shall not be so. Rather, let the greatest among you be as the youngest, and the leader as the servant. ^luke-22-26
+26. but among you it shall not be so. Rather, let the greatest among you be as the youngest, and the leader as the servant. ^luke-22-26
 
-27 For who is greater: the one seated at table or the one who serves? Is it not the one seated at table? I am among you as the one who serves. ^luke-22-27
+27. For who is greater: the one seated at table or the one who serves? Is it not the one seated at table? I am among you as the one who serves. ^luke-22-27
 
-28 It is you who have stood by me in my trials; ^luke-22-28
+28. It is you who have stood by me in my trials; ^luke-22-28
 
-29 and I confer a kingdom on you, just as my Father has conferred one on me, ^luke-22-29
+29. and I confer a kingdom on you, just as my Father has conferred one on me, ^luke-22-29
 
-30 that you may eat and drink at my table in my kingdom; and you will sit on thrones judging the twelve tribes of Israel. ^luke-22-30
+30. that you may eat and drink at my table in my kingdom; and you will sit on thrones judging the twelve tribes of Israel. ^luke-22-30
 
 **Peter’s Denial Foretold.**
 
-31 “Simon, Simon, behold Satan has demanded to sift all of you like wheat, ^luke-22-31
+31. “Simon, Simon, behold Satan has demanded to sift all of you like wheat, ^luke-22-31
 
-32 but I have prayed that your own faith may not fail; and once you have turned back, you must strengthen your brothers.” ^luke-22-32
+32. but I have prayed that your own faith may not fail; and once you have turned back, you must strengthen your brothers.” ^luke-22-32
 
-33 He said to him, “Lord, I am prepared to go to prison and to die with you.” ^luke-22-33
+33. He said to him, “Lord, I am prepared to go to prison and to die with you.” ^luke-22-33
 
-34 But he replied, “I tell you, Peter, before the cock crows this day, you will deny three times that you know me.” ^luke-22-34
+34. But he replied, “I tell you, Peter, before the cock crows this day, you will deny three times that you know me.” ^luke-22-34
 
 **Instructions for the Time of Crisis.**
 
-35 He said to them, “When I sent you forth without a money bag or a sack or sandals, were you in need of anything?” “No, nothing,” they replied. ^luke-22-35
+35. He said to them, “When I sent you forth without a money bag or a sack or sandals, were you in need of anything?” “No, nothing,” they replied. ^luke-22-35
 
-36 He said to them, “But now one who has a money bag should take it, and likewise a sack, and one who does not have a sword should sell his cloak and buy one. ^luke-22-36
+36. He said to them, “But now one who has a money bag should take it, and likewise a sack, and one who does not have a sword should sell his cloak and buy one. ^luke-22-36
 
-37 For I tell you that this scripture must be fulfilled in me, namely, ‘He was counted among the wicked’; and indeed what is written about me is coming to fulfillment.” ^luke-22-37
+37. For I tell you that this scripture must be fulfilled in me, namely, ‘He was counted among the wicked’; and indeed what is written about me is coming to fulfillment.” ^luke-22-37
 
-38 Then they said, “Lord, look, there are two swords here.” But he replied, “It is enough!” ^luke-22-38
+38. Then they said, “Lord, look, there are two swords here.” But he replied, “It is enough!” ^luke-22-38
 
 **The Agony in the Garden.**
 
-39 Then going out he went, as was his custom, to the Mount of Olives, and the disciples followed him. ^luke-22-39
+39. Then going out he went, as was his custom, to the Mount of Olives, and the disciples followed him. ^luke-22-39
 
-40 When he arrived at the place he said to them, “Pray that you may not undergo the test.” ^luke-22-40
+40. When he arrived at the place he said to them, “Pray that you may not undergo the test.” ^luke-22-40
 
-41 After withdrawing about a stone’s throw from them and kneeling, he prayed, ^luke-22-41
+41. After withdrawing about a stone’s throw from them and kneeling, he prayed, ^luke-22-41
 
-42 saying, “Father, if you are willing, take this cup away from me; still, not my will but yours be done.” ^luke-22-42
+42. saying, “Father, if you are willing, take this cup away from me; still, not my will but yours be done.” ^luke-22-42
 
-43 And to strengthen him an angel from heaven appeared to him. ^luke-22-43
+43. And to strengthen him an angel from heaven appeared to him. ^luke-22-43
 
-44 He was in such agony and he prayed so fervently that his sweat became like drops of blood falling on the ground. ^luke-22-44
+44. He was in such agony and he prayed so fervently that his sweat became like drops of blood falling on the ground. ^luke-22-44
 
-45 When he rose from prayer and returned to his disciples, he found them sleeping from grief. ^luke-22-45
+45. When he rose from prayer and returned to his disciples, he found them sleeping from grief. ^luke-22-45
 
-46 He said to them, “Why are you sleeping? Get up and pray that you may not undergo the test.” ^luke-22-46
+46. He said to them, “Why are you sleeping? Get up and pray that you may not undergo the test.” ^luke-22-46
 
 **The Betrayal and Arrest of Jesus.**
 
-47 While he was still speaking, a crowd approached and in front was one of the Twelve, a man named Judas. He went up to Jesus to kiss him. ^luke-22-47
+47. While he was still speaking, a crowd approached and in front was one of the Twelve, a man named Judas. He went up to Jesus to kiss him. ^luke-22-47
 
-48 Jesus said to him, “Judas, are you betraying the Son of Man with a kiss?” ^luke-22-48
+48. Jesus said to him, “Judas, are you betraying the Son of Man with a kiss?” ^luke-22-48
 
-49 His disciples realized what was about to happen, and they asked, “Lord, shall we strike with a sword?” ^luke-22-49
+49. His disciples realized what was about to happen, and they asked, “Lord, shall we strike with a sword?” ^luke-22-49
 
-50 And one of them struck the high priest’s servant and cut off his right ear. ^luke-22-50
+50. And one of them struck the high priest’s servant and cut off his right ear. ^luke-22-50
 
-51 But Jesus said in reply, “Stop, no more of this!” Then he touched the servant’s ear and healed him. ^luke-22-51
+51. But Jesus said in reply, “Stop, no more of this!” Then he touched the servant’s ear and healed him. ^luke-22-51
 
-52 And Jesus said to the chief priests and temple guards and elders who had come for him, “Have you come out as against a robber, with swords and clubs? ^luke-22-52
+52. And Jesus said to the chief priests and temple guards and elders who had come for him, “Have you come out as against a robber, with swords and clubs? ^luke-22-52
 
-53 Day after day I was with you in the temple area, and you did not seize me; but this is your hour, the time for the power of darkness.” ^luke-22-53
+53. Day after day I was with you in the temple area, and you did not seize me; but this is your hour, the time for the power of darkness.” ^luke-22-53
 
 **Peter’s Denial of Jesus.**
 
-54 After arresting him they led him away and took him into the house of the high priest; Peter was following at a distance. ^luke-22-54
+54. After arresting him they led him away and took him into the house of the high priest; Peter was following at a distance. ^luke-22-54
 
-55 They lit a fire in the middle of the courtyard and sat around it, and Peter sat down with them. ^luke-22-55
+55. They lit a fire in the middle of the courtyard and sat around it, and Peter sat down with them. ^luke-22-55
 
-56 When a maid saw him seated in the light, she looked intently at him and said, “This man too was with him.” ^luke-22-56
+56. When a maid saw him seated in the light, she looked intently at him and said, “This man too was with him.” ^luke-22-56
 
-57 But he denied it saying, “Woman, I do not know him.” ^luke-22-57
+57. But he denied it saying, “Woman, I do not know him.” ^luke-22-57
 
-58 A short while later someone else saw him and said, “You too are one of them”; but Peter answered, “My friend, I am not.” ^luke-22-58
+58. A short while later someone else saw him and said, “You too are one of them”; but Peter answered, “My friend, I am not.” ^luke-22-58
 
-59 About an hour later, still another insisted, “Assuredly, this man too was with him, for he also is a Galilean.” ^luke-22-59
+59. About an hour later, still another insisted, “Assuredly, this man too was with him, for he also is a Galilean.” ^luke-22-59
 
-60 But Peter said, “My friend, I do not know what you are talking about.” Just as he was saying this, the cock crowed, ^luke-22-60
+60. But Peter said, “My friend, I do not know what you are talking about.” Just as he was saying this, the cock crowed, ^luke-22-60
 
-61 and the Lord turned and looked at Peter; and Peter remembered the word of the Lord, how he had said to him, “Before the cock crows today, you will deny me three times.” ^luke-22-61
+61. and the Lord turned and looked at Peter; and Peter remembered the word of the Lord, how he had said to him, “Before the cock crows today, you will deny me three times.” ^luke-22-61
 
-62 He went out and began to weep bitterly. ^luke-22-62
+62. He went out and began to weep bitterly. ^luke-22-62
 
-63 The men who held Jesus in custody were ridiculing and beating him. ^luke-22-63
+63. The men who held Jesus in custody were ridiculing and beating him. ^luke-22-63
 
-64 They blindfolded him and questioned him, saying, “Prophesy! Who is it that struck you?” ^luke-22-64
+64. They blindfolded him and questioned him, saying, “Prophesy! Who is it that struck you?” ^luke-22-64
 
-65 And they reviled him in saying many other things against him. ^luke-22-65
+65. And they reviled him in saying many other things against him. ^luke-22-65
 
 **Jesus Before the Sanhedrin.**
 
-66 When day came the council of elders of the people met, both chief priests and scribes, and they brought him before their Sanhedrin. ^luke-22-66
+66. When day came the council of elders of the people met, both chief priests and scribes, and they brought him before their Sanhedrin. ^luke-22-66
 
-67 They said, “If you are the Messiah, tell us,” but he replied to them, “If I tell you, you will not believe, ^luke-22-67
+67. They said, “If you are the Messiah, tell us,” but he replied to them, “If I tell you, you will not believe, ^luke-22-67
 
-68 and if I question, you will not respond. ^luke-22-68
+68. and if I question, you will not respond. ^luke-22-68
 
-69 But from this time on the Son of Man will be seated at the right hand of the power of God.” ^luke-22-69
+69. But from this time on the Son of Man will be seated at the right hand of the power of God.” ^luke-22-69
 
-70 They all asked, “Are you then the Son of God?” He replied to them, “You say that I am.” ^luke-22-70
+70. They all asked, “Are you then the Son of God?” He replied to them, “You say that I am.” ^luke-22-70
 
-71 Then they said, “What further need have we for testimony? We have heard it from his own mouth.” ^luke-22-71
+71. Then they said, “What further need have we for testimony? We have heard it from his own mouth.” ^luke-22-71
 
 \* (22:1] – [23:56a) The passion narrative. Luke is still dependent upon Mark for the composition of the passion narrative but has incorporated much of his own special tradition into the narrative. Among the distinctive sections in Luke are: (1) the tradition of the institution of the Eucharist (([[luke-22|Lk 22]]:15] – [20]); (2) Jesus’ farewell discourse (([[luke-22|Lk 22]]:21] – [38]); (3) the mistreatment and interrogation of Jesus (([[luke-22|Lk 22]]:63] – [71]); (4) Jesus before Herod and his second appearance before Pilate (([[luke-23|Lk 23]]:6] – [16]); (5) words addressed to the women followers on the way to the crucifixion (([[luke-23|Lk 23]]:27] – [32]); (6) words to the penitent thief (([[luke-23|Lk 23]]:39] – [41]); (7) the death of Jesus (([[luke-23|Lk 23]]:46], [47b] – [49]). Luke stresses the innocence of Jesus (([[luke-23|Lk 23]]:4], [14] – [15], [22]) who is the victim of the powers of evil (([[luke-22|Lk 22]]:3], [31], [53]) and who goes to his death in fulfillment of his Father’s will (([[luke-22|Lk 22]]:42], [46]). Throughout the narrative Luke emphasizes the mercy, compassion, and healing power of Jesus (([[luke-22|Lk 22]]:51]; [23:43]) who does not go to death lonely and deserted, but is accompanied by others who follow him on the way of the cross (([[luke-23|Lk 23]]:26] – [31], [49]).
 

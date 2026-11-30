@@ -22,71 +22,71 @@ description: 1 Maccabees, Chapter 8
 
 **Eulogy of the Romans.**
 
-1 Judas had heard of the reputation of the Romans. They were valiant fighters and acted amiably to all who took their side. They established a friendly alliance with all who applied to them. ^1-maccabees-08-1
+1. Judas had heard of the reputation of the Romans. They were valiant fighters and acted amiably to all who took their side. They established a friendly alliance with all who applied to them. ^1-maccabees-08-1
 
-2 He was also told of their battles and the brave deeds that they performed against the Gauls, conquering them and forcing them to pay tribute; ^1-maccabees-08-2
+2. He was also told of their battles and the brave deeds that they performed against the Gauls, conquering them and forcing them to pay tribute; ^1-maccabees-08-2
 
-3 and what they did in Spain to get possession of the silver and gold mines there. ^1-maccabees-08-3
+3. and what they did in Spain to get possession of the silver and gold mines there. ^1-maccabees-08-3
 
-4 By planning and persistence they subjugated the whole region, although it was very remote from their own. They also subjugated the kings who had come against them from the far corners of the earth until they crushed them and inflicted on them severe defeat. The rest paid tribute to them every year. ^1-maccabees-08-4
+4. By planning and persistence they subjugated the whole region, although it was very remote from their own. They also subjugated the kings who had come against them from the far corners of the earth until they crushed them and inflicted on them severe defeat. The rest paid tribute to them every year. ^1-maccabees-08-4
 
-5 Philip and Perseus, king of the Macedonians, and the others who opposed them in battle they overwhelmed and subjugated. ^1-maccabees-08-5
+5. Philip and Perseus, king of the Macedonians, and the others who opposed them in battle they overwhelmed and subjugated. ^1-maccabees-08-5
 
-6 Antiochus the Great, king of Asia, who fought against them with a hundred and twenty elephants and with cavalry and chariots and a very great army, was defeated by them. ^1-maccabees-08-6
+6. Antiochus the Great, king of Asia, who fought against them with a hundred and twenty elephants and with cavalry and chariots and a very great army, was defeated by them. ^1-maccabees-08-6
 
-7 They took him alive and obliged him and the kings who succeeded him to pay a heavy tribute, to give hostages and to cede ^1-maccabees-08-7
+7. They took him alive and obliged him and the kings who succeeded him to pay a heavy tribute, to give hostages and to cede ^1-maccabees-08-7
 
-8 Lycia, Mysia, and Lydia from among their best provinces. The Romans took these from him and gave them to King Eumenes. ^1-maccabees-08-8
+8. Lycia, Mysia, and Lydia from among their best provinces. The Romans took these from him and gave them to King Eumenes. ^1-maccabees-08-8
 
-9 When the Greeks planned to come and destroy them, ^1-maccabees-08-9
+9. When the Greeks planned to come and destroy them, ^1-maccabees-08-9
 
-10 the Romans discovered it, and sent against the Greeks a single general who made war on them. Many were wounded and fell, and the Romans took their wives and children captive. They plundered them, took possession of their land, tore down their strongholds and reduced them to slavery even to this day. ^1-maccabees-08-10
+10. the Romans discovered it, and sent against the Greeks a single general who made war on them. Many were wounded and fell, and the Romans took their wives and children captive. They plundered them, took possession of their land, tore down their strongholds and reduced them to slavery even to this day. ^1-maccabees-08-10
 
-11 All the other kingdoms and islands that had ever opposed them they destroyed and enslaved; with their friends, however, and those who relied on them, they maintained friendship. ^1-maccabees-08-11
+11. All the other kingdoms and islands that had ever opposed them they destroyed and enslaved; with their friends, however, and those who relied on them, they maintained friendship. ^1-maccabees-08-11
 
-12 They subjugated kings both near and far, and all who heard of their fame were afraid of them. ^1-maccabees-08-12
+12. They subjugated kings both near and far, and all who heard of their fame were afraid of them. ^1-maccabees-08-12
 
-13 Those whom they wish to help and to make kings, they make kings; and those whom they wish, they depose; and they were greatly exalted. ^1-maccabees-08-13
+13. Those whom they wish to help and to make kings, they make kings; and those whom they wish, they depose; and they were greatly exalted. ^1-maccabees-08-13
 
-14 Yet with all this, none of them put on a diadem or wore purple as a display of grandeur. ^1-maccabees-08-14
+14. Yet with all this, none of them put on a diadem or wore purple as a display of grandeur. ^1-maccabees-08-14
 
-15 But they made for themselves a senate chamber, and every day three hundred and twenty men took counsel, deliberating on all that concerned the people and their well-being. ^1-maccabees-08-15
+15. But they made for themselves a senate chamber, and every day three hundred and twenty men took counsel, deliberating on all that concerned the people and their well-being. ^1-maccabees-08-15
 
-16 They entrust their government to one man every year, to rule over their entire land, and they all obey that one, and there is no envy or jealousy among them. ^1-maccabees-08-16
+16. They entrust their government to one man every year, to rule over their entire land, and they all obey that one, and there is no envy or jealousy among them. ^1-maccabees-08-16
 
 **Treaty with the Romans.**
 
-17 So Judas chose Eupolemus, son of John, son of Accos, and Jason, son of Eleazar, and sent them to Rome to establish friendship and alliance with them. ^1-maccabees-08-17
+17. So Judas chose Eupolemus, son of John, son of Accos, and Jason, son of Eleazar, and sent them to Rome to establish friendship and alliance with them. ^1-maccabees-08-17
 
-18 He did this to lift the yoke from Israel, for it was obvious that the kingdom of the Greeks was subjecting them to slavery. ^1-maccabees-08-18
+18. He did this to lift the yoke from Israel, for it was obvious that the kingdom of the Greeks was subjecting them to slavery. ^1-maccabees-08-18
 
-19 After making a very long journey to Rome, the envoys entered the senate chamber and spoke as follows: ^1-maccabees-08-19
+19. After making a very long journey to Rome, the envoys entered the senate chamber and spoke as follows: ^1-maccabees-08-19
 
-20 “Judas, called Maccabeus, and his brothers, with the Jewish people, have sent us to you to establish alliance and peace with you, and to be enrolled among your allies and friends.” ^1-maccabees-08-20
+20. “Judas, called Maccabeus, and his brothers, with the Jewish people, have sent us to you to establish alliance and peace with you, and to be enrolled among your allies and friends.” ^1-maccabees-08-20
 
-21 The proposal pleased the Romans, ^1-maccabees-08-21
+21. The proposal pleased the Romans, ^1-maccabees-08-21
 
-22 and this is a copy of the reply they inscribed on bronze tablets and sent to Jerusalem, to remain there with the Jews as a record of peace and alliance: ^1-maccabees-08-22
+22. and this is a copy of the reply they inscribed on bronze tablets and sent to Jerusalem, to remain there with the Jews as a record of peace and alliance: ^1-maccabees-08-22
 
-23 “May it be well with the Romans and the Jewish nation at sea and on land forever; may sword and enemy be far from them. ^1-maccabees-08-23
+23. “May it be well with the Romans and the Jewish nation at sea and on land forever; may sword and enemy be far from them. ^1-maccabees-08-23
 
-24 But if war is first made on Rome, or any of its allies in any of their dominions, ^1-maccabees-08-24
+24. But if war is first made on Rome, or any of its allies in any of their dominions, ^1-maccabees-08-24
 
-25 the Jewish nation will fight along with them wholeheartedly, as the occasion shall demand; ^1-maccabees-08-25
+25. the Jewish nation will fight along with them wholeheartedly, as the occasion shall demand; ^1-maccabees-08-25
 
-26 and to those who wage war they shall not give or provide grain, weapons, money, or ships, as seems best to Rome. They shall fulfill their obligations without receiving any recompense. ^1-maccabees-08-26
+26. and to those who wage war they shall not give or provide grain, weapons, money, or ships, as seems best to Rome. They shall fulfill their obligations without receiving any recompense. ^1-maccabees-08-26
 
-27 In the same way, if war is made first on the Jewish nation, the Romans will fight along with them willingly, as the occasion shall demand, ^1-maccabees-08-27
+27. In the same way, if war is made first on the Jewish nation, the Romans will fight along with them willingly, as the occasion shall demand, ^1-maccabees-08-27
 
-28 and to those who attack them there shall not be given grain, weapons, money, or ships, as seems best to Rome. They shall fulfill their obligations without deception. ^1-maccabees-08-28
+28. and to those who attack them there shall not be given grain, weapons, money, or ships, as seems best to Rome. They shall fulfill their obligations without deception. ^1-maccabees-08-28
 
-29 On these terms the Romans have made an agreement with the Jewish people. ^1-maccabees-08-29
+29. On these terms the Romans have made an agreement with the Jewish people. ^1-maccabees-08-29
 
-30 But if both parties hereafter agree to add or take away anything, they shall do as they choose, and whatever they shall add or take away shall be valid. ^1-maccabees-08-30
+30. But if both parties hereafter agree to add or take away anything, they shall do as they choose, and whatever they shall add or take away shall be valid. ^1-maccabees-08-30
 
-31 “Moreover, concerning the wrongs that King Demetrius is doing to them, we have written to him thus: ‘Why have you made your yoke heavy upon our friends and allies the Jews? ^1-maccabees-08-31
+31. “Moreover, concerning the wrongs that King Demetrius is doing to them, we have written to him thus: ‘Why have you made your yoke heavy upon our friends and allies the Jews? ^1-maccabees-08-31
 
-32 If they petition against you again, we will enforce justice and make war on you by sea and land.’” ^1-maccabees-08-32
+32. If they petition against you again, we will enforce justice and make war on you by sea and land.’” ^1-maccabees-08-32
 
 \* \8:1 This chapter contains the account of the embassy which Judas sent to Rome, probably before the death of Nicanor, to conclude a treaty of alliance between Rome and the Jewish nation. Without precise chronology, the pertinent data are gathered into a unified theme.
 

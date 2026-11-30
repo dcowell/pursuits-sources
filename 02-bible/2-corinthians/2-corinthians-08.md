@@ -22,55 +22,55 @@ description: 2 Corinthians, Chapter 8
 
 **Generosity in Giving.**
 
-1 We want you to know, brothers, of the grace of God that has been given to the churches of Macedonia, ^2-corinthians-08-1
+1. We want you to know, brothers, of the grace of God that has been given to the churches of Macedonia, ^2-corinthians-08-1
 
-2 for in a severe test of affliction, the abundance of their joy and their profound poverty overflowed in a wealth of generosity on their part. ^2-corinthians-08-2
+2. for in a severe test of affliction, the abundance of their joy and their profound poverty overflowed in a wealth of generosity on their part. ^2-corinthians-08-2
 
-3 For according to their means, I can testify, and beyond their means, spontaneously, ^2-corinthians-08-3
+3. For according to their means, I can testify, and beyond their means, spontaneously, ^2-corinthians-08-3
 
-4 they begged us insistently for the favor of taking part in the service to the holy ones, ^2-corinthians-08-4
+4. they begged us insistently for the favor of taking part in the service to the holy ones, ^2-corinthians-08-4
 
-5 and this, not as we expected, but they gave themselves first to the Lord and to us through the will of God, ^2-corinthians-08-5
+5. and this, not as we expected, but they gave themselves first to the Lord and to us through the will of God, ^2-corinthians-08-5
 
-6 so that we urged Titus that, as he had already begun, he should also complete for you this gracious act also. ^2-corinthians-08-6
+6. so that we urged Titus that, as he had already begun, he should also complete for you this gracious act also. ^2-corinthians-08-6
 
-7 Now as you excel in every respect, in faith, discourse, knowledge, all earnestness, and in the love we have for you, may you excel in this gracious act also. ^2-corinthians-08-7
+7. Now as you excel in every respect, in faith, discourse, knowledge, all earnestness, and in the love we have for you, may you excel in this gracious act also. ^2-corinthians-08-7
 
-8 I say this not by way of command, but to test the genuineness of your love by your concern for others. ^2-corinthians-08-8
+8. I say this not by way of command, but to test the genuineness of your love by your concern for others. ^2-corinthians-08-8
 
-9 For you know the gracious act of our Lord Jesus Christ, that for your sake he became poor although he was rich, so that by his poverty you might become rich. ^2-corinthians-08-9
+9. For you know the gracious act of our Lord Jesus Christ, that for your sake he became poor although he was rich, so that by his poverty you might become rich. ^2-corinthians-08-9
 
-10 And I am giving counsel in this matter, for it is appropriate for you who began not only to act but to act willingly last year: ^2-corinthians-08-10
+10. And I am giving counsel in this matter, for it is appropriate for you who began not only to act but to act willingly last year: ^2-corinthians-08-10
 
-11 complete it now, so that your eager willingness may be matched by your completion of it out of what you have. ^2-corinthians-08-11
+11. complete it now, so that your eager willingness may be matched by your completion of it out of what you have. ^2-corinthians-08-11
 
-12 For if the eagerness is there, it is acceptable according to what one has, not according to what one does not have; ^2-corinthians-08-12
+12. For if the eagerness is there, it is acceptable according to what one has, not according to what one does not have; ^2-corinthians-08-12
 
-13 not that others should have relief while you are burdened, but that as a matter of equality ^2-corinthians-08-13
+13. not that others should have relief while you are burdened, but that as a matter of equality ^2-corinthians-08-13
 
-14 your surplus at the present time should supply their needs, so that their surplus may also supply your needs, that there may be equality. ^2-corinthians-08-14
+14. your surplus at the present time should supply their needs, so that their surplus may also supply your needs, that there may be equality. ^2-corinthians-08-14
 
-15 As it is written:<br>“Whoever had much did not have more,<br>and whoever had little did not have less.” ^2-corinthians-08-15
+15. As it is written:<br>“Whoever had much did not have more,<br>and whoever had little did not have less.” ^2-corinthians-08-15
 
 **Titus and His Collaborators.**
 
-16 But thanks be to God who put the same concern for you into the heart of Titus, ^2-corinthians-08-16
+16. But thanks be to God who put the same concern for you into the heart of Titus, ^2-corinthians-08-16
 
-17 for he not only welcomed our appeal but, since he is very concerned, he has gone to you of his own accord. ^2-corinthians-08-17
+17. for he not only welcomed our appeal but, since he is very concerned, he has gone to you of his own accord. ^2-corinthians-08-17
 
-18 With him we have sent the brother who is praised in all the churches for his preaching of the gospel. ^2-corinthians-08-18
+18. With him we have sent the brother who is praised in all the churches for his preaching of the gospel. ^2-corinthians-08-18
 
-19 And not only that, but he has also been appointed our traveling companion by the churches in this gracious work administered by us for the glory of the Lord \[himself\] and for the expression of our eagerness. ^2-corinthians-08-19
+19. And not only that, but he has also been appointed our traveling companion by the churches in this gracious work administered by us for the glory of the Lord \[himself\] and for the expression of our eagerness. ^2-corinthians-08-19
 
-20 This we desire to avoid, that anyone blame us about this lavish gift administered by us, ^2-corinthians-08-20
+20. This we desire to avoid, that anyone blame us about this lavish gift administered by us, ^2-corinthians-08-20
 
-21 for we are concerned for what is honorable not only in the sight of the Lord but also in the sight of others. ^2-corinthians-08-21
+21. for we are concerned for what is honorable not only in the sight of the Lord but also in the sight of others. ^2-corinthians-08-21
 
-22 And with them we have sent our brother whom we often tested in many ways and found earnest, but who is now much more earnest because of his great confidence in you. ^2-corinthians-08-22
+22. And with them we have sent our brother whom we often tested in many ways and found earnest, but who is now much more earnest because of his great confidence in you. ^2-corinthians-08-22
 
-23 As for Titus, he is my partner and co-worker for you; as for our brothers, they are apostles of the churches, the glory of Christ. ^2-corinthians-08-23
+23. As for Titus, he is my partner and co-worker for you; as for our brothers, they are apostles of the churches, the glory of Christ. ^2-corinthians-08-23
 
-24 So give proof before the churches of your love and of our boasting about you to them. ^2-corinthians-08-24
+24. So give proof before the churches of your love and of our boasting about you to them. ^2-corinthians-08-24
 
 \* (8:1] – [9:15) Paul turns to a new topic, the collection for the church in Jerusalem. There is an early precedent for this project in the agreement mentioned in [Gal 2:6] – [10]. According to Acts, the church at Antioch had sent Saul and Barnabas to Jerusalem with relief ([.[[acts-of-the-apostles-11|Acts 11]]:27] – [30]). Subsequently Paul organized a project of relief for Jerusalem among his own churches. Our earliest evidence for it comes in [1 Cor 16:1] – [4] —after it had already begun (see notes there); by the time Paul wrote [Rom 15:25] – [28] the collection was completed and ready for delivery. [2 Cor 8] – [9] contain what appear to be two letters on the subject. In them Paul gives us his fullest exposition of the meaning he sees in the enterprise, presenting it as an act of Christian charity and as an expression of the unity of the church, both present and eschatological. These chapters are especially rich in the recurrence of key words, on which Paul plays; it is usually impossible to do justice to these wordplays in the translation.
 

@@ -22,55 +22,55 @@ description: Job, Chapter 1
 
 **Job’s Piety.**
 
-1 In the land of Uz there was a blameless and upright man named Job, who feared God and avoided evil. ^job-01-1
+1. In the land of Uz there was a blameless and upright man named Job, who feared God and avoided evil. ^job-01-1
 
-2 Seven sons and three daughters were born to him; ^job-01-2
+2. Seven sons and three daughters were born to him; ^job-01-2
 
-3 and he had seven thousand sheep, three thousand camels, five hundred yoke of oxen, five hundred she-donkeys, and a very large household, so that he was greater than anyone in the East. ^job-01-3
+3. and he had seven thousand sheep, three thousand camels, five hundred yoke of oxen, five hundred she-donkeys, and a very large household, so that he was greater than anyone in the East. ^job-01-3
 
-4 His sons used to take turns giving feasts, sending invitations to their three sisters to eat and drink with them. ^job-01-4
+4. His sons used to take turns giving feasts, sending invitations to their three sisters to eat and drink with them. ^job-01-4
 
-5 And when each feast had run its course, Job would send for them and sanctify them, rising early and offering sacrifices for every one of them. For Job said, “It may be that my children have sinned and cursed God in their hearts.” Job did this habitually. ^job-01-5
+5. And when each feast had run its course, Job would send for them and sanctify them, rising early and offering sacrifices for every one of them. For Job said, “It may be that my children have sinned and cursed God in their hearts.” Job did this habitually. ^job-01-5
 
 **The Interview Between the Lord and the Satan.**
 
-6 One day, when the sons of God came to present themselves before the LORD, the satan also came among them. ^job-01-6
+6. One day, when the sons of God came to present themselves before the LORD, the satan also came among them. ^job-01-6
 
-7 The LORD said to the satan, “Where have you been?” Then the satan answered the LORD and said, “Roaming the earth and patrolling it.” ^job-01-7
+7. The LORD said to the satan, “Where have you been?” Then the satan answered the LORD and said, “Roaming the earth and patrolling it.” ^job-01-7
 
-8 The LORD said to the satan, “Have you noticed my servant Job? There is no one on earth like him, blameless and upright, fearing God and avoiding evil.” ^job-01-8
+8. The LORD said to the satan, “Have you noticed my servant Job? There is no one on earth like him, blameless and upright, fearing God and avoiding evil.” ^job-01-8
 
-9 The satan answered the LORD and said, “Is it for nothing that Job is God-fearing? ^job-01-9
+9. The satan answered the LORD and said, “Is it for nothing that Job is God-fearing? ^job-01-9
 
-10 Have you not surrounded him and his family and all that he has with your protection? You have blessed the work of his hands, and his livestock are spread over the land. ^job-01-10
+10. Have you not surrounded him and his family and all that he has with your protection? You have blessed the work of his hands, and his livestock are spread over the land. ^job-01-10
 
-11 But now put forth your hand and touch all that he has, and surely he will curse you to your face.” ^job-01-11
+11. But now put forth your hand and touch all that he has, and surely he will curse you to your face.” ^job-01-11
 
-12 The LORD said to the satan, “Very well, all that he has is in your power; only do not lay a hand on him.” So the satan went forth from the presence of the LORD. ^job-01-12
+12. The LORD said to the satan, “Very well, all that he has is in your power; only do not lay a hand on him.” So the satan went forth from the presence of the LORD. ^job-01-12
 
 **The First Trial.**
 
-13 One day, while his sons and daughters were eating and drinking wine in the house of their eldest brother, ^job-01-13
+13. One day, while his sons and daughters were eating and drinking wine in the house of their eldest brother, ^job-01-13
 
-14 a messenger came to Job and said, “The oxen were plowing and the donkeys grazing beside them, ^job-01-14
+14. a messenger came to Job and said, “The oxen were plowing and the donkeys grazing beside them, ^job-01-14
 
-15 and the Sabeans carried them off in a raid. They put the servants to the sword, and I alone have escaped to tell you.” ^job-01-15
+15. and the Sabeans carried them off in a raid. They put the servants to the sword, and I alone have escaped to tell you.” ^job-01-15
 
-16 He was still speaking when another came and said, “God’s fire has fallen from heaven and struck the sheep and the servants and consumed them; I alone have escaped to tell you.” ^job-01-16
+16. He was still speaking when another came and said, “God’s fire has fallen from heaven and struck the sheep and the servants and consumed them; I alone have escaped to tell you.” ^job-01-16
 
-17 He was still speaking when another came and said, “The Chaldeans formed three columns, seized the camels, carried them off, and put the servants to the sword; I alone have escaped to tell you.” ^job-01-17
+17. He was still speaking when another came and said, “The Chaldeans formed three columns, seized the camels, carried them off, and put the servants to the sword; I alone have escaped to tell you.” ^job-01-17
 
-18 He was still speaking when another came and said, “Your sons and daughters were eating and drinking wine in the house of their eldest brother, ^job-01-18
+18. He was still speaking when another came and said, “Your sons and daughters were eating and drinking wine in the house of their eldest brother, ^job-01-18
 
-19 and suddenly a great wind came from across the desert and smashed the four corners of the house. It fell upon the young people and they are dead; I alone have escaped to tell you.” ^job-01-19
+19. and suddenly a great wind came from across the desert and smashed the four corners of the house. It fell upon the young people and they are dead; I alone have escaped to tell you.” ^job-01-19
 
 **Job’s Reaction.**
 
-20 Then Job arose and tore his cloak and cut off his hair. He fell to the ground and worshiped. ^job-01-20
+20. Then Job arose and tore his cloak and cut off his hair. He fell to the ground and worshiped. ^job-01-20
 
-21 He said,<br>“Naked I came forth from my mother’s womb,<br>and naked shall I go back there.<br>The LORD gave and the LORD has taken away;<br>blessed be the name of the LORD!” ^job-01-21
+21. He said,<br>“Naked I came forth from my mother’s womb,<br>and naked shall I go back there.<br>The LORD gave and the LORD has taken away;<br>blessed be the name of the LORD!” ^job-01-21
 
-22 In all this Job did not sin, nor did he charge God with wrong. ^job-01-22
+22. In all this Job did not sin, nor did he charge God with wrong. ^job-01-22
 
 \* (1:1) Uz: somewhere in Edom or Arabia; see [Lam 4:21]. Job: the name probably means “Where is the (divine) father?” In Hebrew it is almost a homonym with the word for “enemy” (see note on [13:24]; cf. [33:10]).
 

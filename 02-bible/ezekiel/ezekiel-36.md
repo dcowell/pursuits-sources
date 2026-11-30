@@ -22,83 +22,83 @@ description: Ezekiel, Chapter 36
 
 **Regeneration of the Land.**
 
-1 As for you, son of man, prophesy to the mountains of Israel and say: Mountains of Israel, hear the word of the LORD! ^ezekiel-36-1
+1. As for you, son of man, prophesy to the mountains of Israel and say: Mountains of Israel, hear the word of the LORD! ^ezekiel-36-1
 
-2 Thus says the Lord G OD: Because the enemy said about you, “Ha! the ancient heights have become our possession,” ^ezekiel-36-2
+2. Thus says the Lord G OD: Because the enemy said about you, “Ha! the ancient heights have become our possession,” ^ezekiel-36-2
 
-3 therefore prophesy and say: Thus says the Lord GOD: because you have been ridiculed and hounded on all sides for becoming a possession for the remaining nations and have become a byword and a popular jeer, ^ezekiel-36-3
+3. therefore prophesy and say: Thus says the Lord GOD: because you have been ridiculed and hounded on all sides for becoming a possession for the remaining nations and have become a byword and a popular jeer, ^ezekiel-36-3
 
-4 therefore, mountains of Israel, hear the word of the Lord G OD: Thus says the Lord G OD to the mountains and hills, to the ravines and valleys, to the desolate ruins and abandoned cities, plundered and mocked by the nations remaining around you: ^ezekiel-36-4
+4. therefore, mountains of Israel, hear the word of the Lord G OD: Thus says the Lord G OD to the mountains and hills, to the ravines and valleys, to the desolate ruins and abandoned cities, plundered and mocked by the nations remaining around you: ^ezekiel-36-4
 
-5 therefore thus says the Lord G OD: Truly, with burning jealousy I speak against the remaining nations and against Edom; they all took possession of my land for plunder with wholehearted joy and utter contempt. ^ezekiel-36-5
+5. therefore thus says the Lord G OD: Truly, with burning jealousy I speak against the remaining nations and against Edom; they all took possession of my land for plunder with wholehearted joy and utter contempt. ^ezekiel-36-5
 
-6 Therefore, prophesy concerning the land of Israel and say to the mountains and hills, to the ravines and valleys: Thus says the Lord G OD: See! in my jealous fury I speak, because you endured the reproach of the nations. ^ezekiel-36-6
+6. Therefore, prophesy concerning the land of Israel and say to the mountains and hills, to the ravines and valleys: Thus says the Lord G OD: See! in my jealous fury I speak, because you endured the reproach of the nations. ^ezekiel-36-6
 
-7 Therefore, thus says the Lord G OD: I raise my hand and swear: the nations around you shall bear their own reproach. ^ezekiel-36-7
+7. Therefore, thus says the Lord G OD: I raise my hand and swear: the nations around you shall bear their own reproach. ^ezekiel-36-7
 
-8 But you, mountains of Israel, you will sprout branches and bear fruit for my people Israel, for they are coming soon. ^ezekiel-36-8
+8. But you, mountains of Israel, you will sprout branches and bear fruit for my people Israel, for they are coming soon. ^ezekiel-36-8
 
-9 Look! I am for you! I will turn my face toward you; you will be plowed and planted. ^ezekiel-36-9
+9. Look! I am for you! I will turn my face toward you; you will be plowed and planted. ^ezekiel-36-9
 
-10 Upon you I will multiply the whole house of Israel; cities shall be resettled and ruins rebuilt. ^ezekiel-36-10
+10. Upon you I will multiply the whole house of Israel; cities shall be resettled and ruins rebuilt. ^ezekiel-36-10
 
-11 Upon you I will multiply people and animals so they can multiply and be fruitful. I will resettle you as in the past, and make you more prosperous than at your beginning; then you shall know that I am the LORD. ^ezekiel-36-11
+11. Upon you I will multiply people and animals so they can multiply and be fruitful. I will resettle you as in the past, and make you more prosperous than at your beginning; then you shall know that I am the LORD. ^ezekiel-36-11
 
-12 Upon you I will have them walk, my people Israel. They shall possess you, and you shall be their heritage. Never again shall you rob them of their children. ^ezekiel-36-12
+12. Upon you I will have them walk, my people Israel. They shall possess you, and you shall be their heritage. Never again shall you rob them of their children. ^ezekiel-36-12
 
-13 Thus says the Lord G OD: Because they say of you, “You devour your own people, you rob your nation of its children,” ^ezekiel-36-13
+13. Thus says the Lord G OD: Because they say of you, “You devour your own people, you rob your nation of its children,” ^ezekiel-36-13
 
-14 therefore, you shall never again devour your people or rob your nation of its children—oracle of the Lord G OD. ^ezekiel-36-14
+14. therefore, you shall never again devour your people or rob your nation of its children—oracle of the Lord G OD. ^ezekiel-36-14
 
-15 I will no longer make you listen to the reproach of nations. You will never again endure insults from the peoples. Never again shall you rob your nation of its children—oracle of the Lord G OD. ^ezekiel-36-15
+15. I will no longer make you listen to the reproach of nations. You will never again endure insults from the peoples. Never again shall you rob your nation of its children—oracle of the Lord G OD. ^ezekiel-36-15
 
 **Regeneration of the People.**
 
-16 The word of the LORD came to me: ^ezekiel-36-16
+16. The word of the LORD came to me: ^ezekiel-36-16
 
-17 Son of man, when the house of Israel lived in its land, they defiled it with their behavior and their deeds. In my sight their behavior was like the impurity of a woman in menstruation. ^ezekiel-36-17
+17. Son of man, when the house of Israel lived in its land, they defiled it with their behavior and their deeds. In my sight their behavior was like the impurity of a woman in menstruation. ^ezekiel-36-17
 
-18 So I poured out my fury upon them for the blood they poured out on the ground and for the idols with which they defiled it. ^ezekiel-36-18
+18. So I poured out my fury upon them for the blood they poured out on the ground and for the idols with which they defiled it. ^ezekiel-36-18
 
-19 I scattered them among the nations, and they were dispersed through other lands; according to their behavior and their deeds I carried out judgment against them. ^ezekiel-36-19
+19. I scattered them among the nations, and they were dispersed through other lands; according to their behavior and their deeds I carried out judgment against them. ^ezekiel-36-19
 
-20 But when they came to the nations, where they went, they desecrated my holy name, for people said of them: “These are the people of the LORD, yet they had to leave their land.” ^ezekiel-36-20
+20. But when they came to the nations, where they went, they desecrated my holy name, for people said of them: “These are the people of the LORD, yet they had to leave their land.” ^ezekiel-36-20
 
-21 So I relented because of my holy name which the house of Israel desecrated among the nations to which they came. ^ezekiel-36-21
+21. So I relented because of my holy name which the house of Israel desecrated among the nations to which they came. ^ezekiel-36-21
 
-22 Therefore say to the house of Israel: Thus says the Lord G OD: Not for your sake do I act, house of Israel, but for the sake of my holy name, which you desecrated among the nations to which you came. ^ezekiel-36-22
+22. Therefore say to the house of Israel: Thus says the Lord G OD: Not for your sake do I act, house of Israel, but for the sake of my holy name, which you desecrated among the nations to which you came. ^ezekiel-36-22
 
-23 But I will show the holiness of my great name, desecrated among the nations, in whose midst you desecrated it. Then the nations shall know that I am the LORD —oracle of the Lord G OD —when through you I show my holiness before their very eyes. ^ezekiel-36-23
+23. But I will show the holiness of my great name, desecrated among the nations, in whose midst you desecrated it. Then the nations shall know that I am the LORD —oracle of the Lord G OD —when through you I show my holiness before their very eyes. ^ezekiel-36-23
 
-24 I will take you away from among the nations, gather you from all the lands, and bring you back to your own soil. ^ezekiel-36-24
+24. I will take you away from among the nations, gather you from all the lands, and bring you back to your own soil. ^ezekiel-36-24
 
-25 I will sprinkle clean water over you to make you clean; from all your impurities and from all your idols I will cleanse you. ^ezekiel-36-25
+25. I will sprinkle clean water over you to make you clean; from all your impurities and from all your idols I will cleanse you. ^ezekiel-36-25
 
-26 I will give you a new heart, and a new spirit I will put within you. I will remove the heart of stone from your flesh and give you a heart of flesh. ^ezekiel-36-26
+26. I will give you a new heart, and a new spirit I will put within you. I will remove the heart of stone from your flesh and give you a heart of flesh. ^ezekiel-36-26
 
-27 I will put my spirit within you so that you walk in my statutes, observe my ordinances, and keep them. ^ezekiel-36-27
+27. I will put my spirit within you so that you walk in my statutes, observe my ordinances, and keep them. ^ezekiel-36-27
 
-28 You will live in the land I gave to your ancestors; you will be my people, and I will be your God. ^ezekiel-36-28
+28. You will live in the land I gave to your ancestors; you will be my people, and I will be your God. ^ezekiel-36-28
 
-29 I will deliver you from all your impurities. I will summon the grain and make it plentiful; I will not send famine against you. ^ezekiel-36-29
+29. I will deliver you from all your impurities. I will summon the grain and make it plentiful; I will not send famine against you. ^ezekiel-36-29
 
-30 I will increase the fruit on your trees and the crops in your fields so that you no longer endure reproach from the nations because of famine. ^ezekiel-36-30
+30. I will increase the fruit on your trees and the crops in your fields so that you no longer endure reproach from the nations because of famine. ^ezekiel-36-30
 
-31 Then you will remember your evil behavior and your deeds that were not good; you will loathe yourselves for your sins and your abominations. ^ezekiel-36-31
+31. Then you will remember your evil behavior and your deeds that were not good; you will loathe yourselves for your sins and your abominations. ^ezekiel-36-31
 
-32 Not for your sake do I act—oracle of the Lord G OD. Let this be known to you! Be ashamed and humbled because of your behavior, house of Israel. ^ezekiel-36-32
+32. Not for your sake do I act—oracle of the Lord G OD. Let this be known to you! Be ashamed and humbled because of your behavior, house of Israel. ^ezekiel-36-32
 
-33 Thus says the Lord G OD: When I cleanse you of all your guilt, I will resettle the cities and the ruins will be rebuilt. ^ezekiel-36-33
+33. Thus says the Lord G OD: When I cleanse you of all your guilt, I will resettle the cities and the ruins will be rebuilt. ^ezekiel-36-33
 
-34 The desolate land will be tilled—once a wasteland in the eyes of every passerby. ^ezekiel-36-34
+34. The desolate land will be tilled—once a wasteland in the eyes of every passerby. ^ezekiel-36-34
 
-35 They will say, “This once-desolate land has become like the garden of Eden. The cities once ruined, laid waste and destroyed, are now resettled and fortified.” ^ezekiel-36-35
+35. They will say, “This once-desolate land has become like the garden of Eden. The cities once ruined, laid waste and destroyed, are now resettled and fortified.” ^ezekiel-36-35
 
-36 Then the surrounding nations that remain shall know that I, the LORD, have rebuilt what was destroyed and replanted what was desolate. I, the LORD, have spoken: I will do it. ^ezekiel-36-36
+36. Then the surrounding nations that remain shall know that I, the LORD, have rebuilt what was destroyed and replanted what was desolate. I, the LORD, have spoken: I will do it. ^ezekiel-36-36
 
-37 Thus says the Lord G OD: This also I will be persuaded to do for the house of Israel: to multiply them like sheep. ^ezekiel-36-37
+37. Thus says the Lord G OD: This also I will be persuaded to do for the house of Israel: to multiply them like sheep. ^ezekiel-36-37
 
-38 Like sheep for sacrifice, like the sheep of Jerusalem on its feast days, the ruined cities shall be filled with flocks of people; then they shall know that I am the LORD. ^ezekiel-36-38
+38. Like sheep for sacrifice, like the sheep of Jerusalem on its feast days, the ruined cities shall be filled with flocks of people; then they shall know that I am the LORD. ^ezekiel-36-38
 
 \* (36:13) You devour your own people: i.e., the land destroys its own population; this phrase also occurs in [Nm 13:32], where Israelite spies describe Canaan as “a land that devours its inhabitants.”
 

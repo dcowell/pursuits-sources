@@ -20,59 +20,59 @@ description: 1 Timothy, Chapter 5
 
 ## Chapter 5
 
-1 Do not rebuke an older man, but appeal to him as a father. Treat younger men as brothers, ^1-timothy-05-1
+1. Do not rebuke an older man, but appeal to him as a father. Treat younger men as brothers, ^1-timothy-05-1
 
-2 older women as mothers, and younger women as sisters with complete purity. ^1-timothy-05-2
+2. older women as mothers, and younger women as sisters with complete purity. ^1-timothy-05-2
 
 **Rules for Widows.**
 
-3 Honor widows who are truly widows. ^1-timothy-05-3
+3. Honor widows who are truly widows. ^1-timothy-05-3
 
-4 But if a widow has children or grandchildren, let these first learn to perform their religious duty to their own family and to make recompense to their parents, for this is pleasing to God. ^1-timothy-05-4
+4. But if a widow has children or grandchildren, let these first learn to perform their religious duty to their own family and to make recompense to their parents, for this is pleasing to God. ^1-timothy-05-4
 
-5 The real widow, who is all alone, has set her hope on God and continues in supplications and prayers night and day. ^1-timothy-05-5
+5. The real widow, who is all alone, has set her hope on God and continues in supplications and prayers night and day. ^1-timothy-05-5
 
-6 But the one who is self-indulgent is dead while she lives. ^1-timothy-05-6
+6. But the one who is self-indulgent is dead while she lives. ^1-timothy-05-6
 
-7 Command this, so that they may be irreproachable. ^1-timothy-05-7
+7. Command this, so that they may be irreproachable. ^1-timothy-05-7
 
-8 And whoever does not provide for relatives and especially family members has denied the faith and is worse than an unbeliever. ^1-timothy-05-8
+8. And whoever does not provide for relatives and especially family members has denied the faith and is worse than an unbeliever. ^1-timothy-05-8
 
-9 Let a widow be enrolled if she is not less than sixty years old, married only once, ^1-timothy-05-9
+9. Let a widow be enrolled if she is not less than sixty years old, married only once, ^1-timothy-05-9
 
-10 with a reputation for good works, namely, that she has raised children, practiced hospitality, washed the feet of the holy ones, helped those in distress, involved herself in every good work. ^1-timothy-05-10
+10. with a reputation for good works, namely, that she has raised children, practiced hospitality, washed the feet of the holy ones, helped those in distress, involved herself in every good work. ^1-timothy-05-10
 
-11 But exclude younger widows, for when their sensuality estranges them from Christ, they want to marry ^1-timothy-05-11
+11. But exclude younger widows, for when their sensuality estranges them from Christ, they want to marry ^1-timothy-05-11
 
-12 and will incur condemnation for breaking their first pledge. ^1-timothy-05-12
+12. and will incur condemnation for breaking their first pledge. ^1-timothy-05-12
 
-13 And furthermore, they learn to be idlers, going about from house to house, and not only idlers but gossips and busybodies as well, talking about things that ought not to be mentioned. ^1-timothy-05-13
+13. And furthermore, they learn to be idlers, going about from house to house, and not only idlers but gossips and busybodies as well, talking about things that ought not to be mentioned. ^1-timothy-05-13
 
-14 So I would like younger widows to marry, have children, and manage a home, so as to give the adversary no pretext for maligning us. ^1-timothy-05-14
+14. So I would like younger widows to marry, have children, and manage a home, so as to give the adversary no pretext for maligning us. ^1-timothy-05-14
 
-15 For some have already turned away to follow Satan. ^1-timothy-05-15
+15. For some have already turned away to follow Satan. ^1-timothy-05-15
 
-16 If any woman believer has widowed relatives, she must assist them; the church is not to be burdened, so that it will be able to help those who are truly widows. ^1-timothy-05-16
+16. If any woman believer has widowed relatives, she must assist them; the church is not to be burdened, so that it will be able to help those who are truly widows. ^1-timothy-05-16
 
 **Rules for Presbyters.**
 
-17 Presbyters who preside well deserve double honor, especially those who toil in preaching and teaching. ^1-timothy-05-17
+17. Presbyters who preside well deserve double honor, especially those who toil in preaching and teaching. ^1-timothy-05-17
 
-18 For the scripture says, “You shall not muzzle an ox when it is threshing,” and, “A worker deserves his pay.” ^1-timothy-05-18
+18. For the scripture says, “You shall not muzzle an ox when it is threshing,” and, “A worker deserves his pay.” ^1-timothy-05-18
 
-19 Do not accept an accusation against a presbyter unless it is supported by two or three witnesses. ^1-timothy-05-19
+19. Do not accept an accusation against a presbyter unless it is supported by two or three witnesses. ^1-timothy-05-19
 
-20 Reprimand publicly those who do sin, so that the rest also will be afraid. ^1-timothy-05-20
+20. Reprimand publicly those who do sin, so that the rest also will be afraid. ^1-timothy-05-20
 
-21 I charge you before God and Christ Jesus and the elect angels to keep these rules without prejudice, doing nothing out of favoritism. ^1-timothy-05-21
+21. I charge you before God and Christ Jesus and the elect angels to keep these rules without prejudice, doing nothing out of favoritism. ^1-timothy-05-21
 
-22 Do not lay hands too readily on anyone, and do not share in another’s sins. Keep yourself pure. ^1-timothy-05-22
+22. Do not lay hands too readily on anyone, and do not share in another’s sins. Keep yourself pure. ^1-timothy-05-22
 
-23 Stop drinking only water, but have a little wine for the sake of your stomach and your frequent illnesses. ^1-timothy-05-23
+23. Stop drinking only water, but have a little wine for the sake of your stomach and your frequent illnesses. ^1-timothy-05-23
 
-24 Some people’s sins are public, preceding them to judgment; but other people are followed by their sins. ^1-timothy-05-24
+24. Some people’s sins are public, preceding them to judgment; but other people are followed by their sins. ^1-timothy-05-24
 
-25 Similarly, good works are also public; and even those that are not cannot remain hidden. ^1-timothy-05-25
+25. Similarly, good works are also public; and even those that are not cannot remain hidden. ^1-timothy-05-25
 
 \* (5:1] – [16) After a few words of general advice based on common sense ([1 Tm 5:1] – [2]), the letter takes up, in its several aspects, the subject of widows. The first responsibility for their care belongs to the family circle, not to the Christian community as such ([1 Tm 5:3] – [4], [16]). The widow left without the aid of relatives may benefit the community by her prayer, and the community should consider her material sustenance its responsibility ([1 Tm 5:5] – [8]). Widows who wish to work directly for the Christian community should not be accepted unless they are well beyond the probability of marriage, i.e., sixty years of age, married only once, and with a reputation for good works ([1 Tm 5:9] – [10]). Younger widows are apt to be troublesome and should be encouraged to remarry ([1 Tm 5:11] – [15]).
 

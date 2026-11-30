@@ -24,23 +24,23 @@ A song of ascents.
 
 ### I
 
-1 Out of the depths I call to you, LORD; ^psalm-130-1
+1. Out of the depths I call to you, LORD; ^psalm-130-1
 
-2 Lord, hear my cry!<br>May your ears be attentive<br>to my cry for mercy. ^psalm-130-2
+2. Lord, hear my cry!<br>May your ears be attentive<br>to my cry for mercy. ^psalm-130-2
 
-3 If you, LORD, keep account of sins,<br>Lord, who can stand? ^psalm-130-3
+3. If you, LORD, keep account of sins,<br>Lord, who can stand? ^psalm-130-3
 
-4 But with you is forgiveness<br>and so you are revered. ^psalm-130-4
+4. But with you is forgiveness<br>and so you are revered. ^psalm-130-4
 
 ### II
 
-5 I wait for the LORD,<br>my soul waits<br>and I hope for his word. ^psalm-130-5
+5. I wait for the LORD,<br>my soul waits<br>and I hope for his word. ^psalm-130-5
 
-6 My soul looks for the Lord<br>more than sentinels for daybreak.<br>More than sentinels for daybreak, ^psalm-130-6
+6. My soul looks for the Lord<br>more than sentinels for daybreak.<br>More than sentinels for daybreak, ^psalm-130-6
 
-7 let Israel hope in the LORD,<br>For with the LORD is mercy,<br>with him is plenteous redemption, ^psalm-130-7
+7. let Israel hope in the LORD,<br>For with the LORD is mercy,<br>with him is plenteous redemption, ^psalm-130-7
 
-8 And he will redeem Israel<br>from all its sins. ^psalm-130-8
+8. And he will redeem Israel<br>from all its sins. ^psalm-130-8
 
 \* (Psalm 130) This lament, a Penitential Psalm, is the *De profundis* used in liturgical prayers for the faithful departed. In deep sorrow the psalmist cries to God ([Ps 130:1] – [2]), asking for mercy ([Ps 130:3] – [4]). The psalmist’s trust ([Ps 130:5] – [6]) becomes a model for the people ([Ps 130:7] – [8]).
 

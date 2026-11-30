@@ -20,11 +20,11 @@ description: Psalms, Psalm 133
 
 ## A Vision of a Blessed Community
 
-1 A song of ascents. Of David.<br>How good and how pleasant it is,<br>when brothers dwell together as one! ^psalm-133-1
+1. A song of ascents. Of David.<br>How good and how pleasant it is,<br>when brothers dwell together as one! ^psalm-133-1
 
-2 Like fine oil on the head,<br>running down upon the beard,<br>Upon the beard of Aaron,<br>upon the collar of his robe. ^psalm-133-2
+2. Like fine oil on the head,<br>running down upon the beard,<br>Upon the beard of Aaron,<br>upon the collar of his robe. ^psalm-133-2
 
-3 Like dew of Hermon coming down<br>upon the mountains of Zion.<br>There the LORD has decreed a blessing,<br>life for evermore! ^psalm-133-3
+3. Like dew of Hermon coming down<br>upon the mountains of Zion.<br>There the LORD has decreed a blessing,<br>life for evermore! ^psalm-133-3
 
 \* (Psalm 133) A benediction over a peaceful community, most probably the people Israel, but appropriate too for Israelite families ([Ps 133:1]). The history of Israel, whether of its ancestors in the Book of Genesis or of later periods, was a history of distinct groups struggling to live in unity. Here that unity is declared blessed, like the holy oils upon the priest Aaron or the dew of the rainless summer that waters the crops ([Ps 133:2] – [3]).
 

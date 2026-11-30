@@ -20,53 +20,53 @@ description: Proverbs, Chapter 18
 
 ## Chapter 18
 
-1 One who is alienated seeks a pretext,<br>with all persistence picks a quarrel. ^proverbs-18-1
+1. One who is alienated seeks a pretext,<br>with all persistence picks a quarrel. ^proverbs-18-1
 
-2 Fools take no delight in understanding,<br>but only in displaying what they think. ^proverbs-18-2
+2. Fools take no delight in understanding,<br>but only in displaying what they think. ^proverbs-18-2
 
-3 With wickedness comes contempt,<br>and with disgrace, scorn. ^proverbs-18-3
+3. With wickedness comes contempt,<br>and with disgrace, scorn. ^proverbs-18-3
 
-4 The words of one’s mouth are deep waters,<br>the spring of wisdom, a running brook. ^proverbs-18-4
+4. The words of one’s mouth are deep waters,<br>the spring of wisdom, a running brook. ^proverbs-18-4
 
-5 It is not good to favor the guilty,<br>nor to reject the claim of the just. ^proverbs-18-5
+5. It is not good to favor the guilty,<br>nor to reject the claim of the just. ^proverbs-18-5
 
-6 The lips of fools walk into a fight,<br>and their mouths are asking for a beating. ^proverbs-18-6
+6. The lips of fools walk into a fight,<br>and their mouths are asking for a beating. ^proverbs-18-6
 
-7 The mouths of fools are their ruin;<br>their lips are a deadly snare. ^proverbs-18-7
+7. The mouths of fools are their ruin;<br>their lips are a deadly snare. ^proverbs-18-7
 
-8 The words of a talebearer are like dainty morsels:<br>they sink into one’s inmost being. ^proverbs-18-8
+8. The words of a talebearer are like dainty morsels:<br>they sink into one’s inmost being. ^proverbs-18-8
 
-9 Those slack in their work<br>are kin to the destroyer. ^proverbs-18-9
+9. Those slack in their work<br>are kin to the destroyer. ^proverbs-18-9
 
-10 The name of the LORD is a strong tower;<br>the just run to it and are safe. ^proverbs-18-10
+10. The name of the LORD is a strong tower;<br>the just run to it and are safe. ^proverbs-18-10
 
-11 The wealth of the rich is their strong city;<br>they fancy it a high wall. ^proverbs-18-11
+11. The wealth of the rich is their strong city;<br>they fancy it a high wall. ^proverbs-18-11
 
-12 Before disaster the heart is haughty,<br>but before honor is humility. ^proverbs-18-12
+12. Before disaster the heart is haughty,<br>but before honor is humility. ^proverbs-18-12
 
-13 Whoever answers before listening,<br>theirs is folly and shame. ^proverbs-18-13
+13. Whoever answers before listening,<br>theirs is folly and shame. ^proverbs-18-13
 
-14 One’s spirit supports one when ill,<br>but a broken spirit who can bear? ^proverbs-18-14
+14. One’s spirit supports one when ill,<br>but a broken spirit who can bear? ^proverbs-18-14
 
-15 The heart of the intelligent acquires knowledge,<br>and the ear of the wise seeks knowledge. ^proverbs-18-15
+15. The heart of the intelligent acquires knowledge,<br>and the ear of the wise seeks knowledge. ^proverbs-18-15
 
-16 Gifts clear the way for people,<br>winning access to the great. ^proverbs-18-16
+16. Gifts clear the way for people,<br>winning access to the great. ^proverbs-18-16
 
-17 Those who plead the case first seem to be in the right;<br>then the opponent comes and cross-examines them. ^proverbs-18-17
+17. Those who plead the case first seem to be in the right;<br>then the opponent comes and cross-examines them. ^proverbs-18-17
 
-18 The lot puts an end to disputes,<br>and decides a controversy between the mighty. ^proverbs-18-18
+18. The lot puts an end to disputes,<br>and decides a controversy between the mighty. ^proverbs-18-18
 
-19 A brother offended is more unyielding than a stronghold;<br>such strife is more daunting than castle gates. ^proverbs-18-19
+19. A brother offended is more unyielding than a stronghold;<br>such strife is more daunting than castle gates. ^proverbs-18-19
 
-20 With the fruit of one’s mouth one’s belly is filled,<br>with the produce of one’s lips one is sated. ^proverbs-18-20
+20. With the fruit of one’s mouth one’s belly is filled,<br>with the produce of one’s lips one is sated. ^proverbs-18-20
 
-21 Death and life are in the power of the tongue;<br>those who choose one shall eat its fruit. ^proverbs-18-21
+21. Death and life are in the power of the tongue;<br>those who choose one shall eat its fruit. ^proverbs-18-21
 
-22 To find a wife is to find happiness,<br>a favor granted by the LORD. ^proverbs-18-22
+22. To find a wife is to find happiness,<br>a favor granted by the LORD. ^proverbs-18-22
 
-23 The poor implore,<br>but the rich answer harshly. ^proverbs-18-23
+23. The poor implore,<br>but the rich answer harshly. ^proverbs-18-23
 
-24 There are friends who bring ruin,<br>but there are true friends more loyal than a brother. ^proverbs-18-24
+24. There are friends who bring ruin,<br>but there are true friends more loyal than a brother. ^proverbs-18-24
 
 \* (18:2) One grows in wisdom by listening to others, but fools take delight in expounding the contents of their minds.
 

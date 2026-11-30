@@ -20,71 +20,71 @@ description: Jeremiah, Chapter 22
 
 ## Chapter 22
 
-1 Thus says the LORD: Go down to the palace of the king of Judah and there deliver this word: ^jeremiah-22-1
+1. Thus says the LORD: Go down to the palace of the king of Judah and there deliver this word: ^jeremiah-22-1
 
-2 You shall say: Listen to the word of the LORD, king of Judah, who sit on the throne of David, you, your ministers, and your people who enter by these gates! ^jeremiah-22-2
+2. You shall say: Listen to the word of the LORD, king of Judah, who sit on the throne of David, you, your ministers, and your people who enter by these gates! ^jeremiah-22-2
 
-3 Thus says the LORD: Do what is right and just. Rescue the victims from the hand of their oppressors. Do not wrong or oppress the resident alien, the orphan, or the widow, and do not shed innocent blood in this place. ^jeremiah-22-3
+3. Thus says the LORD: Do what is right and just. Rescue the victims from the hand of their oppressors. Do not wrong or oppress the resident alien, the orphan, or the widow, and do not shed innocent blood in this place. ^jeremiah-22-3
 
-4 If you carry out these commands, kings who succeed to the throne of David will continue to enter the gates of this house, riding in chariots or mounted on horses, with their ministers, and their people. ^jeremiah-22-4
+4. If you carry out these commands, kings who succeed to the throne of David will continue to enter the gates of this house, riding in chariots or mounted on horses, with their ministers, and their people. ^jeremiah-22-4
 
-5 But if you do not obey these commands, I swear by myself—oracle of the LORD: this house shall become rubble. ^jeremiah-22-5
+5. But if you do not obey these commands, I swear by myself—oracle of the LORD: this house shall become rubble. ^jeremiah-22-5
 
-6 For thus says the LORD concerning the house of the king of Judah:<br>Though you be to me like Gilead,<br>like the peak of Lebanon,<br>I swear I shall turn you into a waste,<br>with cities uninhabited. ^jeremiah-22-6
+6. For thus says the LORD concerning the house of the king of Judah:<br>Though you be to me like Gilead,<br>like the peak of Lebanon,<br>I swear I shall turn you into a waste,<br>with cities uninhabited. ^jeremiah-22-6
 
-7 Against you I will send destroyers,<br>each with their tools:<br>They shall cut down your choice cedars,<br>and cast them into the fire. ^jeremiah-22-7
+7. Against you I will send destroyers,<br>each with their tools:<br>They shall cut down your choice cedars,<br>and cast them into the fire. ^jeremiah-22-7
 
-8 Many nations will pass by this city and ask one another: “Why has the LORD done this to so great a city?” ^jeremiah-22-8
+8. Many nations will pass by this city and ask one another: “Why has the LORD done this to so great a city?” ^jeremiah-22-8
 
-9 And they will be told: “Because they have deserted their covenant with the LORD, their God, by worshiping and serving other gods.” ^jeremiah-22-9
+9. And they will be told: “Because they have deserted their covenant with the LORD, their God, by worshiping and serving other gods.” ^jeremiah-22-9
 
 ### Jehoahaz
 
-10 Do not weep for him who is dead,<br>nor mourn for him!<br>Weep rather for him who is going away;<br>never again to see<br>the land of his birth. ^jeremiah-22-10
+10. Do not weep for him who is dead,<br>nor mourn for him!<br>Weep rather for him who is going away;<br>never again to see<br>the land of his birth. ^jeremiah-22-10
 
-11 Thus says the LORD concerning Shallum, son of Josiah, king of Judah, his father’s successor, who left this place: He shall never return, ^jeremiah-22-11
+11. Thus says the LORD concerning Shallum, son of Josiah, king of Judah, his father’s successor, who left this place: He shall never return, ^jeremiah-22-11
 
-12 but in the place where they exiled him, there he shall die; he shall never see this land again. ^jeremiah-22-12
+12. but in the place where they exiled him, there he shall die; he shall never see this land again. ^jeremiah-22-12
 
 ### Jehoiakim
 
-13 Woe to him who builds his house on wrongdoing,<br>his roof-chambers on injustice;<br>Who works his neighbors without pay,<br>and gives them no wages. ^jeremiah-22-13
+13. Woe to him who builds his house on wrongdoing,<br>his roof-chambers on injustice;<br>Who works his neighbors without pay,<br>and gives them no wages. ^jeremiah-22-13
 
-14 Who says, “I will build myself a spacious house,<br>with airy rooms,”<br>Who cuts out windows for it,<br>panels it with cedar,<br>and paints it with vermilion. ^jeremiah-22-14
+14. Who says, “I will build myself a spacious house,<br>with airy rooms,”<br>Who cuts out windows for it,<br>panels it with cedar,<br>and paints it with vermilion. ^jeremiah-22-14
 
-15 Must you prove your rank among kings<br>by competing with them in cedar?<br>Did not your father eat and drink,<br>And act justly and righteously?<br>Then he prospered. ^jeremiah-22-15
+15. Must you prove your rank among kings<br>by competing with them in cedar?<br>Did not your father eat and drink,<br>And act justly and righteously?<br>Then he prospered. ^jeremiah-22-15
 
-16 Because he dispensed justice to the weak and the poor,<br>he prospered.<br>Is this not to know me?—<br>oracle of the LORD. ^jeremiah-22-16
+16. Because he dispensed justice to the weak and the poor,<br>he prospered.<br>Is this not to know me?—<br>oracle of the LORD. ^jeremiah-22-16
 
-17 But your eyes and heart are set on nothing<br>except your own gain,<br>On shedding innocent blood<br>and practicing oppression and extortion. ^jeremiah-22-17
+17. But your eyes and heart are set on nothing<br>except your own gain,<br>On shedding innocent blood<br>and practicing oppression and extortion. ^jeremiah-22-17
 
-18 Therefore, thus says the LORD concerning Jehoiakim, son of Josiah, king of Judah:<br>They shall not lament him,<br>“Alas! my brother”; “Alas! sister.”<br>They shall not lament him,<br>“Alas, Lord! alas, Majesty!” ^jeremiah-22-18
+18. Therefore, thus says the LORD concerning Jehoiakim, son of Josiah, king of Judah:<br>They shall not lament him,<br>“Alas! my brother”; “Alas! sister.”<br>They shall not lament him,<br>“Alas, Lord! alas, Majesty!” ^jeremiah-22-18
 
-19 The burial of a donkey he shall be given,<br>dragged forth and cast out<br>beyond the gates of Jerusalem. ^jeremiah-22-19
+19. The burial of a donkey he shall be given,<br>dragged forth and cast out<br>beyond the gates of Jerusalem. ^jeremiah-22-19
 
 ### Jeconiah
 
-20 Climb Lebanon and cry out,<br>in Bashan lift up your voice;<br>Cry out from Abarim,<br>for all your lovers are crushed. ^jeremiah-22-20
+20. Climb Lebanon and cry out,<br>in Bashan lift up your voice;<br>Cry out from Abarim,<br>for all your lovers are crushed. ^jeremiah-22-20
 
-21 I spoke to you when you were secure,<br>but you answered, “I will not listen.”<br>This has been your way from your youth,<br>not to listen to my voice. ^jeremiah-22-21
+21. I spoke to you when you were secure,<br>but you answered, “I will not listen.”<br>This has been your way from your youth,<br>not to listen to my voice. ^jeremiah-22-21
 
-22 The wind shall shepherd all your shepherds,<br>your lovers shall go into exile.<br>Surely then you shall be ashamed and confounded<br>because of all your wickedness. ^jeremiah-22-22
+22. The wind shall shepherd all your shepherds,<br>your lovers shall go into exile.<br>Surely then you shall be ashamed and confounded<br>because of all your wickedness. ^jeremiah-22-22
 
-23 You who dwell on Lebanon,<br>who nest in the cedars,<br>How you shall groan when pains come upon you,<br>like the pangs of a woman in childbirth! ^jeremiah-22-23
+23. You who dwell on Lebanon,<br>who nest in the cedars,<br>How you shall groan when pains come upon you,<br>like the pangs of a woman in childbirth! ^jeremiah-22-23
 
-24 As I live—oracle of the LORD —even if you, Coniah, son of Jehoiakim, king of Judah, were a signet ring on my right hand, I would snatch you off. ^jeremiah-22-24
+24. As I live—oracle of the LORD —even if you, Coniah, son of Jehoiakim, king of Judah, were a signet ring on my right hand, I would snatch you off. ^jeremiah-22-24
 
-25 I will hand you over to those who seek your life, to those you dread: Nebuchadnezzar, king of Babylon, and the Chaldeans. ^jeremiah-22-25
+25. I will hand you over to those who seek your life, to those you dread: Nebuchadnezzar, king of Babylon, and the Chaldeans. ^jeremiah-22-25
 
-26 I will cast you out, you and the mother who bore you, into a land different from the land of your birth; and there you will die; ^jeremiah-22-26
+26. I will cast you out, you and the mother who bore you, into a land different from the land of your birth; and there you will die; ^jeremiah-22-26
 
-27 Neither shall return to the land for which they yearn. ^jeremiah-22-27
+27. Neither shall return to the land for which they yearn. ^jeremiah-22-27
 
-28 Is this man Coniah a thing despised, to be broken,<br>a vessel that no one wants?<br>Why are he and his offspring cast out?<br>why thrown into a land they do not know? ^jeremiah-22-28
+28. Is this man Coniah a thing despised, to be broken,<br>a vessel that no one wants?<br>Why are he and his offspring cast out?<br>why thrown into a land they do not know? ^jeremiah-22-28
 
-29 O land, land, land,<br>hear the word of the LORD — ^jeremiah-22-29
+29. O land, land, land,<br>hear the word of the LORD — ^jeremiah-22-29
 
-30 Thus says the LORD:<br>Write this man down as childless,<br>a man who will never prosper in his life!<br>Nor shall any of his descendants prosper,<br>to sit upon the throne of David,<br>to rule again over Judah. ^jeremiah-22-30
+30. Thus says the LORD:<br>Write this man down as childless,<br>a man who will never prosper in his life!<br>Nor shall any of his descendants prosper,<br>to sit upon the throne of David,<br>to rule again over Judah. ^jeremiah-22-30
 
 \* (22:10) Him who is dead: Josiah. His successor, Jehoahaz, was deported by Pharaoh Neco to Egypt, where he died ([[2-kings-23|2 Kgs 23]]:33 – [34]).
 

@@ -20,113 +20,113 @@ description: Deuteronomy, Chapter 32
 
 ## Chapter 32
 
-1 Give ear, O heavens, and let me speak;<br>let the earth hear the words of my mouth! ^deuteronomy-32-1
+1. Give ear, O heavens, and let me speak;<br>let the earth hear the words of my mouth! ^deuteronomy-32-1
 
-2 May my teaching soak in like the rain,<br>and my utterance drench like the dew,<br>Like a downpour upon the grass,<br>like a shower upon the crops. ^deuteronomy-32-2
+2. May my teaching soak in like the rain,<br>and my utterance drench like the dew,<br>Like a downpour upon the grass,<br>like a shower upon the crops. ^deuteronomy-32-2
 
-3 For I will proclaim the name of the LORD,<br>praise the greatness of our God! ^deuteronomy-32-3
+3. For I will proclaim the name of the LORD,<br>praise the greatness of our God! ^deuteronomy-32-3
 
-4 The Rock—how faultless are his deeds,<br>how right all his ways!<br>A faithful God, without deceit,<br>just and upright is he! ^deuteronomy-32-4
+4. The Rock—how faultless are his deeds,<br>how right all his ways!<br>A faithful God, without deceit,<br>just and upright is he! ^deuteronomy-32-4
 
-5 Yet his degenerate children have treated him basely,<br>a twisted and crooked generation! ^deuteronomy-32-5
+5. Yet his degenerate children have treated him basely,<br>a twisted and crooked generation! ^deuteronomy-32-5
 
-6 Is this how you repay the LORD,<br>so foolish and unwise a people?<br>Is he not your father who begot you,<br>the one who made and established you? ^deuteronomy-32-6
+6. Is this how you repay the LORD,<br>so foolish and unwise a people?<br>Is he not your father who begot you,<br>the one who made and established you? ^deuteronomy-32-6
 
-7 Remember the days of old,<br>consider the years of generations past.<br>Ask your father, he will inform you,<br>your elders, they will tell you: ^deuteronomy-32-7
+7. Remember the days of old,<br>consider the years of generations past.<br>Ask your father, he will inform you,<br>your elders, they will tell you: ^deuteronomy-32-7
 
-8 When the Most High allotted each nation its heritage,<br>when he separated out human beings,<br>He set up the boundaries of the peoples<br>after the number of the divine beings; ^deuteronomy-32-8
+8. When the Most High allotted each nation its heritage,<br>when he separated out human beings,<br>He set up the boundaries of the peoples<br>after the number of the divine beings; ^deuteronomy-32-8
 
-9 But the LORD’s portion was his people;<br>his allotted share was Jacob. ^deuteronomy-32-9
+9. But the LORD’s portion was his people;<br>his allotted share was Jacob. ^deuteronomy-32-9
 
-10 He found them in a wilderness,<br>a wasteland of howling desert.<br>He shielded them, cared for them,<br>guarded them as the apple of his eye. ^deuteronomy-32-10
+10. He found them in a wilderness,<br>a wasteland of howling desert.<br>He shielded them, cared for them,<br>guarded them as the apple of his eye. ^deuteronomy-32-10
 
-11 As an eagle incites its nestlings,<br>hovering over its young,<br>So he spread his wings, took them,<br>bore them upon his pinions. ^deuteronomy-32-11
+11. As an eagle incites its nestlings,<br>hovering over its young,<br>So he spread his wings, took them,<br>bore them upon his pinions. ^deuteronomy-32-11
 
-12 The LORD alone guided them,<br>no foreign god was with them. ^deuteronomy-32-12
+12. The LORD alone guided them,<br>no foreign god was with them. ^deuteronomy-32-12
 
-13 He had them mount the summits of the land,<br>fed them the produce of its fields;<br>He suckled them with honey from the crags<br>and olive oil from the flinty rock; ^deuteronomy-32-13
+13. He had them mount the summits of the land,<br>fed them the produce of its fields;<br>He suckled them with honey from the crags<br>and olive oil from the flinty rock; ^deuteronomy-32-13
 
-14 Butter from cows and milk from sheep,<br>with the best of lambs;<br>Bashan bulls and goats,<br>with the cream of finest wheat;<br>and the foaming blood of grapes you drank. ^deuteronomy-32-14
+14. Butter from cows and milk from sheep,<br>with the best of lambs;<br>Bashan bulls and goats,<br>with the cream of finest wheat;<br>and the foaming blood of grapes you drank. ^deuteronomy-32-14
 
-15 So Jacob ate and was satisfied,<br>Jeshurun grew fat and kicked;<br>you became fat and gross and gorged.<br>They forsook the God who made them<br>and scorned the Rock of their salvation. ^deuteronomy-32-15
+15. So Jacob ate and was satisfied,<br>Jeshurun grew fat and kicked;<br>you became fat and gross and gorged.<br>They forsook the God who made them<br>and scorned the Rock of their salvation. ^deuteronomy-32-15
 
-16 With strange gods they incited him,<br>with abominations provoked him to anger. ^deuteronomy-32-16
+16. With strange gods they incited him,<br>with abominations provoked him to anger. ^deuteronomy-32-16
 
-17 They sacrificed to demons, to “no-gods,”<br>to gods they had never known,<br>Newcomers from afar,<br>before whom your ancestors had never trembled. ^deuteronomy-32-17
+17. They sacrificed to demons, to “no-gods,”<br>to gods they had never known,<br>Newcomers from afar,<br>before whom your ancestors had never trembled. ^deuteronomy-32-17
 
-18 You were unmindful of the Rock that begot you,<br>you forgot the God who gave you birth. ^deuteronomy-32-18
+18. You were unmindful of the Rock that begot you,<br>you forgot the God who gave you birth. ^deuteronomy-32-18
 
-19 The LORD saw and was filled with loathing,<br>provoked by his sons and daughters. ^deuteronomy-32-19
+19. The LORD saw and was filled with loathing,<br>provoked by his sons and daughters. ^deuteronomy-32-19
 
-20 He said, I will hide my face from them,<br>and see what becomes of them.<br>For they are a fickle generation,<br>children with no loyalty in them! ^deuteronomy-32-20
+20. He said, I will hide my face from them,<br>and see what becomes of them.<br>For they are a fickle generation,<br>children with no loyalty in them! ^deuteronomy-32-20
 
-21 Since they have incited me with a “no-god,”<br>and provoked me with their empty idols,<br>I will incite them with a “no-people”;<br>with a foolish nation I will provoke them. ^deuteronomy-32-21
+21. Since they have incited me with a “no-god,”<br>and provoked me with their empty idols,<br>I will incite them with a “no-people”;<br>with a foolish nation I will provoke them. ^deuteronomy-32-21
 
-22 For by my wrath a fire is kindled<br>that has raged to the depths of Sheol,<br>It has consumed the earth with its yield,<br>and set on fire the foundations of the mountains. ^deuteronomy-32-22
+22. For by my wrath a fire is kindled<br>that has raged to the depths of Sheol,<br>It has consumed the earth with its yield,<br>and set on fire the foundations of the mountains. ^deuteronomy-32-22
 
-23 I will heap evils upon them<br>and exhaust all my arrows against them: ^deuteronomy-32-23
+23. I will heap evils upon them<br>and exhaust all my arrows against them: ^deuteronomy-32-23
 
-24 Emaciating hunger and consuming fever<br>and bitter pestilence,<br>And the teeth of wild beasts I will send among them,<br>with the venom of reptiles gliding in the dust. ^deuteronomy-32-24
+24. Emaciating hunger and consuming fever<br>and bitter pestilence,<br>And the teeth of wild beasts I will send among them,<br>with the venom of reptiles gliding in the dust. ^deuteronomy-32-24
 
-25 Out in the street the sword shall bereave,<br>and at home the terror<br>For the young man and the young woman alike,<br>the nursing babe as well as the gray beard. ^deuteronomy-32-25
+25. Out in the street the sword shall bereave,<br>and at home the terror<br>For the young man and the young woman alike,<br>the nursing babe as well as the gray beard. ^deuteronomy-32-25
 
-26 I said: I will make an end of them<br>and blot out their name from human memory, ^deuteronomy-32-26
+26. I said: I will make an end of them<br>and blot out their name from human memory, ^deuteronomy-32-26
 
-27 Had I not feared the provocation by the enemy,<br>that their foes might misunderstand,<br>And say, “Our own hand won the victory;<br>the LORD had nothing to do with any of it.” ^deuteronomy-32-27
+27. Had I not feared the provocation by the enemy,<br>that their foes might misunderstand,<br>And say, “Our own hand won the victory;<br>the LORD had nothing to do with any of it.” ^deuteronomy-32-27
 
-28 For they are a nation devoid of reason,<br>having no understanding. ^deuteronomy-32-28
+28. For they are a nation devoid of reason,<br>having no understanding. ^deuteronomy-32-28
 
-29 If they had insight they would realize this,<br>they would understand their end: ^deuteronomy-32-29
+29. If they had insight they would realize this,<br>they would understand their end: ^deuteronomy-32-29
 
-30 “How could one rout a thousand,<br>or two put ten thousand to flight,<br>Unless it was because their Rock sold them,<br>the LORD delivered them up?” ^deuteronomy-32-30
+30. “How could one rout a thousand,<br>or two put ten thousand to flight,<br>Unless it was because their Rock sold them,<br>the LORD delivered them up?” ^deuteronomy-32-30
 
-31 Indeed, their “rock” is not like our Rock;<br>our enemies are fools. ^deuteronomy-32-31
+31. Indeed, their “rock” is not like our Rock;<br>our enemies are fools. ^deuteronomy-32-31
 
-32 For their vine is from the vine of Sodom,<br>from the vineyards of Gomorrah.<br>Their grapes are grapes of poison,<br>and their clusters are bitter. ^deuteronomy-32-32
+32. For their vine is from the vine of Sodom,<br>from the vineyards of Gomorrah.<br>Their grapes are grapes of poison,<br>and their clusters are bitter. ^deuteronomy-32-32
 
-33 Their wine is the venom of serpents,<br>the cruel poison of vipers. ^deuteronomy-32-33
+33. Their wine is the venom of serpents,<br>the cruel poison of vipers. ^deuteronomy-32-33
 
-34 Is not this stored up with me,<br>sealed up in my storehouses? ^deuteronomy-32-34
+34. Is not this stored up with me,<br>sealed up in my storehouses? ^deuteronomy-32-34
 
-35 Vengeance is mine and recompense,<br>for the time they lose their footing;<br>Because the day of their disaster is at hand<br>and their doom is rushing upon them! ^deuteronomy-32-35
+35. Vengeance is mine and recompense,<br>for the time they lose their footing;<br>Because the day of their disaster is at hand<br>and their doom is rushing upon them! ^deuteronomy-32-35
 
-36 Surely, the LORD will do justice for his people;<br>on his servants he will have pity.<br>When he sees their strength is gone,<br>and neither bond nor free is left, ^deuteronomy-32-36
+36. Surely, the LORD will do justice for his people;<br>on his servants he will have pity.<br>When he sees their strength is gone,<br>and neither bond nor free is left, ^deuteronomy-32-36
 
-37 He will say, Where are their gods,<br>the rock in whom they took refuge, ^deuteronomy-32-37
+37. He will say, Where are their gods,<br>the rock in whom they took refuge, ^deuteronomy-32-37
 
-38 Who ate the fat of their sacrifices<br>and drank the wine of their libations?<br>Let them rise up now and help you!<br>Let them be your protection! ^deuteronomy-32-38
+38. Who ate the fat of their sacrifices<br>and drank the wine of their libations?<br>Let them rise up now and help you!<br>Let them be your protection! ^deuteronomy-32-38
 
-39 See now that I, I alone, am he,<br>and there is no god besides me.<br>It is I who bring both death and life,<br>I who inflict wounds and heal them,<br>and from my hand no one can deliver. ^deuteronomy-32-39
+39. See now that I, I alone, am he,<br>and there is no god besides me.<br>It is I who bring both death and life,<br>I who inflict wounds and heal them,<br>and from my hand no one can deliver. ^deuteronomy-32-39
 
-40 For I raise my hand to the heavens<br>and will say: As surely as I live forever, ^deuteronomy-32-40
+40. For I raise my hand to the heavens<br>and will say: As surely as I live forever, ^deuteronomy-32-40
 
-41 When I sharpen my flashing sword,<br>and my hand lays hold of judgment,<br>With vengeance I will repay my foes<br>and requite those who hate me. ^deuteronomy-32-41
+41. When I sharpen my flashing sword,<br>and my hand lays hold of judgment,<br>With vengeance I will repay my foes<br>and requite those who hate me. ^deuteronomy-32-41
 
-42 I will make my arrows drunk with blood,<br>and my sword shall devour flesh—<br>With the blood of the slain and the captured,<br>from the long-haired heads of the enemy. ^deuteronomy-32-42
+42. I will make my arrows drunk with blood,<br>and my sword shall devour flesh—<br>With the blood of the slain and the captured,<br>from the long-haired heads of the enemy. ^deuteronomy-32-42
 
-43 Exult with him, you heavens,<br>bow to him, all you divine beings!<br>For he will avenge the blood of his servants,<br>take vengeance on his foes;<br>He will requite those who hate him,<br>and purge his people’s land. ^deuteronomy-32-43
+43. Exult with him, you heavens,<br>bow to him, all you divine beings!<br>For he will avenge the blood of his servants,<br>take vengeance on his foes;<br>He will requite those who hate him,<br>and purge his people’s land. ^deuteronomy-32-43
 
-44 So Moses, together with Hoshea, son of Nun, went and spoke all the words of this song in the hearing of the people. ^deuteronomy-32-44
+44. So Moses, together with Hoshea, son of Nun, went and spoke all the words of this song in the hearing of the people. ^deuteronomy-32-44
 
 **Final Appeal.**
 
-45 When Moses had finished speaking all these words to all Israel, ^deuteronomy-32-45
+45. When Moses had finished speaking all these words to all Israel, ^deuteronomy-32-45
 
-46 he said to them, Take to heart all the words that I am giving in witness against you today, words you should command your children, that they may observe carefully every word of this law. ^deuteronomy-32-46
+46. he said to them, Take to heart all the words that I am giving in witness against you today, words you should command your children, that they may observe carefully every word of this law. ^deuteronomy-32-46
 
-47 For this is no trivial matter for you, but rather your very life; by this word you will enjoy a long life on the land you are crossing the Jordan to possess. ^deuteronomy-32-47
+47. For this is no trivial matter for you, but rather your very life; by this word you will enjoy a long life on the land you are crossing the Jordan to possess. ^deuteronomy-32-47
 
 **Moses Looks upon Canaan.**
 
-48 On that very day the LORD said to Moses, ^deuteronomy-32-48
+48. On that very day the LORD said to Moses, ^deuteronomy-32-48
 
-49 Ascend this mountain of the Abarim, Mount Nebo in the land of Moab facing Jericho, and view the land of Canaan, which I am giving to the Israelites as a possession. ^deuteronomy-32-49
+49. Ascend this mountain of the Abarim, Mount Nebo in the land of Moab facing Jericho, and view the land of Canaan, which I am giving to the Israelites as a possession. ^deuteronomy-32-49
 
-50 Then you shall die on the mountain you are about to ascend, and shall be gathered to your people, just as your brother Aaron died on Mount Hor and there was gathered to his people, ^deuteronomy-32-50
+50. Then you shall die on the mountain you are about to ascend, and shall be gathered to your people, just as your brother Aaron died on Mount Hor and there was gathered to his people, ^deuteronomy-32-50
 
-51 because both of you broke faith with me among the Israelites at the waters of Meribath-kadesh in the wilderness of Zin: you did not manifest my holiness among the Israelites. ^deuteronomy-32-51
+51. because both of you broke faith with me among the Israelites at the waters of Meribath-kadesh in the wilderness of Zin: you did not manifest my holiness among the Israelites. ^deuteronomy-32-51
 
-52 You may indeed see the land from a distance, but you shall not enter that land which I am giving to the Israelites. ^deuteronomy-32-52
+52. You may indeed see the land from a distance, but you shall not enter that land which I am giving to the Israelites. ^deuteronomy-32-52
 
 \* (32:1] – [43) The whole song is a poetic sermon, having for its theme the Lord’s benefits to Israel (vv. [1] – [14]) and Israel’s ingratitude and idolatry in turning to the gods of the nations; these sins will be punished by the nations themselves (vv. [15] – [29]); in turn, the foolish pride of the nations will be punished, and the Lord’s honor will be vindicated (vv. [30] – [43]).
 

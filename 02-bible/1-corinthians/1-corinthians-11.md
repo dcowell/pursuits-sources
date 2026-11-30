@@ -20,85 +20,85 @@ description: 1 Corinthians, Chapter 11
 
 ## Chapter 11
 
-1 Be imitators of me, as I am of Christ. ^1-corinthians-11-1
+1. Be imitators of me, as I am of Christ. ^1-corinthians-11-1
 
 # Iv. Problems in Liturgical Assemblies
 
-2 I praise you because you remember me in everything and hold fast to the traditions, just as I handed them on to you. ^1-corinthians-11-2
+2. I praise you because you remember me in everything and hold fast to the traditions, just as I handed them on to you. ^1-corinthians-11-2
 
 ## A. Women’s Headdresses
 
 **Man and Woman.**
 
-3 But I want you to know that Christ is the head of every man, and a husband the head of his wife, and God the head of Christ. ^1-corinthians-11-3
+3. But I want you to know that Christ is the head of every man, and a husband the head of his wife, and God the head of Christ. ^1-corinthians-11-3
 
-4 Any man who prays or prophesies with his head covered brings shame upon his head. ^1-corinthians-11-4
+4. Any man who prays or prophesies with his head covered brings shame upon his head. ^1-corinthians-11-4
 
-5 But any woman who prays or prophesies with her head unveiled brings shame upon her head, for it is one and the same thing as if she had had her head shaved. ^1-corinthians-11-5
+5. But any woman who prays or prophesies with her head unveiled brings shame upon her head, for it is one and the same thing as if she had had her head shaved. ^1-corinthians-11-5
 
-6 For if a woman does not have her head veiled, she may as well have her hair cut off. But if it is shameful for a woman to have her hair cut off or her head shaved, then she should wear a veil. ^1-corinthians-11-6
+6. For if a woman does not have her head veiled, she may as well have her hair cut off. But if it is shameful for a woman to have her hair cut off or her head shaved, then she should wear a veil. ^1-corinthians-11-6
 
-7 A man, on the other hand, should not cover his head, because he is the image and glory of God, but woman is the glory of man. ^1-corinthians-11-7
+7. A man, on the other hand, should not cover his head, because he is the image and glory of God, but woman is the glory of man. ^1-corinthians-11-7
 
-8 For man did not come from woman, but woman from man; ^1-corinthians-11-8
+8. For man did not come from woman, but woman from man; ^1-corinthians-11-8
 
-9 nor was man created for woman, but woman for man; ^1-corinthians-11-9
+9. nor was man created for woman, but woman for man; ^1-corinthians-11-9
 
-10 for this reason a woman should have a sign of authority on her head, because of the angels. ^1-corinthians-11-10
+10. for this reason a woman should have a sign of authority on her head, because of the angels. ^1-corinthians-11-10
 
-11 Woman is not independent of man or man of woman in the Lord. ^1-corinthians-11-11
+11. Woman is not independent of man or man of woman in the Lord. ^1-corinthians-11-11
 
-12 For just as woman came from man, so man is born of woman; but all things are from God. ^1-corinthians-11-12
+12. For just as woman came from man, so man is born of woman; but all things are from God. ^1-corinthians-11-12
 
-13 Judge for yourselves: is it proper for a woman to pray to God with her head unveiled? ^1-corinthians-11-13
+13. Judge for yourselves: is it proper for a woman to pray to God with her head unveiled? ^1-corinthians-11-13
 
-14 Does not nature itself teach you that if a man wears his hair long it is a disgrace to him, ^1-corinthians-11-14
+14. Does not nature itself teach you that if a man wears his hair long it is a disgrace to him, ^1-corinthians-11-14
 
-15 whereas if a woman has long hair it is her glory, because long hair has been given \[her\] for a covering? ^1-corinthians-11-15
+15. whereas if a woman has long hair it is her glory, because long hair has been given \[her\] for a covering? ^1-corinthians-11-15
 
-16 But if anyone is inclined to be argumentative, we do not have such a custom, nor do the churches of God. ^1-corinthians-11-16
+16. But if anyone is inclined to be argumentative, we do not have such a custom, nor do the churches of God. ^1-corinthians-11-16
 
 ## B. the Lord’s Supper
 
 **An Abuse at Corinth.**
 
-17 In giving this instruction, I do not praise the fact that your meetings are doing more harm than good. ^1-corinthians-11-17
+17. In giving this instruction, I do not praise the fact that your meetings are doing more harm than good. ^1-corinthians-11-17
 
-18 First of all, I hear that when you meet as a church there are divisions among you, and to a degree I believe it; ^1-corinthians-11-18
+18. First of all, I hear that when you meet as a church there are divisions among you, and to a degree I believe it; ^1-corinthians-11-18
 
-19 there have to be factions among you in order that (also) those who are approved among you may become known. ^1-corinthians-11-19
+19. there have to be factions among you in order that (also) those who are approved among you may become known. ^1-corinthians-11-19
 
-20 When you meet in one place, then, it is not to eat the Lord’s supper, ^1-corinthians-11-20
+20. When you meet in one place, then, it is not to eat the Lord’s supper, ^1-corinthians-11-20
 
-21 for in eating, each one goes ahead with his own supper, and one goes hungry while another gets drunk. ^1-corinthians-11-21
+21. for in eating, each one goes ahead with his own supper, and one goes hungry while another gets drunk. ^1-corinthians-11-21
 
-22 Do you not have houses in which you can eat and drink? Or do you show contempt for the church of God and make those who have nothing feel ashamed? What can I say to you? Shall I praise you? In this matter I do not praise you. ^1-corinthians-11-22
+22. Do you not have houses in which you can eat and drink? Or do you show contempt for the church of God and make those who have nothing feel ashamed? What can I say to you? Shall I praise you? In this matter I do not praise you. ^1-corinthians-11-22
 
 **Tradition of the Institution.**
 
-23 For I received from the Lord what I also handed on to you, that the Lord Jesus, on the night he was handed over, took bread, ^1-corinthians-11-23
+23. For I received from the Lord what I also handed on to you, that the Lord Jesus, on the night he was handed over, took bread, ^1-corinthians-11-23
 
-24 and, after he had given thanks, broke it and said, “This is my body that is for you. Do this in remembrance of me.” ^1-corinthians-11-24
+24. and, after he had given thanks, broke it and said, “This is my body that is for you. Do this in remembrance of me.” ^1-corinthians-11-24
 
-25 In the same way also the cup, after supper, saying, “This cup is the new covenant in my blood. Do this, as often as you drink it, in remembrance of me.” ^1-corinthians-11-25
+25. In the same way also the cup, after supper, saying, “This cup is the new covenant in my blood. Do this, as often as you drink it, in remembrance of me.” ^1-corinthians-11-25
 
-26 For as often as you eat this bread and drink the cup, you proclaim the death of the Lord until he comes. ^1-corinthians-11-26
+26. For as often as you eat this bread and drink the cup, you proclaim the death of the Lord until he comes. ^1-corinthians-11-26
 
-27 Therefore whoever eats the bread or drinks the cup of the Lord unworthily will have to answer for the body and blood of the Lord. ^1-corinthians-11-27
+27. Therefore whoever eats the bread or drinks the cup of the Lord unworthily will have to answer for the body and blood of the Lord. ^1-corinthians-11-27
 
-28 A person should examine himself, and so eat the bread and drink the cup. ^1-corinthians-11-28
+28. A person should examine himself, and so eat the bread and drink the cup. ^1-corinthians-11-28
 
-29 For anyone who eats and drinks without discerning the body, eats and drinks judgment on himself. ^1-corinthians-11-29
+29. For anyone who eats and drinks without discerning the body, eats and drinks judgment on himself. ^1-corinthians-11-29
 
-30 That is why many among you are ill and infirm, and a considerable number are dying. ^1-corinthians-11-30
+30. That is why many among you are ill and infirm, and a considerable number are dying. ^1-corinthians-11-30
 
-31 If we discerned ourselves, we would not be under judgment; ^1-corinthians-11-31
+31. If we discerned ourselves, we would not be under judgment; ^1-corinthians-11-31
 
-32 but since we are judged by \[the\] Lord, we are being disciplined so that we may not be condemned along with the world. ^1-corinthians-11-32
+32. but since we are judged by \[the\] Lord, we are being disciplined so that we may not be condemned along with the world. ^1-corinthians-11-32
 
-33 Therefore, my brothers, when you come together to eat, wait for one another. ^1-corinthians-11-33
+33. Therefore, my brothers, when you come together to eat, wait for one another. ^1-corinthians-11-33
 
-34 If anyone is hungry, he should eat at home, so that your meetings may not result in judgment. The other matters I shall set in order when I come. ^1-corinthians-11-34
+34. If anyone is hungry, he should eat at home, so that your meetings may not result in judgment. The other matters I shall set in order when I come. ^1-corinthians-11-34
 
 \* (11:2] – [14:40) This section of the letter is devoted to regulation of conduct at the liturgy. The problems Paul handles have to do with the dress of women in the assembly ([1 Cor 11:3] – [16]), improprieties in the celebration of community meals ([1 Cor 11:17] – [34]), and the use of charisms or spiritual gifts ([1 Cor 12:1] – [14:40]). The statement in [1 Cor 11:2] introduces all of these discussions, but applies more appropriately to the second (cf. the mention of praise in [1 Cor 11:17] and of tradition in [1 Cor 11:23]).
 

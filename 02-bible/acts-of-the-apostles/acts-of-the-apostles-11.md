@@ -22,69 +22,69 @@ description: Acts of the Apostles, Chapter 11
 
 **The Baptism of the Gentiles Explained.**
 
-1 Now the apostles and the brothers who were in Judea heard that the Gentiles too had accepted the word of God. ^acts-of-the-apostles-11-1
+1. Now the apostles and the brothers who were in Judea heard that the Gentiles too had accepted the word of God. ^acts-of-the-apostles-11-1
 
-2 So when Peter went up to Jerusalem the circumcised believers confronted him, ^acts-of-the-apostles-11-2
+2. So when Peter went up to Jerusalem the circumcised believers confronted him, ^acts-of-the-apostles-11-2
 
-3 saying, “You entered the house of uncircumcised people and ate with them.” ^acts-of-the-apostles-11-3
+3. saying, “You entered the house of uncircumcised people and ate with them.” ^acts-of-the-apostles-11-3
 
-4 Peter began and explained it to them step by step, saying, ^acts-of-the-apostles-11-4
+4. Peter began and explained it to them step by step, saying, ^acts-of-the-apostles-11-4
 
-5 “I was at prayer in the city of Joppa when in a trance I had a vision, something resembling a large sheet coming down, lowered from the sky by its four corners, and it came to me. ^acts-of-the-apostles-11-5
+5. “I was at prayer in the city of Joppa when in a trance I had a vision, something resembling a large sheet coming down, lowered from the sky by its four corners, and it came to me. ^acts-of-the-apostles-11-5
 
-6 Looking intently into it, I observed and saw the four-legged animals of the earth, the wild beasts, the reptiles, and the birds of the sky. ^acts-of-the-apostles-11-6
+6. Looking intently into it, I observed and saw the four-legged animals of the earth, the wild beasts, the reptiles, and the birds of the sky. ^acts-of-the-apostles-11-6
 
-7 I also heard a voice say to me, ‘Get up, Peter. Slaughter and eat.’ ^acts-of-the-apostles-11-7
+7. I also heard a voice say to me, ‘Get up, Peter. Slaughter and eat.’ ^acts-of-the-apostles-11-7
 
-8 But I said, ‘Certainly not, sir, because nothing profane or unclean has ever entered my mouth.’ ^acts-of-the-apostles-11-8
+8. But I said, ‘Certainly not, sir, because nothing profane or unclean has ever entered my mouth.’ ^acts-of-the-apostles-11-8
 
-9 But a second time a voice from heaven answered, ‘What God has made clean, you are not to call profane.’ ^acts-of-the-apostles-11-9
+9. But a second time a voice from heaven answered, ‘What God has made clean, you are not to call profane.’ ^acts-of-the-apostles-11-9
 
-10 This happened three times, and then everything was drawn up again into the sky. ^acts-of-the-apostles-11-10
+10. This happened three times, and then everything was drawn up again into the sky. ^acts-of-the-apostles-11-10
 
-11 Just then three men appeared at the house where we were, who had been sent to me from Caesarea. ^acts-of-the-apostles-11-11
+11. Just then three men appeared at the house where we were, who had been sent to me from Caesarea. ^acts-of-the-apostles-11-11
 
-12 The Spirit told me to accompany them without discriminating. These six brothers also went with me, and we entered the man’s house. ^acts-of-the-apostles-11-12
+12. The Spirit told me to accompany them without discriminating. These six brothers also went with me, and we entered the man’s house. ^acts-of-the-apostles-11-12
 
-13 He related to us how he had seen (the) angel standing in his house, saying, ‘Send someone to Joppa and summon Simon, who is called Peter, ^acts-of-the-apostles-11-13
+13. He related to us how he had seen (the) angel standing in his house, saying, ‘Send someone to Joppa and summon Simon, who is called Peter, ^acts-of-the-apostles-11-13
 
-14 who will speak words to you by which you and all your household will be saved.’ ^acts-of-the-apostles-11-14
+14. who will speak words to you by which you and all your household will be saved.’ ^acts-of-the-apostles-11-14
 
-15 As I began to speak, the holy Spirit fell upon them as it had upon us at the beginning, ^acts-of-the-apostles-11-15
+15. As I began to speak, the holy Spirit fell upon them as it had upon us at the beginning, ^acts-of-the-apostles-11-15
 
-16 and I remembered the word of the Lord, how he had said, ‘John baptized with water but you will be baptized with the holy Spirit.’ ^acts-of-the-apostles-11-16
+16. and I remembered the word of the Lord, how he had said, ‘John baptized with water but you will be baptized with the holy Spirit.’ ^acts-of-the-apostles-11-16
 
-17 If then God gave them the same gift he gave to us when we came to believe in the Lord Jesus Christ, who was I to be able to hinder God?” ^acts-of-the-apostles-11-17
+17. If then God gave them the same gift he gave to us when we came to believe in the Lord Jesus Christ, who was I to be able to hinder God?” ^acts-of-the-apostles-11-17
 
-18 When they heard this, they stopped objecting and glorified God, saying, “God has then granted life-giving repentance to the Gentiles too.” ^acts-of-the-apostles-11-18
+18. When they heard this, they stopped objecting and glorified God, saying, “God has then granted life-giving repentance to the Gentiles too.” ^acts-of-the-apostles-11-18
 
 **The Church at Antioch.**
 
-19 Now those who had been scattered by the persecution that arose because of Stephen went as far as Phoenicia, Cyprus, and Antioch, preaching the word to no one but Jews. ^acts-of-the-apostles-11-19
+19. Now those who had been scattered by the persecution that arose because of Stephen went as far as Phoenicia, Cyprus, and Antioch, preaching the word to no one but Jews. ^acts-of-the-apostles-11-19
 
-20 There were some Cypriots and Cyrenians among them, however, who came to Antioch and began to speak to the Greeks as well, proclaiming the Lord Jesus. ^acts-of-the-apostles-11-20
+20. There were some Cypriots and Cyrenians among them, however, who came to Antioch and began to speak to the Greeks as well, proclaiming the Lord Jesus. ^acts-of-the-apostles-11-20
 
-21 The hand of the Lord was with them and a great number who believed turned to the Lord. ^acts-of-the-apostles-11-21
+21. The hand of the Lord was with them and a great number who believed turned to the Lord. ^acts-of-the-apostles-11-21
 
-22 The news about them reached the ears of the church in Jerusalem, and they sent Barnabas \[to go\] to Antioch. ^acts-of-the-apostles-11-22
+22. The news about them reached the ears of the church in Jerusalem, and they sent Barnabas \[to go\] to Antioch. ^acts-of-the-apostles-11-22
 
-23 When he arrived and saw the grace of God, he rejoiced and encouraged them all to remain faithful to the Lord in firmness of heart, ^acts-of-the-apostles-11-23
+23. When he arrived and saw the grace of God, he rejoiced and encouraged them all to remain faithful to the Lord in firmness of heart, ^acts-of-the-apostles-11-23
 
-24 for he was a good man, filled with the holy Spirit and faith. And a large number of people was added to the Lord. ^acts-of-the-apostles-11-24
+24. for he was a good man, filled with the holy Spirit and faith. And a large number of people was added to the Lord. ^acts-of-the-apostles-11-24
 
-25 Then he went to Tarsus to look for Saul, ^acts-of-the-apostles-11-25
+25. Then he went to Tarsus to look for Saul, ^acts-of-the-apostles-11-25
 
-26 and when he had found him he brought him to Antioch. For a whole year they met with the church and taught a large number of people, and it was in Antioch that the disciples were first called Christians. ^acts-of-the-apostles-11-26
+26. and when he had found him he brought him to Antioch. For a whole year they met with the church and taught a large number of people, and it was in Antioch that the disciples were first called Christians. ^acts-of-the-apostles-11-26
 
 **The Prediction of Agabus.**
 
-27 At that time some prophets came down from Jerusalem to Antioch, ^acts-of-the-apostles-11-27
+27. At that time some prophets came down from Jerusalem to Antioch, ^acts-of-the-apostles-11-27
 
-28 and one of them named Agabus stood up and predicted by the Spirit that there would be a severe famine all over the world, and it happened under Claudius. ^acts-of-the-apostles-11-28
+28. and one of them named Agabus stood up and predicted by the Spirit that there would be a severe famine all over the world, and it happened under Claudius. ^acts-of-the-apostles-11-28
 
-29 So the disciples determined that, according to ability, each should send relief to the brothers who lived in Judea. ^acts-of-the-apostles-11-29
+29. So the disciples determined that, according to ability, each should send relief to the brothers who lived in Judea. ^acts-of-the-apostles-11-29
 
-30 This they did, sending it to the presbyters in care of Barnabas and Saul. ^acts-of-the-apostles-11-30
+30. This they did, sending it to the presbyters in care of Barnabas and Saul. ^acts-of-the-apostles-11-30
 
 \* \[[11:1] – [18]\] The Jewish Christians of Jerusalem were scandalized to learn of Peter’s sojourn in the house of the Gentile Cornelius. Nonetheless, they had to accept the divine directions given to both Peter and Cornelius. They concluded that the setting aside of the legal barriers between Jew and Gentile was an exceptionaLORDinance of God to indicate that the apostolic kerygma was also to be directed to the Gentiles. Only in [Acts 15] at the “Council” in Jerusalem does the evangelization of the Gentiles become the official position of the church leadership in Jerusalem.
 

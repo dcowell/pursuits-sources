@@ -38,15 +38,15 @@ The original audience of the instructions and sayings seems to have been male. T
 
 The Book of Proverbs has nine sections:
 
-1 Title and Introduction ([1:1] – [7]) ^proverbs-00-1
-2 Instructions of Parents and of Woman Wisdom ([1:8] – [9:18]) ^proverbs-00-2
-3 First Solomonic Collection of Sayings ([10:1] – [22:16]) ^proverbs-00-3
-4 Sayings of the Wise ([22:17] – [24:22]) ^proverbs-00-4
-5 Further Sayings of the Wise ([24:23] – [34]) ^proverbs-00-5
-6 Second Solomonic Collection, Collected Under King Hezekiah ([25:1] – [29:27]) ^proverbs-00-6
-7 Sayings of Agur and Others ([30:1] – [33]) ^proverbs-00-7
-8 Sayings of King Lemuel ([31:1] – [9]) ^proverbs-00-8
-9 Poem on the Woman of Worth ([31:10] – [31])<br>Part II is judged by many scholars to contain ten instructions ([1:8] – [19]; chap. [2]; [3:1] – [12], [21] – [35]; [4:1] – [9], [10] – [19], [20] – [27]; chap. [5]; [6:20] – [35]; chap. [7]), three wisdom poems ([1:20] – [33]; chap. [8]; [9:1] – [6] + [11], [13] – [18]), and two interludes ([3:13] – [20]; [6:1] – [19]). ^proverbs-00-9
+1. Title and Introduction ([1:1] – [7]) ^proverbs-00-1
+2. Instructions of Parents and of Woman Wisdom ([1:8] – [9:18]) ^proverbs-00-2
+3. First Solomonic Collection of Sayings ([10:1] – [22:16]) ^proverbs-00-3
+4. Sayings of the Wise ([22:17] – [24:22]) ^proverbs-00-4
+5. Further Sayings of the Wise ([24:23] – [34]) ^proverbs-00-5
+6. Second Solomonic Collection, Collected Under King Hezekiah ([25:1] – [29:27]) ^proverbs-00-6
+7. Sayings of Agur and Others ([30:1] – [33]) ^proverbs-00-7
+8. Sayings of King Lemuel ([31:1] – [9]) ^proverbs-00-8
+9. Poem on the Woman of Worth ([31:10] – [31])<br>Part II is judged by many scholars to contain ten instructions ([1:8] – [19]; chap. [2]; [3:1] – [12], [21] – [35]; [4:1] – [9], [10] – [19], [20] – [27]; chap. [5]; [6:20] – [35]; chap. [7]), three wisdom poems ([1:20] – [33]; chap. [8]; [9:1] – [6] + [11], [13] – [18]), and two interludes ([3:13] – [20]; [6:1] – [19]). ^proverbs-00-9
 
 ---
 

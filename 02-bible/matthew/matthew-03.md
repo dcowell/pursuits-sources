@@ -22,41 +22,41 @@ description: Matthew, Chapter 3
 
 **The Preaching of John the Baptist.**
 
-1 In those days John the Baptist appeared, preaching in the desert of Judea ^matthew-03-1
+1. In those days John the Baptist appeared, preaching in the desert of Judea ^matthew-03-1
 
-2 \[and\] saying, “Repent, for the kingdom of heaven is at hand!” ^matthew-03-2
+2. \[and\] saying, “Repent, for the kingdom of heaven is at hand!” ^matthew-03-2
 
-3 It was of him that the prophet Isaiah had spoken when he said:<br>“A voice of one crying out in the desert,<br>‘Prepare the way of the Lord,<br>make straight his paths.’” ^matthew-03-3
+3. It was of him that the prophet Isaiah had spoken when he said:<br>“A voice of one crying out in the desert,<br>‘Prepare the way of the Lord,<br>make straight his paths.’” ^matthew-03-3
 
-4 John wore clothing made of camel’s hair and had a leather belt around his waist. His food was locusts and wild honey. ^matthew-03-4
+4. John wore clothing made of camel’s hair and had a leather belt around his waist. His food was locusts and wild honey. ^matthew-03-4
 
-5 At that time Jerusalem, all Judea, and the whole region around the Jordan were going out to him ^matthew-03-5
+5. At that time Jerusalem, all Judea, and the whole region around the Jordan were going out to him ^matthew-03-5
 
-6 and were being baptized by him in the Jordan River as they acknowledged their sins. ^matthew-03-6
+6. and were being baptized by him in the Jordan River as they acknowledged their sins. ^matthew-03-6
 
-7 When he saw many of the Pharisees and Sadducees coming to his baptism, he said to them, “You brood of vipers! Who warned you to flee from the coming wrath? ^matthew-03-7
+7. When he saw many of the Pharisees and Sadducees coming to his baptism, he said to them, “You brood of vipers! Who warned you to flee from the coming wrath? ^matthew-03-7
 
-8 Produce good fruit as evidence of your repentance. ^matthew-03-8
+8. Produce good fruit as evidence of your repentance. ^matthew-03-8
 
-9 And do not presume to say to yourselves, ‘We have [[abraham|Abraham]] as our father.’ For I tell you, God can raise up children to [[abraham|Abraham]] from these stones. ^matthew-03-9
+9. And do not presume to say to yourselves, ‘We have [[abraham|Abraham]] as our father.’ For I tell you, God can raise up children to [[abraham|Abraham]] from these stones. ^matthew-03-9
 
-10 Even now the ax lies at the root of the trees. Therefore every tree that does not bear good fruit will be cut down and thrown into the fire. ^matthew-03-10
+10. Even now the ax lies at the root of the trees. Therefore every tree that does not bear good fruit will be cut down and thrown into the fire. ^matthew-03-10
 
-11 I am baptizing you with water, for repentance, but the one who is coming after me is mightier than I. I am not worthy to carry his sandals. He will baptize you with the holy Spirit and fire. ^matthew-03-11
+11. I am baptizing you with water, for repentance, but the one who is coming after me is mightier than I. I am not worthy to carry his sandals. He will baptize you with the holy Spirit and fire. ^matthew-03-11
 
-12 His winnowing fan is in his hand. He will clear his threshing floor and gather his wheat into his barn, but the chaff he will burn with unquenchable fire.” ^matthew-03-12
+12. His winnowing fan is in his hand. He will clear his threshing floor and gather his wheat into his barn, but the chaff he will burn with unquenchable fire.” ^matthew-03-12
 
 **The Baptism of Jesus.**
 
-13 Then Jesus came from Galilee to John at the Jordan to be baptized by him. ^matthew-03-13
+13. Then Jesus came from Galilee to John at the Jordan to be baptized by him. ^matthew-03-13
 
-14 John tried to prevent him, saying, “I need to be baptized by you, and yet you are coming to me?” ^matthew-03-14
+14. John tried to prevent him, saying, “I need to be baptized by you, and yet you are coming to me?” ^matthew-03-14
 
-15 Jesus said to him in reply, “Allow it now, for thus it is fitting for us to fulfill all righteousness.” Then he allowed him. ^matthew-03-15
+15. Jesus said to him in reply, “Allow it now, for thus it is fitting for us to fulfill all righteousness.” Then he allowed him. ^matthew-03-15
 
-16 After Jesus was baptized, he came up from the water and behold, the heavens were opened \[for him\], and he saw the Spirit of God descending like a dove \[and\] coming upon him. ^matthew-03-16
+16. After Jesus was baptized, he came up from the water and behold, the heavens were opened \[for him\], and he saw the Spirit of God descending like a dove \[and\] coming upon him. ^matthew-03-16
 
-17 And a voice came from the heavens, saying, “This is my beloved Son, with whom I am well pleased.” ^matthew-03-17
+17. And a voice came from the heavens, saying, “This is my beloved Son, with whom I am well pleased.” ^matthew-03-17
 
 \* (3:1] – [12) Here Matthew takes up the order of Jesus’ ministry found in the gospel of Mark, beginning with the preparatory preaching of John the Baptist.
 

@@ -22,49 +22,49 @@ description: 2 Corinthians, Chapter 5
 
 **Our Future Destiny.**
 
-1 For we know that if our earthly dwelling, a tent, should be destroyed, we have a building from God, a dwelling not made with hands, eternal in heaven. ^2-corinthians-05-1
+1. For we know that if our earthly dwelling, a tent, should be destroyed, we have a building from God, a dwelling not made with hands, eternal in heaven. ^2-corinthians-05-1
 
-2 For in this tent we groan, longing to be further clothed with our heavenly habitation ^2-corinthians-05-2
+2. For in this tent we groan, longing to be further clothed with our heavenly habitation ^2-corinthians-05-2
 
-3 if indeed, when we have taken it off, we shall not be found naked. ^2-corinthians-05-3
+3. if indeed, when we have taken it off, we shall not be found naked. ^2-corinthians-05-3
 
-4 For while we are in this tent we groan and are weighed down, because we do not wish to be unclothed but to be further clothed, so that what is mortal may be swallowed up by life. ^2-corinthians-05-4
+4. For while we are in this tent we groan and are weighed down, because we do not wish to be unclothed but to be further clothed, so that what is mortal may be swallowed up by life. ^2-corinthians-05-4
 
-5 Now the one who has prepared us for this very thing is God, who has given us the Spirit as a first installment. ^2-corinthians-05-5
+5. Now the one who has prepared us for this very thing is God, who has given us the Spirit as a first installment. ^2-corinthians-05-5
 
-6 So we are always courageous, although we know that while we are at home in the body we are away from the Lord, ^2-corinthians-05-6
+6. So we are always courageous, although we know that while we are at home in the body we are away from the Lord, ^2-corinthians-05-6
 
-7 for we walk by faith, not by sight. ^2-corinthians-05-7
+7. for we walk by faith, not by sight. ^2-corinthians-05-7
 
-8 Yet we are courageous, and we would rather leave the body and go home to the Lord. ^2-corinthians-05-8
+8. Yet we are courageous, and we would rather leave the body and go home to the Lord. ^2-corinthians-05-8
 
-9 Therefore, we aspire to please him, whether we are at home or away. ^2-corinthians-05-9
+9. Therefore, we aspire to please him, whether we are at home or away. ^2-corinthians-05-9
 
-10 For we must all appear before the judgment seat of Christ, so that each one may receive recompense, according to what he did in the body, whether good or evil. ^2-corinthians-05-10
+10. For we must all appear before the judgment seat of Christ, so that each one may receive recompense, according to what he did in the body, whether good or evil. ^2-corinthians-05-10
 
 **The Ministry of Reconciliation.**
 
-11 Therefore, since we know the fear of the Lord, we try to persuade others; but we are clearly apparent to God, and I hope we are also apparent to your consciousness. ^2-corinthians-05-11
+11. Therefore, since we know the fear of the Lord, we try to persuade others; but we are clearly apparent to God, and I hope we are also apparent to your consciousness. ^2-corinthians-05-11
 
-12 We are not commending ourselves to you again but giving you an opportunity to boast of us, so that you may have something to say to those who boast of external appearance rather than of the heart. ^2-corinthians-05-12
+12. We are not commending ourselves to you again but giving you an opportunity to boast of us, so that you may have something to say to those who boast of external appearance rather than of the heart. ^2-corinthians-05-12
 
-13 For if we are out of our minds, it is for God; if we are rational, it is for you. ^2-corinthians-05-13
+13. For if we are out of our minds, it is for God; if we are rational, it is for you. ^2-corinthians-05-13
 
-14 For the love of Christ impels us, once we have come to the conviction that one died for all; therefore, all have died. ^2-corinthians-05-14
+14. For the love of Christ impels us, once we have come to the conviction that one died for all; therefore, all have died. ^2-corinthians-05-14
 
-15 He indeed died for all, so that those who live might no longer live for themselves but for him who for their sake died and was raised. ^2-corinthians-05-15
+15. He indeed died for all, so that those who live might no longer live for themselves but for him who for their sake died and was raised. ^2-corinthians-05-15
 
-16 Consequently, from now on we regard no one according to the flesh; even if we once knew Christ according to the flesh, yet now we know him so no longer. ^2-corinthians-05-16
+16. Consequently, from now on we regard no one according to the flesh; even if we once knew Christ according to the flesh, yet now we know him so no longer. ^2-corinthians-05-16
 
-17 So whoever is in Christ is a new creation: the old things have passed away; behold, new things have come. ^2-corinthians-05-17
+17. So whoever is in Christ is a new creation: the old things have passed away; behold, new things have come. ^2-corinthians-05-17
 
-18 And all this is from God, who has reconciled us to himself through Christ and given us the ministry of reconciliation, ^2-corinthians-05-18
+18. And all this is from God, who has reconciled us to himself through Christ and given us the ministry of reconciliation, ^2-corinthians-05-18
 
-19 namely, God was reconciling the world to himself in Christ, not counting their trespasses against them and entrusting to us the message of reconciliation. ^2-corinthians-05-19
+19. namely, God was reconciling the world to himself in Christ, not counting their trespasses against them and entrusting to us the message of reconciliation. ^2-corinthians-05-19
 
-20 So we are ambassadors for Christ, as if God were appealing through us. We implore you on behalf of Christ, be reconciled to God. ^2-corinthians-05-20
+20. So we are ambassadors for Christ, as if God were appealing through us. We implore you on behalf of Christ, be reconciled to God. ^2-corinthians-05-20
 
-21 For our sake he made him to be sin who did not know sin, so that we might become the righteousness of God in him. ^2-corinthians-05-21
+21. For our sake he made him to be sin who did not know sin, so that we might become the righteousness of God in him. ^2-corinthians-05-21
 
 \* (5:1) Our earthly dwelling: the same contrast is restated in the imagery of a dwelling. The language recalls Jesus’ saying about the destruction of the temple and the construction of another building not made with hands (([[mark-14|Mk 14]]:58]), a prediction later applied to Jesus’ own body ([Jn 2:20]).
 

@@ -20,51 +20,51 @@ description: Colossians, Chapter 4
 
 ## Chapter 4
 
-1 Masters, treat your slaves justly and fairly, realizing that you too have a Master in heaven. ^colossians-04-1
+1. Masters, treat your slaves justly and fairly, realizing that you too have a Master in heaven. ^colossians-04-1
 
 **Prayer and Apostolic Spirit.**
 
-2 Persevere in prayer, being watchful in it with thanksgiving; ^colossians-04-2
+2. Persevere in prayer, being watchful in it with thanksgiving; ^colossians-04-2
 
-3 at the same time, pray for us, too, that God may open a door to us for the word, to speak of the mystery of Christ, for which I am in prison, ^colossians-04-3
+3. at the same time, pray for us, too, that God may open a door to us for the word, to speak of the mystery of Christ, for which I am in prison, ^colossians-04-3
 
-4 that I may make it clear, as I must speak. ^colossians-04-4
+4. that I may make it clear, as I must speak. ^colossians-04-4
 
-5 Conduct yourselves wisely toward outsiders, making the most of the opportunity. ^colossians-04-5
+5. Conduct yourselves wisely toward outsiders, making the most of the opportunity. ^colossians-04-5
 
-6 Let your speech always be gracious, seasoned with salt, so that you know how you should respond to each one. ^colossians-04-6
+6. Let your speech always be gracious, seasoned with salt, so that you know how you should respond to each one. ^colossians-04-6
 
 # V. Conclusion
 
 **Tychicus and Onesimus.**
 
-7 Tychicus, my beloved brother, trustworthy minister, and fellow slave in the Lord, will tell you all the news of me. ^colossians-04-7
+7. Tychicus, my beloved brother, trustworthy minister, and fellow slave in the Lord, will tell you all the news of me. ^colossians-04-7
 
-8 I am sending him to you for this very purpose, so that you may know about us and that he may encourage your hearts, ^colossians-04-8
+8. I am sending him to you for this very purpose, so that you may know about us and that he may encourage your hearts, ^colossians-04-8
 
-9 together with Onesimus, a trustworthy and beloved brother, who is one of you. They will tell you about everything here. ^colossians-04-9
+9. together with Onesimus, a trustworthy and beloved brother, who is one of you. They will tell you about everything here. ^colossians-04-9
 
 **From Paul’s Co-Workers.**
 
-10 Aristarchus, my fellow prisoner, sends you greetings, as does Mark the cousin of Barnabas (concerning whom you have received instructions; if he comes to you, receive him), ^colossians-04-10
+10. Aristarchus, my fellow prisoner, sends you greetings, as does Mark the cousin of Barnabas (concerning whom you have received instructions; if he comes to you, receive him), ^colossians-04-10
 
-11 and Jesus, who is called Justus, who are of the circumcision; these alone are my co-workers for the kingdom of God, and they have been a comfort to me. ^colossians-04-11
+11. and Jesus, who is called Justus, who are of the circumcision; these alone are my co-workers for the kingdom of God, and they have been a comfort to me. ^colossians-04-11
 
-12 Epaphras sends you greetings; he is one of you, a slave of Christ \[Jesus\], always striving for you in his prayers so that you may be perfect and fully assured in all the will of God. ^colossians-04-12
+12. Epaphras sends you greetings; he is one of you, a slave of Christ \[Jesus\], always striving for you in his prayers so that you may be perfect and fully assured in all the will of God. ^colossians-04-12
 
-13 For I can testify that he works very hard for you and for those in Laodicea and those in Hierapolis. ^colossians-04-13
+13. For I can testify that he works very hard for you and for those in Laodicea and those in Hierapolis. ^colossians-04-13
 
-14 Luke the beloved physician sends greetings, as does Demas. ^colossians-04-14
+14. Luke the beloved physician sends greetings, as does Demas. ^colossians-04-14
 
 **A Message for the Laodiceans.**
 
-15 Give greetings to the brothers in Laodicea and to Nympha and to the church in her house. ^colossians-04-15
+15. Give greetings to the brothers in Laodicea and to Nympha and to the church in her house. ^colossians-04-15
 
-16 And when this letter is read before you, have it read also in the church of the Laodiceans, and you yourselves read the one from Laodicea. ^colossians-04-16
+16. And when this letter is read before you, have it read also in the church of the Laodiceans, and you yourselves read the one from Laodicea. ^colossians-04-16
 
-17 And tell Archippus, “See that you fulfill the ministry that you received in the Lord.” ^colossians-04-17
+17. And tell Archippus, “See that you fulfill the ministry that you received in the Lord.” ^colossians-04-17
 
-18 The greeting is in my own hand, Paul’s. Remember my chains. Grace be with you. ^colossians-04-18
+18. The greeting is in my own hand, Paul’s. Remember my chains. Grace be with you. ^colossians-04-18
 
 \* (4:7] – [18) Paul concludes with greetings and information concerning various Christians known to the Colossians.
 

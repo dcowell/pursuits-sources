@@ -22,69 +22,69 @@ description: Matthew, Chapter 16
 
 **The Demand for a Sign.**
 
-1 The Pharisees and Sadducees came and, to test him, asked him to show them a sign from heaven. ^matthew-16-1
+1. The Pharisees and Sadducees came and, to test him, asked him to show them a sign from heaven. ^matthew-16-1
 
-2 He said to them in reply, “\[In the evening you say, ‘Tomorrow will be fair, for the sky is red’; ^matthew-16-2
+2. He said to them in reply, “\[In the evening you say, ‘Tomorrow will be fair, for the sky is red’; ^matthew-16-2
 
-3 and, in the morning, ‘Today will be stormy, for the sky is red and threatening.’ You know how to judge the appearance of the sky, but you cannot judge the signs of the times.\] ^matthew-16-3
+3. and, in the morning, ‘Today will be stormy, for the sky is red and threatening.’ You know how to judge the appearance of the sky, but you cannot judge the signs of the times.\] ^matthew-16-3
 
-4 An evil and unfaithful generation seeks a sign, but no sign will be given it except the sign of Jonah.” Then he left them and went away. ^matthew-16-4
+4. An evil and unfaithful generation seeks a sign, but no sign will be given it except the sign of Jonah.” Then he left them and went away. ^matthew-16-4
 
 **The Leaven of the Pharisees and Sadducees.**
 
-5 In coming to the other side of the sea, the disciples had forgotten to bring bread. ^matthew-16-5
+5. In coming to the other side of the sea, the disciples had forgotten to bring bread. ^matthew-16-5
 
-6 Jesus said to them, “Look out, and beware of the leaven of the Pharisees and Sadducees.” ^matthew-16-6
+6. Jesus said to them, “Look out, and beware of the leaven of the Pharisees and Sadducees.” ^matthew-16-6
 
-7 They concluded among themselves, saying, “It is because we have brought no bread.” ^matthew-16-7
+7. They concluded among themselves, saying, “It is because we have brought no bread.” ^matthew-16-7
 
-8 When Jesus became aware of this he said, “You of little faith, why do you conclude among yourselves that it is because you have no bread? ^matthew-16-8
+8. When Jesus became aware of this he said, “You of little faith, why do you conclude among yourselves that it is because you have no bread? ^matthew-16-8
 
-9 Do you not yet understand, and do you not remember the five loaves for the five thousand, and how many wicker baskets you took up? ^matthew-16-9
+9. Do you not yet understand, and do you not remember the five loaves for the five thousand, and how many wicker baskets you took up? ^matthew-16-9
 
-10 Or the seven loaves for the four thousand, and how many baskets you took up? ^matthew-16-10
+10. Or the seven loaves for the four thousand, and how many baskets you took up? ^matthew-16-10
 
-11 How do you not comprehend that I was not speaking to you about bread? Beware of the leaven of the Pharisees and Sadducees.” ^matthew-16-11
+11. How do you not comprehend that I was not speaking to you about bread? Beware of the leaven of the Pharisees and Sadducees.” ^matthew-16-11
 
-12 Then they understood that he was not telling them to beware of the leaven of bread, but of the teaching of the Pharisees and Sadducees. ^matthew-16-12
+12. Then they understood that he was not telling them to beware of the leaven of bread, but of the teaching of the Pharisees and Sadducees. ^matthew-16-12
 
 **Peter’s Confession About Jesus.**
 
-13 When Jesus went into the region of Caesarea Philippi he asked his disciples, “Who do people say that the Son of Man is?” ^matthew-16-13
+13. When Jesus went into the region of Caesarea Philippi he asked his disciples, “Who do people say that the Son of Man is?” ^matthew-16-13
 
-14 They replied, “Some say John the Baptist, others Elijah, still others Jeremiah or one of the prophets.” ^matthew-16-14
+14. They replied, “Some say John the Baptist, others Elijah, still others Jeremiah or one of the prophets.” ^matthew-16-14
 
-15 He said to them, “But who do you say that I am?” ^matthew-16-15
+15. He said to them, “But who do you say that I am?” ^matthew-16-15
 
-16 Simon Peter said in reply, “You are the Messiah, the Son of the living God.” ^matthew-16-16
+16. Simon Peter said in reply, “You are the Messiah, the Son of the living God.” ^matthew-16-16
 
-17 Jesus said to him in reply, “Blessed are you, Simon son of Jonah. For flesh and blood has not revealed this to you, but my heavenly Father. ^matthew-16-17
+17. Jesus said to him in reply, “Blessed are you, Simon son of Jonah. For flesh and blood has not revealed this to you, but my heavenly Father. ^matthew-16-17
 
-18 And so I say to you, you are Peter, and upon this rock I will build my church, and the gates of the netherworld shall not prevail against it. ^matthew-16-18
+18. And so I say to you, you are Peter, and upon this rock I will build my church, and the gates of the netherworld shall not prevail against it. ^matthew-16-18
 
-19 I will give you the keys to the kingdom of heaven. Whatever you bind on earth shall be bound in heaven; and whatever you loose on earth shall be loosed in heaven.” ^matthew-16-19
+19. I will give you the keys to the kingdom of heaven. Whatever you bind on earth shall be bound in heaven; and whatever you loose on earth shall be loosed in heaven.” ^matthew-16-19
 
-20 Then he strictly ordered his disciples to tell no one that he was the Messiah. ^matthew-16-20
+20. Then he strictly ordered his disciples to tell no one that he was the Messiah. ^matthew-16-20
 
 **The First Prediction of the Passion.**
 
-21 From that time on, Jesus began to show his disciples that he must go to Jerusalem and suffer greatly from the elders, the chief priests, and the scribes, and be killed and on the third day be raised. ^matthew-16-21
+21. From that time on, Jesus began to show his disciples that he must go to Jerusalem and suffer greatly from the elders, the chief priests, and the scribes, and be killed and on the third day be raised. ^matthew-16-21
 
-22 Then Peter took him aside and began to rebuke him, “God forbid, Lord! No such thing shall ever happen to you.” ^matthew-16-22
+22. Then Peter took him aside and began to rebuke him, “God forbid, Lord! No such thing shall ever happen to you.” ^matthew-16-22
 
-23 He turned and said to Peter, “Get behind me, Satan! You are an obstacle to me. You are thinking not as God does, but as human beings do.” ^matthew-16-23
+23. He turned and said to Peter, “Get behind me, Satan! You are an obstacle to me. You are thinking not as God does, but as human beings do.” ^matthew-16-23
 
 **The Conditions of Discipleship.**
 
-24 Then Jesus said to his disciples, “Whoever wishes to come after me must deny himself, take up his cross, and follow me. ^matthew-16-24
+24. Then Jesus said to his disciples, “Whoever wishes to come after me must deny himself, take up his cross, and follow me. ^matthew-16-24
 
-25 For whoever wishes to save his life will lose it, but whoever loses his life for my sake will find it. ^matthew-16-25
+25. For whoever wishes to save his life will lose it, but whoever loses his life for my sake will find it. ^matthew-16-25
 
-26 What profit would there be for one to gain the whole world and forfeit his life? Or what can one give in exchange for his life? ^matthew-16-26
+26. What profit would there be for one to gain the whole world and forfeit his life? Or what can one give in exchange for his life? ^matthew-16-26
 
-27 For the Son of Man will come with his angels in his Father’s glory, and then he will repay everyone according to his conduct. ^matthew-16-27
+27. For the Son of Man will come with his angels in his Father’s glory, and then he will repay everyone according to his conduct. ^matthew-16-27
 
-28 Amen, I say to you, there are some standing here who will not taste death until they see the Son of Man coming in his kingdom.” ^matthew-16-28
+28. Amen, I say to you, there are some standing here who will not taste death until they see the Son of Man coming in his kingdom.” ^matthew-16-28
 
 \* (16:1) A sign from heaven: see note on ([[matthew-12|Mt 12]]:38] – [42].
 

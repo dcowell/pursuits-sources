@@ -22,89 +22,89 @@ description: Daniel, Chapter 14
 
 **Bel and the Dragon.**
 
-1 After King Astyages was gathered to his ancestors, Cyrus the Persian succeeded to his kingdom. ^daniel-14-1
+1. After King Astyages was gathered to his ancestors, Cyrus the Persian succeeded to his kingdom. ^daniel-14-1
 
-2 Daniel was a companion of the king and was held in higher honor than any of the Friends of the King. ^daniel-14-2
+2. Daniel was a companion of the king and was held in higher honor than any of the Friends of the King. ^daniel-14-2
 
-3 The Babylonians had an idol called Bel, and every day they provided for it six bushels of fine flour, forty sheep, and six measures of wine. ^daniel-14-3
+3. The Babylonians had an idol called Bel, and every day they provided for it six bushels of fine flour, forty sheep, and six measures of wine. ^daniel-14-3
 
-4 The king revered it and went every day to worship it; but Daniel worshiped only his God. ^daniel-14-4
+4. The king revered it and went every day to worship it; but Daniel worshiped only his God. ^daniel-14-4
 
-5 When the king asked him, “Why do you not worship Bel?” Daniel replied, “Because I do not revere idols made with hands, but only the living God who made heaven and earth and has dominion over all flesh.” ^daniel-14-5
+5. When the king asked him, “Why do you not worship Bel?” Daniel replied, “Because I do not revere idols made with hands, but only the living God who made heaven and earth and has dominion over all flesh.” ^daniel-14-5
 
-6 Then the king continued, “You do not think Bel is a living god? Do you not see how much he eats and drinks every day?” ^daniel-14-6
+6. Then the king continued, “You do not think Bel is a living god? Do you not see how much he eats and drinks every day?” ^daniel-14-6
 
-7 Daniel began to laugh. “Do not be deceived, O king,” he said; “it is only clay inside and bronze outside; it has never eaten or drunk anything.” ^daniel-14-7
+7. Daniel began to laugh. “Do not be deceived, O king,” he said; “it is only clay inside and bronze outside; it has never eaten or drunk anything.” ^daniel-14-7
 
-8 Enraged, the king called his priests and said to them, “Unless you tell me who it is that consumes these provisions, you shall die. But if you can show that Bel consumes them, Daniel shall die for blaspheming Bel.” ^daniel-14-8
+8. Enraged, the king called his priests and said to them, “Unless you tell me who it is that consumes these provisions, you shall die. But if you can show that Bel consumes them, Daniel shall die for blaspheming Bel.” ^daniel-14-8
 
-9 Daniel said to the king, “Let it be as you say!”<br>There were seventy priests of Bel, besides their wives and children. ^daniel-14-9
+9. Daniel said to the king, “Let it be as you say!”<br>There were seventy priests of Bel, besides their wives and children. ^daniel-14-9
 
-10 When the king went with Daniel into the temple of Bel, ^daniel-14-10
+10. When the king went with Daniel into the temple of Bel, ^daniel-14-10
 
-11 the priests of Bel said, “See, we are going to leave. You, O king, set out the food and prepare the wine; then shut the door and seal it with your ring. ^daniel-14-11
+11. the priests of Bel said, “See, we are going to leave. You, O king, set out the food and prepare the wine; then shut the door and seal it with your ring. ^daniel-14-11
 
-12 If you do not find that Bel has eaten it all when you return in the morning, we are to die; otherwise Daniel shall die for his lies against us.” ^daniel-14-12
+12. If you do not find that Bel has eaten it all when you return in the morning, we are to die; otherwise Daniel shall die for his lies against us.” ^daniel-14-12
 
-13 They were not perturbed, because under the table they had made a secret entrance through which they always came in to consume the food. ^daniel-14-13
+13. They were not perturbed, because under the table they had made a secret entrance through which they always came in to consume the food. ^daniel-14-13
 
-14 After they departed the king set the food before Bel, while DanieLORDered his servants to bring some ashes, which they scattered through the whole temple; the king alone was present. Then they went outside, sealed the closed door with the king’s ring, and departed. ^daniel-14-14
+14. After they departed the king set the food before Bel, while DanieLORDered his servants to bring some ashes, which they scattered through the whole temple; the king alone was present. Then they went outside, sealed the closed door with the king’s ring, and departed. ^daniel-14-14
 
-15 The priests entered that night as usual, with their wives and children, and they ate and drank everything. ^daniel-14-15
+15. The priests entered that night as usual, with their wives and children, and they ate and drank everything. ^daniel-14-15
 
-16 Early the next morning, the king came with Daniel. ^daniel-14-16
+16. Early the next morning, the king came with Daniel. ^daniel-14-16
 
-17 “Are the seals unbroken, Daniel?” he asked. And Daniel answered, “They are unbroken, O king.” ^daniel-14-17
+17. “Are the seals unbroken, Daniel?” he asked. And Daniel answered, “They are unbroken, O king.” ^daniel-14-17
 
-18 As soon as he had opened the door, the king looked at the table and cried aloud, “You are great, O Bel; there is no deceit in you.” ^daniel-14-18
+18. As soon as he had opened the door, the king looked at the table and cried aloud, “You are great, O Bel; there is no deceit in you.” ^daniel-14-18
 
-19 But Daniel laughed and kept the king from entering. He said, “Look at the floor and consider whose footprints these are.” ^daniel-14-19
+19. But Daniel laughed and kept the king from entering. He said, “Look at the floor and consider whose footprints these are.” ^daniel-14-19
 
-20 “I see the footprints of men, women, and children!” said the king. ^daniel-14-20
+20. “I see the footprints of men, women, and children!” said the king. ^daniel-14-20
 
-21 In his wrath the king arrested the priests, their wives, and their children. They showed him the secret door by which they used to enter to consume what was on the table. ^daniel-14-21
+21. In his wrath the king arrested the priests, their wives, and their children. They showed him the secret door by which they used to enter to consume what was on the table. ^daniel-14-21
 
-22 The king put them to death, and handed Bel over to Daniel, who destroyed it and its temple. ^daniel-14-22
+22. The king put them to death, and handed Bel over to Daniel, who destroyed it and its temple. ^daniel-14-22
 
-23 There was a great dragon which the Babylonians revered. ^daniel-14-23
+23. There was a great dragon which the Babylonians revered. ^daniel-14-23
 
-24 The king said to Daniel, “You cannot deny that this is a living god, so worship it.” ^daniel-14-24
+24. The king said to Daniel, “You cannot deny that this is a living god, so worship it.” ^daniel-14-24
 
-25 But Daniel answered, “I worship the Lord, my God, for he is the living God. ^daniel-14-25
+25. But Daniel answered, “I worship the Lord, my God, for he is the living God. ^daniel-14-25
 
-26 Give me permission, O king, and I will kill this dragon without sword or club.” “I give you permission,” the king said. ^daniel-14-26
+26. Give me permission, O king, and I will kill this dragon without sword or club.” “I give you permission,” the king said. ^daniel-14-26
 
-27 Then Daniel took some pitch, fat, and hair; these he boiled together and made into cakes. He put them into the mouth of the dragon, and when the dragon ate them, he burst. “This,” he said, “is what you revered.” ^daniel-14-27
+27. Then Daniel took some pitch, fat, and hair; these he boiled together and made into cakes. He put them into the mouth of the dragon, and when the dragon ate them, he burst. “This,” he said, “is what you revered.” ^daniel-14-27
 
-28 When the Babylonians heard this, they were angry and turned against the king. “The king has become a Jew,” they said; “he has destroyed Bel, killed the dragon, and put the priests to death.” ^daniel-14-28
+28. When the Babylonians heard this, they were angry and turned against the king. “The king has become a Jew,” they said; “he has destroyed Bel, killed the dragon, and put the priests to death.” ^daniel-14-28
 
-29 They went to the king and demanded: “Hand Daniel over to us, or we will kill you and your family.” ^daniel-14-29
+29. They went to the king and demanded: “Hand Daniel over to us, or we will kill you and your family.” ^daniel-14-29
 
-30 When he saw himself threatened with violence, the king was forced to hand Daniel over to them. ^daniel-14-30
+30. When he saw himself threatened with violence, the king was forced to hand Daniel over to them. ^daniel-14-30
 
-31 They threw Daniel into a lions’ den, where he remained six days. ^daniel-14-31
+31. They threw Daniel into a lions’ den, where he remained six days. ^daniel-14-31
 
-32 In the den were seven lions. Two carcasses and two sheep had been given to them daily, but now they were given nothing, so that they would devour Daniel. ^daniel-14-32
+32. In the den were seven lions. Two carcasses and two sheep had been given to them daily, but now they were given nothing, so that they would devour Daniel. ^daniel-14-32
 
-33 The prophet Habakkuk was in Judea. He mixed some bread in a bowl with the stew he had boiled, and was going to bring it to the reapers in the field, ^daniel-14-33
+33. The prophet Habakkuk was in Judea. He mixed some bread in a bowl with the stew he had boiled, and was going to bring it to the reapers in the field, ^daniel-14-33
 
-34 when an angel of the Lord told him, “Take the meal you have to Daniel in the lions’ den at Babylon.” ^daniel-14-34
+34. when an angel of the Lord told him, “Take the meal you have to Daniel in the lions’ den at Babylon.” ^daniel-14-34
 
-35 But Habakkuk answered, “Sir, I have never seen Babylon, and I do not know the den!” ^daniel-14-35
+35. But Habakkuk answered, “Sir, I have never seen Babylon, and I do not know the den!” ^daniel-14-35
 
-36 The angel of the Lord seized him by the crown of his head and carried him by the hair; with the speed of the wind, he set him down in Babylon above the den. ^daniel-14-36
+36. The angel of the Lord seized him by the crown of his head and carried him by the hair; with the speed of the wind, he set him down in Babylon above the den. ^daniel-14-36
 
-37 “Daniel, Daniel,” cried Habakkuk, “take the meal God has sent you.” ^daniel-14-37
+37. “Daniel, Daniel,” cried Habakkuk, “take the meal God has sent you.” ^daniel-14-37
 
-38 “You have remembered me, O God,” said Daniel; “you have not forsaken those who love you.” ^daniel-14-38
+38. “You have remembered me, O God,” said Daniel; “you have not forsaken those who love you.” ^daniel-14-38
 
-39 So Daniel ate, but the angel of God at once brought Habakkuk back to his own place. ^daniel-14-39
+39. So Daniel ate, but the angel of God at once brought Habakkuk back to his own place. ^daniel-14-39
 
-40 On the seventh day the king came to mourn for Daniel. As he came to the den and looked in, there was Daniel, sitting there. ^daniel-14-40
+40. On the seventh day the king came to mourn for Daniel. As he came to the den and looked in, there was Daniel, sitting there. ^daniel-14-40
 
-41 The king cried aloud, “You are great, O Lord, the God of Daniel, and there is no other besides you!” ^daniel-14-41
+41. The king cried aloud, “You are great, O Lord, the God of Daniel, and there is no other besides you!” ^daniel-14-41
 
-42 He brought Daniel out, but those who had tried to destroy him he threw into the den, and they were devoured in a moment before his eyes. ^daniel-14-42
+42. He brought Daniel out, but those who had tried to destroy him he threw into the den, and they were devoured in a moment before his eyes. ^daniel-14-42
 
 \* (14:1] – [22) In chap. [14], readings in the Septuagint differ markedly from those in Theodotion, which is followed here. See individual notes on [1] – [3a], [10] – [11], [12] – [14], [15] – [17] and [21] – [22]; the translation is that of Collins, *Daniel*, pp. 405ff, with brackets indicating additions to the Septuagint according to Collins.
 

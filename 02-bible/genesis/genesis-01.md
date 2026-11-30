@@ -27,67 +27,67 @@ bible_chapter: "01"
 
 **The Story of Creation.**
 
-1 In the beginning, when God created the heavens and the earth— ^genesis-01-1
+1. In the beginning, when God created the heavens and the earth— ^genesis-01-1
 
-2 and the earth was without form or shape, with darkness over the abyss and a mighty wind sweeping over the waters— ^genesis-01-2
+2. and the earth was without form or shape, with darkness over the abyss and a mighty wind sweeping over the waters— ^genesis-01-2
 
-3 Then God said: Let there be light, and there was light. ^genesis-01-3
+3. Then God said: Let there be light, and there was light. ^genesis-01-3
 
-4 God saw that the light was good. God then separated the light from the darkness. ^genesis-01-4
+4. God saw that the light was good. God then separated the light from the darkness. ^genesis-01-4
 
-5 God called the light “day,” and the darkness he called “night.” Evening came, and morning followed—the first day. ^genesis-01-5
+5. God called the light “day,” and the darkness he called “night.” Evening came, and morning followed—the first day. ^genesis-01-5
 
-6 Then God said: Let there be a dome in the middle of the waters, to separate one body of water from the other. ^genesis-01-6
+6. Then God said: Let there be a dome in the middle of the waters, to separate one body of water from the other. ^genesis-01-6
 
-7 God made the dome, and it separated the water below the dome from the water above the dome. And so it happened. ^genesis-01-7
+7. God made the dome, and it separated the water below the dome from the water above the dome. And so it happened. ^genesis-01-7
 
-8 God called the dome “sky.” Evening came, and morning followed—the second day. ^genesis-01-8
+8. God called the dome “sky.” Evening came, and morning followed—the second day. ^genesis-01-8
 
-9 Then God said: Let the water under the sky be gathered into a single basin, so that the dry land may appear. And so it happened: the water under the sky was gathered into its basin, and the dry land appeared. ^genesis-01-9
+9. Then God said: Let the water under the sky be gathered into a single basin, so that the dry land may appear. And so it happened: the water under the sky was gathered into its basin, and the dry land appeared. ^genesis-01-9
 
-10 God called the dry land “earth,” and the basin of water he called “sea.” God saw that it was good. ^genesis-01-10
+10. God called the dry land “earth,” and the basin of water he called “sea.” God saw that it was good. ^genesis-01-10
 
-11 Then God said: Let the earth bring forth vegetation: every kind of plant that bears seed and every kind of fruit tree on earth that bears fruit with its seed in it. And so it happened: ^genesis-01-11
+11. Then God said: Let the earth bring forth vegetation: every kind of plant that bears seed and every kind of fruit tree on earth that bears fruit with its seed in it. And so it happened: ^genesis-01-11
 
-12 the earth brought forth vegetation: every kind of plant that bears seed and every kind of fruit tree that bears fruit with its seed in it. God saw that it was good. ^genesis-01-12
+12. the earth brought forth vegetation: every kind of plant that bears seed and every kind of fruit tree that bears fruit with its seed in it. God saw that it was good. ^genesis-01-12
 
-13 Evening came, and morning followed—the third day. ^genesis-01-13
+13. Evening came, and morning followed—the third day. ^genesis-01-13
 
-14 Then God said: Let there be lights in the dome of the sky, to separate day from night. Let them mark the seasons, the days and the years, ^genesis-01-14
+14. Then God said: Let there be lights in the dome of the sky, to separate day from night. Let them mark the seasons, the days and the years, ^genesis-01-14
 
-15 and serve as lights in the dome of the sky, to illuminate the earth. And so it happened: ^genesis-01-15
+15. and serve as lights in the dome of the sky, to illuminate the earth. And so it happened: ^genesis-01-15
 
-16 God made the two great lights, the greater one to govern the day, and the lesser one to govern the night, and the stars. ^genesis-01-16
+16. God made the two great lights, the greater one to govern the day, and the lesser one to govern the night, and the stars. ^genesis-01-16
 
-17 God set them in the dome of the sky, to illuminate the earth, ^genesis-01-17
+17. God set them in the dome of the sky, to illuminate the earth, ^genesis-01-17
 
-18 to govern the day and the night, and to separate the light from the darkness. God saw that it was good. ^genesis-01-18
+18. to govern the day and the night, and to separate the light from the darkness. God saw that it was good. ^genesis-01-18
 
-19 Evening came, and morning followed—the fourth day. ^genesis-01-19
+19. Evening came, and morning followed—the fourth day. ^genesis-01-19
 
-20 Then God said: Let the water teem with an abundance of living creatures, and on the earth let birds fly beneath the dome of the sky. ^genesis-01-20
+20. Then God said: Let the water teem with an abundance of living creatures, and on the earth let birds fly beneath the dome of the sky. ^genesis-01-20
 
-21 God created the great sea monsters and all kinds of crawling living creatures with which the water teems, and all kinds of winged birds. God saw that it was good, ^genesis-01-21
+21. God created the great sea monsters and all kinds of crawling living creatures with which the water teems, and all kinds of winged birds. God saw that it was good, ^genesis-01-21
 
-22 and God blessed them, saying: Be fertile, multiply, and fill the water of the seas; and let the birds multiply on the earth. ^genesis-01-22
+22. and God blessed them, saying: Be fertile, multiply, and fill the water of the seas; and let the birds multiply on the earth. ^genesis-01-22
 
-23 Evening came, and morning followed—the fifth day. ^genesis-01-23
+23. Evening came, and morning followed—the fifth day. ^genesis-01-23
 
-24 Then God said: Let the earth bring forth every kind of living creature: tame animals, crawling things, and every kind of wild animal. And so it happened: ^genesis-01-24
+24. Then God said: Let the earth bring forth every kind of living creature: tame animals, crawling things, and every kind of wild animal. And so it happened: ^genesis-01-24
 
-25 God made every kind of wild animal, every kind of tame animal, and every kind of thing that crawls on the ground. God saw that it was good. ^genesis-01-25
+25. God made every kind of wild animal, every kind of tame animal, and every kind of thing that crawls on the ground. God saw that it was good. ^genesis-01-25
 
-26 Then God said: Let us make human beings in our image, after our likeness. Let them have dominion over the fish of the sea, the birds of the air, the tame animals, all the wild animals, and all the creatures that crawl on the earth. ^genesis-01-26
+26. Then God said: Let us make human beings in our image, after our likeness. Let them have dominion over the fish of the sea, the birds of the air, the tame animals, all the wild animals, and all the creatures that crawl on the earth. ^genesis-01-26
 
-27 God created mankind in his image;<br>in the image of God he created them;<br>male and female he created them. ^genesis-01-27
+27. God created mankind in his image;<br>in the image of God he created them;<br>male and female he created them. ^genesis-01-27
 
-28 God blessed them and God said to them: Be fertile and multiply; fill the earth and subdue it. Have dominion over the fish of the sea, the birds of the air, and all the living things that crawl on the earth. ^genesis-01-28
+28. God blessed them and God said to them: Be fertile and multiply; fill the earth and subdue it. Have dominion over the fish of the sea, the birds of the air, and all the living things that crawl on the earth. ^genesis-01-28
 
-29 God also said: See, I give you every seed-bearing plant on all the earth and every tree that has seed-bearing fruit on it to be your food; ^genesis-01-29
+29. God also said: See, I give you every seed-bearing plant on all the earth and every tree that has seed-bearing fruit on it to be your food; ^genesis-01-29
 
-30 and to all the wild animals, all the birds of the air, and all the living creatures that crawl on the earth, I give all the green plants for food. And so it happened. ^genesis-01-30
+30. and to all the wild animals, all the birds of the air, and all the living creatures that crawl on the earth, I give all the green plants for food. And so it happened. ^genesis-01-30
 
-31 God looked at everything he had made, and found it very good. Evening came, and morning followed—the sixth day. ^genesis-01-31
+31. God looked at everything he had made, and found it very good. Evening came, and morning followed—the sixth day. ^genesis-01-31
 
 \* (1:1] – [2:3) This section, from the Priestly source, functions as an introduction, as ancient stories of the origin of the world (cosmogonies) often did. It introduces the primordial story ([2:4] – [11:26]), the stories of the ancestors ([11:27] – [50:26]), and indeed the whole Pentateuch. The chapter highlights the goodness of creation and the divine desire that human beings share in that goodness. God brings an orderly universe out of primordial chaos merely by uttering a word. In the literary structure of six days, the creation events in the first three days are related to those in the second three.
 

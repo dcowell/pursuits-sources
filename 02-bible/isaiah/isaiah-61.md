@@ -22,11 +22,11 @@ description: Isaiah, Chapter 61
 
 ### The Anointed Bearer of Glad Tidings
 
-1 The spirit of the Lord G OD is upon me,<br>because the LORD has anointed me;<br>He has sent me to bring good news to the afflicted,<br>to bind up the brokenhearted,<br>To proclaim liberty to the captives,<br>release to the prisoners, ^isaiah-61-1
+1. The spirit of the Lord G OD is upon me,<br>because the LORD has anointed me;<br>He has sent me to bring good news to the afflicted,<br>to bind up the brokenhearted,<br>To proclaim liberty to the captives,<br>release to the prisoners, ^isaiah-61-1
 
-2 To announce a year of favor from the LORD<br>and a day of vindication by our God;<br>To comfort all who mourn; ^isaiah-61-2
+2. To announce a year of favor from the LORD<br>and a day of vindication by our God;<br>To comfort all who mourn; ^isaiah-61-2
 
-3 to place on those who mourn in Zion<br>a diadem instead of ashes,<br>To give them oil of gladness instead of mourning,<br>a glorious mantle instead of a faint spirit. ^isaiah-61-3
+3. to place on those who mourn in Zion<br>a diadem instead of ashes,<br>To give them oil of gladness instead of mourning,<br>a glorious mantle instead of a faint spirit. ^isaiah-61-3
 
 ### Restoration and Blessing
 
@@ -34,25 +34,25 @@ They will be called oaks of justice,
 
 the planting of the LORD to show his glory.
 
-4 They shall rebuild the ancient ruins,<br>the former wastes they shall raise up<br>And restore the desolate cities,<br>devastations of generation upon generation. ^isaiah-61-4
+4. They shall rebuild the ancient ruins,<br>the former wastes they shall raise up<br>And restore the desolate cities,<br>devastations of generation upon generation. ^isaiah-61-4
 
-5 Strangers shall stand ready to pasture your flocks,<br>foreigners shall be your farmers and vinedressers. ^isaiah-61-5
+5. Strangers shall stand ready to pasture your flocks,<br>foreigners shall be your farmers and vinedressers. ^isaiah-61-5
 
-6 You yourselves shall be called “Priests of the LORD,”<br>“Ministers of our God” you shall be called.<br>You shall eat the wealth of the nations<br>and in their riches you will boast. ^isaiah-61-6
+6. You yourselves shall be called “Priests of the LORD,”<br>“Ministers of our God” you shall be called.<br>You shall eat the wealth of the nations<br>and in their riches you will boast. ^isaiah-61-6
 
-7 Because their shame was twofold<br>and disgrace was proclaimed their portion,<br>They will possess twofold in their own land;<br>everlasting joy shall be theirs. ^isaiah-61-7
+7. Because their shame was twofold<br>and disgrace was proclaimed their portion,<br>They will possess twofold in their own land;<br>everlasting joy shall be theirs. ^isaiah-61-7
 
 ### God’s Word of Promise
 
-8 For I, the LORD, love justice,<br>I hate robbery and wrongdoing;<br>I will faithfully give them their recompense,<br>an everlasting covenant I will make with them. ^isaiah-61-8
+8. For I, the LORD, love justice,<br>I hate robbery and wrongdoing;<br>I will faithfully give them their recompense,<br>an everlasting covenant I will make with them. ^isaiah-61-8
 
-9 Their offspring shall be renowned among the nations,<br>and their descendants in the midst of the peoples;<br>All who see them shall acknowledge them:<br>“They are offspring the LORD has blessed.” ^isaiah-61-9
+9. Their offspring shall be renowned among the nations,<br>and their descendants in the midst of the peoples;<br>All who see them shall acknowledge them:<br>“They are offspring the LORD has blessed.” ^isaiah-61-9
 
 ### Thanksgiving for God’s Deliverance
 
-10 I will rejoice heartily in the LORD,<br>my being exults in my God;<br>For he has clothed me with garments of salvation,<br>and wrapped me in a robe of justice,<br>Like a bridegroom adorned with a diadem,<br>as a bride adorns herself with her jewels. ^isaiah-61-10
+10. I will rejoice heartily in the LORD,<br>my being exults in my God;<br>For he has clothed me with garments of salvation,<br>and wrapped me in a robe of justice,<br>Like a bridegroom adorned with a diadem,<br>as a bride adorns herself with her jewels. ^isaiah-61-10
 
-11 As the earth brings forth its shoots,<br>and a garden makes its seeds spring up,<br>So will the Lord G OD make justice spring up,<br>and praise before all the nations. ^isaiah-61-11
+11. As the earth brings forth its shoots,<br>and a garden makes its seeds spring up,<br>So will the Lord G OD make justice spring up,<br>and praise before all the nations. ^isaiah-61-11
 
 \* (61:1] – [2) The prophet proclaims that he has been anointed by the Lord to bring good news (cf. [40:9]) to the afflicted and to comfort Zion. The background to the “year of favor” is the jubilee year of release from debts ([Lv 25:10] – [11]; [Is 49:8]).
 

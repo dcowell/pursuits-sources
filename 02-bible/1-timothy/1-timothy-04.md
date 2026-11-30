@@ -22,39 +22,39 @@ description: 1 Timothy, Chapter 4
 
 **False Asceticism.**
 
-1 Now the Spirit explicitly says that in the last times some will turn away from the faith by paying attention to deceitful spirits and demonic instructions ^1-timothy-04-1
+1. Now the Spirit explicitly says that in the last times some will turn away from the faith by paying attention to deceitful spirits and demonic instructions ^1-timothy-04-1
 
-2 through the hypocrisy of liars with branded consciences. ^1-timothy-04-2
+2. through the hypocrisy of liars with branded consciences. ^1-timothy-04-2
 
-3 They forbid marriage and require abstinence from foods that God created to be received with thanksgiving by those who believe and know the truth. ^1-timothy-04-3
+3. They forbid marriage and require abstinence from foods that God created to be received with thanksgiving by those who believe and know the truth. ^1-timothy-04-3
 
-4 For everything created by God is good, and nothing is to be rejected when received with thanksgiving, ^1-timothy-04-4
+4. For everything created by God is good, and nothing is to be rejected when received with thanksgiving, ^1-timothy-04-4
 
-5 for it is made holy by the invocation of God in prayer. ^1-timothy-04-5
+5. for it is made holy by the invocation of God in prayer. ^1-timothy-04-5
 
 **Counsel to Timothy.**
 
-6 If you will give these instructions to the brothers, you will be a good minister of Christ Jesus, nourished on the words of the faith and of the sound teaching you have followed. ^1-timothy-04-6
+6. If you will give these instructions to the brothers, you will be a good minister of Christ Jesus, nourished on the words of the faith and of the sound teaching you have followed. ^1-timothy-04-6
 
-7 Avoid profane and silly myths. Train yourself for devotion, ^1-timothy-04-7
+7. Avoid profane and silly myths. Train yourself for devotion, ^1-timothy-04-7
 
-8 for, while physical training is of limited value, devotion is valuable in every respect, since it holds a promise of life both for the present and for the future. ^1-timothy-04-8
+8. for, while physical training is of limited value, devotion is valuable in every respect, since it holds a promise of life both for the present and for the future. ^1-timothy-04-8
 
-9 This saying is trustworthy and deserves full acceptance. ^1-timothy-04-9
+9. This saying is trustworthy and deserves full acceptance. ^1-timothy-04-9
 
-10 For this we toil and struggle, because we have set our hope on the living God, who is the savior of all, especially of those who believe. ^1-timothy-04-10
+10. For this we toil and struggle, because we have set our hope on the living God, who is the savior of all, especially of those who believe. ^1-timothy-04-10
 
-11 Command and teach these things. ^1-timothy-04-11
+11. Command and teach these things. ^1-timothy-04-11
 
-12 Let no one have contempt for your youth, but set an example for those who believe, in speech, conduct, love, faith, and purity. ^1-timothy-04-12
+12. Let no one have contempt for your youth, but set an example for those who believe, in speech, conduct, love, faith, and purity. ^1-timothy-04-12
 
-13 Until I arrive, attend to the reading, exhortation, and teaching. ^1-timothy-04-13
+13. Until I arrive, attend to the reading, exhortation, and teaching. ^1-timothy-04-13
 
-14 Do not neglect the gift you have, which was conferred on you through the prophetic word with the imposition of hands of the presbyterate. ^1-timothy-04-14
+14. Do not neglect the gift you have, which was conferred on you through the prophetic word with the imposition of hands of the presbyterate. ^1-timothy-04-14
 
-15 Be diligent in these matters, be absorbed in them, so that your progress may be evident to everyone. ^1-timothy-04-15
+15. Be diligent in these matters, be absorbed in them, so that your progress may be evident to everyone. ^1-timothy-04-15
 
-16 Attend to yourself and to your teaching; persevere in both tasks, for by doing so you will save both yourself and those who listen to you. ^1-timothy-04-16
+16. Attend to yourself and to your teaching; persevere in both tasks, for by doing so you will save both yourself and those who listen to you. ^1-timothy-04-16
 
 \* (4:1] – [5) Doctrinal deviations from the true Christian message within the church have been prophesied, though the origin of the prophecy is not specified ([1 Tm 4:1] – [2]); cf. ([[acts-of-the-apostles-20|Acts 20]]:29] – [30]. The letter warns against a false asceticism that prohibits marriage and regards certain foods as forbidden, though they are part of God’s good creation ([1 Tm 4:3]).
 

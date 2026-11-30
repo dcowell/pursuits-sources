@@ -22,17 +22,17 @@ description: Job, Chapter 25
 
 **Bildad’s Third Speech.**
 
-1 Then Bildad the Shuhite answered and said: ^job-25-1
+1. Then Bildad the Shuhite answered and said: ^job-25-1
 
-2 Dominion and dread are his<br>who brings about harmony in his heavens. ^job-25-2
+2. Dominion and dread are his<br>who brings about harmony in his heavens. ^job-25-2
 
-3 Is there any numbering of his troops?<br>Yet on which of them does his light not rise? ^job-25-3
+3. Is there any numbering of his troops?<br>Yet on which of them does his light not rise? ^job-25-3
 
-4 How can anyone be in the right against God,<br>or how can any born of woman be innocent? ^job-25-4
+4. How can anyone be in the right against God,<br>or how can any born of woman be innocent? ^job-25-4
 
-5 Even the moon is not bright<br>and the stars are not clean in his eyes. ^job-25-5
+5. Even the moon is not bright<br>and the stars are not clean in his eyes. ^job-25-5
 
-6 How much less a human being, who is but a worm,<br>a mortal, who is only a maggot? ^job-25-6
+6. How much less a human being, who is but a worm,<br>a mortal, who is only a maggot? ^job-25-6
 
 \* (25:1) At this point any structure in the dialogues disappears. Bildad’s speech is very short, and there follow two speeches attributed to Job, with significantly different introductions in [27:1] and [29:1], and with no intervening third speech of Zophar.
 

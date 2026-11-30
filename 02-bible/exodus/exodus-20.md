@@ -22,61 +22,61 @@ description: exodus-chapter 20
 
 **The Ten Commandments.**
 
-1 Then God spoke all these words: ^exodus-20-1
+1. Then God spoke all these words: ^exodus-20-1
 
-2 I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery. ^exodus-20-2
+2. I am the LORD your God, who brought you out of the land of Egypt, out of the house of slavery. ^exodus-20-2
 
-3 You shall not have other gods beside me. ^exodus-20-3
+3. You shall not have other gods beside me. ^exodus-20-3
 
-4 You shall not make for yourself an idol or a likeness of anything in the heavens above or on the earth below or in the waters beneath the earth; ^exodus-20-4
+4. You shall not make for yourself an idol or a likeness of anything in the heavens above or on the earth below or in the waters beneath the earth; ^exodus-20-4
 
-5 you shall not bow down before them or serve them. For I, the LORD, your God, am a jealous God, inflicting punishment for their ancestors’ wickedness on the children of those who hate me, down to the third and fourth generation; ^exodus-20-5
+5. you shall not bow down before them or serve them. For I, the LORD, your God, am a jealous God, inflicting punishment for their ancestors’ wickedness on the children of those who hate me, down to the third and fourth generation; ^exodus-20-5
 
-6 but showing love down to the thousandth generation of those who love me and keep my commandments. ^exodus-20-6
+6. but showing love down to the thousandth generation of those who love me and keep my commandments. ^exodus-20-6
 
-7 You shall not invoke the name of the LORD, your God, in vain. For the LORD will not leave unpunished anyone who invokes his name in vain. ^exodus-20-7
+7. You shall not invoke the name of the LORD, your God, in vain. For the LORD will not leave unpunished anyone who invokes his name in vain. ^exodus-20-7
 
-8 Remember the sabbath day—keep it holy. ^exodus-20-8
+8. Remember the sabbath day—keep it holy. ^exodus-20-8
 
-9 Six days you may labor and do all your work, ^exodus-20-9
+9. Six days you may labor and do all your work, ^exodus-20-9
 
-10 but the seventh day is a sabbath of the LORD your God. You shall not do any work, either you, your son or your daughter, your male or female slave, your work animal, or the resident alien within your gates. ^exodus-20-10
+10. but the seventh day is a sabbath of the LORD your God. You shall not do any work, either you, your son or your daughter, your male or female slave, your work animal, or the resident alien within your gates. ^exodus-20-10
 
-11 For in six days the LORD made the heavens and the earth, the sea and all that is in them; but on the seventh day he rested. That is why the LORD has blessed the sabbath day and made it holy. ^exodus-20-11
+11. For in six days the LORD made the heavens and the earth, the sea and all that is in them; but on the seventh day he rested. That is why the LORD has blessed the sabbath day and made it holy. ^exodus-20-11
 
-12 Honor your father and your mother, that you may have a long life in the land the LORD your God is giving you. ^exodus-20-12
+12. Honor your father and your mother, that you may have a long life in the land the LORD your God is giving you. ^exodus-20-12
 
-13 You shall not kill. ^exodus-20-13
+13. You shall not kill. ^exodus-20-13
 
-14 You shall not commit [[adultery]]. ^exodus-20-14
+14. You shall not commit [[adultery]]. ^exodus-20-14
 
-15 You shall not steal. ^exodus-20-15
+15. You shall not steal. ^exodus-20-15
 
-16 You shall not bear false witness against your neighbor. ^exodus-20-16
+16. You shall not bear false witness against your neighbor. ^exodus-20-16
 
-17 You shall not covet your neighbor’s house. You shall not covet your neighbor’s wife, his male or female slave, his ox or donkey, or anything that belongs to your neighbor. ^exodus-20-17
+17. You shall not covet your neighbor’s house. You shall not covet your neighbor’s wife, his male or female slave, his ox or donkey, or anything that belongs to your neighbor. ^exodus-20-17
 
 **Moses Accepted as Mediator.**
 
-18 Now as all the people witnessed the thunder and lightning, the blast of the shofar and the mountain smoking, they became afraid and trembled. So they took up a position farther away ^exodus-20-18
+18. Now as all the people witnessed the thunder and lightning, the blast of the shofar and the mountain smoking, they became afraid and trembled. So they took up a position farther away ^exodus-20-18
 
-19 and said to Moses, “You speak to us, and we will listen; but do not let God speak to us, or we shall die.” ^exodus-20-19
+19. and said to Moses, “You speak to us, and we will listen; but do not let God speak to us, or we shall die.” ^exodus-20-19
 
-20 Moses answered the people, “Do not be afraid, for God has come only to test you and put the fear of him upon you so you do not sin.” ^exodus-20-20
+20. Moses answered the people, “Do not be afraid, for God has come only to test you and put the fear of him upon you so you do not sin.” ^exodus-20-20
 
-21 So the people remained at a distance, while Moses approached the dark cloud where God was. ^exodus-20-21
+21. So the people remained at a distance, while Moses approached the dark cloud where God was. ^exodus-20-21
 
 **The Covenant Code.**
 
-22 The LORD said to Moses: This is what you will say to the Israelites: You have seen for yourselves that I have spoken to you from heaven. ^exodus-20-22
+22. The LORD said to Moses: This is what you will say to the Israelites: You have seen for yourselves that I have spoken to you from heaven. ^exodus-20-22
 
-23 You shall not make alongside of me gods of silver, nor shall you make for yourselves gods of gold. ^exodus-20-23
+23. You shall not make alongside of me gods of silver, nor shall you make for yourselves gods of gold. ^exodus-20-23
 
-24 An altar of earth make for me, and sacrifice upon it your burnt offerings and communion sacrifices, your sheep and your oxen. In every place where I cause my name to be invoked I will come to you and bless you. ^exodus-20-24
+24. An altar of earth make for me, and sacrifice upon it your burnt offerings and communion sacrifices, your sheep and your oxen. In every place where I cause my name to be invoked I will come to you and bless you. ^exodus-20-24
 
-25 But if you make an altar of stone for me, do not build it of cut stone, for by putting a chisel to it you profane it. ^exodus-20-25
+25. But if you make an altar of stone for me, do not build it of cut stone, for by putting a chisel to it you profane it. ^exodus-20-25
 
-26 You shall not ascend to my altar by steps, lest your nakedness be exposed. ^exodus-20-26
+26. You shall not ascend to my altar by steps, lest your nakedness be exposed. ^exodus-20-26
 
 \* (20:1] – [17) The precise numbering and division of these precepts into “ten commandments” is somewhat uncertain. Traditionally among Catholics and Lutherans vv. [1] – [6] are considered as only one commandment, and v. [17] as two. The Anglican, Greek Orthodox, and Reformed churches count vv. [1] – [6] as two, and v. [17] as one. Cf. [Dt 5:6] – [21]. The traditional designation as “ten” is not found here but in [34:28] (and also [Dt 4:13] and [10:4]), where these precepts are alluded to literally as “the ten words.” That they were originally written on two tablets appears in [Ex 32:15] – [16]; [34:28] – [29]; [Dt 4:13]; [10:2] – [4].
 

@@ -22,77 +22,77 @@ description: romans-chapter 1
 
 **Greeting.**
 
-1 Paul, a slave of Christ Jesus, called to be an apostle and set apart for the gospel of God, ^romans-01-1
+1. Paul, a slave of Christ Jesus, called to be an apostle and set apart for the gospel of God, ^romans-01-1
 
-2 which he promised previously through his prophets in the holy scriptures, ^romans-01-2
+2. which he promised previously through his prophets in the holy scriptures, ^romans-01-2
 
-3 the gospel about his Son, descended from David according to the flesh, ^romans-01-3
+3. the gospel about his Son, descended from David according to the flesh, ^romans-01-3
 
-4 but established as Son of God in power according to the spirit of holiness through resurrection from the dead, Jesus Christ our Lord. ^romans-01-4
+4. but established as Son of God in power according to the spirit of holiness through resurrection from the dead, Jesus Christ our Lord. ^romans-01-4
 
-5 Through him we have received the grace of apostleship, to bring about the obedience of faith, for the sake of his name, among all the Gentiles, ^romans-01-5
+5. Through him we have received the grace of apostleship, to bring about the obedience of faith, for the sake of his name, among all the Gentiles, ^romans-01-5
 
-6 among whom are you also, who are called to belong to Jesus Christ; ^romans-01-6
+6. among whom are you also, who are called to belong to Jesus Christ; ^romans-01-6
 
-7 to all the beloved of God in Rome, called to be holy. Grace to you and peace from God our Father and the Lord Jesus Christ. ^romans-01-7
+7. to all the beloved of God in Rome, called to be holy. Grace to you and peace from God our Father and the Lord Jesus Christ. ^romans-01-7
 
 **Thanksgiving.**
 
-8 First, I give thanks to my God through Jesus Christ for all of you, because your faith is heralded throughout the world. ^romans-01-8
+8. First, I give thanks to my God through Jesus Christ for all of you, because your faith is heralded throughout the world. ^romans-01-8
 
-9 God is my witness, whom I serve with my spirit in proclaiming the gospel of his Son, that I remember you constantly, ^romans-01-9
+9. God is my witness, whom I serve with my spirit in proclaiming the gospel of his Son, that I remember you constantly, ^romans-01-9
 
-10 always asking in my prayers that somehow by God’s will I may at last find my way clear to come to you. ^romans-01-10
+10. always asking in my prayers that somehow by God’s will I may at last find my way clear to come to you. ^romans-01-10
 
-11 For I long to see you, that I may share with you some spiritual gift so that you may be strengthened, ^romans-01-11
+11. For I long to see you, that I may share with you some spiritual gift so that you may be strengthened, ^romans-01-11
 
-12 that is, that you and I may be mutually encouraged by one another’s faith, yours and mine. ^romans-01-12
+12. that is, that you and I may be mutually encouraged by one another’s faith, yours and mine. ^romans-01-12
 
-13 I do not want you to be unaware, brothers, that I often planned to come to you, though I was prevented until now, that I might harvest some fruit among you, too, as among the rest of the Gentiles. ^romans-01-13
+13. I do not want you to be unaware, brothers, that I often planned to come to you, though I was prevented until now, that I might harvest some fruit among you, too, as among the rest of the Gentiles. ^romans-01-13
 
-14 To Greeks and non-Greeks alike, to the wise and the ignorant, I am under obligation; ^romans-01-14
+14. To Greeks and non-Greeks alike, to the wise and the ignorant, I am under obligation; ^romans-01-14
 
-15 that is why I am eager to preach the gospel also to you in Rome. ^romans-01-15
+15. that is why I am eager to preach the gospel also to you in Rome. ^romans-01-15
 
 # Ii. Humanity Lost Without the Gospel
 
 **God’s Power for Salvation.**
 
-16 For I am not ashamed of the gospel. It is the power of God for the salvation of everyone who believes: for Jew first, and then Greek. ^romans-01-16
+16. For I am not ashamed of the gospel. It is the power of God for the salvation of everyone who believes: for Jew first, and then Greek. ^romans-01-16
 
-17 For in it is revealed the righteousness of God from faith to faith; as it is written, “The one who is righteous by faith will live.” ^romans-01-17
+17. For in it is revealed the righteousness of God from faith to faith; as it is written, “The one who is righteous by faith will live.” ^romans-01-17
 
 **Punishment of Idolaters.**
 
-18 The wrath of God is indeed being revealed from heaven against every impiety and wickedness of those who suppress the truth by their wickedness. ^romans-01-18
+18. The wrath of God is indeed being revealed from heaven against every impiety and wickedness of those who suppress the truth by their wickedness. ^romans-01-18
 
-19 For what can be known about God is evident to them, because God made it evident to them. ^romans-01-19
+19. For what can be known about God is evident to them, because God made it evident to them. ^romans-01-19
 
-20 Ever since the creation of the world, his invisible attributes of eternal power and divinity have been able to be understood and perceived in what he has made. As a result, they have no excuse; ^romans-01-20
+20. Ever since the creation of the world, his invisible attributes of eternal power and divinity have been able to be understood and perceived in what he has made. As a result, they have no excuse; ^romans-01-20
 
-21 for although they knew God they did not accord him glory as God or give him thanks. Instead, they became vain in their reasoning, and their senseless minds were darkened. ^romans-01-21
+21. for although they knew God they did not accord him glory as God or give him thanks. Instead, they became vain in their reasoning, and their senseless minds were darkened. ^romans-01-21
 
-22 While claiming to be wise, they became fools ^romans-01-22
+22. While claiming to be wise, they became fools ^romans-01-22
 
-23 and exchanged the glory of the immortal God for the likeness of an image of mortal man or of birds or of four-legged animals or of snakes. ^romans-01-23
+23. and exchanged the glory of the immortal God for the likeness of an image of mortal man or of birds or of four-legged animals or of snakes. ^romans-01-23
 
-24 Therefore, God handed them over to impurity through the lusts of their hearts for the mutual degradation of their bodies. ^romans-01-24
+24. Therefore, God handed them over to impurity through the lusts of their hearts for the mutual degradation of their bodies. ^romans-01-24
 
-25 They exchanged the truth of God for a lie and revered and worshiped the creature rather than the creator, who is blessed forever. Amen. ^romans-01-25
+25. They exchanged the truth of God for a lie and revered and worshiped the creature rather than the creator, who is blessed forever. Amen. ^romans-01-25
 
-26 Therefore, God handed them over to degrading passions. Their females exchanged natural relations for unnatural, ^romans-01-26
+26. Therefore, God handed them over to degrading passions. Their females exchanged natural relations for unnatural, ^romans-01-26
 
-27 and the males likewise gave up natural relations with females and burned with lust for one another. Males did shameful things with males and thus received in their own persons the due penalty for their perversity. ^romans-01-27
+27. and the males likewise gave up natural relations with females and burned with lust for one another. Males did shameful things with males and thus received in their own persons the due penalty for their perversity. ^romans-01-27
 
-28 And since they did not see fit to acknowledge God, God handed them over to their undiscerning mind to do what is improper. ^romans-01-28
+28. And since they did not see fit to acknowledge God, God handed them over to their undiscerning mind to do what is improper. ^romans-01-28
 
-29 They are filled with every form of wickedness, evil, greed, and malice; full of envy, murder, rivalry, treachery, and spite. They are gossips ^romans-01-29
+29. They are filled with every form of wickedness, evil, greed, and malice; full of envy, murder, rivalry, treachery, and spite. They are gossips ^romans-01-29
 
-30 and scandalmongers and they hate God. They are insolent, haughty, boastful, ingenious in their wickedness, and rebellious toward their parents. ^romans-01-30
+30. and scandalmongers and they hate God. They are insolent, haughty, boastful, ingenious in their wickedness, and rebellious toward their parents. ^romans-01-30
 
-31 They are senseless, faithless, heartless, ruthless. ^romans-01-31
+31. They are senseless, faithless, heartless, ruthless. ^romans-01-31
 
-32 Although they know the just decree of God that all who practice such things deserve death, they not only do them but give approval to those who practice them. ^romans-01-32
+32. Although they know the just decree of God that all who practice such things deserve death, they not only do them but give approval to those who practice them. ^romans-01-32
 
 \* (1:1] – [7) In Paul’s letters the greeting or *praescriptio* follows a standard form, though with variations. It is based upon the common Greco-Roman epistolary practice, but with the addition of Semitic and specifically Christian elements. The three basic components are: name of sender; name of addressee; greeting. In identifying himself, Paul often adds phrases to describe his apostolic mission; this element is more developed in Romans than in any other letter. Elsewhere he associates co-workers with himself in the greeting: Sosthenes (1 Corinthians), Timothy (2 Corinthians; Philippians; Philemon) Silvanus (1 Thessalonians—2 Thessalonians). The standard secular greeting was the infinitive *chairein*, “greetings.” Paul uses instead the similar-sounding *charis*, “grace,” together with the Semitic greeting *šālôm* (Greek *eirēnē*), “peace.” These gifts, foreshadowed in God’s dealings with Israel (see [Nm 6:24] – [26]), have been poured out abundantly in Christ, and Paul wishes them to his readers. In Romans the Pauline *praescriptio* is expanded and expressed in a formal tone; it emphasizes Paul’s office as apostle to the Gentiles. ([[romans-01|Rom 1]]:3] – [4] stress the gospel or *kerygma*, ([[romans-01|Rom 1]]:2] the fulfillment of God’s promise, and ([[romans-01|Rom 1]]:1], [5] Paul’s office. On his call, see [Gal 1:15] – [16]; ([[1-corinthians-09|1 Cor 9]]:1]; [15:8] – [10]; ([[acts-of-the-apostles-09|Acts 9]]:1] – [22]; [22:3] – [16]; [26:4] – [18].
 

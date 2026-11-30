@@ -24,43 +24,43 @@ A prayer of David.
 
 ### I
 
-1 Incline your ear, LORD, and answer me,<br>for I am poor and oppressed. ^psalm-86-1
+1. Incline your ear, LORD, and answer me,<br>for I am poor and oppressed. ^psalm-86-1
 
-2 Preserve my life, for I am devoted;<br>save your servant who trusts in you.<br>You are my God; ^psalm-86-2
+2. Preserve my life, for I am devoted;<br>save your servant who trusts in you.<br>You are my God; ^psalm-86-2
 
-3 be gracious to me, Lord;<br>to you I call all the day. ^psalm-86-3
+3. be gracious to me, Lord;<br>to you I call all the day. ^psalm-86-3
 
-4 Gladden the soul of your servant;<br>to you, Lord, I lift up my soul. ^psalm-86-4
+4. Gladden the soul of your servant;<br>to you, Lord, I lift up my soul. ^psalm-86-4
 
-5 Lord, you are good and forgiving,<br>most merciful to all who call on you. ^psalm-86-5
+5. Lord, you are good and forgiving,<br>most merciful to all who call on you. ^psalm-86-5
 
-6 LORD, hear my prayer;<br>listen to my cry for help. ^psalm-86-6
+6. LORD, hear my prayer;<br>listen to my cry for help. ^psalm-86-6
 
-7 On the day of my distress I call to you,<br>for you will answer me. ^psalm-86-7
+7. On the day of my distress I call to you,<br>for you will answer me. ^psalm-86-7
 
 ### II
 
-8 None among the gods can equal you, O Lord;<br>nor can their deeds compare to yours. ^psalm-86-8
+8. None among the gods can equal you, O Lord;<br>nor can their deeds compare to yours. ^psalm-86-8
 
-9 All the nations you have made shall come<br>to bow before you, Lord,<br>and give honor to your name. ^psalm-86-9
+9. All the nations you have made shall come<br>to bow before you, Lord,<br>and give honor to your name. ^psalm-86-9
 
-10 For you are great and do wondrous deeds;<br>and you alone are God. ^psalm-86-10
+10. For you are great and do wondrous deeds;<br>and you alone are God. ^psalm-86-10
 
 ### III
 
-11 Teach me, LORD, your way<br>that I may walk in your truth,<br>single-hearted and revering your name. ^psalm-86-11
+11. Teach me, LORD, your way<br>that I may walk in your truth,<br>single-hearted and revering your name. ^psalm-86-11
 
-12 I will praise you with all my heart,<br>glorify your name forever, Lord my God. ^psalm-86-12
+12. I will praise you with all my heart,<br>glorify your name forever, Lord my God. ^psalm-86-12
 
-13 Your mercy to me is great;<br>you have rescued me from the depths of Sheol. ^psalm-86-13
+13. Your mercy to me is great;<br>you have rescued me from the depths of Sheol. ^psalm-86-13
 
-14 O God, the arrogant have risen against me;<br>a ruthless band has sought my life;<br>to you they pay no heed. ^psalm-86-14
+14. O God, the arrogant have risen against me;<br>a ruthless band has sought my life;<br>to you they pay no heed. ^psalm-86-14
 
-15 But you, Lord, are a compassionate and gracious God,<br>slow to anger, abounding in mercy and truth. ^psalm-86-15
+15. But you, Lord, are a compassionate and gracious God,<br>slow to anger, abounding in mercy and truth. ^psalm-86-15
 
-16 Turn to me, be gracious to me;<br>give your strength to your servant;<br>save the son of your handmaid. ^psalm-86-16
+16. Turn to me, be gracious to me;<br>give your strength to your servant;<br>save the son of your handmaid. ^psalm-86-16
 
-17 Give me a sign of your favor:<br>make my enemies see, to their confusion,<br>that you, LORD, help and comfort me. ^psalm-86-17
+17. Give me a sign of your favor:<br>make my enemies see, to their confusion,<br>that you, LORD, help and comfort me. ^psalm-86-17
 
 \* (Psalm 86) An individual lament. The psalmist, “poor and oppressed” ([Ps 86:1]), “devoted” ([Ps 86:2]), “your servant” ([Ps 86:2], [4], [16]), “rescuedâ€¦from the depths of Sheol” ([Ps 86:13]), attacked by the ruthless ([Ps 86:14]), desires only God’s protection ([Ps 86:1] – [7], [11] – [17]).
 

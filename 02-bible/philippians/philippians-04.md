@@ -22,57 +22,57 @@ description: Philippians, Chapter 4
 
 **Live in Concord.**
 
-1 Therefore, my brothers, whom I love and long for, my joy and crown, in this way stand firm in the Lord, beloved. ^philippians-04-1
+1. Therefore, my brothers, whom I love and long for, my joy and crown, in this way stand firm in the Lord, beloved. ^philippians-04-1
 
-2 I urge Euodia and I urge Syntyche to come to a mutual understanding in the Lord. ^philippians-04-2
+2. I urge Euodia and I urge Syntyche to come to a mutual understanding in the Lord. ^philippians-04-2
 
-3 Yes, and I ask you also, my true yokemate, to help them, for they have struggled at my side in promoting the gospel, along with Clement and my other co-workers, whose names are in the book of life. ^philippians-04-3
+3. Yes, and I ask you also, my true yokemate, to help them, for they have struggled at my side in promoting the gospel, along with Clement and my other co-workers, whose names are in the book of life. ^philippians-04-3
 
 **Joy and Peace.**
 
-4 Rejoice in the Lord always. I shall say it again: rejoice! ^philippians-04-4
+4. Rejoice in the Lord always. I shall say it again: rejoice! ^philippians-04-4
 
-5 Your kindness should be known to all. The Lord is near. ^philippians-04-5
+5. Your kindness should be known to all. The Lord is near. ^philippians-04-5
 
-6 Have no anxiety at all, but in everything, by prayer and petition, with thanksgiving, make your requests known to God. ^philippians-04-6
+6. Have no anxiety at all, but in everything, by prayer and petition, with thanksgiving, make your requests known to God. ^philippians-04-6
 
-7 Then the peace of God that surpasses all understanding will guard your hearts and minds in Christ Jesus. ^philippians-04-7
+7. Then the peace of God that surpasses all understanding will guard your hearts and minds in Christ Jesus. ^philippians-04-7
 
-8 Finally, brothers, whatever is true, whatever is honorable, whatever is just, whatever is pure, whatever is lovely, whatever is gracious, if there is any excellence and if there is anything worthy of praise, think about these things. ^philippians-04-8
+8. Finally, brothers, whatever is true, whatever is honorable, whatever is just, whatever is pure, whatever is lovely, whatever is gracious, if there is any excellence and if there is anything worthy of praise, think about these things. ^philippians-04-8
 
-9 Keep on doing what you have learned and received and heard and seen in me. Then the God of peace will be with you. ^philippians-04-9
+9. Keep on doing what you have learned and received and heard and seen in me. Then the God of peace will be with you. ^philippians-04-9
 
 # Vii. Gratitude for the Philippians’ Generosity
 
-10 I rejoice greatly in the Lord that now at last you revived your concern for me. You were, of course, concerned about me but lacked an opportunity. ^philippians-04-10
+10. I rejoice greatly in the Lord that now at last you revived your concern for me. You were, of course, concerned about me but lacked an opportunity. ^philippians-04-10
 
-11 Not that I say this because of need, for I have learned, in whatever situation I find myself, to be self-sufficient. ^philippians-04-11
+11. Not that I say this because of need, for I have learned, in whatever situation I find myself, to be self-sufficient. ^philippians-04-11
 
-12 I know indeed how to live in humble circumstances; I know also how to live with abundance. In every circumstance and in all things I have learned the secret of being well fed and of going hungry, of living in abundance and of being in need. ^philippians-04-12
+12. I know indeed how to live in humble circumstances; I know also how to live with abundance. In every circumstance and in all things I have learned the secret of being well fed and of going hungry, of living in abundance and of being in need. ^philippians-04-12
 
-13 I have the strength for everything through him who empowers me. ^philippians-04-13
+13. I have the strength for everything through him who empowers me. ^philippians-04-13
 
-14 Do everything without grumbling or questioning, ^philippians-04-14
+14. Do everything without grumbling or questioning, ^philippians-04-14
 
-15 that you may be blameless and innocent, children of God without blemish in the midst of a crooked and perverse generation,* among whom you shine like lights in the world, ^philippians-04-15
+15. that you may be blameless and innocent, children of God without blemish in the midst of a crooked and perverse generation,* among whom you shine like lights in the world, ^philippians-04-15
 
-16 For even when I was at Thessalonica you sent me something for my needs, not only once but more than once. ^philippians-04-16
+16. For even when I was at Thessalonica you sent me something for my needs, not only once but more than once. ^philippians-04-16
 
-17 It is not that I am eager for the gift; rather, I am eager for the profit that accrues to your account. ^philippians-04-17
+17. It is not that I am eager for the gift; rather, I am eager for the profit that accrues to your account. ^philippians-04-17
 
-18 I have received full payment and I abound. I am very well supplied because of what I received from you through Epaphroditus, “a fragrant aroma,” an acceptable sacrifice, pleasing to God. ^philippians-04-18
+18. I have received full payment and I abound. I am very well supplied because of what I received from you through Epaphroditus, “a fragrant aroma,” an acceptable sacrifice, pleasing to God. ^philippians-04-18
 
-19 My God will fully supply whatever you need, in accord with his glorious riches in Christ Jesus. ^philippians-04-19
+19. My God will fully supply whatever you need, in accord with his glorious riches in Christ Jesus. ^philippians-04-19
 
-20 To our God and Father, glory forever and ever. Amen. ^philippians-04-20
+20. To our God and Father, glory forever and ever. Amen. ^philippians-04-20
 
 # Viii. Farewell
 
-21 Give my greetings to every holy one in Christ Jesus. The brothers who are with me send you their greetings; ^philippians-04-21
+21. Give my greetings to every holy one in Christ Jesus. The brothers who are with me send you their greetings; ^philippians-04-21
 
-22 all the holy ones send you their greetings, especially those of Caesar’s household. ^philippians-04-22
+22. all the holy ones send you their greetings, especially those of Caesar’s household. ^philippians-04-22
 
-23 The grace of the Lord Jesus Christ be with your spirit. ^philippians-04-23
+23. The grace of the Lord Jesus Christ be with your spirit. ^philippians-04-23
 
 \* (4:1] – [9) This series of ethical admonitions rests especially on the view of Christ and his coming (cf. [Phil 4:5]) in [Phil 3:20] – [21]. Paul’s instructions touch on unity within the congregation, joy, prayer, and the Christian outlook on life.
 

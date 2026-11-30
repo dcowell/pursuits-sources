@@ -20,91 +20,91 @@ description: Psalms, Psalm 69
 
 ## A Cry of Anguish in Great Distress
 
-1 For the leader; according to “Lilies.” Of David. ^psalm-69-1
+1. For the leader; according to “Lilies.” Of David. ^psalm-69-1
 
 ### I
 
-2 Save me, God,<br>for the waters have reached my neck. ^psalm-69-2
+2. Save me, God,<br>for the waters have reached my neck. ^psalm-69-2
 
-3 I have sunk into the mire of the deep,<br>where there is no foothold.<br>I have gone down to the watery depths;<br>the flood overwhelms me. ^psalm-69-3
+3. I have sunk into the mire of the deep,<br>where there is no foothold.<br>I have gone down to the watery depths;<br>the flood overwhelms me. ^psalm-69-3
 
-4 I am weary with crying out;<br>my throat is parched.<br>My eyes fail,<br>from looking for my God. ^psalm-69-4
+4. I am weary with crying out;<br>my throat is parched.<br>My eyes fail,<br>from looking for my God. ^psalm-69-4
 
-5 More numerous than the hairs of my head<br>are those who hate me without cause.<br>Those who would destroy me are mighty,<br>my enemies without reason.<br>Must I now restore<br>what I did not steal? ^psalm-69-5
+5. More numerous than the hairs of my head<br>are those who hate me without cause.<br>Those who would destroy me are mighty,<br>my enemies without reason.<br>Must I now restore<br>what I did not steal? ^psalm-69-5
 
 ### II
 
-6 God, you know my folly;<br>my faults are not hidden from you. ^psalm-69-6
+6. God, you know my folly;<br>my faults are not hidden from you. ^psalm-69-6
 
-7 Let those who wait in hope for you, LORD of hosts,<br>not be shamed because of me.<br>Let those who seek you, God of Israel,<br>not be disgraced because of me. ^psalm-69-7
+7. Let those who wait in hope for you, LORD of hosts,<br>not be shamed because of me.<br>Let those who seek you, God of Israel,<br>not be disgraced because of me. ^psalm-69-7
 
-8 For it is on your account I bear insult,<br>that disgrace covers my face. ^psalm-69-8
+8. For it is on your account I bear insult,<br>that disgrace covers my face. ^psalm-69-8
 
-9 I have become an outcast to my kindred,<br>a stranger to my mother’s children. ^psalm-69-9
+9. I have become an outcast to my kindred,<br>a stranger to my mother’s children. ^psalm-69-9
 
-10 Because zeal for your house has consumed me,<br>I am scorned by those who scorn you. ^psalm-69-10
+10. Because zeal for your house has consumed me,<br>I am scorned by those who scorn you. ^psalm-69-10
 
-11 When I humbled my spirit with fasting,<br>this led only to scorn. ^psalm-69-11
+11. When I humbled my spirit with fasting,<br>this led only to scorn. ^psalm-69-11
 
-12 When I clothed myself in sackcloth;<br>I became a byword for them. ^psalm-69-12
+12. When I clothed myself in sackcloth;<br>I became a byword for them. ^psalm-69-12
 
-13 Those who sit in the gate gossip about me;<br>drunkards make me the butt of songs. ^psalm-69-13
+13. Those who sit in the gate gossip about me;<br>drunkards make me the butt of songs. ^psalm-69-13
 
 ### III
 
-14 But I will pray to you, LORD,<br>at a favorable time.<br>God, in your abundant kindness, answer me<br>with your sure deliverance. ^psalm-69-14
+14. But I will pray to you, LORD,<br>at a favorable time.<br>God, in your abundant kindness, answer me<br>with your sure deliverance. ^psalm-69-14
 
-15 Rescue me from the mire,<br>and do not let me sink.<br>Rescue me from those who hate me<br>and from the watery depths. ^psalm-69-15
+15. Rescue me from the mire,<br>and do not let me sink.<br>Rescue me from those who hate me<br>and from the watery depths. ^psalm-69-15
 
-16 Do not let the flood waters overwhelm me,<br>nor the deep swallow me,<br>nor the pit close its mouth over me. ^psalm-69-16
+16. Do not let the flood waters overwhelm me,<br>nor the deep swallow me,<br>nor the pit close its mouth over me. ^psalm-69-16
 
-17 Answer me, LORD, in your generous love;<br>in your great mercy turn to me. ^psalm-69-17
+17. Answer me, LORD, in your generous love;<br>in your great mercy turn to me. ^psalm-69-17
 
-18 Do not hide your face from your servant;<br>hasten to answer me, for I am in distress. ^psalm-69-18
+18. Do not hide your face from your servant;<br>hasten to answer me, for I am in distress. ^psalm-69-18
 
-19 Come and redeem my life;<br>because of my enemies ransom me. ^psalm-69-19
+19. Come and redeem my life;<br>because of my enemies ransom me. ^psalm-69-19
 
-20 You know my reproach, my shame, my disgrace;<br>before you stand all my foes. ^psalm-69-20
+20. You know my reproach, my shame, my disgrace;<br>before you stand all my foes. ^psalm-69-20
 
-21 Insult has broken my heart, and I despair;<br>I looked for compassion, but there was none,<br>for comforters, but found none. ^psalm-69-21
+21. Insult has broken my heart, and I despair;<br>I looked for compassion, but there was none,<br>for comforters, but found none. ^psalm-69-21
 
-22 Instead they gave me poison for my food;<br>and for my thirst they gave me vinegar. ^psalm-69-22
+22. Instead they gave me poison for my food;<br>and for my thirst they gave me vinegar. ^psalm-69-22
 
 ### IV
 
-23 May their own table be a snare for them,<br>and their communion offerings a trap. ^psalm-69-23
+23. May their own table be a snare for them,<br>and their communion offerings a trap. ^psalm-69-23
 
-24 Make their eyes so dim they cannot see;<br>keep their backs ever feeble. ^psalm-69-24
+24. Make their eyes so dim they cannot see;<br>keep their backs ever feeble. ^psalm-69-24
 
-25 Pour out your wrath upon them;<br>let the fury of your anger overtake them. ^psalm-69-25
+25. Pour out your wrath upon them;<br>let the fury of your anger overtake them. ^psalm-69-25
 
-26 Make their camp desolate,<br>with none to dwell in their tents. ^psalm-69-26
+26. Make their camp desolate,<br>with none to dwell in their tents. ^psalm-69-26
 
-27 For they pursued the one you struck,<br>added to the pain of the one you wounded. ^psalm-69-27
+27. For they pursued the one you struck,<br>added to the pain of the one you wounded. ^psalm-69-27
 
-28 Heap punishment upon their punishment;<br>let them gain from you no vindication. ^psalm-69-28
+28. Heap punishment upon their punishment;<br>let them gain from you no vindication. ^psalm-69-28
 
-29 May they be blotted from the book of life;<br>not registered among the just! ^psalm-69-29
+29. May they be blotted from the book of life;<br>not registered among the just! ^psalm-69-29
 
 ### V
 
-30 But here I am miserable and in pain;<br>let your saving help protect me, God, ^psalm-69-30
+30. But here I am miserable and in pain;<br>let your saving help protect me, God, ^psalm-69-30
 
-31 That I may praise God’s name in song<br>and glorify it with thanksgiving. ^psalm-69-31
+31. That I may praise God’s name in song<br>and glorify it with thanksgiving. ^psalm-69-31
 
-32 That will please the LORD more than oxen,<br>more than bulls with horns and hooves: ^psalm-69-32
+32. That will please the LORD more than oxen,<br>more than bulls with horns and hooves: ^psalm-69-32
 
-33 “See, you lowly ones, and be glad;<br>you who seek God, take heart! ^psalm-69-33
+33. “See, you lowly ones, and be glad;<br>you who seek God, take heart! ^psalm-69-33
 
-34 For the LORD hears the poor,<br>and does not spurn those in bondage. ^psalm-69-34
+34. For the LORD hears the poor,<br>and does not spurn those in bondage. ^psalm-69-34
 
-35 Let the heaven and the earth praise him,<br>the seas and whatever moves in them!” ^psalm-69-35
+35. Let the heaven and the earth praise him,<br>the seas and whatever moves in them!” ^psalm-69-35
 
 ### VI
 
-36 For God will rescue Zion,<br>and rebuild the cities of Judah.<br>They will dwell there and possess it; ^psalm-69-36
+36. For God will rescue Zion,<br>and rebuild the cities of Judah.<br>They will dwell there and possess it; ^psalm-69-36
 
-37 the descendants of God’s servants will inherit it;<br>those who love God’s name will dwell in it. ^psalm-69-37
+37. the descendants of God’s servants will inherit it;<br>those who love God’s name will dwell in it. ^psalm-69-37
 
 \* (Psalm 69) A lament complaining of suffering in language both metaphorical ([Ps 69:2] – [3], [15] – [16], the waters of chaos) and literal ([Ps 69:4], [5], [9], [11] – [13], exhaustion, alienation from family and community, false accusation). In the second part the psalmist prays with special emphasis that the enemies be punished for all to see ([Ps 69:23] – [29]). Despite the pain, the psalmist does not lose hope that all be set right, and promises public praise ([Ps 69:30] – [36]). The Psalm, which depicts the suffering of the innocent just person vividly, is cited often by the New Testament especially in the passion accounts, e.g., [Ps 69:5] in [Jn 15:25]; [Ps 69:22] in ([[mark-15|Mk 15]]:23], [36] and parallels and in [Jn 19:29]. The Psalm prays not so much for personal vengeance as for public vindication of God’s justice. There was, at this time, no belief in an afterlife where such vindication could take place. Redress had to take place now, in the sight of all.
 

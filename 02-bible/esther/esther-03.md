@@ -22,35 +22,35 @@ description: esther-chapter 3
 
 **Mordecai Refuses to Honor Haman.**
 
-1 After these events King Ahasuerus promoted Haman, son of Hammedatha the Agagite, to high rank, seating him above all his fellow officials. ^esther-03-1
+1. After these events King Ahasuerus promoted Haman, son of Hammedatha the Agagite, to high rank, seating him above all his fellow officials. ^esther-03-1
 
-2 All the king’s servants who were at the royal gate would kneel and bow down to Haman, for that is what the king had ordered in his regard. Mordecai, however, would not kneel and bow down. ^esther-03-2
+2. All the king’s servants who were at the royal gate would kneel and bow down to Haman, for that is what the king had ordered in his regard. Mordecai, however, would not kneel and bow down. ^esther-03-2
 
-3 The king’s servants who were at the royal gate said to Mordecai, “Why do you disobey the king’s order?” ^esther-03-3
+3. The king’s servants who were at the royal gate said to Mordecai, “Why do you disobey the king’s order?” ^esther-03-3
 
-4 When they had reminded him day after day and he would not listen to them, they informed Haman, to see whether Mordecai’s explanation would prevail, since he had told them that he was a Jew. ^esther-03-4
+4. When they had reminded him day after day and he would not listen to them, they informed Haman, to see whether Mordecai’s explanation would prevail, since he had told them that he was a Jew. ^esther-03-4
 
 **Haman’s Reprisal.**
 
-5 When Haman observed that Mordecai would not kneel and bow down to him, he was filled with anger. ^esther-03-5
+5. When Haman observed that Mordecai would not kneel and bow down to him, he was filled with anger. ^esther-03-5
 
-6 But he thought it was beneath him to attack only Mordecai. Since they had told Haman of Mordecai’s nationality, he sought to destroy all the Jews, Mordecai’s people, throughout the realm of King Ahasuerus. ^esther-03-6
+6. But he thought it was beneath him to attack only Mordecai. Since they had told Haman of Mordecai’s nationality, he sought to destroy all the Jews, Mordecai’s people, throughout the realm of King Ahasuerus. ^esther-03-6
 
-7 In the first month, Nisan, in the twelfth year of King Ahasuerus, the *pur*, or lot, was cast in Haman’s presence to determine the day and the month for the destruction of Mordecai’s people on a single day, and the lot fell on the thirteenth day of the twelfth month, Adar. ^esther-03-7
+7. In the first month, Nisan, in the twelfth year of King Ahasuerus, the *pur*, or lot, was cast in Haman’s presence to determine the day and the month for the destruction of Mordecai’s people on a single day, and the lot fell on the thirteenth day of the twelfth month, Adar. ^esther-03-7
 
 **Decree Against the Jews.**
 
-8 Then Haman said to King Ahasuerus: “Dispersed among the nations throughout the provinces of your kingdom, there is a certain people living apart. Their laws differ from those of every other people and they do not obey the laws of the king; so it is not proper for the king to tolerate them. ^esther-03-8
+8. Then Haman said to King Ahasuerus: “Dispersed among the nations throughout the provinces of your kingdom, there is a certain people living apart. Their laws differ from those of every other people and they do not obey the laws of the king; so it is not proper for the king to tolerate them. ^esther-03-8
 
-9 If it please the king, let a decree be issued to destroy them; and I will deliver to the procurators ten thousand silver talents for deposit in the royal treasury.” ^esther-03-9
+9. If it please the king, let a decree be issued to destroy them; and I will deliver to the procurators ten thousand silver talents for deposit in the royal treasury.” ^esther-03-9
 
-10 The king took the signet ring from his hand and gave it to Haman, son of Hammedatha the Agagite, the enemy of the Jews. ^esther-03-10
+10. The king took the signet ring from his hand and gave it to Haman, son of Hammedatha the Agagite, the enemy of the Jews. ^esther-03-10
 
-11 The king said to Haman, “The silver is yours, as well as the people, to do with as you please.” ^esther-03-11
+11. The king said to Haman, “The silver is yours, as well as the people, to do with as you please.” ^esther-03-11
 
-12 So the royal scribes were summoned on the thirteenth day of the first month, and they wrote, at the dictation of Haman, an order to the royal satraps, the governors of every province, and the officials of every people, to each province in its own script and to each people in its own language. It was written in the name of King Ahasuerus and sealed with the royal signet ring. ^esther-03-12
+12. So the royal scribes were summoned on the thirteenth day of the first month, and they wrote, at the dictation of Haman, an order to the royal satraps, the governors of every province, and the officials of every people, to each province in its own script and to each people in its own language. It was written in the name of King Ahasuerus and sealed with the royal signet ring. ^esther-03-12
 
-13 Letters were sent by couriers to all the royal provinces, to destroy, kill and annihilate all the Jews, young and old, including women and children in one day, the thirteenth day of the twelfth month, Adar, and to seize their goods as spoil. ^esther-03-13
+13. Letters were sent by couriers to all the royal provinces, to destroy, kill and annihilate all the Jews, young and old, including women and children in one day, the thirteenth day of the twelfth month, Adar, and to seize their goods as spoil. ^esther-03-13
 
 ## CHAPTER B
 
@@ -78,9 +78,9 @@ c. (3:13d) [Est 3:8]; [8:12y].
 
 d. (3:13f) [Est 3:13]; [7:4]; [8:12l].
 
-14 A copy of the decree to be promulgated as law in every province was published to all the peoples, that they might be prepared for that day. ^esther-03-14
+14. A copy of the decree to be promulgated as law in every province was published to all the peoples, that they might be prepared for that day. ^esther-03-14
 
-15 The couriers set out in haste at the king’s command; meanwhile, the decree was promulgated in the royal precinct of Susa. The king and Haman then sat down to drink, but the city of Susa was thrown into confusion. ^esther-03-15
+15. The couriers set out in haste at the king’s command; meanwhile, the decree was promulgated in the royal precinct of Susa. The king and Haman then sat down to drink, but the city of Susa was thrown into confusion. ^esther-03-15
 
 # Iv. Esther and Mordecai Plead for Help
 

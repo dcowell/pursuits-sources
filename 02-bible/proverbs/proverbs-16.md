@@ -20,71 +20,71 @@ description: Proverbs, Chapter 16
 
 ## Chapter 16
 
-1 Plans are made in human hearts,<br>but from the LORD comes the tongue’s response. ^proverbs-16-1
+1. Plans are made in human hearts,<br>but from the LORD comes the tongue’s response. ^proverbs-16-1
 
-2 All one’s ways are pure in one’s own eyes,<br>but the measurer of motives is the LORD. ^proverbs-16-2
+2. All one’s ways are pure in one’s own eyes,<br>but the measurer of motives is the LORD. ^proverbs-16-2
 
-3 Entrust your works to the LORD,<br>and your plans will succeed. ^proverbs-16-3
+3. Entrust your works to the LORD,<br>and your plans will succeed. ^proverbs-16-3
 
-4 The LORD has made everything for a purpose,<br>even the wicked for the evil day. ^proverbs-16-4
+4. The LORD has made everything for a purpose,<br>even the wicked for the evil day. ^proverbs-16-4
 
-5 Every proud heart is an abomination to the LORD;<br>be assured that none will go unpunished. ^proverbs-16-5
+5. Every proud heart is an abomination to the LORD;<br>be assured that none will go unpunished. ^proverbs-16-5
 
-6 By steadfast loyalty guilt is expiated,<br>and by the fear of the LORD evil is avoided. ^proverbs-16-6
+6. By steadfast loyalty guilt is expiated,<br>and by the fear of the LORD evil is avoided. ^proverbs-16-6
 
-7 When the LORD is pleased with someone’s ways,<br>he makes even enemies be at peace with them. ^proverbs-16-7
+7. When the LORD is pleased with someone’s ways,<br>he makes even enemies be at peace with them. ^proverbs-16-7
 
-8 Better a little with justice,<br>than a large income with injustice. ^proverbs-16-8
+8. Better a little with justice,<br>than a large income with injustice. ^proverbs-16-8
 
-9 The human heart plans the way,<br>but the LORD directs the steps. ^proverbs-16-9
+9. The human heart plans the way,<br>but the LORD directs the steps. ^proverbs-16-9
 
-10 An oracle is upon the king’s lips,<br>no judgment of his mouth is false. ^proverbs-16-10
+10. An oracle is upon the king’s lips,<br>no judgment of his mouth is false. ^proverbs-16-10
 
-11 Balance and scales belong to the LORD;<br>every weight in the sack is his concern. ^proverbs-16-11
+11. Balance and scales belong to the LORD;<br>every weight in the sack is his concern. ^proverbs-16-11
 
-12 Wrongdoing is an abomination to kings,<br>for by justice the throne endures. ^proverbs-16-12
+12. Wrongdoing is an abomination to kings,<br>for by justice the throne endures. ^proverbs-16-12
 
-13 The king takes delight in honest lips,<br>and whoever speaks what is right he loves. ^proverbs-16-13
+13. The king takes delight in honest lips,<br>and whoever speaks what is right he loves. ^proverbs-16-13
 
-14 The king’s wrath is a messenger of death,<br>but a wise person can pacify it. ^proverbs-16-14
+14. The king’s wrath is a messenger of death,<br>but a wise person can pacify it. ^proverbs-16-14
 
-15 A king’s smile means life,<br>and his favor is like a rain cloud in spring. ^proverbs-16-15
+15. A king’s smile means life,<br>and his favor is like a rain cloud in spring. ^proverbs-16-15
 
-16 How much better to get wisdom than gold!<br>To get understanding is preferable to silver. ^proverbs-16-16
+16. How much better to get wisdom than gold!<br>To get understanding is preferable to silver. ^proverbs-16-16
 
-17 The path of the upright leads away from misfortune;<br>those who attend to their way guard their lives. ^proverbs-16-17
+17. The path of the upright leads away from misfortune;<br>those who attend to their way guard their lives. ^proverbs-16-17
 
-18 Pride goes before disaster,<br>and a haughty spirit before a fall. ^proverbs-16-18
+18. Pride goes before disaster,<br>and a haughty spirit before a fall. ^proverbs-16-18
 
-19 It is better to be humble with the poor<br>than to share plunder with the proud. ^proverbs-16-19
+19. It is better to be humble with the poor<br>than to share plunder with the proud. ^proverbs-16-19
 
-20 Whoever ponders a matter will be successful;<br>happy the one who trusts in the LORD! ^proverbs-16-20
+20. Whoever ponders a matter will be successful;<br>happy the one who trusts in the LORD! ^proverbs-16-20
 
-21 The wise of heart is esteemed for discernment,<br>and pleasing speech gains a reputation for learning. ^proverbs-16-21
+21. The wise of heart is esteemed for discernment,<br>and pleasing speech gains a reputation for learning. ^proverbs-16-21
 
-22 Good sense is a fountain of life to those who have it,<br>but folly is the training of fools. ^proverbs-16-22
+22. Good sense is a fountain of life to those who have it,<br>but folly is the training of fools. ^proverbs-16-22
 
-23 The heart of the wise makes for eloquent speech,<br>and increases the learning on their lips. ^proverbs-16-23
+23. The heart of the wise makes for eloquent speech,<br>and increases the learning on their lips. ^proverbs-16-23
 
-24 Pleasing words are a honeycomb,<br>sweet to the taste and invigorating to the bones. ^proverbs-16-24
+24. Pleasing words are a honeycomb,<br>sweet to the taste and invigorating to the bones. ^proverbs-16-24
 
-25 Sometimes a way seems right,<br>but the end of it leads to death! ^proverbs-16-25
+25. Sometimes a way seems right,<br>but the end of it leads to death! ^proverbs-16-25
 
-26 The appetite of workers works for them,<br>for their mouths urge them on. ^proverbs-16-26
+26. The appetite of workers works for them,<br>for their mouths urge them on. ^proverbs-16-26
 
-27 Scoundrels are a furnace of evil,<br>and their lips are like a scorching fire. ^proverbs-16-27
+27. Scoundrels are a furnace of evil,<br>and their lips are like a scorching fire. ^proverbs-16-27
 
-28 Perverse speech sows discord,<br>and talebearing separates bosom friends. ^proverbs-16-28
+28. Perverse speech sows discord,<br>and talebearing separates bosom friends. ^proverbs-16-28
 
-29 The violent deceive their neighbors,<br>and lead them into a way that is not good. ^proverbs-16-29
+29. The violent deceive their neighbors,<br>and lead them into a way that is not good. ^proverbs-16-29
 
-30 Whoever winks an eye plans perversity;<br>whoever purses the lips does evil. ^proverbs-16-30
+30. Whoever winks an eye plans perversity;<br>whoever purses the lips does evil. ^proverbs-16-30
 
-31 Gray hair is a crown of glory;<br>it is gained by a life that is just. ^proverbs-16-31
+31. Gray hair is a crown of glory;<br>it is gained by a life that is just. ^proverbs-16-31
 
-32 The patient are better than warriors,<br>and those who rule their temper, better than the conqueror of a city. ^proverbs-16-32
+32. The patient are better than warriors,<br>and those who rule their temper, better than the conqueror of a city. ^proverbs-16-32
 
-33 Into the bag the lot is cast,<br>but from the LORD comes every decision. ^proverbs-16-33
+33. Into the bag the lot is cast,<br>but from the LORD comes every decision. ^proverbs-16-33
 
 \* (16:1) Words, like actions, often produce results different from those which were planned, and this comes under the agency of God.
 

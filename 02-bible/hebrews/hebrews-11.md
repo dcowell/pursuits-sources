@@ -22,85 +22,85 @@ description: Hebrews, Chapter 11
 
 **Faith of the Ancients.**
 
-1 Faith is the realization of what is hoped for and evidence of things not seen. ^hebrews-11-1
+1. Faith is the realization of what is hoped for and evidence of things not seen. ^hebrews-11-1
 
-2 Because of it the ancients were well attested. ^hebrews-11-2
+2. Because of it the ancients were well attested. ^hebrews-11-2
 
-3 By faith we understand that the universe was ordered by the word of God, so that what is visible came into being through the invisible. ^hebrews-11-3
+3. By faith we understand that the universe was ordered by the word of God, so that what is visible came into being through the invisible. ^hebrews-11-3
 
-4 By faith Abel offered to God a sacrifice greater than Cain’s. Through this he was attested to be righteous, God bearing witness to his gifts, and through this, though dead, he still speaks. ^hebrews-11-4
+4. By faith Abel offered to God a sacrifice greater than Cain’s. Through this he was attested to be righteous, God bearing witness to his gifts, and through this, though dead, he still speaks. ^hebrews-11-4
 
-5 By faith Enoch was taken up so that he should not see death, and “he was found no more because God had taken him.” Before he was taken up, he was attested to have pleased God. ^hebrews-11-5
+5. By faith Enoch was taken up so that he should not see death, and “he was found no more because God had taken him.” Before he was taken up, he was attested to have pleased God. ^hebrews-11-5
 
-6 But without faith it is impossible to please him, for anyone who approaches God must believe that he exists and that he rewards those who seek him. ^hebrews-11-6
+6. But without faith it is impossible to please him, for anyone who approaches God must believe that he exists and that he rewards those who seek him. ^hebrews-11-6
 
-7 By faith Noah, warned about what was not yet seen, with reverence built an ark for the salvation of his household. Through this he condemned the world and inherited the righteousness that comes through faith. ^hebrews-11-7
+7. By faith Noah, warned about what was not yet seen, with reverence built an ark for the salvation of his household. Through this he condemned the world and inherited the righteousness that comes through faith. ^hebrews-11-7
 
-8 By faith [[abraham|Abraham]] obeyed when he was called to go out to a place that he was to receive as an inheritance; he went out, not knowing where he was to go. ^hebrews-11-8
+8. By faith [[abraham|Abraham]] obeyed when he was called to go out to a place that he was to receive as an inheritance; he went out, not knowing where he was to go. ^hebrews-11-8
 
-9 By faith he sojourned in the promised land as in a foreign country, dwelling in tents with Isaac and Jacob, heirs of the same promise; ^hebrews-11-9
+9. By faith he sojourned in the promised land as in a foreign country, dwelling in tents with Isaac and Jacob, heirs of the same promise; ^hebrews-11-9
 
-10 for he was looking forward to the city with foundations, whose architect and maker is God. ^hebrews-11-10
+10. for he was looking forward to the city with foundations, whose architect and maker is God. ^hebrews-11-10
 
-11 By faith he received power to generate, even though he was past the normal age—and Sarah herself was sterile—for he thought that the one who had made the promise was trustworthy. ^hebrews-11-11
+11. By faith he received power to generate, even though he was past the normal age—and Sarah herself was sterile—for he thought that the one who had made the promise was trustworthy. ^hebrews-11-11
 
-12 So it was that there came forth from one man, himself as good as dead, descendants as numerous as the stars in the sky and as countless as the sands on the seashore. ^hebrews-11-12
+12. So it was that there came forth from one man, himself as good as dead, descendants as numerous as the stars in the sky and as countless as the sands on the seashore. ^hebrews-11-12
 
-13 All these died in faith. They did not receive what had been promised but saw it and greeted it from afar and acknowledged themselves to be strangers and aliens on earth, ^hebrews-11-13
+13. All these died in faith. They did not receive what had been promised but saw it and greeted it from afar and acknowledged themselves to be strangers and aliens on earth, ^hebrews-11-13
 
-14 for those who speak thus show that they are seeking a homeland. ^hebrews-11-14
+14. for those who speak thus show that they are seeking a homeland. ^hebrews-11-14
 
-15 If they had been thinking of the land from which they had come, they would have had opportunity to return. ^hebrews-11-15
+15. If they had been thinking of the land from which they had come, they would have had opportunity to return. ^hebrews-11-15
 
-16 But now they desire a better homeland, a heavenly one. Therefore, God is not ashamed to be called their God, for he has prepared a city for them. ^hebrews-11-16
+16. But now they desire a better homeland, a heavenly one. Therefore, God is not ashamed to be called their God, for he has prepared a city for them. ^hebrews-11-16
 
-17 By faith [[abraham|Abraham]], when put to the test, offered up Isaac, and he who had received the promises was ready to offer his only son, ^hebrews-11-17
+17. By faith [[abraham|Abraham]], when put to the test, offered up Isaac, and he who had received the promises was ready to offer his only son, ^hebrews-11-17
 
-18 of whom it was said, “Through Isaac descendants shall bear your name.” ^hebrews-11-18
+18. of whom it was said, “Through Isaac descendants shall bear your name.” ^hebrews-11-18
 
-19 He reasoned that God was able to raise even from the dead, and he received Isaac back as a symbol. ^hebrews-11-19
+19. He reasoned that God was able to raise even from the dead, and he received Isaac back as a symbol. ^hebrews-11-19
 
-20 By faith regarding things still to come Isaac blessed Jacob and Esau. ^hebrews-11-20
+20. By faith regarding things still to come Isaac blessed Jacob and Esau. ^hebrews-11-20
 
-21 By faith Jacob, when dying, blessed each of the sons of Joseph and “bowed in worship, leaning on the top of his staff.” ^hebrews-11-21
+21. By faith Jacob, when dying, blessed each of the sons of Joseph and “bowed in worship, leaning on the top of his staff.” ^hebrews-11-21
 
-22 By faith Joseph, near the end of his life, spoke of the Exodus of the Israelites and gave instructions about his bones. ^hebrews-11-22
+22. By faith Joseph, near the end of his life, spoke of the Exodus of the Israelites and gave instructions about his bones. ^hebrews-11-22
 
-23 By faith Moses was hidden by his parents for three months after his birth, because they saw that he was a beautiful child, and they were not afraid of the king’s edict. ^hebrews-11-23
+23. By faith Moses was hidden by his parents for three months after his birth, because they saw that he was a beautiful child, and they were not afraid of the king’s edict. ^hebrews-11-23
 
-24 By faith Moses, when he had grown up, refused to be known as the son of Pharaoh’s daughter; ^hebrews-11-24
+24. By faith Moses, when he had grown up, refused to be known as the son of Pharaoh’s daughter; ^hebrews-11-24
 
-25 he chose to be ill-treated along with the people of God rather than enjoy the fleeting pleasure of sin. ^hebrews-11-25
+25. he chose to be ill-treated along with the people of God rather than enjoy the fleeting pleasure of sin. ^hebrews-11-25
 
-26 He considered the reproach of the Anointed greater wealth than the treasures of Egypt, for he was looking to the recompense. ^hebrews-11-26
+26. He considered the reproach of the Anointed greater wealth than the treasures of Egypt, for he was looking to the recompense. ^hebrews-11-26
 
-27 By faith he left Egypt, not fearing the king’s fury, for he persevered as if seeing the one who is invisible. ^hebrews-11-27
+27. By faith he left Egypt, not fearing the king’s fury, for he persevered as if seeing the one who is invisible. ^hebrews-11-27
 
-28 By faith he kept the Passover and sprinkled the blood, that the Destroyer of the firstborn might not touch them. ^hebrews-11-28
+28. By faith he kept the Passover and sprinkled the blood, that the Destroyer of the firstborn might not touch them. ^hebrews-11-28
 
-29 By faith they crossed the Red Sea as if it were dry land, but when the Egyptians attempted it they were drowned. ^hebrews-11-29
+29. By faith they crossed the Red Sea as if it were dry land, but when the Egyptians attempted it they were drowned. ^hebrews-11-29
 
-30 By faith the walls of Jericho fell after being encircled for seven days. ^hebrews-11-30
+30. By faith the walls of Jericho fell after being encircled for seven days. ^hebrews-11-30
 
-31 By faith Rahab the harlot did not perish with the disobedient, for she had received the spies in peace. ^hebrews-11-31
+31. By faith Rahab the harlot did not perish with the disobedient, for she had received the spies in peace. ^hebrews-11-31
 
-32 What more shall I say? I have not time to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets, ^hebrews-11-32
+32. What more shall I say? I have not time to tell of Gideon, Barak, Samson, Jephthah, of David and Samuel and the prophets, ^hebrews-11-32
 
-33 who by faith conquered kingdoms, did what was righteous, obtained the promises; they closed the mouths of lions, ^hebrews-11-33
+33. who by faith conquered kingdoms, did what was righteous, obtained the promises; they closed the mouths of lions, ^hebrews-11-33
 
-34 put out raging fires, escaped the devouring sword; out of weakness they were made powerful, became strong in battle, and turned back foreign invaders. ^hebrews-11-34
+34. put out raging fires, escaped the devouring sword; out of weakness they were made powerful, became strong in battle, and turned back foreign invaders. ^hebrews-11-34
 
-35 Women received back their dead through resurrection. Some were tortured and would not accept deliverance, in order to obtain a better resurrection. ^hebrews-11-35
+35. Women received back their dead through resurrection. Some were tortured and would not accept deliverance, in order to obtain a better resurrection. ^hebrews-11-35
 
-36 Others endured mockery, scourging, even chains and imprisonment. ^hebrews-11-36
+36. Others endured mockery, scourging, even chains and imprisonment. ^hebrews-11-36
 
-37 They were stoned, sawed in two, put to death at sword’s point; they went about in skins of sheep or goats, needy, afflicted, tormented. ^hebrews-11-37
+37. They were stoned, sawed in two, put to death at sword’s point; they went about in skins of sheep or goats, needy, afflicted, tormented. ^hebrews-11-37
 
-38 The world was not worthy of them. They wandered about in deserts and on mountains, in caves and in crevices in the earth. ^hebrews-11-38
+38. The world was not worthy of them. They wandered about in deserts and on mountains, in caves and in crevices in the earth. ^hebrews-11-38
 
-39 Yet all these, though approved because of their faith, did not receive what had been promised. ^hebrews-11-39
+39. Yet all these, though approved because of their faith, did not receive what had been promised. ^hebrews-11-39
 
-40 God had foreseen something better for us, so that without us they should not be made perfect. ^hebrews-11-40
+40. God had foreseen something better for us, so that without us they should not be made perfect. ^hebrews-11-40
 
 \* (11:1] – [40) This chapter draws upon the people and events of the Old Testament to paint an inspiring portrait of religious faith, firm and unyielding in the face of any obstacles that confront it. These pages rank among the most eloquent and lofty to be found in the Bible. They expand the theme announced in [Heb 6:12], to which the author now returns ([Heb 10:39]). The material of this chapter is developed chronologically. [Heb 11:3] – [7] draw upon the first nine chapters of Genesis ([Gn 1] – [9]); [Heb 11:8] – [22], upon the period of the patriarchs; [Heb 11:23] – [31], upon the time of Moses; [Heb 11:32] – [38], upon the history of the judges, the prophets, and the Maccabean martyrs. The author gives the most extensive description of faith provided in the New Testament, though his interest does not lie in a technical, theological definition. In view of the needs of his audience he describes what authentic faith does, not what it is in itself. Through faith God guarantees the blessings to be hoped for from him, providing evidence in the gift of faith that what he promises will eventually come to pass ([Heb 11:1]). Because they accepted in faith God’s guarantee of the future, the biblical personages discussed in [Heb 11:3] – [38] were themselves commended by God ([Heb 11:2]). Christians have even greater reason to remain firm in faith since they, unlike the Old Testament men and women of faith, have perceived the beginning of God’s fulfillment of his messianic promises ([Heb 11:39] – [40]).
 

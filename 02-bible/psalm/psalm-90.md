@@ -24,43 +24,43 @@ A prayer of Moses, the man of God.
 
 ### I
 
-1 Lord, you have been our refuge<br>through all generations. ^psalm-90-1
+1. Lord, you have been our refuge<br>through all generations. ^psalm-90-1
 
-2 Before the mountains were born,<br>the earth and the world brought forth,<br>from eternity to eternity you are God. ^psalm-90-2
+2. Before the mountains were born,<br>the earth and the world brought forth,<br>from eternity to eternity you are God. ^psalm-90-2
 
-3 You turn humanity back into dust,<br>saying, “Return, you children of Adam!” ^psalm-90-3
+3. You turn humanity back into dust,<br>saying, “Return, you children of Adam!” ^psalm-90-3
 
-4 A thousand years in your eyes<br>are merely a day gone by,<br>Before a watch passes in the night, ^psalm-90-4
+4. A thousand years in your eyes<br>are merely a day gone by,<br>Before a watch passes in the night, ^psalm-90-4
 
-5 you wash them away;<br>They sleep,<br>and in the morning they sprout again like an herb. ^psalm-90-5
+5. you wash them away;<br>They sleep,<br>and in the morning they sprout again like an herb. ^psalm-90-5
 
-6 In the morning it blooms only to pass away;<br>in the evening it is wilted and withered. ^psalm-90-6
+6. In the morning it blooms only to pass away;<br>in the evening it is wilted and withered. ^psalm-90-6
 
 ### II
 
-7 Truly we are consumed by your anger,<br>filled with terror by your wrath. ^psalm-90-7
+7. Truly we are consumed by your anger,<br>filled with terror by your wrath. ^psalm-90-7
 
-8 You have kept our faults before you,<br>our hidden sins in the light of your face. ^psalm-90-8
+8. You have kept our faults before you,<br>our hidden sins in the light of your face. ^psalm-90-8
 
-9 Our life ebbs away under your wrath;<br>our years end like a sigh. ^psalm-90-9
+9. Our life ebbs away under your wrath;<br>our years end like a sigh. ^psalm-90-9
 
-10 Seventy is the sum of our years,<br>or eighty, if we are strong;<br>Most of them are toil and sorrow;<br>they pass quickly, and we are gone. ^psalm-90-10
+10. Seventy is the sum of our years,<br>or eighty, if we are strong;<br>Most of them are toil and sorrow;<br>they pass quickly, and we are gone. ^psalm-90-10
 
-11 Who comprehends the strength of your anger?<br>Your wrath matches the fear it inspires. ^psalm-90-11
+11. Who comprehends the strength of your anger?<br>Your wrath matches the fear it inspires. ^psalm-90-11
 
-12 Teach us to count our days aright,<br>that we may gain wisdom of heart. ^psalm-90-12
+12. Teach us to count our days aright,<br>that we may gain wisdom of heart. ^psalm-90-12
 
 ### III
 
-13 Relent, O LORD! How long?<br>Have pity on your servants! ^psalm-90-13
+13. Relent, O LORD! How long?<br>Have pity on your servants! ^psalm-90-13
 
-14 Fill us at daybreak with your mercy,<br>that all our days we may sing for joy. ^psalm-90-14
+14. Fill us at daybreak with your mercy,<br>that all our days we may sing for joy. ^psalm-90-14
 
-15 Make us glad as many days as you humbled us,<br>for as many years as we have seen trouble. ^psalm-90-15
+15. Make us glad as many days as you humbled us,<br>for as many years as we have seen trouble. ^psalm-90-15
 
-16 Show your deeds to your servants,<br>your glory to their children. ^psalm-90-16
+16. Show your deeds to your servants,<br>your glory to their children. ^psalm-90-16
 
-17 May the favor of the Lord our God be ours.<br>Prosper the work of our hands!<br>Prosper the work of our hands! ^psalm-90-17
+17. May the favor of the Lord our God be ours.<br>Prosper the work of our hands!<br>Prosper the work of our hands! ^psalm-90-17
 
 \* (Psalm 90) A communal lament that describes only in general terms the cause of the community’s distress. After confidently invoking God ([Ps 90:1]), the Psalm turns to a complaint contrasting God’s eternity with the brevity of human life ([Ps 90:2] – [6]) and sees in human suffering the punishment for sin ([Ps 90:7] – [12]). The Psalm concludes with a plea for God’s intervention ([Ps 90:13] – [17]).
 

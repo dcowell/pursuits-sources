@@ -20,65 +20,65 @@ description: Proverbs, Chapter 22
 
 ## Chapter 22
 
-1 A good name is more desirable than great riches,<br>and high esteem, than gold and silver. ^proverbs-22-1
+1. A good name is more desirable than great riches,<br>and high esteem, than gold and silver. ^proverbs-22-1
 
-2 Rich and poor have a common bond:<br>the LORD is the maker of them all. ^proverbs-22-2
+2. Rich and poor have a common bond:<br>the LORD is the maker of them all. ^proverbs-22-2
 
-3 The astute see an evil and hide,<br>while the naive continue on and pay the penalty. ^proverbs-22-3
+3. The astute see an evil and hide,<br>while the naive continue on and pay the penalty. ^proverbs-22-3
 
-4 The result of humility and fear of the LORD<br>is riches, honor and life. ^proverbs-22-4
+4. The result of humility and fear of the LORD<br>is riches, honor and life. ^proverbs-22-4
 
-5 Thorns and snares are on the path of the crooked;<br>those who would safeguard their lives will avoid them. ^proverbs-22-5
+5. Thorns and snares are on the path of the crooked;<br>those who would safeguard their lives will avoid them. ^proverbs-22-5
 
-6 Train the young in the way they should go;<br>even when old, they will not swerve from it. ^proverbs-22-6
+6. Train the young in the way they should go;<br>even when old, they will not swerve from it. ^proverbs-22-6
 
-7 The rich rule over the poor,<br>and the borrower is the slave of the lender. ^proverbs-22-7
+7. The rich rule over the poor,<br>and the borrower is the slave of the lender. ^proverbs-22-7
 
-8 Those who sow iniquity reap calamity,<br>and the rod used in anger will fail. ^proverbs-22-8
+8. Those who sow iniquity reap calamity,<br>and the rod used in anger will fail. ^proverbs-22-8
 
-9 The generous will be blessed,<br>for they share their food with the poor. ^proverbs-22-9
+9. The generous will be blessed,<br>for they share their food with the poor. ^proverbs-22-9
 
-10 Expel the arrogant and discord goes too;<br>strife and insult cease. ^proverbs-22-10
+10. Expel the arrogant and discord goes too;<br>strife and insult cease. ^proverbs-22-10
 
-11 The LORD loves the pure of heart;<br>the person of winning speech has a king for a friend. ^proverbs-22-11
+11. The LORD loves the pure of heart;<br>the person of winning speech has a king for a friend. ^proverbs-22-11
 
-12 The eyes of the LORD watch over the knowledgeable,<br>but he defeats the projects of the faithless. ^proverbs-22-12
+12. The eyes of the LORD watch over the knowledgeable,<br>but he defeats the projects of the faithless. ^proverbs-22-12
 
-13 The sluggard says, “A lion is outside;<br>I might be slain in the street.” ^proverbs-22-13
+13. The sluggard says, “A lion is outside;<br>I might be slain in the street.” ^proverbs-22-13
 
-14 The mouth of the foreign woman is a deep pit;<br>whoever incurs the LORD’s anger will fall into it. ^proverbs-22-14
+14. The mouth of the foreign woman is a deep pit;<br>whoever incurs the LORD’s anger will fall into it. ^proverbs-22-14
 
-15 Folly is bound to the heart of a youth,<br>but the rod of discipline will drive it out. ^proverbs-22-15
+15. Folly is bound to the heart of a youth,<br>but the rod of discipline will drive it out. ^proverbs-22-15
 
-16 Oppressing the poor for enrichment,<br>giving to the rich: both are sheer loss. ^proverbs-22-16
+16. Oppressing the poor for enrichment,<br>giving to the rich: both are sheer loss. ^proverbs-22-16
 
 # Iv. Sayings of the Wise
 
-17 The Words of the Wise:<br>Incline your ear, and hear my words,<br>and let your mind attend to my teaching; ^proverbs-22-17
+17. The Words of the Wise:<br>Incline your ear, and hear my words,<br>and let your mind attend to my teaching; ^proverbs-22-17
 
-18 For it will be well if you hold them within you,<br>if they all are ready on your lips. ^proverbs-22-18
+18. For it will be well if you hold them within you,<br>if they all are ready on your lips. ^proverbs-22-18
 
-19 That your trust may be in the LORD,<br>I make them known to you today—yes, to you. ^proverbs-22-19
+19. That your trust may be in the LORD,<br>I make them known to you today—yes, to you. ^proverbs-22-19
 
-20 Have I not written for you thirty sayings,<br>containing counsels and knowledge, ^proverbs-22-20
+20. Have I not written for you thirty sayings,<br>containing counsels and knowledge, ^proverbs-22-20
 
-21 To teach you truly<br>how to give a dependable report to one who sends you? ^proverbs-22-21
+21. To teach you truly<br>how to give a dependable report to one who sends you? ^proverbs-22-21
 
-22 Do not rob the poor because they are poor,<br>nor crush the needy at the gate; ^proverbs-22-22
+22. Do not rob the poor because they are poor,<br>nor crush the needy at the gate; ^proverbs-22-22
 
-23 For the LORD will defend their cause,<br>and will plunder those who plunder them. ^proverbs-22-23
+23. For the LORD will defend their cause,<br>and will plunder those who plunder them. ^proverbs-22-23
 
-24 Do not be friendly with hotheads,<br>nor associate with the wrathful, ^proverbs-22-24
+24. Do not be friendly with hotheads,<br>nor associate with the wrathful, ^proverbs-22-24
 
-25 Lest you learn their ways,<br>and become ensnared. ^proverbs-22-25
+25. Lest you learn their ways,<br>and become ensnared. ^proverbs-22-25
 
-26 Do not be one of those who give their hand in pledge,<br>those who become surety for debts; ^proverbs-22-26
+26. Do not be one of those who give their hand in pledge,<br>those who become surety for debts; ^proverbs-22-26
 
-27 For if you are unable to pay,<br>your bed will be taken from under you. ^proverbs-22-27
+27. For if you are unable to pay,<br>your bed will be taken from under you. ^proverbs-22-27
 
-28 Do not remove the ancient landmark<br>that your ancestors set up. ^proverbs-22-28
+28. Do not remove the ancient landmark<br>that your ancestors set up. ^proverbs-22-28
 
-29 Do you see those skilled at their work?<br>They will stand in the presence of kings,<br>but not in the presence of the obscure. ^proverbs-22-29
+29. Do you see those skilled at their work?<br>They will stand in the presence of kings,<br>but not in the presence of the obscure. ^proverbs-22-29
 
 \* (22:1) “Good name” (Heb. *shem*) and “high esteem” (Heb. *chen*) are declared to be of more value than great riches. Human beings belong to a community and without the acceptance of that community, which is built on esteem and trust, human life is grievously damaged. Riches are less essential to the human spirit.
 

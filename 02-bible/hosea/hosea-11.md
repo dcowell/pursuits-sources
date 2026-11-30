@@ -22,29 +22,29 @@ description: Hosea, Chapter 11
 
 ### The Disappointment of a Parent
 
-1 When Israel was a child I loved him,<br>out of Egypt I called my son. ^hosea-11-1
+1. When Israel was a child I loved him,<br>out of Egypt I called my son. ^hosea-11-1
 
-2 The more I called them,<br>the farther they went from me,<br>Sacrificing to the Baals<br>and burning incense to idols. ^hosea-11-2
+2. The more I called them,<br>the farther they went from me,<br>Sacrificing to the Baals<br>and burning incense to idols. ^hosea-11-2
 
-3 Yet it was I who taught Ephraim to walk,<br>who took them in my arms;<br>but they did not know that I cared for them. ^hosea-11-3
+3. Yet it was I who taught Ephraim to walk,<br>who took them in my arms;<br>but they did not know that I cared for them. ^hosea-11-3
 
-4 I drew them with human cords,<br>with bands of love;<br>I fostered them like those<br>who raise an infant to their cheeks;<br>I bent down to feed them. ^hosea-11-4
+4. I drew them with human cords,<br>with bands of love;<br>I fostered them like those<br>who raise an infant to their cheeks;<br>I bent down to feed them. ^hosea-11-4
 
-5 He shall return to the land of Egypt,<br>Assyria shall be his king,<br>because they have refused to repent. ^hosea-11-5
+5. He shall return to the land of Egypt,<br>Assyria shall be his king,<br>because they have refused to repent. ^hosea-11-5
 
-6 The sword shall rage in his cities:<br>it shall destroy his diviners,<br>and devour them because of their schemings. ^hosea-11-6
+6. The sword shall rage in his cities:<br>it shall destroy his diviners,<br>and devour them because of their schemings. ^hosea-11-6
 
-7 My people have their mind set on [[apostasy]];<br>though they call on God in unison,<br>he shall not raise them up. ^hosea-11-7
+7. My people have their mind set on [[apostasy]];<br>though they call on God in unison,<br>he shall not raise them up. ^hosea-11-7
 
 ### But Love Is Stronger and Restores
 
-8 How could I give you up, Ephraim,<br>or deliver you up, Israel?<br>How could I treat you as Admah,<br>or make you like Zeboiim?<br>My heart is overwhelmed,<br>my pity is stirred. ^hosea-11-8
+8. How could I give you up, Ephraim,<br>or deliver you up, Israel?<br>How could I treat you as Admah,<br>or make you like Zeboiim?<br>My heart is overwhelmed,<br>my pity is stirred. ^hosea-11-8
 
-9 I will not give vent to my blazing anger,<br>I will not destroy Ephraim again;<br>For I am God and not a man,<br>the Holy One present among you;<br>I will not come in wrath. ^hosea-11-9
+9. I will not give vent to my blazing anger,<br>I will not destroy Ephraim again;<br>For I am God and not a man,<br>the Holy One present among you;<br>I will not come in wrath. ^hosea-11-9
 
-10 They shall follow the LORD,<br>who roars like a lion;<br>When he roars,<br>his children shall come frightened from the west, ^hosea-11-10
+10. They shall follow the LORD,<br>who roars like a lion;<br>When he roars,<br>his children shall come frightened from the west, ^hosea-11-10
 
-11 Out of Egypt they shall come trembling, like birds,<br>like doves, from the land of Assyria;<br>And I will resettle them in their homes,<br>oracle of the LORD. ^hosea-11-11
+11. Out of Egypt they shall come trembling, like birds,<br>like doves, from the land of Assyria;<br>And I will resettle them in their homes,<br>oracle of the LORD. ^hosea-11-11
 
 \* (11:1] – [3) After the image of husband-wife (chaps. [1] – [3]), Hosea uses the image of parent-child (([[exodus-04|Ex 4]]:22]; [Is 1:2]; [Jer 3:19]).
 

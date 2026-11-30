@@ -22,75 +22,75 @@ description: romans-chapter 3
 
 **Answers to Objections.**
 
-1 What advantage is there then in being a Jew? Or what is the value of circumcision? ^romans-03-1
+1. What advantage is there then in being a Jew? Or what is the value of circumcision? ^romans-03-1
 
-2 Much, in every respect. \[For\] in the first place, they were entrusted with the utterances of God. ^romans-03-2
+2. Much, in every respect. \[For\] in the first place, they were entrusted with the utterances of God. ^romans-03-2
 
-3 What if some were unfaithful? Will their infidelity nullify the fidelity of God? ^romans-03-3
+3. What if some were unfaithful? Will their infidelity nullify the fidelity of God? ^romans-03-3
 
-4 Of course not! God must be true, though every human being is a liar, as it is written:<br>“That you may be justified in your words,<br>and conquer when you are judged.” ^romans-03-4
+4. Of course not! God must be true, though every human being is a liar, as it is written:<br>“That you may be justified in your words,<br>and conquer when you are judged.” ^romans-03-4
 
-5 But if our wickedness provides proof of God’s righteousness, what can we say? Is God unjust, humanly speaking, to inflict his wrath? ^romans-03-5
+5. But if our wickedness provides proof of God’s righteousness, what can we say? Is God unjust, humanly speaking, to inflict his wrath? ^romans-03-5
 
-6 Of course not! For how else is God to judge the world? ^romans-03-6
+6. Of course not! For how else is God to judge the world? ^romans-03-6
 
-7 But if God’s truth redounds to his glory through my falsehood, why am I still being condemned as a sinner? ^romans-03-7
+7. But if God’s truth redounds to his glory through my falsehood, why am I still being condemned as a sinner? ^romans-03-7
 
-8 And why not say—as we are accused and as some claim we say—that we should do evil that good may come of it? Their penalty is what they deserve. ^romans-03-8
+8. And why not say—as we are accused and as some claim we say—that we should do evil that good may come of it? Their penalty is what they deserve. ^romans-03-8
 
 **Universal Bondage to Sin.**
 
-9 Well, then, are we better off? Not entirely, for we have already brought the charge against Jews and Greeks alike that they are all under the domination of sin, ^romans-03-9
+9. Well, then, are we better off? Not entirely, for we have already brought the charge against Jews and Greeks alike that they are all under the domination of sin, ^romans-03-9
 
-10 as it is written:<br>“There is no one just, not one, ^romans-03-10
+10. as it is written:<br>“There is no one just, not one, ^romans-03-10
 
-11 there is no one who understands,<br>there is no one who seeks God. ^romans-03-11
+11. there is no one who understands,<br>there is no one who seeks God. ^romans-03-11
 
-12 All have gone astray; all alike are worthless;<br>there is not one who does good, ^romans-03-12
+12. All have gone astray; all alike are worthless;<br>there is not one who does good, ^romans-03-12
 
 \[there is not\] even one.
 
-13 Their throats are open graves;<br>they deceive with their tongues;<br>the venom of asps is on their lips; ^romans-03-13
+13. Their throats are open graves;<br>they deceive with their tongues;<br>the venom of asps is on their lips; ^romans-03-13
 
-14 their mouths are full of bitter cursing. ^romans-03-14
+14. their mouths are full of bitter cursing. ^romans-03-14
 
-15 Their feet are quick to shed blood; ^romans-03-15
+15. Their feet are quick to shed blood; ^romans-03-15
 
-16 ruin and misery are in their ways, ^romans-03-16
+16. ruin and misery are in their ways, ^romans-03-16
 
-17 and the way of peace they know not. ^romans-03-17
+17. and the way of peace they know not. ^romans-03-17
 
-18 There is no fear of God before their eyes.” ^romans-03-18
+18. There is no fear of God before their eyes.” ^romans-03-18
 
-19 Now we know that what the law says is addressed to those under the law, so that every mouth may be silenced and the whole world stand accountable to God, ^romans-03-19
+19. Now we know that what the law says is addressed to those under the law, so that every mouth may be silenced and the whole world stand accountable to God, ^romans-03-19
 
-20 since no human being will be justified in his sight by observing the law; for through the law comes consciousness of sin. ^romans-03-20
+20. since no human being will be justified in his sight by observing the law; for through the law comes consciousness of sin. ^romans-03-20
 
 # Iii. Justification Through Faith in Christ
 
 **Justification apart from the Law.**
 
-21 But now the righteousness of God has been manifested apart from the law, though testified to by the law and the prophets, ^romans-03-21
+21. But now the righteousness of God has been manifested apart from the law, though testified to by the law and the prophets, ^romans-03-21
 
-22 the righteousness of God through faith in Jesus Christ for all who believe. For there is no distinction; ^romans-03-22
+22. the righteousness of God through faith in Jesus Christ for all who believe. For there is no distinction; ^romans-03-22
 
-23 all have sinned and are deprived of the glory of God. ^romans-03-23
+23. all have sinned and are deprived of the glory of God. ^romans-03-23
 
-24 They are justified freely by his grace through the redemption in Christ Jesus, ^romans-03-24
+24. They are justified freely by his grace through the redemption in Christ Jesus, ^romans-03-24
 
-25 whom God set forth as an expiation, through faith, by his blood, to prove his righteousness because of the forgiveness of sins previously committed, ^romans-03-25
+25. whom God set forth as an expiation, through faith, by his blood, to prove his righteousness because of the forgiveness of sins previously committed, ^romans-03-25
 
-26 through the forbearance of God—to prove his righteousness in the present time, that he might be righteous and justify the one who has faith in Jesus. ^romans-03-26
+26. through the forbearance of God—to prove his righteousness in the present time, that he might be righteous and justify the one who has faith in Jesus. ^romans-03-26
 
-27 What occasion is there then for boasting? It is ruled out. On what principle, that of works? No, rather on the principle of faith. ^romans-03-27
+27. What occasion is there then for boasting? It is ruled out. On what principle, that of works? No, rather on the principle of faith. ^romans-03-27
 
-28 For we consider that a person is justified by faith apart from works of the law. ^romans-03-28
+28. For we consider that a person is justified by faith apart from works of the law. ^romans-03-28
 
-29 Does God belong to Jews alone? Does he not belong to Gentiles, too? Yes, also to Gentiles, ^romans-03-29
+29. Does God belong to Jews alone? Does he not belong to Gentiles, too? Yes, also to Gentiles, ^romans-03-29
 
-30 for God is one and will justify the circumcised on the basis of faith and the uncircumcised through faith. ^romans-03-30
+30. for God is one and will justify the circumcised on the basis of faith and the uncircumcised through faith. ^romans-03-30
 
-31 Are we then annulling the law by this faith? Of course not! On the contrary, we are supporting the law. ^romans-03-31
+31. Are we then annulling the law by this faith? Of course not! On the contrary, we are supporting the law. ^romans-03-31
 
 ---
 

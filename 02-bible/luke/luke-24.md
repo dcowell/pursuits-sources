@@ -22,117 +22,117 @@ description: Luke, Chapter 24
 
 **The Resurrection of Jesus.**
 
-1 But at daybreak on the first day of the week they took the spices they had prepared and went to the tomb. ^luke-24-1
+1. But at daybreak on the first day of the week they took the spices they had prepared and went to the tomb. ^luke-24-1
 
-2 They found the stone rolled away from the tomb; ^luke-24-2
+2. They found the stone rolled away from the tomb; ^luke-24-2
 
-3 but when they entered, they did not find the body of the Lord Jesus. ^luke-24-3
+3. but when they entered, they did not find the body of the Lord Jesus. ^luke-24-3
 
-4 While they were puzzling over this, behold, two men in dazzling garments appeared to them. ^luke-24-4
+4. While they were puzzling over this, behold, two men in dazzling garments appeared to them. ^luke-24-4
 
-5 They were terrified and bowed their faces to the ground. They said to them, “Why do you seek the living one among the dead? ^luke-24-5
+5. They were terrified and bowed their faces to the ground. They said to them, “Why do you seek the living one among the dead? ^luke-24-5
 
-6 He is not here, but he has been raised. Remember what he said to you while he was still in Galilee, ^luke-24-6
+6. He is not here, but he has been raised. Remember what he said to you while he was still in Galilee, ^luke-24-6
 
-7 that the Son of Man must be handed over to sinners and be crucified, and rise on the third day.” ^luke-24-7
+7. that the Son of Man must be handed over to sinners and be crucified, and rise on the third day.” ^luke-24-7
 
-8 And they remembered his words. ^luke-24-8
+8. And they remembered his words. ^luke-24-8
 
-9 Then they returned from the tomb and announced all these things to the eleven and to all the others. ^luke-24-9
+9. Then they returned from the tomb and announced all these things to the eleven and to all the others. ^luke-24-9
 
-10 The women were Mary Magdalene, Joanna, and Mary the mother of James; the others who accompanied them also told this to the apostles, ^luke-24-10
+10. The women were Mary Magdalene, Joanna, and Mary the mother of James; the others who accompanied them also told this to the apostles, ^luke-24-10
 
-11 but their story seemed like nonsense and they did not believe them. ^luke-24-11
+11. but their story seemed like nonsense and they did not believe them. ^luke-24-11
 
-12 But Peter got up and ran to the tomb, bent down, and saw the burial cloths alone; then he went home amazed at what had happened. ^luke-24-12
+12. But Peter got up and ran to the tomb, bent down, and saw the burial cloths alone; then he went home amazed at what had happened. ^luke-24-12
 
 **The Appearance on the Road to Emmaus.**
 
-13 Now that very day two of them were going to a village seven miles from Jerusalem called Emmaus, ^luke-24-13
+13. Now that very day two of them were going to a village seven miles from Jerusalem called Emmaus, ^luke-24-13
 
-14 and they were conversing about all the things that had occurred. ^luke-24-14
+14. and they were conversing about all the things that had occurred. ^luke-24-14
 
-15 And it happened that while they were conversing and debating, Jesus himself drew near and walked with them, ^luke-24-15
+15. And it happened that while they were conversing and debating, Jesus himself drew near and walked with them, ^luke-24-15
 
-16 but their eyes were prevented from recognizing him. ^luke-24-16
+16. but their eyes were prevented from recognizing him. ^luke-24-16
 
-17 He asked them, “What are you discussing as you walk along?” They stopped, looking downcast. ^luke-24-17
+17. He asked them, “What are you discussing as you walk along?” They stopped, looking downcast. ^luke-24-17
 
-18 One of them, named Cleopas, said to him in reply, “Are you the only visitor to Jerusalem who does not know of the things that have taken place there in these days?” ^luke-24-18
+18. One of them, named Cleopas, said to him in reply, “Are you the only visitor to Jerusalem who does not know of the things that have taken place there in these days?” ^luke-24-18
 
-19 And he replied to them, “What sort of things?” They said to him, “The things that happened to Jesus the Nazarene, who was a prophet mighty in deed and word before God and all the people, ^luke-24-19
+19. And he replied to them, “What sort of things?” They said to him, “The things that happened to Jesus the Nazarene, who was a prophet mighty in deed and word before God and all the people, ^luke-24-19
 
-20 how our chief priests and rulers both handed him over to a sentence of death and crucified him. ^luke-24-20
+20. how our chief priests and rulers both handed him over to a sentence of death and crucified him. ^luke-24-20
 
-21 But we were hoping that he would be the one to redeem Israel; and besides all this, it is now the third day since this took place. ^luke-24-21
+21. But we were hoping that he would be the one to redeem Israel; and besides all this, it is now the third day since this took place. ^luke-24-21
 
-22 Some women from our group, however, have astounded us: they were at the tomb early in the morning ^luke-24-22
+22. Some women from our group, however, have astounded us: they were at the tomb early in the morning ^luke-24-22
 
-23 and did not find his body; they came back and reported that they had indeed seen a vision of angels who announced that he was alive. ^luke-24-23
+23. and did not find his body; they came back and reported that they had indeed seen a vision of angels who announced that he was alive. ^luke-24-23
 
-24 Then some of those with us went to the tomb and found things just as the women had described, but him they did not see.” ^luke-24-24
+24. Then some of those with us went to the tomb and found things just as the women had described, but him they did not see.” ^luke-24-24
 
-25 And he said to them, “Oh, how foolish you are! How slow of heart to believe all that the prophets spoke! ^luke-24-25
+25. And he said to them, “Oh, how foolish you are! How slow of heart to believe all that the prophets spoke! ^luke-24-25
 
-26 Was it not necessary that the Messiah should suffer these things and enter into his glory?” ^luke-24-26
+26. Was it not necessary that the Messiah should suffer these things and enter into his glory?” ^luke-24-26
 
-27 Then beginning with Moses and all the prophets, he interpreted to them what referred to him in all the scriptures. ^luke-24-27
+27. Then beginning with Moses and all the prophets, he interpreted to them what referred to him in all the scriptures. ^luke-24-27
 
-28 As they approached the village to which they were going, he gave the impression that he was going on farther. ^luke-24-28
+28. As they approached the village to which they were going, he gave the impression that he was going on farther. ^luke-24-28
 
-29 But they urged him, “Stay with us, for it is nearly evening and the day is almost over.” So he went in to stay with them. ^luke-24-29
+29. But they urged him, “Stay with us, for it is nearly evening and the day is almost over.” So he went in to stay with them. ^luke-24-29
 
-30 And it happened that, while he was with them at table, he took bread, said the blessing, broke it, and gave it to them. ^luke-24-30
+30. And it happened that, while he was with them at table, he took bread, said the blessing, broke it, and gave it to them. ^luke-24-30
 
-31 With that their eyes were opened and they recognized him, but he vanished from their sight. ^luke-24-31
+31. With that their eyes were opened and they recognized him, but he vanished from their sight. ^luke-24-31
 
-32 Then they said to each other, “Were not our hearts burning \[within us\] while he spoke to us on the way and opened the scriptures to us?” ^luke-24-32
+32. Then they said to each other, “Were not our hearts burning \[within us\] while he spoke to us on the way and opened the scriptures to us?” ^luke-24-32
 
-33 So they set out at once and returned to Jerusalem where they found gathered together the eleven and those with them ^luke-24-33
+33. So they set out at once and returned to Jerusalem where they found gathered together the eleven and those with them ^luke-24-33
 
-34 who were saying, “The Lord has truly been raised and has appeared to Simon!” ^luke-24-34
+34. who were saying, “The Lord has truly been raised and has appeared to Simon!” ^luke-24-34
 
-35 Then the two recounted what had taken place on the way and how he was made known to them in the breaking of the bread. ^luke-24-35
+35. Then the two recounted what had taken place on the way and how he was made known to them in the breaking of the bread. ^luke-24-35
 
 **The Appearance to the Disciples in Jerusalem.**
 
-36 While they were still speaking about this, he stood in their midst and said to them, “Peace be with you.” ^luke-24-36
+36. While they were still speaking about this, he stood in their midst and said to them, “Peace be with you.” ^luke-24-36
 
-37 But they were startled and terrified and thought that they were seeing a ghost. ^luke-24-37
+37. But they were startled and terrified and thought that they were seeing a ghost. ^luke-24-37
 
-38 Then he said to them, “Why are you troubled? And why do questions arise in your hearts? ^luke-24-38
+38. Then he said to them, “Why are you troubled? And why do questions arise in your hearts? ^luke-24-38
 
-39 Look at my hands and my feet, that it is I myself. Touch me and see, because a ghost does not have flesh and bones as you can see I have.” ^luke-24-39
+39. Look at my hands and my feet, that it is I myself. Touch me and see, because a ghost does not have flesh and bones as you can see I have.” ^luke-24-39
 
-40 And as he said this, he showed them his hands and his feet. ^luke-24-40
+40. And as he said this, he showed them his hands and his feet. ^luke-24-40
 
-41 While they were still incredulous for joy and were amazed, he asked them, “Have you anything here to eat?” ^luke-24-41
+41. While they were still incredulous for joy and were amazed, he asked them, “Have you anything here to eat?” ^luke-24-41
 
-42 They gave him a piece of baked fish; ^luke-24-42
+42. They gave him a piece of baked fish; ^luke-24-42
 
-43 he took it and ate it in front of them. ^luke-24-43
+43. he took it and ate it in front of them. ^luke-24-43
 
-44 He said to them, “These are my words that I spoke to you while I was still with you, that everything written about me in the law of Moses and in the prophets and psalms must be fulfilled.” ^luke-24-44
+44. He said to them, “These are my words that I spoke to you while I was still with you, that everything written about me in the law of Moses and in the prophets and psalms must be fulfilled.” ^luke-24-44
 
-45 Then he opened their minds to understand the scriptures. ^luke-24-45
+45. Then he opened their minds to understand the scriptures. ^luke-24-45
 
-46 And he said to them, “Thus it is written that the Messiah would suffer and rise from the dead on the third day ^luke-24-46
+46. And he said to them, “Thus it is written that the Messiah would suffer and rise from the dead on the third day ^luke-24-46
 
-47 and that repentance, for the forgiveness of sins, would be preached in his name to all the nations, beginning from Jerusalem. ^luke-24-47
+47. and that repentance, for the forgiveness of sins, would be preached in his name to all the nations, beginning from Jerusalem. ^luke-24-47
 
-48 You are witnesses of these things. ^luke-24-48
+48. You are witnesses of these things. ^luke-24-48
 
-49 And \[behold\] I am sending the promise of my Father upon you; but stay in the city until you are clothed with power from on high.” ^luke-24-49
+49. And \[behold\] I am sending the promise of my Father upon you; but stay in the city until you are clothed with power from on high.” ^luke-24-49
 
 **The Ascension.**
 
-50 Then he led them \[out\] as far as Bethany, raised his hands, and blessed them. ^luke-24-50
+50. Then he led them \[out\] as far as Bethany, raised his hands, and blessed them. ^luke-24-50
 
-51 As he blessed them he parted from them and was taken up to heaven. ^luke-24-51
+51. As he blessed them he parted from them and was taken up to heaven. ^luke-24-51
 
-52 They did him homage and then returned to Jerusalem with great joy, ^luke-24-52
+52. They did him homage and then returned to Jerusalem with great joy, ^luke-24-52
 
-53 and they were continually in the temple praising God. ^luke-24-53
+53. and they were continually in the temple praising God. ^luke-24-53
 
 \* (24:1] – [53) The resurrection narrative in Luke consists of five sections: (1) the women at the empty tomb (([[luke-23|Lk 23]]:56b] – [24:12]); (2) the appearance to the two disciples on the way to Emmaus (([[luke-24|Lk 24]]:13] – [35]); (3) the appearance to the disciples in Jerusalem (([[luke-24|Lk 24]]:36] – [43]); (4) Jesus’ final instructions (([[luke-24|Lk 24]]:44] – [49]); (5) the ascension (([[luke-24|Lk 24]]:50] – [53]). In Luke, all the resurrection appearances take place in and around Jerusalem; moreover, they are all recounted as having taken place on Easter Sunday. A consistent theme throughout the narrative is that the suffering, death, and resurrection of Jesus were accomplished in fulfillment of Old Testament promises and of Jewish hopes (([[luke-24|Lk 24]]:19a], [21], [26] – [27], [44], [46]). In his second volume, Acts, Luke will argue that Christianity is the fulfillment of the hopes of Pharisaic Judaism and its logical development (see ([[acts-of-the-apostles-24|Acts 24]]:10] – [21]).
 

@@ -24,57 +24,57 @@ description: Isaiah, Chapter 7
 
 **Crisis in Judah.**
 
-1 In the days of Ahaz, king of Judah, son of Jotham, son of Uzziah, Rezin, king of Aram, and Pekah, king of Israel, son of Remaliah, went up to attack Jerusalem, but they were not able to conquer it. ^isaiah-07-1
+1. In the days of Ahaz, king of Judah, son of Jotham, son of Uzziah, Rezin, king of Aram, and Pekah, king of Israel, son of Remaliah, went up to attack Jerusalem, but they were not able to conquer it. ^isaiah-07-1
 
-2 When word came to the house of David that Aram had allied itself with Ephraim, the heart of the king and heart of the people trembled, as the trees of the forest tremble in the wind. ^isaiah-07-2
+2. When word came to the house of David that Aram had allied itself with Ephraim, the heart of the king and heart of the people trembled, as the trees of the forest tremble in the wind. ^isaiah-07-2
 
-3 Then the LORD said to Isaiah: Go out to meet Ahaz, you and your son Shear-jashub, at the end of the conduit of the upper pool, on the highway to the fuller’s field, ^isaiah-07-3
+3. Then the LORD said to Isaiah: Go out to meet Ahaz, you and your son Shear-jashub, at the end of the conduit of the upper pool, on the highway to the fuller’s field, ^isaiah-07-3
 
-4 and say to him: Take care you remain calm and do not fear; do not let your courage fail before these two stumps of smoldering brands, the blazing anger of Rezin and the Arameans and of the son of Remaliah— ^isaiah-07-4
+4. and say to him: Take care you remain calm and do not fear; do not let your courage fail before these two stumps of smoldering brands, the blazing anger of Rezin and the Arameans and of the son of Remaliah— ^isaiah-07-4
 
-5 because Aram, with Ephraim and the son of Remaliah, has planned evil against you. They say, ^isaiah-07-5
+5. because Aram, with Ephraim and the son of Remaliah, has planned evil against you. They say, ^isaiah-07-5
 
-6 “Let us go up against Judah, tear it apart, make it our own by force, and appoint the son of Tabeel king there.” ^isaiah-07-6
+6. “Let us go up against Judah, tear it apart, make it our own by force, and appoint the son of Tabeel king there.” ^isaiah-07-6
 
-7 Thus says the Lord G OD:<br>It shall not stand, it shall not be! ^isaiah-07-7
+7. Thus says the Lord G OD:<br>It shall not stand, it shall not be! ^isaiah-07-7
 
-8 The head of Aram is Damascus,<br>and the head of Damascus is Rezin; ^isaiah-07-8
+8. The head of Aram is Damascus,<br>and the head of Damascus is Rezin; ^isaiah-07-8
 
-9 The head of Ephraim is Samaria,<br>and the head of Samaria is the son of Remaliah.<br>Within sixty-five years,<br>Ephraim shall be crushed, no longer a nation.<br>Unless your faith is firm,<br>you shall not be firm! ^isaiah-07-9
+9. The head of Ephraim is Samaria,<br>and the head of Samaria is the son of Remaliah.<br>Within sixty-five years,<br>Ephraim shall be crushed, no longer a nation.<br>Unless your faith is firm,<br>you shall not be firm! ^isaiah-07-9
 
 **Emmanuel.**
 
-10 Again the LORD spoke to Ahaz: ^isaiah-07-10
+10. Again the LORD spoke to Ahaz: ^isaiah-07-10
 
-11 Ask for a sign from the LORD, your God; let it be deep as Sheol, or high as the sky! ^isaiah-07-11
+11. Ask for a sign from the LORD, your God; let it be deep as Sheol, or high as the sky! ^isaiah-07-11
 
-12 But Ahaz answered, “I will not ask! I will not tempt the LORD!” ^isaiah-07-12
+12. But Ahaz answered, “I will not ask! I will not tempt the LORD!” ^isaiah-07-12
 
-13 Then he said: Listen, house of David! Is it not enough that you weary human beings? Must you also weary my God? ^isaiah-07-13
+13. Then he said: Listen, house of David! Is it not enough that you weary human beings? Must you also weary my God? ^isaiah-07-13
 
-14 Therefore the Lord himself will give you a sign; the young woman, pregnant and about to bear a son, shall name him Emmanuel. ^isaiah-07-14
+14. Therefore the Lord himself will give you a sign; the young woman, pregnant and about to bear a son, shall name him Emmanuel. ^isaiah-07-14
 
-15 Curds and honey he will eat so that he may learn to reject evil and choose good; ^isaiah-07-15
+15. Curds and honey he will eat so that he may learn to reject evil and choose good; ^isaiah-07-15
 
-16 for before the child learns to reject evil and choose good, the land of those two kings whom you dread shall be deserted. ^isaiah-07-16
+16. for before the child learns to reject evil and choose good, the land of those two kings whom you dread shall be deserted. ^isaiah-07-16
 
-17 The LORD shall bring upon you and your people and your father’s house such days as have not come since Ephraim seceded from Judah (the king of Assyria). ^isaiah-07-17
+17. The LORD shall bring upon you and your people and your father’s house such days as have not come since Ephraim seceded from Judah (the king of Assyria). ^isaiah-07-17
 
-18 On that day<br>The LORD shall whistle<br>for the fly in the farthest streams of Egypt,<br>and for the bee in the land of Assyria. ^isaiah-07-18
+18. On that day<br>The LORD shall whistle<br>for the fly in the farthest streams of Egypt,<br>and for the bee in the land of Assyria. ^isaiah-07-18
 
-19 All of them shall come and settle<br>in the steep ravines and in the rocky clefts,<br>on all thornbushes and in all pastures. ^isaiah-07-19
+19. All of them shall come and settle<br>in the steep ravines and in the rocky clefts,<br>on all thornbushes and in all pastures. ^isaiah-07-19
 
-20 On that day the Lord shall shave with the razor hired from across the River (the king of Assyria) the head, and the hair of the feet; it shall also shave off the beard. ^isaiah-07-20
+20. On that day the Lord shall shave with the razor hired from across the River (the king of Assyria) the head, and the hair of the feet; it shall also shave off the beard. ^isaiah-07-20
 
-21 On that day a man shall keep alive a young cow or a couple of sheep, ^isaiah-07-21
+21. On that day a man shall keep alive a young cow or a couple of sheep, ^isaiah-07-21
 
-22 and from their abundant yield of milk he shall eat curds; curds and honey shall be the food of all who are left in the land. ^isaiah-07-22
+22. and from their abundant yield of milk he shall eat curds; curds and honey shall be the food of all who are left in the land. ^isaiah-07-22
 
-23 On that day every place where there were a thousand vines worth a thousand pieces of silver shall become briers and thorns. ^isaiah-07-23
+23. On that day every place where there were a thousand vines worth a thousand pieces of silver shall become briers and thorns. ^isaiah-07-23
 
-24 One shall have to go there with bow and arrows, for all the country shall be briers and thorns. ^isaiah-07-24
+24. One shall have to go there with bow and arrows, for all the country shall be briers and thorns. ^isaiah-07-24
 
-25 But as for all the hills which were hoed with a mattock, for fear of briers and thorns you will not go there; they shall become a place for cattle to roam and sheep to trample. ^isaiah-07-25
+25. But as for all the hills which were hoed with a mattock, for fear of briers and thorns you will not go there; they shall become a place for cattle to roam and sheep to trample. ^isaiah-07-25
 
 \* (7:1] – [8:18) These verses (often termed Isaiah’s “Memoirs”) contain a series of oracles and narratives (some in first person), all closely related to the Syro-Ephraimite war of 735–732 B.C. Several passages feature three children whose symbolic names refer to the Lord’s purposes: Shear-jashub ([7:3]), Emmanuel ([7:10] – [17]; [8:8] – [10]), and Maher-shalal-hash-baz ([8:1] – [4]). Judah and its Davidic dynasty should trust God’s promises and not fear the combined armies of Israel and Syria; within a very short time these two enemy states will be destroyed, and David’s dynasty will continue.
 

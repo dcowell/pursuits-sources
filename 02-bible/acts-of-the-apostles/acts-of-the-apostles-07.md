@@ -22,129 +22,129 @@ description: Acts of the Apostles, Chapter 7
 
 **Stephen’s Discourses.**
 
-1 Then the high priest asked, “Is this so?” ^acts-of-the-apostles-07-1
+1. Then the high priest asked, “Is this so?” ^acts-of-the-apostles-07-1
 
-2 And he replied, “My brothers and fathers, listen. The God of glory appeared to our father [[abraham|Abraham]] while he was in Mesopotamia, before he had settled in Haran, ^acts-of-the-apostles-07-2
+2. And he replied, “My brothers and fathers, listen. The God of glory appeared to our father [[abraham|Abraham]] while he was in Mesopotamia, before he had settled in Haran, ^acts-of-the-apostles-07-2
 
-3 and said to him, ‘Go forth from your land and \[from\] your kinsfolk to the land that I will show you.’ ^acts-of-the-apostles-07-3
+3. and said to him, ‘Go forth from your land and \[from\] your kinsfolk to the land that I will show you.’ ^acts-of-the-apostles-07-3
 
-4 So he went forth from the land of the Chaldeans and settled in Haran. And from there, after his father died, he made him migrate to this land where you now dwell. ^acts-of-the-apostles-07-4
+4. So he went forth from the land of the Chaldeans and settled in Haran. And from there, after his father died, he made him migrate to this land where you now dwell. ^acts-of-the-apostles-07-4
 
-5 Yet he gave him no inheritance in it, not even a foot’s length, but he did promise to give it to him and his descendants as a possession, even though he was childless. ^acts-of-the-apostles-07-5
+5. Yet he gave him no inheritance in it, not even a foot’s length, but he did promise to give it to him and his descendants as a possession, even though he was childless. ^acts-of-the-apostles-07-5
 
-6 And God spoke thus, ‘His descendants shall be aliens in a land not their own, where they shall be enslaved and oppressed for four hundred years; ^acts-of-the-apostles-07-6
+6. And God spoke thus, ‘His descendants shall be aliens in a land not their own, where they shall be enslaved and oppressed for four hundred years; ^acts-of-the-apostles-07-6
 
-7 but I will bring judgment on the nation they serve,’ God said, ‘and after that they will come out and worship me in this place.’ ^acts-of-the-apostles-07-7
+7. but I will bring judgment on the nation they serve,’ God said, ‘and after that they will come out and worship me in this place.’ ^acts-of-the-apostles-07-7
 
-8 Then he gave him the covenant of circumcision, and so he became the father of Isaac, and circumcised him on the eighth day, as Isaac did Jacob, and Jacob the twelve patriarchs. ^acts-of-the-apostles-07-8
+8. Then he gave him the covenant of circumcision, and so he became the father of Isaac, and circumcised him on the eighth day, as Isaac did Jacob, and Jacob the twelve patriarchs. ^acts-of-the-apostles-07-8
 
-9 “And the patriarchs, jealous of Joseph, sold him into slavery in Egypt; but God was with him ^acts-of-the-apostles-07-9
+9. “And the patriarchs, jealous of Joseph, sold him into slavery in Egypt; but God was with him ^acts-of-the-apostles-07-9
 
-10 and rescued him from all his afflictions. He granted him favor and wisdom before Pharaoh, the king of Egypt, who put him in charge of Egypt and \[of\] his entire household. ^acts-of-the-apostles-07-10
+10. and rescued him from all his afflictions. He granted him favor and wisdom before Pharaoh, the king of Egypt, who put him in charge of Egypt and \[of\] his entire household. ^acts-of-the-apostles-07-10
 
-11 Then a famine and great affliction struck all Egypt and Canaan, and our ancestors could find no food; ^acts-of-the-apostles-07-11
+11. Then a famine and great affliction struck all Egypt and Canaan, and our ancestors could find no food; ^acts-of-the-apostles-07-11
 
-12 but when Jacob heard that there was grain in Egypt, he sent our ancestors there a first time. ^acts-of-the-apostles-07-12
+12. but when Jacob heard that there was grain in Egypt, he sent our ancestors there a first time. ^acts-of-the-apostles-07-12
 
-13 The second time, Joseph made himself known to his brothers, and Joseph’s family became known to Pharaoh. ^acts-of-the-apostles-07-13
+13. The second time, Joseph made himself known to his brothers, and Joseph’s family became known to Pharaoh. ^acts-of-the-apostles-07-13
 
-14 Then Joseph sent for his father Jacob, inviting him and his whole clan, seventy-five persons; ^acts-of-the-apostles-07-14
+14. Then Joseph sent for his father Jacob, inviting him and his whole clan, seventy-five persons; ^acts-of-the-apostles-07-14
 
-15 and Jacob went down to Egypt. And he and our ancestors died ^acts-of-the-apostles-07-15
+15. and Jacob went down to Egypt. And he and our ancestors died ^acts-of-the-apostles-07-15
 
-16 and were brought back to Shechem and placed in the tomb that [[abraham|Abraham]] had purchased for a sum of money from the sons of Hamor at Shechem. ^acts-of-the-apostles-07-16
+16. and were brought back to Shechem and placed in the tomb that [[abraham|Abraham]] had purchased for a sum of money from the sons of Hamor at Shechem. ^acts-of-the-apostles-07-16
 
-17 “When the time drew near for the fulfillment of the promise that God pledged to [[abraham|Abraham]], the people had increased and become very numerous in Egypt, ^acts-of-the-apostles-07-17
+17. “When the time drew near for the fulfillment of the promise that God pledged to [[abraham|Abraham]], the people had increased and become very numerous in Egypt, ^acts-of-the-apostles-07-17
 
-18 until another king who knew nothing of Joseph came to power \[in Egypt\]. ^acts-of-the-apostles-07-18
+18. until another king who knew nothing of Joseph came to power \[in Egypt\]. ^acts-of-the-apostles-07-18
 
-19 He dealt shrewdly with our people and oppressed \[our\] ancestors by forcing them to expose their infants, that they might not survive. ^acts-of-the-apostles-07-19
+19. He dealt shrewdly with our people and oppressed \[our\] ancestors by forcing them to expose their infants, that they might not survive. ^acts-of-the-apostles-07-19
 
-20 At this time Moses was born, and he was extremely beautiful. For three months he was nursed in his father’s house; ^acts-of-the-apostles-07-20
+20. At this time Moses was born, and he was extremely beautiful. For three months he was nursed in his father’s house; ^acts-of-the-apostles-07-20
 
-21 but when he was exposed, Pharaoh’s daughter adopted him and brought him up as her own son. ^acts-of-the-apostles-07-21
+21. but when he was exposed, Pharaoh’s daughter adopted him and brought him up as her own son. ^acts-of-the-apostles-07-21
 
-22 Moses was educated \[in\] all the wisdom of the Egyptians and was powerful in his words and deeds. ^acts-of-the-apostles-07-22
+22. Moses was educated \[in\] all the wisdom of the Egyptians and was powerful in his words and deeds. ^acts-of-the-apostles-07-22
 
-23 “When he was forty years old, he decided to visit his kinsfolk, the Israelites. ^acts-of-the-apostles-07-23
+23. “When he was forty years old, he decided to visit his kinsfolk, the Israelites. ^acts-of-the-apostles-07-23
 
-24 When he saw one of them treated unjustly, he defended and avenged the oppressed man by striking down the Egyptian. ^acts-of-the-apostles-07-24
+24. When he saw one of them treated unjustly, he defended and avenged the oppressed man by striking down the Egyptian. ^acts-of-the-apostles-07-24
 
-25 He assumed \[his\] kinsfolk would understand that God was offering them deliverance through him, but they did not understand. ^acts-of-the-apostles-07-25
+25. He assumed \[his\] kinsfolk would understand that God was offering them deliverance through him, but they did not understand. ^acts-of-the-apostles-07-25
 
-26 The next day he appeared to them as they were fighting and tried to reconcile them peacefully, saying, ‘Men, you are brothers. Why are you harming one another?’ ^acts-of-the-apostles-07-26
+26. The next day he appeared to them as they were fighting and tried to reconcile them peacefully, saying, ‘Men, you are brothers. Why are you harming one another?’ ^acts-of-the-apostles-07-26
 
-27 Then the one who was harming his neighbor pushed him aside, saying, ‘Who appointed you ruler and judge over us? ^acts-of-the-apostles-07-27
+27. Then the one who was harming his neighbor pushed him aside, saying, ‘Who appointed you ruler and judge over us? ^acts-of-the-apostles-07-27
 
-28 Are you thinking of killing me as you killed the Egyptian yesterday?’ ^acts-of-the-apostles-07-28
+28. Are you thinking of killing me as you killed the Egyptian yesterday?’ ^acts-of-the-apostles-07-28
 
-29 Moses fled when he heard this and settled as an alien in the land of Midian, where he became the father of two sons. ^acts-of-the-apostles-07-29
+29. Moses fled when he heard this and settled as an alien in the land of Midian, where he became the father of two sons. ^acts-of-the-apostles-07-29
 
-30 “Forty years later, an angel appeared to him in the desert near Mount Sinai in the flame of a burning bush. ^acts-of-the-apostles-07-30
+30. “Forty years later, an angel appeared to him in the desert near Mount Sinai in the flame of a burning bush. ^acts-of-the-apostles-07-30
 
-31 When Moses saw it, he was amazed at the sight, and as he drew near to look at it, the voice of the Lord came, ^acts-of-the-apostles-07-31
+31. When Moses saw it, he was amazed at the sight, and as he drew near to look at it, the voice of the Lord came, ^acts-of-the-apostles-07-31
 
-32 ‘I am the God of your fathers, the God of [[abraham|Abraham]], of Isaac, and of Jacob.’ Then Moses, trembling, did not dare to look at it. ^acts-of-the-apostles-07-32
+32. ‘I am the God of your fathers, the God of [[abraham|Abraham]], of Isaac, and of Jacob.’ Then Moses, trembling, did not dare to look at it. ^acts-of-the-apostles-07-32
 
-33 But the Lord said to him, ‘Remove the sandals from your feet, for the place where you stand is holy ground. ^acts-of-the-apostles-07-33
+33. But the Lord said to him, ‘Remove the sandals from your feet, for the place where you stand is holy ground. ^acts-of-the-apostles-07-33
 
-34 I have witnessed the affliction of my people in Egypt and have heard their groaning, and I have come down to rescue them. Come now, I will send you to Egypt.’ ^acts-of-the-apostles-07-34
+34. I have witnessed the affliction of my people in Egypt and have heard their groaning, and I have come down to rescue them. Come now, I will send you to Egypt.’ ^acts-of-the-apostles-07-34
 
-35 This Moses, whom they had rejected with the words, ‘Who appointed you ruler and judge?’ God sent as \[both\] ruler and deliverer, through the angel who appeared to him in the bush. ^acts-of-the-apostles-07-35
+35. This Moses, whom they had rejected with the words, ‘Who appointed you ruler and judge?’ God sent as \[both\] ruler and deliverer, through the angel who appeared to him in the bush. ^acts-of-the-apostles-07-35
 
-36 This man led them out, performing wonders and signs in the land of Egypt, at the Red Sea, and in the desert for forty years. ^acts-of-the-apostles-07-36
+36. This man led them out, performing wonders and signs in the land of Egypt, at the Red Sea, and in the desert for forty years. ^acts-of-the-apostles-07-36
 
-37 It was this Moses who said to the Israelites, ‘God will raise up for you, from among your own kinsfolk, a prophet like me.’ ^acts-of-the-apostles-07-37
+37. It was this Moses who said to the Israelites, ‘God will raise up for you, from among your own kinsfolk, a prophet like me.’ ^acts-of-the-apostles-07-37
 
-38 It was he who, in the assembly in the desert, was with the angel who spoke to him on Mount Sinai and with our ancestors, and he received living utterances to hand on to us. ^acts-of-the-apostles-07-38
+38. It was he who, in the assembly in the desert, was with the angel who spoke to him on Mount Sinai and with our ancestors, and he received living utterances to hand on to us. ^acts-of-the-apostles-07-38
 
-39 “Our ancestors were unwilling to obey him; instead, they pushed him aside and in their hearts turned back to Egypt, ^acts-of-the-apostles-07-39
+39. “Our ancestors were unwilling to obey him; instead, they pushed him aside and in their hearts turned back to Egypt, ^acts-of-the-apostles-07-39
 
-40 saying to Aaron, ‘Make us gods who will be our leaders. As for that Moses who led us out of the land of Egypt, we do not know what has happened to him.’ ^acts-of-the-apostles-07-40
+40. saying to Aaron, ‘Make us gods who will be our leaders. As for that Moses who led us out of the land of Egypt, we do not know what has happened to him.’ ^acts-of-the-apostles-07-40
 
-41 So they made a calf in those days, offered sacrifice to the idol, and reveled in the works of their hands. ^acts-of-the-apostles-07-41
+41. So they made a calf in those days, offered sacrifice to the idol, and reveled in the works of their hands. ^acts-of-the-apostles-07-41
 
-42 Then God turned and handed them over to worship the host of heaven, as it is written in the book of the prophets:<br>‘Did you bring me sacrifices and offerings<br>for forty years in the desert, O house of Israel? ^acts-of-the-apostles-07-42
+42. Then God turned and handed them over to worship the host of heaven, as it is written in the book of the prophets:<br>‘Did you bring me sacrifices and offerings<br>for forty years in the desert, O house of Israel? ^acts-of-the-apostles-07-42
 
-43 No, you took up the tent of Moloch<br>and the star of (your) god Rephan,<br>the images that you made to worship.<br>So I shall take you into exile beyond Babylon.’ ^acts-of-the-apostles-07-43
+43. No, you took up the tent of Moloch<br>and the star of (your) god Rephan,<br>the images that you made to worship.<br>So I shall take you into exile beyond Babylon.’ ^acts-of-the-apostles-07-43
 
-44 Our ancestors had the tent of testimony in the desert just as the One who spoke to Moses directed him to make it according to the pattern he had seen. ^acts-of-the-apostles-07-44
+44. Our ancestors had the tent of testimony in the desert just as the One who spoke to Moses directed him to make it according to the pattern he had seen. ^acts-of-the-apostles-07-44
 
-45 Our ancestors who inherited it brought it with Joshua when they dispossessed the nations that God drove out from before our ancestors, up to the time of David, ^acts-of-the-apostles-07-45
+45. Our ancestors who inherited it brought it with Joshua when they dispossessed the nations that God drove out from before our ancestors, up to the time of David, ^acts-of-the-apostles-07-45
 
-46 who found favor in the sight of God and asked that he might find a dwelling place for the house of Jacob. ^acts-of-the-apostles-07-46
+46. who found favor in the sight of God and asked that he might find a dwelling place for the house of Jacob. ^acts-of-the-apostles-07-46
 
-47 But Solomon built a house for him. ^acts-of-the-apostles-07-47
+47. But Solomon built a house for him. ^acts-of-the-apostles-07-47
 
-48 Yet the Most High does not dwell in houses made by human hands. As the prophet says: ^acts-of-the-apostles-07-48
+48. Yet the Most High does not dwell in houses made by human hands. As the prophet says: ^acts-of-the-apostles-07-48
 
-49 ‘The heavens are my throne,<br>the earth is my footstool.<br>What kind of house can you build for me?<br>says the Lord,<br>or what is to be my resting place? ^acts-of-the-apostles-07-49
+49. ‘The heavens are my throne,<br>the earth is my footstool.<br>What kind of house can you build for me?<br>says the Lord,<br>or what is to be my resting place? ^acts-of-the-apostles-07-49
 
-50 Did not my hand make all these things?’ ^acts-of-the-apostles-07-50
+50. Did not my hand make all these things?’ ^acts-of-the-apostles-07-50
 
 **Conclusion.**
 
-51 “You stiff-necked people, uncircumcised in heart and ears, you always oppose the holy Spirit; you are just like your ancestors. ^acts-of-the-apostles-07-51
+51. “You stiff-necked people, uncircumcised in heart and ears, you always oppose the holy Spirit; you are just like your ancestors. ^acts-of-the-apostles-07-51
 
-52 Which of the prophets did your ancestors not persecute? They put to death those who foretold the coming of the righteous one, whose betrayers and murderers you have now become. ^acts-of-the-apostles-07-52
+52. Which of the prophets did your ancestors not persecute? They put to death those who foretold the coming of the righteous one, whose betrayers and murderers you have now become. ^acts-of-the-apostles-07-52
 
-53 You received the law as transmitted by angels, but you did not observe it.” ^acts-of-the-apostles-07-53
+53. You received the law as transmitted by angels, but you did not observe it.” ^acts-of-the-apostles-07-53
 
 **Stephen’s Martyrdom.**
 
-54 When they heard this, they were infuriated, and they ground their teeth at him. ^acts-of-the-apostles-07-54
+54. When they heard this, they were infuriated, and they ground their teeth at him. ^acts-of-the-apostles-07-54
 
-55 But he, filled with the holy Spirit, looked up intently to heaven and saw the glory of God and Jesus standing at the right hand of God, ^acts-of-the-apostles-07-55
+55. But he, filled with the holy Spirit, looked up intently to heaven and saw the glory of God and Jesus standing at the right hand of God, ^acts-of-the-apostles-07-55
 
-56 and he said, “Behold, I see the heavens opened and the Son of Man standing at the right hand of God.” ^acts-of-the-apostles-07-56
+56. and he said, “Behold, I see the heavens opened and the Son of Man standing at the right hand of God.” ^acts-of-the-apostles-07-56
 
-57 But they cried out in a loud voice, covered their ears, and rushed upon him together. ^acts-of-the-apostles-07-57
+57. But they cried out in a loud voice, covered their ears, and rushed upon him together. ^acts-of-the-apostles-07-57
 
-58 They threw him out of the city, and began to stone him. The witnesses laid down their cloaks at the feet of a young man named Saul. ^acts-of-the-apostles-07-58
+58. They threw him out of the city, and began to stone him. The witnesses laid down their cloaks at the feet of a young man named Saul. ^acts-of-the-apostles-07-58
 
-59 As they were stoning Stephen, he called out, “Lord Jesus, receive my spirit.” ^acts-of-the-apostles-07-59
+59. As they were stoning Stephen, he called out, “Lord Jesus, receive my spirit.” ^acts-of-the-apostles-07-59
 
-60 Then he fell to his knees and cried out in a loud voice, “Lord, do not hold this sin against them”; and when he said this, he fell asleep. ^acts-of-the-apostles-07-60
+60. Then he fell to his knees and cried out in a loud voice, “Lord, do not hold this sin against them”; and when he said this, he fell asleep. ^acts-of-the-apostles-07-60
 
 \* \[[7:2] – [53]\] Stephen’s speech represents Luke’s description of Christianity’s break from its Jewish matrix. Two motifs become prominent in the speech: ([.[[acts-of-the-apostles-07|Acts 7]]:1]) Israel’s reaction to God’s chosen leaders in the past reveals that the people have consistently rejected them; and ([.[[acts-of-the-apostles-07|Acts 7]]:2]) Israel has misunderstood God’s choice of the Jerusalem temple as the place where he is to be worshiped.
 

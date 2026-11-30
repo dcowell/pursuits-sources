@@ -20,37 +20,37 @@ description: Psalms, Psalm 57
 
 ## Confident Prayer for Deliverance
 
-1 For the director. Do not destroy. A *miktam* of David, when he fled from Saul into a cave. ^psalm-57-1
+1. For the director. Do not destroy. A *miktam* of David, when he fled from Saul into a cave. ^psalm-57-1
 
 ### I
 
-2 Have mercy on me, God,<br>have mercy on me.<br>In you I seek refuge.<br>In the shadow of your wings I seek refuge<br>till harm pass by. ^psalm-57-2
+2. Have mercy on me, God,<br>have mercy on me.<br>In you I seek refuge.<br>In the shadow of your wings I seek refuge<br>till harm pass by. ^psalm-57-2
 
-3 I call to God Most High,<br>to God who provides for me. ^psalm-57-3
+3. I call to God Most High,<br>to God who provides for me. ^psalm-57-3
 
-4 May God send help from heaven to save me,<br>shame those who trample upon me.<br>May God send fidelity and mercy. ^psalm-57-4
+4. May God send help from heaven to save me,<br>shame those who trample upon me.<br>May God send fidelity and mercy. ^psalm-57-4
 
 *Selah*
 
-5 I must lie down in the midst of lions<br>hungry for human prey.<br>Their teeth are spears and arrows;<br>their tongue, a sharpened sword. ^psalm-57-5
+5. I must lie down in the midst of lions<br>hungry for human prey.<br>Their teeth are spears and arrows;<br>their tongue, a sharpened sword. ^psalm-57-5
 
-6 Be exalted over the heavens, God;<br>may your glory appear above all the earth. ^psalm-57-6
+6. Be exalted over the heavens, God;<br>may your glory appear above all the earth. ^psalm-57-6
 
 ### II
 
-7 They have set a trap for my feet;<br>my soul is bowed down;<br>They have dug a pit before me.<br>May they fall into it themselves! ^psalm-57-7
+7. They have set a trap for my feet;<br>my soul is bowed down;<br>They have dug a pit before me.<br>May they fall into it themselves! ^psalm-57-7
 
 *Selah*
 
-8 My heart is steadfast, God,<br>my heart is steadfast.<br>I will sing and chant praise. ^psalm-57-8
+8. My heart is steadfast, God,<br>my heart is steadfast.<br>I will sing and chant praise. ^psalm-57-8
 
-9 Awake, my soul;<br>awake, lyre and harp!<br>I will wake the dawn. ^psalm-57-9
+9. Awake, my soul;<br>awake, lyre and harp!<br>I will wake the dawn. ^psalm-57-9
 
-10 I will praise you among the peoples, Lord;<br>I will chant your praise among the nations. ^psalm-57-10
+10. I will praise you among the peoples, Lord;<br>I will chant your praise among the nations. ^psalm-57-10
 
-11 For your mercy towers to the heavens;<br>your faithfulness reaches to the skies. ^psalm-57-11
+11. For your mercy towers to the heavens;<br>your faithfulness reaches to the skies. ^psalm-57-11
 
-12 Exalt yourself over the heavens, God;<br>may your glory appear above all the earth. ^psalm-57-12
+12. Exalt yourself over the heavens, God;<br>may your glory appear above all the earth. ^psalm-57-12
 
 \* (Psalm 57) Each of the two equal strophes contains a prayer for rescue from enemies, accompanied by joyful trust in God ([Ps 57:2] – [5], [7] – [11]). The refrain prays that God be manifested as saving ([Ps 57:6], [12]). [Ps 108] is nearly identical to part of this Psalm (cf. [Ps 57:8] – [11], [Ps 108:2] – [6]).
 

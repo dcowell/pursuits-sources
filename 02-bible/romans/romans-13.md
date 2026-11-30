@@ -22,37 +22,37 @@ description: romans-chapter 13
 
 **Obedience in Authority.**
 
-1 Let every person be subordinate to the higher authorities, for there is no authority except from God, and those that exist have been established by God. ^romans-13-1
+1. Let every person be subordinate to the higher authorities, for there is no authority except from God, and those that exist have been established by God. ^romans-13-1
 
-2 Therefore, whoever resists authority opposes what God has appointed, and those who oppose it will bring judgment upon themselves. ^romans-13-2
+2. Therefore, whoever resists authority opposes what God has appointed, and those who oppose it will bring judgment upon themselves. ^romans-13-2
 
-3 For rulers are not a cause of fear to good conduct, but to evil. Do you wish to have no fear of authority? Then do what is good and you will receive approval from it, ^romans-13-3
+3. For rulers are not a cause of fear to good conduct, but to evil. Do you wish to have no fear of authority? Then do what is good and you will receive approval from it, ^romans-13-3
 
-4 for it is a servant of God for your good. But if you do evil, be afraid, for it does not bear the sword without purpose; it is the servant of God to inflict wrath on the evildoer. ^romans-13-4
+4. for it is a servant of God for your good. But if you do evil, be afraid, for it does not bear the sword without purpose; it is the servant of God to inflict wrath on the evildoer. ^romans-13-4
 
-5 Therefore, it is necessary to be subject not only because of the wrath but also because of conscience. ^romans-13-5
+5. Therefore, it is necessary to be subject not only because of the wrath but also because of conscience. ^romans-13-5
 
-6 This is why you also pay taxes, for the authorities are ministers of God, devoting themselves to this very thing. ^romans-13-6
+6. This is why you also pay taxes, for the authorities are ministers of God, devoting themselves to this very thing. ^romans-13-6
 
-7 Pay to all their dues, taxes to whom taxes are due, toll to whom toll is due, respect to whom respect is due, honor to whom honor is due. ^romans-13-7
+7. Pay to all their dues, taxes to whom taxes are due, toll to whom toll is due, respect to whom respect is due, honor to whom honor is due. ^romans-13-7
 
 **Love Fulfills the Law.**
 
-8 Owe nothing to anyone, except to love one another; for the one who loves another has fulfilled the law. ^romans-13-8
+8. Owe nothing to anyone, except to love one another; for the one who loves another has fulfilled the law. ^romans-13-8
 
-9 The commandments, “You shall not commit [[adultery]]; you shall not kill; you shall not steal; you shall not covet,” and whatever other commandment there may be, are summed up in this saying, \[namely\] “You shall love your neighbor as yourself.” ^romans-13-9
+9. The commandments, “You shall not commit [[adultery]]; you shall not kill; you shall not steal; you shall not covet,” and whatever other commandment there may be, are summed up in this saying, \[namely\] “You shall love your neighbor as yourself.” ^romans-13-9
 
-10 Love does no evil to the neighbor; hence, love is the fulfillment of the law. ^romans-13-10
+10. Love does no evil to the neighbor; hence, love is the fulfillment of the law. ^romans-13-10
 
 **Awareness of the End of Time.**
 
-11 And do this because you know the time; it is the hour now for you to awake from sleep. For our salvation is nearer now than when we first believed; ^romans-13-11
+11. And do this because you know the time; it is the hour now for you to awake from sleep. For our salvation is nearer now than when we first believed; ^romans-13-11
 
-12 the night is advanced, the day is at hand. Let us then throw off the works of darkness \[and\] put on the armor of light; ^romans-13-12
+12. the night is advanced, the day is at hand. Let us then throw off the works of darkness \[and\] put on the armor of light; ^romans-13-12
 
-13 let us conduct ourselves properly as in the day, not in orgies and drunkenness, not in promiscuity and licentiousness, not in rivalry and jealousy. ^romans-13-13
+13. let us conduct ourselves properly as in the day, not in orgies and drunkenness, not in promiscuity and licentiousness, not in rivalry and jealousy. ^romans-13-13
 
-14 But put on the Lord Jesus Christ, and make no provision for the desires of the flesh. ^romans-13-14
+14. But put on the Lord Jesus Christ, and make no provision for the desires of the flesh. ^romans-13-14
 
 \* (13:1] – [7) Paul must come to grips with the problem raised by a message that declares people free from the law. How are they to relate to Roman authority? The problem was exacerbated by the fact that imperial protocol was interwoven with devotion to various deities. Paul builds on the traditional instruction exhibited in ([[wisdom-06|Wis 6]]:1] – [3], according to which kings and magistrates rule by consent of God. From this perspective, then, believers who render obedience to the governing authorities are obeying the one who is highest in command. At the same time, it is recognized that Caesar has the responsibility to make just ordinances and to commend uprightness; cf. ([[wisdom-06|Wis 6]]:4] – [21]. That Caesar is not entitled to obedience when such obedience would nullify God’s prior claim to the believers’ moral decision becomes clear in the light of the following verses.
 

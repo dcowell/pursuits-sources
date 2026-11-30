@@ -20,49 +20,49 @@ description: Song of Songs, Chapter 1
 
 ## Chapter 1
 
-1 The Song of Songs, which is Solomon’s. ^song-of-songs-01-1
+1. The Song of Songs, which is Solomon’s. ^song-of-songs-01-1
 
 ### The Woman Speaks of Her Lover
 
-2 W Let him kiss me with kisses of his mouth,<br>for your love is better than wine, ^song-of-songs-01-2
+2. W Let him kiss me with kisses of his mouth,<br>for your love is better than wine, ^song-of-songs-01-2
 
-3 better than the fragrance of your perfumes.<br>Your name is a flowing perfume—<br>therefore young women love you. ^song-of-songs-01-3
+3. better than the fragrance of your perfumes.<br>Your name is a flowing perfume—<br>therefore young women love you. ^song-of-songs-01-3
 
-4 Draw me after you! Let us run!<br>The king has brought me to his bed chambers.<br>Let us exult and rejoice in you;<br>let us celebrate your love: it is beyond wine!<br>Rightly do they love you! ^song-of-songs-01-4
+4. Draw me after you! Let us run!<br>The king has brought me to his bed chambers.<br>Let us exult and rejoice in you;<br>let us celebrate your love: it is beyond wine!<br>Rightly do they love you! ^song-of-songs-01-4
 
 ### Love’s Boast
 
-5 W I am black and beautiful,<br>Daughters of Jerusalem—<br>Like the tents of Qedar,<br>like the curtains of Solomon. ^song-of-songs-01-5
+5. W I am black and beautiful,<br>Daughters of Jerusalem—<br>Like the tents of Qedar,<br>like the curtains of Solomon. ^song-of-songs-01-5
 
-6 Do not stare at me because I am so black,<br>because the sun has burned me.<br>The sons of my mother were angry with me;<br>they charged me with the care of the vineyards:<br>my own vineyard I did not take care of. ^song-of-songs-01-6
+6. Do not stare at me because I am so black,<br>because the sun has burned me.<br>The sons of my mother were angry with me;<br>they charged me with the care of the vineyards:<br>my own vineyard I did not take care of. ^song-of-songs-01-6
 
 ### Love’s Inquiry
 
-7 W Tell me, you whom my soul loves,<br>where you shepherd, where you give rest at midday.<br>Why should I be like one wandering<br>after the flocks of your companions? ^song-of-songs-01-7
+7. W Tell me, you whom my soul loves,<br>where you shepherd, where you give rest at midday.<br>Why should I be like one wandering<br>after the flocks of your companions? ^song-of-songs-01-7
 
-8 M If you do not know,<br>most beautiful among women,<br>Follow the tracks of the flock<br>and pasture your lambs<br>near the shepherds’ tents. ^song-of-songs-01-8
+8. M If you do not know,<br>most beautiful among women,<br>Follow the tracks of the flock<br>and pasture your lambs<br>near the shepherds’ tents. ^song-of-songs-01-8
 
 ### Love’s Vision
 
-9 M To a mare among Pharaoh’s chariotry<br>I compare you, my friend: ^song-of-songs-01-9
+9. M To a mare among Pharaoh’s chariotry<br>I compare you, my friend: ^song-of-songs-01-9
 
-10 Your cheeks lovely in pendants,<br>your neck in jewels. ^song-of-songs-01-10
+10. Your cheeks lovely in pendants,<br>your neck in jewels. ^song-of-songs-01-10
 
-11 We will make pendants of gold for you,<br>and ornaments of silver. ^song-of-songs-01-11
+11. We will make pendants of gold for you,<br>and ornaments of silver. ^song-of-songs-01-11
 
 ### How Near Is Love
 
-12 W While the king was upon his couch,<br>my spikenard gave forth its fragrance. ^song-of-songs-01-12
+12. W While the king was upon his couch,<br>my spikenard gave forth its fragrance. ^song-of-songs-01-12
 
-13 My lover is to me a sachet of myrrh;<br>between my breasts he lies. ^song-of-songs-01-13
+13. My lover is to me a sachet of myrrh;<br>between my breasts he lies. ^song-of-songs-01-13
 
-14 My lover is to me a cluster of henna<br>from the vineyards of En-gedi. ^song-of-songs-01-14
+14. My lover is to me a cluster of henna<br>from the vineyards of En-gedi. ^song-of-songs-01-14
 
-15 M How beautiful you are, my friend,<br>how beautiful! your eyes are doves! ^song-of-songs-01-15
+15. M How beautiful you are, my friend,<br>how beautiful! your eyes are doves! ^song-of-songs-01-15
 
-16 W How beautiful you are, my lover—<br>handsome indeed!<br>Verdant indeed is our couch; ^song-of-songs-01-16
+16. W How beautiful you are, my lover—<br>handsome indeed!<br>Verdant indeed is our couch; ^song-of-songs-01-16
 
-17 the beams of our house are cedars,<br>our rafters, cypresses. ^song-of-songs-01-17
+17. the beams of our house are cedars,<br>our rafters, cypresses. ^song-of-songs-01-17
 
 \* (1:1) Song of Songs: in Hebrew and Aramaic the idiom “the X of Xs” denotes the superlative (e.g., “king of kings” = “the highest king”; cf. [Dt 10:17]; [Eccl 1:2]; [12:8]; ([[ezra-07|Ezr 7]]:12]; [Dn 2:37]). The ascription of authorship to Solomon is traditional. The heading may also mean “for Solomon” or “about Solomon.”
 

@@ -38,14 +38,14 @@ Luke’s consistent substitution of Greek names for the Aramaic or Hebrew names 
 
 The principal divisions of the Gospel according to Luke are the following:
 
-1 The Prologue ([1:1] – [4]) ^luke-00-1
-2 The Infancy Narrative ([1:5] – [2:52]) ^luke-00-2
-3 The Preparation for the Public Ministry ([3:1] – [4:13]) ^luke-00-3
-4 The Ministry in Galilee ([4:14] – [9:50]) ^luke-00-4
-5 The Journey to Jerusalem: Luke’s Travel Narrative ([9:51] – [19:27]) ^luke-00-5
-6 The Teaching Ministry in Jerusalem ([19:28] – [21:38]) ^luke-00-6
-7 The Passion Narrative ([22:1] – [23:56]) ^luke-00-7
-8 The Resurrection Narrative ([24:1] – [53]) ^luke-00-8
+1. The Prologue ([1:1] – [4]) ^luke-00-1
+2. The Infancy Narrative ([1:5] – [2:52]) ^luke-00-2
+3. The Preparation for the Public Ministry ([3:1] – [4:13]) ^luke-00-3
+4. The Ministry in Galilee ([4:14] – [9:50]) ^luke-00-4
+5. The Journey to Jerusalem: Luke’s Travel Narrative ([9:51] – [19:27]) ^luke-00-5
+6. The Teaching Ministry in Jerusalem ([19:28] – [21:38]) ^luke-00-6
+7. The Passion Narrative ([22:1] – [23:56]) ^luke-00-7
+8. The Resurrection Narrative ([24:1] – [53]) ^luke-00-8
 
 ---
 

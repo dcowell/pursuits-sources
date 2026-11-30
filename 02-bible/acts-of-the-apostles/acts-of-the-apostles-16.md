@@ -22,93 +22,93 @@ description: Acts of the Apostles, Chapter 16
 
 **Paul in Lycaonia: Timothy.**
 
-1 He reached (also) Derbe and Lystra where there was a disciple named Timothy, the son of a Jewish woman who was a believer, but his father was a Greek. ^acts-of-the-apostles-16-1
+1. He reached (also) Derbe and Lystra where there was a disciple named Timothy, the son of a Jewish woman who was a believer, but his father was a Greek. ^acts-of-the-apostles-16-1
 
-2 The brothers in Lystra and Iconium spoke highly of him, ^acts-of-the-apostles-16-2
+2. The brothers in Lystra and Iconium spoke highly of him, ^acts-of-the-apostles-16-2
 
-3 and Paul wanted him to come along with him. On account of the Jews of that region, Paul had him circumcised, for they all knew that his father was a Greek. ^acts-of-the-apostles-16-3
+3. and Paul wanted him to come along with him. On account of the Jews of that region, Paul had him circumcised, for they all knew that his father was a Greek. ^acts-of-the-apostles-16-3
 
-4 As they traveled from city to city, they handed on to the people for observance the decisions reached by the apostles and presbyters in Jerusalem. ^acts-of-the-apostles-16-4
+4. As they traveled from city to city, they handed on to the people for observance the decisions reached by the apostles and presbyters in Jerusalem. ^acts-of-the-apostles-16-4
 
-5 Day after day the churches grew stronger in faith and increased in number. ^acts-of-the-apostles-16-5
+5. Day after day the churches grew stronger in faith and increased in number. ^acts-of-the-apostles-16-5
 
 **Through Asia Minor.**
 
-6 They traveled through the Phrygian and Galatian territory because they had been prevented by the holy Spirit from preaching the message in the province of Asia. ^acts-of-the-apostles-16-6
+6. They traveled through the Phrygian and Galatian territory because they had been prevented by the holy Spirit from preaching the message in the province of Asia. ^acts-of-the-apostles-16-6
 
-7 When they came to Mysia, they tried to go on into Bithynia, but the Spirit of Jesus did not allow them, ^acts-of-the-apostles-16-7
+7. When they came to Mysia, they tried to go on into Bithynia, but the Spirit of Jesus did not allow them, ^acts-of-the-apostles-16-7
 
-8 so they crossed through Mysia and came down to Troas. ^acts-of-the-apostles-16-8
+8. so they crossed through Mysia and came down to Troas. ^acts-of-the-apostles-16-8
 
-9 During \[the\] night Paul had a vision. A Macedonian stood before him and implored him with these words, “Come over to Macedonia and help us.” ^acts-of-the-apostles-16-9
+9. During \[the\] night Paul had a vision. A Macedonian stood before him and implored him with these words, “Come over to Macedonia and help us.” ^acts-of-the-apostles-16-9
 
-10 When he had seen the vision, we sought passage to Macedonia at once, concluding that God had called us to proclaim the good news to them. ^acts-of-the-apostles-16-10
+10. When he had seen the vision, we sought passage to Macedonia at once, concluding that God had called us to proclaim the good news to them. ^acts-of-the-apostles-16-10
 
 **Into Europe.**
 
-11 We set sail from Troas, making a straight run for Samothrace, and on the next day to Neapolis, ^acts-of-the-apostles-16-11
+11. We set sail from Troas, making a straight run for Samothrace, and on the next day to Neapolis, ^acts-of-the-apostles-16-11
 
-12 and from there to Philippi, a leading city in that district of Macedonia and a Roman colony. We spent some time in that city. ^acts-of-the-apostles-16-12
+12. and from there to Philippi, a leading city in that district of Macedonia and a Roman colony. We spent some time in that city. ^acts-of-the-apostles-16-12
 
-13 On the sabbath we went outside the city gate along the river where we thought there would be a place of prayer. We sat and spoke with the women who had gathered there. ^acts-of-the-apostles-16-13
+13. On the sabbath we went outside the city gate along the river where we thought there would be a place of prayer. We sat and spoke with the women who had gathered there. ^acts-of-the-apostles-16-13
 
-14 One of them, a woman named Lydia, a dealer in purple cloth, from the city of Thyatira, a worshiper of God, listened, and the Lord opened her heart to pay attention to what Paul was saying. ^acts-of-the-apostles-16-14
+14. One of them, a woman named Lydia, a dealer in purple cloth, from the city of Thyatira, a worshiper of God, listened, and the Lord opened her heart to pay attention to what Paul was saying. ^acts-of-the-apostles-16-14
 
-15 After she and her household had been baptized, she offered us an invitation, “If you consider me a believer in the Lord, come and stay at my home,” and she prevailed on us. ^acts-of-the-apostles-16-15
+15. After she and her household had been baptized, she offered us an invitation, “If you consider me a believer in the Lord, come and stay at my home,” and she prevailed on us. ^acts-of-the-apostles-16-15
 
 **Imprisonment at Philippi.**
 
-16 As we were going to the place of prayer, we met a slave girl with an oracular spirit, who used to bring a large profit to her owners through her fortune-telling. ^acts-of-the-apostles-16-16
+16. As we were going to the place of prayer, we met a slave girl with an oracular spirit, who used to bring a large profit to her owners through her fortune-telling. ^acts-of-the-apostles-16-16
 
-17 She began to follow Paul and us, shouting, “These people are slaves of the Most High God, who proclaim to you a way of salvation.” ^acts-of-the-apostles-16-17
+17. She began to follow Paul and us, shouting, “These people are slaves of the Most High God, who proclaim to you a way of salvation.” ^acts-of-the-apostles-16-17
 
-18 She did this for many days. Paul became annoyed, turned, and said to the spirit, “I command you in the name of Jesus Christ to come out of her.” Then it came out at that moment. ^acts-of-the-apostles-16-18
+18. She did this for many days. Paul became annoyed, turned, and said to the spirit, “I command you in the name of Jesus Christ to come out of her.” Then it came out at that moment. ^acts-of-the-apostles-16-18
 
-19 When her owners saw that their hope of profit was gone, they seized Paul and Silas and dragged them to the public square before the local authorities. ^acts-of-the-apostles-16-19
+19. When her owners saw that their hope of profit was gone, they seized Paul and Silas and dragged them to the public square before the local authorities. ^acts-of-the-apostles-16-19
 
-20 They brought them before the magistrates and said, “These people are Jews and are disturbing our city ^acts-of-the-apostles-16-20
+20. They brought them before the magistrates and said, “These people are Jews and are disturbing our city ^acts-of-the-apostles-16-20
 
-21 and are advocating customs that are not lawful for us Romans to adopt or practice.” ^acts-of-the-apostles-16-21
+21. and are advocating customs that are not lawful for us Romans to adopt or practice.” ^acts-of-the-apostles-16-21
 
-22 The crowd joined in the attack on them, and the magistrates had them stripped and ordered them to be beaten with rods. ^acts-of-the-apostles-16-22
+22. The crowd joined in the attack on them, and the magistrates had them stripped and ordered them to be beaten with rods. ^acts-of-the-apostles-16-22
 
-23 After inflicting many blows on them, they threw them into prison and instructed the jailer to guard them securely. ^acts-of-the-apostles-16-23
+23. After inflicting many blows on them, they threw them into prison and instructed the jailer to guard them securely. ^acts-of-the-apostles-16-23
 
-24 When he received these instructions, he put them in the innermost cell and secured their feet to a stake. ^acts-of-the-apostles-16-24
+24. When he received these instructions, he put them in the innermost cell and secured their feet to a stake. ^acts-of-the-apostles-16-24
 
 **Deliverance from Prison.**
 
-25 About midnight, while Paul and Silas were praying and singing hymns to God as the prisoners listened, ^acts-of-the-apostles-16-25
+25. About midnight, while Paul and Silas were praying and singing hymns to God as the prisoners listened, ^acts-of-the-apostles-16-25
 
-26 there was suddenly such a severe earthquake that the foundations of the jail shook; all the doors flew open, and the chains of all were pulled loose. ^acts-of-the-apostles-16-26
+26. there was suddenly such a severe earthquake that the foundations of the jail shook; all the doors flew open, and the chains of all were pulled loose. ^acts-of-the-apostles-16-26
 
-27 When the jailer woke up and saw the prison doors wide open, he drew \[his\] sword and was about to kill himself, thinking that the prisoners had escaped. ^acts-of-the-apostles-16-27
+27. When the jailer woke up and saw the prison doors wide open, he drew \[his\] sword and was about to kill himself, thinking that the prisoners had escaped. ^acts-of-the-apostles-16-27
 
-28 But Paul shouted out in a loud voice, “Do no harm to yourself; we are all here.” ^acts-of-the-apostles-16-28
+28. But Paul shouted out in a loud voice, “Do no harm to yourself; we are all here.” ^acts-of-the-apostles-16-28
 
-29 He asked for a light and rushed in and, trembling with fear, he fell down before Paul and Silas. ^acts-of-the-apostles-16-29
+29. He asked for a light and rushed in and, trembling with fear, he fell down before Paul and Silas. ^acts-of-the-apostles-16-29
 
-30 Then he brought them out and said, “Sirs, what must I do to be saved?” ^acts-of-the-apostles-16-30
+30. Then he brought them out and said, “Sirs, what must I do to be saved?” ^acts-of-the-apostles-16-30
 
-31 And they said, “Believe in the Lord Jesus and you and your household will be saved.” ^acts-of-the-apostles-16-31
+31. And they said, “Believe in the Lord Jesus and you and your household will be saved.” ^acts-of-the-apostles-16-31
 
-32 So they spoke the word of the Lord to him and to everyone in his house. ^acts-of-the-apostles-16-32
+32. So they spoke the word of the Lord to him and to everyone in his house. ^acts-of-the-apostles-16-32
 
-33 He took them in at that hour of the night and bathed their wounds; then he and all his family were baptized at once. ^acts-of-the-apostles-16-33
+33. He took them in at that hour of the night and bathed their wounds; then he and all his family were baptized at once. ^acts-of-the-apostles-16-33
 
-34 He brought them up into his house and provided a meal and with his household rejoiced at having come to faith in God. ^acts-of-the-apostles-16-34
+34. He brought them up into his house and provided a meal and with his household rejoiced at having come to faith in God. ^acts-of-the-apostles-16-34
 
-35 But when it was day, the magistrates sent the lictors with the order, “Release those men.” ^acts-of-the-apostles-16-35
+35. But when it was day, the magistrates sent the lictors with the order, “Release those men.” ^acts-of-the-apostles-16-35
 
-36 The jailer reported the\[se\] words to Paul, “The magistrates have sent orders that you be released. Now, then, come out and go in peace.” ^acts-of-the-apostles-16-36
+36. The jailer reported the\[se\] words to Paul, “The magistrates have sent orders that you be released. Now, then, come out and go in peace.” ^acts-of-the-apostles-16-36
 
-37 But Paul said to them, “They have beaten us publicly, even though we are Roman citizens and have not been tried, and have thrown us into prison. And now, are they going to release us secretly? By no means. Let them come themselves and lead us out.” ^acts-of-the-apostles-16-37
+37. But Paul said to them, “They have beaten us publicly, even though we are Roman citizens and have not been tried, and have thrown us into prison. And now, are they going to release us secretly? By no means. Let them come themselves and lead us out.” ^acts-of-the-apostles-16-37
 
-38 The lictors reported these words to the magistrates, and they became alarmed when they heard that they were Roman citizens. ^acts-of-the-apostles-16-38
+38. The lictors reported these words to the magistrates, and they became alarmed when they heard that they were Roman citizens. ^acts-of-the-apostles-16-38
 
-39 So they came and placated them, and led them out and asked that they leave the city. ^acts-of-the-apostles-16-39
+39. So they came and placated them, and led them out and asked that they leave the city. ^acts-of-the-apostles-16-39
 
-40 When they had come out of the prison, they went to Lydia’s house where they saw and encouraged the brothers, and then they left. ^acts-of-the-apostles-16-40
+40. When they had come out of the prison, they went to Lydia’s house where they saw and encouraged the brothers, and then they left. ^acts-of-the-apostles-16-40
 
 \* (16:3) Paul had him circumcised: he did this in order that Timothy might be able to associate with the Jews and so perform a ministry among them. Paul did not object to the Jewish Christians’ adherence to the law. But he insisted that the law could not be imposed on the Gentiles. Paul himself lived in accordance with the law, or as exempt from the law, according to particular circumstances (see ([[1-corinthians-09|1 Cor 9]]:19] – [23]).
 

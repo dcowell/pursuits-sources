@@ -22,35 +22,35 @@ description: Jeremiah, Chapter 23
 
 **A Just Shepherd.**
 
-1 Woe to the shepherds who destroy and scatter the flock of my pasture—oracle of the LORD. ^jeremiah-23-1
+1. Woe to the shepherds who destroy and scatter the flock of my pasture—oracle of the LORD. ^jeremiah-23-1
 
-2 Therefore, thus says the LORD, the God of Israel, against the shepherds who shepherd my people: You have scattered my sheep and driven them away. You have not cared for them, but I will take care to punish your evil deeds. ^jeremiah-23-2
+2. Therefore, thus says the LORD, the God of Israel, against the shepherds who shepherd my people: You have scattered my sheep and driven them away. You have not cared for them, but I will take care to punish your evil deeds. ^jeremiah-23-2
 
-3 I myself will gather the remnant of my flock from all the lands to which I have banished them and bring them back to their folds; there they shall be fruitful and multiply. ^jeremiah-23-3
+3. I myself will gather the remnant of my flock from all the lands to which I have banished them and bring them back to their folds; there they shall be fruitful and multiply. ^jeremiah-23-3
 
-4 I will raise up shepherds for them who will shepherd them so that they need no longer fear or be terrified; none shall be missing—oracle of the LORD. ^jeremiah-23-4
+4. I will raise up shepherds for them who will shepherd them so that they need no longer fear or be terrified; none shall be missing—oracle of the LORD. ^jeremiah-23-4
 
-5 See, days are coming—oracle of the LORD —<br>when I will raise up a righteous branch for David;<br>As king he shall reign and govern wisely,<br>he shall do what is just and right in the land. ^jeremiah-23-5
+5. See, days are coming—oracle of the LORD —<br>when I will raise up a righteous branch for David;<br>As king he shall reign and govern wisely,<br>he shall do what is just and right in the land. ^jeremiah-23-5
 
-6 In his days Judah shall be saved,<br>Israel shall dwell in security.<br>This is the name to be given him:<br>“The LORD our justice.” ^jeremiah-23-6
+6. In his days Judah shall be saved,<br>Israel shall dwell in security.<br>This is the name to be given him:<br>“The LORD our justice.” ^jeremiah-23-6
 
-7 Therefore, the days are coming—oracle of the LORD —when they shall no longer say, “As the LORD lives, who brought the Israelites out of the land of Egypt”; ^jeremiah-23-7
+7. Therefore, the days are coming—oracle of the LORD —when they shall no longer say, “As the LORD lives, who brought the Israelites out of the land of Egypt”; ^jeremiah-23-7
 
-8 but rather, “As the LORD lives, who brought the descendants of the house of Israel up from the land of the north”—and from all the lands to which I banished them; they shall again live on their own soil. ^jeremiah-23-8
+8. but rather, “As the LORD lives, who brought the descendants of the house of Israel up from the land of the north”—and from all the lands to which I banished them; they shall again live on their own soil. ^jeremiah-23-8
 
 ### The False Prophets
 
-9 Concerning the prophets:<br>My heart is broken within me,<br>all my bones tremble;<br>I am like a drunk,<br>like one overcome by wine,<br>Because of the LORD,<br>because of his holy words. ^jeremiah-23-9
+9. Concerning the prophets:<br>My heart is broken within me,<br>all my bones tremble;<br>I am like a drunk,<br>like one overcome by wine,<br>Because of the LORD,<br>because of his holy words. ^jeremiah-23-9
 
-10 The land is filled with adulterers;<br>because of the curse the land mourns,<br>the pastures of the wilderness are withered.<br>Theirs is an evil course,<br>theirs is unjust power. ^jeremiah-23-10
+10. The land is filled with adulterers;<br>because of the curse the land mourns,<br>the pastures of the wilderness are withered.<br>Theirs is an evil course,<br>theirs is unjust power. ^jeremiah-23-10
 
-11 Both prophet and priest are godless!<br>In my very house I find their wickedness—<br>oracle of the LORD. ^jeremiah-23-11
+11. Both prophet and priest are godless!<br>In my very house I find their wickedness—<br>oracle of the LORD. ^jeremiah-23-11
 
-12 Hence their way shall become for them<br>slippery ground.<br>Into the darkness they shall be driven,<br>and fall headlong;<br>For I will bring disaster upon them,<br>the year of their punishment—oracle of the LORD. ^jeremiah-23-12
+12. Hence their way shall become for them<br>slippery ground.<br>Into the darkness they shall be driven,<br>and fall headlong;<br>For I will bring disaster upon them,<br>the year of their punishment—oracle of the LORD. ^jeremiah-23-12
 
-13 Among Samaria’s prophets<br>I saw something unseemly:<br>They prophesied by Baal<br>and led my people Israel astray. ^jeremiah-23-13
+13. Among Samaria’s prophets<br>I saw something unseemly:<br>They prophesied by Baal<br>and led my people Israel astray. ^jeremiah-23-13
 
-14 But among Jerusalem’s prophets<br>I saw something more shocking: ^jeremiah-23-14
+14. But among Jerusalem’s prophets<br>I saw something more shocking: ^jeremiah-23-14
 
 [[adultery]], walking in deception,
 
@@ -62,57 +62,57 @@ To me they are all like Sodom,
 
 its inhabitants like Gomorrah.
 
-15 Therefore, thus says the LORD of hosts against the prophets:<br>Look, I will give them wormwood to eat,<br>and poisoned water to drink;<br>For from Jerusalem’s prophets<br>ungodliness has gone forth into the whole land. ^jeremiah-23-15
+15. Therefore, thus says the LORD of hosts against the prophets:<br>Look, I will give them wormwood to eat,<br>and poisoned water to drink;<br>For from Jerusalem’s prophets<br>ungodliness has gone forth into the whole land. ^jeremiah-23-15
 
-16 Thus says the LORD of hosts:<br>Do not listen to the words of your prophets,<br>who fill you with emptiness;<br>They speak visions from their own fancy,<br>not from the mouth of the LORD. ^jeremiah-23-16
+16. Thus says the LORD of hosts:<br>Do not listen to the words of your prophets,<br>who fill you with emptiness;<br>They speak visions from their own fancy,<br>not from the mouth of the LORD. ^jeremiah-23-16
 
-17 They say to those who despise the word of the LORD,<br>“Peace shall be yours”;<br>And to everyone who walks in hardness of heart,<br>“No evil shall overtake you.” ^jeremiah-23-17
+17. They say to those who despise the word of the LORD,<br>“Peace shall be yours”;<br>And to everyone who walks in hardness of heart,<br>“No evil shall overtake you.” ^jeremiah-23-17
 
-18 Now, who has stood in the council of the LORD,<br>to see him and to hear his word?<br>Who has heeded his word so as to announce it? ^jeremiah-23-18
+18. Now, who has stood in the council of the LORD,<br>to see him and to hear his word?<br>Who has heeded his word so as to announce it? ^jeremiah-23-18
 
-19 See, the storm of the LORD!<br>His wrath breaks forth<br>In a whirling storm<br>that bursts upon the heads of the wicked. ^jeremiah-23-19
+19. See, the storm of the LORD!<br>His wrath breaks forth<br>In a whirling storm<br>that bursts upon the heads of the wicked. ^jeremiah-23-19
 
-20 The anger of the LORD shall not abate<br>until he has carried out completely<br>the decisions of his heart.<br>In days to come<br>you will understand fully. ^jeremiah-23-20
+20. The anger of the LORD shall not abate<br>until he has carried out completely<br>the decisions of his heart.<br>In days to come<br>you will understand fully. ^jeremiah-23-20
 
-21 I did not send these prophets,<br>yet they ran;<br>I did not speak to them,<br>yet they prophesied. ^jeremiah-23-21
+21. I did not send these prophets,<br>yet they ran;<br>I did not speak to them,<br>yet they prophesied. ^jeremiah-23-21
 
-22 Had they stood in my council,<br>they would have proclaimed my words to my people,<br>They would have brought them back from their evil ways<br>and from their wicked deeds. ^jeremiah-23-22
+22. Had they stood in my council,<br>they would have proclaimed my words to my people,<br>They would have brought them back from their evil ways<br>and from their wicked deeds. ^jeremiah-23-22
 
-23 Am I a God near at hand only—oracle of the LORD —<br>and not a God far off? ^jeremiah-23-23
+23. Am I a God near at hand only—oracle of the LORD —<br>and not a God far off? ^jeremiah-23-23
 
-24 Can anyone hide in secret<br>without my seeing them?—oracle of the LORD.<br>Do I not fill<br>heaven and earth?—oracle of the LORD. ^jeremiah-23-24
+24. Can anyone hide in secret<br>without my seeing them?—oracle of the LORD.<br>Do I not fill<br>heaven and earth?—oracle of the LORD. ^jeremiah-23-24
 
-25 I have heard the prophets who prophesy lies in my name say, “I had a dream! I had a dream!” ^jeremiah-23-25
+25. I have heard the prophets who prophesy lies in my name say, “I had a dream! I had a dream!” ^jeremiah-23-25
 
-26 How long? Will the hearts of the prophets who prophesy lies and their own deceitful fancies ever turn back? ^jeremiah-23-26
+26. How long? Will the hearts of the prophets who prophesy lies and their own deceitful fancies ever turn back? ^jeremiah-23-26
 
-27 By the dreams they tell each other, they plan to make my people forget my name, just as their ancestors forgot my name for Baal. ^jeremiah-23-27
+27. By the dreams they tell each other, they plan to make my people forget my name, just as their ancestors forgot my name for Baal. ^jeremiah-23-27
 
-28 Let the prophets who have dreams tell their dreams; let those who have my word speak my word truthfully!<br>What has straw to do with wheat?<br>—oracle of the LORD. ^jeremiah-23-28
+28. Let the prophets who have dreams tell their dreams; let those who have my word speak my word truthfully!<br>What has straw to do with wheat?<br>—oracle of the LORD. ^jeremiah-23-28
 
-29 Is not my word like fire—oracle of the LORD —<br>like a hammer shattering rock? ^jeremiah-23-29
+29. Is not my word like fire—oracle of the LORD —<br>like a hammer shattering rock? ^jeremiah-23-29
 
-30 Therefore I am against the prophets—oracle of the LORD —those who steal my words from each other. ^jeremiah-23-30
+30. Therefore I am against the prophets—oracle of the LORD —those who steal my words from each other. ^jeremiah-23-30
 
-31 Yes, I am against the prophets—oracle of the LORD —those who compose their own speeches and call them oracles. ^jeremiah-23-31
+31. Yes, I am against the prophets—oracle of the LORD —those who compose their own speeches and call them oracles. ^jeremiah-23-31
 
-32 Yes, I am against the prophets who tell lying dreams—oracle of the LORD —those who lead my people astray by recounting their reckless lies. It was not I who sent them or commanded them; they do this people no good at all—oracle of the LORD. ^jeremiah-23-32
+32. Yes, I am against the prophets who tell lying dreams—oracle of the LORD —those who lead my people astray by recounting their reckless lies. It was not I who sent them or commanded them; they do this people no good at all—oracle of the LORD. ^jeremiah-23-32
 
-33 And when this people or a prophet or a priest asks you, “What is the burden of the LORD?” you shall answer, “You are the burden, and I cast you off”—oracle of the LORD. ^jeremiah-23-33
+33. And when this people or a prophet or a priest asks you, “What is the burden of the LORD?” you shall answer, “You are the burden, and I cast you off”—oracle of the LORD. ^jeremiah-23-33
 
-34 If a prophet or a priest or anyone else mentions “the burden of the LORD,” I will punish that man and his household. ^jeremiah-23-34
+34. If a prophet or a priest or anyone else mentions “the burden of the LORD,” I will punish that man and his household. ^jeremiah-23-34
 
-35 Thus you shall ask, when speaking to one another, “What answer did the LORD give?” or “What did the LORD say?” ^jeremiah-23-35
+35. Thus you shall ask, when speaking to one another, “What answer did the LORD give?” or “What did the LORD say?” ^jeremiah-23-35
 
-36 But “the burden of the LORD” you shall mention no more. For each of you, your own word becomes the burden so that you pervert the words of the living God, the LORD of hosts, our God. ^jeremiah-23-36
+36. But “the burden of the LORD” you shall mention no more. For each of you, your own word becomes the burden so that you pervert the words of the living God, the LORD of hosts, our God. ^jeremiah-23-36
 
-37 Thus shall you ask the prophet, “What answer did the LORD give?” or “What did the LORD say?” ^jeremiah-23-37
+37. Thus shall you ask the prophet, “What answer did the LORD give?” or “What did the LORD say?” ^jeremiah-23-37
 
-38 But if you ask about “the burden of the LORD,” then thus says the LORD: Because you use this phrase, “the burden of the LORD,” though I forbade you to use it, ^jeremiah-23-38
+38. But if you ask about “the burden of the LORD,” then thus says the LORD: Because you use this phrase, “the burden of the LORD,” though I forbade you to use it, ^jeremiah-23-38
 
-39 therefore I will lift you on high and cast you from my presence, you and the city which I gave to you and your ancestors. ^jeremiah-23-39
+39. therefore I will lift you on high and cast you from my presence, you and the city which I gave to you and your ancestors. ^jeremiah-23-39
 
-40 And I will bring upon you eternal reproach, eternal shame, never to be forgotten. ^jeremiah-23-40
+40. And I will bring upon you eternal reproach, eternal shame, never to be forgotten. ^jeremiah-23-40
 
 \* (23:1] – [8) With the false rulers (shepherds) who have governed his people the Lord contrasts himself, the true shepherd, who will in the times of restoration appoint worthy rulers (vv. [1] – [4]). He will provide a new king from David’s line who will rule justly, fulfilling royal ideals (vv. [5], [6]). “The Lord our justice” is an ironic wordplay on the name of the weak King Zedekiah (“The Lord is justice”). Unlike Zedekiah, the future king will be true to the name he bears. Verses [7] – [8] may have been added during the exile.
 

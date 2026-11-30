@@ -22,91 +22,91 @@ description: John, Chapter 10
 
 **The Good Shepherd.**
 
-1 “Amen, amen, I say to you, whoever does not enter a sheepfold through the gate but climbs over elsewhere is a thief and a robber. ^john-10-1
+1. “Amen, amen, I say to you, whoever does not enter a sheepfold through the gate but climbs over elsewhere is a thief and a robber. ^john-10-1
 
-2 But whoever enters through the gate is the shepherd of the sheep. ^john-10-2
+2. But whoever enters through the gate is the shepherd of the sheep. ^john-10-2
 
-3 The gatekeeper opens it for him, and the sheep hear his voice, as he calls his own sheep by name and leads them out. ^john-10-3
+3. The gatekeeper opens it for him, and the sheep hear his voice, as he calls his own sheep by name and leads them out. ^john-10-3
 
-4 When he has driven out all his own, he walks ahead of them, and the sheep follow him, because they recognize his voice. ^john-10-4
+4. When he has driven out all his own, he walks ahead of them, and the sheep follow him, because they recognize his voice. ^john-10-4
 
-5 But they will not follow a stranger; they will run away from him, because they do not recognize the voice of strangers.” ^john-10-5
+5. But they will not follow a stranger; they will run away from him, because they do not recognize the voice of strangers.” ^john-10-5
 
-6 Although Jesus used this figure of speech, they did not realize what he was trying to tell them. ^john-10-6
+6. Although Jesus used this figure of speech, they did not realize what he was trying to tell them. ^john-10-6
 
-7 So Jesus said again, “Amen, amen, I say to you, I am the gate for the sheep. ^john-10-7
+7. So Jesus said again, “Amen, amen, I say to you, I am the gate for the sheep. ^john-10-7
 
-8 All who came \[before me\] are thieves and robbers, but the sheep did not listen to them. ^john-10-8
+8. All who came \[before me\] are thieves and robbers, but the sheep did not listen to them. ^john-10-8
 
-9 I am the gate. Whoever enters through me will be saved, and will come in and go out and find pasture. ^john-10-9
+9. I am the gate. Whoever enters through me will be saved, and will come in and go out and find pasture. ^john-10-9
 
-10 A thief comes only to steal and slaughter and destroy; I came so that they might have life and have it more abundantly. ^john-10-10
+10. A thief comes only to steal and slaughter and destroy; I came so that they might have life and have it more abundantly. ^john-10-10
 
-11 I am the good shepherd. A good shepherd lays down his life for the sheep. ^john-10-11
+11. I am the good shepherd. A good shepherd lays down his life for the sheep. ^john-10-11
 
-12 A hired man, who is not a shepherd and whose sheep are not his own, sees a wolf coming and leaves the sheep and runs away, and the wolf catches and scatters them. ^john-10-12
+12. A hired man, who is not a shepherd and whose sheep are not his own, sees a wolf coming and leaves the sheep and runs away, and the wolf catches and scatters them. ^john-10-12
 
-13 This is because he works for pay and has no concern for the sheep. ^john-10-13
+13. This is because he works for pay and has no concern for the sheep. ^john-10-13
 
-14 I am the good shepherd, and I know mine and mine know me, ^john-10-14
+14. I am the good shepherd, and I know mine and mine know me, ^john-10-14
 
-15 just as the Father knows me and I know the Father; and I will lay down my life for the sheep. ^john-10-15
+15. just as the Father knows me and I know the Father; and I will lay down my life for the sheep. ^john-10-15
 
-16 I have other sheep that do not belong to this fold. These also I must lead, and they will hear my voice, and there will be one flock, one shepherd. ^john-10-16
+16. I have other sheep that do not belong to this fold. These also I must lead, and they will hear my voice, and there will be one flock, one shepherd. ^john-10-16
 
-17 This is why the Father loves me, because I lay down my life in order to take it up again. ^john-10-17
+17. This is why the Father loves me, because I lay down my life in order to take it up again. ^john-10-17
 
-18 No one takes it from me, but I lay it down on my own. I have power to lay it down, and power to take it up again. This command I have received from my Father.” ^john-10-18
+18. No one takes it from me, but I lay it down on my own. I have power to lay it down, and power to take it up again. This command I have received from my Father.” ^john-10-18
 
-19 Again there was a division among the Jews because of these words. ^john-10-19
+19. Again there was a division among the Jews because of these words. ^john-10-19
 
-20 Many of them said, “He is possessed and out of his mind; why listen to him?” ^john-10-20
+20. Many of them said, “He is possessed and out of his mind; why listen to him?” ^john-10-20
 
-21 Others said, “These are not the words of one possessed; surely a demon cannot open the eyes of the blind, can he?” ^john-10-21
+21. Others said, “These are not the words of one possessed; surely a demon cannot open the eyes of the blind, can he?” ^john-10-21
 
 **Feast of the Dedication.**
 
-22 The feast of the Dedication was then taking place in Jerusalem. It was winter. ^john-10-22
+22. The feast of the Dedication was then taking place in Jerusalem. It was winter. ^john-10-22
 
-23 And Jesus walked about in the temple area on the Portico of Solomon. ^john-10-23
+23. And Jesus walked about in the temple area on the Portico of Solomon. ^john-10-23
 
-24 So the Jews gathered around him and said to him, “How long are you going to keep us in suspense? If you are the Messiah, tell us plainly.” ^john-10-24
+24. So the Jews gathered around him and said to him, “How long are you going to keep us in suspense? If you are the Messiah, tell us plainly.” ^john-10-24
 
-25 Jesus answered them, “I told you and you do not believe. The works I do in my Father’s name testify to me. ^john-10-25
+25. Jesus answered them, “I told you and you do not believe. The works I do in my Father’s name testify to me. ^john-10-25
 
-26 But you do not believe, because you are not among my sheep. ^john-10-26
+26. But you do not believe, because you are not among my sheep. ^john-10-26
 
-27 My sheep hear my voice; I know them, and they follow me. ^john-10-27
+27. My sheep hear my voice; I know them, and they follow me. ^john-10-27
 
-28 I give them eternal life, and they shall never perish. No one can take them out of my hand. ^john-10-28
+28. I give them eternal life, and they shall never perish. No one can take them out of my hand. ^john-10-28
 
-29 My Father, who has given them to me, is greater than all, and no one can take them out of the Father’s hand. ^john-10-29
+29. My Father, who has given them to me, is greater than all, and no one can take them out of the Father’s hand. ^john-10-29
 
-30 The Father and I are one.” ^john-10-30
+30. The Father and I are one.” ^john-10-30
 
-31 The Jews again picked up rocks to stone him. ^john-10-31
+31. The Jews again picked up rocks to stone him. ^john-10-31
 
-32 Jesus answered them, “I have shown you many good works from my Father. For which of these are you trying to stone me?” ^john-10-32
+32. Jesus answered them, “I have shown you many good works from my Father. For which of these are you trying to stone me?” ^john-10-32
 
-33 The Jews answered him, “We are not stoning you for a good work but for blasphemy. You, a man, are making yourself God.” ^john-10-33
+33. The Jews answered him, “We are not stoning you for a good work but for blasphemy. You, a man, are making yourself God.” ^john-10-33
 
-34 Jesus answered them, “Is it not written in your law, ‘I said, “You are gods”’? ^john-10-34
+34. Jesus answered them, “Is it not written in your law, ‘I said, “You are gods”’? ^john-10-34
 
-35 If it calls them gods to whom the word of God came, and scripture cannot be set aside, ^john-10-35
+35. If it calls them gods to whom the word of God came, and scripture cannot be set aside, ^john-10-35
 
-36 can you say that the one whom the Father has consecrated and sent into the world blasphemes because I said, ‘I am the Son of God’? ^john-10-36
+36. can you say that the one whom the Father has consecrated and sent into the world blasphemes because I said, ‘I am the Son of God’? ^john-10-36
 
-37 If I do not perform my Father’s works, do not believe me; ^john-10-37
+37. If I do not perform my Father’s works, do not believe me; ^john-10-37
 
-38 but if I perform them, even if you do not believe me, believe the works, so that you may realize \[and understand\] that the Father is in me and I am in the Father.” ^john-10-38
+38. but if I perform them, even if you do not believe me, believe the works, so that you may realize \[and understand\] that the Father is in me and I am in the Father.” ^john-10-38
 
-39 \[Then\] they tried again to arrest him; but he escaped from their power. ^john-10-39
+39. \[Then\] they tried again to arrest him; but he escaped from their power. ^john-10-39
 
-40 He went back across the Jordan to the place where John first baptized, and there he remained. ^john-10-40
+40. He went back across the Jordan to the place where John first baptized, and there he remained. ^john-10-40
 
-41 Many came to him and said, “John performed no sign, but everything John said about this man was true.” ^john-10-41
+41. Many came to him and said, “John performed no sign, but everything John said about this man was true.” ^john-10-41
 
-42 And many there began to believe in him. ^john-10-42
+42. And many there began to believe in him. ^john-10-42
 
 \* (10:1] – [21) The good shepherd discourse continues the theme of attack on the Pharisees that ends [Jn 9]. The figure is allegorical: the hired hands are the Pharisees who excommunicated the cured blind man. It serves as a commentary on [Jn 9]. For the shepherd motif, used of Yahweh in the Old Testament, cf. [Ex 34]; [Gn 48:15]; [49:24]; [Mi 7:14]; ([[psalm-23|Ps 23]]:1] – [4]; [80:1].
 

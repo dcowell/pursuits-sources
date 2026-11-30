@@ -22,97 +22,97 @@ description: Jeremiah, Chapter 31
 
 ### Good News of the Return
 
-1 At that time—oracle of the LORD —<br>I will be the God of all the families of Israel,<br>and they shall be my people. ^jeremiah-31-1
+1. At that time—oracle of the LORD —<br>I will be the God of all the families of Israel,<br>and they shall be my people. ^jeremiah-31-1
 
-2 Thus says the LORD:<br>The people who escaped the sword<br>find favor in the wilderness.<br>As Israel comes forward to receive rest, ^jeremiah-31-2
+2. Thus says the LORD:<br>The people who escaped the sword<br>find favor in the wilderness.<br>As Israel comes forward to receive rest, ^jeremiah-31-2
 
-3 from afar the LORD appears:<br>With age-old love I have loved you;<br>so I have kept my mercy toward you. ^jeremiah-31-3
+3. from afar the LORD appears:<br>With age-old love I have loved you;<br>so I have kept my mercy toward you. ^jeremiah-31-3
 
-4 Again I will build you, and you shall stay built,<br>virgin Israel;<br>Carrying your festive tambourines,<br>you shall go forth dancing with merrymakers. ^jeremiah-31-4
+4. Again I will build you, and you shall stay built,<br>virgin Israel;<br>Carrying your festive tambourines,<br>you shall go forth dancing with merrymakers. ^jeremiah-31-4
 
-5 You shall again plant vineyards<br>on the mountains of Samaria;<br>those who plant them shall enjoy their fruits. ^jeremiah-31-5
+5. You shall again plant vineyards<br>on the mountains of Samaria;<br>those who plant them shall enjoy their fruits. ^jeremiah-31-5
 
-6 Yes, a day will come when the watchmen<br>call out on Mount Ephraim:<br>“Come, let us go up to Zion,<br>to the LORD, our God.” ^jeremiah-31-6
+6. Yes, a day will come when the watchmen<br>call out on Mount Ephraim:<br>“Come, let us go up to Zion,<br>to the LORD, our God.” ^jeremiah-31-6
 
 ### The Road of Return
 
-7 For thus says the LORD:<br>Shout with joy for Jacob,<br>exult at the head of the nations;<br>proclaim your praise and say:<br>The LORD has saved his people,<br>the remnant of Israel. ^jeremiah-31-7
+7. For thus says the LORD:<br>Shout with joy for Jacob,<br>exult at the head of the nations;<br>proclaim your praise and say:<br>The LORD has saved his people,<br>the remnant of Israel. ^jeremiah-31-7
 
-8 Look! I will bring them back<br>from the land of the north;<br>I will gather them from the ends of the earth,<br>the blind and the lame in their midst,<br>Pregnant women, together with those in labor—<br>an immense throng—they shall return. ^jeremiah-31-8
+8. Look! I will bring them back<br>from the land of the north;<br>I will gather them from the ends of the earth,<br>the blind and the lame in their midst,<br>Pregnant women, together with those in labor—<br>an immense throng—they shall return. ^jeremiah-31-8
 
-9 With weeping they shall come,<br>but with compassion I will guide them;<br>I will lead them to streams of water,<br>on a level road, without stumbling.<br>For I am a father to Israel,<br>Ephraim is my firstborn. ^jeremiah-31-9
+9. With weeping they shall come,<br>but with compassion I will guide them;<br>I will lead them to streams of water,<br>on a level road, without stumbling.<br>For I am a father to Israel,<br>Ephraim is my firstborn. ^jeremiah-31-9
 
-10 Hear the word of the LORD, you nations,<br>proclaim it on distant coasts, and say:<br>The One who scattered Israel, now gathers them;<br>he guards them as a shepherd his flock. ^jeremiah-31-10
+10. Hear the word of the LORD, you nations,<br>proclaim it on distant coasts, and say:<br>The One who scattered Israel, now gathers them;<br>he guards them as a shepherd his flock. ^jeremiah-31-10
 
-11 The LORD shall ransom Jacob,<br>he shall redeem him from a hand too strong for him. ^jeremiah-31-11
+11. The LORD shall ransom Jacob,<br>he shall redeem him from a hand too strong for him. ^jeremiah-31-11
 
-12 Shouting, they shall mount the heights of Zion,<br>they shall come streaming to the LORD’s blessings:<br>The grain, the wine, and the oil,<br>flocks of sheep and cattle;<br>They themselves shall be like watered gardens,<br>never again neglected. ^jeremiah-31-12
+12. Shouting, they shall mount the heights of Zion,<br>they shall come streaming to the LORD’s blessings:<br>The grain, the wine, and the oil,<br>flocks of sheep and cattle;<br>They themselves shall be like watered gardens,<br>never again neglected. ^jeremiah-31-12
 
-13 Then young women shall make merry and dance,<br>young men and old as well.<br>I will turn their mourning into joy,<br>I will show them compassion and have them rejoice after their sorrows. ^jeremiah-31-13
+13. Then young women shall make merry and dance,<br>young men and old as well.<br>I will turn their mourning into joy,<br>I will show them compassion and have them rejoice after their sorrows. ^jeremiah-31-13
 
-14 I will lavish choice portions on the priests,<br>and my people shall be filled with my blessings—<br>oracle of the LORD. ^jeremiah-31-14
+14. I will lavish choice portions on the priests,<br>and my people shall be filled with my blessings—<br>oracle of the LORD. ^jeremiah-31-14
 
 ### End of Rachel’s Mourning
 
-15 Thus says the LORD:<br>In Ramah is heard the sound of sobbing,<br>bitter weeping!<br>Rachel mourns for her children,<br>she refuses to be consoled<br>for her children—they are no more! ^jeremiah-31-15
+15. Thus says the LORD:<br>In Ramah is heard the sound of sobbing,<br>bitter weeping!<br>Rachel mourns for her children,<br>she refuses to be consoled<br>for her children—they are no more! ^jeremiah-31-15
 
-16 Thus says the LORD:<br>Cease your cries of weeping,<br>hold back your tears!<br>There is compensation for your labor—<br>oracle of the LORD —<br>they shall return from the enemy’s land. ^jeremiah-31-16
+16. Thus says the LORD:<br>Cease your cries of weeping,<br>hold back your tears!<br>There is compensation for your labor—<br>oracle of the LORD —<br>they shall return from the enemy’s land. ^jeremiah-31-16
 
-17 There is hope for your future—oracle of the LORD —<br>your children shall return to their own territory. ^jeremiah-31-17
+17. There is hope for your future—oracle of the LORD —<br>your children shall return to their own territory. ^jeremiah-31-17
 
-18 Indeed, I heard Ephraim rocking in grief:<br>You chastised me, and I was chastised;<br>I was like an untamed calf.<br>Bring me back, let me come back,<br>for you are the LORD, my God. ^jeremiah-31-18
+18. Indeed, I heard Ephraim rocking in grief:<br>You chastised me, and I was chastised;<br>I was like an untamed calf.<br>Bring me back, let me come back,<br>for you are the LORD, my God. ^jeremiah-31-18
 
-19 For after I turned away, I repented;<br>after I came to myself, I struck my thigh;<br>I was ashamed, even humiliated,<br>because I bore the disgrace of my youth. ^jeremiah-31-19
+19. For after I turned away, I repented;<br>after I came to myself, I struck my thigh;<br>I was ashamed, even humiliated,<br>because I bore the disgrace of my youth. ^jeremiah-31-19
 
-20 Is Ephraim not my favored son,<br>the child in whom I delight?<br>Even though I threaten him,<br>I must still remember him!<br>My heart stirs for him,<br>I must show him compassion!—oracle of the LORD. ^jeremiah-31-20
+20. Is Ephraim not my favored son,<br>the child in whom I delight?<br>Even though I threaten him,<br>I must still remember him!<br>My heart stirs for him,<br>I must show him compassion!—oracle of the LORD. ^jeremiah-31-20
 
 ### Summons to Return Home
 
-21 Set up road markers,<br>put up signposts;<br>Turn your attention to the highway,<br>the road you walked.<br>Turn back, virgin Israel,<br>turn back to these your cities. ^jeremiah-31-21
+21. Set up road markers,<br>put up signposts;<br>Turn your attention to the highway,<br>the road you walked.<br>Turn back, virgin Israel,<br>turn back to these your cities. ^jeremiah-31-21
 
-22 How long will you continue to hesitate,<br>rebellious daughter?<br>The LORD has created a new thing upon the earth:<br>woman encompasses man. ^jeremiah-31-22
+22. How long will you continue to hesitate,<br>rebellious daughter?<br>The LORD has created a new thing upon the earth:<br>woman encompasses man. ^jeremiah-31-22
 
-23 Thus says the LORD of hosts, the God of Israel: When I restore their fortunes in the land of Judah and in its cities, they shall again use this greeting: “May the LORD bless you, Tent of Justice, Holy Mountain!” ^jeremiah-31-23
+23. Thus says the LORD of hosts, the God of Israel: When I restore their fortunes in the land of Judah and in its cities, they shall again use this greeting: “May the LORD bless you, Tent of Justice, Holy Mountain!” ^jeremiah-31-23
 
-24 Judah and all its cities, the farmers and those who lead the flock shall dwell there together. ^jeremiah-31-24
+24. Judah and all its cities, the farmers and those who lead the flock shall dwell there together. ^jeremiah-31-24
 
-25 For I will slake the thirst of the faint; the appetite of all the weary I will satisfy. ^jeremiah-31-25
+25. For I will slake the thirst of the faint; the appetite of all the weary I will satisfy. ^jeremiah-31-25
 
-26 At this I awoke and opened my eyes; my sleep was satisfying. ^jeremiah-31-26
+26. At this I awoke and opened my eyes; my sleep was satisfying. ^jeremiah-31-26
 
-27 See, days are coming—oracle of the LORD —when I will sow the house of Israel and the house of Judah with the seed of human beings and the seed of animals. ^jeremiah-31-27
+27. See, days are coming—oracle of the LORD —when I will sow the house of Israel and the house of Judah with the seed of human beings and the seed of animals. ^jeremiah-31-27
 
-28 As I once watched over them to uproot and tear down, to demolish, to destroy, and to harm, so I will watch over them to build and to plant—oracle of the LORD. ^jeremiah-31-28
+28. As I once watched over them to uproot and tear down, to demolish, to destroy, and to harm, so I will watch over them to build and to plant—oracle of the LORD. ^jeremiah-31-28
 
-29 In those days they shall no longer say,<br>“The parents ate unripe grapes,<br>and the children’s teeth are set on edge,” ^jeremiah-31-29
+29. In those days they shall no longer say,<br>“The parents ate unripe grapes,<br>and the children’s teeth are set on edge,” ^jeremiah-31-29
 
-30 but all shall die because of their own iniquity: the teeth of anyone who eats unripe grapes shall be set on edge. ^jeremiah-31-30
+30. but all shall die because of their own iniquity: the teeth of anyone who eats unripe grapes shall be set on edge. ^jeremiah-31-30
 
 **The New Covenant.**
 
-31 See, days are coming—oracle of the LORD —when I will make a new covenant with the house of Israel and the house of Judah. ^jeremiah-31-31
+31. See, days are coming—oracle of the LORD —when I will make a new covenant with the house of Israel and the house of Judah. ^jeremiah-31-31
 
-32 It will not be like the covenant I made with their ancestors the day I took them by the hand to lead them out of the land of Egypt. They broke my covenant, though I was their master—oracle of the LORD. ^jeremiah-31-32
+32. It will not be like the covenant I made with their ancestors the day I took them by the hand to lead them out of the land of Egypt. They broke my covenant, though I was their master—oracle of the LORD. ^jeremiah-31-32
 
-33 But this is the covenant I will make with the house of Israel after those days—oracle of the LORD. I will place my law within them, and write it upon their hearts; I will be their God, and they shall be my people. ^jeremiah-31-33
+33. But this is the covenant I will make with the house of Israel after those days—oracle of the LORD. I will place my law within them, and write it upon their hearts; I will be their God, and they shall be my people. ^jeremiah-31-33
 
-34 They will no longer teach their friends and relatives, “Know the LORD!” Everyone, from least to greatest, shall know me—oracle of the LORD —for I will forgive their iniquity and no longer remember their sin. ^jeremiah-31-34
+34. They will no longer teach their friends and relatives, “Know the LORD!” Everyone, from least to greatest, shall know me—oracle of the LORD —for I will forgive their iniquity and no longer remember their sin. ^jeremiah-31-34
 
 ### Certainty of God’s Promise
 
-35 Thus says the LORD,<br>Who gives the sun to light the day,<br>moon and stars to light the night;<br>Who stirs up the sea so that its waves roar,<br>whose name is LORD of hosts: ^jeremiah-31-35
+35. Thus says the LORD,<br>Who gives the sun to light the day,<br>moon and stars to light the night;<br>Who stirs up the sea so that its waves roar,<br>whose name is LORD of hosts: ^jeremiah-31-35
 
-36 If ever this fixed order gives way<br>before me—oracle of the LORD —<br>Then would the offspring of Israel cease<br>as a people before me forever. ^jeremiah-31-36
+36. If ever this fixed order gives way<br>before me—oracle of the LORD —<br>Then would the offspring of Israel cease<br>as a people before me forever. ^jeremiah-31-36
 
-37 Thus says the LORD:<br>If the heavens on high could be measured,<br>or the foundations below the earth be explored,<br>Then would I reject all the offspring of Israel<br>because of all they have done—oracle of the LORD. ^jeremiah-31-37
+37. Thus says the LORD:<br>If the heavens on high could be measured,<br>or the foundations below the earth be explored,<br>Then would I reject all the offspring of Israel<br>because of all they have done—oracle of the LORD. ^jeremiah-31-37
 
 **Jerusalem Rebuilt.**
 
-38 See, days are coming—oracle of the LORD —when the city shall be rebuilt as the LORD’s, from the Tower of Hananel to the Corner Gate. ^jeremiah-31-38
+38. See, days are coming—oracle of the LORD —when the city shall be rebuilt as the LORD’s, from the Tower of Hananel to the Corner Gate. ^jeremiah-31-38
 
-39 A measuring line shall be stretched from there straight to the hill Gareb and then turn to Goah. ^jeremiah-31-39
+39. A measuring line shall be stretched from there straight to the hill Gareb and then turn to Goah. ^jeremiah-31-39
 
-40 The whole valley of corpses and ashes, all the terraced slopes toward the Wadi Kidron, as far as the corner of the Horse Gate at the east, shall be holy to the LORD. Never again shall the city be uprooted or demolished. ^jeremiah-31-40
+40. The whole valley of corpses and ashes, all the terraced slopes toward the Wadi Kidron, as far as the corner of the Horse Gate at the east, shall be holy to the LORD. Never again shall the city be uprooted or demolished. ^jeremiah-31-40
 
 \* (31:2] – [3) Jeremiah describes the exiles of the Northern Kingdom on their way home from the nations where the Assyrians had resettled them (722/721 B.C.). The favor they discover in the wilderness is the appearance of the Lord (v. [3]) coming to guide them to Jerusalem. Implicit in these verses is the presentation of the people’s return from captivity as a second exodus, a unifying theme in Second Isaiah (chaps. [40] – [55]).
 

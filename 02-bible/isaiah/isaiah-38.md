@@ -22,51 +22,51 @@ description: Isaiah, Chapter 38
 
 **Sickness and Recovery of Hezekiah.**
 
-1 In those days, when Hezekiah was mortally ill, the prophet Isaiah, son of Amoz, came and said to him: “Thus says the LORD: Put your house in order, for you are about to die; you shall not recover.” ^isaiah-38-1
+1. In those days, when Hezekiah was mortally ill, the prophet Isaiah, son of Amoz, came and said to him: “Thus says the LORD: Put your house in order, for you are about to die; you shall not recover.” ^isaiah-38-1
 
-2 Hezekiah turned his face to the wall and prayed to the LORD: ^isaiah-38-2
+2. Hezekiah turned his face to the wall and prayed to the LORD: ^isaiah-38-2
 
-3 “Ah, LORD, remember how faithfully and wholeheartedly I conducted myself in your presence, doing what was good in your sight!” And Hezekiah wept bitterly. ^isaiah-38-3
+3. “Ah, LORD, remember how faithfully and wholeheartedly I conducted myself in your presence, doing what was good in your sight!” And Hezekiah wept bitterly. ^isaiah-38-3
 
-4 Then the word of the LORD came to Isaiah: ^isaiah-38-4
+4. Then the word of the LORD came to Isaiah: ^isaiah-38-4
 
-5 Go, tell Hezekiah: Thus says the LORD, the God of your father David: I have heard your prayer; I have seen your tears. Now I will add fifteen years to your life. ^isaiah-38-5
+5. Go, tell Hezekiah: Thus says the LORD, the God of your father David: I have heard your prayer; I have seen your tears. Now I will add fifteen years to your life. ^isaiah-38-5
 
-6 I will rescue you and this city from the hand of the king of Assyria; I will be a shield to this city. ^isaiah-38-6
+6. I will rescue you and this city from the hand of the king of Assyria; I will be a shield to this city. ^isaiah-38-6
 
-7 This will be the sign for you from the LORD that the LORD will carry out the word he has spoken: ^isaiah-38-7
+7. This will be the sign for you from the LORD that the LORD will carry out the word he has spoken: ^isaiah-38-7
 
-8 See, I will make the shadow cast by the sun on the stairway to the terrace of Ahaz go back the ten steps it has advanced. So the sun came back the ten steps it had advanced. ^isaiah-38-8
+8. See, I will make the shadow cast by the sun on the stairway to the terrace of Ahaz go back the ten steps it has advanced. So the sun came back the ten steps it had advanced. ^isaiah-38-8
 
 **Hezekiah’s Hymn of Thanksgiving.**
 
-9 The song of Hezekiah, king of Judah, after he had been sick and had recovered from his illness: ^isaiah-38-9
+9. The song of Hezekiah, king of Judah, after he had been sick and had recovered from his illness: ^isaiah-38-9
 
-10 In the noontime of life I said,<br>I must depart!<br>To the gates of Sheol I have been consigned<br>for the rest of my years. ^isaiah-38-10
+10. In the noontime of life I said,<br>I must depart!<br>To the gates of Sheol I have been consigned<br>for the rest of my years. ^isaiah-38-10
 
-11 I said, I shall see the LORD no more<br>in the land of the living.<br>Nor look on any mortals<br>among those who dwell in the world. ^isaiah-38-11
+11. I said, I shall see the LORD no more<br>in the land of the living.<br>Nor look on any mortals<br>among those who dwell in the world. ^isaiah-38-11
 
-12 My dwelling, like a shepherd’s tent,<br>is struck down and borne away from me;<br>You have folded up my life, like a weaver<br>who severs me from the last thread.<br>From morning to night you make an end of me; ^isaiah-38-12
+12. My dwelling, like a shepherd’s tent,<br>is struck down and borne away from me;<br>You have folded up my life, like a weaver<br>who severs me from the last thread.<br>From morning to night you make an end of me; ^isaiah-38-12
 
-13 I cry out even until the dawn.<br>Like a lion he breaks all my bones;<br>from morning to night you make an end of me. ^isaiah-38-13
+13. I cry out even until the dawn.<br>Like a lion he breaks all my bones;<br>from morning to night you make an end of me. ^isaiah-38-13
 
-14 Like a swallow I chirp;<br>I moan like a dove.<br>My eyes grow weary looking heavenward:<br>Lord, I am overwhelmed; go security for me! ^isaiah-38-14
+14. Like a swallow I chirp;<br>I moan like a dove.<br>My eyes grow weary looking heavenward:<br>Lord, I am overwhelmed; go security for me! ^isaiah-38-14
 
-15 What am I to say or tell him?<br>He is the one who has done it!<br>All my sleep has fled,<br>because of the bitterness of my soul. ^isaiah-38-15
+15. What am I to say or tell him?<br>He is the one who has done it!<br>All my sleep has fled,<br>because of the bitterness of my soul. ^isaiah-38-15
 
-16 Those live whom the LORD protects;<br>yours is the life of my spirit.<br>You have given me health and restored my life! ^isaiah-38-16
+16. Those live whom the LORD protects;<br>yours is the life of my spirit.<br>You have given me health and restored my life! ^isaiah-38-16
 
-17 Peace in place of bitterness!<br>You have preserved my life<br>from the pit of destruction;<br>Behind your back<br>you cast all my sins. ^isaiah-38-17
+17. Peace in place of bitterness!<br>You have preserved my life<br>from the pit of destruction;<br>Behind your back<br>you cast all my sins. ^isaiah-38-17
 
-18 For it is not Sheol that gives you thanks,<br>nor death that praises you;<br>Neither do those who go down into the pit<br>await your kindness. ^isaiah-38-18
+18. For it is not Sheol that gives you thanks,<br>nor death that praises you;<br>Neither do those who go down into the pit<br>await your kindness. ^isaiah-38-18
 
-19 The living, the living give you thanks,<br>as I do today.<br>Parents declare to their children,<br>O God, your faithfulness. ^isaiah-38-19
+19. The living, the living give you thanks,<br>as I do today.<br>Parents declare to their children,<br>O God, your faithfulness. ^isaiah-38-19
 
-20 The LORD is there to save us.<br>We shall play our music<br>In the house of the LORD<br>all the days of our life. ^isaiah-38-20
+20. The LORD is there to save us.<br>We shall play our music<br>In the house of the LORD<br>all the days of our life. ^isaiah-38-20
 
-21 Then Isaiah said, “Bring a poultice of figs and apply it to the boil for his recovery.” ^isaiah-38-21
+21. Then Isaiah said, “Bring a poultice of figs and apply it to the boil for his recovery.” ^isaiah-38-21
 
-22 Hezekiah asked, “What is the sign that I shall go up to the house of the LORD?” ^isaiah-38-22
+22. Hezekiah asked, “What is the sign that I shall go up to the house of the LORD?” ^isaiah-38-22
 
 \* (38:1] – [39:8) The events of this section—sickness and recovery of Hezekiah, embassy of Merodach-baladan—anticipate the rise of Babylon (chaps. [40] – [66]). They occurred prior to the events of [36:1] – [37:38], which point back to Assyria ([1:1] – [35:10]).
 

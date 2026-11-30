@@ -22,33 +22,33 @@ description: Psalms, Psalm 95
 
 ### I
 
-1 Come, let us sing joyfully to the LORD;<br>cry out to the rock of our salvation. ^psalm-95-1
+1. Come, let us sing joyfully to the LORD;<br>cry out to the rock of our salvation. ^psalm-95-1
 
-2 Let us come before him with a song of praise,<br>joyfully sing out our psalms. ^psalm-95-2
+2. Let us come before him with a song of praise,<br>joyfully sing out our psalms. ^psalm-95-2
 
-3 For the LORD is the great God,<br>the great king over all gods, ^psalm-95-3
+3. For the LORD is the great God,<br>the great king over all gods, ^psalm-95-3
 
-4 Whose hand holds the depths of the earth;<br>who owns the tops of the mountains. ^psalm-95-4
+4. Whose hand holds the depths of the earth;<br>who owns the tops of the mountains. ^psalm-95-4
 
-5 The sea and dry land belong to God,<br>who made them, formed them by hand. ^psalm-95-5
+5. The sea and dry land belong to God,<br>who made them, formed them by hand. ^psalm-95-5
 
 ### II
 
-6 Enter, let us bow down in worship;<br>let us kneel before the LORD who made us. ^psalm-95-6
+6. Enter, let us bow down in worship;<br>let us kneel before the LORD who made us. ^psalm-95-6
 
-7 For he is our God,<br>we are the people he shepherds,<br>the sheep in his hands. ^psalm-95-7
+7. For he is our God,<br>we are the people he shepherds,<br>the sheep in his hands. ^psalm-95-7
 
 ### III
 
 Oh, that today you would hear his voice:
 
-8 Do not harden your hearts as at Meribah,<br>as on the day of Massah in the desert. ^psalm-95-8
+8. Do not harden your hearts as at Meribah,<br>as on the day of Massah in the desert. ^psalm-95-8
 
-9 There your ancestors tested me;<br>they tried me though they had seen my works. ^psalm-95-9
+9. There your ancestors tested me;<br>they tried me though they had seen my works. ^psalm-95-9
 
-10 Forty years I loathed that generation;<br>I said: “This people’s heart goes astray;<br>they do not know my ways.” ^psalm-95-10
+10. Forty years I loathed that generation;<br>I said: “This people’s heart goes astray;<br>they do not know my ways.” ^psalm-95-10
 
-11 Therefore I swore in my anger:<br>“They shall never enter my rest.” ^psalm-95-11
+11. Therefore I swore in my anger:<br>“They shall never enter my rest.” ^psalm-95-11
 
 \* (Psalm 95) Twice the Psalm calls the people to praise and worship God ([Ps 95:1] – [2], [6]), the king of all creatures ([Ps 95:3] – [5]) and shepherd of the flock ([Ps 95:7a], [7b]). The last strophe warns the people to be more faithful than were their ancestors in the journey to the promised land ([Ps 95:7c] – [11]). This invitation to praise God regularly opens the Church’s official prayer, the Liturgy of the Hours.
 

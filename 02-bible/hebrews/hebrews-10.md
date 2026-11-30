@@ -22,85 +22,85 @@ description: Hebrews, Chapter 10
 
 **One Sacrifice instead of Many.**
 
-1 Since the law has only a shadow of the good things to come, and not the very image of them, it can never make perfect those who come to worship by the same sacrifices that they offer continually each year. ^hebrews-10-1
+1. Since the law has only a shadow of the good things to come, and not the very image of them, it can never make perfect those who come to worship by the same sacrifices that they offer continually each year. ^hebrews-10-1
 
-2 Otherwise, would not the sacrifices have ceased to be offered, since the worshipers, once cleansed, would no longer have had any consciousness of sins? ^hebrews-10-2
+2. Otherwise, would not the sacrifices have ceased to be offered, since the worshipers, once cleansed, would no longer have had any consciousness of sins? ^hebrews-10-2
 
-3 But in those sacrifices there is only a yearly remembrance of sins, ^hebrews-10-3
+3. But in those sacrifices there is only a yearly remembrance of sins, ^hebrews-10-3
 
-4 for it is impossible that the blood of bulls and goats take away sins. ^hebrews-10-4
+4. for it is impossible that the blood of bulls and goats take away sins. ^hebrews-10-4
 
-5 For this reason, when he came into the world, he said:<br>“Sacrifice and offering you did not desire,<br>but a body you prepared for me; ^hebrews-10-5
+5. For this reason, when he came into the world, he said:<br>“Sacrifice and offering you did not desire,<br>but a body you prepared for me; ^hebrews-10-5
 
-6 holocausts and sin offerings you took no delight in. ^hebrews-10-6
+6. holocausts and sin offerings you took no delight in. ^hebrews-10-6
 
-7 Then I said, ‘As is written of me in the scroll,<br>Behold, I come to do your will, O God.’” ^hebrews-10-7
+7. Then I said, ‘As is written of me in the scroll,<br>Behold, I come to do your will, O God.’” ^hebrews-10-7
 
-8 First he says, “Sacrifices and offerings, holocausts and sin offerings, you neither desired nor delighted in.” These are offered according to the law. ^hebrews-10-8
+8. First he says, “Sacrifices and offerings, holocausts and sin offerings, you neither desired nor delighted in.” These are offered according to the law. ^hebrews-10-8
 
-9 Then he says, “Behold, I come to do your will.” He takes away the first to establish the second. ^hebrews-10-9
+9. Then he says, “Behold, I come to do your will.” He takes away the first to establish the second. ^hebrews-10-9
 
-10 By this “will,” we have been consecrated through the offering of the body of Jesus Christ once for all. ^hebrews-10-10
+10. By this “will,” we have been consecrated through the offering of the body of Jesus Christ once for all. ^hebrews-10-10
 
-11 Every priest stands daily at his ministry, offering frequently those same sacrifices that can never take away sins. ^hebrews-10-11
+11. Every priest stands daily at his ministry, offering frequently those same sacrifices that can never take away sins. ^hebrews-10-11
 
-12 But this one offered one sacrifice for sins, and took his seat forever at the right hand of God; ^hebrews-10-12
+12. But this one offered one sacrifice for sins, and took his seat forever at the right hand of God; ^hebrews-10-12
 
-13 now he waits until his enemies are made his footstool. ^hebrews-10-13
+13. now he waits until his enemies are made his footstool. ^hebrews-10-13
 
-14 For by one offering he has made perfect forever those who are being consecrated. ^hebrews-10-14
+14. For by one offering he has made perfect forever those who are being consecrated. ^hebrews-10-14
 
-15 The holy Spirit also testifies to us, for after saying: ^hebrews-10-15
+15. The holy Spirit also testifies to us, for after saying: ^hebrews-10-15
 
-16 “This is the covenant I will establish with them after those days, says the Lord:<br>‘I will put my laws in their hearts,<br>and I will write them upon their minds,’” ^hebrews-10-16
+16. “This is the covenant I will establish with them after those days, says the Lord:<br>‘I will put my laws in their hearts,<br>and I will write them upon their minds,’” ^hebrews-10-16
 
-17 he also says:<br>“Their sins and their evildoing<br>I will remember no more.” ^hebrews-10-17
+17. he also says:<br>“Their sins and their evildoing<br>I will remember no more.” ^hebrews-10-17
 
-18 Where there is forgiveness of these, there is no longer offering for sin. ^hebrews-10-18
+18. Where there is forgiveness of these, there is no longer offering for sin. ^hebrews-10-18
 
 **Recalling the Past.**
 
-19 Therefore, brothers, since through the blood of Jesus we have confidence of entrance into the sanctuary ^hebrews-10-19
+19. Therefore, brothers, since through the blood of Jesus we have confidence of entrance into the sanctuary ^hebrews-10-19
 
-20 by the new and living way he opened for us through the veil, that is, his flesh, ^hebrews-10-20
+20. by the new and living way he opened for us through the veil, that is, his flesh, ^hebrews-10-20
 
-21 and since we have “a great priest over the house of God,” ^hebrews-10-21
+21. and since we have “a great priest over the house of God,” ^hebrews-10-21
 
-22 let us approach with a sincere heart and in absolute trust, with our hearts sprinkled clean from an evil conscience and our bodies washed in pure water. ^hebrews-10-22
+22. let us approach with a sincere heart and in absolute trust, with our hearts sprinkled clean from an evil conscience and our bodies washed in pure water. ^hebrews-10-22
 
-23 Let us hold unwaveringly to our confession that gives us hope, for he who made the promise is trustworthy. ^hebrews-10-23
+23. Let us hold unwaveringly to our confession that gives us hope, for he who made the promise is trustworthy. ^hebrews-10-23
 
-24 We must consider how to rouse one another to love and good works. ^hebrews-10-24
+24. We must consider how to rouse one another to love and good works. ^hebrews-10-24
 
-25 We should not stay away from our assembly, as is the custom of some, but encourage one another, and this all the more as you see the day drawing near. ^hebrews-10-25
+25. We should not stay away from our assembly, as is the custom of some, but encourage one another, and this all the more as you see the day drawing near. ^hebrews-10-25
 
-26 If we sin deliberately after receiving knowledge of the truth, there no longer remains sacrifice for sins ^hebrews-10-26
+26. If we sin deliberately after receiving knowledge of the truth, there no longer remains sacrifice for sins ^hebrews-10-26
 
-27 but a fearful prospect of judgment and a flaming fire that is going to consume the adversaries. ^hebrews-10-27
+27. but a fearful prospect of judgment and a flaming fire that is going to consume the adversaries. ^hebrews-10-27
 
-28 Anyone who rejects the law of Moses is put to death without pity on the testimony of two or three witnesses. ^hebrews-10-28
+28. Anyone who rejects the law of Moses is put to death without pity on the testimony of two or three witnesses. ^hebrews-10-28
 
-29 Do you not think that a much worse punishment is due the one who has contempt for the Son of God, considers unclean the covenant-blood by which he was consecrated, and insults the spirit of grace? ^hebrews-10-29
+29. Do you not think that a much worse punishment is due the one who has contempt for the Son of God, considers unclean the covenant-blood by which he was consecrated, and insults the spirit of grace? ^hebrews-10-29
 
-30 We know the one who said:<br>“Vengeance is mine; I will repay,”<br>and again:<br>“The Lord will judge his people.” ^hebrews-10-30
+30. We know the one who said:<br>“Vengeance is mine; I will repay,”<br>and again:<br>“The Lord will judge his people.” ^hebrews-10-30
 
-31 It is a fearful thing to fall into the hands of the living God. ^hebrews-10-31
+31. It is a fearful thing to fall into the hands of the living God. ^hebrews-10-31
 
-32 Remember the days past when, after you had been enlightened, you endured a great contest of suffering. ^hebrews-10-32
+32. Remember the days past when, after you had been enlightened, you endured a great contest of suffering. ^hebrews-10-32
 
-33 At times you were publicly exposed to abuse and affliction; at other times you associated yourselves with those so treated. ^hebrews-10-33
+33. At times you were publicly exposed to abuse and affliction; at other times you associated yourselves with those so treated. ^hebrews-10-33
 
-34 You even joined in the sufferings of those in prison and joyfully accepted the confiscation of your property, knowing that you had a better and lasting possession. ^hebrews-10-34
+34. You even joined in the sufferings of those in prison and joyfully accepted the confiscation of your property, knowing that you had a better and lasting possession. ^hebrews-10-34
 
-35 Therefore, do not throw away your confidence; it will have great recompense. ^hebrews-10-35
+35. Therefore, do not throw away your confidence; it will have great recompense. ^hebrews-10-35
 
-36 You need endurance to do the will of God and receive what he has promised. ^hebrews-10-36
+36. You need endurance to do the will of God and receive what he has promised. ^hebrews-10-36
 
-37 “For, after just a brief moment,<br>he who is to come shall come;<br>he shall not delay. ^hebrews-10-37
+37. “For, after just a brief moment,<br>he who is to come shall come;<br>he shall not delay. ^hebrews-10-37
 
-38 But my just one shall live by faith,<br>and if he draws back I take no pleasure in him.” ^hebrews-10-38
+38. But my just one shall live by faith,<br>and if he draws back I take no pleasure in him.” ^hebrews-10-38
 
-39 We are not among those who draw back and perish, but among those who have faith and will possess life. ^hebrews-10-39
+39. We are not among those who draw back and perish, but among those who have faith and will possess life. ^hebrews-10-39
 
 \* (10:1] – [10) Christian faith now realizes that the Old Testament sacrifices did not effect the spiritual benefits to come but only prefigured them ([Heb 10:1]). For if the sacrifices had actually effected the forgiveness of sin, there would have been no reason for their constant repetition ([Heb 10:2]). They were rather a continual reminder of the people’s sins ([Heb 10:3]). It is not reasonable to suppose that human sins could be removed by the blood of animal sacrifices ([Heb 10:4]). Christ, therefore, is here shown to understand his mission in terms of [Ps 40:5] – [7], cited according to the Septuagint ([Heb 10:5] – [7]). Jesus acknowledged that the Old Testament sacrifices did not remit the sins of the people and so, perceiving the will of God, offered his own body for this purpose ([Heb 10:8] – [10]).
 

@@ -22,37 +22,37 @@ description: Acts of the Apostles, Chapter 6
 
 **The Need for Assistants.**
 
-1 At that time, as the number of disciples continued to grow, the Hellenists complained against the Hebrews because their widows were being neglected in the daily distribution. ^acts-of-the-apostles-06-1
+1. At that time, as the number of disciples continued to grow, the Hellenists complained against the Hebrews because their widows were being neglected in the daily distribution. ^acts-of-the-apostles-06-1
 
-2 So the Twelve called together the community of the disciples and said, “It is not right for us to neglect the word of God to serve at table. ^acts-of-the-apostles-06-2
+2. So the Twelve called together the community of the disciples and said, “It is not right for us to neglect the word of God to serve at table. ^acts-of-the-apostles-06-2
 
-3 Brothers, select from among you seven reputable men, filled with the Spirit and wisdom, whom we shall appoint to this task, ^acts-of-the-apostles-06-3
+3. Brothers, select from among you seven reputable men, filled with the Spirit and wisdom, whom we shall appoint to this task, ^acts-of-the-apostles-06-3
 
-4 whereas we shall devote ourselves to prayer and to the ministry of the word.” ^acts-of-the-apostles-06-4
+4. whereas we shall devote ourselves to prayer and to the ministry of the word.” ^acts-of-the-apostles-06-4
 
-5 The proposal was acceptable to the whole community, so they chose Stephen, a man filled with faith and the holy Spirit, also Philip, Prochorus, Nicanor, Timon, Parmenas, and Nicholas of Antioch, a convert to Judaism. ^acts-of-the-apostles-06-5
+5. The proposal was acceptable to the whole community, so they chose Stephen, a man filled with faith and the holy Spirit, also Philip, Prochorus, Nicanor, Timon, Parmenas, and Nicholas of Antioch, a convert to Judaism. ^acts-of-the-apostles-06-5
 
-6 They presented these men to the apostles who prayed and laid hands on them. ^acts-of-the-apostles-06-6
+6. They presented these men to the apostles who prayed and laid hands on them. ^acts-of-the-apostles-06-6
 
-7 The word of God continued to spread, and the number of the disciples in Jerusalem increased greatly; even a large group of priests were becoming obedient to the faith. ^acts-of-the-apostles-06-7
+7. The word of God continued to spread, and the number of the disciples in Jerusalem increased greatly; even a large group of priests were becoming obedient to the faith. ^acts-of-the-apostles-06-7
 
 **Accusation against Stephen.**
 
-8 Now Stephen, filled with grace and power, was working great wonders and signs among the people. ^acts-of-the-apostles-06-8
+8. Now Stephen, filled with grace and power, was working great wonders and signs among the people. ^acts-of-the-apostles-06-8
 
-9 Certain members of the so-called Synagogue of Freedmen, Cyrenians, and Alexandrians, and people from Cilicia and Asia, came forward and debated with Stephen, ^acts-of-the-apostles-06-9
+9. Certain members of the so-called Synagogue of Freedmen, Cyrenians, and Alexandrians, and people from Cilicia and Asia, came forward and debated with Stephen, ^acts-of-the-apostles-06-9
 
-10 but they could not withstand the wisdom and the spirit with which he spoke. ^acts-of-the-apostles-06-10
+10. but they could not withstand the wisdom and the spirit with which he spoke. ^acts-of-the-apostles-06-10
 
-11 Then they instigated some men to say, “We have heard him speaking blasphemous words against Moses and God.” ^acts-of-the-apostles-06-11
+11. Then they instigated some men to say, “We have heard him speaking blasphemous words against Moses and God.” ^acts-of-the-apostles-06-11
 
-12 They stirred up the people, the elders, and the scribes, accosted him, seized him, and brought him before the Sanhedrin. ^acts-of-the-apostles-06-12
+12. They stirred up the people, the elders, and the scribes, accosted him, seized him, and brought him before the Sanhedrin. ^acts-of-the-apostles-06-12
 
-13 They presented false witnesses who testified, “This man never stops saying things against \[this\] holy place and the law. ^acts-of-the-apostles-06-13
+13. They presented false witnesses who testified, “This man never stops saying things against \[this\] holy place and the law. ^acts-of-the-apostles-06-13
 
-14 For we have heard him claim that this Jesus the Nazorean will destroy this place and change the customs that Moses handed down to us.” ^acts-of-the-apostles-06-14
+14. For we have heard him claim that this Jesus the Nazorean will destroy this place and change the customs that Moses handed down to us.” ^acts-of-the-apostles-06-14
 
-15 All those who sat in the Sanhedrin looked intently at him and saw that his face was like the face of an angel. ^acts-of-the-apostles-06-15
+15. All those who sat in the Sanhedrin looked intently at him and saw that his face was like the face of an angel. ^acts-of-the-apostles-06-15
 
 \* (6:1] – [7]\] The Hellenists…the Hebrews: the Hellenists were not necessarily Jews from the diaspora, but were more probably Palestinian Jews who spoke only Greek. The Hebrews were Palestinian Jews who spoke Hebrew or Aramaic and who may also have spoken Greek. Both groups belong to the Jerusalem Jewish Christian community. The conflict between them leads to a restructuring of the community that will better serve the community’s needs. The real purpose of the whole episode, however, is to introduce Stephen as a prominent figure in the community whose long speech and martyrdom will be recounted in [Acts 7].
 

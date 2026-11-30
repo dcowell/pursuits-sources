@@ -27,79 +27,79 @@ bible_chapter: "29"
 
 **Arrival in Haran.**
 
-1 After Jacob resumed his journey, he came to the land of the Kedemites. ^genesis-29-1
+1. After Jacob resumed his journey, he came to the land of the Kedemites. ^genesis-29-1
 
-2 Looking about, he saw a well in the open country, with three flocks of sheep huddled near it, for flocks were watered from that well. A large stone covered the mouth of the well. ^genesis-29-2
+2. Looking about, he saw a well in the open country, with three flocks of sheep huddled near it, for flocks were watered from that well. A large stone covered the mouth of the well. ^genesis-29-2
 
-3 When all the shepherds were assembled there they would roll the stone away from the mouth of the well and water the sheep. Then they would put the stone back again in its place over the mouth of the well. ^genesis-29-3
+3. When all the shepherds were assembled there they would roll the stone away from the mouth of the well and water the sheep. Then they would put the stone back again in its place over the mouth of the well. ^genesis-29-3
 
-4 Jacob said to them, “My brothers, where are you from?” “We are from Haran,” they replied. ^genesis-29-4
+4. Jacob said to them, “My brothers, where are you from?” “We are from Haran,” they replied. ^genesis-29-4
 
-5 Then he asked them, “Do you know Laban, son of Nahor?” “We do,” they answered. ^genesis-29-5
+5. Then he asked them, “Do you know Laban, son of Nahor?” “We do,” they answered. ^genesis-29-5
 
-6 He inquired further, “Is he well?” “He is,” they answered; “and here comes his daughter Rachel with the sheep.” ^genesis-29-6
+6. He inquired further, “Is he well?” “He is,” they answered; “and here comes his daughter Rachel with the sheep.” ^genesis-29-6
 
-7 Then he said: “There is still much daylight left; it is hardly the time to bring the animals home. Water the sheep, and then continue pasturing them.” ^genesis-29-7
+7. Then he said: “There is still much daylight left; it is hardly the time to bring the animals home. Water the sheep, and then continue pasturing them.” ^genesis-29-7
 
-8 They replied, “We cannot until all the shepherds are here to roll the stone away from the mouth of the well; then can we water the flocks.” ^genesis-29-8
+8. They replied, “We cannot until all the shepherds are here to roll the stone away from the mouth of the well; then can we water the flocks.” ^genesis-29-8
 
-9 While he was still talking with them, Rachel arrived with her father’s sheep, for she was the one who tended them. ^genesis-29-9
+9. While he was still talking with them, Rachel arrived with her father’s sheep, for she was the one who tended them. ^genesis-29-9
 
-10 As soon as Jacob saw Rachel, the daughter of his mother’s brother Laban, and the sheep of Laban, he went up, rolled the stone away from the mouth of the well, and watered Laban’s sheep. ^genesis-29-10
+10. As soon as Jacob saw Rachel, the daughter of his mother’s brother Laban, and the sheep of Laban, he went up, rolled the stone away from the mouth of the well, and watered Laban’s sheep. ^genesis-29-10
 
-11 Then Jacob kissed Rachel and wept aloud. ^genesis-29-11
+11. Then Jacob kissed Rachel and wept aloud. ^genesis-29-11
 
-12 Jacob told Rachel that he was her father’s relative, Rebekah’s son. So she ran to tell her father. ^genesis-29-12
+12. Jacob told Rachel that he was her father’s relative, Rebekah’s son. So she ran to tell her father. ^genesis-29-12
 
-13 When Laban heard the news about Jacob, his sister’s son, he ran to meet him. After embracing and kissing him, he brought him to his house. Jacob then repeated to Laban all these things, ^genesis-29-13
+13. When Laban heard the news about Jacob, his sister’s son, he ran to meet him. After embracing and kissing him, he brought him to his house. Jacob then repeated to Laban all these things, ^genesis-29-13
 
-14 and Laban said to him, “You are indeed my bone and my flesh.” ^genesis-29-14
+14. and Laban said to him, “You are indeed my bone and my flesh.” ^genesis-29-14
 
 **Marriage to Leah and Rachel.**After Jacob had stayed with him a full month,
 
-15 Laban said to him: “Should you serve me for nothing just because you are a relative of mine? Tell me what your wages should be.” ^genesis-29-15
+15. Laban said to him: “Should you serve me for nothing just because you are a relative of mine? Tell me what your wages should be.” ^genesis-29-15
 
-16 Now Laban had two daughters; the older was called Leah, the younger Rachel. ^genesis-29-16
+16. Now Laban had two daughters; the older was called Leah, the younger Rachel. ^genesis-29-16
 
-17 Leah had dull eyes, but Rachel was shapely and beautiful. ^genesis-29-17
+17. Leah had dull eyes, but Rachel was shapely and beautiful. ^genesis-29-17
 
-18 Because Jacob loved Rachel, he answered, “I will serve you seven years for your younger daughter Rachel.” ^genesis-29-18
+18. Because Jacob loved Rachel, he answered, “I will serve you seven years for your younger daughter Rachel.” ^genesis-29-18
 
-19 Laban replied, “It is better to give her to you than to another man. Stay with me.” ^genesis-29-19
+19. Laban replied, “It is better to give her to you than to another man. Stay with me.” ^genesis-29-19
 
-20 So Jacob served seven years for Rachel, yet they seemed to him like a few days because of his love for her. ^genesis-29-20
+20. So Jacob served seven years for Rachel, yet they seemed to him like a few days because of his love for her. ^genesis-29-20
 
-21 Then Jacob said to Laban, “Give me my wife, that I may consummate my marriage with her, for my term is now completed.” ^genesis-29-21
+21. Then Jacob said to Laban, “Give me my wife, that I may consummate my marriage with her, for my term is now completed.” ^genesis-29-21
 
-22 So Laban invited all the local inhabitants and gave a banquet. ^genesis-29-22
+22. So Laban invited all the local inhabitants and gave a banquet. ^genesis-29-22
 
-23 At nightfall he took his daughter Leah and brought her to Jacob, and he consummated the marriage with her. ^genesis-29-23
+23. At nightfall he took his daughter Leah and brought her to Jacob, and he consummated the marriage with her. ^genesis-29-23
 
-24 Laban assigned his maidservant Zilpah to his daughter Leah as her maidservant. ^genesis-29-24
+24. Laban assigned his maidservant Zilpah to his daughter Leah as her maidservant. ^genesis-29-24
 
-25 In the morning, there was Leah! So Jacob said to Laban: “How could you do this to me! Was it not for Rachel that I served you? Why did you deceive me?” ^genesis-29-25
+25. In the morning, there was Leah! So Jacob said to Laban: “How could you do this to me! Was it not for Rachel that I served you? Why did you deceive me?” ^genesis-29-25
 
-26 Laban replied, “It is not the custom in our country to give the younger daughter before the firstborn. ^genesis-29-26
+26. Laban replied, “It is not the custom in our country to give the younger daughter before the firstborn. ^genesis-29-26
 
-27 Finish the bridal week for this one, and then the other will also be given to you in return for another seven years of service with me.” ^genesis-29-27
+27. Finish the bridal week for this one, and then the other will also be given to you in return for another seven years of service with me.” ^genesis-29-27
 
-28 Jacob did so. He finished the bridal week for the one, and then Laban gave him his daughter Rachel as a wife. ^genesis-29-28
+28. Jacob did so. He finished the bridal week for the one, and then Laban gave him his daughter Rachel as a wife. ^genesis-29-28
 
-29 Laban assigned his maidservant Bilhah to his daughter Rachel as her maidservant. ^genesis-29-29
+29. Laban assigned his maidservant Bilhah to his daughter Rachel as her maidservant. ^genesis-29-29
 
-30 Jacob then consummated his marriage with Rachel also, and he loved her more than Leah. Thus he served Laban another seven years. ^genesis-29-30
+30. Jacob then consummated his marriage with Rachel also, and he loved her more than Leah. Thus he served Laban another seven years. ^genesis-29-30
 
 **Jacob’s Children.**
 
-31 When the LORD saw that Leah was unloved, he made her fruitful, while Rachel was barren. ^genesis-29-31
+31. When the LORD saw that Leah was unloved, he made her fruitful, while Rachel was barren. ^genesis-29-31
 
-32 Leah conceived and bore a son, and she named him Reuben; for she said, “It means, ‘The LORD saw my misery; surely now my husband will love me.’” ^genesis-29-32
+32. Leah conceived and bore a son, and she named him Reuben; for she said, “It means, ‘The LORD saw my misery; surely now my husband will love me.’” ^genesis-29-32
 
-33 She conceived again and bore a son, and said, “It means, ‘The LORD heard that I was unloved,’ and therefore he has given me this one also”; so she named him Simeon. ^genesis-29-33
+33. She conceived again and bore a son, and said, “It means, ‘The LORD heard that I was unloved,’ and therefore he has given me this one also”; so she named him Simeon. ^genesis-29-33
 
-34 Again she conceived and bore a son, and she said, “Now at last my husband will become attached to me, since I have now borne him three sons”; that is why she named him Levi. ^genesis-29-34
+34. Again she conceived and bore a son, and she said, “Now at last my husband will become attached to me, since I have now borne him three sons”; that is why she named him Levi. ^genesis-29-34
 
-35 Once more she conceived and bore a son, and she said, “This time I will give thanks to the LORD”; therefore she named him Judah. Then she stopped bearing children. ^genesis-29-35
+35. Once more she conceived and bore a son, and she said, “This time I will give thanks to the LORD”; therefore she named him Judah. Then she stopped bearing children. ^genesis-29-35
 
 \* (29:1] – [14) Jacob’s arrival in Haran. The sight of Rachel inspires Jacob to the superhuman feat of rolling back the enormous stone by himself. The scene evokes the meeting of [[abraham|Abraham]]’s steward and Jacob’s mother Rebekah at a well ([24:11] – [27]).
 

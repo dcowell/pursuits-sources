@@ -27,83 +27,83 @@ bible_chapter: "19"
 
 **Destruction of Sodom and Gomorrah.**
 
-1 The two angels reached Sodom in the evening, as Lot was sitting at the gate of Sodom. When Lot saw them, he got up to greet them; and bowing down with his face to the ground, ^genesis-19-1
+1. The two angels reached Sodom in the evening, as Lot was sitting at the gate of Sodom. When Lot saw them, he got up to greet them; and bowing down with his face to the ground, ^genesis-19-1
 
-2 he said, “Please, my lords, come aside into your servant’s house for the night, and bathe your feet; you can get up early to continue your journey.” But they replied, “No, we will pass the night in the town square.” ^genesis-19-2
+2. he said, “Please, my lords, come aside into your servant’s house for the night, and bathe your feet; you can get up early to continue your journey.” But they replied, “No, we will pass the night in the town square.” ^genesis-19-2
 
-3 He urged them so strongly, however, that they turned aside to his place and entered his house. He prepared a banquet for them, baking unleavened bread, and they dined. ^genesis-19-3
+3. He urged them so strongly, however, that they turned aside to his place and entered his house. He prepared a banquet for them, baking unleavened bread, and they dined. ^genesis-19-3
 
-4 Before they went to bed, the townsmen of Sodom, both young and old—all the people to the last man—surrounded the house. ^genesis-19-4
+4. Before they went to bed, the townsmen of Sodom, both young and old—all the people to the last man—surrounded the house. ^genesis-19-4
 
-5 They called to Lot and said to him, “Where are the men who came to your house tonight? Bring them out to us that we may have sexual relations with them.” ^genesis-19-5
+5. They called to Lot and said to him, “Where are the men who came to your house tonight? Bring them out to us that we may have sexual relations with them.” ^genesis-19-5
 
-6 Lot went out to meet them at the entrance. When he had shut the door behind him, ^genesis-19-6
+6. Lot went out to meet them at the entrance. When he had shut the door behind him, ^genesis-19-6
 
-7 he said, “I beg you, my brothers, do not do this wicked thing! ^genesis-19-7
+7. he said, “I beg you, my brothers, do not do this wicked thing! ^genesis-19-7
 
-8 I have two daughters who have never had sexual relations with men. Let me bring them out to you, and you may do to them as you please. But do not do anything to these men, for they have come under the shelter of my roof.” ^genesis-19-8
+8. I have two daughters who have never had sexual relations with men. Let me bring them out to you, and you may do to them as you please. But do not do anything to these men, for they have come under the shelter of my roof.” ^genesis-19-8
 
-9 They replied, “Stand back! This man,” they said, “came here as a resident alien, and now he dares to give orders! We will treat you worse than them!” With that, they pressed hard against Lot, moving in closer to break down the door. ^genesis-19-9
+9. They replied, “Stand back! This man,” they said, “came here as a resident alien, and now he dares to give orders! We will treat you worse than them!” With that, they pressed hard against Lot, moving in closer to break down the door. ^genesis-19-9
 
-10 But his guests put out their hands, pulled Lot inside with them, and closed the door; ^genesis-19-10
+10. But his guests put out their hands, pulled Lot inside with them, and closed the door; ^genesis-19-10
 
-11 they struck the men at the entrance of the house, small and great, with such a blinding light that they were utterly unable to find the doorway. ^genesis-19-11
+11. they struck the men at the entrance of the house, small and great, with such a blinding light that they were utterly unable to find the doorway. ^genesis-19-11
 
-12 Then the guests said to Lot: “Who else belongs to you here? Sons-in-law, your sons, your daughters, all who belong to you in the city—take them away from this place! ^genesis-19-12
+12. Then the guests said to Lot: “Who else belongs to you here? Sons-in-law, your sons, your daughters, all who belong to you in the city—take them away from this place! ^genesis-19-12
 
-13 We are about to destroy this place, for the outcry reaching the LORD against those here is so great that the LORD has sent us to destroy it.” ^genesis-19-13
+13. We are about to destroy this place, for the outcry reaching the LORD against those here is so great that the LORD has sent us to destroy it.” ^genesis-19-13
 
-14 So Lot went out and spoke to his sons-in-law, who had contracted marriage with his daughters. “Come on, leave this place,” he told them; “the LORD is about to destroy the city.” But his sons-in-law thought he was joking. ^genesis-19-14
+14. So Lot went out and spoke to his sons-in-law, who had contracted marriage with his daughters. “Come on, leave this place,” he told them; “the LORD is about to destroy the city.” But his sons-in-law thought he was joking. ^genesis-19-14
 
-15 As dawn was breaking, the angels urged Lot on, saying, “Come on! Take your wife with you and your two daughters who are here, or you will be swept away in the punishment of the city.” ^genesis-19-15
+15. As dawn was breaking, the angels urged Lot on, saying, “Come on! Take your wife with you and your two daughters who are here, or you will be swept away in the punishment of the city.” ^genesis-19-15
 
-16 When he hesitated, the men, because of the LORD’s compassion for him, seized his hand and the hands of his wife and his two daughters and led them to safety outside the city. ^genesis-19-16
+16. When he hesitated, the men, because of the LORD’s compassion for him, seized his hand and the hands of his wife and his two daughters and led them to safety outside the city. ^genesis-19-16
 
-17 As soon as they had brought them outside, they said: “Flee for your life! Do not look back or stop anywhere on the Plain. Flee to the hills at once, or you will be swept away.” ^genesis-19-17
+17. As soon as they had brought them outside, they said: “Flee for your life! Do not look back or stop anywhere on the Plain. Flee to the hills at once, or you will be swept away.” ^genesis-19-17
 
-18 “Oh, no, my lords!” Lot replied to them. ^genesis-19-18
+18. “Oh, no, my lords!” Lot replied to them. ^genesis-19-18
 
-19 “You have already shown favor to your servant, doing me the great kindness of saving my life. But I cannot flee to the hills, or the disaster will overtake and kill me. ^genesis-19-19
+19. “You have already shown favor to your servant, doing me the great kindness of saving my life. But I cannot flee to the hills, or the disaster will overtake and kill me. ^genesis-19-19
 
-20 Look, this town ahead is near enough to escape to. It is only a small place. Let me flee there—is it not a small place?—to save my life.” ^genesis-19-20
+20. Look, this town ahead is near enough to escape to. It is only a small place. Let me flee there—is it not a small place?—to save my life.” ^genesis-19-20
 
-21 “Well, then,” he replied, “I grant you this favor too. I will not overthrow the town you have mentioned. ^genesis-19-21
+21. “Well, then,” he replied, “I grant you this favor too. I will not overthrow the town you have mentioned. ^genesis-19-21
 
-22 Hurry, escape there! I cannot do anything until you arrive there.” That is why the town is called Zoar. ^genesis-19-22
+22. Hurry, escape there! I cannot do anything until you arrive there.” That is why the town is called Zoar. ^genesis-19-22
 
-23 The sun had risen over the earth when Lot arrived in Zoar, ^genesis-19-23
+23. The sun had risen over the earth when Lot arrived in Zoar, ^genesis-19-23
 
-24 and the LORD rained down sulfur upon Sodom and Gomorrah, fire from the LORD out of heaven. ^genesis-19-24
+24. and the LORD rained down sulfur upon Sodom and Gomorrah, fire from the LORD out of heaven. ^genesis-19-24
 
-25 He overthrew those cities and the whole Plain, together with the inhabitants of the cities and the produce of the soil. ^genesis-19-25
+25. He overthrew those cities and the whole Plain, together with the inhabitants of the cities and the produce of the soil. ^genesis-19-25
 
-26 But Lot’s wife looked back, and she was turned into a pillar of salt. ^genesis-19-26
+26. But Lot’s wife looked back, and she was turned into a pillar of salt. ^genesis-19-26
 
-27 The next morning [[abraham|Abraham]] hurried to the place where he had stood before the LORD. ^genesis-19-27
+27. The next morning [[abraham|Abraham]] hurried to the place where he had stood before the LORD. ^genesis-19-27
 
-28 As he looked down toward Sodom and Gomorrah and the whole region of the Plain, he saw smoke over the land rising like the smoke from a kiln. ^genesis-19-28
+28. As he looked down toward Sodom and Gomorrah and the whole region of the Plain, he saw smoke over the land rising like the smoke from a kiln. ^genesis-19-28
 
-29 When God destroyed the cities of the Plain, he remembered [[abraham|Abraham]] and sent Lot away from the upheaval that occurred when God overthrew the cities where Lot had been living. ^genesis-19-29
+29. When God destroyed the cities of the Plain, he remembered [[abraham|Abraham]] and sent Lot away from the upheaval that occurred when God overthrew the cities where Lot had been living. ^genesis-19-29
 
 **Moabites and Ammonites.**
 
-30 Since Lot was afraid to stay in Zoar, he and his two daughters went up from Zoar and settled in the hill country, where he lived with his two daughters in a cave. ^genesis-19-30
+30. Since Lot was afraid to stay in Zoar, he and his two daughters went up from Zoar and settled in the hill country, where he lived with his two daughters in a cave. ^genesis-19-30
 
-31 The firstborn said to the younger: “Our father is getting old, and there is not a man in the land to have intercourse with us as is the custom everywhere. ^genesis-19-31
+31. The firstborn said to the younger: “Our father is getting old, and there is not a man in the land to have intercourse with us as is the custom everywhere. ^genesis-19-31
 
-32 Come, let us ply our father with wine and then lie with him, that we may ensure posterity by our father.” ^genesis-19-32
+32. Come, let us ply our father with wine and then lie with him, that we may ensure posterity by our father.” ^genesis-19-32
 
-33 So that night they plied their father with wine, and the firstborn went in and lay with her father; but he was not aware of her lying down or getting up. ^genesis-19-33
+33. So that night they plied their father with wine, and the firstborn went in and lay with her father; but he was not aware of her lying down or getting up. ^genesis-19-33
 
-34 The next day the firstborn said to the younger: “Last night I lay with my father. Let us ply him with wine again tonight, and then you go in and lie with him, that we may ensure posterity by our father.” ^genesis-19-34
+34. The next day the firstborn said to the younger: “Last night I lay with my father. Let us ply him with wine again tonight, and then you go in and lie with him, that we may ensure posterity by our father.” ^genesis-19-34
 
-35 So that night, too, they plied their father with wine, and then the younger one went in and lay with him; but he was not aware of her lying down or getting up. ^genesis-19-35
+35. So that night, too, they plied their father with wine, and then the younger one went in and lay with him; but he was not aware of her lying down or getting up. ^genesis-19-35
 
-36 Thus the two daughters of Lot became pregnant by their father. ^genesis-19-36
+36. Thus the two daughters of Lot became pregnant by their father. ^genesis-19-36
 
-37 The firstborn gave birth to a son whom she named Moab, saying, “From my father.” He is the ancestor of the Moabites of today. ^genesis-19-37
+37. The firstborn gave birth to a son whom she named Moab, saying, “From my father.” He is the ancestor of the Moabites of today. ^genesis-19-37
 
-38 The younger one, too, gave birth to a son, and she named him Ammon, saying, “The son of my kin.” He is the ancestor of the Ammonites of today. ^genesis-19-38
+38. The younger one, too, gave birth to a son, and she named him Ammon, saying, “The son of my kin.” He is the ancestor of the Ammonites of today. ^genesis-19-38
 
 \* (19:1] – [29) The story takes place in one day (counting a day from the previous evening): evening (v. [1]), dawn (v. [15]), and sunrise (v. [23]). The passage resembles [Jgs 19:15] – [25], which suggests dependence of one story on the other.
 

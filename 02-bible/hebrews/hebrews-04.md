@@ -22,39 +22,39 @@ description: Hebrews, Chapter 4
 
 **The Sabbath Rest.**
 
-1 Therefore, let us be on our guard while the promise of entering into his rest remains, that none of you seem to have failed. ^hebrews-04-1
+1. Therefore, let us be on our guard while the promise of entering into his rest remains, that none of you seem to have failed. ^hebrews-04-1
 
-2 For in fact we have received the good news just as they did. But the word that they heard did not profit them, for they were not united in faith with those who listened. ^hebrews-04-2
+2. For in fact we have received the good news just as they did. But the word that they heard did not profit them, for they were not united in faith with those who listened. ^hebrews-04-2
 
-3 For we who believed enter into \[that\] rest, just as he has said:<br>“As I swore in my wrath,<br>‘They shall not enter into my rest,’”<br>and yet his works were accomplished at the foundation of the world. ^hebrews-04-3
+3. For we who believed enter into \[that\] rest, just as he has said:<br>“As I swore in my wrath,<br>‘They shall not enter into my rest,’”<br>and yet his works were accomplished at the foundation of the world. ^hebrews-04-3
 
-4 For he has spoken somewhere about the seventh day in this manner, “And God rested on the seventh day from all his works”; ^hebrews-04-4
+4. For he has spoken somewhere about the seventh day in this manner, “And God rested on the seventh day from all his works”; ^hebrews-04-4
 
-5 and again, in the previously mentioned place, “They shall not enter into my rest.” ^hebrews-04-5
+5. and again, in the previously mentioned place, “They shall not enter into my rest.” ^hebrews-04-5
 
-6 Therefore, since it remains that some will enter into it, and those who formerly received the good news did not enter because of disobedience, ^hebrews-04-6
+6. Therefore, since it remains that some will enter into it, and those who formerly received the good news did not enter because of disobedience, ^hebrews-04-6
 
-7 he once more set a day, “today,” when long afterwards he spoke through David, as already quoted:<br>“Oh, that today you would hear his voice:<br>‘Harden not your hearts.’” ^hebrews-04-7
+7. he once more set a day, “today,” when long afterwards he spoke through David, as already quoted:<br>“Oh, that today you would hear his voice:<br>‘Harden not your hearts.’” ^hebrews-04-7
 
-8 Now if Joshua had given them rest, he would not have spoken afterwards of another day. ^hebrews-04-8
+8. Now if Joshua had given them rest, he would not have spoken afterwards of another day. ^hebrews-04-8
 
-9 Therefore, a sabbath rest still remains for the people of God. ^hebrews-04-9
+9. Therefore, a sabbath rest still remains for the people of God. ^hebrews-04-9
 
-10 And whoever enters into God’s rest, rests from his own works as God did from his. ^hebrews-04-10
+10. And whoever enters into God’s rest, rests from his own works as God did from his. ^hebrews-04-10
 
-11 Therefore, let us strive to enter into that rest, so that no one may fall after the same example of disobedience. ^hebrews-04-11
+11. Therefore, let us strive to enter into that rest, so that no one may fall after the same example of disobedience. ^hebrews-04-11
 
-12 Indeed, the word of God is living and effective, sharper than any two-edged sword, penetrating even between soul and spirit, joints and marrow, and able to discern reflections and thoughts of the heart. ^hebrews-04-12
+12. Indeed, the word of God is living and effective, sharper than any two-edged sword, penetrating even between soul and spirit, joints and marrow, and able to discern reflections and thoughts of the heart. ^hebrews-04-12
 
-13 No creature is concealed from him, but everything is naked and exposed to the eyes of him to whom we must render an account. ^hebrews-04-13
+13. No creature is concealed from him, but everything is naked and exposed to the eyes of him to whom we must render an account. ^hebrews-04-13
 
 **Jesus, Compassionate High Priest.**
 
-14 Therefore, since we have a great high priest who has passed through the heavens, Jesus, the Son of God, let us hold fast to our confession. ^hebrews-04-14
+14. Therefore, since we have a great high priest who has passed through the heavens, Jesus, the Son of God, let us hold fast to our confession. ^hebrews-04-14
 
-15 For we do not have a high priest who is unable to sympathize with our weaknesses, but one who has similarly been tested in every way, yet without sin. ^hebrews-04-15
+15. For we do not have a high priest who is unable to sympathize with our weaknesses, but one who has similarly been tested in every way, yet without sin. ^hebrews-04-15
 
-16 So let us confidently approach the throne of grace to receive mercy and to find grace for timely help. ^hebrews-04-16
+16. So let us confidently approach the throne of grace to receive mercy and to find grace for timely help. ^hebrews-04-16
 
 \* (4:14] – [16) These verses, which return to the theme first sounded in [Heb 2:16] – [3:1], serve as an introduction to the section that follows. The author here alone calls Jesus a great high priest ([Heb 4:14]), a designation used by Philo for the Logos; perhaps he does so in order to emphasize Jesus’ superiority over the Jewish high priest. He has been tested in every way, yet without sin ([Heb 4:15]); this indicates an acquaintance with the tradition of Jesus’ temptations, not only at the beginning (as in ([[mark-01|Mk 1]]:13]) but throughout his public life (cf. ([[luke-22|Lk 22]]:28]). Although the reign of the exalted Jesus is a theme that occurs elsewhere in Hebrews, and Jesus’ throne is mentioned in [Heb 1:8], the throne of grace ([Heb 4:16]) refers to the throne of God. The similarity of [Heb 4:16] to [Heb 10:19] – [22] indicates that the author is thinking of our confident access to God, made possible by the priestly work of Jesus.
 

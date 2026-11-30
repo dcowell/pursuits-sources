@@ -22,49 +22,49 @@ description: 1 Thessalonians, Chapter 2
 
 **Paul’s Ministry Among Them.**
 
-1 For you yourselves know, brothers, that our reception among you was not without effect. ^1-thessalonians-02-1
+1. For you yourselves know, brothers, that our reception among you was not without effect. ^1-thessalonians-02-1
 
-2 Rather, after we had suffered and been insolently treated, as you know, in Philippi, we drew courage through our God to speak to you the gospel of God with much struggle. ^1-thessalonians-02-2
+2. Rather, after we had suffered and been insolently treated, as you know, in Philippi, we drew courage through our God to speak to you the gospel of God with much struggle. ^1-thessalonians-02-2
 
-3 Our exhortation was not from delusion or impure motives, nor did it work through deception. ^1-thessalonians-02-3
+3. Our exhortation was not from delusion or impure motives, nor did it work through deception. ^1-thessalonians-02-3
 
-4 But as we were judged worthy by God to be entrusted with the gospel, that is how we speak, not as trying to please human beings, but rather God, who judges our hearts. ^1-thessalonians-02-4
+4. But as we were judged worthy by God to be entrusted with the gospel, that is how we speak, not as trying to please human beings, but rather God, who judges our hearts. ^1-thessalonians-02-4
 
-5 Nor, indeed, did we ever appear with flattering speech, as you know, or with a pretext for greed—God is witness— ^1-thessalonians-02-5
+5. Nor, indeed, did we ever appear with flattering speech, as you know, or with a pretext for greed—God is witness— ^1-thessalonians-02-5
 
-6 nor did we seek praise from human beings, either from you or from others, ^1-thessalonians-02-6
+6. nor did we seek praise from human beings, either from you or from others, ^1-thessalonians-02-6
 
-7 although we were able to impose our weight as apostles of Christ. Rather, we were gentle among you, as a nursing mother cares for her children. ^1-thessalonians-02-7
+7. although we were able to impose our weight as apostles of Christ. Rather, we were gentle among you, as a nursing mother cares for her children. ^1-thessalonians-02-7
 
-8 With such affection for you, we were determined to share with you not only the gospel of God, but our very selves as well, so dearly beloved had you become to us. ^1-thessalonians-02-8
+8. With such affection for you, we were determined to share with you not only the gospel of God, but our very selves as well, so dearly beloved had you become to us. ^1-thessalonians-02-8
 
-9 You recall, brothers, our toil and drudgery. Working night and day in order not to burden any of you, we proclaimed to you the gospel of God. ^1-thessalonians-02-9
+9. You recall, brothers, our toil and drudgery. Working night and day in order not to burden any of you, we proclaimed to you the gospel of God. ^1-thessalonians-02-9
 
-10 You are witnesses, and so is God, how devoutly and justly and blamelessly we behaved toward you believers. ^1-thessalonians-02-10
+10. You are witnesses, and so is God, how devoutly and justly and blamelessly we behaved toward you believers. ^1-thessalonians-02-10
 
-11 As you know, we treated each one of you as a father treats his children, ^1-thessalonians-02-11
+11. As you know, we treated each one of you as a father treats his children, ^1-thessalonians-02-11
 
-12 exhorting and encouraging you and insisting that you conduct yourselves as worthy of the God who calls you into his kingdom and glory. ^1-thessalonians-02-12
+12. exhorting and encouraging you and insisting that you conduct yourselves as worthy of the God who calls you into his kingdom and glory. ^1-thessalonians-02-12
 
 **Further Thanksgiving.**
 
-13 And for this reason we too give thanks to God unceasingly, that, in receiving the word of God from hearing us, you received not a human word but, as it truly is, the word of God, which is now at work in you who believe. ^1-thessalonians-02-13
+13. And for this reason we too give thanks to God unceasingly, that, in receiving the word of God from hearing us, you received not a human word but, as it truly is, the word of God, which is now at work in you who believe. ^1-thessalonians-02-13
 
-14 For you, brothers, have become imitators of the churches of God that are in Judea in Christ Jesus. For you suffer the same things from your compatriots as they did from the Jews, ^1-thessalonians-02-14
+14. For you, brothers, have become imitators of the churches of God that are in Judea in Christ Jesus. For you suffer the same things from your compatriots as they did from the Jews, ^1-thessalonians-02-14
 
-15 who killed both the Lord Jesus and the prophets and persecuted us; they do not please God, and are opposed to everyone, ^1-thessalonians-02-15
+15. who killed both the Lord Jesus and the prophets and persecuted us; they do not please God, and are opposed to everyone, ^1-thessalonians-02-15
 
-16 trying to prevent us from speaking to the Gentiles that they may be saved, thus constantly filling up the measure of their sins. But the wrath of God has finally begun to come upon them. ^1-thessalonians-02-16
+16. trying to prevent us from speaking to the Gentiles that they may be saved, thus constantly filling up the measure of their sins. But the wrath of God has finally begun to come upon them. ^1-thessalonians-02-16
 
 **Paul’s Recent Travel Plans.**
 
-17 Brothers, when we were bereft of you for a short time, in person, not in heart, we were all the more eager in our great desire to see you in person. ^1-thessalonians-02-17
+17. Brothers, when we were bereft of you for a short time, in person, not in heart, we were all the more eager in our great desire to see you in person. ^1-thessalonians-02-17
 
-18 We decided to go to you—I, Paul, not only once but more than once—yet Satan thwarted us. ^1-thessalonians-02-18
+18. We decided to go to you—I, Paul, not only once but more than once—yet Satan thwarted us. ^1-thessalonians-02-18
 
-19 For what is our hope or joy or crown to boast of in the presence of our Lord Jesus at his coming if not you yourselves? ^1-thessalonians-02-19
+19. For what is our hope or joy or crown to boast of in the presence of our Lord Jesus at his coming if not you yourselves? ^1-thessalonians-02-19
 
-20 For you are our glory and joy. ^1-thessalonians-02-20
+20. For you are our glory and joy. ^1-thessalonians-02-20
 
 \* (2:4) Judged worthy: Paul regards “worthiness” not as grounded in one’s own talent or moral self-righteousness but in God’s discernment of genuinely selfless attitudes and actions (see [2 Cor 10:17] – [18]).
 

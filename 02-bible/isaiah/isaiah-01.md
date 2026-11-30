@@ -20,73 +20,73 @@ description: Isaiah, Chapter 1
 
 ## Chapter 1
 
-1 The vision which Isaiah, son of Amoz, saw concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz and Hezekiah, kings of Judah. ^isaiah-01-1
+1. The vision which Isaiah, son of Amoz, saw concerning Judah and Jerusalem in the days of Uzziah, Jotham, Ahaz and Hezekiah, kings of Judah. ^isaiah-01-1
 
 ### Accusation and Appeal
 
-2 Hear, O heavens, and listen, O earth,<br>for the LORD speaks:<br>Sons have I raised and reared,<br>but they have rebelled against me! ^isaiah-01-2
+2. Hear, O heavens, and listen, O earth,<br>for the LORD speaks:<br>Sons have I raised and reared,<br>but they have rebelled against me! ^isaiah-01-2
 
-3 An ox knows its owner,<br>and an ass, its master’s manger;<br>But Israel does not know,<br>my people has not understood. ^isaiah-01-3
+3. An ox knows its owner,<br>and an ass, its master’s manger;<br>But Israel does not know,<br>my people has not understood. ^isaiah-01-3
 
-4 Ah! Sinful nation, people laden with wickedness,<br>evil offspring, corrupt children!<br>They have forsaken the LORD,<br>spurned the Holy One of Israel,<br>apostatized, ^isaiah-01-4
+4. Ah! Sinful nation, people laden with wickedness,<br>evil offspring, corrupt children!<br>They have forsaken the LORD,<br>spurned the Holy One of Israel,<br>apostatized, ^isaiah-01-4
 
-5 Why would you yet be struck,<br>that you continue to rebel?<br>The whole head is sick,<br>the whole heart faint. ^isaiah-01-5
+5. Why would you yet be struck,<br>that you continue to rebel?<br>The whole head is sick,<br>the whole heart faint. ^isaiah-01-5
 
-6 From the sole of the foot to the head<br>there is no sound spot in it;<br>Just bruise and welt and oozing wound,<br>not drained, or bandaged,<br>or eased with salve. ^isaiah-01-6
+6. From the sole of the foot to the head<br>there is no sound spot in it;<br>Just bruise and welt and oozing wound,<br>not drained, or bandaged,<br>or eased with salve. ^isaiah-01-6
 
-7 Your country is waste,<br>your cities burnt with fire;<br>Your land—before your eyes<br>strangers devour it,<br>a waste, like the devastation of Sodom. ^isaiah-01-7
+7. Your country is waste,<br>your cities burnt with fire;<br>Your land—before your eyes<br>strangers devour it,<br>a waste, like the devastation of Sodom. ^isaiah-01-7
 
-8 And daughter Zion is left<br>like a hut in a vineyard,<br>Like a shed in a melon patch,<br>like a city blockaded. ^isaiah-01-8
+8. And daughter Zion is left<br>like a hut in a vineyard,<br>Like a shed in a melon patch,<br>like a city blockaded. ^isaiah-01-8
 
-9 If the LORD of hosts had not<br>left us a small remnant,<br>We would have become as Sodom,<br>would have resembled Gomorrah. ^isaiah-01-9
+9. If the LORD of hosts had not<br>left us a small remnant,<br>We would have become as Sodom,<br>would have resembled Gomorrah. ^isaiah-01-9
 
-10 Hear the word of the LORD,<br>princes of Sodom!<br>Listen to the instruction of our God,<br>people of Gomorrah! ^isaiah-01-10
+10. Hear the word of the LORD,<br>princes of Sodom!<br>Listen to the instruction of our God,<br>people of Gomorrah! ^isaiah-01-10
 
-11 What do I care for the multitude of your sacrifices?<br>says the LORD.<br>I have had enough of whole-burnt rams<br>and fat of fatlings;<br>In the blood of calves, lambs, and goats<br>I find no pleasure. ^isaiah-01-11
+11. What do I care for the multitude of your sacrifices?<br>says the LORD.<br>I have had enough of whole-burnt rams<br>and fat of fatlings;<br>In the blood of calves, lambs, and goats<br>I find no pleasure. ^isaiah-01-11
 
-12 When you come to appear before me,<br>who asks these things of you? ^isaiah-01-12
+12. When you come to appear before me,<br>who asks these things of you? ^isaiah-01-12
 
-13 Trample my courts no more!<br>To bring offerings is useless;<br>incense is an abomination to me.<br>New moon and sabbath, calling assemblies—<br>festive convocations with wickedness—<br>these I cannot bear. ^isaiah-01-13
+13. Trample my courts no more!<br>To bring offerings is useless;<br>incense is an abomination to me.<br>New moon and sabbath, calling assemblies—<br>festive convocations with wickedness—<br>these I cannot bear. ^isaiah-01-13
 
-14 Your new moons and festivals I detest;<br>they weigh me down, I tire of the load. ^isaiah-01-14
+14. Your new moons and festivals I detest;<br>they weigh me down, I tire of the load. ^isaiah-01-14
 
-15 When you spread out your hands,<br>I will close my eyes to you;<br>Though you pray the more,<br>I will not listen.<br>Your hands are full of blood! ^isaiah-01-15
+15. When you spread out your hands,<br>I will close my eyes to you;<br>Though you pray the more,<br>I will not listen.<br>Your hands are full of blood! ^isaiah-01-15
 
-16 Wash yourselves clean!<br>Put away your misdeeds from before my eyes;<br>cease doing evil; ^isaiah-01-16
+16. Wash yourselves clean!<br>Put away your misdeeds from before my eyes;<br>cease doing evil; ^isaiah-01-16
 
-17 learn to do good.<br>Make justice your aim: redress the wronged,<br>hear the orphan’s plea, defend the widow. ^isaiah-01-17
+17. learn to do good.<br>Make justice your aim: redress the wronged,<br>hear the orphan’s plea, defend the widow. ^isaiah-01-17
 
-18 Come now, let us set things right,<br>says the LORD:<br>Though your sins be like scarlet,<br>they may become white as snow;<br>Though they be red like crimson,<br>they may become white as wool. ^isaiah-01-18
+18. Come now, let us set things right,<br>says the LORD:<br>Though your sins be like scarlet,<br>they may become white as snow;<br>Though they be red like crimson,<br>they may become white as wool. ^isaiah-01-18
 
-19 If you are willing, and obey,<br>you shall eat the good things of the land; ^isaiah-01-19
+19. If you are willing, and obey,<br>you shall eat the good things of the land; ^isaiah-01-19
 
-20 But if you refuse and resist,<br>you shall be eaten by the sword:<br>for the mouth of the LORD has spoken! ^isaiah-01-20
+20. But if you refuse and resist,<br>you shall be eaten by the sword:<br>for the mouth of the LORD has spoken! ^isaiah-01-20
 
 ### The Purification of Jerusalem
 
-21 How she has become a prostitute,<br>the faithful city, so upright!<br>Justice used to lodge within her,<br>but now, murderers. ^isaiah-01-21
+21. How she has become a prostitute,<br>the faithful city, so upright!<br>Justice used to lodge within her,<br>but now, murderers. ^isaiah-01-21
 
-22 Your silver is turned to dross,<br>your wine is mixed with water. ^isaiah-01-22
+22. Your silver is turned to dross,<br>your wine is mixed with water. ^isaiah-01-22
 
-23 Your princes are rebels<br>and comrades of thieves;<br>Each one of them loves a bribe<br>and looks for gifts.<br>The fatherless they do not defend,<br>the widow’s plea does not reach them. ^isaiah-01-23
+23. Your princes are rebels<br>and comrades of thieves;<br>Each one of them loves a bribe<br>and looks for gifts.<br>The fatherless they do not defend,<br>the widow’s plea does not reach them. ^isaiah-01-23
 
-24 Now, therefore, says the Lord,<br>the LORD of hosts, the Mighty One of Israel:<br>Ah! I will take vengeance on my foes<br>and fully repay my enemies! ^isaiah-01-24
+24. Now, therefore, says the Lord,<br>the LORD of hosts, the Mighty One of Israel:<br>Ah! I will take vengeance on my foes<br>and fully repay my enemies! ^isaiah-01-24
 
-25 I will turn my hand against you,<br>and refine your dross in the furnace,<br>removing all your alloy. ^isaiah-01-25
+25. I will turn my hand against you,<br>and refine your dross in the furnace,<br>removing all your alloy. ^isaiah-01-25
 
-26 I will restore your judges as at first,<br>and your counselors as in the beginning;<br>After that you shall be called<br>city of justice, faithful city. ^isaiah-01-26
+26. I will restore your judges as at first,<br>and your counselors as in the beginning;<br>After that you shall be called<br>city of justice, faithful city. ^isaiah-01-26
 
-27 Zion shall be redeemed by justice,<br>and her repentant ones by righteousness. ^isaiah-01-27
+27. Zion shall be redeemed by justice,<br>and her repentant ones by righteousness. ^isaiah-01-27
 
-28 Rebels and sinners together shall be crushed,<br>those who desert the LORD shall be consumed. ^isaiah-01-28
+28. Rebels and sinners together shall be crushed,<br>those who desert the LORD shall be consumed. ^isaiah-01-28
 
 ### Judgment on the Sacred Groves
 
-29 You shall be ashamed of the terebinths which you desired,<br>and blush on account of the gardens which you chose. ^isaiah-01-29
+29. You shall be ashamed of the terebinths which you desired,<br>and blush on account of the gardens which you chose. ^isaiah-01-29
 
-30 You shall become like a terebinth whose leaves wither,<br>like a garden that has no water. ^isaiah-01-30
+30. You shall become like a terebinth whose leaves wither,<br>like a garden that has no water. ^isaiah-01-30
 
-31 The strong tree shall turn to tinder,<br>and the one who tends it shall become a spark;<br>Both of them shall burn together,<br>and there shall be none to quench them. ^isaiah-01-31
+31. The strong tree shall turn to tinder,<br>and the one who tends it shall become a spark;<br>Both of them shall burn together,<br>and there shall be none to quench them. ^isaiah-01-31
 
 \* (1:1) The title, or inscription, of the book is an editorial addition to identify the prophet and the circumstances of his ministry. Isaiah: meaning “the salvation of the Lord,” or “the Lord is salvation.” Amoz: not Amos the prophet. Judah: the Southern Kingdom of the tribes of Judah and Benjamin. Uzziah: also called Azariah; cf. [[2-kings-15|2 Kgs 15]]:1; [2 Chr 26:1].
 

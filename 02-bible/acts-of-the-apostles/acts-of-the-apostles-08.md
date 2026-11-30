@@ -20,95 +20,95 @@ description: Acts of the Apostles, Chapter 8
 
 ## Chapter 8
 
-1 Now Saul was consenting to his execution. ^acts-of-the-apostles-08-1
+1. Now Saul was consenting to his execution. ^acts-of-the-apostles-08-1
 
 **Persecution of the Church.**On that day, there broke out a severe persecution of the church in Jerusalem, and all were scattered throughout the countryside of Judea and Samaria, except the apostles.
 
-2 Devout men buried Stephen and made a loud lament over him. ^acts-of-the-apostles-08-2
+2. Devout men buried Stephen and made a loud lament over him. ^acts-of-the-apostles-08-2
 
-3 Saul, meanwhile, was trying to destroy the church; entering house after house and dragging out men and women, he handed them over for imprisonment. ^acts-of-the-apostles-08-3
+3. Saul, meanwhile, was trying to destroy the church; entering house after house and dragging out men and women, he handed them over for imprisonment. ^acts-of-the-apostles-08-3
 
 # Iii. the Mission in Judea and Samaria
 
 **Philip in Samaria.**
 
-4 Now those who had been scattered went about preaching the word. ^acts-of-the-apostles-08-4
+4. Now those who had been scattered went about preaching the word. ^acts-of-the-apostles-08-4
 
-5 Thus Philip went down to \[the\] city of Samaria and proclaimed the Messiah to them. ^acts-of-the-apostles-08-5
+5. Thus Philip went down to \[the\] city of Samaria and proclaimed the Messiah to them. ^acts-of-the-apostles-08-5
 
-6 With one accord, the crowds paid attention to what was said by Philip when they heard it and saw the signs he was doing. ^acts-of-the-apostles-08-6
+6. With one accord, the crowds paid attention to what was said by Philip when they heard it and saw the signs he was doing. ^acts-of-the-apostles-08-6
 
-7 For unclean spirits, crying out in a loud voice, came out of many possessed people, and many paralyzed and crippled people were cured. ^acts-of-the-apostles-08-7
+7. For unclean spirits, crying out in a loud voice, came out of many possessed people, and many paralyzed and crippled people were cured. ^acts-of-the-apostles-08-7
 
-8 There was great joy in that city. ^acts-of-the-apostles-08-8
+8. There was great joy in that city. ^acts-of-the-apostles-08-8
 
 **Simon the Magician.**
 
-9 A man named Simon used to practice magic in the city and astounded the people of Samaria, claiming to be someone great. ^acts-of-the-apostles-08-9
+9. A man named Simon used to practice magic in the city and astounded the people of Samaria, claiming to be someone great. ^acts-of-the-apostles-08-9
 
-10 All of them, from the least to the greatest, paid attention to him, saying, “This man is the ‘Power of God’ that is called ‘Great.’” ^acts-of-the-apostles-08-10
+10. All of them, from the least to the greatest, paid attention to him, saying, “This man is the ‘Power of God’ that is called ‘Great.’” ^acts-of-the-apostles-08-10
 
-11 They paid attention to him because he had astounded them by his magic for a long time, ^acts-of-the-apostles-08-11
+11. They paid attention to him because he had astounded them by his magic for a long time, ^acts-of-the-apostles-08-11
 
-12 but once they began to believe Philip as he preached the good news about the kingdom of God and the name of Jesus Christ, men and women alike were baptized. ^acts-of-the-apostles-08-12
+12. but once they began to believe Philip as he preached the good news about the kingdom of God and the name of Jesus Christ, men and women alike were baptized. ^acts-of-the-apostles-08-12
 
-13 Even Simon himself believed and, after being baptized, became devoted to Philip; and when he saw the signs and mighty deeds that were occurring, he was astounded. ^acts-of-the-apostles-08-13
+13. Even Simon himself believed and, after being baptized, became devoted to Philip; and when he saw the signs and mighty deeds that were occurring, he was astounded. ^acts-of-the-apostles-08-13
 
-14 Now when the apostles in Jerusalem heard that Samaria had accepted the word of God, they sent them Peter and John, ^acts-of-the-apostles-08-14
+14. Now when the apostles in Jerusalem heard that Samaria had accepted the word of God, they sent them Peter and John, ^acts-of-the-apostles-08-14
 
-15 who went down and prayed for them, that they might receive the holy Spirit, ^acts-of-the-apostles-08-15
+15. who went down and prayed for them, that they might receive the holy Spirit, ^acts-of-the-apostles-08-15
 
-16 for it had not yet fallen upon any of them; they had only been baptized in the name of the Lord Jesus. ^acts-of-the-apostles-08-16
+16. for it had not yet fallen upon any of them; they had only been baptized in the name of the Lord Jesus. ^acts-of-the-apostles-08-16
 
-17 Then they laid hands on them and they received the holy Spirit. ^acts-of-the-apostles-08-17
+17. Then they laid hands on them and they received the holy Spirit. ^acts-of-the-apostles-08-17
 
-18 When Simon saw that the Spirit was conferred by the laying on of the apostles’ hands, he offered them money ^acts-of-the-apostles-08-18
+18. When Simon saw that the Spirit was conferred by the laying on of the apostles’ hands, he offered them money ^acts-of-the-apostles-08-18
 
-19 and said, “Give me this power too, so that anyone upon whom I lay my hands may receive the holy Spirit.” ^acts-of-the-apostles-08-19
+19. and said, “Give me this power too, so that anyone upon whom I lay my hands may receive the holy Spirit.” ^acts-of-the-apostles-08-19
 
-20 But Peter said to him, “May your money perish with you, because you thought that you could buy the gift of God with money. ^acts-of-the-apostles-08-20
+20. But Peter said to him, “May your money perish with you, because you thought that you could buy the gift of God with money. ^acts-of-the-apostles-08-20
 
-21 You have no share or lot in this matter, for your heart is not upright before God. ^acts-of-the-apostles-08-21
+21. You have no share or lot in this matter, for your heart is not upright before God. ^acts-of-the-apostles-08-21
 
-22 Repent of this wickedness of yours and pray to the Lord that, if possible, your intention may be forgiven. ^acts-of-the-apostles-08-22
+22. Repent of this wickedness of yours and pray to the Lord that, if possible, your intention may be forgiven. ^acts-of-the-apostles-08-22
 
-23 For I see that you are filled with bitter gall and are in the bonds of iniquity.” ^acts-of-the-apostles-08-23
+23. For I see that you are filled with bitter gall and are in the bonds of iniquity.” ^acts-of-the-apostles-08-23
 
-24 Simon said in reply, “Pray for me to the Lord, that nothing of what you have said may come upon me.” ^acts-of-the-apostles-08-24
+24. Simon said in reply, “Pray for me to the Lord, that nothing of what you have said may come upon me.” ^acts-of-the-apostles-08-24
 
-25 So when they had testified and proclaimed the word of the Lord, they returned to Jerusalem and preached the good news to many Samaritan villages. ^acts-of-the-apostles-08-25
+25. So when they had testified and proclaimed the word of the Lord, they returned to Jerusalem and preached the good news to many Samaritan villages. ^acts-of-the-apostles-08-25
 
 **Philip and the Ethiopian.**
 
-26 Then the angel of the Lord spoke to Philip, “Get up and head south on the road that goes down from Jerusalem to Gaza, the desert route.” ^acts-of-the-apostles-08-26
+26. Then the angel of the Lord spoke to Philip, “Get up and head south on the road that goes down from Jerusalem to Gaza, the desert route.” ^acts-of-the-apostles-08-26
 
-27 So he got up and set out. Now there was an Ethiopian eunuch, a court official of the Candace, that is, the queen of the Ethiopians, in charge of her entire treasury, who had come to Jerusalem to worship, ^acts-of-the-apostles-08-27
+27. So he got up and set out. Now there was an Ethiopian eunuch, a court official of the Candace, that is, the queen of the Ethiopians, in charge of her entire treasury, who had come to Jerusalem to worship, ^acts-of-the-apostles-08-27
 
-28 and was returning home. Seated in his chariot, he was reading the prophet Isaiah. ^acts-of-the-apostles-08-28
+28. and was returning home. Seated in his chariot, he was reading the prophet Isaiah. ^acts-of-the-apostles-08-28
 
-29 The Spirit said to Philip, “Go and join up with that chariot.” ^acts-of-the-apostles-08-29
+29. The Spirit said to Philip, “Go and join up with that chariot.” ^acts-of-the-apostles-08-29
 
-30 Philip ran up and heard him reading Isaiah the prophet and said, “Do you understand what you are reading?” ^acts-of-the-apostles-08-30
+30. Philip ran up and heard him reading Isaiah the prophet and said, “Do you understand what you are reading?” ^acts-of-the-apostles-08-30
 
-31 He replied, “How can I, unless someone instructs me?” So he invited Philip to get in and sit with him. ^acts-of-the-apostles-08-31
+31. He replied, “How can I, unless someone instructs me?” So he invited Philip to get in and sit with him. ^acts-of-the-apostles-08-31
 
-32 This was the scripture passage he was reading: “Like a sheep he was led to the slaughter, and as a lamb before its shearer is silent, so he opened not his mouth. ^acts-of-the-apostles-08-32
+32. This was the scripture passage he was reading: “Like a sheep he was led to the slaughter, and as a lamb before its shearer is silent, so he opened not his mouth. ^acts-of-the-apostles-08-32
 
-33 In (his) humiliation justice was denied him. Who will tell of his posterity? For his life is taken from the earth.” ^acts-of-the-apostles-08-33
+33. In (his) humiliation justice was denied him. Who will tell of his posterity? For his life is taken from the earth.” ^acts-of-the-apostles-08-33
 
-34 Then the eunuch said to Philip in reply, “I beg you, about whom is the prophet saying this? About himself, or about someone else?” ^acts-of-the-apostles-08-34
+34. Then the eunuch said to Philip in reply, “I beg you, about whom is the prophet saying this? About himself, or about someone else?” ^acts-of-the-apostles-08-34
 
-35 Then Philip opened his mouth and, beginning with this scripture passage, he proclaimed Jesus to him. ^acts-of-the-apostles-08-35
+35. Then Philip opened his mouth and, beginning with this scripture passage, he proclaimed Jesus to him. ^acts-of-the-apostles-08-35
 
-36 As they traveled along the road they came to some water, and the eunuch said, “Look, there is water. What is to prevent my being baptized?” ^acts-of-the-apostles-08-36
+36. As they traveled along the road they came to some water, and the eunuch said, “Look, there is water. What is to prevent my being baptized?” ^acts-of-the-apostles-08-36
 
-37 * ^acts-of-the-apostles-08-37
+37. * ^acts-of-the-apostles-08-37
 
-38 Then he ordered the chariot to stop, and Philip and the eunuch both went down into the water, and he baptized him. ^acts-of-the-apostles-08-38
+38. Then he ordered the chariot to stop, and Philip and the eunuch both went down into the water, and he baptized him. ^acts-of-the-apostles-08-38
 
-39 When they came out of the water, the Spirit of the Lord snatched Philip away, and the eunuch saw him no more, but continued on his way rejoicing. ^acts-of-the-apostles-08-39
+39. When they came out of the water, the Spirit of the Lord snatched Philip away, and the eunuch saw him no more, but continued on his way rejoicing. ^acts-of-the-apostles-08-39
 
-40 Philip came to Azotus, and went about proclaiming the good news to all the towns until he reached Caesarea. ^acts-of-the-apostles-08-40
+40. Philip came to Azotus, and went about proclaiming the good news to all the towns until he reached Caesarea. ^acts-of-the-apostles-08-40
 
 \* \[[8:1] – [40]\] Some idea of the severity of the persecution that now breaks out against the Jerusalem community can be gathered from ([[acts-of-the-apostles-22|Acts 22]]:4] and ([[acts-of-the-apostles-26|Acts 26]]:9] – [11]. Luke, however, concentrates on the fortunes of the word of God among people, indicating how the dispersal of the Jewish community resulted in the conversion of the Samaritans ([.[[acts-of-the-apostles-08|Acts 8]]:4] – [17], [25]). His narrative is further expanded to include the account of Philip’s acceptance of an Ethiopian ([.[[acts-of-the-apostles-08|Acts 8]]:26] – [39]).
 

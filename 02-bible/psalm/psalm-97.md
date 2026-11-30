@@ -22,31 +22,31 @@ description: Psalms, Psalm 97
 
 ### I
 
-1 The LORD is king; let the earth rejoice;<br>let the many islands be glad. ^psalm-97-1
+1. The LORD is king; let the earth rejoice;<br>let the many islands be glad. ^psalm-97-1
 
-2 Cloud and darkness surround him;<br>justice and right are the foundation of his throne. ^psalm-97-2
+2. Cloud and darkness surround him;<br>justice and right are the foundation of his throne. ^psalm-97-2
 
-3 Fire goes before him,<br>consuming his foes on every side. ^psalm-97-3
+3. Fire goes before him,<br>consuming his foes on every side. ^psalm-97-3
 
-4 His lightning illumines the world;<br>the earth sees and trembles. ^psalm-97-4
+4. His lightning illumines the world;<br>the earth sees and trembles. ^psalm-97-4
 
-5 The mountains melt like wax before the LORD,<br>before the Lord of all the earth. ^psalm-97-5
+5. The mountains melt like wax before the LORD,<br>before the Lord of all the earth. ^psalm-97-5
 
-6 The heavens proclaim his justice;<br>all peoples see his glory. ^psalm-97-6
+6. The heavens proclaim his justice;<br>all peoples see his glory. ^psalm-97-6
 
 ### II
 
-7 All who serve idols are put to shame,<br>who glory in worthless things;<br>all gods bow down before him. ^psalm-97-7
+7. All who serve idols are put to shame,<br>who glory in worthless things;<br>all gods bow down before him. ^psalm-97-7
 
-8 Zion hears and is glad,<br>and the daughters of Judah rejoice<br>because of your judgments, O LORD. ^psalm-97-8
+8. Zion hears and is glad,<br>and the daughters of Judah rejoice<br>because of your judgments, O LORD. ^psalm-97-8
 
-9 For you, LORD, are the Most High over all the earth,<br>exalted far above all gods. ^psalm-97-9
+9. For you, LORD, are the Most High over all the earth,<br>exalted far above all gods. ^psalm-97-9
 
-10 You who love the LORD, hate evil,<br>he protects the souls of the faithful,<br>rescues them from the hand of the wicked. ^psalm-97-10
+10. You who love the LORD, hate evil,<br>he protects the souls of the faithful,<br>rescues them from the hand of the wicked. ^psalm-97-10
 
-11 Light dawns for the just,<br>and gladness for the honest of heart. ^psalm-97-11
+11. Light dawns for the just,<br>and gladness for the honest of heart. ^psalm-97-11
 
-12 Rejoice in the LORD, you just,<br>and give thanks at the remembrance of his holiness. ^psalm-97-12
+12. Rejoice in the LORD, you just,<br>and give thanks at the remembrance of his holiness. ^psalm-97-12
 
 \* (Psalm 97) The hymn begins with God appearing in a storm, a traditional picture of some ancient Near Eastern gods ([Ps 97:1] – [6]); cf. ([[psalm-18|Ps 18]]:8] – [16]; [Mi 1:3] – [4]; [Heb 3:3] – [15]. Israel rejoices in the overthrowing of idol worshipers and their gods ([Ps 97:7] – [9]) and the rewarding of the faithful righteous ([Ps 97:10] – [12]).
 

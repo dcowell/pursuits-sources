@@ -20,33 +20,33 @@ description: Psalms, Psalm 47
 
 ## The Ruler of All the Nations
 
-1 For the leader. A psalm of the Korahites. ^psalm-47-1
+1. For the leader. A psalm of the Korahites. ^psalm-47-1
 
 ### I
 
-2 All you peoples, clap your hands;<br>shout to God with joyful cries. ^psalm-47-2
+2. All you peoples, clap your hands;<br>shout to God with joyful cries. ^psalm-47-2
 
-3 For the LORD, the Most High, is to be feared,<br>the great king over all the earth, ^psalm-47-3
+3. For the LORD, the Most High, is to be feared,<br>the great king over all the earth, ^psalm-47-3
 
-4 Who made people subject to us,<br>nations under our feet, ^psalm-47-4
+4. Who made people subject to us,<br>nations under our feet, ^psalm-47-4
 
-5 Who chose our heritage for us,<br>the glory of Jacob, whom he loves. ^psalm-47-5
+5. Who chose our heritage for us,<br>the glory of Jacob, whom he loves. ^psalm-47-5
 
 *Selah*
 
 ### II
 
-6 God has gone up with a shout;<br>the LORD, amid trumpet blasts. ^psalm-47-6
+6. God has gone up with a shout;<br>the LORD, amid trumpet blasts. ^psalm-47-6
 
-7 Sing praise to God, sing praise;<br>sing praise to our king, sing praise. ^psalm-47-7
+7. Sing praise to God, sing praise;<br>sing praise to our king, sing praise. ^psalm-47-7
 
 ### III
 
-8 For God is king over all the earth;<br>sing hymns of praise. ^psalm-47-8
+8. For God is king over all the earth;<br>sing hymns of praise. ^psalm-47-8
 
-9 God rules over the nations;<br>God sits upon his holy throne. ^psalm-47-9
+9. God rules over the nations;<br>God sits upon his holy throne. ^psalm-47-9
 
-10 The princes of the peoples assemble<br>with the people of the God of [[abraham|Abraham]].<br>For the shields of the earth belong to God,<br>highly exalted. ^psalm-47-10
+10. The princes of the peoples assemble<br>with the people of the God of [[abraham|Abraham]].<br>For the shields of the earth belong to God,<br>highly exalted. ^psalm-47-10
 
 \* (Psalm 47) A hymn calling on the nations to acknowledge the universal rule of Israel’s God ([Ps 47:2] – [5]) who is enthroned as king over Israel and the nations ([Ps 47:6] – [9]).
 

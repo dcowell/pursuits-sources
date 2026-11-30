@@ -22,89 +22,89 @@ description: romans-chapter 8
 
 **The Flesh and the Spirit.**
 
-1 Hence, now there is no condemnation for those who are in Christ Jesus. ^romans-08-1
+1. Hence, now there is no condemnation for those who are in Christ Jesus. ^romans-08-1
 
-2 For the law of the spirit of life in Christ Jesus has freed you from the law of sin and death. ^romans-08-2
+2. For the law of the spirit of life in Christ Jesus has freed you from the law of sin and death. ^romans-08-2
 
-3 For what the law, weakened by the flesh, was powerless to do, this God has done: by sending his own Son in the likeness of sinful flesh and for the sake of sin, he condemned sin in the flesh, ^romans-08-3
+3. For what the law, weakened by the flesh, was powerless to do, this God has done: by sending his own Son in the likeness of sinful flesh and for the sake of sin, he condemned sin in the flesh, ^romans-08-3
 
-4 so that the righteous decree of the law might be fulfilled in us, who live not according to the flesh but according to the spirit. ^romans-08-4
+4. so that the righteous decree of the law might be fulfilled in us, who live not according to the flesh but according to the spirit. ^romans-08-4
 
-5 For those who live according to the flesh are concerned with the things of the flesh, but those who live according to the spirit with the things of the spirit. ^romans-08-5
+5. For those who live according to the flesh are concerned with the things of the flesh, but those who live according to the spirit with the things of the spirit. ^romans-08-5
 
-6 The concern of the flesh is death, but the concern of the spirit is life and peace. ^romans-08-6
+6. The concern of the flesh is death, but the concern of the spirit is life and peace. ^romans-08-6
 
-7 For the concern of the flesh is hostility toward God; it does not submit to the law of God, nor can it; ^romans-08-7
+7. For the concern of the flesh is hostility toward God; it does not submit to the law of God, nor can it; ^romans-08-7
 
-8 and those who are in the flesh cannot please God. ^romans-08-8
+8. and those who are in the flesh cannot please God. ^romans-08-8
 
-9 But you are not in the flesh; on the contrary, you are in the spirit, if only the Spirit of God dwells in you. Whoever does not have the Spirit of Christ does not belong to him. ^romans-08-9
+9. But you are not in the flesh; on the contrary, you are in the spirit, if only the Spirit of God dwells in you. Whoever does not have the Spirit of Christ does not belong to him. ^romans-08-9
 
-10 But if Christ is in you, although the body is dead because of sin, the spirit is alive because of righteousness. ^romans-08-10
+10. But if Christ is in you, although the body is dead because of sin, the spirit is alive because of righteousness. ^romans-08-10
 
-11 If the Spirit of the one who raised Jesus from the dead dwells in you, the one who raised Christ from the dead will give life to your mortal bodies also, through his Spirit that dwells in you. ^romans-08-11
+11. If the Spirit of the one who raised Jesus from the dead dwells in you, the one who raised Christ from the dead will give life to your mortal bodies also, through his Spirit that dwells in you. ^romans-08-11
 
-12 Consequently, brothers, we are not debtors to the flesh, to live according to the flesh. ^romans-08-12
+12. Consequently, brothers, we are not debtors to the flesh, to live according to the flesh. ^romans-08-12
 
-13 For if you live according to the flesh, you will die, but if by the spirit you put to death the deeds of the body, you will live. ^romans-08-13
+13. For if you live according to the flesh, you will die, but if by the spirit you put to death the deeds of the body, you will live. ^romans-08-13
 
 **Children of God through Adoption.**
 
-14 For those who are led by the Spirit of God are children of God. ^romans-08-14
+14. For those who are led by the Spirit of God are children of God. ^romans-08-14
 
-15 For you did not receive a spirit of slavery to fall back into fear, but you received a spirit of adoption, through which we cry, “Abba, Father!” ^romans-08-15
+15. For you did not receive a spirit of slavery to fall back into fear, but you received a spirit of adoption, through which we cry, “Abba, Father!” ^romans-08-15
 
-16 The Spirit itself bears witness with our spirit that we are children of God, ^romans-08-16
+16. The Spirit itself bears witness with our spirit that we are children of God, ^romans-08-16
 
-17 and if children, then heirs, heirs of God and joint heirs with Christ, if only we suffer with him so that we may also be glorified with him. ^romans-08-17
+17. and if children, then heirs, heirs of God and joint heirs with Christ, if only we suffer with him so that we may also be glorified with him. ^romans-08-17
 
 **Destiny of Glory.**
 
-18 I consider that the sufferings of this present time are as nothing compared with the glory to be revealed for us. ^romans-08-18
+18. I consider that the sufferings of this present time are as nothing compared with the glory to be revealed for us. ^romans-08-18
 
-19 For creation awaits with eager expectation the revelation of the children of God; ^romans-08-19
+19. For creation awaits with eager expectation the revelation of the children of God; ^romans-08-19
 
-20 for creation was made subject to futility, not of its own accord but because of the one who subjected it, in hope ^romans-08-20
+20. for creation was made subject to futility, not of its own accord but because of the one who subjected it, in hope ^romans-08-20
 
-21 that creation itself would be set free from slavery to corruption and share in the glorious freedom of the children of God. ^romans-08-21
+21. that creation itself would be set free from slavery to corruption and share in the glorious freedom of the children of God. ^romans-08-21
 
-22 We know that all creation is groaning in labor pains even until now; ^romans-08-22
+22. We know that all creation is groaning in labor pains even until now; ^romans-08-22
 
-23 and not only that, but we ourselves, who have the firstfruits of the Spirit, we also groan within ourselves as we wait for adoption, the redemption of our bodies. ^romans-08-23
+23. and not only that, but we ourselves, who have the firstfruits of the Spirit, we also groan within ourselves as we wait for adoption, the redemption of our bodies. ^romans-08-23
 
-24 For in hope we were saved. Now hope that sees for itself is not hope. For who hopes for what one sees? ^romans-08-24
+24. For in hope we were saved. Now hope that sees for itself is not hope. For who hopes for what one sees? ^romans-08-24
 
-25 But if we hope for what we do not see, we wait with endurance. ^romans-08-25
+25. But if we hope for what we do not see, we wait with endurance. ^romans-08-25
 
-26 In the same way, the Spirit too comes to the aid of our weakness; for we do not know how to pray as we ought, but the Spirit itself intercedes with inexpressible groanings. ^romans-08-26
+26. In the same way, the Spirit too comes to the aid of our weakness; for we do not know how to pray as we ought, but the Spirit itself intercedes with inexpressible groanings. ^romans-08-26
 
-27 And the one who searches hearts knows what is the intention of the Spirit, because it intercedes for the holy ones according to God’s will. ^romans-08-27
+27. And the one who searches hearts knows what is the intention of the Spirit, because it intercedes for the holy ones according to God’s will. ^romans-08-27
 
 **God’s Indomitable Love in Christ.**
 
-28 We know that all things work for good for those who love God, who are called according to his purpose. ^romans-08-28
+28. We know that all things work for good for those who love God, who are called according to his purpose. ^romans-08-28
 
-29 For those he foreknew he also predestined to be conformed to the image of his Son, so that he might be the firstborn among many brothers. ^romans-08-29
+29. For those he foreknew he also predestined to be conformed to the image of his Son, so that he might be the firstborn among many brothers. ^romans-08-29
 
-30 And those he predestined he also called; and those he called he also justified; and those he justified he also glorified. ^romans-08-30
+30. And those he predestined he also called; and those he called he also justified; and those he justified he also glorified. ^romans-08-30
 
-31 What then shall we say to this? If God is for us, who can be against us? ^romans-08-31
+31. What then shall we say to this? If God is for us, who can be against us? ^romans-08-31
 
-32 He who did not spare his own Son but handed him over for us all, how will he not also give us everything else along with him? ^romans-08-32
+32. He who did not spare his own Son but handed him over for us all, how will he not also give us everything else along with him? ^romans-08-32
 
-33 Who will bring a charge against God’s chosen ones? It is God who acquits us. ^romans-08-33
+33. Who will bring a charge against God’s chosen ones? It is God who acquits us. ^romans-08-33
 
-34 Who will condemn? It is Christ \[Jesus\] who died, rather, was raised, who also is at the right hand of God, who indeed intercedes for us. ^romans-08-34
+34. Who will condemn? It is Christ \[Jesus\] who died, rather, was raised, who also is at the right hand of God, who indeed intercedes for us. ^romans-08-34
 
-35 What will separate us from the love of Christ? Will anguish, or distress, or persecution, or famine, or nakedness, or peril, or the sword? ^romans-08-35
+35. What will separate us from the love of Christ? Will anguish, or distress, or persecution, or famine, or nakedness, or peril, or the sword? ^romans-08-35
 
-36 As it is written:<br>“For your sake we are being slain all the day;<br>we are looked upon as sheep to be slaughtered.” ^romans-08-36
+36. As it is written:<br>“For your sake we are being slain all the day;<br>we are looked upon as sheep to be slaughtered.” ^romans-08-36
 
-37 No, in all these things we conquer overwhelmingly through him who loved us. ^romans-08-37
+37. No, in all these things we conquer overwhelmingly through him who loved us. ^romans-08-37
 
-38 For I am convinced that neither death, nor life, nor angels, nor principalities, nor present things, nor future things, nor powers, ^romans-08-38
+38. For I am convinced that neither death, nor life, nor angels, nor principalities, nor present things, nor future things, nor powers, ^romans-08-38
 
-39 nor height, nor depth, nor any other creature will be able to separate us from the love of God in Christ Jesus our Lord. ^romans-08-39
+39. nor height, nor depth, nor any other creature will be able to separate us from the love of God in Christ Jesus our Lord. ^romans-08-39
 
 \* (8:1] – [13) After his warning in [Rom 7] against the wrong route to fulfillment of the objective of holiness expressed in [Rom 6:22], Paul points his addressees to the correct way. Through the redemptive work of Christ, Christians have been liberated from the terrible forces of sin and death. Holiness was impossible so long as the flesh (or our “old self”), that is, self-interested hostility toward God ([Rom 8:7]), frustrated the divine objectives expressed in the law. What is worse, sin used the law to break forth into all manner of lawlessness ([Rom 8:8]). All this is now changed. At the cross God broke the power of sin and pronounced sentence on it ([Rom 8:3]). Christians still retain the flesh, but it is alien to their new being, which is life in the spirit, namely the new self, governed by the holy Spirit. Under the direction of the holy Spirit Christians are able to fulfill the divine will that formerly found expression in the law ([Rom 8:4]). The same Spirit who enlivens Christians for holiness will also resurrect their bodies at the last day ([Rom 8:11]). Christian life is therefore the experience of a constant challenge to put to death the evil deeds of the body through life of the spirit ([Rom 8:13]).
 

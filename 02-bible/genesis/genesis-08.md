@@ -25,49 +25,49 @@ bible_chapter: "08"
 
 # Genesis, Chapter 8
 
-1 God remembered Noah and all the animals, wild and tame, that were with him in the ark. So God made a wind sweep over the earth, and the waters began to subside. ^genesis-08-1
+1. God remembered Noah and all the animals, wild and tame, that were with him in the ark. So God made a wind sweep over the earth, and the waters began to subside. ^genesis-08-1
 
-2 The fountains of the abyss and the floodgates of the sky were closed, and the downpour from the sky was held back. ^genesis-08-2
+2. The fountains of the abyss and the floodgates of the sky were closed, and the downpour from the sky was held back. ^genesis-08-2
 
-3 Gradually the waters receded from the earth. At the end of one hundred and fifty days, the waters had so diminished ^genesis-08-3
+3. Gradually the waters receded from the earth. At the end of one hundred and fifty days, the waters had so diminished ^genesis-08-3
 
-4 that, in the seventh month, on the seventeenth day of the month, the ark came to rest on the mountains of Ararat. ^genesis-08-4
+4. that, in the seventh month, on the seventeenth day of the month, the ark came to rest on the mountains of Ararat. ^genesis-08-4
 
-5 The waters continued to diminish until the tenth month, and on the first day of the tenth month the tops of the mountains appeared. ^genesis-08-5
+5. The waters continued to diminish until the tenth month, and on the first day of the tenth month the tops of the mountains appeared. ^genesis-08-5
 
-6 At the end of forty days Noah opened the hatch of the ark that he had made, ^genesis-08-6
+6. At the end of forty days Noah opened the hatch of the ark that he had made, ^genesis-08-6
 
-7 and he released a raven. It flew back and forth until the waters dried off from the earth. ^genesis-08-7
+7. and he released a raven. It flew back and forth until the waters dried off from the earth. ^genesis-08-7
 
-8 Then he released a dove, to see if the waters had lessened on the earth. ^genesis-08-8
+8. Then he released a dove, to see if the waters had lessened on the earth. ^genesis-08-8
 
-9 But the dove could find no place to perch, and it returned to him in the ark, for there was water over all the earth. Putting out his hand, he caught the dove and drew it back to him inside the ark. ^genesis-08-9
+9. But the dove could find no place to perch, and it returned to him in the ark, for there was water over all the earth. Putting out his hand, he caught the dove and drew it back to him inside the ark. ^genesis-08-9
 
-10 He waited yet seven days more and again released the dove from the ark. ^genesis-08-10
+10. He waited yet seven days more and again released the dove from the ark. ^genesis-08-10
 
-11 In the evening the dove came back to him, and there in its bill was a plucked-off olive leaf! So Noah knew that the waters had diminished on the earth. ^genesis-08-11
+11. In the evening the dove came back to him, and there in its bill was a plucked-off olive leaf! So Noah knew that the waters had diminished on the earth. ^genesis-08-11
 
-12 He waited yet another seven days and then released the dove; but this time it did not come back. ^genesis-08-12
+12. He waited yet another seven days and then released the dove; but this time it did not come back. ^genesis-08-12
 
-13 In the six hundred and first year, in the first month, on the first day of the month, the water began to dry up on the earth. Noah then removed the covering of the ark and saw that the surface of the ground had dried. ^genesis-08-13
+13. In the six hundred and first year, in the first month, on the first day of the month, the water began to dry up on the earth. Noah then removed the covering of the ark and saw that the surface of the ground had dried. ^genesis-08-13
 
-14 In the second month, on the twenty-seventh day of the month, the earth was dry. ^genesis-08-14
+14. In the second month, on the twenty-seventh day of the month, the earth was dry. ^genesis-08-14
 
-15 Then God said to Noah: ^genesis-08-15
+15. Then God said to Noah: ^genesis-08-15
 
-16 Go out of the ark, together with your wife and your sons and your sons’ wives. ^genesis-08-16
+16. Go out of the ark, together with your wife and your sons and your sons’ wives. ^genesis-08-16
 
-17 Bring out with you every living thing that is with you—all creatures, be they birds or animals or crawling things that crawl on the earth—and let them abound on the earth, and be fertile and multiply on it. ^genesis-08-17
+17. Bring out with you every living thing that is with you—all creatures, be they birds or animals or crawling things that crawl on the earth—and let them abound on the earth, and be fertile and multiply on it. ^genesis-08-17
 
-18 So Noah came out, together with his sons and his wife and his sons’ wives; ^genesis-08-18
+18. So Noah came out, together with his sons and his wife and his sons’ wives; ^genesis-08-18
 
-19 and all the animals, all the birds, and all the crawling creatures that crawl on the earth went out of the ark by families. ^genesis-08-19
+19. and all the animals, all the birds, and all the crawling creatures that crawl on the earth went out of the ark by families. ^genesis-08-19
 
-20 Then Noah built an altar to the LORD, and choosing from every clean animal and every clean bird, he offered burnt offerings on the altar. ^genesis-08-20
+20. Then Noah built an altar to the LORD, and choosing from every clean animal and every clean bird, he offered burnt offerings on the altar. ^genesis-08-20
 
-21 When the LORD smelled the sweet odor, the LORD said to himself: Never again will I curse the ground because of human beings, since the desires of the human heart are evil from youth; nor will I ever again strike down every living being, as I have done. ^genesis-08-21
+21. When the LORD smelled the sweet odor, the LORD said to himself: Never again will I curse the ground because of human beings, since the desires of the human heart are evil from youth; nor will I ever again strike down every living being, as I have done. ^genesis-08-21
 
-22 All the days of the earth,<br>seedtime and harvest,<br>cold and heat,<br>Summer and winter,<br>and day and night<br>shall not cease. ^genesis-08-22
+22. All the days of the earth,<br>seedtime and harvest,<br>cold and heat,<br>Summer and winter,<br>and day and night<br>shall not cease. ^genesis-08-22
 
 \* (8:4) The mountains of Ararat: the mountain country of ancient Arartu in northwest Iraq, which was the highest part of the world to the biblical writer. There is no Mount Ararat in the Bible.
 

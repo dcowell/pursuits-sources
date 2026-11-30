@@ -26,35 +26,35 @@ The problems of the Presbyter in this short letter provide us with valuable evid
 
 This brief letter and the situation that it mirrors show us how little we know about some details of early development in the church: schools of opinion existed around which questions of faith and life were discussed, and personal ties as well as doctrine and authority played a role in what happened amid divisions and unity.
 
-1 The Presbyter to the beloved Gaius whom I love in truth. ^3-john-01-1
+1. The Presbyter to the beloved Gaius whom I love in truth. ^3-john-01-1
 
-2 Beloved, I hope you are prospering in every respect and are in good health, just as your soul is prospering. ^3-john-01-2
+2. Beloved, I hope you are prospering in every respect and are in good health, just as your soul is prospering. ^3-john-01-2
 
-3 I rejoiced greatly when some of the brothers came and testified to how truly you walk in the truth. ^3-john-01-3
+3. I rejoiced greatly when some of the brothers came and testified to how truly you walk in the truth. ^3-john-01-3
 
-4 Nothing gives me greater joy than to hear that my children are walking in the truth. ^3-john-01-4
+4. Nothing gives me greater joy than to hear that my children are walking in the truth. ^3-john-01-4
 
-5 Beloved, you are faithful in all you do for the brothers, especially for strangers; ^3-john-01-5
+5. Beloved, you are faithful in all you do for the brothers, especially for strangers; ^3-john-01-5
 
-6 they have testified to your love before the church. Please help them in a way worthy of God to continue their journey. ^3-john-01-6
+6. they have testified to your love before the church. Please help them in a way worthy of God to continue their journey. ^3-john-01-6
 
-7 For they have set out for the sake of the Name and are accepting nothing from the pagans. ^3-john-01-7
+7. For they have set out for the sake of the Name and are accepting nothing from the pagans. ^3-john-01-7
 
-8 Therefore, we ought to support such persons, so that we may be co-workers in the truth. ^3-john-01-8
+8. Therefore, we ought to support such persons, so that we may be co-workers in the truth. ^3-john-01-8
 
-9 I wrote to the church, but Diotrephes, who loves to dominate, does not acknowledge us. ^3-john-01-9
+9. I wrote to the church, but Diotrephes, who loves to dominate, does not acknowledge us. ^3-john-01-9
 
-10 Therefore, if I come, I will draw attention to what he is doing, spreading evil nonsense about us. And not content with that, he will not receive the brothers, hindering those who wish to do so and expelling them from the church. ^3-john-01-10
+10. Therefore, if I come, I will draw attention to what he is doing, spreading evil nonsense about us. And not content with that, he will not receive the brothers, hindering those who wish to do so and expelling them from the church. ^3-john-01-10
 
-11 Beloved, do not imitate evil but imitate good. Whoever does what is good is of God; whoever does what is evil has never seen God. ^3-john-01-11
+11. Beloved, do not imitate evil but imitate good. Whoever does what is good is of God; whoever does what is evil has never seen God. ^3-john-01-11
 
-12 Demetrius receives a good report from all, even from the truth itself. We give our testimonial as well, and you know our testimony is true. ^3-john-01-12
+12. Demetrius receives a good report from all, even from the truth itself. We give our testimonial as well, and you know our testimony is true. ^3-john-01-12
 
-13 I have much to write to you, but I do not wish to write with pen and ink. ^3-john-01-13
+13. I have much to write to you, but I do not wish to write with pen and ink. ^3-john-01-13
 
-14 Instead, I hope to see you soon, when we can talk face to face. ^3-john-01-14
+14. Instead, I hope to see you soon, when we can talk face to face. ^3-john-01-14
 
-15 Peace be with you. The friends greet you; greet the friends there each by name. ^3-john-01-15
+15. Peace be with you. The friends greet you; greet the friends there each by name. ^3-john-01-15
 
 \* (1) Beloved Gaius: a frequent form of address for fellow Christians in New Testament epistolary literature.
 

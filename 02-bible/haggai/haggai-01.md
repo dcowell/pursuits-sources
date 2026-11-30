@@ -22,37 +22,37 @@ description: Haggai, Chapter 1
 
 **Prophetic Call to Work on the Temple.**
 
-1 On the first day of the sixth month in the second year of Darius the king, the word of the LORD came through Haggai the prophet to the governor of Judah, Zerubbabel, son of Shealtiel, and to the high priest Joshua, son of Jehozadak: ^haggai-01-1
+1. On the first day of the sixth month in the second year of Darius the king, the word of the LORD came through Haggai the prophet to the governor of Judah, Zerubbabel, son of Shealtiel, and to the high priest Joshua, son of Jehozadak: ^haggai-01-1
 
-2 Thus says the LORD of hosts: This people has said: “Now is not the time to rebuild the house of the LORD.” ^haggai-01-2
+2. Thus says the LORD of hosts: This people has said: “Now is not the time to rebuild the house of the LORD.” ^haggai-01-2
 
-3 Then the word of the LORD came through Haggai the prophet: ^haggai-01-3
+3. Then the word of the LORD came through Haggai the prophet: ^haggai-01-3
 
-4 Is it time for you to dwell in your paneled houses while this house lies in ruins? ^haggai-01-4
+4. Is it time for you to dwell in your paneled houses while this house lies in ruins? ^haggai-01-4
 
-5 Now thus says the LORD of hosts:<br>Reflect on your experience! ^haggai-01-5
+5. Now thus says the LORD of hosts:<br>Reflect on your experience! ^haggai-01-5
 
-6 You have sown much, but have brought in little;<br>you have eaten, but have not been satisfied;<br>You have drunk, but have not become intoxicated;<br>you have clothed yourselves, but have not been warmed;<br>And the hired worker labors for a bag full of holes. ^haggai-01-6
+6. You have sown much, but have brought in little;<br>you have eaten, but have not been satisfied;<br>You have drunk, but have not become intoxicated;<br>you have clothed yourselves, but have not been warmed;<br>And the hired worker labors for a bag full of holes. ^haggai-01-6
 
-7 Thus says the LORD of hosts:<br>Reflect on your experience! ^haggai-01-7
+7. Thus says the LORD of hosts:<br>Reflect on your experience! ^haggai-01-7
 
-8 Go up into the hill country;<br>bring timber, and build the house<br>that I may be pleased with it,<br>and that I may be glorified, says the LORD. ^haggai-01-8
+8. Go up into the hill country;<br>bring timber, and build the house<br>that I may be pleased with it,<br>and that I may be glorified, says the LORD. ^haggai-01-8
 
-9 You expected much, but it came to little;<br>and what you brought home, I blew away.<br>Why is this?—oracle of the LORD of hosts—<br>Because my house is the one which lies in ruins,<br>while each of you runs to your own house. ^haggai-01-9
+9. You expected much, but it came to little;<br>and what you brought home, I blew away.<br>Why is this?—oracle of the LORD of hosts—<br>Because my house is the one which lies in ruins,<br>while each of you runs to your own house. ^haggai-01-9
 
-10 Therefore, the heavens withheld the dew,<br>and the earth its yield. ^haggai-01-10
+10. Therefore, the heavens withheld the dew,<br>and the earth its yield. ^haggai-01-10
 
-11 And I have proclaimed a devastating heat<br>upon the land and upon the mountains,<br>Upon the grain, the new wine, and the olive oil,<br>upon all that the ground brings forth;<br>Upon human being and beast alike,<br>and upon all they produce. ^haggai-01-11
+11. And I have proclaimed a devastating heat<br>upon the land and upon the mountains,<br>Upon the grain, the new wine, and the olive oil,<br>upon all that the ground brings forth;<br>Upon human being and beast alike,<br>and upon all they produce. ^haggai-01-11
 
 **Response of Leaders and People.**
 
-12 Then Zerubbabel, son of Shealtiel, and the high priest Joshua, son of Jehozadak, and all the remnant of the people obeyed the LORD their God, and the words of Haggai the prophet, since the LORD their God had sent him; thus the people feared the LORD. ^haggai-01-12
+12. Then Zerubbabel, son of Shealtiel, and the high priest Joshua, son of Jehozadak, and all the remnant of the people obeyed the LORD their God, and the words of Haggai the prophet, since the LORD their God had sent him; thus the people feared the LORD. ^haggai-01-12
 
-13 Then Haggai, the messenger of the LORD, proclaimed to the people as the message of the LORD: I am with you!—oracle of the LORD. ^haggai-01-13
+13. Then Haggai, the messenger of the LORD, proclaimed to the people as the message of the LORD: I am with you!—oracle of the LORD. ^haggai-01-13
 
-14 And so the LORD stirred up the spirit of the governor of Judah, Zerubbabel, son of Shealtiel, and the spirit of the high priest Joshua, son of Jehozadak, and the spirit of all the remnant of the people, so that they came to do the work in the house of the LORD of hosts, their God, ^haggai-01-14
+14. And so the LORD stirred up the spirit of the governor of Judah, Zerubbabel, son of Shealtiel, and the spirit of the high priest Joshua, son of Jehozadak, and the spirit of all the remnant of the people, so that they came to do the work in the house of the LORD of hosts, their God, ^haggai-01-14
 
-15 on the twenty-fourth day of the sixth month in the second year of Darius the king. ^haggai-01-15
+15. on the twenty-fourth day of the sixth month in the second year of Darius the king. ^haggai-01-15
 
 \* (1:1) First day of the sixth month in the second year: August 29, 520 B.C. This is the first of six chronological indicators in Haggai. Darius: Darius I, emperor of Persia from 522 to 486 B.C. Governor: term used for local rulers of provinces in the Persian imperial structure. Zerubbabel: grandson of King Jehoiachin (cf. [[2-kings-24|2 Kgs 24]]:8 – [17]).
 

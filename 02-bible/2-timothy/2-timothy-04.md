@@ -22,57 +22,57 @@ description: 2 Timothy, Chapter 4
 
 **Solemn Charge.**
 
-1 I charge you in the presence of God and of Christ Jesus, who will judge the living and the dead, and by his appearing and his kingly power: ^2-timothy-04-1
+1. I charge you in the presence of God and of Christ Jesus, who will judge the living and the dead, and by his appearing and his kingly power: ^2-timothy-04-1
 
-2 proclaim the word; be persistent whether it is convenient or inconvenient; convince, reprimand, encourage through all patience and teaching. ^2-timothy-04-2
+2. proclaim the word; be persistent whether it is convenient or inconvenient; convince, reprimand, encourage through all patience and teaching. ^2-timothy-04-2
 
-3 For the time will come when people will not tolerate sound doctrine but, following their own desires and insatiable curiosity, will accumulate teachers ^2-timothy-04-3
+3. For the time will come when people will not tolerate sound doctrine but, following their own desires and insatiable curiosity, will accumulate teachers ^2-timothy-04-3
 
-4 and will stop listening to the truth and will be diverted to myths. ^2-timothy-04-4
+4. and will stop listening to the truth and will be diverted to myths. ^2-timothy-04-4
 
-5 But you, be self-possessed in all circumstances; put up with hardship; perform the work of an evangelist; fulfill your ministry. ^2-timothy-04-5
+5. But you, be self-possessed in all circumstances; put up with hardship; perform the work of an evangelist; fulfill your ministry. ^2-timothy-04-5
 
 **Reward for Fidelity.**
 
-6 For I am already being poured out like a libation, and the time of my departure is at hand. ^2-timothy-04-6
+6. For I am already being poured out like a libation, and the time of my departure is at hand. ^2-timothy-04-6
 
-7 I have competed well; I have finished the race; I have kept the faith. ^2-timothy-04-7
+7. I have competed well; I have finished the race; I have kept the faith. ^2-timothy-04-7
 
-8 From now on the crown of righteousness awaits me, which the Lord, the just judge, will award to me on that day, and not only to me, but to all who have longed for his appearance. ^2-timothy-04-8
+8. From now on the crown of righteousness awaits me, which the Lord, the just judge, will award to me on that day, and not only to me, but to all who have longed for his appearance. ^2-timothy-04-8
 
 # Iv. Personal Requests and Final Greetings
 
 **Paul’s Loneliness.**
 
-9 Try to join me soon, ^2-timothy-04-9
+9. Try to join me soon, ^2-timothy-04-9
 
-10 for Demas, enamored of the present world, deserted me and went to Thessalonica, Crescens to Galatia, and Titus to Dalmatia. ^2-timothy-04-10
+10. for Demas, enamored of the present world, deserted me and went to Thessalonica, Crescens to Galatia, and Titus to Dalmatia. ^2-timothy-04-10
 
-11 Luke is the only one with me. Get Mark and bring him with you, for he is helpful to me in the ministry. ^2-timothy-04-11
+11. Luke is the only one with me. Get Mark and bring him with you, for he is helpful to me in the ministry. ^2-timothy-04-11
 
-12 I have sent Tychicus to Ephesus. ^2-timothy-04-12
+12. I have sent Tychicus to Ephesus. ^2-timothy-04-12
 
-13 When you come, bring the cloak I left with Carpus in Troas, the papyrus rolls, and especially the parchments. ^2-timothy-04-13
+13. When you come, bring the cloak I left with Carpus in Troas, the papyrus rolls, and especially the parchments. ^2-timothy-04-13
 
-14 Alexander the coppersmith did me a great deal of harm; the Lord will repay him according to his deeds. ^2-timothy-04-14
+14. Alexander the coppersmith did me a great deal of harm; the Lord will repay him according to his deeds. ^2-timothy-04-14
 
-15 You too be on guard against him, for he has strongly resisted our preaching. ^2-timothy-04-15
+15. You too be on guard against him, for he has strongly resisted our preaching. ^2-timothy-04-15
 
-16 At my first defense no one appeared on my behalf, but everyone deserted me. May it not be held against them! ^2-timothy-04-16
+16. At my first defense no one appeared on my behalf, but everyone deserted me. May it not be held against them! ^2-timothy-04-16
 
-17 But the Lord stood by me and gave me strength, so that through me the proclamation might be completed and all the Gentiles might hear it. And I was rescued from the lion’s mouth. ^2-timothy-04-17
+17. But the Lord stood by me and gave me strength, so that through me the proclamation might be completed and all the Gentiles might hear it. And I was rescued from the lion’s mouth. ^2-timothy-04-17
 
-18 The Lord will rescue me from every evil threat and will bring me safe to his heavenly kingdom. To him be glory forever and ever. Amen. ^2-timothy-04-18
+18. The Lord will rescue me from every evil threat and will bring me safe to his heavenly kingdom. To him be glory forever and ever. Amen. ^2-timothy-04-18
 
 **Final Greeting.**
 
-19 Greet Prisca and Aquila and the family of Onesiphorus. ^2-timothy-04-19
+19. Greet Prisca and Aquila and the family of Onesiphorus. ^2-timothy-04-19
 
-20 Erastus remained in Corinth, while I left Trophimus sick at Miletus. ^2-timothy-04-20
+20. Erastus remained in Corinth, while I left Trophimus sick at Miletus. ^2-timothy-04-20
 
-21 Try to get here before winter. Eubulus, Pudens, Linus, Claudia, and all the brothers send greetings. ^2-timothy-04-21
+21. Try to get here before winter. Eubulus, Pudens, Linus, Claudia, and all the brothers send greetings. ^2-timothy-04-21
 
-22 The Lord be with your spirit. Grace be with all of you. ^2-timothy-04-22
+22. The Lord be with your spirit. Grace be with all of you. ^2-timothy-04-22
 
 \* \[4:1 – [5) The gravity of the obligation incumbent on Timothy to preach the word can be gauged from the solemn adjuration: in the presence of God, and of Christ coming as universal judge, and by his appearance and his kingly power ([2 Tm 4:1]). Patience, courage, constancy, and endurance are required despite the opposition, hostility, indifference, and defection of many to whom the truth has been preached ([2 Tm 4:2] – [5]).
 

@@ -22,31 +22,31 @@ description: Isaiah, Chapter 6
 
 **The Sending of Isaiah.**
 
-1 In the year King Uzziah died, I saw the Lord seated on a high and lofty throne, with the train of his garment filling the temple. ^isaiah-06-1
+1. In the year King Uzziah died, I saw the Lord seated on a high and lofty throne, with the train of his garment filling the temple. ^isaiah-06-1
 
-2 Seraphim were stationed above; each of them had six wings: with two they covered their faces, with two they covered their feet, and with two they hovered. ^isaiah-06-2
+2. Seraphim were stationed above; each of them had six wings: with two they covered their faces, with two they covered their feet, and with two they hovered. ^isaiah-06-2
 
-3 One cried out to the other:<br>“Holy, holy, holy is the LORD of hosts!<br>All the earth is filled with his glory!” ^isaiah-06-3
+3. One cried out to the other:<br>“Holy, holy, holy is the LORD of hosts!<br>All the earth is filled with his glory!” ^isaiah-06-3
 
-4 At the sound of that cry, the frame of the door shook and the house was filled with smoke. ^isaiah-06-4
+4. At the sound of that cry, the frame of the door shook and the house was filled with smoke. ^isaiah-06-4
 
-5 Then I said, “Woe is me, I am doomed! For I am a man of unclean lips, living among a people of unclean lips, and my eyes have seen the King, the LORD of hosts!” ^isaiah-06-5
+5. Then I said, “Woe is me, I am doomed! For I am a man of unclean lips, living among a people of unclean lips, and my eyes have seen the King, the LORD of hosts!” ^isaiah-06-5
 
-6 Then one of the seraphim flew to me, holding an ember which he had taken with tongs from the altar. ^isaiah-06-6
+6. Then one of the seraphim flew to me, holding an ember which he had taken with tongs from the altar. ^isaiah-06-6
 
-7 He touched my mouth with it. “See,” he said, “now that this has touched your lips, your wickedness is removed, your sin purged.” ^isaiah-06-7
+7. He touched my mouth with it. “See,” he said, “now that this has touched your lips, your wickedness is removed, your sin purged.” ^isaiah-06-7
 
-8 Then I heard the voice of the Lord saying, “Whom shall I send? Who will go for us?” “Here I am,” I said; “send me!” ^isaiah-06-8
+8. Then I heard the voice of the Lord saying, “Whom shall I send? Who will go for us?” “Here I am,” I said; “send me!” ^isaiah-06-8
 
-9 And he replied: Go and say to this people:<br>Listen carefully, but do not understand!<br>Look intently, but do not perceive! ^isaiah-06-9
+9. And he replied: Go and say to this people:<br>Listen carefully, but do not understand!<br>Look intently, but do not perceive! ^isaiah-06-9
 
-10 Make the heart of this people sluggish,<br>dull their ears and close their eyes;<br>Lest they see with their eyes, and hear with their ears,<br>and their heart understand,<br>and they turn and be healed. ^isaiah-06-10
+10. Make the heart of this people sluggish,<br>dull their ears and close their eyes;<br>Lest they see with their eyes, and hear with their ears,<br>and their heart understand,<br>and they turn and be healed. ^isaiah-06-10
 
-11 “How long, O Lord?” I asked. And he replied:<br>Until the cities are desolate,<br>without inhabitants,<br>Houses, without people,<br>and the land is a desolate waste. ^isaiah-06-11
+11. “How long, O Lord?” I asked. And he replied:<br>Until the cities are desolate,<br>without inhabitants,<br>Houses, without people,<br>and the land is a desolate waste. ^isaiah-06-11
 
-12 Until the LORD sends the people far away,<br>and great is the desolation in the midst of the land. ^isaiah-06-12
+12. Until the LORD sends the people far away,<br>and great is the desolation in the midst of the land. ^isaiah-06-12
 
-13 If there remain a tenth part in it,<br>then this in turn shall be laid waste;<br>As with a terebinth or an oak<br>whose trunk remains when its leaves have fallen.<br>Holy offspring is the trunk. ^isaiah-06-13
+13. If there remain a tenth part in it,<br>then this in turn shall be laid waste;<br>As with a terebinth or an oak<br>whose trunk remains when its leaves have fallen.<br>Holy offspring is the trunk. ^isaiah-06-13
 
 \* (6:1) In the year King Uzziah died: probably 742 B.C., although the chronology of this period is disputed. A high and lofty throne: within the holy of holies of the Jerusalem Temple stood two cherubim, or winged sphinxes, whose outstretched wings served as the divine throne ([1 Kgs 6:23] – [28]; ([[ezekiel-01|Ez 1]]:4] – [28]; [10:1], [20]). The ark of the covenant was God’s footstool ([Ps 132:7] – [8]; [1 Chr 28:2]), placed under the cherubim ([1 Kgs 8:6] – [7]). Temple: the holy place, just in front of the holy of holies.
 

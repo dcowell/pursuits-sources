@@ -20,89 +20,89 @@ description: Baruch, Chapter 3
 
 ## Chapter 3
 
-1 “LORD Almighty, God of Israel, the anguished soul, the dismayed spirit cries out to you. ^baruch-03-1
+1. “LORD Almighty, God of Israel, the anguished soul, the dismayed spirit cries out to you. ^baruch-03-1
 
-2 Hear, LORD, and have mercy, for you are a merciful God; have mercy on us, who have sinned against you: ^baruch-03-2
+2. Hear, LORD, and have mercy, for you are a merciful God; have mercy on us, who have sinned against you: ^baruch-03-2
 
-3 for you are enthroned forever, while we are perishing forever. ^baruch-03-3
+3. for you are enthroned forever, while we are perishing forever. ^baruch-03-3
 
-4 LORD Almighty, God of Israel, hear the prayer of the dead of Israel, children who sinned against you; they did not listen to the voice of the LORD, their God, and their evils cling to us. ^baruch-03-4
+4. LORD Almighty, God of Israel, hear the prayer of the dead of Israel, children who sinned against you; they did not listen to the voice of the LORD, their God, and their evils cling to us. ^baruch-03-4
 
-5 Do not remember the wicked deeds of our ancestors, but remember at this time your power and your name, ^baruch-03-5
+5. Do not remember the wicked deeds of our ancestors, but remember at this time your power and your name, ^baruch-03-5
 
-6 for you are the LORD our God; and you, LORD, we will praise! ^baruch-03-6
+6. for you are the LORD our God; and you, LORD, we will praise! ^baruch-03-6
 
-7 This is why you put into our hearts the fear of you: that we may call upon your name, and praise you in our exile, when we have removed from our hearts all the wickedness of our ancestors who sinned against you. ^baruch-03-7
+7. This is why you put into our hearts the fear of you: that we may call upon your name, and praise you in our exile, when we have removed from our hearts all the wickedness of our ancestors who sinned against you. ^baruch-03-7
 
-8 See, today we are in exile, where you have scattered us, an object of reproach and cursing and punishment for all the wicked deeds of our ancestors, who withdrew from the LORD, our God.” ^baruch-03-8
+8. See, today we are in exile, where you have scattered us, an object of reproach and cursing and punishment for all the wicked deeds of our ancestors, who withdrew from the LORD, our God.” ^baruch-03-8
 
 # Ii. Praise of Wisdom
 
 ## A. Importance of Wisdom
 
-9 Hear, Israel, the commandments of life:<br>listen, and know prudence! ^baruch-03-9
+9. Hear, Israel, the commandments of life:<br>listen, and know prudence! ^baruch-03-9
 
-10 How is it, Israel,<br>that you are in the land of your foes,<br>grown old in a foreign land, ^baruch-03-10
+10. How is it, Israel,<br>that you are in the land of your foes,<br>grown old in a foreign land, ^baruch-03-10
 
-11 Defiled with the dead,<br>counted among those destined for Hades? ^baruch-03-11
+11. Defiled with the dead,<br>counted among those destined for Hades? ^baruch-03-11
 
-12 You have forsaken the fountain of wisdom! ^baruch-03-12
+12. You have forsaken the fountain of wisdom! ^baruch-03-12
 
-13 Had you walked in the way of God,<br>you would have dwelt in enduring peace. ^baruch-03-13
+13. Had you walked in the way of God,<br>you would have dwelt in enduring peace. ^baruch-03-13
 
-14 Learn where prudence is,<br>where strength, where understanding;<br>That you may know also<br>where are length of days, and life,<br>where light of the eyes, and peace. ^baruch-03-14
+14. Learn where prudence is,<br>where strength, where understanding;<br>That you may know also<br>where are length of days, and life,<br>where light of the eyes, and peace. ^baruch-03-14
 
-15 Who has found the place of wisdom?<br>Who has entered into her treasuries? ^baruch-03-15
+15. Who has found the place of wisdom?<br>Who has entered into her treasuries? ^baruch-03-15
 
-16 Where are the rulers of the nations,<br>who lorded it over the wild beasts of the earth, ^baruch-03-16
+16. Where are the rulers of the nations,<br>who lorded it over the wild beasts of the earth, ^baruch-03-16
 
-17 made sport of the birds in the heavens,<br>Who heaped up the silver,<br>the gold in which people trust,<br>whose possessions were unlimited, ^baruch-03-17
+17. made sport of the birds in the heavens,<br>Who heaped up the silver,<br>the gold in which people trust,<br>whose possessions were unlimited, ^baruch-03-17
 
-18 Who schemed anxiously for money,<br>their doings beyond discovery? ^baruch-03-18
+18. Who schemed anxiously for money,<br>their doings beyond discovery? ^baruch-03-18
 
-19 They have vanished, gone down to Hades,<br>and others have risen up in their stead. ^baruch-03-19
+19. They have vanished, gone down to Hades,<br>and others have risen up in their stead. ^baruch-03-19
 
-20 Later generations have seen the light of day,<br>have dwelt on the earth,<br>But the way to understanding they have not known, ^baruch-03-20
+20. Later generations have seen the light of day,<br>have dwelt on the earth,<br>But the way to understanding they have not known, ^baruch-03-20
 
-21 they have not perceived her paths or reached her;<br>their children remain far from the way to her. ^baruch-03-21
+21. they have not perceived her paths or reached her;<br>their children remain far from the way to her. ^baruch-03-21
 
-22 She has not been heard of in Canaan,<br>nor seen in Teman. ^baruch-03-22
+22. She has not been heard of in Canaan,<br>nor seen in Teman. ^baruch-03-22
 
-23 The descendants of Hagar who seek knowledge on earth,<br>the merchants of Medan and Tema,<br>the storytellers and those seeking knowledge—<br>These have not known the way to wisdom,<br>nor have they kept her paths in mind. ^baruch-03-23
+23. The descendants of Hagar who seek knowledge on earth,<br>the merchants of Medan and Tema,<br>the storytellers and those seeking knowledge—<br>These have not known the way to wisdom,<br>nor have they kept her paths in mind. ^baruch-03-23
 
 ## B. Inaccessibility of Wisdom
 
-24 O Israel, how vast is the dwelling of God,<br>how broad the scope of his dominion: ^baruch-03-24
+24. O Israel, how vast is the dwelling of God,<br>how broad the scope of his dominion: ^baruch-03-24
 
-25 Vast and endless,<br>high and immeasurable! ^baruch-03-25
+25. Vast and endless,<br>high and immeasurable! ^baruch-03-25
 
-26 In it were born the giants,<br>renowned at the first,<br>huge in stature, skilled in war. ^baruch-03-26
+26. In it were born the giants,<br>renowned at the first,<br>huge in stature, skilled in war. ^baruch-03-26
 
-27 These God did not choose,<br>nor did he give them the way of understanding; ^baruch-03-27
+27. These God did not choose,<br>nor did he give them the way of understanding; ^baruch-03-27
 
-28 They perished for lack of prudence,<br>perished through their own folly. ^baruch-03-28
+28. They perished for lack of prudence,<br>perished through their own folly. ^baruch-03-28
 
-29 Who has gone up to the heavens and taken her,<br>bringing her down from the clouds? ^baruch-03-29
+29. Who has gone up to the heavens and taken her,<br>bringing her down from the clouds? ^baruch-03-29
 
-30 Who has crossed the sea and found her,<br>bearing her away rather than choice gold? ^baruch-03-30
+30. Who has crossed the sea and found her,<br>bearing her away rather than choice gold? ^baruch-03-30
 
-31 None knows the way to her,<br>nor has at heart her path. ^baruch-03-31
+31. None knows the way to her,<br>nor has at heart her path. ^baruch-03-31
 
-32 But the one who knows all things knows her;<br>he has probed her by his knowledge—<br>The one who established the earth for all time,<br>and filled it with four-footed animals, ^baruch-03-32
+32. But the one who knows all things knows her;<br>he has probed her by his knowledge—<br>The one who established the earth for all time,<br>and filled it with four-footed animals, ^baruch-03-32
 
-33 Who sends out the lightning, and it goes,<br>calls it, and trembling it obeys him; ^baruch-03-33
+33. Who sends out the lightning, and it goes,<br>calls it, and trembling it obeys him; ^baruch-03-33
 
-34 Before whom the stars at their posts<br>shine and rejoice. ^baruch-03-34
+34. Before whom the stars at their posts<br>shine and rejoice. ^baruch-03-34
 
-35 When he calls them, they answer, “Here we are!”<br>shining with joy for their Maker. ^baruch-03-35
+35. When he calls them, they answer, “Here we are!”<br>shining with joy for their Maker. ^baruch-03-35
 
-36 Such is our God;<br>no other is to be compared to him: ^baruch-03-36
+36. Such is our God;<br>no other is to be compared to him: ^baruch-03-36
 
 ## C. Wisdom Contained in the Law
 
-37 He has uncovered the whole way of understanding,<br>and has given her to Jacob, his servant,<br>to Israel, his beloved. ^baruch-03-37
+37. He has uncovered the whole way of understanding,<br>and has given her to Jacob, his servant,<br>to Israel, his beloved. ^baruch-03-37
 
-38 Thus she has appeared on earth,<br>is at home with mortals. ^baruch-03-38
+38. Thus she has appeared on earth,<br>is at home with mortals. ^baruch-03-38
 
 \* \[[3:9] – [4:4]\] This poem in praise of personified Wisdom utilizes the theme of [Jb 28] (where is wisdom to be found?) and it identifies wisdom and law, as in [[sirach-24|Sir 24]]:22 – [23].
 

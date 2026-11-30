@@ -22,85 +22,85 @@ description: Luke, Chapter 3
 
 **The Preaching of John the Baptist.**
 
-1 In the fifteenth year of the reign of Tiberius Caesar, when Pontius Pilate was governor of Judea, and Herod was tetrarch of Galilee, and his brother Philip tetrarch of the region of Ituraea and Trachonitis, and Lysanias was tetrarch of Abilene, ^luke-03-1
+1. In the fifteenth year of the reign of Tiberius Caesar, when Pontius Pilate was governor of Judea, and Herod was tetrarch of Galilee, and his brother Philip tetrarch of the region of Ituraea and Trachonitis, and Lysanias was tetrarch of Abilene, ^luke-03-1
 
-2 during the high priesthood of Annas and Caiaphas, the word of God came to John the son of Zechariah in the desert. ^luke-03-2
+2. during the high priesthood of Annas and Caiaphas, the word of God came to John the son of Zechariah in the desert. ^luke-03-2
 
-3 He went throughout \[the\] whole region of the Jordan, proclaiming a baptism of repentance for the forgiveness of sins, ^luke-03-3
+3. He went throughout \[the\] whole region of the Jordan, proclaiming a baptism of repentance for the forgiveness of sins, ^luke-03-3
 
-4 as it is written in the book of the words of the prophet Isaiah:<br>“A voice of one crying out in the desert:<br>‘Prepare the way of the Lord,<br>make straight his paths. ^luke-03-4
+4. as it is written in the book of the words of the prophet Isaiah:<br>“A voice of one crying out in the desert:<br>‘Prepare the way of the Lord,<br>make straight his paths. ^luke-03-4
 
-5 Every valley shall be filled<br>and every mountain and hill shall be made low.<br>The winding roads shall be made straight,<br>and the rough ways made smooth, ^luke-03-5
+5. Every valley shall be filled<br>and every mountain and hill shall be made low.<br>The winding roads shall be made straight,<br>and the rough ways made smooth, ^luke-03-5
 
-6 and all flesh shall see the salvation of God.’” ^luke-03-6
+6. and all flesh shall see the salvation of God.’” ^luke-03-6
 
-7 He said to the crowds who came out to be baptized by him, “You brood of vipers! Who warned you to flee from the coming wrath? ^luke-03-7
+7. He said to the crowds who came out to be baptized by him, “You brood of vipers! Who warned you to flee from the coming wrath? ^luke-03-7
 
-8 Produce good fruits as evidence of your repentance; and do not begin to say to yourselves, ‘We have [[abraham|Abraham]] as our father,’ for I tell you, God can raise up children to [[abraham|Abraham]] from these stones. ^luke-03-8
+8. Produce good fruits as evidence of your repentance; and do not begin to say to yourselves, ‘We have [[abraham|Abraham]] as our father,’ for I tell you, God can raise up children to [[abraham|Abraham]] from these stones. ^luke-03-8
 
-9 Even now the ax lies at the root of the trees. Therefore every tree that does not produce good fruit will be cut down and thrown into the fire.” ^luke-03-9
+9. Even now the ax lies at the root of the trees. Therefore every tree that does not produce good fruit will be cut down and thrown into the fire.” ^luke-03-9
 
-10 And the crowds asked him, “What then should we do?” ^luke-03-10
+10. And the crowds asked him, “What then should we do?” ^luke-03-10
 
-11 He said to them in reply, “Whoever has two tunics should share with the person who has none. And whoever has food should do likewise.” ^luke-03-11
+11. He said to them in reply, “Whoever has two tunics should share with the person who has none. And whoever has food should do likewise.” ^luke-03-11
 
-12 Even tax collectors came to be baptized and they said to him, “Teacher, what should we do?” ^luke-03-12
+12. Even tax collectors came to be baptized and they said to him, “Teacher, what should we do?” ^luke-03-12
 
-13 He answered them, “Stop collecting more than what is prescribed.” ^luke-03-13
+13. He answered them, “Stop collecting more than what is prescribed.” ^luke-03-13
 
-14 Soldiers also asked him, “And what is it that we should do?” He told them, “Do not practice extortion, do not falsely accuse anyone, and be satisfied with your wages.” ^luke-03-14
+14. Soldiers also asked him, “And what is it that we should do?” He told them, “Do not practice extortion, do not falsely accuse anyone, and be satisfied with your wages.” ^luke-03-14
 
-15 Now the people were filled with expectation, and all were asking in their hearts whether John might be the Messiah. ^luke-03-15
+15. Now the people were filled with expectation, and all were asking in their hearts whether John might be the Messiah. ^luke-03-15
 
-16 John answered them all, saying, “I am baptizing you with water, but one mightier than I is coming. I am not worthy to loosen the thongs of his sandals. He will baptize you with the holy Spirit and fire. ^luke-03-16
+16. John answered them all, saying, “I am baptizing you with water, but one mightier than I is coming. I am not worthy to loosen the thongs of his sandals. He will baptize you with the holy Spirit and fire. ^luke-03-16
 
-17 His winnowing fan is in his hand to clear his threshing floor and to gather the wheat into his barn, but the chaff he will burn with unquenchable fire.” ^luke-03-17
+17. His winnowing fan is in his hand to clear his threshing floor and to gather the wheat into his barn, but the chaff he will burn with unquenchable fire.” ^luke-03-17
 
-18 Exhorting them in many other ways, he preached good news to the people. ^luke-03-18
+18. Exhorting them in many other ways, he preached good news to the people. ^luke-03-18
 
-19 Now Herod the tetrarch, who had been censured by him because of Herodias, his brother’s wife, and because of all the evil deeds Herod had committed, ^luke-03-19
+19. Now Herod the tetrarch, who had been censured by him because of Herodias, his brother’s wife, and because of all the evil deeds Herod had committed, ^luke-03-19
 
-20 added still another to these by \[also\] putting John in prison. ^luke-03-20
+20. added still another to these by \[also\] putting John in prison. ^luke-03-20
 
 **The Baptism of Jesus.**
 
-21 After all the people had been baptized and Jesus also had been baptized and was praying, heaven was opened ^luke-03-21
+21. After all the people had been baptized and Jesus also had been baptized and was praying, heaven was opened ^luke-03-21
 
-22 and the holy Spirit descended upon him in bodily form like a dove. And a voice came from heaven, “You are my beloved Son; with you I am well pleased.” ^luke-03-22
+22. and the holy Spirit descended upon him in bodily form like a dove. And a voice came from heaven, “You are my beloved Son; with you I am well pleased.” ^luke-03-22
 
 **The Genealogy of Jesus.**
 
-23 When Jesus began his ministry he was about thirty years of age. He was the son, as was thought, of Joseph, the son of Heli, ^luke-03-23
+23. When Jesus began his ministry he was about thirty years of age. He was the son, as was thought, of Joseph, the son of Heli, ^luke-03-23
 
-24 the son of Matthat, the son of Levi, the son of Melchi, the son of Jannai, the son of Joseph, ^luke-03-24
+24. the son of Matthat, the son of Levi, the son of Melchi, the son of Jannai, the son of Joseph, ^luke-03-24
 
-25 the son of Mattathias, the son of Amos, the son of Nahum, the son of Esli, the son of Naggai, ^luke-03-25
+25. the son of Mattathias, the son of Amos, the son of Nahum, the son of Esli, the son of Naggai, ^luke-03-25
 
-26 the son of Maath, the son of Mattathias, the son of Semein, the son of Josech, the son of Joda, ^luke-03-26
+26. the son of Maath, the son of Mattathias, the son of Semein, the son of Josech, the son of Joda, ^luke-03-26
 
-27 the son of Joanan, the son of Rhesa, the son of Zerubbabel, the son of Shealtiel, the son of Neri, ^luke-03-27
+27. the son of Joanan, the son of Rhesa, the son of Zerubbabel, the son of Shealtiel, the son of Neri, ^luke-03-27
 
-28 the son of Melchi, the son of Addi, the son of Cosam, the son of Elmadam, the son of Er, ^luke-03-28
+28. the son of Melchi, the son of Addi, the son of Cosam, the son of Elmadam, the son of Er, ^luke-03-28
 
-29 the son of Joshua, the son of Eliezer, the son of Jorim, the son of Matthat, the son of Levi, ^luke-03-29
+29. the son of Joshua, the son of Eliezer, the son of Jorim, the son of Matthat, the son of Levi, ^luke-03-29
 
-30 the son of Simeon, the son of Judah, the son of Joseph, the son of Jonam, the son of Eliakim, ^luke-03-30
+30. the son of Simeon, the son of Judah, the son of Joseph, the son of Jonam, the son of Eliakim, ^luke-03-30
 
-31 the son of Melea, the son of Menna, the son of Mattatha, the son of Nathan, the son of David, ^luke-03-31
+31. the son of Melea, the son of Menna, the son of Mattatha, the son of Nathan, the son of David, ^luke-03-31
 
-32 the son of Jesse, the son of Obed, the son of Boaz, the son of Sala, the son of Nahshon, ^luke-03-32
+32. the son of Jesse, the son of Obed, the son of Boaz, the son of Sala, the son of Nahshon, ^luke-03-32
 
-33 the son of Amminadab, the son of Admin, the son of Arni, the son of Hezron, the son of Perez, the son of Judah, ^luke-03-33
+33. the son of Amminadab, the son of Admin, the son of Arni, the son of Hezron, the son of Perez, the son of Judah, ^luke-03-33
 
-34 the son of Jacob, the son of Isaac, the son of [[abraham|Abraham]], the son of Terah, the son of Nahor, ^luke-03-34
+34. the son of Jacob, the son of Isaac, the son of [[abraham|Abraham]], the son of Terah, the son of Nahor, ^luke-03-34
 
-35 the son of Serug, the son of Reu, the son of Peleg, the son of Eber, the son of Shelah, ^luke-03-35
+35. the son of Serug, the son of Reu, the son of Peleg, the son of Eber, the son of Shelah, ^luke-03-35
 
-36 the son of Cainan, the son of Arphaxad, the son of Shem, the son of Noah, the son of Lamech, ^luke-03-36
+36. the son of Cainan, the son of Arphaxad, the son of Shem, the son of Noah, the son of Lamech, ^luke-03-36
 
-37 the son of Methuselah, the son of Enoch, the son of Jared, the son of Mahalaleel, the son of Cainan, ^luke-03-37
+37. the son of Methuselah, the son of Enoch, the son of Jared, the son of Mahalaleel, the son of Cainan, ^luke-03-37
 
-38 the son of Enos, the son of Seth, the son of Adam, the son of God. ^luke-03-38
+38. the son of Enos, the son of Seth, the son of Adam, the son of God. ^luke-03-38
 
 \* (3:1] – [20) Although Luke is indebted in this section to his sources, the Gospel of Mark and a collection of sayings of John the Baptist, he has clearly marked this introduction to the ministry of Jesus with his own individual style. Just as the gospel began with a long periodic sentence (([[luke-01|Lk 1]]:1] – [4]), so too this section (([[luke-03| [[luke-03|Lk 3]]:]]:1] – [2]). He casts the call of John the Baptist in the form of an Old Testament prophetic call (([[luke-03| [[luke-03|Lk 3]]:]]:2]) and extends the quotation from Isaiah found in ([[mark-01|Mk 1]]:3] ([Is 40:3]) by the addition of [Is 40:4] – [5] in ([[luke-03| [[luke-03|Lk 3]]:]]:5] – [6]. In doing so, he presents his theme of the universality of salvation, which he has announced earlier in the words of Simeon (([[luke-02|Lk 2]]:30] – [32]). Moreover, in describing the expectation of the people (([[luke-03| [[luke-03|Lk 3]]:]]:15]), Luke is characterizing the time of John’s preaching in the same way as he had earlier described the situation of other devout Israelites in the infancy narrative (([[luke-02|Lk 2]]:25] – [26], [37] – [38]). In ([[luke-03| [[luke-03|Lk 3]]:]]:7] – [18] Luke presents the preaching of John the Baptist who urges the crowds to reform in view of the coming wrath (([[luke-03| [[luke-03|Lk 3]]:]]:7], [9]: eschatological preaching), and who offers the crowds certain standards for reforming social conduct (([[luke-03| [[luke-03|Lk 3]]:]]:10] – [14]: ethical preaching), and who announces to the crowds the coming of one mightier than he (([[luke-03| [[luke-03|Lk 3]]:]]:15] – [18]: messianic preaching).
 

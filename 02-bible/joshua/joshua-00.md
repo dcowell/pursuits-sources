@@ -34,9 +34,9 @@ A comparison of Joshua with the account of Israel’s early history found in the
 
 The Book of Joshua may be divided as follows:
 
-1 Conquest of Canaan ([1:1] – [12:24]) ^joshua-00-1
-2 Division of the Land ([13:1] – [21:45]) ^joshua-00-2
-3 Return of the Transjordan Tribes and Joshua’s Farewell ([22:1] – [24:33]) ^joshua-00-3
+1. Conquest of Canaan ([1:1] – [12:24]) ^joshua-00-1
+2. Division of the Land ([13:1] – [21:45]) ^joshua-00-2
+3. Return of the Transjordan Tribes and Joshua’s Farewell ([22:1] – [24:33]) ^joshua-00-3
 
 # Joshua – Chapter Index
 

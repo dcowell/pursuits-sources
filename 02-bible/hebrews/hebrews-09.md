@@ -22,63 +22,63 @@ description: Hebrews, Chapter 9
 
 **The Worship of the First Covenant.**
 
-1 Now \[even\] the first covenant had regulations for worship and an earthly sanctuary. ^hebrews-09-1
+1. Now \[even\] the first covenant had regulations for worship and an earthly sanctuary. ^hebrews-09-1
 
-2 For a tabernacle was constructed, the outer one, in which were the lampstand, the table, and the bread of offering; this is called the Holy Place. ^hebrews-09-2
+2. For a tabernacle was constructed, the outer one, in which were the lampstand, the table, and the bread of offering; this is called the Holy Place. ^hebrews-09-2
 
-3 Behind the second veil was the tabernacle called the Holy of Holies, ^hebrews-09-3
+3. Behind the second veil was the tabernacle called the Holy of Holies, ^hebrews-09-3
 
-4 in which were the gold altar of incense and the ark of the covenant entirely covered with gold. In it were the gold jar containing the manna, the staff of Aaron that had sprouted, and the tablets of the covenant. ^hebrews-09-4
+4. in which were the gold altar of incense and the ark of the covenant entirely covered with gold. In it were the gold jar containing the manna, the staff of Aaron that had sprouted, and the tablets of the covenant. ^hebrews-09-4
 
-5 Above it were the cherubim of glory overshadowing the place of expiation. Now is not the time to speak of these in detail. ^hebrews-09-5
+5. Above it were the cherubim of glory overshadowing the place of expiation. Now is not the time to speak of these in detail. ^hebrews-09-5
 
-6 With these arrangements for worship, the priests, in performing their service, go into the outer tabernacle repeatedly, ^hebrews-09-6
+6. With these arrangements for worship, the priests, in performing their service, go into the outer tabernacle repeatedly, ^hebrews-09-6
 
-7 but the high priest alone goes into the inner one once a year, not without blood that he offers for himself and for the sins of the people. ^hebrews-09-7
+7. but the high priest alone goes into the inner one once a year, not without blood that he offers for himself and for the sins of the people. ^hebrews-09-7
 
-8 In this way the holy Spirit shows that the way into the sanctuary had not yet been revealed while the outer tabernacle still had its place. ^hebrews-09-8
+8. In this way the holy Spirit shows that the way into the sanctuary had not yet been revealed while the outer tabernacle still had its place. ^hebrews-09-8
 
-9 This is a symbol of the present time, in which gifts and sacrifices are offered that cannot perfect the worshiper in conscience ^hebrews-09-9
+9. This is a symbol of the present time, in which gifts and sacrifices are offered that cannot perfect the worshiper in conscience ^hebrews-09-9
 
-10 but only in matters of food and drink and various ritual washings: regulations concerning the flesh, imposed until the time of the new order. ^hebrews-09-10
+10. but only in matters of food and drink and various ritual washings: regulations concerning the flesh, imposed until the time of the new order. ^hebrews-09-10
 
 **Sacrifice of Jesus.**
 
-11 But when Christ came as high priest of the good things that have come to be, passing through the greater and more perfect tabernacle not made by hands, that is, not belonging to this creation, ^hebrews-09-11
+11. But when Christ came as high priest of the good things that have come to be, passing through the greater and more perfect tabernacle not made by hands, that is, not belonging to this creation, ^hebrews-09-11
 
-12 he entered once for all into the sanctuary, not with the blood of goats and calves but with his own blood, thus obtaining eternal redemption. ^hebrews-09-12
+12. he entered once for all into the sanctuary, not with the blood of goats and calves but with his own blood, thus obtaining eternal redemption. ^hebrews-09-12
 
-13 For if the blood of goats and bulls and the sprinkling of a heifer’s ashes can sanctify those who are defiled so that their flesh is cleansed, ^hebrews-09-13
+13. For if the blood of goats and bulls and the sprinkling of a heifer’s ashes can sanctify those who are defiled so that their flesh is cleansed, ^hebrews-09-13
 
-14 how much more will the blood of Christ, who through the eternal spirit offered himself unblemished to God, cleanse our consciences from dead works to worship the living God. ^hebrews-09-14
+14. how much more will the blood of Christ, who through the eternal spirit offered himself unblemished to God, cleanse our consciences from dead works to worship the living God. ^hebrews-09-14
 
-15 For this reason he is mediator of a new covenant: since a death has taken place for deliverance from transgressions under the first covenant, those who are called may receive the promised eternal inheritance. ^hebrews-09-15
+15. For this reason he is mediator of a new covenant: since a death has taken place for deliverance from transgressions under the first covenant, those who are called may receive the promised eternal inheritance. ^hebrews-09-15
 
-16 Now where there is a will, the death of the testator must be established. ^hebrews-09-16
+16. Now where there is a will, the death of the testator must be established. ^hebrews-09-16
 
-17 For a will takes effect only at death; it has no force while the testator is alive. ^hebrews-09-17
+17. For a will takes effect only at death; it has no force while the testator is alive. ^hebrews-09-17
 
-18 Thus not even the first covenant was inaugurated without blood. ^hebrews-09-18
+18. Thus not even the first covenant was inaugurated without blood. ^hebrews-09-18
 
-19 When every commandment had been proclaimed by Moses to all the people according to the law, he took the blood of calves \[and goats\], together with water and crimson wool and hyssop, and sprinkled both the book itself and all the people, ^hebrews-09-19
+19. When every commandment had been proclaimed by Moses to all the people according to the law, he took the blood of calves \[and goats\], together with water and crimson wool and hyssop, and sprinkled both the book itself and all the people, ^hebrews-09-19
 
-20 saying, “This is ‘the blood of the covenant which God has enjoined upon you.’” ^hebrews-09-20
+20. saying, “This is ‘the blood of the covenant which God has enjoined upon you.’” ^hebrews-09-20
 
-21 In the same way, he sprinkled also the tabernacle and all the vessels of worship with blood. ^hebrews-09-21
+21. In the same way, he sprinkled also the tabernacle and all the vessels of worship with blood. ^hebrews-09-21
 
-22 According to the law almost everything is purified by blood, and without the shedding of blood there is no forgiveness. ^hebrews-09-22
+22. According to the law almost everything is purified by blood, and without the shedding of blood there is no forgiveness. ^hebrews-09-22
 
-23 Therefore, it was necessary for the copies of the heavenly things to be purified by these rites, but the heavenly things themselves by better sacrifices than these. ^hebrews-09-23
+23. Therefore, it was necessary for the copies of the heavenly things to be purified by these rites, but the heavenly things themselves by better sacrifices than these. ^hebrews-09-23
 
-24 For Christ did not enter into a sanctuary made by hands, a copy of the true one, but heaven itself, that he might now appear before God on our behalf. ^hebrews-09-24
+24. For Christ did not enter into a sanctuary made by hands, a copy of the true one, but heaven itself, that he might now appear before God on our behalf. ^hebrews-09-24
 
-25 Not that he might offer himself repeatedly, as the high priest enters each year into the sanctuary with blood that is not his own; ^hebrews-09-25
+25. Not that he might offer himself repeatedly, as the high priest enters each year into the sanctuary with blood that is not his own; ^hebrews-09-25
 
-26 if that were so, he would have had to suffer repeatedly from the foundation of the world. But now once for all he has appeared at the end of the ages to take away sin by his sacrifice. ^hebrews-09-26
+26. if that were so, he would have had to suffer repeatedly from the foundation of the world. But now once for all he has appeared at the end of the ages to take away sin by his sacrifice. ^hebrews-09-26
 
-27 Just as it is appointed that human beings die once, and after this the judgment, ^hebrews-09-27
+27. Just as it is appointed that human beings die once, and after this the judgment, ^hebrews-09-27
 
-28 so also Christ, offered once to take away the sins of many, will appear a second time, not to take away sin but to bring salvation to those who eagerly await him. ^hebrews-09-28
+28. so also Christ, offered once to take away the sins of many, will appear a second time, not to take away sin but to bring salvation to those who eagerly await him. ^hebrews-09-28
 
 \* (9:1] – [10) The regulations for worship under the old covenant permitted all the priests to enter the Holy Place ([Heb 2:6]), but only the high priest to enter the Holy of Holies and then only once a year ([Heb 9:3] – [5], [7]). The description of the sanctuary and its furnishings is taken essentially from [Ex 25] – [26]. This exclusion of the people from the Holy of Holies signified that they were not allowed to stand in God’s presence ([Heb 9:8]) because their offerings and sacrifices, which were merely symbols of their need of spiritual renewal ([Heb 9:10]), could not obtain forgiveness of sins ([Heb 9:9]).
 

@@ -22,57 +22,57 @@ description: Matthew, Chapter 1
 
 **The Genealogy of Jesus.**
 
-1 The book of the genealogy of Jesus Christ, the son of David, the son of [[abraham|Abraham]]. ^matthew-01-1
+1. The book of the genealogy of Jesus Christ, the son of David, the son of [[abraham|Abraham]]. ^matthew-01-1
 
-2 [[abraham|Abraham]] became the father of Isaac, Isaac the father of Jacob, Jacob the father of Judah and his brothers. ^matthew-01-2
+2. [[abraham|Abraham]] became the father of Isaac, Isaac the father of Jacob, Jacob the father of Judah and his brothers. ^matthew-01-2
 
-3 Judah became the father of Perez and Zerah, whose mother was Tamar. Perez became the father of Hezron, Hezron the father of Ram, ^matthew-01-3
+3. Judah became the father of Perez and Zerah, whose mother was Tamar. Perez became the father of Hezron, Hezron the father of Ram, ^matthew-01-3
 
-4 Ram the father of Amminadab. Amminadab became the father of Nahshon, Nahshon the father of Salmon, ^matthew-01-4
+4. Ram the father of Amminadab. Amminadab became the father of Nahshon, Nahshon the father of Salmon, ^matthew-01-4
 
-5 Salmon the father of Boaz, whose mother was Rahab. Boaz became the father of Obed, whose mother was Ruth. Obed became the father of Jesse, ^matthew-01-5
+5. Salmon the father of Boaz, whose mother was Rahab. Boaz became the father of Obed, whose mother was Ruth. Obed became the father of Jesse, ^matthew-01-5
 
-6 Jesse the father of David the king.<br>David became the father of Solomon, whose mother had been the wife of Uriah. ^matthew-01-6
+6. Jesse the father of David the king.<br>David became the father of Solomon, whose mother had been the wife of Uriah. ^matthew-01-6
 
-7 Solomon became the father of Rehoboam, Rehoboam the father of Abijah, Abijah the father of Asaph. ^matthew-01-7
+7. Solomon became the father of Rehoboam, Rehoboam the father of Abijah, Abijah the father of Asaph. ^matthew-01-7
 
-8 Asaph became the father of Jehoshaphat, Jehoshaphat the father of Joram, Joram the father of Uzziah. ^matthew-01-8
+8. Asaph became the father of Jehoshaphat, Jehoshaphat the father of Joram, Joram the father of Uzziah. ^matthew-01-8
 
-9 Uzziah became the father of Jotham, Jotham the father of Ahaz, Ahaz the father of Hezekiah. ^matthew-01-9
+9. Uzziah became the father of Jotham, Jotham the father of Ahaz, Ahaz the father of Hezekiah. ^matthew-01-9
 
-10 Hezekiah became the father of Manasseh, Manasseh the father of Amos, Amos the father of Josiah. ^matthew-01-10
+10. Hezekiah became the father of Manasseh, Manasseh the father of Amos, Amos the father of Josiah. ^matthew-01-10
 
-11 Josiah became the father of Jechoniah and his brothers at the time of the Babylonian exile. ^matthew-01-11
+11. Josiah became the father of Jechoniah and his brothers at the time of the Babylonian exile. ^matthew-01-11
 
-12 After the Babylonian exile, Jechoniah became the father of Shealtiel, Shealtiel the father of Zerubbabel, ^matthew-01-12
+12. After the Babylonian exile, Jechoniah became the father of Shealtiel, Shealtiel the father of Zerubbabel, ^matthew-01-12
 
-13 Zerubbabel the father of Abiud. Abiud became the father of Eliakim, Eliakim the father of Azor, ^matthew-01-13
+13. Zerubbabel the father of Abiud. Abiud became the father of Eliakim, Eliakim the father of Azor, ^matthew-01-13
 
-14 Azor the father of Zadok. Zadok became the father of Achim, Achim the father of Eliud, ^matthew-01-14
+14. Azor the father of Zadok. Zadok became the father of Achim, Achim the father of Eliud, ^matthew-01-14
 
-15 Eliud the father of Eleazar. Eleazar became the father of Matthan, Matthan the father of Jacob, ^matthew-01-15
+15. Eliud the father of Eleazar. Eleazar became the father of Matthan, Matthan the father of Jacob, ^matthew-01-15
 
-16 Jacob the father of Joseph, the husband of Mary. Of her was born Jesus who is called the Messiah. ^matthew-01-16
+16. Jacob the father of Joseph, the husband of Mary. Of her was born Jesus who is called the Messiah. ^matthew-01-16
 
-17 Thus the total number of generations from [[abraham|Abraham]] to David is fourteen generations; from David to the Babylonian exile, fourteen generations; from the Babylonian exile to the Messiah, fourteen generations. ^matthew-01-17
+17. Thus the total number of generations from [[abraham|Abraham]] to David is fourteen generations; from David to the Babylonian exile, fourteen generations; from the Babylonian exile to the Messiah, fourteen generations. ^matthew-01-17
 
 **The Birth of Jesus.**
 
-18 Now this is how the birth of Jesus Christ came about. When his mother Mary was betrothed to Joseph, but before they lived together, she was found with child through the holy Spirit. ^matthew-01-18
+18. Now this is how the birth of Jesus Christ came about. When his mother Mary was betrothed to Joseph, but before they lived together, she was found with child through the holy Spirit. ^matthew-01-18
 
-19 Joseph her husband, since he was a righteous man, yet unwilling to expose her to shame, decided to divorce her quietly. ^matthew-01-19
+19. Joseph her husband, since he was a righteous man, yet unwilling to expose her to shame, decided to divorce her quietly. ^matthew-01-19
 
-20 Such was his intention when, behold, the angel of the Lord appeared to him in a dream and said, “Joseph, son of David, do not be afraid to take Mary your wife into your home. For it is through the holy Spirit that this child has been conceived in her. ^matthew-01-20
+20. Such was his intention when, behold, the angel of the Lord appeared to him in a dream and said, “Joseph, son of David, do not be afraid to take Mary your wife into your home. For it is through the holy Spirit that this child has been conceived in her. ^matthew-01-20
 
-21 She will bear a son and you are to name him Jesus, because he will save his people from their sins.” ^matthew-01-21
+21. She will bear a son and you are to name him Jesus, because he will save his people from their sins.” ^matthew-01-21
 
-22 All this took place to fulfill what the Lord had said through the prophet: ^matthew-01-22
+22. All this took place to fulfill what the Lord had said through the prophet: ^matthew-01-22
 
-23 “Behold, the virgin shall be with child and bear a son,<br>and they shall name him Emmanuel,”<br>which means “God is with us.” ^matthew-01-23
+23. “Behold, the virgin shall be with child and bear a son,<br>and they shall name him Emmanuel,”<br>which means “God is with us.” ^matthew-01-23
 
-24 When Joseph awoke, he did as the angel of the Lord had commanded him and took his wife into his home. ^matthew-01-24
+24. When Joseph awoke, he did as the angel of the Lord had commanded him and took his wife into his home. ^matthew-01-24
 
-25 He had no relations with her until she bore a son, and he named him Jesus. ^matthew-01-25
+25. He had no relations with her until she bore a son, and he named him Jesus. ^matthew-01-25
 
 \* (1:1] – [2:23) The infancy narrative forms the prologue of the gospel. Consisting of a genealogy and five stories, it presents the coming of Jesus as the climax of Israel’s history, and the events of his conception, birth, and early childhood as the fulfillment of Old Testament prophecy. The genealogy is probably traditional material that Matthew edited. In its first two sections (([[matthew-01|Mt 1]]:2] – [11]) it was drawn from [Ru 4:18] – [22]; [1 Chr 1] – [3]. Except for Jechoniah, Shealtiel, and Zerubbabel, none of the names in the third section (([[matthew-01|Mt 1]]:12] – [16]) is found in any Old Testament genealogy. While the genealogy shows the continuity of God’s providential plan from [[abraham|Abraham]] on, discontinuity is also present. The women Tamar (([[matthew-01|Mt 1]]:3]), Rahab and Ruth (([[matthew-01|Mt 1]]:5]), and the wife of Uriah, Bathsheba (([[matthew-01|Mt 1]]:6]), bore their sons through unions that were in varying degrees strange and unexpected. These “irregularities” culminate in the supreme “irregularity” of the Messiah’s birth of a virgin mother; the age of fulfillment is inaugurated by a creative act of God.
 

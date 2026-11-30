@@ -20,59 +20,59 @@ description: Proverbs, Chapter 27
 
 ## Chapter 27
 
-1 Do not boast about tomorrow,<br>for you do not know what any day may bring forth. ^proverbs-27-1
+1. Do not boast about tomorrow,<br>for you do not know what any day may bring forth. ^proverbs-27-1
 
-2 Let another praise you, not your own mouth;<br>a stranger, not your own lips. ^proverbs-27-2
+2. Let another praise you, not your own mouth;<br>a stranger, not your own lips. ^proverbs-27-2
 
-3 Stone is heavy, and sand a burden,<br>but a fool’s provocation is heavier than both. ^proverbs-27-3
+3. Stone is heavy, and sand a burden,<br>but a fool’s provocation is heavier than both. ^proverbs-27-3
 
-4 Anger is cruel, and wrath overwhelming,<br>but before jealousy who can stand? ^proverbs-27-4
+4. Anger is cruel, and wrath overwhelming,<br>but before jealousy who can stand? ^proverbs-27-4
 
-5 Better is an open rebuke<br>than a love that remains hidden. ^proverbs-27-5
+5. Better is an open rebuke<br>than a love that remains hidden. ^proverbs-27-5
 
-6 Trustworthy are the blows of a friend,<br>dangerous, the kisses of an enemy. ^proverbs-27-6
+6. Trustworthy are the blows of a friend,<br>dangerous, the kisses of an enemy. ^proverbs-27-6
 
-7 One who is full spurns honey;<br>but to the hungry, any bitter thing is sweet. ^proverbs-27-7
+7. One who is full spurns honey;<br>but to the hungry, any bitter thing is sweet. ^proverbs-27-7
 
-8 Like a bird far from the nest<br>so is anyone far from home. ^proverbs-27-8
+8. Like a bird far from the nest<br>so is anyone far from home. ^proverbs-27-8
 
-9 Perfume and incense bring joy to the heart,<br>but by grief the soul is torn asunder. ^proverbs-27-9
+9. Perfume and incense bring joy to the heart,<br>but by grief the soul is torn asunder. ^proverbs-27-9
 
-10 Do not give up your own friend and your father’s friend;<br>do not resort to the house of your kindred when trouble strikes.<br>Better a neighbor near than kin far away. ^proverbs-27-10
+10. Do not give up your own friend and your father’s friend;<br>do not resort to the house of your kindred when trouble strikes.<br>Better a neighbor near than kin far away. ^proverbs-27-10
 
-11 Be wise, my son, and bring joy to my heart,<br>so that I can answer whoever taunts me. ^proverbs-27-11
+11. Be wise, my son, and bring joy to my heart,<br>so that I can answer whoever taunts me. ^proverbs-27-11
 
-12 The astute see an evil and hide;<br>the naive continue on and pay the penalty. ^proverbs-27-12
+12. The astute see an evil and hide;<br>the naive continue on and pay the penalty. ^proverbs-27-12
 
-13 Take the garment of the one who became surety for a stranger;<br>if for a foreign woman, exact the pledge! ^proverbs-27-13
+13. Take the garment of the one who became surety for a stranger;<br>if for a foreign woman, exact the pledge! ^proverbs-27-13
 
-14 Those who greet their neighbor with a loud voice in the early morning,<br>a curse can be laid to their charge. ^proverbs-27-14
+14. Those who greet their neighbor with a loud voice in the early morning,<br>a curse can be laid to their charge. ^proverbs-27-14
 
-15 For a persistent leak on a rainy day<br>the match is a quarrelsome wife; ^proverbs-27-15
+15. For a persistent leak on a rainy day<br>the match is a quarrelsome wife; ^proverbs-27-15
 
-16 Whoever would hide her hides a stormwind<br>and cannot tell north from south. ^proverbs-27-16
+16. Whoever would hide her hides a stormwind<br>and cannot tell north from south. ^proverbs-27-16
 
-17 Iron is sharpened by iron;<br>one person sharpens another. ^proverbs-27-17
+17. Iron is sharpened by iron;<br>one person sharpens another. ^proverbs-27-17
 
-18 Those who tend a fig tree eat its fruit;<br>so those attentive to their master will be honored. ^proverbs-27-18
+18. Those who tend a fig tree eat its fruit;<br>so those attentive to their master will be honored. ^proverbs-27-18
 
-19 As face mirrors face in water,<br>so the heart reflects the person. ^proverbs-27-19
+19. As face mirrors face in water,<br>so the heart reflects the person. ^proverbs-27-19
 
-20 Sheol and Abaddon can never be satisfied;<br>so the eyes of mortals can never be satisfied. ^proverbs-27-20
+20. Sheol and Abaddon can never be satisfied;<br>so the eyes of mortals can never be satisfied. ^proverbs-27-20
 
-21 The crucible for silver, the furnace for gold,<br>so you must assay the praise you receive. ^proverbs-27-21
+21. The crucible for silver, the furnace for gold,<br>so you must assay the praise you receive. ^proverbs-27-21
 
-22 Though you pound fools with a pestle,<br>their folly never leaves them. ^proverbs-27-22
+22. Though you pound fools with a pestle,<br>their folly never leaves them. ^proverbs-27-22
 
-23 Take good care of your flocks,<br>give careful attention to your herds; ^proverbs-27-23
+23. Take good care of your flocks,<br>give careful attention to your herds; ^proverbs-27-23
 
-24 For wealth does not last forever,<br>nor even a crown from age to age. ^proverbs-27-24
+24. For wealth does not last forever,<br>nor even a crown from age to age. ^proverbs-27-24
 
-25 When the grass comes up and the new growth appears,<br>and the mountain greens are gathered in, ^proverbs-27-25
+25. When the grass comes up and the new growth appears,<br>and the mountain greens are gathered in, ^proverbs-27-25
 
-26 The lambs will provide you with clothing,<br>and the goats, the price of a field, ^proverbs-27-26
+26. The lambs will provide you with clothing,<br>and the goats, the price of a field, ^proverbs-27-26
 
-27 And there will be ample goat’s milk for your food,<br>food for your house, sustenance for your maidens. ^proverbs-27-27
+27. And there will be ample goat’s milk for your food,<br>food for your house, sustenance for your maidens. ^proverbs-27-27
 
 \* (27:4) Anger generally subsides with time but jealousy coolly calculates and plots revenge.
 

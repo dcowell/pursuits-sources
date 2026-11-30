@@ -22,43 +22,43 @@ description: Revelation, Chapter 17
 
 **Babylon the Great.**
 
-1 Then one of the seven angels who were holding the seven bowls came and said to me, “Come here. I will show you the judgment on the great harlot who lives near the many waters. ^revelation-17-1
+1. Then one of the seven angels who were holding the seven bowls came and said to me, “Come here. I will show you the judgment on the great harlot who lives near the many waters. ^revelation-17-1
 
-2 The kings of the earth have had intercourse with her, and the inhabitants of the earth became drunk on the wine of her harlotry.” ^revelation-17-2
+2. The kings of the earth have had intercourse with her, and the inhabitants of the earth became drunk on the wine of her harlotry.” ^revelation-17-2
 
-3 Then he carried me away in spirit to a deserted place where I saw a woman seated on a scarlet beast that was covered with blasphemous names, with seven heads and ten horns. ^revelation-17-3
+3. Then he carried me away in spirit to a deserted place where I saw a woman seated on a scarlet beast that was covered with blasphemous names, with seven heads and ten horns. ^revelation-17-3
 
-4 The woman was wearing purple and scarlet and adorned with gold, precious stones, and pearls. She held in her hand a gold cup that was filled with the abominable and sordid deeds of her harlotry. ^revelation-17-4
+4. The woman was wearing purple and scarlet and adorned with gold, precious stones, and pearls. She held in her hand a gold cup that was filled with the abominable and sordid deeds of her harlotry. ^revelation-17-4
 
-5 On her forehead was written a name, which is a mystery, “Babylon the great, the mother of harlots and of the abominations of the earth.” ^revelation-17-5
+5. On her forehead was written a name, which is a mystery, “Babylon the great, the mother of harlots and of the abominations of the earth.” ^revelation-17-5
 
-6 I saw that the woman was drunk on the blood of the holy ones and on the blood of the witnesses to Jesus. ^revelation-17-6
+6. I saw that the woman was drunk on the blood of the holy ones and on the blood of the witnesses to Jesus. ^revelation-17-6
 
 **Meaning of the Beast and Harlot.**When I saw her I was greatly amazed.
 
-7 The angel said to me, “Why are you amazed? I will explain to you the mystery of the woman and of the beast that carries her, the beast with the seven heads and the ten horns. ^revelation-17-7
+7. The angel said to me, “Why are you amazed? I will explain to you the mystery of the woman and of the beast that carries her, the beast with the seven heads and the ten horns. ^revelation-17-7
 
-8 The beast that you saw existed once but now exists no longer. It will come up from the abyss and is headed for destruction. The inhabitants of the earth whose names have not been written in the book of life from the foundation of the world shall be amazed when they see the beast, because it existed once but exists no longer, and yet it will come again. ^revelation-17-8
+8. The beast that you saw existed once but now exists no longer. It will come up from the abyss and is headed for destruction. The inhabitants of the earth whose names have not been written in the book of life from the foundation of the world shall be amazed when they see the beast, because it existed once but exists no longer, and yet it will come again. ^revelation-17-8
 
-9 Here is a clue for one who has wisdom. The seven heads represent seven hills upon which the woman sits. They also represent seven kings: ^revelation-17-9
+9. Here is a clue for one who has wisdom. The seven heads represent seven hills upon which the woman sits. They also represent seven kings: ^revelation-17-9
 
-10 five have already fallen, one still lives, and the last has not yet come, and when he comes he must remain only a short while. ^revelation-17-10
+10. five have already fallen, one still lives, and the last has not yet come, and when he comes he must remain only a short while. ^revelation-17-10
 
-11 The beast that existed once but exists no longer is an eighth king, but really belongs to the seven and is headed for destruction. ^revelation-17-11
+11. The beast that existed once but exists no longer is an eighth king, but really belongs to the seven and is headed for destruction. ^revelation-17-11
 
-12 The ten horns that you saw represent ten kings who have not yet been crowned; they will receive royal authority along with the beast for one hour. ^revelation-17-12
+12. The ten horns that you saw represent ten kings who have not yet been crowned; they will receive royal authority along with the beast for one hour. ^revelation-17-12
 
-13 They are of one mind and will give their power and authority to the beast. ^revelation-17-13
+13. They are of one mind and will give their power and authority to the beast. ^revelation-17-13
 
-14 They will fight with the Lamb, but the Lamb will conquer them, for he is Lord of lords and king of kings, and those with him are called, chosen, and faithful.” ^revelation-17-14
+14. They will fight with the Lamb, but the Lamb will conquer them, for he is Lord of lords and king of kings, and those with him are called, chosen, and faithful.” ^revelation-17-14
 
-15 Then he said to me, “The waters that you saw where the harlot lives represent large numbers of peoples, nations, and tongues. ^revelation-17-15
+15. Then he said to me, “The waters that you saw where the harlot lives represent large numbers of peoples, nations, and tongues. ^revelation-17-15
 
-16 The ten horns that you saw and the beast will hate the harlot; they will leave her desolate and naked; they will eat her flesh and consume her with fire. ^revelation-17-16
+16. The ten horns that you saw and the beast will hate the harlot; they will leave her desolate and naked; they will eat her flesh and consume her with fire. ^revelation-17-16
 
-17 For God has put it into their minds to carry out his purpose and to make them come to an agreement to give their kingdom to the beast until the words of God are accomplished. ^revelation-17-17
+17. For God has put it into their minds to carry out his purpose and to make them come to an agreement to give their kingdom to the beast until the words of God are accomplished. ^revelation-17-17
 
-18 The woman whom you saw represents the great city that has sovereignty over the kings of the earth.” ^revelation-17-18
+18. The woman whom you saw represents the great city that has sovereignty over the kings of the earth.” ^revelation-17-18
 
 \* (17:1] – [19:10) The punishment of Babylon is now described as a past event and, metaphorically, under the image of the great harlot who leads people astray into idolatry.
 

@@ -22,45 +22,45 @@ description: Hosea, Chapter 4
 
 ### Indictment of Israel
 
-1 Hear the word of the LORD, Israelites,<br>for the LORD has a dispute<br>with the inhabitants of the land:<br>There is no fidelity, no loyalty,<br>no knowledge of God in the land. ^hosea-04-1
+1. Hear the word of the LORD, Israelites,<br>for the LORD has a dispute<br>with the inhabitants of the land:<br>There is no fidelity, no loyalty,<br>no knowledge of God in the land. ^hosea-04-1
 
-2 Swearing, lying, murder,<br>stealing and [[adultery]] break out;<br>bloodshed follows bloodshed. ^hosea-04-2
+2. Swearing, lying, murder,<br>stealing and [[adultery]] break out;<br>bloodshed follows bloodshed. ^hosea-04-2
 
-3 Therefore the land dries up,<br>and everything that dwells in it languishes:<br>The beasts of the field,<br>the birds of the air,<br>and even the fish of the sea perish. ^hosea-04-3
+3. Therefore the land dries up,<br>and everything that dwells in it languishes:<br>The beasts of the field,<br>the birds of the air,<br>and even the fish of the sea perish. ^hosea-04-3
 
 ### Guilt of Priest and of People
 
-4 But let no one accuse, let no one rebuke;<br>with you is my dispute, priest! ^hosea-04-4
+4. But let no one accuse, let no one rebuke;<br>with you is my dispute, priest! ^hosea-04-4
 
-5 You will stumble in the day,<br>and the prophet will stumble with you at night;<br>I will make an end of your mother. ^hosea-04-5
+5. You will stumble in the day,<br>and the prophet will stumble with you at night;<br>I will make an end of your mother. ^hosea-04-5
 
-6 My people are ruined for lack of knowledge!<br>Since you have rejected knowledge,<br>I will reject you from serving as my priest;<br>Since you have forgotten the law of your God,<br>I will also forget your children. ^hosea-04-6
+6. My people are ruined for lack of knowledge!<br>Since you have rejected knowledge,<br>I will reject you from serving as my priest;<br>Since you have forgotten the law of your God,<br>I will also forget your children. ^hosea-04-6
 
-7 The more they multiplied, the more they sinned against me,<br>I will change their glory into shame. ^hosea-04-7
+7. The more they multiplied, the more they sinned against me,<br>I will change their glory into shame. ^hosea-04-7
 
-8 They feed on the sin of my people,<br>and are greedy for their iniquity. ^hosea-04-8
+8. They feed on the sin of my people,<br>and are greedy for their iniquity. ^hosea-04-8
 
-9 Like people, like priest:<br>I will punish them for their ways,<br>and repay them for their deeds. ^hosea-04-9
+9. Like people, like priest:<br>I will punish them for their ways,<br>and repay them for their deeds. ^hosea-04-9
 
-10 They will eat but not be satisfied,<br>they will promote prostitution but not increase,<br>Because they have abandoned the LORD,<br>devoting themselves ^hosea-04-10
+10. They will eat but not be satisfied,<br>they will promote prostitution but not increase,<br>Because they have abandoned the LORD,<br>devoting themselves ^hosea-04-10
 
-11 to prostitution.<br>Aged wine and new wine<br>take away understanding. ^hosea-04-11
+11. to prostitution.<br>Aged wine and new wine<br>take away understanding. ^hosea-04-11
 
-12 My people consult their piece of wood,<br>and their wand makes pronouncements for them,<br>For the spirit of prostitution has led them astray;<br>they prostitute themselves, forsaking their God. ^hosea-04-12
+12. My people consult their piece of wood,<br>and their wand makes pronouncements for them,<br>For the spirit of prostitution has led them astray;<br>they prostitute themselves, forsaking their God. ^hosea-04-12
 
-13 On the mountaintops they offer sacrifice<br>and on the hills they burn incense,<br>Beneath oak and poplar and terebinth,<br>because of their pleasant shade.<br>Therefore your daughters prostitute themselves,<br>and your daughters-in-law commit [[adultery]]. ^hosea-04-13
+13. On the mountaintops they offer sacrifice<br>and on the hills they burn incense,<br>Beneath oak and poplar and terebinth,<br>because of their pleasant shade.<br>Therefore your daughters prostitute themselves,<br>and your daughters-in-law commit [[adultery]]. ^hosea-04-13
 
-14 I will not punish your daughters for their prostitution,<br>nor your daughters-in-law for their [[adultery]],<br>Because the men themselves consort with prostitutes,<br>and with temple women they offer sacrifice!<br>Thus a people without understanding comes to ruin. ^hosea-04-14
+14. I will not punish your daughters for their prostitution,<br>nor your daughters-in-law for their [[adultery]],<br>Because the men themselves consort with prostitutes,<br>and with temple women they offer sacrifice!<br>Thus a people without understanding comes to ruin. ^hosea-04-14
 
-15 Though you prostitute yourself, Israel,<br>do not let Judah become guilty!<br>Do not come to Gilgal,<br>do not go up to Beth-aven,<br>do not swear, “As the Lord lives!” ^hosea-04-15
+15. Though you prostitute yourself, Israel,<br>do not let Judah become guilty!<br>Do not come to Gilgal,<br>do not go up to Beth-aven,<br>do not swear, “As the Lord lives!” ^hosea-04-15
 
-16 For like a stubborn cow,<br>Israel is stubborn;<br>Will the LORD now pasture them,<br>like lambs in a broad meadow? ^hosea-04-16
+16. For like a stubborn cow,<br>Israel is stubborn;<br>Will the LORD now pasture them,<br>like lambs in a broad meadow? ^hosea-04-16
 
-17 Ephraim is bound to idols,<br>let him alone! ^hosea-04-17
+17. Ephraim is bound to idols,<br>let him alone! ^hosea-04-17
 
-18 When their drinking is over,<br>they give themselves to prostitution;<br>they love shame more than their honor. ^hosea-04-18
+18. When their drinking is over,<br>they give themselves to prostitution;<br>they love shame more than their honor. ^hosea-04-18
 
-19 A wind has bound them up in its wings;<br>they shall be ashamed because of their altars. ^hosea-04-19
+19. A wind has bound them up in its wings;<br>they shall be ashamed because of their altars. ^hosea-04-19
 
 \* (4:1] – [3) The introduction to the oracles (chaps. [4] – [11]) which begin with “Hear the word of the Lord” ([4:1]) and end with “oracle of the Lord” ([11:11]).
 

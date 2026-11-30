@@ -22,67 +22,67 @@ description: Isaiah, Chapter 28
 
 ### The Fate of Samaria
 
-1 Ah! majestic garland<br>of the drunkards of Ephraim,<br>Fading blooms of his glorious beauty,<br>at the head of the fertile valley,<br>upon those stupefied with wine. ^isaiah-28-1
+1. Ah! majestic garland<br>of the drunkards of Ephraim,<br>Fading blooms of his glorious beauty,<br>at the head of the fertile valley,<br>upon those stupefied with wine. ^isaiah-28-1
 
-2 See, the LORD has a strong one, a mighty one,<br>who, like an onslaught of hail, a destructive storm,<br>Like a flood of water, great and overflowing,<br>levels to the ground with violence; ^isaiah-28-2
+2. See, the LORD has a strong one, a mighty one,<br>who, like an onslaught of hail, a destructive storm,<br>Like a flood of water, great and overflowing,<br>levels to the ground with violence; ^isaiah-28-2
 
-3 With feet that will trample<br>the majestic garland of the drunkards of Ephraim. ^isaiah-28-3
+3. With feet that will trample<br>the majestic garland of the drunkards of Ephraim. ^isaiah-28-3
 
-4 The fading blooms of his glorious beauty<br>at the head of the fertile valley<br>Will be like an early fig before summer:<br>whoever sees it,<br>swallows it as soon as it is in hand. ^isaiah-28-4
+4. The fading blooms of his glorious beauty<br>at the head of the fertile valley<br>Will be like an early fig before summer:<br>whoever sees it,<br>swallows it as soon as it is in hand. ^isaiah-28-4
 
-5 On that day the LORD of hosts<br>will be a glorious crown<br>And a brilliant diadem<br>for the remnant of his people, ^isaiah-28-5
+5. On that day the LORD of hosts<br>will be a glorious crown<br>And a brilliant diadem<br>for the remnant of his people, ^isaiah-28-5
 
-6 A spirit of judgment<br>for the one who sits in judgment,<br>And strength for those<br>who turn back the battle at the gate. ^isaiah-28-6
+6. A spirit of judgment<br>for the one who sits in judgment,<br>And strength for those<br>who turn back the battle at the gate. ^isaiah-28-6
 
 ### Against Judah
 
-7 But these also stagger from wine<br>and stumble from strong drink:<br>Priest and prophet stagger from strong drink,<br>overpowered by wine;<br>They are confused by strong drink,<br>they stagger in their visions,<br>they totter when giving judgment. ^isaiah-28-7
+7. But these also stagger from wine<br>and stumble from strong drink:<br>Priest and prophet stagger from strong drink,<br>overpowered by wine;<br>They are confused by strong drink,<br>they stagger in their visions,<br>they totter when giving judgment. ^isaiah-28-7
 
-8 Yes, all the tables<br>are covered with vomit,<br>with filth, and no place left clean. ^isaiah-28-8
+8. Yes, all the tables<br>are covered with vomit,<br>with filth, and no place left clean. ^isaiah-28-8
 
-9 “To whom would he impart knowledge?<br>To whom would he convey the message?<br>To those just weaned from milk,<br>those weaned from the breast? ^isaiah-28-9
+9. “To whom would he impart knowledge?<br>To whom would he convey the message?<br>To those just weaned from milk,<br>those weaned from the breast? ^isaiah-28-9
 
-10 For he says,<br>‘Command on command, command on command,<br>rule on rule, rule on rule,<br>here a little, there a little!’” ^isaiah-28-10
+10. For he says,<br>‘Command on command, command on command,<br>rule on rule, rule on rule,<br>here a little, there a little!’” ^isaiah-28-10
 
-11 Yes, with stammering lips and in a strange language<br>he will speak to this people, ^isaiah-28-11
+11. Yes, with stammering lips and in a strange language<br>he will speak to this people, ^isaiah-28-11
 
-12 to whom he said:<br>“This is the resting place,<br>give rest to the weary;<br>And this is the place of repose”—<br>but they refused to hear. ^isaiah-28-12
+12. to whom he said:<br>“This is the resting place,<br>give rest to the weary;<br>And this is the place of repose”—<br>but they refused to hear. ^isaiah-28-12
 
-13 So for them the word of the LORD shall be:<br>“Command on command, command on command,<br>Rule on rule, rule on rule,<br>here a little, there a little!”<br>So that when they walk, they shall stumble backward,<br>broken, ensnared, and captured. ^isaiah-28-13
+13. So for them the word of the LORD shall be:<br>“Command on command, command on command,<br>Rule on rule, rule on rule,<br>here a little, there a little!”<br>So that when they walk, they shall stumble backward,<br>broken, ensnared, and captured. ^isaiah-28-13
 
-14 Therefore, hear the word of the LORD, you scoffers,<br>who rule this people in Jerusalem: ^isaiah-28-14
+14. Therefore, hear the word of the LORD, you scoffers,<br>who rule this people in Jerusalem: ^isaiah-28-14
 
-15 You have declared, “We have made a covenant with death,<br>with Sheol we have made a pact;<br>When the raging flood passes through,<br>it will not reach us;<br>For we have made lies our refuge,<br>and in falsehood we have found a hiding place,”— ^isaiah-28-15
+15. You have declared, “We have made a covenant with death,<br>with Sheol we have made a pact;<br>When the raging flood passes through,<br>it will not reach us;<br>For we have made lies our refuge,<br>and in falsehood we have found a hiding place,”— ^isaiah-28-15
 
-16 Therefore, thus says the Lord G OD:<br>See, I am laying a stone in Zion,<br>a stone that has been tested,<br>A precious cornerstone as a sure foundation;<br>whoever puts faith in it will not waver. ^isaiah-28-16
+16. Therefore, thus says the Lord G OD:<br>See, I am laying a stone in Zion,<br>a stone that has been tested,<br>A precious cornerstone as a sure foundation;<br>whoever puts faith in it will not waver. ^isaiah-28-16
 
-17 I will make judgment a measuring line,<br>and justice a level.—<br>Hail shall sweep away the refuge of lies,<br>and waters shall flood the hiding place. ^isaiah-28-17
+17. I will make judgment a measuring line,<br>and justice a level.—<br>Hail shall sweep away the refuge of lies,<br>and waters shall flood the hiding place. ^isaiah-28-17
 
-18 Your covenant with death shall be canceled<br>and your pact with Sheol shall not stand.<br>When the raging flood passes through,<br>you shall be beaten down by it. ^isaiah-28-18
+18. Your covenant with death shall be canceled<br>and your pact with Sheol shall not stand.<br>When the raging flood passes through,<br>you shall be beaten down by it. ^isaiah-28-18
 
-19 Whenever it passes, it shall seize you;<br>morning after morning it shall pass,<br>by day and by night.<br>Sheer terror<br>to impart the message! ^isaiah-28-19
+19. Whenever it passes, it shall seize you;<br>morning after morning it shall pass,<br>by day and by night.<br>Sheer terror<br>to impart the message! ^isaiah-28-19
 
-20 For the bed shall be too short to stretch out in,<br>and the cover too narrow to wrap in. ^isaiah-28-20
+20. For the bed shall be too short to stretch out in,<br>and the cover too narrow to wrap in. ^isaiah-28-20
 
-21 For the LORD shall rise up as on Mount Perazim,<br>bestir himself as in the Valley of Gibeon,<br>To carry out his work—strange his work!<br>to perform his deed—alien his deed! ^isaiah-28-21
+21. For the LORD shall rise up as on Mount Perazim,<br>bestir himself as in the Valley of Gibeon,<br>To carry out his work—strange his work!<br>to perform his deed—alien his deed! ^isaiah-28-21
 
-22 Now, cease scoffing,<br>lest your bonds be tightened,<br>For I have heard a decree of destruction<br>from the Lord, the G OD of hosts,<br>for the whole land. ^isaiah-28-22
+22. Now, cease scoffing,<br>lest your bonds be tightened,<br>For I have heard a decree of destruction<br>from the Lord, the G OD of hosts,<br>for the whole land. ^isaiah-28-22
 
 ### The Parable of the Farmer
 
-23 Give ear and hear my voice,<br>pay attention and hear my word: ^isaiah-28-23
+23. Give ear and hear my voice,<br>pay attention and hear my word: ^isaiah-28-23
 
-24 Is the plowman forever plowing in order to sow,<br>always loosening and harrowing the field? ^isaiah-28-24
+24. Is the plowman forever plowing in order to sow,<br>always loosening and harrowing the field? ^isaiah-28-24
 
-25 When he has leveled the surface,<br>does he not scatter caraway and sow cumin,<br>Put in wheat and barley,<br>with spelt as its border? ^isaiah-28-25
+25. When he has leveled the surface,<br>does he not scatter caraway and sow cumin,<br>Put in wheat and barley,<br>with spelt as its border? ^isaiah-28-25
 
-26 His God has taught him this rule,<br>he has instructed him. ^isaiah-28-26
+26. His God has taught him this rule,<br>he has instructed him. ^isaiah-28-26
 
-27 For caraway is not threshed with a sledge,<br>nor does a cartwheel roll over cumin.<br>But caraway is beaten out with a staff,<br>and cumin with a rod. ^isaiah-28-27
+27. For caraway is not threshed with a sledge,<br>nor does a cartwheel roll over cumin.<br>But caraway is beaten out with a staff,<br>and cumin with a rod. ^isaiah-28-27
 
-28 Grain is crushed for bread, but not forever;<br>though he thresh it thoroughly,<br>and drive his cartwheel and horses over it,<br>he does not pulverize it. ^isaiah-28-28
+28. Grain is crushed for bread, but not forever;<br>though he thresh it thoroughly,<br>and drive his cartwheel and horses over it,<br>he does not pulverize it. ^isaiah-28-28
 
-29 This too comes from the LORD of hosts;<br>wonderful is his counsel and great his wisdom. ^isaiah-28-29
+29. This too comes from the LORD of hosts;<br>wonderful is his counsel and great his wisdom. ^isaiah-28-29
 
 \* (28:1] – [6) These verses once constituted an independent oracle against the Northern Kingdom, probably originally spoken during the time between its overthrow by Assyria in 732 and its destruction in 722/721. Isaiah has reused them as an introduction to his oracle against Judah (vv. [7] – [22]), because the leaders of Judah were guilty of the same excesses that had once marked Ephraim’s leadership.
 

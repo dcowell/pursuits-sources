@@ -22,75 +22,75 @@ description: 1 Kings, Chapter 5
 
 **Solomon’s Riches: International Affairs.**
 
-1 Solomon ruled over all the kingdoms from the River to the land of the Philistines, down to the border of Egypt; they paid Solomon tribute and served him as long as he lived. ^1-kings-05-1
+1. Solomon ruled over all the kingdoms from the River to the land of the Philistines, down to the border of Egypt; they paid Solomon tribute and served him as long as he lived. ^1-kings-05-1
 
-2 Solomon’s provisions for each day were thirty kors of fine flour, sixty kors of meal, ^1-kings-05-2
+2. Solomon’s provisions for each day were thirty kors of fine flour, sixty kors of meal, ^1-kings-05-2
 
-3 ten fatted oxen, twenty pasture-fed oxen, and a hundred sheep, not counting harts, gazelles, roebucks, and fatted fowl. ^1-kings-05-3
+3. ten fatted oxen, twenty pasture-fed oxen, and a hundred sheep, not counting harts, gazelles, roebucks, and fatted fowl. ^1-kings-05-3
 
-4 He had dominion over all the land west of the River, from Tiphsah to Gaza, and all its kings, and he had peace on all his borders round about. ^1-kings-05-4
+4. He had dominion over all the land west of the River, from Tiphsah to Gaza, and all its kings, and he had peace on all his borders round about. ^1-kings-05-4
 
-5 Thus Judah and Israel lived in security, everyone under their own vine and fig tree from Dan to Beer-sheba, as long as Solomon lived. ^1-kings-05-5
+5. Thus Judah and Israel lived in security, everyone under their own vine and fig tree from Dan to Beer-sheba, as long as Solomon lived. ^1-kings-05-5
 
 **Solomon’s Riches: Chariots and Horses.**
 
-6 Solomon had forty thousand stalls for horses for chariots and twelve thousand horsemen. ^1-kings-05-6
+6. Solomon had forty thousand stalls for horses for chariots and twelve thousand horsemen. ^1-kings-05-6
 
-7 The governors, one for each month, provided food for King Solomon and for all the guests at King Solomon’s table. They left nothing unprovided. ^1-kings-05-7
+7. The governors, one for each month, provided food for King Solomon and for all the guests at King Solomon’s table. They left nothing unprovided. ^1-kings-05-7
 
-8 For the chariot horses and draft animals also, each brought his quota of barley and straw to the required place. ^1-kings-05-8
+8. For the chariot horses and draft animals also, each brought his quota of barley and straw to the required place. ^1-kings-05-8
 
 **Solomon’s Renown.**
 
-9 Moreover, God gave Solomon wisdom, exceptional understanding, and knowledge, as vast as the sand on the seashore. ^1-kings-05-9
+9. Moreover, God gave Solomon wisdom, exceptional understanding, and knowledge, as vast as the sand on the seashore. ^1-kings-05-9
 
-10 Solomon’s wisdom surpassed that of all the peoples of the East and all the wisdom of Egypt. ^1-kings-05-10
+10. Solomon’s wisdom surpassed that of all the peoples of the East and all the wisdom of Egypt. ^1-kings-05-10
 
-11 He was wiser than anyone else—wiser than Ethan the Ezrahite, or Heman, Chalcol, and Darda, the musicians—and his fame spread throughout the neighboring peoples. ^1-kings-05-11
+11. He was wiser than anyone else—wiser than Ethan the Ezrahite, or Heman, Chalcol, and Darda, the musicians—and his fame spread throughout the neighboring peoples. ^1-kings-05-11
 
-12 Solomon also uttered three thousand proverbs, and his songs numbered a thousand and five. ^1-kings-05-12
+12. Solomon also uttered three thousand proverbs, and his songs numbered a thousand and five. ^1-kings-05-12
 
-13 He spoke of plants, from the cedar on Lebanon to the hyssop growing out of the wall, and he spoke about beasts, birds, reptiles, and fishes. ^1-kings-05-13
+13. He spoke of plants, from the cedar on Lebanon to the hyssop growing out of the wall, and he spoke about beasts, birds, reptiles, and fishes. ^1-kings-05-13
 
-14 People from all nations came to hear Solomon’s wisdom, sent by all the kings of the earth who had heard of his wisdom. ^1-kings-05-14
+14. People from all nations came to hear Solomon’s wisdom, sent by all the kings of the earth who had heard of his wisdom. ^1-kings-05-14
 
 **Preparations for the Temple.**
 
-15 When Hiram, king of Tyre, heard that Solomon had been anointed king in place of his father, he sent an embassy to him; for Hiram had always been David’s friend. ^1-kings-05-15
+15. When Hiram, king of Tyre, heard that Solomon had been anointed king in place of his father, he sent an embassy to him; for Hiram had always been David’s friend. ^1-kings-05-15
 
-16 Solomon sent back this message to Hiram: ^1-kings-05-16
+16. Solomon sent back this message to Hiram: ^1-kings-05-16
 
-17 “You know that David my father, because of the wars that beset him, could not build a house for the name of the LORD his God until such time as the LORD should put his enemies under the soles of his feet. ^1-kings-05-17
+17. “You know that David my father, because of the wars that beset him, could not build a house for the name of the LORD his God until such time as the LORD should put his enemies under the soles of his feet. ^1-kings-05-17
 
-18 But now the LORD, my God, has given me rest on all sides, without adversary or misfortune. ^1-kings-05-18
+18. But now the LORD, my God, has given me rest on all sides, without adversary or misfortune. ^1-kings-05-18
 
-19 So I intend to build a house for the name of the LORD, my God, as the LORD said to David my father: Your son whom I will put upon your throne in your place shall build the house for my name. ^1-kings-05-19
+19. So I intend to build a house for the name of the LORD, my God, as the LORD said to David my father: Your son whom I will put upon your throne in your place shall build the house for my name. ^1-kings-05-19
 
-20 Give orders, then, to have cedars from the Lebanon cut down for me. My servants shall accompany yours, and I will pay you whatever you say for your servants’ wages. For you know that there is no one among us who is skilled in cutting timber like the Sidonians.” ^1-kings-05-20
+20. Give orders, then, to have cedars from the Lebanon cut down for me. My servants shall accompany yours, and I will pay you whatever you say for your servants’ wages. For you know that there is no one among us who is skilled in cutting timber like the Sidonians.” ^1-kings-05-20
 
-21 When Hiram had heard the words of Solomon, he was overjoyed, and said, “Blessed be the LORD this day, who has given David a wise son over this numerous people.” ^1-kings-05-21
+21. When Hiram had heard the words of Solomon, he was overjoyed, and said, “Blessed be the LORD this day, who has given David a wise son over this numerous people.” ^1-kings-05-21
 
-22 Hiram then sent word to Solomon, “I have heard the proposal you sent me, and I will provide all the cedars and fir trees you desire. ^1-kings-05-22
+22. Hiram then sent word to Solomon, “I have heard the proposal you sent me, and I will provide all the cedars and fir trees you desire. ^1-kings-05-22
 
-23 My servants shall bring them down from the Lebanon to the sea, and I will arrange them into rafts in the sea and bring them wherever you say. There I will break up the rafts, and you shall take the lumber. You, for your part, shall furnish the provisions I desire for my household.” ^1-kings-05-23
+23. My servants shall bring them down from the Lebanon to the sea, and I will arrange them into rafts in the sea and bring them wherever you say. There I will break up the rafts, and you shall take the lumber. You, for your part, shall furnish the provisions I desire for my household.” ^1-kings-05-23
 
-24 So Hiram continued to provide Solomon with all the cedars and fir trees he desired, ^1-kings-05-24
+24. So Hiram continued to provide Solomon with all the cedars and fir trees he desired, ^1-kings-05-24
 
-25 while Solomon gave Hiram twenty thousand kors of wheat to provide for his household, and twenty kors of hand-pressed oil. Solomon gave Hiram all this every year. ^1-kings-05-25
+25. while Solomon gave Hiram twenty thousand kors of wheat to provide for his household, and twenty kors of hand-pressed oil. Solomon gave Hiram all this every year. ^1-kings-05-25
 
-26 The LORD gave Solomon wisdom as he promised him. So there was peace between Hiram and Solomon, and the two of them made a covenant. ^1-kings-05-26
+26. The LORD gave Solomon wisdom as he promised him. So there was peace between Hiram and Solomon, and the two of them made a covenant. ^1-kings-05-26
 
-27 King Solomon raised thirty thousand forced laborers from all Israel. ^1-kings-05-27
+27. King Solomon raised thirty thousand forced laborers from all Israel. ^1-kings-05-27
 
-28 He sent them to the Lebanon for a month in relays of ten thousand, so that they spent one month in the Lebanon and two months at home. Adoniram was in charge of the forced labor. ^1-kings-05-28
+28. He sent them to the Lebanon for a month in relays of ten thousand, so that they spent one month in the Lebanon and two months at home. Adoniram was in charge of the forced labor. ^1-kings-05-28
 
-29 Solomon had seventy thousand carriers and eighty thousand stonecutters in the mountain, ^1-kings-05-29
+29. Solomon had seventy thousand carriers and eighty thousand stonecutters in the mountain, ^1-kings-05-29
 
-30 in addition to three thousand three hundred overseers answerable to Solomon, who were in charge of the work and directed the people engaged in the work. ^1-kings-05-30
+30. in addition to three thousand three hundred overseers answerable to Solomon, who were in charge of the work and directed the people engaged in the work. ^1-kings-05-30
 
-31 By order of the king, fine, large blocks of stone were quarried to give the house a foundation of hewn stone. ^1-kings-05-31
+31. By order of the king, fine, large blocks of stone were quarried to give the house a foundation of hewn stone. ^1-kings-05-31
 
-32 Solomon’s and Hiram’s builders, along with others from Gebal, shaped them, and prepared the wood and stones for building the house. ^1-kings-05-32
+32. Solomon’s and Hiram’s builders, along with others from Gebal, shaped them, and prepared the wood and stones for building the house. ^1-kings-05-32
 
 \* (5:1] – [32]\] This translation follows the numeration of the Hebrew Bible, rather than the Vulgate; in many English translations, [5:1] – [14] is 4:21–34, and [5:15] is 5:1.
 

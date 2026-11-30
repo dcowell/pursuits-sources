@@ -22,105 +22,105 @@ description: Matthew, Chapter 22
 
 **The Parable of the Wedding Feast.**
 
-1 Jesus again in reply spoke to them in parables, saying, ^matthew-22-1
+1. Jesus again in reply spoke to them in parables, saying, ^matthew-22-1
 
-2 “The kingdom of heaven may be likened to a king who gave a wedding feast for his son. ^matthew-22-2
+2. “The kingdom of heaven may be likened to a king who gave a wedding feast for his son. ^matthew-22-2
 
-3 He dispatched his servants to summon the invited guests to the feast, but they refused to come. ^matthew-22-3
+3. He dispatched his servants to summon the invited guests to the feast, but they refused to come. ^matthew-22-3
 
-4 A second time he sent other servants, saying, ‘Tell those invited: “Behold, I have prepared my banquet, my calves and fattened cattle are killed, and everything is ready; come to the feast.”’ ^matthew-22-4
+4. A second time he sent other servants, saying, ‘Tell those invited: “Behold, I have prepared my banquet, my calves and fattened cattle are killed, and everything is ready; come to the feast.”’ ^matthew-22-4
 
-5 Some ignored the invitation and went away, one to his farm, another to his business. ^matthew-22-5
+5. Some ignored the invitation and went away, one to his farm, another to his business. ^matthew-22-5
 
-6 The rest laid hold of his servants, mistreated them, and killed them. ^matthew-22-6
+6. The rest laid hold of his servants, mistreated them, and killed them. ^matthew-22-6
 
-7 The king was enraged and sent his troops, destroyed those murderers, and burned their city. ^matthew-22-7
+7. The king was enraged and sent his troops, destroyed those murderers, and burned their city. ^matthew-22-7
 
-8 Then he said to his servants, ‘The feast is ready, but those who were invited were not worthy to come. ^matthew-22-8
+8. Then he said to his servants, ‘The feast is ready, but those who were invited were not worthy to come. ^matthew-22-8
 
-9 Go out, therefore, into the main roads and invite to the feast whomever you find.’ ^matthew-22-9
+9. Go out, therefore, into the main roads and invite to the feast whomever you find.’ ^matthew-22-9
 
-10 The servants went out into the streets and gathered all they found, bad and good alike, and the hall was filled with guests. ^matthew-22-10
+10. The servants went out into the streets and gathered all they found, bad and good alike, and the hall was filled with guests. ^matthew-22-10
 
-11 But when the king came in to meet the guests he saw a man there not dressed in a wedding garment. ^matthew-22-11
+11. But when the king came in to meet the guests he saw a man there not dressed in a wedding garment. ^matthew-22-11
 
-12 He said to him, ‘My friend, how is it that you came in here without a wedding garment?’ But he was reduced to silence. ^matthew-22-12
+12. He said to him, ‘My friend, how is it that you came in here without a wedding garment?’ But he was reduced to silence. ^matthew-22-12
 
-13 Then the king said to his attendants, ‘Bind his hands and feet, and cast him into the darkness outside, where there will be wailing and grinding of teeth.’ ^matthew-22-13
+13. Then the king said to his attendants, ‘Bind his hands and feet, and cast him into the darkness outside, where there will be wailing and grinding of teeth.’ ^matthew-22-13
 
-14 Many are invited, but few are chosen.” ^matthew-22-14
+14. Many are invited, but few are chosen.” ^matthew-22-14
 
 **Paying Taxes to the Emperor.**
 
-15 Then the Pharisees went off and plotted how they might entrap him in speech. ^matthew-22-15
+15. Then the Pharisees went off and plotted how they might entrap him in speech. ^matthew-22-15
 
-16 They sent their disciples to him, with the Herodians, saying, “Teacher, we know that you are a truthful man and that you teach the way of God in accordance with the truth. And you are not concerned with anyone’s opinion, for you do not regard a person’s status. ^matthew-22-16
+16. They sent their disciples to him, with the Herodians, saying, “Teacher, we know that you are a truthful man and that you teach the way of God in accordance with the truth. And you are not concerned with anyone’s opinion, for you do not regard a person’s status. ^matthew-22-16
 
-17 Tell us, then, what is your opinion: Is it lawful to pay the census tax to Caesar or not?” ^matthew-22-17
+17. Tell us, then, what is your opinion: Is it lawful to pay the census tax to Caesar or not?” ^matthew-22-17
 
-18 Knowing their malice, Jesus said, “Why are you testing me, you hypocrites? ^matthew-22-18
+18. Knowing their malice, Jesus said, “Why are you testing me, you hypocrites? ^matthew-22-18
 
-19 Show me the coin that pays the census tax.” Then they handed him the Roman coin. ^matthew-22-19
+19. Show me the coin that pays the census tax.” Then they handed him the Roman coin. ^matthew-22-19
 
-20 He said to them, “Whose image is this and whose inscription?” ^matthew-22-20
+20. He said to them, “Whose image is this and whose inscription?” ^matthew-22-20
 
-21 They replied, “Caesar’s.” At that he said to them, “Then repay to Caesar what belongs to Caesar and to God what belongs to God.” ^matthew-22-21
+21. They replied, “Caesar’s.” At that he said to them, “Then repay to Caesar what belongs to Caesar and to God what belongs to God.” ^matthew-22-21
 
-22 When they heard this they were amazed, and leaving him they went away. ^matthew-22-22
+22. When they heard this they were amazed, and leaving him they went away. ^matthew-22-22
 
 **The Question About the Resurrection.**
 
-23 On that day Sadducees approached him, saying that there is no resurrection. They put this question to him, ^matthew-22-23
+23. On that day Sadducees approached him, saying that there is no resurrection. They put this question to him, ^matthew-22-23
 
-24 saying, “Teacher, Moses said, ‘If a man dies without children, his brother shall marry his wife and raise up descendants for his brother.’ ^matthew-22-24
+24. saying, “Teacher, Moses said, ‘If a man dies without children, his brother shall marry his wife and raise up descendants for his brother.’ ^matthew-22-24
 
-25 Now there were seven brothers among us. The first married and died and, having no descendants, left his wife to his brother. ^matthew-22-25
+25. Now there were seven brothers among us. The first married and died and, having no descendants, left his wife to his brother. ^matthew-22-25
 
-26 The same happened with the second and the third, through all seven. ^matthew-22-26
+26. The same happened with the second and the third, through all seven. ^matthew-22-26
 
-27 Finally the woman died. ^matthew-22-27
+27. Finally the woman died. ^matthew-22-27
 
-28 Now at the resurrection, of the seven, whose wife will she be? For they all had been married to her.” ^matthew-22-28
+28. Now at the resurrection, of the seven, whose wife will she be? For they all had been married to her.” ^matthew-22-28
 
-29 Jesus said to them in reply, “You are misled because you do not know the scriptures or the power of God. ^matthew-22-29
+29. Jesus said to them in reply, “You are misled because you do not know the scriptures or the power of God. ^matthew-22-29
 
-30 At the resurrection they neither marry nor are given in marriage but are like the angels in heaven. ^matthew-22-30
+30. At the resurrection they neither marry nor are given in marriage but are like the angels in heaven. ^matthew-22-30
 
-31 And concerning the resurrection of the dead, have you not read what was said to you by God, ^matthew-22-31
+31. And concerning the resurrection of the dead, have you not read what was said to you by God, ^matthew-22-31
 
-32 ‘I am the God of [[abraham|Abraham]], the God of Isaac, and the God of Jacob’? He is not the God of the dead but of the living.” ^matthew-22-32
+32. ‘I am the God of [[abraham|Abraham]], the God of Isaac, and the God of Jacob’? He is not the God of the dead but of the living.” ^matthew-22-32
 
-33 When the crowds heard this, they were astonished at his teaching. ^matthew-22-33
+33. When the crowds heard this, they were astonished at his teaching. ^matthew-22-33
 
 **The Greatest Commandment.**
 
-34 When the Pharisees heard that he had silenced the Sadducees, they gathered together, ^matthew-22-34
+34. When the Pharisees heard that he had silenced the Sadducees, they gathered together, ^matthew-22-34
 
-35 and one of them \[a scholar of the law\] tested him by asking, ^matthew-22-35
+35. and one of them \[a scholar of the law\] tested him by asking, ^matthew-22-35
 
-36 “Teacher, which commandment in the law is the greatest?” ^matthew-22-36
+36. “Teacher, which commandment in the law is the greatest?” ^matthew-22-36
 
-37 He said to him, “You shall love the Lord, your God, with all your heart, with all your soul, and with all your mind. ^matthew-22-37
+37. He said to him, “You shall love the Lord, your God, with all your heart, with all your soul, and with all your mind. ^matthew-22-37
 
-38 This is the greatest and the first commandment. ^matthew-22-38
+38. This is the greatest and the first commandment. ^matthew-22-38
 
-39 The second is like it: You shall love your neighbor as yourself. ^matthew-22-39
+39. The second is like it: You shall love your neighbor as yourself. ^matthew-22-39
 
-40 The whole law and the prophets depend on these two commandments.” ^matthew-22-40
+40. The whole law and the prophets depend on these two commandments.” ^matthew-22-40
 
 **The Question About David’s Son.**
 
-41 While the Pharisees were gathered together, Jesus questioned them, ^matthew-22-41
+41. While the Pharisees were gathered together, Jesus questioned them, ^matthew-22-41
 
-42 saying, “What is your opinion about the Messiah? Whose son is he?” They replied, “David’s.” ^matthew-22-42
+42. saying, “What is your opinion about the Messiah? Whose son is he?” They replied, “David’s.” ^matthew-22-42
 
-43 He said to them, “How, then, does David, inspired by the Spirit, call him ‘lord,’ saying: ^matthew-22-43
+43. He said to them, “How, then, does David, inspired by the Spirit, call him ‘lord,’ saying: ^matthew-22-43
 
-44 ‘The Lord said to my lord,<br>“Sit at my right hand<br>until I place your enemies under your feet”’? ^matthew-22-44
+44. ‘The Lord said to my lord,<br>“Sit at my right hand<br>until I place your enemies under your feet”’? ^matthew-22-44
 
-45 If David calls him ‘lord,’ how can he be his son?” ^matthew-22-45
+45. If David calls him ‘lord,’ how can he be his son?” ^matthew-22-45
 
-46 No one was able to answer him a word, nor from that day on did anyone dare to ask him any more questions. ^matthew-22-46
+46. No one was able to answer him a word, nor from that day on did anyone dare to ask him any more questions. ^matthew-22-46
 
 ---
 

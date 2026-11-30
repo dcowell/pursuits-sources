@@ -18,62 +18,62 @@ description: Deuteronomy, Chapter 6
 
 # Deuteronomy, Chapter 6
 
-1 This then is the commandment, the statutes and the ordinances, which the LORD, your God, has commanded that you be taught to observe in the land you are about to cross into to possess, ^deuteronomy-06-1
+1. This then is the commandment, the statutes and the ordinances, which the LORD, your God, has commanded that you be taught to observe in the land you are about to cross into to possess, ^deuteronomy-06-1
 
-2 so that you, that is, you, your child, and your grandchild, may fear the LORD, your God, by keeping, as long as you live, all his statutes and commandments which I enjoin on you, and thus have long life. ^deuteronomy-06-2
+2. so that you, that is, you, your child, and your grandchild, may fear the LORD, your God, by keeping, as long as you live, all his statutes and commandments which I enjoin on you, and thus have long life. ^deuteronomy-06-2
 
-3 Hear then, Israel, and be careful to observe them, that it may go well with you and that you may increase greatly; for the LORD, the God of your ancestors, promised you a land flowing with milk and honey. ^deuteronomy-06-3
+3. Hear then, Israel, and be careful to observe them, that it may go well with you and that you may increase greatly; for the LORD, the God of your ancestors, promised you a land flowing with milk and honey. ^deuteronomy-06-3
 
 **The Great Commandment.**
 
-4 Hear, O Israel!* The LORD is our God, the LORD alone! ^deuteronomy-06-4
+4. Hear, O Israel!* The LORD is our God, the LORD alone! ^deuteronomy-06-4
 
-5 Therefore, you shall love the LORD, your God, with your whole heart, and with your whole being, and with your whole strength. ^deuteronomy-06-5
+5. Therefore, you shall love the LORD, your God, with your whole heart, and with your whole being, and with your whole strength. ^deuteronomy-06-5
 
-6 Take to heart these words which I command you today. ^deuteronomy-06-6
+6. Take to heart these words which I command you today. ^deuteronomy-06-6
 
-7 Keep repeating them to your children. Recite them when you are at home and when you are away, when you lie down and when you get up. ^deuteronomy-06-7
+7. Keep repeating them to your children. Recite them when you are at home and when you are away, when you lie down and when you get up. ^deuteronomy-06-7
 
-8 Bind them on your arm as a sign* and let them be as a pendant on your forehead. ^deuteronomy-06-8
+8. Bind them on your arm as a sign* and let them be as a pendant on your forehead. ^deuteronomy-06-8
 
-9 Write them on the doorposts of your houses and on your gates. ^deuteronomy-06-9
+9. Write them on the doorposts of your houses and on your gates. ^deuteronomy-06-9
 
 **Fidelity in Prosperity.**
 
-10 When the LORD, your God, brings you into the land which he swore to your ancestors, to Abraham, Isaac, and Jacob, that he would give you, a land with fine, large cities that you did not build, ^deuteronomy-06-10
+10. When the LORD, your God, brings you into the land which he swore to your ancestors, to Abraham, Isaac, and Jacob, that he would give you, a land with fine, large cities that you did not build, ^deuteronomy-06-10
 
-11 with houses full of goods of all sorts that you did not garner, with cisterns that you did not dig, with vineyards and olive groves that you did not plant; and when, therefore, you eat and are satisfied, ^deuteronomy-06-11
+11. with houses full of goods of all sorts that you did not garner, with cisterns that you did not dig, with vineyards and olive groves that you did not plant; and when, therefore, you eat and are satisfied, ^deuteronomy-06-11
 
-12 be careful not to forget the LORD, who brought you out of the land of Egypt, that house of slavery. ^deuteronomy-06-12
+12. be careful not to forget the LORD, who brought you out of the land of Egypt, that house of slavery. ^deuteronomy-06-12
 
-13 The LORD, your God, shall you fear; him shall you serve,* and by his name shall you swear. ^deuteronomy-06-13
+13. The LORD, your God, shall you fear; him shall you serve,* and by his name shall you swear. ^deuteronomy-06-13
 
-14 You shall not go after other gods, any of the gods of the surrounding peoples— ^deuteronomy-06-14
+14. You shall not go after other gods, any of the gods of the surrounding peoples— ^deuteronomy-06-14
 
-15 for the LORD, your God who is in your midst, is a passionate God—lest the anger of the LORD, your God, flare up against you and he destroy you from upon the land. ^deuteronomy-06-15
+15. for the LORD, your God who is in your midst, is a passionate God—lest the anger of the LORD, your God, flare up against you and he destroy you from upon the land. ^deuteronomy-06-15
 
-16 You shall not put the LORD, your God, to the test, as you did at Massah. ^deuteronomy-06-16
+16. You shall not put the LORD, your God, to the test, as you did at Massah. ^deuteronomy-06-16
 
-17 But keep the commandments of the LORD, your God, and the decrees and the statutes he has commanded you. ^deuteronomy-06-17
+17. But keep the commandments of the LORD, your God, and the decrees and the statutes he has commanded you. ^deuteronomy-06-17
 
-18 Do what is right and good in the sight of the LORD, that it may go well with you, and you may enter in and possess the good land which the LORD promised on oath to your ancestors, ^deuteronomy-06-18
+18. Do what is right and good in the sight of the LORD, that it may go well with you, and you may enter in and possess the good land which the LORD promised on oath to your ancestors, ^deuteronomy-06-18
 
-19 driving all your enemies out of your way, as the LORD has promised. ^deuteronomy-06-19
+19. driving all your enemies out of your way, as the LORD has promised. ^deuteronomy-06-19
 
 
 **Instruction to Children.**
 
-20 Later on, when your son asks you, “What do these decrees and statutes and ordinances mean?” which the LORD, our God, has enjoined on you, ^deuteronomy-06-20
+20. Later on, when your son asks you, “What do these decrees and statutes and ordinances mean?” which the LORD, our God, has enjoined on you, ^deuteronomy-06-20
 
-21 you shall say to your son, “We were once slaves of Pharaoh in Egypt, but the LORD brought us out of Egypt with a strong hand ^deuteronomy-06-21
+21. you shall say to your son, “We were once slaves of Pharaoh in Egypt, but the LORD brought us out of Egypt with a strong hand ^deuteronomy-06-21
 
-22 and wrought before our eyes signs and wonders, great and dire, against Egypt and against Pharaoh and his whole house. ^deuteronomy-06-22
+22. and wrought before our eyes signs and wonders, great and dire, against Egypt and against Pharaoh and his whole house. ^deuteronomy-06-22
 
-23 He brought us from there to bring us in and give us the land he had promised on oath to our ancestors. ^deuteronomy-06-23
+23. He brought us from there to bring us in and give us the land he had promised on oath to our ancestors. ^deuteronomy-06-23
 
-24 The LORD commanded us to observe all these statutes in fear of the LORD, our God, that we may always have as good a life as we have today. ^deuteronomy-06-24
+24. The LORD commanded us to observe all these statutes in fear of the LORD, our God, that we may always have as good a life as we have today. ^deuteronomy-06-24
 
-25 This is our justice before the LORD, our God: to observe carefully this whole commandment he has enjoined on us.” ^deuteronomy-06-25
+25. This is our justice before the LORD, our God: to observe carefully this whole commandment he has enjoined on us.” ^deuteronomy-06-25
 
 * [6:4–5] This passage, an expansion of the first commandment (5:6–10), contains the basic principle of the whole Mosaic law, the keynote of the Book of Deuteronomy: since the Lord alone is God, Israel must love him with an undivided heart. Jesus cited these words as “the greatest and the first commandment,” embracing in itself the whole law of God (Mt 22:37–38; Mk 12:29–30; Lk 10:27).
 

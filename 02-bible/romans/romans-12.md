@@ -22,51 +22,51 @@ description: romans-chapter 12
 
 **Sacrifice of Body and Mind.**
 
-1 I urge you therefore, brothers, by the mercies of God, to offer your bodies as a living sacrifice, holy and pleasing to God, your spiritual worship. ^romans-12-1
+1. I urge you therefore, brothers, by the mercies of God, to offer your bodies as a living sacrifice, holy and pleasing to God, your spiritual worship. ^romans-12-1
 
-2 Do not conform yourselves to this age but be transformed by the renewal of your mind, that you may discern what is the will of God, what is good and pleasing and perfect. ^romans-12-2
+2. Do not conform yourselves to this age but be transformed by the renewal of your mind, that you may discern what is the will of God, what is good and pleasing and perfect. ^romans-12-2
 
 **Many Parts in One Body.**
 
-3 For by the grace given to me I tell everyone among you not to think of himself more highly than one ought to think, but to think soberly, each according to the measure of faith that God has apportioned. ^romans-12-3
+3. For by the grace given to me I tell everyone among you not to think of himself more highly than one ought to think, but to think soberly, each according to the measure of faith that God has apportioned. ^romans-12-3
 
-4 For as in one body we have many parts, and all the parts do not have the same function, ^romans-12-4
+4. For as in one body we have many parts, and all the parts do not have the same function, ^romans-12-4
 
-5 so we, though many, are one body in Christ and individually parts of one another. ^romans-12-5
+5. so we, though many, are one body in Christ and individually parts of one another. ^romans-12-5
 
-6 Since we have gifts that differ according to the grace given to us, let us exercise them: if prophecy, in proportion to the faith; ^romans-12-6
+6. Since we have gifts that differ according to the grace given to us, let us exercise them: if prophecy, in proportion to the faith; ^romans-12-6
 
-7 if ministry, in ministering; if one is a teacher, in teaching; ^romans-12-7
+7. if ministry, in ministering; if one is a teacher, in teaching; ^romans-12-7
 
-8 if one exhorts, in exhortation; if one contributes, in generosity; if one is over others, with diligence; if one does acts of mercy, with cheerfulness. ^romans-12-8
+8. if one exhorts, in exhortation; if one contributes, in generosity; if one is over others, with diligence; if one does acts of mercy, with cheerfulness. ^romans-12-8
 
 **Mutual Love.**
 
-9 Let love be sincere; hate what is evil, hold on to what is good; ^romans-12-9
+9. Let love be sincere; hate what is evil, hold on to what is good; ^romans-12-9
 
-10 love one another with mutual affection; anticipate one another in showing honor. ^romans-12-10
+10. love one another with mutual affection; anticipate one another in showing honor. ^romans-12-10
 
-11 Do not grow slack in zeal, be fervent in spirit, serve the Lord. ^romans-12-11
+11. Do not grow slack in zeal, be fervent in spirit, serve the Lord. ^romans-12-11
 
-12 Rejoice in hope, endure in affliction, persevere in prayer. ^romans-12-12
+12. Rejoice in hope, endure in affliction, persevere in prayer. ^romans-12-12
 
-13 Contribute to the needs of the holy ones, exercise hospitality. ^romans-12-13
+13. Contribute to the needs of the holy ones, exercise hospitality. ^romans-12-13
 
-14 Bless those who persecute \[you\], bless and do not curse them. ^romans-12-14
+14. Bless those who persecute \[you\], bless and do not curse them. ^romans-12-14
 
-15 Rejoice with those who rejoice, weep with those who weep. ^romans-12-15
+15. Rejoice with those who rejoice, weep with those who weep. ^romans-12-15
 
-16 Have the same regard for one another; do not be haughty but associate with the lowly; do not be wise in your own estimation. ^romans-12-16
+16. Have the same regard for one another; do not be haughty but associate with the lowly; do not be wise in your own estimation. ^romans-12-16
 
-17 Do not repay anyone evil for evil; be concerned for what is noble in the sight of all. ^romans-12-17
+17. Do not repay anyone evil for evil; be concerned for what is noble in the sight of all. ^romans-12-17
 
-18 If possible, on your part, live at peace with all. ^romans-12-18
+18. If possible, on your part, live at peace with all. ^romans-12-18
 
-19 Beloved, do not look for revenge but leave room for the wrath; for it is written, “Vengeance is mine, I will repay, says the Lord.” ^romans-12-19
+19. Beloved, do not look for revenge but leave room for the wrath; for it is written, “Vengeance is mine, I will repay, says the Lord.” ^romans-12-19
 
-20 Rather, “if your enemy is hungry, feed him; if he is thirsty, give him something to drink; for by so doing you will heap burning coals upon his head.” ^romans-12-20
+20. Rather, “if your enemy is hungry, feed him; if he is thirsty, give him something to drink; for by so doing you will heap burning coals upon his head.” ^romans-12-20
 
-21 Do not be conquered by evil but conquer evil with good. ^romans-12-21
+21. Do not be conquered by evil but conquer evil with good. ^romans-12-21
 
 \* (12:1] – [13:14) Since Christ marks the termination of the Mosaic law as the primary source of guidance for God’s people ([Rom 10:4]), the apostle explains how Christians can function, in the light of the gift of justification through faith, in their relation to one another and the state.
 

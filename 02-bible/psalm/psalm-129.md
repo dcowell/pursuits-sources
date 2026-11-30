@@ -24,23 +24,23 @@ A song of ascents.
 
 ### I
 
-1 Viciously have they attacked me from my youth,<br>let Israel say now. ^psalm-129-1
+1. Viciously have they attacked me from my youth,<br>let Israel say now. ^psalm-129-1
 
-2 Viciously have they attacked me from my youth,<br>yet they have not prevailed against me. ^psalm-129-2
+2. Viciously have they attacked me from my youth,<br>yet they have not prevailed against me. ^psalm-129-2
 
-3 Upon my back the plowers plowed,<br>as they traced their long furrows. ^psalm-129-3
+3. Upon my back the plowers plowed,<br>as they traced their long furrows. ^psalm-129-3
 
-4 But the just LORD cut me free<br>from the ropes of the wicked. ^psalm-129-4
+4. But the just LORD cut me free<br>from the ropes of the wicked. ^psalm-129-4
 
 ### II
 
-5 May they recoil in disgrace,<br>all who hate Zion. ^psalm-129-5
+5. May they recoil in disgrace,<br>all who hate Zion. ^psalm-129-5
 
-6 May they be like grass on the rooftops<br>withered in early growth, ^psalm-129-6
+6. May they be like grass on the rooftops<br>withered in early growth, ^psalm-129-6
 
-7 Never to fill the reaper’s hands,<br>nor the arms of the binders of sheaves, ^psalm-129-7
+7. Never to fill the reaper’s hands,<br>nor the arms of the binders of sheaves, ^psalm-129-7
 
-8 And with none passing by to call out:<br>“The blessing of the LORD be upon you!<br>We bless you in the name of the LORD!” ^psalm-129-8
+8. And with none passing by to call out:<br>“The blessing of the LORD be upon you!<br>We bless you in the name of the LORD!” ^psalm-129-8
 
 \* (Psalm 129) A Psalm giving thanks for God’s many rescues of Israel over the long course of their history ([Ps 129:1] – [4]); the people pray that their oppressors never know the joy of harvest ([Ps 129:5] – [8]).
 

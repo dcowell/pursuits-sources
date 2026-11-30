@@ -22,53 +22,53 @@ description: Revelation, Chapter 3
 
 **To Sardis.**
 
-1 “To the angel of the church in Sardis, write this:<br>“‘The one who has the seven spirits of God and the seven stars says this: “I know your works, that you have the reputation of being alive, but you are dead. ^revelation-03-1
+1. “To the angel of the church in Sardis, write this:<br>“‘The one who has the seven spirits of God and the seven stars says this: “I know your works, that you have the reputation of being alive, but you are dead. ^revelation-03-1
 
-2 Be watchful and strengthen what is left, which is going to die, for I have not found your works complete in the sight of my God. ^revelation-03-2
+2. Be watchful and strengthen what is left, which is going to die, for I have not found your works complete in the sight of my God. ^revelation-03-2
 
-3 Remember then how you accepted and heard; keep it, and repent. If you are not watchful, I will come like a thief, and you will never know at what hour I will come upon you. ^revelation-03-3
+3. Remember then how you accepted and heard; keep it, and repent. If you are not watchful, I will come like a thief, and you will never know at what hour I will come upon you. ^revelation-03-3
 
-4 However, you have a few people in Sardis who have not soiled their garments; they will walk with me dressed in white, because they are worthy. ^revelation-03-4
+4. However, you have a few people in Sardis who have not soiled their garments; they will walk with me dressed in white, because they are worthy. ^revelation-03-4
 
-5 “‘“The victor will thus be dressed in white, and I will never erase his name from the book of life but will acknowledge his name in the presence of my Father and of his angels. ^revelation-03-5
+5. “‘“The victor will thus be dressed in white, and I will never erase his name from the book of life but will acknowledge his name in the presence of my Father and of his angels. ^revelation-03-5
 
-6 “‘“Whoever has ears ought to hear what the Spirit says to the churches.”’ ^revelation-03-6
+6. “‘“Whoever has ears ought to hear what the Spirit says to the churches.”’ ^revelation-03-6
 
 **To Philadelphia.**
 
-7 “To the angel of the church in Philadelphia, write this:<br>“‘The holy one, the true,<br>who holds the key of David,<br>who opens and no one shall close,<br>who closes and no one shall open,<br>says this: ^revelation-03-7
+7. “To the angel of the church in Philadelphia, write this:<br>“‘The holy one, the true,<br>who holds the key of David,<br>who opens and no one shall close,<br>who closes and no one shall open,<br>says this: ^revelation-03-7
 
-8 “‘“I know your works (behold, I have left an open door before you, which no one can close). You have limited strength, and yet you have kept my word and have not denied my name. ^revelation-03-8
+8. “‘“I know your works (behold, I have left an open door before you, which no one can close). You have limited strength, and yet you have kept my word and have not denied my name. ^revelation-03-8
 
-9 Behold, I will make those of the assembly of Satan who claim to be Jews and are not, but are lying, behold I will make them come and fall prostrate at your feet, and they will realize that I love you. ^revelation-03-9
+9. Behold, I will make those of the assembly of Satan who claim to be Jews and are not, but are lying, behold I will make them come and fall prostrate at your feet, and they will realize that I love you. ^revelation-03-9
 
-10 Because you have kept my message of endurance, I will keep you safe in the time of trial that is going to come to the whole world to test the inhabitants of the earth. ^revelation-03-10
+10. Because you have kept my message of endurance, I will keep you safe in the time of trial that is going to come to the whole world to test the inhabitants of the earth. ^revelation-03-10
 
-11 I am coming quickly. Hold fast to what you have, so that no one may take your crown. ^revelation-03-11
+11. I am coming quickly. Hold fast to what you have, so that no one may take your crown. ^revelation-03-11
 
-12 “‘“The victor I will make into a pillar in the temple of my God, and he will never leave it again. On him I will inscribe the name of my God and the name of the city of my God, the new Jerusalem, which comes down out of heaven from my God, as well as my new name. ^revelation-03-12
+12. “‘“The victor I will make into a pillar in the temple of my God, and he will never leave it again. On him I will inscribe the name of my God and the name of the city of my God, the new Jerusalem, which comes down out of heaven from my God, as well as my new name. ^revelation-03-12
 
-13 “‘“Whoever has ears ought to hear what the Spirit says to the churches.”’ ^revelation-03-13
+13. “‘“Whoever has ears ought to hear what the Spirit says to the churches.”’ ^revelation-03-13
 
 **To Laodicea.**
 
-14 “To the angel of the church in Laodicea, write this:<br>“‘The Amen, the faithful and true witness, the source of God’s creation, says this: ^revelation-03-14
+14. “To the angel of the church in Laodicea, write this:<br>“‘The Amen, the faithful and true witness, the source of God’s creation, says this: ^revelation-03-14
 
-15 “I know your works; I know that you are neither cold nor hot. I wish you were either cold or hot. ^revelation-03-15
+15. “I know your works; I know that you are neither cold nor hot. I wish you were either cold or hot. ^revelation-03-15
 
-16 So, because you are lukewarm, neither hot nor cold, I will spit you out of my mouth. ^revelation-03-16
+16. So, because you are lukewarm, neither hot nor cold, I will spit you out of my mouth. ^revelation-03-16
 
-17 For you say, ‘I am rich and affluent and have no need of anything,’ and yet do not realize that you are wretched, pitiable, poor, blind, and naked. ^revelation-03-17
+17. For you say, ‘I am rich and affluent and have no need of anything,’ and yet do not realize that you are wretched, pitiable, poor, blind, and naked. ^revelation-03-17
 
-18 I advise you to buy from me gold refined by fire so that you may be rich, and white garments to put on so that your shameful nakedness may not be exposed, and buy ointment to smear on your eyes so that you may see. ^revelation-03-18
+18. I advise you to buy from me gold refined by fire so that you may be rich, and white garments to put on so that your shameful nakedness may not be exposed, and buy ointment to smear on your eyes so that you may see. ^revelation-03-18
 
-19 Those whom I love, I reprove and chastise. Be earnest, therefore, and repent. ^revelation-03-19
+19. Those whom I love, I reprove and chastise. Be earnest, therefore, and repent. ^revelation-03-19
 
-20 “‘“Behold, I stand at the door and knock. If anyone hears my voice and opens the door, \[then\] I will enter his house and dine with him, and he with me. ^revelation-03-20
+20. “‘“Behold, I stand at the door and knock. If anyone hears my voice and opens the door, \[then\] I will enter his house and dine with him, and he with me. ^revelation-03-20
 
-21 I will give the victor the right to sit with me on my throne, as I myself first won the victory and sit with my Father on his throne. ^revelation-03-21
+21. I will give the victor the right to sit with me on my throne, as I myself first won the victory and sit with my Father on his throne. ^revelation-03-21
 
-22 “‘“Whoever has ears ought to hear what the Spirit says to the churches.”’” ^revelation-03-22
+22. “‘“Whoever has ears ought to hear what the Spirit says to the churches.”’” ^revelation-03-22
 
 \* (3:1] – [6) The letter to Sardis does not praise the community but admonishes its members to watchfulness, mutual support, and repentance (([[revelation-03|Rv 3]]:2] – [3]). The few who have remained pure and faithful will share Christ’s victory and will be inscribed in the book of life (([[revelation-03|Rv 3]]:4] – [5]).
 

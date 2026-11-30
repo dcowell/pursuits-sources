@@ -22,69 +22,69 @@ description: Matthew, Chapter 19
 
 **Marriage and Divorce.**
 
-1 When Jesus finished these words, he left Galilee and went to the district of Judea across the Jordan. ^matthew-19-1
+1. When Jesus finished these words, he left Galilee and went to the district of Judea across the Jordan. ^matthew-19-1
 
-2 Great crowds followed him, and he cured them there. ^matthew-19-2
+2. Great crowds followed him, and he cured them there. ^matthew-19-2
 
-3 Some Pharisees approached him, and tested him, saying, “Is it lawful for a man to divorce his wife for any cause whatever?” ^matthew-19-3
+3. Some Pharisees approached him, and tested him, saying, “Is it lawful for a man to divorce his wife for any cause whatever?” ^matthew-19-3
 
-4 He said in reply, “Have you not read that from the beginning the Creator ‘made them male and female’ ^matthew-19-4
+4. He said in reply, “Have you not read that from the beginning the Creator ‘made them male and female’ ^matthew-19-4
 
-5 and said, ‘For this reason a man shall leave his father and mother and be joined to his wife, and the two shall become one flesh’? ^matthew-19-5
+5. and said, ‘For this reason a man shall leave his father and mother and be joined to his wife, and the two shall become one flesh’? ^matthew-19-5
 
-6 So they are no longer two, but one flesh. Therefore, what God has joined together, no human being must separate.” ^matthew-19-6
+6. So they are no longer two, but one flesh. Therefore, what God has joined together, no human being must separate.” ^matthew-19-6
 
-7 They said to him, “Then why did Moses command that the man give the woman a bill of divorce and dismiss \[her\]?” ^matthew-19-7
+7. They said to him, “Then why did Moses command that the man give the woman a bill of divorce and dismiss \[her\]?” ^matthew-19-7
 
-8 He said to them, “Because of the hardness of your hearts Moses allowed you to divorce your wives, but from the beginning it was not so. ^matthew-19-8
+8. He said to them, “Because of the hardness of your hearts Moses allowed you to divorce your wives, but from the beginning it was not so. ^matthew-19-8
 
-9 I say to you, whoever divorces his wife (unless the marriage is unlawful) and marries another commits [[adultery]].” ^matthew-19-9
+9. I say to you, whoever divorces his wife (unless the marriage is unlawful) and marries another commits [[adultery]].” ^matthew-19-9
 
-10 \[His\] disciples said to him, “If that is the case of a man with his wife, it is better not to marry.” ^matthew-19-10
+10. \[His\] disciples said to him, “If that is the case of a man with his wife, it is better not to marry.” ^matthew-19-10
 
-11 He answered, “Not all can accept \[this\] word, but only those to whom that is granted. ^matthew-19-11
+11. He answered, “Not all can accept \[this\] word, but only those to whom that is granted. ^matthew-19-11
 
-12 Some are incapable of marriage because they were born so; some, because they were made so by others; some, because they have renounced marriage for the sake of the kingdom of heaven. Whoever can accept this ought to accept it.” ^matthew-19-12
+12. Some are incapable of marriage because they were born so; some, because they were made so by others; some, because they have renounced marriage for the sake of the kingdom of heaven. Whoever can accept this ought to accept it.” ^matthew-19-12
 
 **Blessing of the Children.**
 
-13 Then children were brought to him that he might lay his hands on them and pray. The disciples rebuked them, ^matthew-19-13
+13. Then children were brought to him that he might lay his hands on them and pray. The disciples rebuked them, ^matthew-19-13
 
-14 but Jesus said, “Let the children come to me, and do not prevent them; for the kingdom of heaven belongs to such as these.” ^matthew-19-14
+14. but Jesus said, “Let the children come to me, and do not prevent them; for the kingdom of heaven belongs to such as these.” ^matthew-19-14
 
-15 After he placed his hands on them, he went away. ^matthew-19-15
+15. After he placed his hands on them, he went away. ^matthew-19-15
 
 **The Rich Young Man.**
 
-16 Now someone approached him and said, “Teacher, what good must I do to gain eternal life?” ^matthew-19-16
+16. Now someone approached him and said, “Teacher, what good must I do to gain eternal life?” ^matthew-19-16
 
-17 He answered him, “Why do you ask me about the good? There is only One who is good. If you wish to enter into life, keep the commandments.” ^matthew-19-17
+17. He answered him, “Why do you ask me about the good? There is only One who is good. If you wish to enter into life, keep the commandments.” ^matthew-19-17
 
-18 He asked him, “Which ones?” And Jesus replied, “‘You shall not kill; you shall not commit [[adultery]]; you shall not steal; you shall not bear false witness; ^matthew-19-18
+18. He asked him, “Which ones?” And Jesus replied, “‘You shall not kill; you shall not commit [[adultery]]; you shall not steal; you shall not bear false witness; ^matthew-19-18
 
-19 honor your father and your mother’; and ‘you shall love your neighbor as yourself.’” ^matthew-19-19
+19. honor your father and your mother’; and ‘you shall love your neighbor as yourself.’” ^matthew-19-19
 
-20 The young man said to him, “All of these I have observed. What do I still lack?” ^matthew-19-20
+20. The young man said to him, “All of these I have observed. What do I still lack?” ^matthew-19-20
 
-21 Jesus said to him, “If you wish to be perfect, go, sell what you have and give to [the] poor, and you will have treasure in heaven. Then come, follow me.” ^matthew-19-21
+21. Jesus said to him, “If you wish to be perfect, go, sell what you have and give to [the] poor, and you will have treasure in heaven. Then come, follow me.” ^matthew-19-21
 
-22 When the young man heard this statement, he went away sad, for he had many possessions. ^matthew-19-22
+22. When the young man heard this statement, he went away sad, for he had many possessions. ^matthew-19-22
 
-23 Then Jesus said to his disciples, “Amen, I say to you, it will be hard for one who is rich to enter the kingdom of heaven. ^matthew-19-23
+23. Then Jesus said to his disciples, “Amen, I say to you, it will be hard for one who is rich to enter the kingdom of heaven. ^matthew-19-23
 
-24 Again I say to you, it is easier for a camel to pass through the eye of a needle than for one who is rich to enter the kingdom of God.” ^matthew-19-24
+24. Again I say to you, it is easier for a camel to pass through the eye of a needle than for one who is rich to enter the kingdom of God.” ^matthew-19-24
 
-25 When the disciples heard this, they were greatly astonished and said, “Who then can be saved?” ^matthew-19-25
+25. When the disciples heard this, they were greatly astonished and said, “Who then can be saved?” ^matthew-19-25
 
-26 Jesus looked at them and said, “For human beings this is impossible, but for God all things are possible.” ^matthew-19-26
+26. Jesus looked at them and said, “For human beings this is impossible, but for God all things are possible.” ^matthew-19-26
 
-27 Then Peter said to him in reply, “We have given up everything and followed you. What will there be for us?” ^matthew-19-27
+27. Then Peter said to him in reply, “We have given up everything and followed you. What will there be for us?” ^matthew-19-27
 
-28 Jesus said to them, “Amen, I say to you that you who have followed me, in the new age, when the Son of Man is seated on his throne of glory, will yourselves sit on twelve thrones, judging the twelve tribes of Israel. ^matthew-19-28
+28. Jesus said to them, “Amen, I say to you that you who have followed me, in the new age, when the Son of Man is seated on his throne of glory, will yourselves sit on twelve thrones, judging the twelve tribes of Israel. ^matthew-19-28
 
-29 And everyone who has given up houses or brothers or sisters or father or mother or children or lands for the sake of my name will receive a hundred times more, and will inherit eternal life. ^matthew-19-29
+29. And everyone who has given up houses or brothers or sisters or father or mother or children or lands for the sake of my name will receive a hundred times more, and will inherit eternal life. ^matthew-19-29
 
-30 But many who are first will be last, and the last will be first. ^matthew-19-30
+30. But many who are first will be last, and the last will be first. ^matthew-19-30
 
 ---
 

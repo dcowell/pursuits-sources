@@ -22,85 +22,85 @@ description: Matthew, Chapter 23
 
 **Denunciation of the Scribes and Pharisees.**
 
-1 Then Jesus spoke to the crowds and to his disciples, ^matthew-23-1
+1. Then Jesus spoke to the crowds and to his disciples, ^matthew-23-1
 
-2 saying, “The scribes and the Pharisees have taken their seat on the chair of Moses. ^matthew-23-2
+2. saying, “The scribes and the Pharisees have taken their seat on the chair of Moses. ^matthew-23-2
 
-3 Therefore, do and observe all things whatsoever they tell you, but do not follow their example. For they preach but they do not practice. ^matthew-23-3
+3. Therefore, do and observe all things whatsoever they tell you, but do not follow their example. For they preach but they do not practice. ^matthew-23-3
 
-4 They tie up heavy burdens \[hard to carry\] and lay them on people’s shoulders, but they will not lift a finger to move them. ^matthew-23-4
+4. They tie up heavy burdens \[hard to carry\] and lay them on people’s shoulders, but they will not lift a finger to move them. ^matthew-23-4
 
-5 All their works are performed to be seen. They widen their phylacteries and lengthen their tassels. ^matthew-23-5
+5. All their works are performed to be seen. They widen their phylacteries and lengthen their tassels. ^matthew-23-5
 
-6 They love places of honor at banquets, seats of honor in synagogues, ^matthew-23-6
+6. They love places of honor at banquets, seats of honor in synagogues, ^matthew-23-6
 
-7 greetings in marketplaces, and the salutation ‘Rabbi.’ ^matthew-23-7
+7. greetings in marketplaces, and the salutation ‘Rabbi.’ ^matthew-23-7
 
-8 As for you, do not be called ‘Rabbi.’ You have but one teacher, and you are all brothers. ^matthew-23-8
+8. As for you, do not be called ‘Rabbi.’ You have but one teacher, and you are all brothers. ^matthew-23-8
 
-9 Call no one on earth your father; you have but one Father in heaven. ^matthew-23-9
+9. Call no one on earth your father; you have but one Father in heaven. ^matthew-23-9
 
-10 Do not be called ‘Master’; you have but one master, the Messiah. ^matthew-23-10
+10. Do not be called ‘Master’; you have but one master, the Messiah. ^matthew-23-10
 
-11 The greatest among you must be your servant. ^matthew-23-11
+11. The greatest among you must be your servant. ^matthew-23-11
 
-12 Whoever exalts himself will be humbled; but whoever humbles himself will be exalted. ^matthew-23-12
+12. Whoever exalts himself will be humbled; but whoever humbles himself will be exalted. ^matthew-23-12
 
-13 “Woe to you, scribes and Pharisees, you hypocrites. You lock the kingdom of heaven before human beings. You do not enter yourselves, nor do you allow entrance to those trying to enter. ^matthew-23-13
+13. “Woe to you, scribes and Pharisees, you hypocrites. You lock the kingdom of heaven before human beings. You do not enter yourselves, nor do you allow entrance to those trying to enter. ^matthew-23-13
 
-14 * ^matthew-23-14
+14. * ^matthew-23-14
 
-15 “Woe to you, scribes and Pharisees, you hypocrites. You traverse sea and land to make one convert, and when that happens you make him a child of Gehenna twice as much as yourselves. ^matthew-23-15
+15. “Woe to you, scribes and Pharisees, you hypocrites. You traverse sea and land to make one convert, and when that happens you make him a child of Gehenna twice as much as yourselves. ^matthew-23-15
 
-16 “Woe to you, blind guides, who say, ‘If one swears by the temple, it means nothing, but if one swears by the gold of the temple, one is obligated.’ ^matthew-23-16
+16. “Woe to you, blind guides, who say, ‘If one swears by the temple, it means nothing, but if one swears by the gold of the temple, one is obligated.’ ^matthew-23-16
 
-17 Blind fools, which is greater, the gold, or the temple that made the gold sacred? ^matthew-23-17
+17. Blind fools, which is greater, the gold, or the temple that made the gold sacred? ^matthew-23-17
 
-18 And you say, ‘If one swears by the altar, it means nothing, but if one swears by the gift on the altar, one is obligated.’ ^matthew-23-18
+18. And you say, ‘If one swears by the altar, it means nothing, but if one swears by the gift on the altar, one is obligated.’ ^matthew-23-18
 
-19 You blind ones, which is greater, the gift, or the altar that makes the gift sacred? ^matthew-23-19
+19. You blind ones, which is greater, the gift, or the altar that makes the gift sacred? ^matthew-23-19
 
-20 One who swears by the altar swears by it and all that is upon it; ^matthew-23-20
+20. One who swears by the altar swears by it and all that is upon it; ^matthew-23-20
 
-21 one who swears by the temple swears by it and by him who dwells in it; ^matthew-23-21
+21. one who swears by the temple swears by it and by him who dwells in it; ^matthew-23-21
 
-22 one who swears by heaven swears by the throne of God and by him who is seated on it. ^matthew-23-22
+22. one who swears by heaven swears by the throne of God and by him who is seated on it. ^matthew-23-22
 
-23 “Woe to you, scribes and Pharisees, you hypocrites. You pay tithes of mint and dill and cummin, and have neglected the weightier things of the law: judgment and mercy and fidelity. \[But\] these you should have done, without neglecting the others. ^matthew-23-23
+23. “Woe to you, scribes and Pharisees, you hypocrites. You pay tithes of mint and dill and cummin, and have neglected the weightier things of the law: judgment and mercy and fidelity. \[But\] these you should have done, without neglecting the others. ^matthew-23-23
 
-24 Blind guides, who strain out the gnat and swallow the camel! ^matthew-23-24
+24. Blind guides, who strain out the gnat and swallow the camel! ^matthew-23-24
 
-25 “Woe to you, scribes and Pharisees, you hypocrites. You cleanse the outside of cup and dish, but inside they are full of plunder and self-indulgence. ^matthew-23-25
+25. “Woe to you, scribes and Pharisees, you hypocrites. You cleanse the outside of cup and dish, but inside they are full of plunder and self-indulgence. ^matthew-23-25
 
-26 Blind Pharisee, cleanse first the inside of the cup, so that the outside also may be clean. ^matthew-23-26
+26. Blind Pharisee, cleanse first the inside of the cup, so that the outside also may be clean. ^matthew-23-26
 
-27 “Woe to you, scribes and Pharisees, you hypocrites. You are like whitewashed tombs, which appear beautiful on the outside, but inside are full of dead men’s bones and every kind of filth. ^matthew-23-27
+27. “Woe to you, scribes and Pharisees, you hypocrites. You are like whitewashed tombs, which appear beautiful on the outside, but inside are full of dead men’s bones and every kind of filth. ^matthew-23-27
 
-28 Even so, on the outside you appear righteous, but inside you are filled with hypocrisy and evildoing. ^matthew-23-28
+28. Even so, on the outside you appear righteous, but inside you are filled with hypocrisy and evildoing. ^matthew-23-28
 
-29 “Woe to you, scribes and Pharisees, you hypocrites. You build the tombs of the prophets and adorn the memorials of the righteous, ^matthew-23-29
+29. “Woe to you, scribes and Pharisees, you hypocrites. You build the tombs of the prophets and adorn the memorials of the righteous, ^matthew-23-29
 
-30 and you say, ‘If we had lived in the days of our ancestors, we would not have joined them in shedding the prophets’ blood.’ ^matthew-23-30
+30. and you say, ‘If we had lived in the days of our ancestors, we would not have joined them in shedding the prophets’ blood.’ ^matthew-23-30
 
-31 Thus you bear witness against yourselves that you are the children of those who murdered the prophets; ^matthew-23-31
+31. Thus you bear witness against yourselves that you are the children of those who murdered the prophets; ^matthew-23-31
 
-32 now fill up what your ancestors measured out! ^matthew-23-32
+32. now fill up what your ancestors measured out! ^matthew-23-32
 
-33 You serpents, you brood of vipers, how can you flee from the judgment of Gehenna? ^matthew-23-33
+33. You serpents, you brood of vipers, how can you flee from the judgment of Gehenna? ^matthew-23-33
 
-34 Therefore, behold, I send to you prophets and wise men and scribes; some of them you will kill and crucify, some of them you will scourge in your synagogues and pursue from town to town, ^matthew-23-34
+34. Therefore, behold, I send to you prophets and wise men and scribes; some of them you will kill and crucify, some of them you will scourge in your synagogues and pursue from town to town, ^matthew-23-34
 
-35 so that there may come upon you all the righteous blood shed upon earth, from the righteous blood of Abel to the blood of Zechariah, the son of Barachiah, whom you murdered between the sanctuary and the altar. ^matthew-23-35
+35. so that there may come upon you all the righteous blood shed upon earth, from the righteous blood of Abel to the blood of Zechariah, the son of Barachiah, whom you murdered between the sanctuary and the altar. ^matthew-23-35
 
-36 Amen, I say to you, all these things will come upon this generation. ^matthew-23-36
+36. Amen, I say to you, all these things will come upon this generation. ^matthew-23-36
 
 **The Lament over Jerusalem.**
 
-37 “Jerusalem, Jerusalem, you who kill the prophets and stone those sent to you, how many times I yearned to gather your children together, as a hen gathers her young under her wings, but you were unwilling! ^matthew-23-37
+37. “Jerusalem, Jerusalem, you who kill the prophets and stone those sent to you, how many times I yearned to gather your children together, as a hen gathers her young under her wings, but you were unwilling! ^matthew-23-37
 
-38 Behold, your house will be abandoned, desolate. ^matthew-23-38
+38. Behold, your house will be abandoned, desolate. ^matthew-23-38
 
-39 I tell you, you will not see me again until you say, ‘Blessed is he who comes in the name of the Lord.’” ^matthew-23-39
+39. I tell you, you will not see me again until you say, ‘Blessed is he who comes in the name of the Lord.’” ^matthew-23-39
 
 \* (23:1] – [39) The final section of the narrative part of the fifth book of the gospel is a denunciation by Jesus of the scribes and the Pharisees (see note on ([[matthew-03|Mt 3]]:7]). It depends in part on Mark and Q (cf. ([[mark-12|Mk 12]]:38] – [39]; ([[luke-11|Lk 11]]:37] – [52]; [13:34] – [35]), but in the main it is peculiar to Matthew. (For the reasons against considering this extensive body of sayings-material either as one of the structural discourses of this gospel or as part of the one that follows in [Mt 24] – [25], see note on ([[matthew-19|Mt 19]]:1] – [23:39].) While the tradition of a deep opposition between Jesus and the Pharisees is well founded, this speech reflects an opposition that goes beyond that of Jesus’ ministry and must be seen as expressing the bitter conflict between Pharisaic Judaism and the church of Matthew at the time when the gospel was composed. The complaint often made that the speech ignores the positive qualities of Pharisaism and of its better representatives is true, but the complaint overlooks the circumstances that gave rise to the invective. Nor is the speech purely anti-Pharisaic. The evangelist discerns in his church many of the same faults that he finds in its opponents and warns his fellow Christians to look to their own conduct and attitudes.
 

@@ -22,63 +22,63 @@ description: Judith, Chapter 2
 
 **Revenge Planned Against the Western Nations.**
 
-1 In the eighteenth year, on the twenty-second day of the first month, there was a discussion in the palace of Nebuchadnezzar, king of the Assyrians, about taking revenge on all the land, as he had threatened. ^judith-02-1
+1. In the eighteenth year, on the twenty-second day of the first month, there was a discussion in the palace of Nebuchadnezzar, king of the Assyrians, about taking revenge on all the land, as he had threatened. ^judith-02-1
 
-2 He summoned all his attendants and officers, laid before them his secret plan, and with his own lips recounted in full detail the wickedness of all the land. ^judith-02-2
+2. He summoned all his attendants and officers, laid before them his secret plan, and with his own lips recounted in full detail the wickedness of all the land. ^judith-02-2
 
-3 They decided to destroy all who had refused to obey the order he had issued. ^judith-02-3
+3. They decided to destroy all who had refused to obey the order he had issued. ^judith-02-3
 
-4 When he had fully recounted his plan, Nebuchadnezzar, king of the Assyrians, summoned Holofernes, the ranking general of his forces, second only to himself in command, and said to him: ^judith-02-4
+4. When he had fully recounted his plan, Nebuchadnezzar, king of the Assyrians, summoned Holofernes, the ranking general of his forces, second only to himself in command, and said to him: ^judith-02-4
 
-5 “Thus says the great king, the lord of all the earth: Go forth from my presence, take with you men of proven valor, one hundred and twenty thousand infantry and twelve thousand cavalry, ^judith-02-5
+5. “Thus says the great king, the lord of all the earth: Go forth from my presence, take with you men of proven valor, one hundred and twenty thousand infantry and twelve thousand cavalry, ^judith-02-5
 
-6 and proceed against all the land of the west, because they disobeyed the order I issued. ^judith-02-6
+6. and proceed against all the land of the west, because they disobeyed the order I issued. ^judith-02-6
 
-7 Tell them to have earth and water ready, for I will come against them in my wrath; I will cover all the land with the feet of my soldiers, to whom I will deliver them as spoils. ^judith-02-7
+7. Tell them to have earth and water ready, for I will come against them in my wrath; I will cover all the land with the feet of my soldiers, to whom I will deliver them as spoils. ^judith-02-7
 
-8 Their wounded will fill their ravines and wadies, the swelling river will be choked with their dead; ^judith-02-8
+8. Their wounded will fill their ravines and wadies, the swelling river will be choked with their dead; ^judith-02-8
 
-9 and I will deport them as exiles to the very ends of the earth. ^judith-02-9
+9. and I will deport them as exiles to the very ends of the earth. ^judith-02-9
 
-10 “Go before me and take possession of all their territories for me. If they surrender to you, guard them for me until the day of their sentencing. ^judith-02-10
+10. “Go before me and take possession of all their territories for me. If they surrender to you, guard them for me until the day of their sentencing. ^judith-02-10
 
-11 As for those who disobey, show them no mercy, but deliver them up to slaughter and plunder in all the land you occupy. ^judith-02-11
+11. As for those who disobey, show them no mercy, but deliver them up to slaughter and plunder in all the land you occupy. ^judith-02-11
 
-12 For as I live, and by the strength of my kingdom, what I have spoken I will accomplish by my own hand. ^judith-02-12
+12. For as I live, and by the strength of my kingdom, what I have spoken I will accomplish by my own hand. ^judith-02-12
 
-13 Do not disobey a single one of the orders of your lord; fulfill them exactly as I have commanded you, and do it without delay.” ^judith-02-13
+13. Do not disobey a single one of the orders of your lord; fulfill them exactly as I have commanded you, and do it without delay.” ^judith-02-13
 
 **Campaigns of Holofernes.**
 
-14 So Holofernes left the presence of his lord, and summoned all the commanders, generals, and officers of the Assyrian forces. ^judith-02-14
+14. So Holofernes left the presence of his lord, and summoned all the commanders, generals, and officers of the Assyrian forces. ^judith-02-14
 
-15 He mustered one hundred and twenty thousand picked troops, as his lord had commanded, and twelve thousand mounted archers, ^judith-02-15
+15. He mustered one hundred and twenty thousand picked troops, as his lord had commanded, and twelve thousand mounted archers, ^judith-02-15
 
-16 and drew them up as a vast force organized for battle. ^judith-02-16
+16. and drew them up as a vast force organized for battle. ^judith-02-16
 
-17 He took along a very large number of camels, donkeys, and mules for carrying their supplies; innumerable sheep, cattle, and goats for their food; ^judith-02-17
+17. He took along a very large number of camels, donkeys, and mules for carrying their supplies; innumerable sheep, cattle, and goats for their food; ^judith-02-17
 
-18 abundant provisions for each man, and much gold and silver from the royal palace. ^judith-02-18
+18. abundant provisions for each man, and much gold and silver from the royal palace. ^judith-02-18
 
-19 Then he and all his forces set out on their expedition in advance of King Nebuchadnezzar, to overrun all the lands of the western region with their chariots, cavalry, and picked infantry. ^judith-02-19
+19. Then he and all his forces set out on their expedition in advance of King Nebuchadnezzar, to overrun all the lands of the western region with their chariots, cavalry, and picked infantry. ^judith-02-19
 
-20 A huge, irregular force, too many to count, like locusts, like the dust of the earth, went along with them. ^judith-02-20
+20. A huge, irregular force, too many to count, like locusts, like the dust of the earth, went along with them. ^judith-02-20
 
-21 After a three-day march from Nineveh, they reached the plain of Bectileth, and camped opposite Bectileth near the mountains to the north of Upper Cilicia. ^judith-02-21
+21. After a three-day march from Nineveh, they reached the plain of Bectileth, and camped opposite Bectileth near the mountains to the north of Upper Cilicia. ^judith-02-21
 
-22 From there Holofernes took all his forces, the infantry, cavalry, and chariots, and marched into the hill country. ^judith-02-22
+22. From there Holofernes took all his forces, the infantry, cavalry, and chariots, and marched into the hill country. ^judith-02-22
 
-23 He devastated Put and Lud, and plundered all the Rassisites and the Ishmaelites on the border of the wilderness toward the south of the Chelleans. ^judith-02-23
+23. He devastated Put and Lud, and plundered all the Rassisites and the Ishmaelites on the border of the wilderness toward the south of the Chelleans. ^judith-02-23
 
-24 Then, following the Euphrates, he went through Mesopotamia, and battered down every fortified city along the Wadi Abron, until he reached the sea. ^judith-02-24
+24. Then, following the Euphrates, he went through Mesopotamia, and battered down every fortified city along the Wadi Abron, until he reached the sea. ^judith-02-24
 
-25 He seized the territory of Cilicia, and cut down everyone who resisted him. Then he proceeded to the southern borders of Japheth, toward Arabia. ^judith-02-25
+25. He seized the territory of Cilicia, and cut down everyone who resisted him. Then he proceeded to the southern borders of Japheth, toward Arabia. ^judith-02-25
 
-26 He surrounded all the Midianites, burned their tents, and sacked their encampments. ^judith-02-26
+26. He surrounded all the Midianites, burned their tents, and sacked their encampments. ^judith-02-26
 
-27 Descending to the plain of Damascus at the time of the wheat harvest, he set fire to all their fields, destroyed their flocks and herds, looted their cities, devastated their plains, and put all their young men to the sword. ^judith-02-27
+27. Descending to the plain of Damascus at the time of the wheat harvest, he set fire to all their fields, destroyed their flocks and herds, looted their cities, devastated their plains, and put all their young men to the sword. ^judith-02-27
 
-28 Fear and dread of him fell upon all the inhabitants of the coastland, upon those in Sidon and Tyre, and those who dwelt in Sur and Ocina, and the inhabitants of Jamnia. Those in Azotus and Ascalon also feared him greatly. ^judith-02-28
+28. Fear and dread of him fell upon all the inhabitants of the coastland, upon those in Sidon and Tyre, and those who dwelt in Sur and Ocina, and the inhabitants of Jamnia. Those in Azotus and Ascalon also feared him greatly. ^judith-02-28
 
 \* (2:1] – [13) Nebuchadnezzar commissions Holofernes to take vengeance on the vassal nations that refused him auxiliary military support (see [1:7] – [12]).
 

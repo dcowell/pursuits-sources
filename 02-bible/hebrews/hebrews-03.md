@@ -22,45 +22,45 @@ description: Hebrews, Chapter 3
 
 **Jesus, Superior to Moses.**
 
-1 Therefore, holy “brothers,” sharing in a heavenly calling, reflect on Jesus, the apostle and high priest of our confession, ^hebrews-03-1
+1. Therefore, holy “brothers,” sharing in a heavenly calling, reflect on Jesus, the apostle and high priest of our confession, ^hebrews-03-1
 
-2 who was faithful to the one who appointed him, just as Moses was “faithful in \[all\] his house.” ^hebrews-03-2
+2. who was faithful to the one who appointed him, just as Moses was “faithful in \[all\] his house.” ^hebrews-03-2
 
-3 But he is worthy of more “glory” than Moses, as the founder of a house has more “honor” than the house itself. ^hebrews-03-3
+3. But he is worthy of more “glory” than Moses, as the founder of a house has more “honor” than the house itself. ^hebrews-03-3
 
-4 Every house is founded by someone, but the founder of all is God. ^hebrews-03-4
+4. Every house is founded by someone, but the founder of all is God. ^hebrews-03-4
 
-5 Moses was “faithful in all his house” as a “servant” to testify to what would be spoken, ^hebrews-03-5
+5. Moses was “faithful in all his house” as a “servant” to testify to what would be spoken, ^hebrews-03-5
 
-6 but Christ was faithful as a son placed over his house. We are his house, if \[only\] we hold fast to our confidence and pride in our hope. ^hebrews-03-6
+6. but Christ was faithful as a son placed over his house. We are his house, if \[only\] we hold fast to our confidence and pride in our hope. ^hebrews-03-6
 
 **Israel’s Infidelity a Warning.**
 
-7 Therefore, as the holy Spirit says:<br>“Oh, that today you would hear his voice, ^hebrews-03-7
+7. Therefore, as the holy Spirit says:<br>“Oh, that today you would hear his voice, ^hebrews-03-7
 
-8 ‘Harden not your hearts as at the rebellion<br>in the day of testing in the desert, ^hebrews-03-8
+8. ‘Harden not your hearts as at the rebellion<br>in the day of testing in the desert, ^hebrews-03-8
 
-9 where your ancestors tested and tried me<br>and saw my works ^hebrews-03-9
+9. where your ancestors tested and tried me<br>and saw my works ^hebrews-03-9
 
-10 for forty years.<br>Because of this I was provoked with that generation<br>and I said, “They have always been of erring heart,<br>and they do not know my ways.” ^hebrews-03-10
+10. for forty years.<br>Because of this I was provoked with that generation<br>and I said, “They have always been of erring heart,<br>and they do not know my ways.” ^hebrews-03-10
 
-11 As I swore in my wrath,<br>“They shall not enter into my rest.”’” ^hebrews-03-11
+11. As I swore in my wrath,<br>“They shall not enter into my rest.”’” ^hebrews-03-11
 
-12 Take care, brothers, that none of you may have an evil and unfaithful heart, so as to forsake the living God. ^hebrews-03-12
+12. Take care, brothers, that none of you may have an evil and unfaithful heart, so as to forsake the living God. ^hebrews-03-12
 
-13 Encourage yourselves daily while it is still “today,” so that none of you may grow hardened by the deceit of sin. ^hebrews-03-13
+13. Encourage yourselves daily while it is still “today,” so that none of you may grow hardened by the deceit of sin. ^hebrews-03-13
 
-14 We have become partners of Christ if only we hold the beginning of the reality firm until the end, ^hebrews-03-14
+14. We have become partners of Christ if only we hold the beginning of the reality firm until the end, ^hebrews-03-14
 
-15 for it is said:<br>“Oh, that today you would hear his voice:<br>‘Harden not your hearts as at the rebellion.’” ^hebrews-03-15
+15. for it is said:<br>“Oh, that today you would hear his voice:<br>‘Harden not your hearts as at the rebellion.’” ^hebrews-03-15
 
-16 Who were those who rebelled when they heard? Was it not all those who came out of Egypt under Moses? ^hebrews-03-16
+16. Who were those who rebelled when they heard? Was it not all those who came out of Egypt under Moses? ^hebrews-03-16
 
-17 With whom was he “provoked for forty years”? Was it not those who had sinned, whose corpses fell in the desert? ^hebrews-03-17
+17. With whom was he “provoked for forty years”? Was it not those who had sinned, whose corpses fell in the desert? ^hebrews-03-17
 
-18 And to whom did he “swear that they should not enter into his rest,” if not to those who were disobedient? ^hebrews-03-18
+18. And to whom did he “swear that they should not enter into his rest,” if not to those who were disobedient? ^hebrews-03-18
 
-19 And we see that they could not enter for lack of faith. ^hebrews-03-19
+19. And we see that they could not enter for lack of faith. ^hebrews-03-19
 
 \* (3:1] – [6) The author now takes up the two qualities of Jesus mentioned in [Heb 2:17], but in inverse order: faithfulness ([Heb 3:1] – [4:13]) and mercy ([Heb 4:14] – [5:10]). Christians are called holy “brothers” because of their common relation to him ([Heb 2:11]), the apostle, a designation for Jesus used only here in the New Testament (cf. [Jn 13:16]; [17:3]), meaning one sent as God’s final word to us ([Heb 1:2]). He is compared with Moses probably because he is seen as mediator of the new covenant ([Heb 9:15]) just as Moses was of the old ([Heb 9:19] – [22], including his sacrifice). But when the author of Hebrews speaks of Jesus’ sacrifice, he does not consider Moses as the Old Testament antitype, but rather the high priest on the Day of Atonement ([Heb 9:6] – [15]). Moses’ faithfulness “in \[all\] his house” refers back to [Nm 12:7], on which this section is a midrashic commentary. In [Heb 3:3] – [6], the author does not indicate that he thinks of either Moses or Christ as the founder of the household. His house ([Heb 3:2], [5], [6]) means God’s house, not that of Moses or Christ; in the case of Christ, compare [Heb 3:6] with [Heb 10:21]. The house of [Heb 3:6] is the Christian community; the author suggests its continuity with Israel by speaking not of two houses but of only one. [Heb 3:6] brings out the reason why Jesus is superior to Moses: the latter was the faithful servant laboring in the house founded by God, but Jesus is God’s son, placed over the house.
 

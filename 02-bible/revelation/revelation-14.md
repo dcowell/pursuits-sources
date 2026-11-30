@@ -22,49 +22,49 @@ description: Revelation, Chapter 14
 
 **The Lamb’s Companions.**
 
-1 Then I looked and there was the Lamb standing on Mount Zion, and with him a hundred and forty-four thousand who had his name and his Father’s name written on their foreheads. ^revelation-14-1
+1. Then I looked and there was the Lamb standing on Mount Zion, and with him a hundred and forty-four thousand who had his name and his Father’s name written on their foreheads. ^revelation-14-1
 
-2 I heard a sound from heaven like the sound of rushing water or a loud peal of thunder. The sound I heard was like that of harpists playing their harps. ^revelation-14-2
+2. I heard a sound from heaven like the sound of rushing water or a loud peal of thunder. The sound I heard was like that of harpists playing their harps. ^revelation-14-2
 
-3 They were singing \[what seemed to be\] a new hymn before the throne, before the four living creatures and the elders. No one could learn this hymn except the hundred and forty-four thousand who had been ransomed from the earth. ^revelation-14-3
+3. They were singing \[what seemed to be\] a new hymn before the throne, before the four living creatures and the elders. No one could learn this hymn except the hundred and forty-four thousand who had been ransomed from the earth. ^revelation-14-3
 
-4 These are they who were not defiled with women; they are virgins and these are the ones who follow the Lamb wherever he goes. They have been ransomed as the firstfruits of the human race for God and the Lamb. ^revelation-14-4
+4. These are they who were not defiled with women; they are virgins and these are the ones who follow the Lamb wherever he goes. They have been ransomed as the firstfruits of the human race for God and the Lamb. ^revelation-14-4
 
-5 On their lips no deceit has been found; they are unblemished. ^revelation-14-5
+5. On their lips no deceit has been found; they are unblemished. ^revelation-14-5
 
 **The Three Angels.**
 
-6 Then I saw another angel flying high overhead, with everlasting good news to announce to those who dwell on earth, to every nation, tribe, tongue, and people. ^revelation-14-6
+6. Then I saw another angel flying high overhead, with everlasting good news to announce to those who dwell on earth, to every nation, tribe, tongue, and people. ^revelation-14-6
 
-7 He said in a loud voice, “Fear God and give him glory, for his time has come to sit in judgment. Worship him who made heaven and earth and sea and springs of water.” ^revelation-14-7
+7. He said in a loud voice, “Fear God and give him glory, for his time has come to sit in judgment. Worship him who made heaven and earth and sea and springs of water.” ^revelation-14-7
 
-8 A second angel followed, saying:<br>“Fallen, fallen is Babylon the great,<br>that made all the nations drink<br>the wine of her licentious passion.” ^revelation-14-8
+8. A second angel followed, saying:<br>“Fallen, fallen is Babylon the great,<br>that made all the nations drink<br>the wine of her licentious passion.” ^revelation-14-8
 
-9 A third angel followed them and said in a loud voice, “Anyone who worships the beast or its image, or accepts its mark on forehead or hand, ^revelation-14-9
+9. A third angel followed them and said in a loud voice, “Anyone who worships the beast or its image, or accepts its mark on forehead or hand, ^revelation-14-9
 
-10 will also drink the wine of God’s fury, poured full strength into the cup of his wrath, and will be tormented in burning sulfur before the holy angels and before the Lamb. ^revelation-14-10
+10. will also drink the wine of God’s fury, poured full strength into the cup of his wrath, and will be tormented in burning sulfur before the holy angels and before the Lamb. ^revelation-14-10
 
-11 The smoke of the fire that torments them will rise forever and ever, and there will be no relief day or night for those who worship the beast or its image or accept the mark of its name.” ^revelation-14-11
+11. The smoke of the fire that torments them will rise forever and ever, and there will be no relief day or night for those who worship the beast or its image or accept the mark of its name.” ^revelation-14-11
 
-12 Here is what sustains the holy ones who keep God’s commandments and their faith in Jesus. ^revelation-14-12
+12. Here is what sustains the holy ones who keep God’s commandments and their faith in Jesus. ^revelation-14-12
 
-13 I heard a voice from heaven say, “Write this: Blessed are the dead who die in the Lord from now on.” “Yes,” said the Spirit, “let them find rest from their labors, for their works accompany them.” ^revelation-14-13
+13. I heard a voice from heaven say, “Write this: Blessed are the dead who die in the Lord from now on.” “Yes,” said the Spirit, “let them find rest from their labors, for their works accompany them.” ^revelation-14-13
 
 **The Harvest of the Earth.**
 
-14 Then I looked and there was a white cloud, and sitting on the cloud one who looked like a son of man, with a gold crown on his head and a sharp sickle in his hand. ^revelation-14-14
+14. Then I looked and there was a white cloud, and sitting on the cloud one who looked like a son of man, with a gold crown on his head and a sharp sickle in his hand. ^revelation-14-14
 
-15 Another angel came out of the temple, crying out in a loud voice to the one sitting on the cloud, “Use your sickle and reap the harvest, for the time to reap has come, because the earth’s harvest is fully ripe.” ^revelation-14-15
+15. Another angel came out of the temple, crying out in a loud voice to the one sitting on the cloud, “Use your sickle and reap the harvest, for the time to reap has come, because the earth’s harvest is fully ripe.” ^revelation-14-15
 
-16 So the one who was sitting on the cloud swung his sickle over the earth, and the earth was harvested. ^revelation-14-16
+16. So the one who was sitting on the cloud swung his sickle over the earth, and the earth was harvested. ^revelation-14-16
 
-17 Then another angel came out of the temple in heaven who also had a sharp sickle. ^revelation-14-17
+17. Then another angel came out of the temple in heaven who also had a sharp sickle. ^revelation-14-17
 
-18 Then another angel \[came\] from the altar, \[who\] was in charge of the fire, and cried out in a loud voice to the one who had the sharp sickle, “Use your sharp sickle and cut the clusters from the earth’s vines, for its grapes are ripe.” ^revelation-14-18
+18. Then another angel \[came\] from the altar, \[who\] was in charge of the fire, and cried out in a loud voice to the one who had the sharp sickle, “Use your sharp sickle and cut the clusters from the earth’s vines, for its grapes are ripe.” ^revelation-14-18
 
-19 So the angel swung his sickle over the earth and cut the earth’s vintage. He threw it into the great wine press of God’s fury. ^revelation-14-19
+19. So the angel swung his sickle over the earth and cut the earth’s vintage. He threw it into the great wine press of God’s fury. ^revelation-14-19
 
-20 The wine press was trodden outside the city and blood poured out of the wine press to the height of a horse’s bridle for two hundred miles. ^revelation-14-20
+20. The wine press was trodden outside the city and blood poured out of the wine press to the height of a horse’s bridle for two hundred miles. ^revelation-14-20
 
 \* (14:1] – [5) Now follows a tender and consoling vision of the Lamb and his companions.
 

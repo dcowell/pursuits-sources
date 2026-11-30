@@ -22,33 +22,33 @@ description: Isaiah, Chapter 17
 
 ### Damascus
 
-1 Oracle on Damascus:<br>See, Damascus shall cease to be a city<br>and become a pile of ruins; ^isaiah-17-1
+1. Oracle on Damascus:<br>See, Damascus shall cease to be a city<br>and become a pile of ruins; ^isaiah-17-1
 
-2 Her cities shall be forever abandoned,<br>for flocks to lie in undisturbed. ^isaiah-17-2
+2. Her cities shall be forever abandoned,<br>for flocks to lie in undisturbed. ^isaiah-17-2
 
-3 The fortress shall vanish from Ephraim<br>and dominion from Damascus;<br>The remnant of Aram shall become like the glory<br>of the Israelites—<br>oracle of the LORD of hosts. ^isaiah-17-3
+3. The fortress shall vanish from Ephraim<br>and dominion from Damascus;<br>The remnant of Aram shall become like the glory<br>of the Israelites—<br>oracle of the LORD of hosts. ^isaiah-17-3
 
-4 On that day<br>The glory of Jacob shall fade,<br>and his full body shall grow thin. ^isaiah-17-4
+4. On that day<br>The glory of Jacob shall fade,<br>and his full body shall grow thin. ^isaiah-17-4
 
-5 Like the reaper’s mere armful of stalks,<br>when he gathers the standing grain;<br>Or as when one gleans the ears<br>in the Valley of Rephaim. ^isaiah-17-5
+5. Like the reaper’s mere armful of stalks,<br>when he gathers the standing grain;<br>Or as when one gleans the ears<br>in the Valley of Rephaim. ^isaiah-17-5
 
-6 Only gleanings shall be left in it,<br>as when an olive tree has been beaten—<br>Two or three olives at the very top,<br>four or five on its most fruitful branches—<br>oracle of the LORD, the God of Israel. ^isaiah-17-6
+6. Only gleanings shall be left in it,<br>as when an olive tree has been beaten—<br>Two or three olives at the very top,<br>four or five on its most fruitful branches—<br>oracle of the LORD, the God of Israel. ^isaiah-17-6
 
-7 On that day people shall turn to their maker,<br>their eyes shall look to the Holy One of Israel. ^isaiah-17-7
+7. On that day people shall turn to their maker,<br>their eyes shall look to the Holy One of Israel. ^isaiah-17-7
 
-8 They shall not turn to the altars, the work of their hands,<br>nor shall they look to what their fingers have made:<br>the asherahs or the incense stands. ^isaiah-17-8
+8. They shall not turn to the altars, the work of their hands,<br>nor shall they look to what their fingers have made:<br>the asherahs or the incense stands. ^isaiah-17-8
 
-9 On that day his strong cities shall be<br>like those abandoned by the Hivites and Amorites<br>When faced with the Israelites;<br>and there shall be desolation. ^isaiah-17-9
+9. On that day his strong cities shall be<br>like those abandoned by the Hivites and Amorites<br>When faced with the Israelites;<br>and there shall be desolation. ^isaiah-17-9
 
-10 Truly, you have forgotten the God who saves you,<br>the Rock, your refuge, you have not remembered.<br>Therefore, though you plant plants for the Pleasant One,<br>and set out cuttings for a foreign one, ^isaiah-17-10
+10. Truly, you have forgotten the God who saves you,<br>the Rock, your refuge, you have not remembered.<br>Therefore, though you plant plants for the Pleasant One,<br>and set out cuttings for a foreign one, ^isaiah-17-10
 
-11 Though you make them grow the day you plant them<br>and make them blossom the morning you set them out,<br>The harvest shall disappear on a day of sickness<br>and incurable pain. ^isaiah-17-11
+11. Though you make them grow the day you plant them<br>and make them blossom the morning you set them out,<br>The harvest shall disappear on a day of sickness<br>and incurable pain. ^isaiah-17-11
 
-12 Ah! the roaring of many peoples—<br>a roar like the roar of the seas!<br>The thundering of nations—<br>thunder like the thundering of mighty waters! ^isaiah-17-12
+12. Ah! the roaring of many peoples—<br>a roar like the roar of the seas!<br>The thundering of nations—<br>thunder like the thundering of mighty waters! ^isaiah-17-12
 
-13 But God shall rebuke them,<br>and they shall flee far away,<br>Driven like chaff on the mountains before a wind,<br>like tumbleweed before a storm. ^isaiah-17-13
+13. But God shall rebuke them,<br>and they shall flee far away,<br>Driven like chaff on the mountains before a wind,<br>like tumbleweed before a storm. ^isaiah-17-13
 
-14 At evening, there is terror,<br>but before morning, they are gone!<br>Such is the portion of those who despoil us,<br>the lot of those who plunder us. ^isaiah-17-14
+14. At evening, there is terror,<br>but before morning, they are gone!<br>Such is the portion of those who despoil us,<br>the lot of those who plunder us. ^isaiah-17-14
 
 \* (17:1) Damascus: capital of Aram or Syria, conquered by Tiglath-pileser III at the end of the Syro-Ephraimite War in 732 B.C.
 

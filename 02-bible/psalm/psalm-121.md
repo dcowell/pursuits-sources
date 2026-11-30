@@ -20,21 +20,21 @@ description: Psalms, Psalm 121
 
 ## The Lord My Guardian
 
-1 A song of ascents.<br>I raise my eyes toward the mountains.<br>From whence shall come my help? ^psalm-121-1
+1. A song of ascents.<br>I raise my eyes toward the mountains.<br>From whence shall come my help? ^psalm-121-1
 
-2 My help comes from the LORD,<br>the maker of heaven and earth. ^psalm-121-2
+2. My help comes from the LORD,<br>the maker of heaven and earth. ^psalm-121-2
 
-3 He will not allow your foot to slip;<br>or your guardian to sleep. ^psalm-121-3
+3. He will not allow your foot to slip;<br>or your guardian to sleep. ^psalm-121-3
 
-4 Behold, the guardian of Israel<br>never slumbers nor sleeps. ^psalm-121-4
+4. Behold, the guardian of Israel<br>never slumbers nor sleeps. ^psalm-121-4
 
-5 The LORD is your guardian;<br>the LORD is your shade<br>at your right hand. ^psalm-121-5
+5. The LORD is your guardian;<br>the LORD is your shade<br>at your right hand. ^psalm-121-5
 
-6 By day the sun will not strike you,<br>nor the moon by night. ^psalm-121-6
+6. By day the sun will not strike you,<br>nor the moon by night. ^psalm-121-6
 
-7 The LORD will guard you from all evil;<br>he will guard your soul. ^psalm-121-7
+7. The LORD will guard you from all evil;<br>he will guard your soul. ^psalm-121-7
 
-8 The LORD will guard your coming and going<br>both now and forever. ^psalm-121-8
+8. The LORD will guard your coming and going<br>both now and forever. ^psalm-121-8
 
 \* (Psalm 121) A blessing given to someone embarking on a dangerous journey whether a soldier going on a campaign or a pilgrim returning home from the Temple. People look anxiously at the wooded hills. Will God protect them on their journey ([Ps 121:1])? The speaker declares that God is not confined to a place or a time ([Ps 121:2]), that every step is guarded ([Ps 121:3] – [4]); night and day ([Ps 121:5] – [6]) God watches over their every movement ([Ps 121:7] – [8]).
 

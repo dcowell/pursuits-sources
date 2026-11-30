@@ -22,63 +22,63 @@ description: 1 Peter, Chapter 2
 
 **God’s House and People.**
 
-1 Rid yourselves of all malice and all deceit, insincerity, envy, and all slander; ^1-peter-02-1
+1. Rid yourselves of all malice and all deceit, insincerity, envy, and all slander; ^1-peter-02-1
 
-2 like newborn infants, long for pure spiritual milk so that through it you may grow into salvation, ^1-peter-02-2
+2. like newborn infants, long for pure spiritual milk so that through it you may grow into salvation, ^1-peter-02-2
 
-3 for you have tasted that the Lord is good. ^1-peter-02-3
+3. for you have tasted that the Lord is good. ^1-peter-02-3
 
-4 Come to him, a living stone, rejected by human beings but chosen and precious in the sight of God, ^1-peter-02-4
+4. Come to him, a living stone, rejected by human beings but chosen and precious in the sight of God, ^1-peter-02-4
 
-5 and, like living stones, let yourselves be built into a spiritual house to be a holy priesthood to offer spiritual sacrifices acceptable to God through Jesus Christ. ^1-peter-02-5
+5. and, like living stones, let yourselves be built into a spiritual house to be a holy priesthood to offer spiritual sacrifices acceptable to God through Jesus Christ. ^1-peter-02-5
 
-6 For it says in scripture:<br>“Behold, I am laying a stone in Zion,<br>a cornerstone, chosen and precious,<br>and whoever believes in it shall not be put to shame.” ^1-peter-02-6
+6. For it says in scripture:<br>“Behold, I am laying a stone in Zion,<br>a cornerstone, chosen and precious,<br>and whoever believes in it shall not be put to shame.” ^1-peter-02-6
 
-7 Therefore, its value is for you who have faith, but for those without faith:<br>“The stone which the builders rejected<br>has become the cornerstone,” ^1-peter-02-7
+7. Therefore, its value is for you who have faith, but for those without faith:<br>“The stone which the builders rejected<br>has become the cornerstone,” ^1-peter-02-7
 
-8 and<br>“A stone that will make people stumble,<br>and a rock that will make them fall.”<br>They stumble by disobeying the word, as is their destiny. ^1-peter-02-8
+8. and<br>“A stone that will make people stumble,<br>and a rock that will make them fall.”<br>They stumble by disobeying the word, as is their destiny. ^1-peter-02-8
 
-9 But you are “a chosen race, a royal priesthood, a holy nation, a people of his own, so that you may announce the praises” of him who called you out of darkness into his wonderful light. ^1-peter-02-9
+9. But you are “a chosen race, a royal priesthood, a holy nation, a people of his own, so that you may announce the praises” of him who called you out of darkness into his wonderful light. ^1-peter-02-9
 
-10 Once you were “no people”<br>but now you are God’s people;<br>you “had not received mercy”<br>but now you have received mercy. ^1-peter-02-10
+10. Once you were “no people”<br>but now you are God’s people;<br>you “had not received mercy”<br>but now you have received mercy. ^1-peter-02-10
 
 # Iii. the Christian in a Hostile World
 
 **Christian Examples.**
 
-11 Beloved, I urge you as aliens and sojourners to keep away from worldly desires that wage war against the soul. ^1-peter-02-11
+11. Beloved, I urge you as aliens and sojourners to keep away from worldly desires that wage war against the soul. ^1-peter-02-11
 
-12 Maintain good conduct among the Gentiles, so that if they speak of you as evildoers, they may observe your good works and glorify God on the day of visitation. ^1-peter-02-12
+12. Maintain good conduct among the Gentiles, so that if they speak of you as evildoers, they may observe your good works and glorify God on the day of visitation. ^1-peter-02-12
 
 **Christian Citizens.**
 
-13 Be subject to every human institution for the Lord’s sake, whether it be to the king as supreme ^1-peter-02-13
+13. Be subject to every human institution for the Lord’s sake, whether it be to the king as supreme ^1-peter-02-13
 
-14 or to governors as sent by him for the punishment of evildoers and the approval of those who do good. ^1-peter-02-14
+14. or to governors as sent by him for the punishment of evildoers and the approval of those who do good. ^1-peter-02-14
 
-15 For it is the will of God that by doing good you may silence the ignorance of foolish people. ^1-peter-02-15
+15. For it is the will of God that by doing good you may silence the ignorance of foolish people. ^1-peter-02-15
 
-16 Be free, yet without using freedom as a pretext for evil, but as slaves of God. ^1-peter-02-16
+16. Be free, yet without using freedom as a pretext for evil, but as slaves of God. ^1-peter-02-16
 
-17 Give honor to all, love the community, fear God, honor the king. ^1-peter-02-17
+17. Give honor to all, love the community, fear God, honor the king. ^1-peter-02-17
 
 **Christian Slaves.**
 
-18 Slaves, be subject to your masters with all reverence, not only to those who are good and equitable but also to those who are perverse. ^1-peter-02-18
+18. Slaves, be subject to your masters with all reverence, not only to those who are good and equitable but also to those who are perverse. ^1-peter-02-18
 
-19 For whenever anyone bears the pain of unjust suffering because of consciousness of God, that is a grace. ^1-peter-02-19
+19. For whenever anyone bears the pain of unjust suffering because of consciousness of God, that is a grace. ^1-peter-02-19
 
-20 But what credit is there if you are patient when beaten for doing wrong? But if you are patient when you suffer for doing what is good, this is a grace before God. ^1-peter-02-20
+20. But what credit is there if you are patient when beaten for doing wrong? But if you are patient when you suffer for doing what is good, this is a grace before God. ^1-peter-02-20
 
-21 For to this you have been called, because Christ also suffered for you, leaving you an example that you should follow in his footsteps. ^1-peter-02-21
+21. For to this you have been called, because Christ also suffered for you, leaving you an example that you should follow in his footsteps. ^1-peter-02-21
 
-22 “He committed no sin,<br>and no deceit was found in his mouth.” ^1-peter-02-22
+22. “He committed no sin,<br>and no deceit was found in his mouth.” ^1-peter-02-22
 
-23 When he was insulted, he returned no insult; when he suffered, he did not threaten; instead, he handed himself over to the one who judges justly. ^1-peter-02-23
+23. When he was insulted, he returned no insult; when he suffered, he did not threaten; instead, he handed himself over to the one who judges justly. ^1-peter-02-23
 
-24 He himself bore our sins in his body upon the cross, so that, free from sin, we might live for righteousness. By his wounds you have been healed. ^1-peter-02-24
+24. He himself bore our sins in his body upon the cross, so that, free from sin, we might live for righteousness. By his wounds you have been healed. ^1-peter-02-24
 
-25 For you had gone astray like sheep, but you have now returned to the shepherd and guardian of your souls. ^1-peter-02-25
+25. For you had gone astray like sheep, but you have now returned to the shepherd and guardian of your souls. ^1-peter-02-25
 
 \* (2:1] – [3) Growth toward salvation is seen here as two steps: first, stripping away all that is contrary to the new life in Christ; second, the nourishment (pure spiritual milk) that the newly baptized have received.
 

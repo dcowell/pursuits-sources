@@ -22,39 +22,39 @@ description: esther-chapter 4
 
 **Mordecai Exhorts Esther.**
 
-1 When Mordecai learned all that was happening, he tore his garments, put on sackcloth and ashes, and went through the city crying out loudly and bitterly, ^esther-04-1
+1. When Mordecai learned all that was happening, he tore his garments, put on sackcloth and ashes, and went through the city crying out loudly and bitterly, ^esther-04-1
 
-2 till he came before the royal gate, which no one clothed in sackcloth might enter. ^esther-04-2
+2. till he came before the royal gate, which no one clothed in sackcloth might enter. ^esther-04-2
 
-3 Likewise in each of the provinces, wherever the king’s decree and law reached, the Jews went into deep mourning, with fasting, weeping, and lament; most of them lay on sackcloth and ashes. ^esther-04-3
+3. Likewise in each of the provinces, wherever the king’s decree and law reached, the Jews went into deep mourning, with fasting, weeping, and lament; most of them lay on sackcloth and ashes. ^esther-04-3
 
-4 Esther’s maids and eunuchs came and told her. Overwhelmed with anguish, the queen sent garments for Mordecai to put on, so that he might take off his sackcloth; but he refused. ^esther-04-4
+4. Esther’s maids and eunuchs came and told her. Overwhelmed with anguish, the queen sent garments for Mordecai to put on, so that he might take off his sackcloth; but he refused. ^esther-04-4
 
-5 Esther then summoned Hathach, one of the king’s eunuchs whom he had placed at her service, and commanded him to find out what this action of Mordecai meant and the reason for it. ^esther-04-5
+5. Esther then summoned Hathach, one of the king’s eunuchs whom he had placed at her service, and commanded him to find out what this action of Mordecai meant and the reason for it. ^esther-04-5
 
-6 So Hathach went out to Mordecai in the public square in front of the royal gate, ^esther-04-6
+6. So Hathach went out to Mordecai in the public square in front of the royal gate, ^esther-04-6
 
-7 and Mordecai recounted all that had happened to him, as well as the exact amount of silver Haman had promised to pay to the royal treasury for the slaughter of the Jews. ^esther-04-7
+7. and Mordecai recounted all that had happened to him, as well as the exact amount of silver Haman had promised to pay to the royal treasury for the slaughter of the Jews. ^esther-04-7
 
-8 He also gave him a copy of the written decree for their destruction that had been promulgated in Susa, to show and explain to Esther. Hathach was to instruct her to go to the king and to plead and intercede with him on behalf of her people. ^esther-04-8
+8. He also gave him a copy of the written decree for their destruction that had been promulgated in Susa, to show and explain to Esther. Hathach was to instruct her to go to the king and to plead and intercede with him on behalf of her people. ^esther-04-8
 
-9 Hathach returned to Esther and told her what Mordecai had said. ^esther-04-9
+9. Hathach returned to Esther and told her what Mordecai had said. ^esther-04-9
 
-10 Then Esther replied to Hathach and gave him this message for Mordecai: ^esther-04-10
+10. Then Esther replied to Hathach and gave him this message for Mordecai: ^esther-04-10
 
-11 “All the servants of the king and the people of his provinces know that any man or woman who goes to the king in the inner court without being summoned is subject to the same law—death. Only if the king extends the golden scepter will such a person live. Now as for me, I have not been summoned to the king for thirty days.” ^esther-04-11
+11. “All the servants of the king and the people of his provinces know that any man or woman who goes to the king in the inner court without being summoned is subject to the same law—death. Only if the king extends the golden scepter will such a person live. Now as for me, I have not been summoned to the king for thirty days.” ^esther-04-11
 
-12 When Esther’s words were reported to Mordecai, ^esther-04-12
+12. When Esther’s words were reported to Mordecai, ^esther-04-12
 
-13 he had this reply brought to her: “Do not imagine that you are safe in the king’s palace, you alone of all the Jews. ^esther-04-13
+13. he had this reply brought to her: “Do not imagine that you are safe in the king’s palace, you alone of all the Jews. ^esther-04-13
 
-14 Even if you now remain silent, relief and deliverance will come to the Jews from another source; but you and your father’s house will perish. Who knows—perhaps it was for a time like this that you became queen?” ^esther-04-14
+14. Even if you now remain silent, relief and deliverance will come to the Jews from another source; but you and your father’s house will perish. Who knows—perhaps it was for a time like this that you became queen?” ^esther-04-14
 
-15 Esther sent back to Mordecai the response: ^esther-04-15
+15. Esther sent back to Mordecai the response: ^esther-04-15
 
-16 “Go and assemble all the Jews who are in Susa; fast on my behalf, all of you, not eating or drinking night or day for three days. I and my maids will also fast in the same way. Thus prepared, I will go to the king, contrary to the law. If I perish, I perish!” ^esther-04-16
+16. “Go and assemble all the Jews who are in Susa; fast on my behalf, all of you, not eating or drinking night or day for three days. I and my maids will also fast in the same way. Thus prepared, I will go to the king, contrary to the law. If I perish, I perish!” ^esther-04-16
 
-17 Mordecai went away and did exactly as Esther had commanded. ^esther-04-17
+17. Mordecai went away and did exactly as Esther had commanded. ^esther-04-17
 
 \* (4:8) The Greek text adds the following to Mordecai’s message to Esther: “Remember the days of your lowly estate, when you were brought up in my charge; for Haman, who is second to the king, has asked for our death. Invoke the Lord and speak to the king for us: save us from death.”
 

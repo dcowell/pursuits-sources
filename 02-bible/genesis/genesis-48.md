@@ -25,49 +25,49 @@ bible_chapter: "48"
 
 # Genesis, Chapter 48
 
-1 Some time afterward, Joseph was informed, “Your father is failing.” So he took along with him his two sons, Manasseh and Ephraim. ^genesis-48-1
+1. Some time afterward, Joseph was informed, “Your father is failing.” So he took along with him his two sons, Manasseh and Ephraim. ^genesis-48-1
 
-2 When Jacob was told, “Your son Joseph has come to you,” Israel rallied his strength and sat up in bed. ^genesis-48-2
+2. When Jacob was told, “Your son Joseph has come to you,” Israel rallied his strength and sat up in bed. ^genesis-48-2
 
-3 Jacob then said to Joseph: “God Almighty appeared to me at Luz in the land of Canaan, and blessing me, ^genesis-48-3
+3. Jacob then said to Joseph: “God Almighty appeared to me at Luz in the land of Canaan, and blessing me, ^genesis-48-3
 
-4 he said, ‘I will make you fertile and multiply you and make you into an assembly of peoples, and I will give this land to your descendants after you as a permanent possession.’ ^genesis-48-4
+4. he said, ‘I will make you fertile and multiply you and make you into an assembly of peoples, and I will give this land to your descendants after you as a permanent possession.’ ^genesis-48-4
 
-5 So now your two sons who were born to you in the land of Egypt before I joined you here, shall be mine; Ephraim and Manasseh shall be mine as much as Reuben and Simeon are mine. ^genesis-48-5
+5. So now your two sons who were born to you in the land of Egypt before I joined you here, shall be mine; Ephraim and Manasseh shall be mine as much as Reuben and Simeon are mine. ^genesis-48-5
 
-6 Progeny born to you after them shall remain yours; but their heritage shall be recorded in the names of their brothers. ^genesis-48-6
+6. Progeny born to you after them shall remain yours; but their heritage shall be recorded in the names of their brothers. ^genesis-48-6
 
-7 I do this because, when I was returning from Paddan, your mother Rachel died, to my sorrow, during the journey in Canaan, while we were still a short distance from Ephrath; and I buried her there on the way to Ephrath \[now Bethlehem\].” ^genesis-48-7
+7. I do this because, when I was returning from Paddan, your mother Rachel died, to my sorrow, during the journey in Canaan, while we were still a short distance from Ephrath; and I buried her there on the way to Ephrath \[now Bethlehem\].” ^genesis-48-7
 
-8 When Israel saw Joseph’s sons, he asked, “Who are these?” ^genesis-48-8
+8. When Israel saw Joseph’s sons, he asked, “Who are these?” ^genesis-48-8
 
-9 “They are my sons,” Joseph answered his father, “whom God has given me here.” “Bring them to me,” said his father, “that I may bless them.” ^genesis-48-9
+9. “They are my sons,” Joseph answered his father, “whom God has given me here.” “Bring them to me,” said his father, “that I may bless them.” ^genesis-48-9
 
-10 Now Israel’s eyes were dim from age; he could not see well. When Joseph brought his sons close to him, he kissed and embraced them. ^genesis-48-10
+10. Now Israel’s eyes were dim from age; he could not see well. When Joseph brought his sons close to him, he kissed and embraced them. ^genesis-48-10
 
-11 Then Israel said to Joseph, “I never expected to see your face again, and now God has allowed me to see your descendants as well!” ^genesis-48-11
+11. Then Israel said to Joseph, “I never expected to see your face again, and now God has allowed me to see your descendants as well!” ^genesis-48-11
 
-12 Joseph removed them from his father’s knees and bowed down before him with his face to the ground. ^genesis-48-12
+12. Joseph removed them from his father’s knees and bowed down before him with his face to the ground. ^genesis-48-12
 
-13 Then Joseph took the two, Ephraim with his right hand, to Israel’s left, and Manasseh with his left hand, to Israel’s right, and brought them up to him. ^genesis-48-13
+13. Then Joseph took the two, Ephraim with his right hand, to Israel’s left, and Manasseh with his left hand, to Israel’s right, and brought them up to him. ^genesis-48-13
 
-14 But Israel, crossing his hands, put out his right hand and laid it on the head of Ephraim, although he was the younger, and his left hand on the head of Manasseh, although he was the firstborn. ^genesis-48-14
+14. But Israel, crossing his hands, put out his right hand and laid it on the head of Ephraim, although he was the younger, and his left hand on the head of Manasseh, although he was the firstborn. ^genesis-48-14
 
-15 Then he blessed them with these words:<br>“May the God in whose presence<br>my fathers [[abraham|Abraham]] and Isaac walked,<br>The God who has been my shepherd<br>from my birth to this day, ^genesis-48-15
+15. Then he blessed them with these words:<br>“May the God in whose presence<br>my fathers [[abraham|Abraham]] and Isaac walked,<br>The God who has been my shepherd<br>from my birth to this day, ^genesis-48-15
 
-16 The angel who has delivered me from all harm,<br>bless these boys<br>That in them my name be recalled,<br>and the names of my fathers, [[abraham|Abraham]] and Isaac,<br>And they may become teeming multitudes<br>upon the earth!” ^genesis-48-16
+16. The angel who has delivered me from all harm,<br>bless these boys<br>That in them my name be recalled,<br>and the names of my fathers, [[abraham|Abraham]] and Isaac,<br>And they may become teeming multitudes<br>upon the earth!” ^genesis-48-16
 
-17 When Joseph saw that his father had laid his right hand on Ephraim’s head, this seemed wrong to him; so he took hold of his father’s hand, to remove it from Ephraim’s head to Manasseh’s, ^genesis-48-17
+17. When Joseph saw that his father had laid his right hand on Ephraim’s head, this seemed wrong to him; so he took hold of his father’s hand, to remove it from Ephraim’s head to Manasseh’s, ^genesis-48-17
 
-18 saying, “That is not right, father; the other one is the firstborn; lay your right hand on his head!” ^genesis-48-18
+18. saying, “That is not right, father; the other one is the firstborn; lay your right hand on his head!” ^genesis-48-18
 
-19 But his father refused. “I know it, son,” he said, “I know. That one too shall become a people, and he too shall be great. Nevertheless, his younger brother shall surpass him, and his descendants shall become a multitude of nations.” ^genesis-48-19
+19. But his father refused. “I know it, son,” he said, “I know. That one too shall become a people, and he too shall be great. Nevertheless, his younger brother shall surpass him, and his descendants shall become a multitude of nations.” ^genesis-48-19
 
-20 So he blessed them that day and said, “By you shall the people of Israel pronounce blessings, saying, ‘God make you like Ephraim and Manasseh.’” Thus he placed Ephraim before Manasseh. ^genesis-48-20
+20. So he blessed them that day and said, “By you shall the people of Israel pronounce blessings, saying, ‘God make you like Ephraim and Manasseh.’” Thus he placed Ephraim before Manasseh. ^genesis-48-20
 
-21 Then Israel said to Joseph: “I am about to die. But God will be with you and will restore you to the land of your ancestors. ^genesis-48-21
+21. Then Israel said to Joseph: “I am about to die. But God will be with you and will restore you to the land of your ancestors. ^genesis-48-21
 
-22 As for me, I give to you, as to the one above his brothers, Shechem, which I captured from the Amorites with my sword and bow.” ^genesis-48-22
+22. As for me, I give to you, as to the one above his brothers, Shechem, which I captured from the Amorites with my sword and bow.” ^genesis-48-22
 
 \* (48:1] – [22) Jacob continues his preparations for death. In a scene that evokes the nearly blind Isaac blessing Jacob and Esau (chap. [27]), Jacob blesses Joseph’s two sons. He adopts them, elevating them to a status equal to that of Jacob’s first sons Reuben and Simeon (cf. [1 Chr 5:1]). The adoption is one more instance of Jacob’s favoring Rachel and those born of her. The mention of Jacob’s failing eyesight and his selection of the younger son over the older evokes the great deathbed scene in chap. [27]. He reaffirms to Joseph the ancient divine promise of progeny and land.
 

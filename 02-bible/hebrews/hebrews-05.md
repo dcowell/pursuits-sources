@@ -20,37 +20,37 @@ description: Hebrews, Chapter 5
 
 ## Chapter 5
 
-1 Every high priest is taken from among men and made their representative before God, to offer gifts and sacrifices for sins. ^hebrews-05-1
+1. Every high priest is taken from among men and made their representative before God, to offer gifts and sacrifices for sins. ^hebrews-05-1
 
-2 He is able to deal patiently with the ignorant and erring, for he himself is beset by weakness ^hebrews-05-2
+2. He is able to deal patiently with the ignorant and erring, for he himself is beset by weakness ^hebrews-05-2
 
-3 and so, for this reason, must make sin offerings for himself as well as for the people. ^hebrews-05-3
+3. and so, for this reason, must make sin offerings for himself as well as for the people. ^hebrews-05-3
 
-4 No one takes this honor upon himself but only when called by God, just as Aaron was. ^hebrews-05-4
+4. No one takes this honor upon himself but only when called by God, just as Aaron was. ^hebrews-05-4
 
-5 In the same way, it was not Christ who glorified himself in becoming high priest, but rather the one who said to him:<br>“You are my son;<br>this day I have begotten you”; ^hebrews-05-5
+5. In the same way, it was not Christ who glorified himself in becoming high priest, but rather the one who said to him:<br>“You are my son;<br>this day I have begotten you”; ^hebrews-05-5
 
-6 just as he says in another place:<br>“You are a priest forever<br>according to the order of Melchizedek.” ^hebrews-05-6
+6. just as he says in another place:<br>“You are a priest forever<br>according to the order of Melchizedek.” ^hebrews-05-6
 
-7 In the days when he was in the flesh, he offered prayers and supplications with loud cries and tears to the one who was able to save him from death, and he was heard because of his reverence. ^hebrews-05-7
+7. In the days when he was in the flesh, he offered prayers and supplications with loud cries and tears to the one who was able to save him from death, and he was heard because of his reverence. ^hebrews-05-7
 
-8 Son though he was, he learned obedience from what he suffered; ^hebrews-05-8
+8. Son though he was, he learned obedience from what he suffered; ^hebrews-05-8
 
-9 and when he was made perfect, he became the source of eternal salvation for all who obey him, ^hebrews-05-9
+9. and when he was made perfect, he became the source of eternal salvation for all who obey him, ^hebrews-05-9
 
-10 declared by God high priest according to the order of Melchizedek. ^hebrews-05-10
+10. declared by God high priest according to the order of Melchizedek. ^hebrews-05-10
 
 # Iv. Jesus’ Eternal Priesthood and Eternal Sacrifice
 
 **Exhortation to Spiritual Renewal.**
 
-11 About this we have much to say, and it is difficult to explain, for you have become sluggish in hearing. ^hebrews-05-11
+11. About this we have much to say, and it is difficult to explain, for you have become sluggish in hearing. ^hebrews-05-11
 
-12 Although you should be teachers by this time, you need to have someone teach you again the basic elements of the utterances of God. You need milk, \[and\] not solid food. ^hebrews-05-12
+12. Although you should be teachers by this time, you need to have someone teach you again the basic elements of the utterances of God. You need milk, \[and\] not solid food. ^hebrews-05-12
 
-13 Everyone who lives on milk lacks experience of the word of righteousness, for he is a child. ^hebrews-05-13
+13. Everyone who lives on milk lacks experience of the word of righteousness, for he is a child. ^hebrews-05-13
 
-14 But solid food is for the mature, for those whose faculties are trained by practice to discern good and evil. ^hebrews-05-14
+14. But solid food is for the mature, for those whose faculties are trained by practice to discern good and evil. ^hebrews-05-14
 
 \* (5:1] – [10) The true humanity of Jesus (see note on [Heb 2:5] – [18]) makes him a more rather than a less effective high priest to the Christian community. In Old Testament tradition, the high priest was identified with the people, guilty of personal sin just as they were ([Heb 5:1] – [3]). Even so, the office was of divine appointment ([Heb 5:4]), as was also the case with the sinless Christ ([Heb 5:5]). For [Heb 5:6], see note on [Ps 110:4]. Although Jesus was Son of God, he was destined as a human being to learn obedience by accepting the suffering he had to endure ([Heb 5:8]). Because of his perfection through this experience of human suffering, he is the cause of salvation for all ([Heb 5:9]), a high priest according to the order of Melchizedek ([Heb 5:10]; cf. [Heb 5:6] and [Heb 7:3]).
 

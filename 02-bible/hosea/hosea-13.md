@@ -22,35 +22,35 @@ description: Hosea, Chapter 13
 
 ### The Death of Ephraim
 
-1 When Ephraim spoke there was terror;<br>he was exalted in Israel;<br>but he became guilty through Baal and died. ^hosea-13-1
+1. When Ephraim spoke there was terror;<br>he was exalted in Israel;<br>but he became guilty through Baal and died. ^hosea-13-1
 
-2 Now they continue to sin,<br>making for themselves molten images,<br>Silver idols according to their skill,<br>all of them the work of artisans.<br>“To these, offer sacrifice,” they say.<br>People kiss calves! ^hosea-13-2
+2. Now they continue to sin,<br>making for themselves molten images,<br>Silver idols according to their skill,<br>all of them the work of artisans.<br>“To these, offer sacrifice,” they say.<br>People kiss calves! ^hosea-13-2
 
-3 Therefore, they will be like a morning cloud<br>or like the dew that vanishes with the dawn,<br>Like chaff storm-driven from the threshing floor<br>or like smoke out of the window. ^hosea-13-3
+3. Therefore, they will be like a morning cloud<br>or like the dew that vanishes with the dawn,<br>Like chaff storm-driven from the threshing floor<br>or like smoke out of the window. ^hosea-13-3
 
-4 I, the LORD, am your God,<br>since the land of Egypt;<br>Gods apart from me you do not know;<br>there is no savior but me. ^hosea-13-4
+4. I, the LORD, am your God,<br>since the land of Egypt;<br>Gods apart from me you do not know;<br>there is no savior but me. ^hosea-13-4
 
-5 I fed you in the wilderness,<br>in the parched land. ^hosea-13-5
+5. I fed you in the wilderness,<br>in the parched land. ^hosea-13-5
 
-6 When I fed them, they were satisfied;<br>when satisfied, they became proud,<br>therefore they forgot me. ^hosea-13-6
+6. When I fed them, they were satisfied;<br>when satisfied, they became proud,<br>therefore they forgot me. ^hosea-13-6
 
-7 So, I will be like a lion to them,<br>like a leopard by the road I will keep watch. ^hosea-13-7
+7. So, I will be like a lion to them,<br>like a leopard by the road I will keep watch. ^hosea-13-7
 
-8 I will attack them like a bear robbed of its young,<br>and tear their hearts from their breasts;<br>I will devour them on the spot like a lion,<br>as a wild animal would rip them open. ^hosea-13-8
+8. I will attack them like a bear robbed of its young,<br>and tear their hearts from their breasts;<br>I will devour them on the spot like a lion,<br>as a wild animal would rip them open. ^hosea-13-8
 
-9 I destroy you, Israel!<br>who is there to help you? ^hosea-13-9
+9. I destroy you, Israel!<br>who is there to help you? ^hosea-13-9
 
-10 Where now is your king,<br>that he may rescue you?<br>And all your princes,<br>that they may defend you?<br>Of whom you said,<br>“Give me a king and princes”? ^hosea-13-10
+10. Where now is your king,<br>that he may rescue you?<br>And all your princes,<br>that they may defend you?<br>Of whom you said,<br>“Give me a king and princes”? ^hosea-13-10
 
-11 I give you a king in my anger,<br>and I take him away in my wrath. ^hosea-13-11
+11. I give you a king in my anger,<br>and I take him away in my wrath. ^hosea-13-11
 
-12 The guilt of Ephraim is wrapped up,<br>his sin is stored away. ^hosea-13-12
+12. The guilt of Ephraim is wrapped up,<br>his sin is stored away. ^hosea-13-12
 
-13 The birth pangs will come for him,<br>but this is an unwise child,<br>Who, when it is time, does not present himself<br>at the mouth of the womb. ^hosea-13-13
+13. The birth pangs will come for him,<br>but this is an unwise child,<br>Who, when it is time, does not present himself<br>at the mouth of the womb. ^hosea-13-13
 
-14 Shall I deliver them from the power of Sheol?<br>shall I redeem them from death?<br>Where are your plagues, O death!<br>where is your sting, Sheol!<br>Compassion is hidden from my eyes. ^hosea-13-14
+14. Shall I deliver them from the power of Sheol?<br>shall I redeem them from death?<br>Where are your plagues, O death!<br>where is your sting, Sheol!<br>Compassion is hidden from my eyes. ^hosea-13-14
 
-15 Though Ephraim may flourish among his brothers,<br>an east wind will come, a wind from the LORD,<br>rising from the wilderness,<br>That will dry up his spring,<br>and leave his fountain dry.<br>It will loot his treasury<br>of every precious thing. ^hosea-13-15
+15. Though Ephraim may flourish among his brothers,<br>an east wind will come, a wind from the LORD,<br>rising from the wilderness,<br>That will dry up his spring,<br>and leave his fountain dry.<br>It will loot his treasury<br>of every precious thing. ^hosea-13-15
 
 \* (13:1) Exalted in Israel: Ephraim enjoyed a privileged position in Israel ([Gn 48:14] – [19]).
 

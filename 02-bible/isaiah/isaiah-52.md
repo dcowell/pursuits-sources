@@ -22,37 +22,37 @@ description: Isaiah, Chapter 52
 
 ### Let Zion Rejoice
 
-1 Awake, awake!<br>Put on your strength, Zion;<br>Put on your glorious garments,<br>Jerusalem, holy city.<br>Never again shall the uncircumcised<br>or the unclean enter you. ^isaiah-52-1
+1. Awake, awake!<br>Put on your strength, Zion;<br>Put on your glorious garments,<br>Jerusalem, holy city.<br>Never again shall the uncircumcised<br>or the unclean enter you. ^isaiah-52-1
 
-2 Arise, shake off the dust,<br>sit enthroned, Jerusalem;<br>Loose the bonds from your neck,<br>captive daughter Zion! ^isaiah-52-2
+2. Arise, shake off the dust,<br>sit enthroned, Jerusalem;<br>Loose the bonds from your neck,<br>captive daughter Zion! ^isaiah-52-2
 
-3 For thus says the LORD:<br>For nothing you were sold,<br>without money you shall be redeemed. ^isaiah-52-3
+3. For thus says the LORD:<br>For nothing you were sold,<br>without money you shall be redeemed. ^isaiah-52-3
 
-4 For thus says the Lord G OD:<br>To Egypt long ago my people went down,<br>to sojourn there;<br>Assyria, too, oppressed them for nought. ^isaiah-52-4
+4. For thus says the Lord G OD:<br>To Egypt long ago my people went down,<br>to sojourn there;<br>Assyria, too, oppressed them for nought. ^isaiah-52-4
 
-5 But now, what am I to do here?<br>—oracle of the LORD.<br>My people have been taken away for nothing;<br>their rulers mock, oracle of the LORD;<br>constantly, every day, my name is reviled. ^isaiah-52-5
+5. But now, what am I to do here?<br>—oracle of the LORD.<br>My people have been taken away for nothing;<br>their rulers mock, oracle of the LORD;<br>constantly, every day, my name is reviled. ^isaiah-52-5
 
-6 Therefore my people shall know my name<br>on that day, that it is I who speaks: Here I am! ^isaiah-52-6
+6. Therefore my people shall know my name<br>on that day, that it is I who speaks: Here I am! ^isaiah-52-6
 
-7 How beautiful upon the mountains<br>are the feet of the one bringing good news,<br>Announcing peace, bearing good news,<br>announcing salvation, saying to Zion,<br>“Your God is King!” ^isaiah-52-7
+7. How beautiful upon the mountains<br>are the feet of the one bringing good news,<br>Announcing peace, bearing good news,<br>announcing salvation, saying to Zion,<br>“Your God is King!” ^isaiah-52-7
 
-8 Listen! Your sentinels raise a cry,<br>together they shout for joy,<br>For they see directly, before their eyes,<br>the LORD’s return to Zion. ^isaiah-52-8
+8. Listen! Your sentinels raise a cry,<br>together they shout for joy,<br>For they see directly, before their eyes,<br>the LORD’s return to Zion. ^isaiah-52-8
 
-9 Break out together in song,<br>O ruins of Jerusalem!<br>For the LORD has comforted his people,<br>has redeemed Jerusalem. ^isaiah-52-9
+9. Break out together in song,<br>O ruins of Jerusalem!<br>For the LORD has comforted his people,<br>has redeemed Jerusalem. ^isaiah-52-9
 
-10 The LORD has bared his holy arm<br>in the sight of all the nations;<br>All the ends of the earth can see<br>the salvation of our God. ^isaiah-52-10
+10. The LORD has bared his holy arm<br>in the sight of all the nations;<br>All the ends of the earth can see<br>the salvation of our God. ^isaiah-52-10
 
-11 Depart, depart, go out from there,<br>touch nothing unclean!<br>Out from there! Purify yourselves,<br>you who carry the vessels of the LORD. ^isaiah-52-11
+11. Depart, depart, go out from there,<br>touch nothing unclean!<br>Out from there! Purify yourselves,<br>you who carry the vessels of the LORD. ^isaiah-52-11
 
-12 But not in hurried flight will you go out,<br>nor leave in headlong haste,<br>For the LORD goes before you,<br>and your rear guard is the God of Israel. ^isaiah-52-12
+12. But not in hurried flight will you go out,<br>nor leave in headlong haste,<br>For the LORD goes before you,<br>and your rear guard is the God of Israel. ^isaiah-52-12
 
 ### Suffering and Triumph of the Servant of the Lord
 
-13 See, my servant shall prosper,<br>he shall be raised high and greatly exalted. ^isaiah-52-13
+13. See, my servant shall prosper,<br>he shall be raised high and greatly exalted. ^isaiah-52-13
 
-14 Even as many were amazed at him—<br>so marred were his features,<br>beyond that of mortals<br>his appearance, beyond that of human beings— ^isaiah-52-14
+14. Even as many were amazed at him—<br>so marred were his features,<br>beyond that of mortals<br>his appearance, beyond that of human beings— ^isaiah-52-14
 
-15 So shall he startle many nations,<br>kings shall stand speechless;<br>For those who have not been told shall see,<br>those who have not heard shall ponder it. ^isaiah-52-15
+15. So shall he startle many nations,<br>kings shall stand speechless;<br>For those who have not been told shall see,<br>those who have not heard shall ponder it. ^isaiah-52-15
 
 \* (52:7] – [10) God leads the people back from Babylon to Zion, from whose ruined walls sentinels greet the returning exiles.
 

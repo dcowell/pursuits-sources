@@ -22,51 +22,51 @@ description: romans-chapter 6
 
 **Freedom from Sin; Life in God.**
 
-1 What then shall we say? Shall we persist in sin that grace may abound? Of course not! ^romans-06-1
+1. What then shall we say? Shall we persist in sin that grace may abound? Of course not! ^romans-06-1
 
-2 How can we who died to sin yet live in it? ^romans-06-2
+2. How can we who died to sin yet live in it? ^romans-06-2
 
-3 Or are you unaware that we who were baptized into Christ Jesus were baptized into his death? ^romans-06-3
+3. Or are you unaware that we who were baptized into Christ Jesus were baptized into his death? ^romans-06-3
 
-4 We were indeed buried with him through baptism into death, so that, just as Christ was raised from the dead by the glory of the Father, we too might live in newness of life. ^romans-06-4
+4. We were indeed buried with him through baptism into death, so that, just as Christ was raised from the dead by the glory of the Father, we too might live in newness of life. ^romans-06-4
 
-5 For if we have grown into union with him through a death like his, we shall also be united with him in the resurrection. ^romans-06-5
+5. For if we have grown into union with him through a death like his, we shall also be united with him in the resurrection. ^romans-06-5
 
-6 We know that our old self was crucified with him, so that our sinful body might be done away with, that we might no longer be in slavery to sin. ^romans-06-6
+6. We know that our old self was crucified with him, so that our sinful body might be done away with, that we might no longer be in slavery to sin. ^romans-06-6
 
-7 For a dead person has been absolved from sin. ^romans-06-7
+7. For a dead person has been absolved from sin. ^romans-06-7
 
-8 If, then, we have died with Christ, we believe that we shall also live with him. ^romans-06-8
+8. If, then, we have died with Christ, we believe that we shall also live with him. ^romans-06-8
 
-9 We know that Christ, raised from the dead, dies no more; death no longer has power over him. ^romans-06-9
+9. We know that Christ, raised from the dead, dies no more; death no longer has power over him. ^romans-06-9
 
-10 As to his death, he died to sin once and for all; as to his life, he lives for God. ^romans-06-10
+10. As to his death, he died to sin once and for all; as to his life, he lives for God. ^romans-06-10
 
-11 Consequently, you too must think of yourselves as \[being\] dead to sin and living for God in Christ Jesus. ^romans-06-11
+11. Consequently, you too must think of yourselves as \[being\] dead to sin and living for God in Christ Jesus. ^romans-06-11
 
-12 Therefore, sin must not reign over your mortal bodies so that you obey their desires. ^romans-06-12
+12. Therefore, sin must not reign over your mortal bodies so that you obey their desires. ^romans-06-12
 
-13 And do not present the parts of your bodies to sin as weapons for wickedness, but present yourselves to God as raised from the dead to life and the parts of your bodies to God as weapons for righteousness. ^romans-06-13
+13. And do not present the parts of your bodies to sin as weapons for wickedness, but present yourselves to God as raised from the dead to life and the parts of your bodies to God as weapons for righteousness. ^romans-06-13
 
-14 For sin is not to have any power over you, since you are not under the law but under grace. ^romans-06-14
+14. For sin is not to have any power over you, since you are not under the law but under grace. ^romans-06-14
 
-15 What then? Shall we sin because we are not under the law but under grace? Of course not! ^romans-06-15
+15. What then? Shall we sin because we are not under the law but under grace? Of course not! ^romans-06-15
 
-16 Do you not know that if you present yourselves to someone as obedient slaves, you are slaves of the one you obey, either of sin, which leads to death, or of obedience, which leads to righteousness? ^romans-06-16
+16. Do you not know that if you present yourselves to someone as obedient slaves, you are slaves of the one you obey, either of sin, which leads to death, or of obedience, which leads to righteousness? ^romans-06-16
 
-17 But thanks be to God that, although you were once slaves of sin, you have become obedient from the heart to the pattern of teaching to which you were entrusted. ^romans-06-17
+17. But thanks be to God that, although you were once slaves of sin, you have become obedient from the heart to the pattern of teaching to which you were entrusted. ^romans-06-17
 
-18 Freed from sin, you have become slaves of righteousness. ^romans-06-18
+18. Freed from sin, you have become slaves of righteousness. ^romans-06-18
 
-19 I am speaking in human terms because of the weakness of your nature. For just as you presented the parts of your bodies as slaves to impurity and to lawlessness for lawlessness, so now present them as slaves to righteousness for sanctification. ^romans-06-19
+19. I am speaking in human terms because of the weakness of your nature. For just as you presented the parts of your bodies as slaves to impurity and to lawlessness for lawlessness, so now present them as slaves to righteousness for sanctification. ^romans-06-19
 
-20 For when you were slaves of sin, you were free from righteousness. ^romans-06-20
+20. For when you were slaves of sin, you were free from righteousness. ^romans-06-20
 
-21 But what profit did you get then from the things of which you are now ashamed? For the end of those things is death. ^romans-06-21
+21. But what profit did you get then from the things of which you are now ashamed? For the end of those things is death. ^romans-06-21
 
-22 But now that you have been freed from sin and have become slaves of God, the benefit that you have leads to sanctification, and its end is eternal life. ^romans-06-22
+22. But now that you have been freed from sin and have become slaves of God, the benefit that you have leads to sanctification, and its end is eternal life. ^romans-06-22
 
-23 For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord. ^romans-06-23
+23. For the wages of sin is death, but the gift of God is eternal life in Christ Jesus our Lord. ^romans-06-23
 
 \* (6:1] – [11) To defend the gospel against the charge that it promotes moral laxity (cf. ([[romans-03|Rom 3]]:5] – [8]), Paul expresses himself in the typical style of spirited diatribe. God’s display of generosity or grace is not evoked by sin but, as stated in [Rom 5:8] is the expression of God’s love, and this love pledges eternal life to all believers ([Rom 5:21]). Paul views the present conduct of the believers from the perspective of God’s completed salvation when the body is resurrected and directed totally by the holy Spirit. Through baptism believers share the death of Christ and thereby escape from the grip of sin. Through the resurrection of Christ the power to live anew becomes reality for them, but the fullness of participation in Christ’s resurrection still lies in the future. But life that is lived in dedication to God now is part and parcel of that future. Hence anyone who sincerely claims to be interested in that future will scarcely be able to say, “Let us sin so that grace may prosper” (cf. [Rom 6:1]).
 

@@ -22,83 +22,83 @@ description: Numbers, Chapter 21
 
 **Victory over Arad.**
 
-1 When the Canaanite, the king of Arad, who ruled over the Negeb, heard that the Israelites were coming along the way of Atharim, he engaged Israel in battle and took some of them captive. ^numbers-21-1
+1. When the Canaanite, the king of Arad, who ruled over the Negeb, heard that the Israelites were coming along the way of Atharim, he engaged Israel in battle and took some of them captive. ^numbers-21-1
 
-2 Israel then made this vow to the LORD: “If you deliver this people into my hand, I will put their cities under the ban.” ^numbers-21-2
+2. Israel then made this vow to the LORD: “If you deliver this people into my hand, I will put their cities under the ban.” ^numbers-21-2
 
-3 The LORD paid attention to Israel and delivered up the Canaanites, and they put them and their cities under the ban. Hence that place was named Hormah. ^numbers-21-3
+3. The LORD paid attention to Israel and delivered up the Canaanites, and they put them and their cities under the ban. Hence that place was named Hormah. ^numbers-21-3
 
 **The Bronze Serpent.**
 
-4 From Mount Hor they set out by way of the Red Sea, to bypass the land of Edom, but the people’s patience was worn out by the journey; ^numbers-21-4
+4. From Mount Hor they set out by way of the Red Sea, to bypass the land of Edom, but the people’s patience was worn out by the journey; ^numbers-21-4
 
-5 so the people complained against God and Moses, “Why have you brought us up from Egypt to die in the wilderness, where there is no food or water? We are disgusted with this wretched food!” ^numbers-21-5
+5. so the people complained against God and Moses, “Why have you brought us up from Egypt to die in the wilderness, where there is no food or water? We are disgusted with this wretched food!” ^numbers-21-5
 
-6 So the LORD sent among the people seraph serpents, which bit the people so that many of the Israelites died. ^numbers-21-6
+6. So the LORD sent among the people seraph serpents, which bit the people so that many of the Israelites died. ^numbers-21-6
 
-7 Then the people came to Moses and said, “We have sinned in complaining against the LORD and you. Pray to the LORD to take the serpents from us.” So Moses prayed for the people, ^numbers-21-7
+7. Then the people came to Moses and said, “We have sinned in complaining against the LORD and you. Pray to the LORD to take the serpents from us.” So Moses prayed for the people, ^numbers-21-7
 
-8 and the LORD said to Moses: Make a seraph and mount it on a pole, and everyone who has been bitten will look at it and recover. ^numbers-21-8
+8. and the LORD said to Moses: Make a seraph and mount it on a pole, and everyone who has been bitten will look at it and recover. ^numbers-21-8
 
-9 Accordingly Moses made a bronze serpent and mounted it on a pole, and whenever the serpent bit someone, the person looked at the bronze serpent and recovered. ^numbers-21-9
+9. Accordingly Moses made a bronze serpent and mounted it on a pole, and whenever the serpent bit someone, the person looked at the bronze serpent and recovered. ^numbers-21-9
 
 **Journey Around Moab.**
 
-10 The Israelites moved on and encamped in Oboth. ^numbers-21-10
+10. The Israelites moved on and encamped in Oboth. ^numbers-21-10
 
-11 Then they moved on from Oboth and encamped in Iye-abarim in the wilderness facing Moab on the east. ^numbers-21-11
+11. Then they moved on from Oboth and encamped in Iye-abarim in the wilderness facing Moab on the east. ^numbers-21-11
 
-12 Moving on from there, they encamped in the Wadi Zered. ^numbers-21-12
+12. Moving on from there, they encamped in the Wadi Zered. ^numbers-21-12
 
-13 Moving on from there, they encamped on the other side of the Arnon, in the wilderness that extends from the territory of the Amorites; for the Arnon forms Moab’s boundary, between Moab and the Amorites. ^numbers-21-13
+13. Moving on from there, they encamped on the other side of the Arnon, in the wilderness that extends from the territory of the Amorites; for the Arnon forms Moab’s boundary, between Moab and the Amorites. ^numbers-21-13
 
-14 Hence it is said in the “Book of the Wars of the LORD”:<br>“Waheb in Suphah and the wadies, ^numbers-21-14
+14. Hence it is said in the “Book of the Wars of the LORD”:<br>“Waheb in Suphah and the wadies, ^numbers-21-14
 
-15 Arnon and the wadi gorges<br>That reach back toward the site of Ar<br>and lean against the border of Moab.” ^numbers-21-15
+15. Arnon and the wadi gorges<br>That reach back toward the site of Ar<br>and lean against the border of Moab.” ^numbers-21-15
 
-16 From there they went to Beer, which is the well of which the LORD said to Moses, Gather the people together so that I may give them water. ^numbers-21-16
+16. From there they went to Beer, which is the well of which the LORD said to Moses, Gather the people together so that I may give them water. ^numbers-21-16
 
-17 Then Israel sang this song:<br>Spring up, O well!—so sing to it— ^numbers-21-17
+17. Then Israel sang this song:<br>Spring up, O well!—so sing to it— ^numbers-21-17
 
-18 The well that the princes sank,<br>that the nobles of the people dug,<br>With their scepters and their staffs—<br>from the wilderness, a gift. ^numbers-21-18
+18. The well that the princes sank,<br>that the nobles of the people dug,<br>With their scepters and their staffs—<br>from the wilderness, a gift. ^numbers-21-18
 
-19 From Beer to Nahaliel, from Nahaliel to Bamoth, ^numbers-21-19
+19. From Beer to Nahaliel, from Nahaliel to Bamoth, ^numbers-21-19
 
-20 from Bamoth to the valley in the country of Moab at the headland of Pisgah that overlooks Jeshimon. ^numbers-21-20
+20. from Bamoth to the valley in the country of Moab at the headland of Pisgah that overlooks Jeshimon. ^numbers-21-20
 
 **Victory over Sihon.**
 
-21 Now Israel sent messengers to Sihon, king of the Amorites, with the message, ^numbers-21-21
+21. Now Israel sent messengers to Sihon, king of the Amorites, with the message, ^numbers-21-21
 
-22 “Let us pass through your land. We will not turn aside into any field or vineyard, nor will we drink any well water, but we will go straight along the King’s Highway until we have passed through your territory.” ^numbers-21-22
+22. “Let us pass through your land. We will not turn aside into any field or vineyard, nor will we drink any well water, but we will go straight along the King’s Highway until we have passed through your territory.” ^numbers-21-22
 
-23 Sihon, however, would not permit Israel to pass through his territory, but mustered all his forces and advanced against Israel into the wilderness. When he reached Jahaz, he engaged Israel in battle. ^numbers-21-23
+23. Sihon, however, would not permit Israel to pass through his territory, but mustered all his forces and advanced against Israel into the wilderness. When he reached Jahaz, he engaged Israel in battle. ^numbers-21-23
 
-24 But Israel put him to the sword, and took possession of his land from the Arnon to the Jabbok and as far as Jazer of the Ammonites, for Jazer is the boundary of the Ammonites. ^numbers-21-24
+24. But Israel put him to the sword, and took possession of his land from the Arnon to the Jabbok and as far as Jazer of the Ammonites, for Jazer is the boundary of the Ammonites. ^numbers-21-24
 
-25 Israel seized all the towns here, and Israel settled in all the towns of the Amorites, in Heshbon and all its dependencies. ^numbers-21-25
+25. Israel seized all the towns here, and Israel settled in all the towns of the Amorites, in Heshbon and all its dependencies. ^numbers-21-25
 
-26 For Heshbon was the city of Sihon, king of the Amorites, who had fought against the former king of Moab and had taken all his land from him as far as the Arnon. ^numbers-21-26
+26. For Heshbon was the city of Sihon, king of the Amorites, who had fought against the former king of Moab and had taken all his land from him as far as the Arnon. ^numbers-21-26
 
-27 That is why the poets say:<br>“Come to Heshbon, let it be rebuilt,<br>let Sihon’s city be firmly constructed. ^numbers-21-27
+27. That is why the poets say:<br>“Come to Heshbon, let it be rebuilt,<br>let Sihon’s city be firmly constructed. ^numbers-21-27
 
-28 For fire went forth from Heshbon<br>and a blaze from the city of Sihon;<br>It consumed Ar of Moab<br>and swallowed up the high places of the Arnon. ^numbers-21-28
+28. For fire went forth from Heshbon<br>and a blaze from the city of Sihon;<br>It consumed Ar of Moab<br>and swallowed up the high places of the Arnon. ^numbers-21-28
 
-29 Woe to you, Moab!<br>You are no more, people of Chemosh!<br>He let his sons become fugitives<br>and his daughters be taken captive by the Amorite king Sihon. ^numbers-21-29
+29. Woe to you, Moab!<br>You are no more, people of Chemosh!<br>He let his sons become fugitives<br>and his daughters be taken captive by the Amorite king Sihon. ^numbers-21-29
 
-30 From Heshbon to Dibon their dominion is no more;<br>Ar is laid waste; fires blaze as far as Medeba.” ^numbers-21-30
+30. From Heshbon to Dibon their dominion is no more;<br>Ar is laid waste; fires blaze as far as Medeba.” ^numbers-21-30
 
-31 So Israel settled in the land of the Amorites. ^numbers-21-31
+31. So Israel settled in the land of the Amorites. ^numbers-21-31
 
-32 Moses sent spies to Jazer; and the Israelites captured it with its dependencies and dispossessed the Amorites who were there. ^numbers-21-32
+32. Moses sent spies to Jazer; and the Israelites captured it with its dependencies and dispossessed the Amorites who were there. ^numbers-21-32
 
 **Victory over Og.**
 
-33 Then they turned and went up along the road to Bashan. But Og, king of Bashan, advanced against them with all his forces to give battle at Edrei. ^numbers-21-33
+33. Then they turned and went up along the road to Bashan. But Og, king of Bashan, advanced against them with all his forces to give battle at Edrei. ^numbers-21-33
 
-34 The LORD, however, said to Moses: Do not fear him; for into your hand I deliver him with all his forces and his land. You will do to him as you did to Sihon, king of the Amorites, who reigned in Heshbon. ^numbers-21-34
+34. The LORD, however, said to Moses: Do not fear him; for into your hand I deliver him with all his forces and his land. You will do to him as you did to Sihon, king of the Amorites, who reigned in Heshbon. ^numbers-21-34
 
-35 So they struck him down with his sons and all his forces, until not a survivor was left to him, and they took possession of his land. ^numbers-21-35
+35. So they struck him down with his sons and all his forces, until not a survivor was left to him, and they took possession of his land. ^numbers-21-35
 
 \* (21:1] – [3) The account of this episode seems to be a later insertion here, since logically v. [4] belongs immediately after [20:29]. Perhaps this is the same event as that mentioned in [Jgs 1:16] – [17].
 

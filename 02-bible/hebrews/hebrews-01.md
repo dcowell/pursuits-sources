@@ -20,37 +20,37 @@ description: Hebrews, Chapter 1
 
 ## Chapter 1
 
-1 In times past, God spoke in partial and various ways to our ancestors through the prophets; ^hebrews-01-1
+1. In times past, God spoke in partial and various ways to our ancestors through the prophets; ^hebrews-01-1
 
-2 in these last days, he spoke to us through a son, whom he made heir of all things and through whom he created the universe, ^hebrews-01-2
+2. in these last days, he spoke to us through a son, whom he made heir of all things and through whom he created the universe, ^hebrews-01-2
 
-3 who is the refulgence of his glory,<br>the very imprint of his being,<br>and who sustains all things by his mighty word.<br>When he had accomplished purification from sins,<br>he took his seat at the right hand of the Majesty on high, ^hebrews-01-3
+3. who is the refulgence of his glory,<br>the very imprint of his being,<br>and who sustains all things by his mighty word.<br>When he had accomplished purification from sins,<br>he took his seat at the right hand of the Majesty on high, ^hebrews-01-3
 
-4 as far superior to the angels<br>as the name he has inherited is more excellent than theirs. ^hebrews-01-4
+4. as far superior to the angels<br>as the name he has inherited is more excellent than theirs. ^hebrews-01-4
 
 # Ii. the Son Higher than the Angels
 
 **Messianic Enthronement.**
 
-5 For to which of the angels did God ever say:<br>“You are my son; this day I have begotten you”?<br>Or again:<br>“I will be a father to him, and he shall be a son to me”? ^hebrews-01-5
+5. For to which of the angels did God ever say:<br>“You are my son; this day I have begotten you”?<br>Or again:<br>“I will be a father to him, and he shall be a son to me”? ^hebrews-01-5
 
-6 And again, when he leads the first-born into the world, he says:<br>“Let all the angels of God worship him.” ^hebrews-01-6
+6. And again, when he leads the first-born into the world, he says:<br>“Let all the angels of God worship him.” ^hebrews-01-6
 
-7 of the angels he says:<br>“He makes his angels winds<br>and his ministers a fiery flame”; ^hebrews-01-7
+7. of the angels he says:<br>“He makes his angels winds<br>and his ministers a fiery flame”; ^hebrews-01-7
 
-8 but of the Son:<br>“Your throne, O God, stands forever and ever;<br>and a righteous scepter is the scepter of your kingdom. ^hebrews-01-8
+8. but of the Son:<br>“Your throne, O God, stands forever and ever;<br>and a righteous scepter is the scepter of your kingdom. ^hebrews-01-8
 
-9 You loved justice and hated wickedness;<br>therefore God, your God, anointed you<br>with the oil of gladness above your companions”; ^hebrews-01-9
+9. You loved justice and hated wickedness;<br>therefore God, your God, anointed you<br>with the oil of gladness above your companions”; ^hebrews-01-9
 
-10 and:<br>“At the beginning, O Lord, you established the earth,<br>and the heavens are the works of your hands. ^hebrews-01-10
+10. and:<br>“At the beginning, O Lord, you established the earth,<br>and the heavens are the works of your hands. ^hebrews-01-10
 
-11 They will perish, but you remain;<br>and they will all grow old like a garment. ^hebrews-01-11
+11. They will perish, but you remain;<br>and they will all grow old like a garment. ^hebrews-01-11
 
-12 You will roll them up like a cloak,<br>and like a garment they will be changed.<br>But you are the same, and your years will have no end.” ^hebrews-01-12
+12. You will roll them up like a cloak,<br>and like a garment they will be changed.<br>But you are the same, and your years will have no end.” ^hebrews-01-12
 
-13 But to which of the angels has he ever said:<br>“Sit at my right hand<br>until I make your enemies your footstool”? ^hebrews-01-13
+13. But to which of the angels has he ever said:<br>“Sit at my right hand<br>until I make your enemies your footstool”? ^hebrews-01-13
 
-14 Are they not all ministering spirits sent to serve, for the sake of those who are to inherit salvation? ^hebrews-01-14
+14. Are they not all ministering spirits sent to serve, for the sake of those who are to inherit salvation? ^hebrews-01-14
 
 \* (1:1] – [4) The letter opens with an introduction consisting of a reflection on the climax of God’s revelation to the human race in his Son. The divine communication was initiated and maintained during Old Testament times in fragmentary and varied ways through the prophets ([Heb 1:1]), including [[abraham|Abraham]], Moses, and all through whom God spoke. But now in these last days ([Heb 1:2]) the final age, God’s revelation of his saving purpose is achieved through a son, i.e., one who is Son, whose role is redeemer and mediator of creation. He was made heir of all things through his death and exaltation to glory, yet he existed before he appeared as man; through him God created the universe. [Heb 1:3] – [4], which may be based upon a liturgical hymn, assimilate the Son to the personified Wisdom of the Old Testament as refulgence of God’s glory and imprint of his being ([Heb 1:3]; cf. ([[wisdom-07|Wis 7]]:26]). These same terms are used of the Logos in Philo. The author now turns from the cosmological role of the preexistent Son to the redemptive work of Jesus: he brought about purification from sins and has been exalted to the right hand of God (see [Ps 110:1]). The once-humiliated and crucified Jesus has been declared God’s Son, and this name shows his superiority to the angels. The reason for the author’s insistence on that superiority is, among other things, that in some Jewish traditions angels were mediators of the old covenant (see ([[acts-of-the-apostles-07|Acts 7]]:53]; [Gal 3:19]). Finally, Jesus’ superiority to the angels emphasizes the superiority of the new covenant to the old because of the heavenly priesthood of Jesus.
 

@@ -22,77 +22,77 @@ description: Proverbs, Chapter 8
 
 ### The Discourse of Wisdom
 
-1 Does not Wisdom call,<br>and Understanding raise her voice? ^proverbs-08-1
+1. Does not Wisdom call,<br>and Understanding raise her voice? ^proverbs-08-1
 
-2 On the top of the heights along the road,<br>at the crossroads she takes her stand; ^proverbs-08-2
+2. On the top of the heights along the road,<br>at the crossroads she takes her stand; ^proverbs-08-2
 
-3 By the gates at the approaches of the city,<br>in the entryways she cries aloud: ^proverbs-08-3
+3. By the gates at the approaches of the city,<br>in the entryways she cries aloud: ^proverbs-08-3
 
-4 “To you, O people, I call;<br>my appeal is to you mortals. ^proverbs-08-4
+4. “To you, O people, I call;<br>my appeal is to you mortals. ^proverbs-08-4
 
-5 You naive ones, gain prudence,<br>you fools, gain sense. ^proverbs-08-5
+5. You naive ones, gain prudence,<br>you fools, gain sense. ^proverbs-08-5
 
-6 Listen! for noble things I speak;<br>my lips proclaim honest words. ^proverbs-08-6
+6. Listen! for noble things I speak;<br>my lips proclaim honest words. ^proverbs-08-6
 
-7 Indeed, my mouth utters truth,<br>and my lips abhor wickedness. ^proverbs-08-7
+7. Indeed, my mouth utters truth,<br>and my lips abhor wickedness. ^proverbs-08-7
 
-8 All the words of my mouth are sincere,<br>none of them wily or crooked; ^proverbs-08-8
+8. All the words of my mouth are sincere,<br>none of them wily or crooked; ^proverbs-08-8
 
-9 All of them are straightforward to the intelligent,<br>and right to those who attain knowledge. ^proverbs-08-9
+9. All of them are straightforward to the intelligent,<br>and right to those who attain knowledge. ^proverbs-08-9
 
-10 Take my instruction instead of silver,<br>and knowledge rather than choice gold. ^proverbs-08-10
+10. Take my instruction instead of silver,<br>and knowledge rather than choice gold. ^proverbs-08-10
 
-11 \[For Wisdom is better than corals,<br>and no treasures can compare with her.\] ^proverbs-08-11
+11. \[For Wisdom is better than corals,<br>and no treasures can compare with her.\] ^proverbs-08-11
 
-12 I, Wisdom, dwell with prudence,<br>and useful knowledge I have. ^proverbs-08-12
+12. I, Wisdom, dwell with prudence,<br>and useful knowledge I have. ^proverbs-08-12
 
-13 \[The fear of the LORD is hatred of evil;\]<br>Pride, arrogance, the evil way,<br>and the perverse mouth I hate. ^proverbs-08-13
+13. \[The fear of the LORD is hatred of evil;\]<br>Pride, arrogance, the evil way,<br>and the perverse mouth I hate. ^proverbs-08-13
 
-14 Mine are counsel and advice;<br>Mine is strength; I am understanding. ^proverbs-08-14
+14. Mine are counsel and advice;<br>Mine is strength; I am understanding. ^proverbs-08-14
 
-15 By me kings reign,<br>and rulers enact justice; ^proverbs-08-15
+15. By me kings reign,<br>and rulers enact justice; ^proverbs-08-15
 
-16 By me princes govern,<br>and nobles, all the judges of the earth. ^proverbs-08-16
+16. By me princes govern,<br>and nobles, all the judges of the earth. ^proverbs-08-16
 
-17 Those who love me I also love,<br>and those who seek me find me. ^proverbs-08-17
+17. Those who love me I also love,<br>and those who seek me find me. ^proverbs-08-17
 
-18 With me are riches and honor,<br>wealth that endures, and righteousness. ^proverbs-08-18
+18. With me are riches and honor,<br>wealth that endures, and righteousness. ^proverbs-08-18
 
-19 My fruit is better than gold, even pure gold,<br>and my yield than choice silver. ^proverbs-08-19
+19. My fruit is better than gold, even pure gold,<br>and my yield than choice silver. ^proverbs-08-19
 
-20 On the way of righteousness I walk,<br>along the paths of justice, ^proverbs-08-20
+20. On the way of righteousness I walk,<br>along the paths of justice, ^proverbs-08-20
 
-21 Granting wealth to those who love me,<br>and filling their treasuries. ^proverbs-08-21
+21. Granting wealth to those who love me,<br>and filling their treasuries. ^proverbs-08-21
 
-22 “The LORD begot me, the beginning of his works,<br>the forerunner of his deeds of long ago; ^proverbs-08-22
+22. “The LORD begot me, the beginning of his works,<br>the forerunner of his deeds of long ago; ^proverbs-08-22
 
-23 From of old I was formed,<br>at the first, before the earth. ^proverbs-08-23
+23. From of old I was formed,<br>at the first, before the earth. ^proverbs-08-23
 
-24 When there were no deeps I was brought forth,<br>when there were no fountains or springs of water; ^proverbs-08-24
+24. When there were no deeps I was brought forth,<br>when there were no fountains or springs of water; ^proverbs-08-24
 
-25 Before the mountains were settled into place,<br>before the hills, I was brought forth; ^proverbs-08-25
+25. Before the mountains were settled into place,<br>before the hills, I was brought forth; ^proverbs-08-25
 
-26 When the earth and the fields were not yet made,<br>nor the first clods of the world. ^proverbs-08-26
+26. When the earth and the fields were not yet made,<br>nor the first clods of the world. ^proverbs-08-26
 
-27 When he established the heavens, there was I,<br>when he marked out the vault over the face of the deep; ^proverbs-08-27
+27. When he established the heavens, there was I,<br>when he marked out the vault over the face of the deep; ^proverbs-08-27
 
-28 When he made firm the skies above,<br>when he fixed fast the springs of the deep; ^proverbs-08-28
+28. When he made firm the skies above,<br>when he fixed fast the springs of the deep; ^proverbs-08-28
 
-29 When he set for the sea its limit,<br>so that the waters should not transgress his command;<br>When he fixed the foundations of earth, ^proverbs-08-29
+29. When he set for the sea its limit,<br>so that the waters should not transgress his command;<br>When he fixed the foundations of earth, ^proverbs-08-29
 
-30 then was I beside him as artisan;<br>I was his delight day by day,<br>playing before him all the while, ^proverbs-08-30
+30. then was I beside him as artisan;<br>I was his delight day by day,<br>playing before him all the while, ^proverbs-08-30
 
-31 Playing over the whole of his earth,<br>having my delight with human beings. ^proverbs-08-31
+31. Playing over the whole of his earth,<br>having my delight with human beings. ^proverbs-08-31
 
-32 Now, children, listen to me;<br>happy are they who keep my ways. ^proverbs-08-32
+32. Now, children, listen to me;<br>happy are they who keep my ways. ^proverbs-08-32
 
-33 Listen to instruction and grow wise,<br>do not reject it! ^proverbs-08-33
+33. Listen to instruction and grow wise,<br>do not reject it! ^proverbs-08-33
 
-34 Happy the one who listens to me,<br>attending daily at my gates,<br>keeping watch at my doorposts; ^proverbs-08-34
+34. Happy the one who listens to me,<br>attending daily at my gates,<br>keeping watch at my doorposts; ^proverbs-08-34
 
-35 For whoever finds me finds life,<br>and wins favor from the LORD; ^proverbs-08-35
+35. For whoever finds me finds life,<br>and wins favor from the LORD; ^proverbs-08-35
 
-36 But those who pass me by do violence to themselves;<br>all who hate me love death.” ^proverbs-08-36
+36. But those who pass me by do violence to themselves;<br>all who hate me love death.” ^proverbs-08-36
 
 \* (8:1] – [36) Chapter [8] is Wisdom’s longest speech in the book. Wisdom is here personified as in [1:20] – [33]. She exalts her grandeur and origin, and invites all (vv. [1] – [11]) to be attentive to her salutary influence in human society (vv. [12] – [21]), for she was privileged to be present at the creation of the world (vv. [22] – [31]). Finally, she promises life and the favor of God to those who are devoted to her, death to those who reject her.
 

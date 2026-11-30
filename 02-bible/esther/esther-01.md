@@ -88,51 +88,51 @@ g. (1:1r) [Est 3:1] – [15]; [3:13a] – [7]; [E:13].
 
 **The Banquet of Ahasuerus.**
 
-1 During the reign of Ahasuerus—the same Ahasuerus who ruled over a hundred and twenty-seven provinces from India to Ethiopia— ^esther-01-1
+1. During the reign of Ahasuerus—the same Ahasuerus who ruled over a hundred and twenty-seven provinces from India to Ethiopia— ^esther-01-1
 
-2 while he was occupying the royal throne in the royal precinct of Susa, ^esther-01-2
+2. while he was occupying the royal throne in the royal precinct of Susa, ^esther-01-2
 
-3 in the third year of his reign, he gave a feast for all his officials and ministers: the Persian and Median army officers, the nobles, and the governors of the provinces. ^esther-01-3
+3. in the third year of his reign, he gave a feast for all his officials and ministers: the Persian and Median army officers, the nobles, and the governors of the provinces. ^esther-01-3
 
-4 For as many as a hundred and eighty days, he displayed the glorious riches of his kingdom and the resplendent wealth of his royal estate. ^esther-01-4
+4. For as many as a hundred and eighty days, he displayed the glorious riches of his kingdom and the resplendent wealth of his royal estate. ^esther-01-4
 
-5 At the end of this time the king gave a feast of seven days in the garden court of the royal palace for all the people, great and small, who were in the royal precinct of Susa. ^esther-01-5
+5. At the end of this time the king gave a feast of seven days in the garden court of the royal palace for all the people, great and small, who were in the royal precinct of Susa. ^esther-01-5
 
-6 There were white cotton draperies and violet hangings, held by cords of fine crimson linen from silver rings on marble pillars. Gold and silver couches were on a mosaic pavement, which was of porphyry, marble, mother-of-pearl, and colored stones. ^esther-01-6
+6. There were white cotton draperies and violet hangings, held by cords of fine crimson linen from silver rings on marble pillars. Gold and silver couches were on a mosaic pavement, which was of porphyry, marble, mother-of-pearl, and colored stones. ^esther-01-6
 
-7 Drinks were served in a variety of golden cups, and the royal wine flowed freely, as befitted the king’s liberality. ^esther-01-7
+7. Drinks were served in a variety of golden cups, and the royal wine flowed freely, as befitted the king’s liberality. ^esther-01-7
 
-8 By ordinance of the king the drinking was unstinted, for he had instructed all the stewards of his household to comply with the good pleasure of everyone. ^esther-01-8
+8. By ordinance of the king the drinking was unstinted, for he had instructed all the stewards of his household to comply with the good pleasure of everyone. ^esther-01-8
 
-9 Queen Vashti also gave a feast for the women in the royal palace of King Ahasuerus. ^esther-01-9
+9. Queen Vashti also gave a feast for the women in the royal palace of King Ahasuerus. ^esther-01-9
 
 **Refusal of Vashti.**
 
-10 On the seventh day, when the king was merry with wine, he instructed Mehuman, Biztha, Harbona, Bigtha, Abagtha, Zethar, and Carkas, the seven eunuchs who attended King Ahasuerus, ^esther-01-10
+10. On the seventh day, when the king was merry with wine, he instructed Mehuman, Biztha, Harbona, Bigtha, Abagtha, Zethar, and Carkas, the seven eunuchs who attended King Ahasuerus, ^esther-01-10
 
-11 to bring Queen Vashti into his presence wearing the royal crown, that he might display her beauty to the populace and the officials, for she was lovely to behold. ^esther-01-11
+11. to bring Queen Vashti into his presence wearing the royal crown, that he might display her beauty to the populace and the officials, for she was lovely to behold. ^esther-01-11
 
-12 But Queen Vashti refused to come at the royal order issued through the eunuchs. At this the king’s wrath flared up, and he burned with fury. ^esther-01-12
+12. But Queen Vashti refused to come at the royal order issued through the eunuchs. At this the king’s wrath flared up, and he burned with fury. ^esther-01-12
 
-13 He conferred with the sages who understood the times, because the king’s business was conducted in general consultation with lawyers and jurists. ^esther-01-13
+13. He conferred with the sages who understood the times, because the king’s business was conducted in general consultation with lawyers and jurists. ^esther-01-13
 
-14 He summoned Carshena, Shethar, Admatha, Tarshish, Meres, Marsena, and Memucan, the seven Persian and Median officials who were in the king’s personal service and held first rank in the realm, ^esther-01-14
+14. He summoned Carshena, Shethar, Admatha, Tarshish, Meres, Marsena, and Memucan, the seven Persian and Median officials who were in the king’s personal service and held first rank in the realm, ^esther-01-14
 
-15 and asked them, “What is to be done by law with Queen Vashti for disobeying the order of King Ahasuerus issued through the eunuchs?” ^esther-01-15
+15. and asked them, “What is to be done by law with Queen Vashti for disobeying the order of King Ahasuerus issued through the eunuchs?” ^esther-01-15
 
-16 In the presence of the king and of the officials, Memucan answered: “Queen Vashti has not wronged the king alone, but all the officials and the populace throughout the provinces of King Ahasuerus. ^esther-01-16
+16. In the presence of the king and of the officials, Memucan answered: “Queen Vashti has not wronged the king alone, but all the officials and the populace throughout the provinces of King Ahasuerus. ^esther-01-16
 
-17 For the queen’s conduct will become known to all the women, and they will look with disdain upon their husbands when it is reported, ‘King Ahasuerus commanded that Queen Vashti be ushered into his presence, but she would not come.’ ^esther-01-17
+17. For the queen’s conduct will become known to all the women, and they will look with disdain upon their husbands when it is reported, ‘King Ahasuerus commanded that Queen Vashti be ushered into his presence, but she would not come.’ ^esther-01-17
 
-18 This very day the Persian and Median noblewomen who hear of the queen’s conduct will recount it to all the royal officials, and disdain and rancor will abound. ^esther-01-18
+18. This very day the Persian and Median noblewomen who hear of the queen’s conduct will recount it to all the royal officials, and disdain and rancor will abound. ^esther-01-18
 
-19 If it please the king, let an irrevocable royal decree be issued by him and inscribed among the laws of the Persians and Medes, forbidding Vashti to come into the presence of King Ahasuerus and authorizing the king to give her royal dignity to one more worthy than she. ^esther-01-19
+19. If it please the king, let an irrevocable royal decree be issued by him and inscribed among the laws of the Persians and Medes, forbidding Vashti to come into the presence of King Ahasuerus and authorizing the king to give her royal dignity to one more worthy than she. ^esther-01-19
 
-20 Thus, when the decree that the king will issue is published throughout his realm, vast as it is, all wives will honor their husbands, from the greatest to the least.” ^esther-01-20
+20. Thus, when the decree that the king will issue is published throughout his realm, vast as it is, all wives will honor their husbands, from the greatest to the least.” ^esther-01-20
 
-21 This proposal pleased the king and the officials, and the king acted on the advice of Memucan. ^esther-01-21
+21. This proposal pleased the king and the officials, and the king acted on the advice of Memucan. ^esther-01-21
 
-22 He sent letters to all the royal provinces, to each province in its own script and to each people in its own language, to the effect that every man should be lord in his own home. ^esther-01-22
+22. He sent letters to all the royal provinces, to each province in its own script and to each people in its own language, to the effect that every man should be lord in his own home. ^esther-01-22
 
 \* (1:1) The Hebrew text opens with a portrait of the power and luxury of the Persian king Ahasuerus (Xerxes I, whose empire consisted of only about thirty provinces).
 

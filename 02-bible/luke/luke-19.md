@@ -22,111 +22,111 @@ description: Luke, Chapter 19
 
 **Zacchaeus the Tax Collector.**
 
-1 He came to Jericho and intended to pass through the town. ^luke-19-1
+1. He came to Jericho and intended to pass through the town. ^luke-19-1
 
-2 Now a man there named Zacchaeus, who was a chief tax collector and also a wealthy man, ^luke-19-2
+2. Now a man there named Zacchaeus, who was a chief tax collector and also a wealthy man, ^luke-19-2
 
-3 was seeking to see who Jesus was; but he could not see him because of the crowd, for he was short in stature. ^luke-19-3
+3. was seeking to see who Jesus was; but he could not see him because of the crowd, for he was short in stature. ^luke-19-3
 
-4 So he ran ahead and climbed a sycamore tree in order to see Jesus, who was about to pass that way. ^luke-19-4
+4. So he ran ahead and climbed a sycamore tree in order to see Jesus, who was about to pass that way. ^luke-19-4
 
-5 When he reached the place, Jesus looked up and said to him, “Zacchaeus, come down quickly, for today I must stay at your house.” ^luke-19-5
+5. When he reached the place, Jesus looked up and said to him, “Zacchaeus, come down quickly, for today I must stay at your house.” ^luke-19-5
 
-6 And he came down quickly and received him with joy. ^luke-19-6
+6. And he came down quickly and received him with joy. ^luke-19-6
 
-7 When they all saw this, they began to grumble, saying, “He has gone to stay at the house of a sinner.” ^luke-19-7
+7. When they all saw this, they began to grumble, saying, “He has gone to stay at the house of a sinner.” ^luke-19-7
 
-8 But Zacchaeus stood there and said to the Lord, “Behold, half of my possessions, Lord, I shall give to the poor, and if I have extorted anything from anyone I shall repay it four times over.” ^luke-19-8
+8. But Zacchaeus stood there and said to the Lord, “Behold, half of my possessions, Lord, I shall give to the poor, and if I have extorted anything from anyone I shall repay it four times over.” ^luke-19-8
 
-9 And Jesus said to him, “Today salvation has come to this house because this man too is a descendant of [[abraham|Abraham]]. ^luke-19-9
+9. And Jesus said to him, “Today salvation has come to this house because this man too is a descendant of [[abraham|Abraham]]. ^luke-19-9
 
-10 For the Son of Man has come to seek and to save what was lost.” ^luke-19-10
+10. For the Son of Man has come to seek and to save what was lost.” ^luke-19-10
 
 **The Parable of the Ten Gold Coins.**
 
-11 While they were listening to him speak, he proceeded to tell a parable because he was near Jerusalem and they thought that the kingdom of God would appear there immediately. ^luke-19-11
+11. While they were listening to him speak, he proceeded to tell a parable because he was near Jerusalem and they thought that the kingdom of God would appear there immediately. ^luke-19-11
 
-12 So he said, “A nobleman went off to a distant country to obtain the kingship for himself and then to return. ^luke-19-12
+12. So he said, “A nobleman went off to a distant country to obtain the kingship for himself and then to return. ^luke-19-12
 
-13 He called ten of his servants and gave them ten gold coins and told them, ‘Engage in trade with these until I return.’ ^luke-19-13
+13. He called ten of his servants and gave them ten gold coins and told them, ‘Engage in trade with these until I return.’ ^luke-19-13
 
-14 His fellow citizens, however, despised him and sent a delegation after him to announce, ‘We do not want this man to be our king.’ ^luke-19-14
+14. His fellow citizens, however, despised him and sent a delegation after him to announce, ‘We do not want this man to be our king.’ ^luke-19-14
 
-15 But when he returned after obtaining the kingship, he had the servants called, to whom he had given the money, to learn what they had gained by trading. ^luke-19-15
+15. But when he returned after obtaining the kingship, he had the servants called, to whom he had given the money, to learn what they had gained by trading. ^luke-19-15
 
-16 The first came forward and said, ‘Sir, your gold coin has earned ten additional ones.’ ^luke-19-16
+16. The first came forward and said, ‘Sir, your gold coin has earned ten additional ones.’ ^luke-19-16
 
-17 He replied, ‘Well done, good servant! You have been faithful in this very small matter; take charge of ten cities.’ ^luke-19-17
+17. He replied, ‘Well done, good servant! You have been faithful in this very small matter; take charge of ten cities.’ ^luke-19-17
 
-18 Then the second came and reported, ‘Your gold coin, sir, has earned five more.’ ^luke-19-18
+18. Then the second came and reported, ‘Your gold coin, sir, has earned five more.’ ^luke-19-18
 
-19 And to this servant too he said, ‘You, take charge of five cities.’ ^luke-19-19
+19. And to this servant too he said, ‘You, take charge of five cities.’ ^luke-19-19
 
-20 Then the other servant came and said, ‘Sir, here is your gold coin; I kept it stored away in a handkerchief, ^luke-19-20
+20. Then the other servant came and said, ‘Sir, here is your gold coin; I kept it stored away in a handkerchief, ^luke-19-20
 
-21 for I was afraid of you, because you are a demanding person; you take up what you did not lay down and you harvest what you did not plant.’ ^luke-19-21
+21. for I was afraid of you, because you are a demanding person; you take up what you did not lay down and you harvest what you did not plant.’ ^luke-19-21
 
-22 He said to him, ‘With your own words I shall condemn you, you wicked servant. You knew I was a demanding person, taking up what I did not lay down and harvesting what I did not plant; ^luke-19-22
+22. He said to him, ‘With your own words I shall condemn you, you wicked servant. You knew I was a demanding person, taking up what I did not lay down and harvesting what I did not plant; ^luke-19-22
 
-23 why did you not put my money in a bank? Then on my return I would have collected it with interest.’ ^luke-19-23
+23. why did you not put my money in a bank? Then on my return I would have collected it with interest.’ ^luke-19-23
 
-24 And to those standing by he said, ‘Take the gold coin from him and give it to the servant who has ten.’ ^luke-19-24
+24. And to those standing by he said, ‘Take the gold coin from him and give it to the servant who has ten.’ ^luke-19-24
 
-25 But they said to him, ‘Sir, he has ten gold coins.’ ^luke-19-25
+25. But they said to him, ‘Sir, he has ten gold coins.’ ^luke-19-25
 
-26 ‘I tell you, to everyone who has, more will be given, but from the one who has not, even what he has will be taken away. ^luke-19-26
+26. ‘I tell you, to everyone who has, more will be given, but from the one who has not, even what he has will be taken away. ^luke-19-26
 
-27 Now as for those enemies of mine who did not want me as their king, bring them here and slay them before me.’” ^luke-19-27
+27. Now as for those enemies of mine who did not want me as their king, bring them here and slay them before me.’” ^luke-19-27
 
 # Vi. the Teaching Ministry in Jerusalem
 
 **The Entry into Jerusalem.**
 
-28 After he had said this, he proceeded on his journey up to Jerusalem. ^luke-19-28
+28. After he had said this, he proceeded on his journey up to Jerusalem. ^luke-19-28
 
-29 As he drew near to Bethphage and Bethany at the place called the Mount of Olives, he sent two of his disciples. ^luke-19-29
+29. As he drew near to Bethphage and Bethany at the place called the Mount of Olives, he sent two of his disciples. ^luke-19-29
 
-30 He said, “Go into the village opposite you, and as you enter it you will find a colt tethered on which no one has ever sat. Untie it and bring it here. ^luke-19-30
+30. He said, “Go into the village opposite you, and as you enter it you will find a colt tethered on which no one has ever sat. Untie it and bring it here. ^luke-19-30
 
-31 And if anyone should ask you, ‘Why are you untying it?’ you will answer, ‘The Master has need of it.’” ^luke-19-31
+31. And if anyone should ask you, ‘Why are you untying it?’ you will answer, ‘The Master has need of it.’” ^luke-19-31
 
-32 So those who had been sent went off and found everything just as he had told them. ^luke-19-32
+32. So those who had been sent went off and found everything just as he had told them. ^luke-19-32
 
-33 And as they were untying the colt, its owners said to them, “Why are you untying this colt?” ^luke-19-33
+33. And as they were untying the colt, its owners said to them, “Why are you untying this colt?” ^luke-19-33
 
-34 They answered, “The Master has need of it.” ^luke-19-34
+34. They answered, “The Master has need of it.” ^luke-19-34
 
-35 So they brought it to Jesus, threw their cloaks over the colt, and helped Jesus to mount. ^luke-19-35
+35. So they brought it to Jesus, threw their cloaks over the colt, and helped Jesus to mount. ^luke-19-35
 
-36 As he rode along, the people were spreading their cloaks on the road; ^luke-19-36
+36. As he rode along, the people were spreading their cloaks on the road; ^luke-19-36
 
-37 and now as he was approaching the slope of the Mount of Olives, the whole multitude of his disciples began to praise God aloud with joy for all the mighty deeds they had seen. ^luke-19-37
+37. and now as he was approaching the slope of the Mount of Olives, the whole multitude of his disciples began to praise God aloud with joy for all the mighty deeds they had seen. ^luke-19-37
 
-38 They proclaimed:<br>“Blessed is the king who comes<br>in the name of the Lord.<br>Peace in heaven<br>and glory in the highest.” ^luke-19-38
+38. They proclaimed:<br>“Blessed is the king who comes<br>in the name of the Lord.<br>Peace in heaven<br>and glory in the highest.” ^luke-19-38
 
-39 Some of the Pharisees in the crowd said to him, “Teacher, rebuke your disciples.” ^luke-19-39
+39. Some of the Pharisees in the crowd said to him, “Teacher, rebuke your disciples.” ^luke-19-39
 
-40 He said in reply, “I tell you, if they keep silent, the stones will cry out!” ^luke-19-40
+40. He said in reply, “I tell you, if they keep silent, the stones will cry out!” ^luke-19-40
 
 **The Lament for Jerusalem.**
 
-41 As he drew near, he saw the city and wept over it, ^luke-19-41
+41. As he drew near, he saw the city and wept over it, ^luke-19-41
 
-42 saying, “If this day you only knew what makes for peace—but now it is hidden from your eyes. ^luke-19-42
+42. saying, “If this day you only knew what makes for peace—but now it is hidden from your eyes. ^luke-19-42
 
-43 For the days are coming upon you when your enemies will raise a palisade against you; they will encircle you and hem you in on all sides. ^luke-19-43
+43. For the days are coming upon you when your enemies will raise a palisade against you; they will encircle you and hem you in on all sides. ^luke-19-43
 
-44 They will smash you to the ground and your children within you, and they will not leave one stone upon another within you because you did not recognize the time of your visitation.” ^luke-19-44
+44. They will smash you to the ground and your children within you, and they will not leave one stone upon another within you because you did not recognize the time of your visitation.” ^luke-19-44
 
 **The Cleansing of the Temple.**
 
-45 Then Jesus entered the temple area and proceeded to drive out those who were selling things, ^luke-19-45
+45. Then Jesus entered the temple area and proceeded to drive out those who were selling things, ^luke-19-45
 
-46 saying to them, “It is written, ‘My house shall be a house of prayer, but you have made it a den of thieves.’” ^luke-19-46
+46. saying to them, “It is written, ‘My house shall be a house of prayer, but you have made it a den of thieves.’” ^luke-19-46
 
-47 And every day he was teaching in the temple area. The chief priests, the scribes, and the leaders of the people, meanwhile, were seeking to put him to death, ^luke-19-47
+47. And every day he was teaching in the temple area. The chief priests, the scribes, and the leaders of the people, meanwhile, were seeking to put him to death, ^luke-19-47
 
-48 but they could find no way to accomplish their purpose because all the people were hanging on his words. ^luke-19-48
+48. but they could find no way to accomplish their purpose because all the people were hanging on his words. ^luke-19-48
 
 \* (19:1] – [10) The story of the tax collector Zacchaeus is unique to this gospel. While a rich man (([[luke-19|Lk 19]:2]), Zacchaeus provides a contrast to the rich man of ([[luke-18|Lk 18]]:18] – [23] who cannot detach himself from his material possessions to become a follower of Jesus. Zacchaeus, according to Luke, exemplifies the proper attitude toward wealth: he promises to give half of his possessions to the poor (([[luke-19|Lk 19]:8]) and consequently is the recipient of salvation (([[luke-19|Lk 19]:9] – [10]).
 

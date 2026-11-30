@@ -22,53 +22,53 @@ description: 1 Peter, Chapter 3
 
 **Christian Spouses.**
 
-1 Likewise, you wives should be subordinate to your husbands so that, even if some disobey the word, they may be won over without a word by their wives’ conduct ^1-peter-03-1
+1. Likewise, you wives should be subordinate to your husbands so that, even if some disobey the word, they may be won over without a word by their wives’ conduct ^1-peter-03-1
 
-2 when they observe your reverent and chaste behavior. ^1-peter-03-2
+2. when they observe your reverent and chaste behavior. ^1-peter-03-2
 
-3 Your adornment should not be an external one: braiding the hair, wearing gold jewelry, or dressing in fine clothes, ^1-peter-03-3
+3. Your adornment should not be an external one: braiding the hair, wearing gold jewelry, or dressing in fine clothes, ^1-peter-03-3
 
-4 but rather the hidden character of the heart, expressed in the imperishable beauty of a gentle and calm disposition, which is precious in the sight of God. ^1-peter-03-4
+4. but rather the hidden character of the heart, expressed in the imperishable beauty of a gentle and calm disposition, which is precious in the sight of God. ^1-peter-03-4
 
-5 For this is also how the holy women who hoped in God once used to adorn themselves and were subordinate to their husbands; ^1-peter-03-5
+5. For this is also how the holy women who hoped in God once used to adorn themselves and were subordinate to their husbands; ^1-peter-03-5
 
-6 thus Sarah obeyed [[abraham|Abraham]], calling him “lord.” You are her children when you do what is good and fear no intimidation. ^1-peter-03-6
+6. thus Sarah obeyed [[abraham|Abraham]], calling him “lord.” You are her children when you do what is good and fear no intimidation. ^1-peter-03-6
 
-7 Likewise, you husbands should live with your wives in understanding, showing honor to the weaker female sex, since we are joint heirs of the gift of life, so that your prayers may not be hindered. ^1-peter-03-7
+7. Likewise, you husbands should live with your wives in understanding, showing honor to the weaker female sex, since we are joint heirs of the gift of life, so that your prayers may not be hindered. ^1-peter-03-7
 
 **Christian Conduct.**
 
-8 Finally, all of you, be of one mind, sympathetic, loving toward one another, compassionate, humble. ^1-peter-03-8
+8. Finally, all of you, be of one mind, sympathetic, loving toward one another, compassionate, humble. ^1-peter-03-8
 
-9 Do not return evil for evil, or insult for insult; but, on the contrary, a blessing, because to this you were called, that you might inherit a blessing. ^1-peter-03-9
+9. Do not return evil for evil, or insult for insult; but, on the contrary, a blessing, because to this you were called, that you might inherit a blessing. ^1-peter-03-9
 
-10 For:<br>“Whoever would love life<br>and see good days<br>must keep the tongue from evil<br>and the lips from speaking deceit, ^1-peter-03-10
+10. For:<br>“Whoever would love life<br>and see good days<br>must keep the tongue from evil<br>and the lips from speaking deceit, ^1-peter-03-10
 
-11 must turn from evil and do good,<br>seek peace and follow after it. ^1-peter-03-11
+11. must turn from evil and do good,<br>seek peace and follow after it. ^1-peter-03-11
 
-12 For the eyes of the Lord are on the righteous<br>and his ears turned to their prayer,<br>but the face of the Lord is against evildoers.” ^1-peter-03-12
+12. For the eyes of the Lord are on the righteous<br>and his ears turned to their prayer,<br>but the face of the Lord is against evildoers.” ^1-peter-03-12
 
 **Christian Suffering.**
 
-13 Now who is going to harm you if you are enthusiastic for what is good? ^1-peter-03-13
+13. Now who is going to harm you if you are enthusiastic for what is good? ^1-peter-03-13
 
-14 But even if you should suffer because of righteousness, blessed are you. Do not be afraid or terrified with fear of them, ^1-peter-03-14
+14. But even if you should suffer because of righteousness, blessed are you. Do not be afraid or terrified with fear of them, ^1-peter-03-14
 
-15 but sanctify Christ as Lord in your hearts. Always be ready to give an explanation to anyone who asks you for a reason for your hope, ^1-peter-03-15
+15. but sanctify Christ as Lord in your hearts. Always be ready to give an explanation to anyone who asks you for a reason for your hope, ^1-peter-03-15
 
-16 but do it with gentleness and reverence, keeping your conscience clear, so that, when you are maligned, those who defame your good conduct in Christ may themselves be put to shame. ^1-peter-03-16
+16. but do it with gentleness and reverence, keeping your conscience clear, so that, when you are maligned, those who defame your good conduct in Christ may themselves be put to shame. ^1-peter-03-16
 
-17 For it is better to suffer for doing good, if that be the will of God, than for doing evil. ^1-peter-03-17
+17. For it is better to suffer for doing good, if that be the will of God, than for doing evil. ^1-peter-03-17
 
-18 For Christ also suffered for sins once, the righteous for the sake of the unrighteous, that he might lead you to God. Put to death in the flesh, he was brought to life in the spirit. ^1-peter-03-18
+18. For Christ also suffered for sins once, the righteous for the sake of the unrighteous, that he might lead you to God. Put to death in the flesh, he was brought to life in the spirit. ^1-peter-03-18
 
-19 In it he also went to preach to the spirits in prison, ^1-peter-03-19
+19. In it he also went to preach to the spirits in prison, ^1-peter-03-19
 
-20 who had once been disobedient while God patiently waited in the days of Noah during the building of the ark, in which a few persons, eight in all, were saved through water. ^1-peter-03-20
+20. who had once been disobedient while God patiently waited in the days of Noah during the building of the ark, in which a few persons, eight in all, were saved through water. ^1-peter-03-20
 
-21 This prefigured baptism, which saves you now. It is not a removal of dirt from the body but an appeal to God for a clear conscience, through the resurrection of Jesus Christ, ^1-peter-03-21
+21. This prefigured baptism, which saves you now. It is not a removal of dirt from the body but an appeal to God for a clear conscience, through the resurrection of Jesus Christ, ^1-peter-03-21
 
-22 who has gone into heaven and is at the right hand of God, with angels, authorities, and powers subject to him. ^1-peter-03-22
+22. who has gone into heaven and is at the right hand of God, with angels, authorities, and powers subject to him. ^1-peter-03-22
 
 \* (3:1] – [6) The typical marital virtues of women of the ancient world, obedience, reverence, and chastity ([1 Pt 3:1] – [2]), are outlined here by the author, who gives them an entirely new motivation: Christian wives are to be virtuous so that they may be instrumental in the conversion of their husbands. In imitation of holy women in the past ([1 Pt 3:5]) they are to cultivate the interior life ([1 Pt 3:4]) instead of excessive concern with their appearance ([1 Pt 3:3]).
 

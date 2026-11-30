@@ -22,43 +22,43 @@ description: Zechariah, Chapter 2
 
 **Second Vision: The Four Horns and the Four Smiths.**
 
-1 I raised my eyes and looked and there were four horns. ^zechariah-02-1
+1. I raised my eyes and looked and there were four horns. ^zechariah-02-1
 
-2 Then I asked the angel who spoke with me, “What are those?” He answered, “Those are the horns that scattered Judah, Israel, and Jerusalem.” ^zechariah-02-2
+2. Then I asked the angel who spoke with me, “What are those?” He answered, “Those are the horns that scattered Judah, Israel, and Jerusalem.” ^zechariah-02-2
 
-3 Then the LORD showed me four workmen. ^zechariah-02-3
+3. Then the LORD showed me four workmen. ^zechariah-02-3
 
-4 And I said, “What are these coming to do?” And the LORD said, “Those are the horns that scattered Judah, so that none could raise their heads any more; and these have come to terrify them—to cut down the horns of the nations that raised their horns to scatter the land of Judah.” ^zechariah-02-4
+4. And I said, “What are these coming to do?” And the LORD said, “Those are the horns that scattered Judah, so that none could raise their heads any more; and these have come to terrify them—to cut down the horns of the nations that raised their horns to scatter the land of Judah.” ^zechariah-02-4
 
 **Third Vision: The Man with the Measuring Cord.**
 
-5 I raised my eyes and looked, and there was a man with a measuring cord in his hand. ^zechariah-02-5
+5. I raised my eyes and looked, and there was a man with a measuring cord in his hand. ^zechariah-02-5
 
-6 I asked, “Where are you going?” And he said, “To measure Jerusalem—to see how great its width is and how great its length.” ^zechariah-02-6
+6. I asked, “Where are you going?” And he said, “To measure Jerusalem—to see how great its width is and how great its length.” ^zechariah-02-6
 
-7 Then the angel who spoke with me advanced as another angel came out to meet him ^zechariah-02-7
+7. Then the angel who spoke with me advanced as another angel came out to meet him ^zechariah-02-7
 
-8 and he said to the latter, “Run, speak to that official: Jerusalem will be unwalled, because of the abundance of people and beasts in its midst. ^zechariah-02-8
+8. and he said to the latter, “Run, speak to that official: Jerusalem will be unwalled, because of the abundance of people and beasts in its midst. ^zechariah-02-8
 
-9 I will be an encircling wall of fire for it—oracle of the LORD —and I will be the glory in its midst.” ^zechariah-02-9
+9. I will be an encircling wall of fire for it—oracle of the LORD —and I will be the glory in its midst.” ^zechariah-02-9
 
 **Expansion on the Themes of the First Three Visions.**
 
-10 Up! Up! Flee from the land of the north—oracle of the LORD;—For like the four winds of heaven I have dispersed you—oracle of the LORD. ^zechariah-02-10
+10. Up! Up! Flee from the land of the north—oracle of the LORD;—For like the four winds of heaven I have dispersed you—oracle of the LORD. ^zechariah-02-10
 
-11 Up, Zion! Escape, you who dwell in daughter Babylon! ^zechariah-02-11
+11. Up, Zion! Escape, you who dwell in daughter Babylon! ^zechariah-02-11
 
-12 For thus says the LORD of hosts after the LORD’s glory had sent me, concerning the nations that have plundered you: Whoever strikes you strikes me directly in the eye. ^zechariah-02-12
+12. For thus says the LORD of hosts after the LORD’s glory had sent me, concerning the nations that have plundered you: Whoever strikes you strikes me directly in the eye. ^zechariah-02-12
 
-13 Now I wave my hand over them, and they become plunder for their own servants. Thus you shall know that the LORD of hosts has sent me. ^zechariah-02-13
+13. Now I wave my hand over them, and they become plunder for their own servants. Thus you shall know that the LORD of hosts has sent me. ^zechariah-02-13
 
-14 Sing and rejoice, daughter Zion! Now, I am coming to dwell in your midst—oracle of the LORD. ^zechariah-02-14
+14. Sing and rejoice, daughter Zion! Now, I am coming to dwell in your midst—oracle of the LORD. ^zechariah-02-14
 
-15 Many nations will bind themselves to the LORD on that day. They will be my people, and I will dwell in your midst. Then you shall know that the LORD of hosts has sent me to you. ^zechariah-02-15
+15. Many nations will bind themselves to the LORD on that day. They will be my people, and I will dwell in your midst. Then you shall know that the LORD of hosts has sent me to you. ^zechariah-02-15
 
-16 The LORD will inherit Judah as his portion of the holy land, and the LORD will again choose Jerusalem. ^zechariah-02-16
+16. The LORD will inherit Judah as his portion of the holy land, and the LORD will again choose Jerusalem. ^zechariah-02-16
 
-17 Silence, all people, in the presence of the LORD, who stirs forth from his holy dwelling. ^zechariah-02-17
+17. Silence, all people, in the presence of the LORD, who stirs forth from his holy dwelling. ^zechariah-02-17
 
 \* (2:1) Four horns: symbols of the total political and military might of Judah’s imperial adversaries, probably representing Assyria, Babylonia, and Persia. The number four represents universality rather than any specific number of foes.
 

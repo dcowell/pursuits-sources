@@ -22,53 +22,53 @@ description: Exodus, Chapter 1
 
 **Jacob’s Descendants in Egypt.**
 
-1 These are the names of the sons of Israel who, accompanied by their households, entered into Egypt with Jacob: ^exodus-01-1
+1. These are the names of the sons of Israel who, accompanied by their households, entered into Egypt with Jacob: ^exodus-01-1
 
-2 Reuben, Simeon, Levi and Judah; ^exodus-01-2
+2. Reuben, Simeon, Levi and Judah; ^exodus-01-2
 
-3 Issachar, Zebulun and Benjamin; ^exodus-01-3
+3. Issachar, Zebulun and Benjamin; ^exodus-01-3
 
-4 Dan and Naphtali; Gad and Asher. ^exodus-01-4
+4. Dan and Naphtali; Gad and Asher. ^exodus-01-4
 
-5 The total number of Jacob’s direct descendants was seventy. Joseph was already in Egypt. ^exodus-01-5
+5. The total number of Jacob’s direct descendants was seventy. Joseph was already in Egypt. ^exodus-01-5
 
-6 Now Joseph and all his brothers and that whole generation died. ^exodus-01-6
+6. Now Joseph and all his brothers and that whole generation died. ^exodus-01-6
 
-7 But the Israelites were fruitful and prolific. They multiplied and became so very numerous that the land was filled with them. ^exodus-01-7
+7. But the Israelites were fruitful and prolific. They multiplied and became so very numerous that the land was filled with them. ^exodus-01-7
 
 **The Oppression.**
 
-8 Then a new king, who knew nothing of Joseph, rose to power in Egypt. ^exodus-01-8
+8. Then a new king, who knew nothing of Joseph, rose to power in Egypt. ^exodus-01-8
 
-9 He said to his people, “See! The Israelite people have multiplied and become more numerous than we are! ^exodus-01-9
+9. He said to his people, “See! The Israelite people have multiplied and become more numerous than we are! ^exodus-01-9
 
-10 Come, let us deal shrewdly with them to stop their increase; otherwise, in time of war they too may join our enemies to fight against us, and so leave the land.” ^exodus-01-10
+10. Come, let us deal shrewdly with them to stop their increase; otherwise, in time of war they too may join our enemies to fight against us, and so leave the land.” ^exodus-01-10
 
-11 Accordingly, they set supervisors over the Israelites to oppress them with forced labor. Thus they had to build for Pharaoh the garrison cities of Pithom and Raamses. ^exodus-01-11
+11. Accordingly, they set supervisors over the Israelites to oppress them with forced labor. Thus they had to build for Pharaoh the garrison cities of Pithom and Raamses. ^exodus-01-11
 
-12 Yet the more they were oppressed, the more they multiplied and spread, so that the Egyptians began to loathe the Israelites. ^exodus-01-12
+12. Yet the more they were oppressed, the more they multiplied and spread, so that the Egyptians began to loathe the Israelites. ^exodus-01-12
 
-13 So the Egyptians reduced the Israelites to cruel slavery, ^exodus-01-13
+13. So the Egyptians reduced the Israelites to cruel slavery, ^exodus-01-13
 
-14 making life bitter for them with hard labor, at mortar and brick and all kinds of field work—cruelly oppressed in all their labor. ^exodus-01-14
+14. making life bitter for them with hard labor, at mortar and brick and all kinds of field work—cruelly oppressed in all their labor. ^exodus-01-14
 
 **Command to the Midwives.**
 
-15 The king of Egypt told the Hebrew midwives, one of whom was called Shiphrah and the other Puah, ^exodus-01-15
+15. The king of Egypt told the Hebrew midwives, one of whom was called Shiphrah and the other Puah, ^exodus-01-15
 
-16 “When you act as midwives for the Hebrew women, look on the birthstool: if it is a boy, kill him; but if it is a girl, she may live.” ^exodus-01-16
+16. “When you act as midwives for the Hebrew women, look on the birthstool: if it is a boy, kill him; but if it is a girl, she may live.” ^exodus-01-16
 
-17 The midwives, however, feared God; they did not do as the king of Egypt had ordered them, but let the boys live. ^exodus-01-17
+17. The midwives, however, feared God; they did not do as the king of Egypt had ordered them, but let the boys live. ^exodus-01-17
 
-18 So the king of Egypt summoned the midwives and asked them, “Why have you done this, allowing the boys to live?” ^exodus-01-18
+18. So the king of Egypt summoned the midwives and asked them, “Why have you done this, allowing the boys to live?” ^exodus-01-18
 
-19 The midwives answered Pharaoh, “The Hebrew women are not like the Egyptian women. They are robust and give birth before the midwife arrives.” ^exodus-01-19
+19. The midwives answered Pharaoh, “The Hebrew women are not like the Egyptian women. They are robust and give birth before the midwife arrives.” ^exodus-01-19
 
-20 Therefore God dealt well with the midwives; and the people multiplied and grew very numerous. ^exodus-01-20
+20. Therefore God dealt well with the midwives; and the people multiplied and grew very numerous. ^exodus-01-20
 
-21 And because the midwives feared God, God built up families for them. ^exodus-01-21
+21. And because the midwives feared God, God built up families for them. ^exodus-01-21
 
-22 Pharaoh then commanded all his people, “Throw into the Nile every boy that is born, but you may let all the girls live.” ^exodus-01-22
+22. Pharaoh then commanded all his people, “Throw into the Nile every boy that is born, but you may let all the girls live.” ^exodus-01-22
 
 \* (1:1) Sons of Israel: here literally the first-generation sons of Jacob/Israel. Cf. v. [5]. However, beginning with v. [7] the same Hebrew phrase refers to Jacob’s more remote descendants; hence, from there on, it is ordinarily rendered “the Israelites.” Households: the family in its fullest sense, including wives, children and servants.
 

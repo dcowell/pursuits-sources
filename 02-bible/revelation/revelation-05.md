@@ -22,33 +22,33 @@ description: Revelation, Chapter 5
 
 **The Scroll and the Lamb.**
 
-1 I saw a scroll in the right hand of the one who sat on the throne. It had writing on both sides and was sealed with seven seals. ^revelation-05-1
+1. I saw a scroll in the right hand of the one who sat on the throne. It had writing on both sides and was sealed with seven seals. ^revelation-05-1
 
-2 Then I saw a mighty angel who proclaimed in a loud voice, “Who is worthy to open the scroll and break its seals?” ^revelation-05-2
+2. Then I saw a mighty angel who proclaimed in a loud voice, “Who is worthy to open the scroll and break its seals?” ^revelation-05-2
 
-3 But no one in heaven or on earth or under the earth was able to open the scroll or to examine it. ^revelation-05-3
+3. But no one in heaven or on earth or under the earth was able to open the scroll or to examine it. ^revelation-05-3
 
-4 I shed many tears because no one was found worthy to open the scroll or to examine it. ^revelation-05-4
+4. I shed many tears because no one was found worthy to open the scroll or to examine it. ^revelation-05-4
 
-5 One of the elders said to me, “Do not weep. The lion of the tribe of Judah, the root of David, has triumphed, enabling him to open the scroll with its seven seals.” ^revelation-05-5
+5. One of the elders said to me, “Do not weep. The lion of the tribe of Judah, the root of David, has triumphed, enabling him to open the scroll with its seven seals.” ^revelation-05-5
 
-6 Then I saw standing in the midst of the throne and the four living creatures and the elders a Lamb that seemed to have been slain. He had seven horns and seven eyes; these are the \[seven\] spirits of God sent out into the whole world. ^revelation-05-6
+6. Then I saw standing in the midst of the throne and the four living creatures and the elders a Lamb that seemed to have been slain. He had seven horns and seven eyes; these are the \[seven\] spirits of God sent out into the whole world. ^revelation-05-6
 
-7 He came and received the scroll from the right hand of the one who sat on the throne. ^revelation-05-7
+7. He came and received the scroll from the right hand of the one who sat on the throne. ^revelation-05-7
 
-8 When he took it, the four living creatures and the twenty-four elders fell down before the Lamb. Each of the elders held a harp and gold bowls filled with incense, which are the prayers of the holy ones. ^revelation-05-8
+8. When he took it, the four living creatures and the twenty-four elders fell down before the Lamb. Each of the elders held a harp and gold bowls filled with incense, which are the prayers of the holy ones. ^revelation-05-8
 
-9 They sang a new hymn:<br>“Worthy are you to receive the scroll<br>and to break open its seals,<br>for you were slain and with your blood you purchased for God<br>those from every tribe and tongue, people and nation. ^revelation-05-9
+9. They sang a new hymn:<br>“Worthy are you to receive the scroll<br>and to break open its seals,<br>for you were slain and with your blood you purchased for God<br>those from every tribe and tongue, people and nation. ^revelation-05-9
 
-10 You made them a kingdom and priests for our God,<br>and they will reign on earth.” ^revelation-05-10
+10. You made them a kingdom and priests for our God,<br>and they will reign on earth.” ^revelation-05-10
 
-11 I looked again and heard the voices of many angels who surrounded the throne and the living creatures and the elders. They were countless in number, ^revelation-05-11
+11. I looked again and heard the voices of many angels who surrounded the throne and the living creatures and the elders. They were countless in number, ^revelation-05-11
 
-12 and they cried out in a loud voice:<br>“Worthy is the Lamb that was slain<br>to receive power and riches, wisdom and strength,<br>honor and glory and blessing.” ^revelation-05-12
+12. and they cried out in a loud voice:<br>“Worthy is the Lamb that was slain<br>to receive power and riches, wisdom and strength,<br>honor and glory and blessing.” ^revelation-05-12
 
-13 Then I heard every creature in heaven and on earth and under the earth and in the sea, everything in the universe, cry out:<br>“To the one who sits on the throne and to the Lamb<br>be blessing and honor, glory and might,<br>forever and ever.” ^revelation-05-13
+13. Then I heard every creature in heaven and on earth and under the earth and in the sea, everything in the universe, cry out:<br>“To the one who sits on the throne and to the Lamb<br>be blessing and honor, glory and might,<br>forever and ever.” ^revelation-05-13
 
-14 The four living creatures answered, “Amen,” and the elders fell down and worshiped. ^revelation-05-14
+14. The four living creatures answered, “Amen,” and the elders fell down and worshiped. ^revelation-05-14
 
 \* (5:1] – [14) The seer now describes a papyrus roll in God’s right hand (([[revelation-05|Rv 5]]:1]) with seven seals indicating the importance of the message. A mighty angel asks who is worthy to open the scroll, i.e., who can accomplish God’s salvific plan (([[revelation-05|Rv 5]]:2]). There is despair at first when no one in creation can do it (([[revelation-05|Rv 5]]:3] – [4]). But the seer is comforted by an elder who tells him that Christ, called the lion of the tribe of Judah, has won the right to open it (([[revelation-05|Rv 5]]:5]). Christ then appears as a Lamb, coming to receive the scroll from God (([[revelation-05|Rv 5]]:6] – [7]), for which he is acclaimed as at a coronation (([[revelation-05|Rv 5]]:8] – [10]). This is followed by a doxology of the angels (([[revelation-05|Rv 5]]:11] – [12]) and then finally by the heavenly church united with all of creation (([[revelation-05|Rv 5]]:13] – [14]).
 

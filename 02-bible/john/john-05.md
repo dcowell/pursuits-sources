@@ -22,105 +22,105 @@ description: John, Chapter 5
 
 **Cure on a Sabbath.**
 
-1 After this, there was a feast of the Jews, and Jesus went up to Jerusalem. ^john-05-1
+1. After this, there was a feast of the Jews, and Jesus went up to Jerusalem. ^john-05-1
 
-2 Now there is in Jerusalem at the Sheep \[Gate\] a pool called in Hebrew Bethesda, with five porticoes. ^john-05-2
+2. Now there is in Jerusalem at the Sheep \[Gate\] a pool called in Hebrew Bethesda, with five porticoes. ^john-05-2
 
-3 In these lay a large number of ill, blind, lame, and crippled. ^john-05-3
+3. In these lay a large number of ill, blind, lame, and crippled. ^john-05-3
 
-4 * ^john-05-4
+4. * ^john-05-4
 
-5 One man was there who had been ill for thirty-eight years. ^john-05-5
+5. One man was there who had been ill for thirty-eight years. ^john-05-5
 
-6 When Jesus saw him lying there and knew that he had been ill for a long time, he said to him, “Do you want to be well?” ^john-05-6
+6. When Jesus saw him lying there and knew that he had been ill for a long time, he said to him, “Do you want to be well?” ^john-05-6
 
-7 The sick man answered him, “Sir, I have no one to put me into the pool when the water is stirred up; while I am on my way, someone else gets down there before me.” ^john-05-7
+7. The sick man answered him, “Sir, I have no one to put me into the pool when the water is stirred up; while I am on my way, someone else gets down there before me.” ^john-05-7
 
-8 Jesus said to him, “Rise, take up your mat, and walk.” ^john-05-8
+8. Jesus said to him, “Rise, take up your mat, and walk.” ^john-05-8
 
-9 Immediately the man became well, took up his mat, and walked.<br>Now that day was a sabbath. ^john-05-9
+9. Immediately the man became well, took up his mat, and walked.<br>Now that day was a sabbath. ^john-05-9
 
-10 So the Jews said to the man who was cured, “It is the sabbath, and it is not lawful for you to carry your mat.” ^john-05-10
+10. So the Jews said to the man who was cured, “It is the sabbath, and it is not lawful for you to carry your mat.” ^john-05-10
 
-11 He answered them, “The man who made me well told me, ‘Take up your mat and walk.’” ^john-05-11
+11. He answered them, “The man who made me well told me, ‘Take up your mat and walk.’” ^john-05-11
 
-12 They asked him, “Who is the man who told you, ‘Take it up and walk’?” ^john-05-12
+12. They asked him, “Who is the man who told you, ‘Take it up and walk’?” ^john-05-12
 
-13 The man who was healed did not know who it was, for Jesus had slipped away, since there was a crowd there. ^john-05-13
+13. The man who was healed did not know who it was, for Jesus had slipped away, since there was a crowd there. ^john-05-13
 
-14 After this Jesus found him in the temple area and said to him, “Look, you are well; do not sin any more, so that nothing worse may happen to you.” ^john-05-14
+14. After this Jesus found him in the temple area and said to him, “Look, you are well; do not sin any more, so that nothing worse may happen to you.” ^john-05-14
 
-15 The man went and told the Jews that Jesus was the one who had made him well. ^john-05-15
+15. The man went and told the Jews that Jesus was the one who had made him well. ^john-05-15
 
-16 Therefore, the Jews began to persecute Jesus because he did this on a sabbath. ^john-05-16
+16. Therefore, the Jews began to persecute Jesus because he did this on a sabbath. ^john-05-16
 
-17 But Jesus answered them, “My Father is at work until now, so I am at work.” ^john-05-17
+17. But Jesus answered them, “My Father is at work until now, so I am at work.” ^john-05-17
 
-18 For this reason the Jews tried all the more to kill him, because he not only broke the sabbath but he also called God his own father, making himself equal to God. ^john-05-18
+18. For this reason the Jews tried all the more to kill him, because he not only broke the sabbath but he also called God his own father, making himself equal to God. ^john-05-18
 
 **The Work of the Son.**
 
-19 Jesus answered and said to them, “Amen, amen, I say to you, a son cannot do anything on his own, but only what he sees his father doing; for what he does, his son will do also. ^john-05-19
+19. Jesus answered and said to them, “Amen, amen, I say to you, a son cannot do anything on his own, but only what he sees his father doing; for what he does, his son will do also. ^john-05-19
 
-20 For the Father loves his Son and shows him everything that he himself does, and he will show him greater works than these, so that you may be amazed. ^john-05-20
+20. For the Father loves his Son and shows him everything that he himself does, and he will show him greater works than these, so that you may be amazed. ^john-05-20
 
-21 For just as the Father raises the dead and gives life, so also does the Son give life to whomever he wishes. ^john-05-21
+21. For just as the Father raises the dead and gives life, so also does the Son give life to whomever he wishes. ^john-05-21
 
-22 Nor does the Father judge anyone, but he has given all judgment to his Son, ^john-05-22
+22. Nor does the Father judge anyone, but he has given all judgment to his Son, ^john-05-22
 
-23 so that all may honor the Son just as they honor the Father. Whoever does not honor the Son does not honor the Father who sent him. ^john-05-23
+23. so that all may honor the Son just as they honor the Father. Whoever does not honor the Son does not honor the Father who sent him. ^john-05-23
 
-24 Amen, amen, I say to you, whoever hears my word and believes in the one who sent me has eternal life and will not come to condemnation, but has passed from death to life. ^john-05-24
+24. Amen, amen, I say to you, whoever hears my word and believes in the one who sent me has eternal life and will not come to condemnation, but has passed from death to life. ^john-05-24
 
-25 Amen, amen, I say to you, the hour is coming and is now here when the dead will hear the voice of the Son of God, and those who hear will live. ^john-05-25
+25. Amen, amen, I say to you, the hour is coming and is now here when the dead will hear the voice of the Son of God, and those who hear will live. ^john-05-25
 
-26 For just as the Father has life in himself, so also he gave to his Son the possession of life in himself. ^john-05-26
+26. For just as the Father has life in himself, so also he gave to his Son the possession of life in himself. ^john-05-26
 
-27 And he gave him power to exercise judgment, because he is the Son of Man. ^john-05-27
+27. And he gave him power to exercise judgment, because he is the Son of Man. ^john-05-27
 
-28 Do not be amazed at this, because the hour is coming in which all who are in the tombs will hear his voice ^john-05-28
+28. Do not be amazed at this, because the hour is coming in which all who are in the tombs will hear his voice ^john-05-28
 
-29 and will come out, those who have done good deeds to the resurrection of life, but those who have done wicked deeds to the resurrection of condemnation. ^john-05-29
+29. and will come out, those who have done good deeds to the resurrection of life, but those who have done wicked deeds to the resurrection of condemnation. ^john-05-29
 
-30 “I cannot do anything on my own; I judge as I hear, and my judgment is just, because I do not seek my own will but the will of the one who sent me. ^john-05-30
+30. “I cannot do anything on my own; I judge as I hear, and my judgment is just, because I do not seek my own will but the will of the one who sent me. ^john-05-30
 
 **Witnesses to Jesus.**
 
-31 “If I testify on my own behalf, my testimony cannot be verified. ^john-05-31
+31. “If I testify on my own behalf, my testimony cannot be verified. ^john-05-31
 
-32 But there is another who testifies on my behalf, and I know that the testimony he gives on my behalf is true. ^john-05-32
+32. But there is another who testifies on my behalf, and I know that the testimony he gives on my behalf is true. ^john-05-32
 
-33 You sent emissaries to John, and he testified to the truth. ^john-05-33
+33. You sent emissaries to John, and he testified to the truth. ^john-05-33
 
-34 I do not accept testimony from a human being, but I say this so that you may be saved. ^john-05-34
+34. I do not accept testimony from a human being, but I say this so that you may be saved. ^john-05-34
 
-35 He was a burning and shining lamp, and for a while you were content to rejoice in his light. ^john-05-35
+35. He was a burning and shining lamp, and for a while you were content to rejoice in his light. ^john-05-35
 
-36 But I have testimony greater than John’s. The works that the Father gave me to accomplish, these works that I perform testify on my behalf that the Father has sent me. ^john-05-36
+36. But I have testimony greater than John’s. The works that the Father gave me to accomplish, these works that I perform testify on my behalf that the Father has sent me. ^john-05-36
 
-37 Moreover, the Father who sent me has testified on my behalf. But you have never heard his voice nor seen his form, ^john-05-37
+37. Moreover, the Father who sent me has testified on my behalf. But you have never heard his voice nor seen his form, ^john-05-37
 
-38 and you do not have his word remaining in you, because you do not believe in the one whom he has sent. ^john-05-38
+38. and you do not have his word remaining in you, because you do not believe in the one whom he has sent. ^john-05-38
 
-39 You search the scriptures, because you think you have eternal life through them; even they testify on my behalf. ^john-05-39
+39. You search the scriptures, because you think you have eternal life through them; even they testify on my behalf. ^john-05-39
 
-40 But you do not want to come to me to have life. ^john-05-40
+40. But you do not want to come to me to have life. ^john-05-40
 
 **Unbelief of Jesus’ Hearers.**
 
-41 “I do not accept human praise; ^john-05-41
+41. “I do not accept human praise; ^john-05-41
 
-42 moreover, I know that you do not have the love of God in you. ^john-05-42
+42. moreover, I know that you do not have the love of God in you. ^john-05-42
 
-43 I came in the name of my Father, but you do not accept me; yet if another comes in his own name, you will accept him. ^john-05-43
+43. I came in the name of my Father, but you do not accept me; yet if another comes in his own name, you will accept him. ^john-05-43
 
-44 How can you believe, when you accept praise from one another and do not seek the praise that comes from the only God? ^john-05-44
+44. How can you believe, when you accept praise from one another and do not seek the praise that comes from the only God? ^john-05-44
 
-45 Do not think that I will accuse you before the Father: the one who will accuse you is Moses, in whom you have placed your hope. ^john-05-45
+45. Do not think that I will accuse you before the Father: the one who will accuse you is Moses, in whom you have placed your hope. ^john-05-45
 
-46 For if you had believed Moses, you would have believed me, because he wrote about me. ^john-05-46
+46. For if you had believed Moses, you would have believed me, because he wrote about me. ^john-05-46
 
-47 But if you do not believe his writings, how will you believe my words?” ^john-05-47
+47. But if you do not believe his writings, how will you believe my words?” ^john-05-47
 
 \* (5:1] – [47) The self-revelation of Jesus continues in Jerusalem at a feast. The third sign (cf. [Jn 2:11]; [4:54]) is performed, the cure of a paralytic by Jesus’ life-giving word. The water of the pool fails to bring life; Jesus’ word does.
 

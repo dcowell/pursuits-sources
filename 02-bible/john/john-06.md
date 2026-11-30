@@ -22,153 +22,153 @@ description: John, Chapter 6
 
 **Multiplication of the Loaves.**
 
-1 After this, Jesus went across the Sea of Galilee \[of Tiberias\]. ^john-06-1
+1. After this, Jesus went across the Sea of Galilee \[of Tiberias\]. ^john-06-1
 
-2 A large crowd followed him, because they saw the signs he was performing on the sick. ^john-06-2
+2. A large crowd followed him, because they saw the signs he was performing on the sick. ^john-06-2
 
-3 Jesus went up on the mountain, and there he sat down with his disciples. ^john-06-3
+3. Jesus went up on the mountain, and there he sat down with his disciples. ^john-06-3
 
-4 The Jewish feast of Passover was near. ^john-06-4
+4. The Jewish feast of Passover was near. ^john-06-4
 
-5 When Jesus raised his eyes and saw that a large crowd was coming to him, he said to Philip, “Where can we buy enough food for them to eat?” ^john-06-5
+5. When Jesus raised his eyes and saw that a large crowd was coming to him, he said to Philip, “Where can we buy enough food for them to eat?” ^john-06-5
 
-6 He said this to test him, because he himself knew what he was going to do. ^john-06-6
+6. He said this to test him, because he himself knew what he was going to do. ^john-06-6
 
-7 Philip answered him, “Two hundred days’ wages worth of food would not be enough for each of them to have a little \[bit\].” ^john-06-7
+7. Philip answered him, “Two hundred days’ wages worth of food would not be enough for each of them to have a little \[bit\].” ^john-06-7
 
-8 One of his disciples, Andrew, the brother of Simon Peter, said to him, ^john-06-8
+8. One of his disciples, Andrew, the brother of Simon Peter, said to him, ^john-06-8
 
-9 “There is a boy here who has five barley loaves and two fish; but what good are these for so many?” ^john-06-9
+9. “There is a boy here who has five barley loaves and two fish; but what good are these for so many?” ^john-06-9
 
-10 Jesus said, “Have the people recline.” Now there was a great deal of grass in that place. So the men reclined, about five thousand in number. ^john-06-10
+10. Jesus said, “Have the people recline.” Now there was a great deal of grass in that place. So the men reclined, about five thousand in number. ^john-06-10
 
-11 Then Jesus took the loaves, gave thanks, and distributed them to those who were reclining, and also as much of the fish as they wanted. ^john-06-11
+11. Then Jesus took the loaves, gave thanks, and distributed them to those who were reclining, and also as much of the fish as they wanted. ^john-06-11
 
-12 When they had had their fill, he said to his disciples, “Gather the fragments left over, so that nothing will be wasted.” ^john-06-12
+12. When they had had their fill, he said to his disciples, “Gather the fragments left over, so that nothing will be wasted.” ^john-06-12
 
-13 So they collected them, and filled twelve wicker baskets with fragments from the five barley loaves that had been more than they could eat. ^john-06-13
+13. So they collected them, and filled twelve wicker baskets with fragments from the five barley loaves that had been more than they could eat. ^john-06-13
 
-14 When the people saw the sign he had done, they said, “This is truly the Prophet, the one who is to come into the world.” ^john-06-14
+14. When the people saw the sign he had done, they said, “This is truly the Prophet, the one who is to come into the world.” ^john-06-14
 
-15 Since Jesus knew that they were going to come and carry him off to make him king, he withdrew again to the mountain alone. ^john-06-15
+15. Since Jesus knew that they were going to come and carry him off to make him king, he withdrew again to the mountain alone. ^john-06-15
 
 **Walking on the Water.**
 
-16 When it was evening, his disciples went down to the sea, ^john-06-16
+16. When it was evening, his disciples went down to the sea, ^john-06-16
 
-17 embarked in a boat, and went across the sea to Capernaum. It had already grown dark, and Jesus had not yet come to them. ^john-06-17
+17. embarked in a boat, and went across the sea to Capernaum. It had already grown dark, and Jesus had not yet come to them. ^john-06-17
 
-18 The sea was stirred up because a strong wind was blowing. ^john-06-18
+18. The sea was stirred up because a strong wind was blowing. ^john-06-18
 
-19 When they had rowed about three or four miles, they saw Jesus walking on the sea and coming near the boat, and they began to be afraid. ^john-06-19
+19. When they had rowed about three or four miles, they saw Jesus walking on the sea and coming near the boat, and they began to be afraid. ^john-06-19
 
-20 But he said to them, “It is I. Do not be afraid.” ^john-06-20
+20. But he said to them, “It is I. Do not be afraid.” ^john-06-20
 
-21 They wanted to take him into the boat, but the boat immediately arrived at the shore to which they were heading. ^john-06-21
+21. They wanted to take him into the boat, but the boat immediately arrived at the shore to which they were heading. ^john-06-21
 
 **The Bread of Life Discourse.**
 
-22 The next day, the crowd that remained across the sea saw that there had been only one boat there, and that Jesus had not gone along with his disciples in the boat, but only his disciples had left. ^john-06-22
+22. The next day, the crowd that remained across the sea saw that there had been only one boat there, and that Jesus had not gone along with his disciples in the boat, but only his disciples had left. ^john-06-22
 
-23 Other boats came from Tiberias near the place where they had eaten the bread when the Lord gave thanks. ^john-06-23
+23. Other boats came from Tiberias near the place where they had eaten the bread when the Lord gave thanks. ^john-06-23
 
-24 When the crowd saw that neither Jesus nor his disciples were there, they themselves got into boats and came to Capernaum looking for Jesus. ^john-06-24
+24. When the crowd saw that neither Jesus nor his disciples were there, they themselves got into boats and came to Capernaum looking for Jesus. ^john-06-24
 
-25 And when they found him across the sea they said to him, “Rabbi, when did you get here?” ^john-06-25
+25. And when they found him across the sea they said to him, “Rabbi, when did you get here?” ^john-06-25
 
-26 Jesus answered them and said, “Amen, amen, I say to you, you are looking for me not because you saw signs but because you ate the loaves and were filled. ^john-06-26
+26. Jesus answered them and said, “Amen, amen, I say to you, you are looking for me not because you saw signs but because you ate the loaves and were filled. ^john-06-26
 
-27 Do not work for food that perishes but for the food that endures for eternal life, which the Son of Man will give you. For on him the Father, God, has set his seal.” ^john-06-27
+27. Do not work for food that perishes but for the food that endures for eternal life, which the Son of Man will give you. For on him the Father, God, has set his seal.” ^john-06-27
 
-28 So they said to him, “What can we do to accomplish the works of God?” ^john-06-28
+28. So they said to him, “What can we do to accomplish the works of God?” ^john-06-28
 
-29 Jesus answered and said to them, “This is the work of God, that you believe in the one he sent.” ^john-06-29
+29. Jesus answered and said to them, “This is the work of God, that you believe in the one he sent.” ^john-06-29
 
-30 So they said to him, “What sign can you do, that we may see and believe in you? What can you do? ^john-06-30
+30. So they said to him, “What sign can you do, that we may see and believe in you? What can you do? ^john-06-30
 
-31 Our ancestors ate manna in the desert, as it is written:<br>‘He gave them bread from heaven to eat.’” ^john-06-31
+31. Our ancestors ate manna in the desert, as it is written:<br>‘He gave them bread from heaven to eat.’” ^john-06-31
 
-32 So Jesus said to them, “Amen, amen, I say to you, it was not Moses who gave the bread from heaven; my Father gives you the true bread from heaven. ^john-06-32
+32. So Jesus said to them, “Amen, amen, I say to you, it was not Moses who gave the bread from heaven; my Father gives you the true bread from heaven. ^john-06-32
 
-33 For the bread of God is that which comes down from heaven and gives life to the world.” ^john-06-33
+33. For the bread of God is that which comes down from heaven and gives life to the world.” ^john-06-33
 
-34 So they said to him, “Sir, give us this bread always.” ^john-06-34
+34. So they said to him, “Sir, give us this bread always.” ^john-06-34
 
-35 Jesus said to them, “I am the bread of life; whoever comes to me will never hunger, and whoever believes in me will never thirst. ^john-06-35
+35. Jesus said to them, “I am the bread of life; whoever comes to me will never hunger, and whoever believes in me will never thirst. ^john-06-35
 
-36 But I told you that although you have seen \[me\], you do not believe. ^john-06-36
+36. But I told you that although you have seen \[me\], you do not believe. ^john-06-36
 
-37 Everything that the Father gives me will come to me, and I will not reject anyone who comes to me, ^john-06-37
+37. Everything that the Father gives me will come to me, and I will not reject anyone who comes to me, ^john-06-37
 
-38 because I came down from heaven not to do my own will but the will of the one who sent me. ^john-06-38
+38. because I came down from heaven not to do my own will but the will of the one who sent me. ^john-06-38
 
-39 And this is the will of the one who sent me, that I should not lose anything of what he gave me, but that I should raise it \[on\] the last day. ^john-06-39
+39. And this is the will of the one who sent me, that I should not lose anything of what he gave me, but that I should raise it \[on\] the last day. ^john-06-39
 
-40 For this is the will of my Father, that everyone who sees the Son and believes in him may have eternal life, and I shall raise him \[on\] the last day.” ^john-06-40
+40. For this is the will of my Father, that everyone who sees the Son and believes in him may have eternal life, and I shall raise him \[on\] the last day.” ^john-06-40
 
-41 The Jews murmured about him because he said, “I am the bread that came down from heaven,” ^john-06-41
+41. The Jews murmured about him because he said, “I am the bread that came down from heaven,” ^john-06-41
 
-42 and they said, “Is this not Jesus, the son of Joseph? Do we not know his father and mother? Then how can he say, ‘I have come down from heaven’?” ^john-06-42
+42. and they said, “Is this not Jesus, the son of Joseph? Do we not know his father and mother? Then how can he say, ‘I have come down from heaven’?” ^john-06-42
 
-43 Jesus answered and said to them, “Stop murmuring among yourselves. ^john-06-43
+43. Jesus answered and said to them, “Stop murmuring among yourselves. ^john-06-43
 
-44 No one can come to me unless the Father who sent me draw him, and I will raise him on the last day. ^john-06-44
+44. No one can come to me unless the Father who sent me draw him, and I will raise him on the last day. ^john-06-44
 
-45 It is written in the prophets:<br>‘They shall all be taught by God.’<br>Everyone who listens to my Father and learns from him comes to me. ^john-06-45
+45. It is written in the prophets:<br>‘They shall all be taught by God.’<br>Everyone who listens to my Father and learns from him comes to me. ^john-06-45
 
-46 Not that anyone has seen the Father except the one who is from God; he has seen the Father. ^john-06-46
+46. Not that anyone has seen the Father except the one who is from God; he has seen the Father. ^john-06-46
 
-47 Amen, amen, I say to you, whoever believes has eternal life. ^john-06-47
+47. Amen, amen, I say to you, whoever believes has eternal life. ^john-06-47
 
-48 I am the bread of life. ^john-06-48
+48. I am the bread of life. ^john-06-48
 
-49 Your ancestors ate the manna in the desert, but they died; ^john-06-49
+49. Your ancestors ate the manna in the desert, but they died; ^john-06-49
 
-50 this is the bread that comes down from heaven so that one may eat it and not die. ^john-06-50
+50. this is the bread that comes down from heaven so that one may eat it and not die. ^john-06-50
 
-51 I am the living bread that came down from heaven; whoever eats this bread will live forever; and the bread that I will give is my flesh for the life of the world.” ^john-06-51
+51. I am the living bread that came down from heaven; whoever eats this bread will live forever; and the bread that I will give is my flesh for the life of the world.” ^john-06-51
 
-52 The Jews quarreled among themselves, saying, “How can this man give us \[his\] flesh to eat?” ^john-06-52
+52. The Jews quarreled among themselves, saying, “How can this man give us \[his\] flesh to eat?” ^john-06-52
 
-53 Jesus said to them, “Amen, amen, I say to you, unless you eat the flesh of the Son of Man and drink his blood, you do not have life within you. ^john-06-53
+53. Jesus said to them, “Amen, amen, I say to you, unless you eat the flesh of the Son of Man and drink his blood, you do not have life within you. ^john-06-53
 
-54 Whoever eats my flesh and drinks my blood has eternal life, and I will raise him on the last day. ^john-06-54
+54. Whoever eats my flesh and drinks my blood has eternal life, and I will raise him on the last day. ^john-06-54
 
-55 For my flesh is true food, and my blood is true drink. ^john-06-55
+55. For my flesh is true food, and my blood is true drink. ^john-06-55
 
-56 Whoever eats my flesh and drinks my blood remains in me and I in him. ^john-06-56
+56. Whoever eats my flesh and drinks my blood remains in me and I in him. ^john-06-56
 
-57 Just as the living Father sent me and I have life because of the Father, so also the one who feeds on me will have life because of me. ^john-06-57
+57. Just as the living Father sent me and I have life because of the Father, so also the one who feeds on me will have life because of me. ^john-06-57
 
-58 This is the bread that came down from heaven. Unlike your ancestors who ate and still died, whoever eats this bread will live forever.” ^john-06-58
+58. This is the bread that came down from heaven. Unlike your ancestors who ate and still died, whoever eats this bread will live forever.” ^john-06-58
 
-59 These things he said while teaching in the synagogue in Capernaum. ^john-06-59
+59. These things he said while teaching in the synagogue in Capernaum. ^john-06-59
 
 **The Words of Eternal Life.**
 
-60 Then many of his disciples who were listening said, “This saying is hard; who can accept it?” ^john-06-60
+60. Then many of his disciples who were listening said, “This saying is hard; who can accept it?” ^john-06-60
 
-61 Since Jesus knew that his disciples were murmuring about this, he said to them, “Does this shock you? ^john-06-61
+61. Since Jesus knew that his disciples were murmuring about this, he said to them, “Does this shock you? ^john-06-61
 
-62 What if you were to see the Son of Man ascending to where he was before? ^john-06-62
+62. What if you were to see the Son of Man ascending to where he was before? ^john-06-62
 
-63 It is the spirit that gives life, while the flesh is of no avail. The words I have spoken to you are spirit and life. ^john-06-63
+63. It is the spirit that gives life, while the flesh is of no avail. The words I have spoken to you are spirit and life. ^john-06-63
 
-64 But there are some of you who do not believe.” Jesus knew from the beginning the ones who would not believe and the one who would betray him. ^john-06-64
+64. But there are some of you who do not believe.” Jesus knew from the beginning the ones who would not believe and the one who would betray him. ^john-06-64
 
-65 And he said, “For this reason I have told you that no one can come to me unless it is granted him by my Father.” ^john-06-65
+65. And he said, “For this reason I have told you that no one can come to me unless it is granted him by my Father.” ^john-06-65
 
-66 As a result of this, many \[of\] his disciples returned to their former way of life and no longer accompanied him. ^john-06-66
+66. As a result of this, many \[of\] his disciples returned to their former way of life and no longer accompanied him. ^john-06-66
 
-67 Jesus then said to the Twelve, “Do you also want to leave?” ^john-06-67
+67. Jesus then said to the Twelve, “Do you also want to leave?” ^john-06-67
 
-68 Simon Peter answered him, “Master, to whom shall we go? You have the words of eternal life. ^john-06-68
+68. Simon Peter answered him, “Master, to whom shall we go? You have the words of eternal life. ^john-06-68
 
-69 We have come to believe and are convinced that you are the Holy One of God.” ^john-06-69
+69. We have come to believe and are convinced that you are the Holy One of God.” ^john-06-69
 
-70 Jesus answered them, “Did I not choose you twelve? Yet is not one of you a devil?” ^john-06-70
+70. Jesus answered them, “Did I not choose you twelve? Yet is not one of you a devil?” ^john-06-70
 
-71 He was referring to Judas, son of Simon the Iscariot; it was he who would betray him, one of the Twelve. ^john-06-71
+71. He was referring to Judas, son of Simon the Iscariot; it was he who would betray him, one of the Twelve. ^john-06-71
 
 \* (6:1] – [15) This story of the multiplication of the loaves is the fourth sign (cf. note on [Jn 5:1] – [47]). It is the only miracle story found in all four gospels (occurring twice in Mark and Matthew). See notes on ([[matthew-14|Mt 14]]:13] – [21]; [15:32] – [39]. John differs on the roles of Philip and Andrew, the proximity of Passover ([[john-06|Jn 6]]:n-06|Jn 6]]:n-06|Jn 6]]:4]), and the allusion to Elisha (see [[john-06|Jn 6]]:9]). The story here symbolizes the food that is really available through Jesus. It connotes a new exodus and has eucharistic overtones.
 

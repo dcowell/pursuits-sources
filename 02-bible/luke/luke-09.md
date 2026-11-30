@@ -22,155 +22,155 @@ description: Luke, Chapter 9
 
 **The Mission of the Twelve.**
 
-1 He summoned the Twelve and gave them power and authority over all demons and to cure diseases, ^luke-09-1
+1. He summoned the Twelve and gave them power and authority over all demons and to cure diseases, ^luke-09-1
 
-2 and he sent them to proclaim the kingdom of God and to heal \[the sick\]. ^luke-09-2
+2. and he sent them to proclaim the kingdom of God and to heal \[the sick\]. ^luke-09-2
 
-3 He said to them, “Take nothing for the journey, neither walking stick, nor sack, nor food, nor money, and let no one take a second tunic. ^luke-09-3
+3. He said to them, “Take nothing for the journey, neither walking stick, nor sack, nor food, nor money, and let no one take a second tunic. ^luke-09-3
 
-4 Whatever house you enter, stay there and leave from there. ^luke-09-4
+4. Whatever house you enter, stay there and leave from there. ^luke-09-4
 
-5 And as for those who do not welcome you, when you leave that town, shake the dust from your feet in testimony against them.” ^luke-09-5
+5. And as for those who do not welcome you, when you leave that town, shake the dust from your feet in testimony against them.” ^luke-09-5
 
-6 Then they set out and went from village to village proclaiming the good news and curing diseases everywhere. ^luke-09-6
+6. Then they set out and went from village to village proclaiming the good news and curing diseases everywhere. ^luke-09-6
 
 **Herod’s Opinion of Jesus.**
 
-7 Herod the tetrarch heard about all that was happening, and he was greatly perplexed because some were saying, “John has been raised from the dead”; ^luke-09-7
+7. Herod the tetrarch heard about all that was happening, and he was greatly perplexed because some were saying, “John has been raised from the dead”; ^luke-09-7
 
-8 others were saying, “Elijah has appeared”; still others, “One of the ancient prophets has arisen.” ^luke-09-8
+8. others were saying, “Elijah has appeared”; still others, “One of the ancient prophets has arisen.” ^luke-09-8
 
-9 But Herod said, “John I beheaded. Who then is this about whom I hear such things?” And he kept trying to see him. ^luke-09-9
+9. But Herod said, “John I beheaded. Who then is this about whom I hear such things?” And he kept trying to see him. ^luke-09-9
 
 **The Return of the Twelve and the Feeding of the Five Thousand.**
 
-10 When the apostles returned, they explained to him what they had done. He took them and withdrew in private to a town called Bethsaida. ^luke-09-10
+10. When the apostles returned, they explained to him what they had done. He took them and withdrew in private to a town called Bethsaida. ^luke-09-10
 
-11 The crowds, meanwhile, learned of this and followed him. He received them and spoke to them about the kingdom of God, and he healed those who needed to be cured. ^luke-09-11
+11. The crowds, meanwhile, learned of this and followed him. He received them and spoke to them about the kingdom of God, and he healed those who needed to be cured. ^luke-09-11
 
-12 As the day was drawing to a close, the Twelve approached him and said, “Dismiss the crowd so that they can go to the surrounding villages and farms and find lodging and provisions; for we are in a deserted place here.” ^luke-09-12
+12. As the day was drawing to a close, the Twelve approached him and said, “Dismiss the crowd so that they can go to the surrounding villages and farms and find lodging and provisions; for we are in a deserted place here.” ^luke-09-12
 
-13 He said to them, “Give them some food yourselves.” They replied, “Five loaves and two fish are all we have, unless we ourselves go and buy food for all these people.” ^luke-09-13
+13. He said to them, “Give them some food yourselves.” They replied, “Five loaves and two fish are all we have, unless we ourselves go and buy food for all these people.” ^luke-09-13
 
-14 Now the men there numbered about five thousand. Then he said to his disciples, “Have them sit down in groups of \[about\] fifty.” ^luke-09-14
+14. Now the men there numbered about five thousand. Then he said to his disciples, “Have them sit down in groups of \[about\] fifty.” ^luke-09-14
 
-15 They did so and made them all sit down. ^luke-09-15
+15. They did so and made them all sit down. ^luke-09-15
 
-16 Then taking the five loaves and the two fish, and looking up to heaven, he said the blessing over them, broke them, and gave them to the disciples to set before the crowd. ^luke-09-16
+16. Then taking the five loaves and the two fish, and looking up to heaven, he said the blessing over them, broke them, and gave them to the disciples to set before the crowd. ^luke-09-16
 
-17 They all ate and were satisfied. And when the leftover fragments were picked up, they filled twelve wicker baskets. ^luke-09-17
+17. They all ate and were satisfied. And when the leftover fragments were picked up, they filled twelve wicker baskets. ^luke-09-17
 
 **Peter’s Confession About Jesus.**
 
-18 Once when Jesus was praying in solitude, and the disciples were with him, he asked them, “Who do the crowds say that I am?” ^luke-09-18
+18. Once when Jesus was praying in solitude, and the disciples were with him, he asked them, “Who do the crowds say that I am?” ^luke-09-18
 
-19 They said in reply, “John the Baptist; others, Elijah; still others, ‘One of the ancient prophets has arisen.’” ^luke-09-19
+19. They said in reply, “John the Baptist; others, Elijah; still others, ‘One of the ancient prophets has arisen.’” ^luke-09-19
 
-20 Then he said to them, “But who do you say that I am?” Peter said in reply, “The Messiah of God.” ^luke-09-20
+20. Then he said to them, “But who do you say that I am?” Peter said in reply, “The Messiah of God.” ^luke-09-20
 
-21 He rebuked them and directed them not to tell this to anyone. ^luke-09-21
+21. He rebuked them and directed them not to tell this to anyone. ^luke-09-21
 
 **The First Prediction of the Passion.**
 
-22 He said, “The Son of Man must suffer greatly and be rejected by the elders, the chief priests, and the scribes, and be killed and on the third day be raised.” ^luke-09-22
+22. He said, “The Son of Man must suffer greatly and be rejected by the elders, the chief priests, and the scribes, and be killed and on the third day be raised.” ^luke-09-22
 
 **The Conditions of Discipleship.**
 
-23 Then he said to all, “If anyone wishes to come after me, he must deny himself and take up his cross daily and follow me. ^luke-09-23
+23. Then he said to all, “If anyone wishes to come after me, he must deny himself and take up his cross daily and follow me. ^luke-09-23
 
-24 For whoever wishes to save his life will lose it, but whoever loses his life for my sake will save it. ^luke-09-24
+24. For whoever wishes to save his life will lose it, but whoever loses his life for my sake will save it. ^luke-09-24
 
-25 What profit is there for one to gain the whole world yet lose or forfeit himself? ^luke-09-25
+25. What profit is there for one to gain the whole world yet lose or forfeit himself? ^luke-09-25
 
-26 Whoever is ashamed of me and of my words, the Son of Man will be ashamed of when he comes in his glory and in the glory of the Father and of the holy angels. ^luke-09-26
+26. Whoever is ashamed of me and of my words, the Son of Man will be ashamed of when he comes in his glory and in the glory of the Father and of the holy angels. ^luke-09-26
 
-27 Truly I say to you, there are some standing here who will not taste death until they see the kingdom of God.” ^luke-09-27
+27. Truly I say to you, there are some standing here who will not taste death until they see the kingdom of God.” ^luke-09-27
 
 **The Transfiguration of Jesus.**
 
-28 About eight days after he said this, he took Peter, John, and James and went up the mountain to pray. ^luke-09-28
+28. About eight days after he said this, he took Peter, John, and James and went up the mountain to pray. ^luke-09-28
 
-29 While he was praying his face changed in appearance and his clothing became dazzling white. ^luke-09-29
+29. While he was praying his face changed in appearance and his clothing became dazzling white. ^luke-09-29
 
-30 And behold, two men were conversing with him, Moses and Elijah, ^luke-09-30
+30. And behold, two men were conversing with him, Moses and Elijah, ^luke-09-30
 
-31 who appeared in glory and spoke of his exodus that he was going to accomplish in Jerusalem. ^luke-09-31
+31. who appeared in glory and spoke of his exodus that he was going to accomplish in Jerusalem. ^luke-09-31
 
-32 Peter and his companions had been overcome by sleep, but becoming fully awake, they saw his glory and the two men standing with him. ^luke-09-32
+32. Peter and his companions had been overcome by sleep, but becoming fully awake, they saw his glory and the two men standing with him. ^luke-09-32
 
-33 As they were about to part from him, Peter said to Jesus, “Master, it is good that we are here; let us make three tents, one for you, one for Moses, and one for Elijah.” But he did not know what he was saying. ^luke-09-33
+33. As they were about to part from him, Peter said to Jesus, “Master, it is good that we are here; let us make three tents, one for you, one for Moses, and one for Elijah.” But he did not know what he was saying. ^luke-09-33
 
-34 While he was still speaking, a cloud came and cast a shadow over them, and they became frightened when they entered the cloud. ^luke-09-34
+34. While he was still speaking, a cloud came and cast a shadow over them, and they became frightened when they entered the cloud. ^luke-09-34
 
-35 Then from the cloud came a voice that said, “This is my chosen Son; listen to him.” ^luke-09-35
+35. Then from the cloud came a voice that said, “This is my chosen Son; listen to him.” ^luke-09-35
 
-36 After the voice had spoken, Jesus was found alone. They fell silent and did not at that time tell anyone what they had seen. ^luke-09-36
+36. After the voice had spoken, Jesus was found alone. They fell silent and did not at that time tell anyone what they had seen. ^luke-09-36
 
 **The Healing of a Boy with a Demon.**
 
-37 On the next day, when they came down from the mountain, a large crowd met him. ^luke-09-37
+37. On the next day, when they came down from the mountain, a large crowd met him. ^luke-09-37
 
-38 There was a man in the crowd who cried out, “Teacher, I beg you, look at my son; he is my only child. ^luke-09-38
+38. There was a man in the crowd who cried out, “Teacher, I beg you, look at my son; he is my only child. ^luke-09-38
 
-39 For a spirit seizes him and he suddenly screams and it convulses him until he foams at the mouth; it releases him only with difficulty, wearing him out. ^luke-09-39
+39. For a spirit seizes him and he suddenly screams and it convulses him until he foams at the mouth; it releases him only with difficulty, wearing him out. ^luke-09-39
 
-40 I begged your disciples to cast it out but they could not.” ^luke-09-40
+40. I begged your disciples to cast it out but they could not.” ^luke-09-40
 
-41 Jesus said in reply, “O faithless and perverse generation, how long will I be with you and endure you? Bring your son here.” ^luke-09-41
+41. Jesus said in reply, “O faithless and perverse generation, how long will I be with you and endure you? Bring your son here.” ^luke-09-41
 
-42 As he was coming forward, the demon threw him to the ground in a convulsion; but Jesus rebuked the unclean spirit, healed the boy, and returned him to his father. ^luke-09-42
+42. As he was coming forward, the demon threw him to the ground in a convulsion; but Jesus rebuked the unclean spirit, healed the boy, and returned him to his father. ^luke-09-42
 
-43 And all were astonished by the majesty of God. ^luke-09-43
+43. And all were astonished by the majesty of God. ^luke-09-43
 
 **The Second Prediction of the Passion.**While they were all amazed at his every deed, he said to his disciples,
 
-44 “Pay attention to what I am telling you. The Son of Man is to be handed over to men.” ^luke-09-44
+44. “Pay attention to what I am telling you. The Son of Man is to be handed over to men.” ^luke-09-44
 
-45 But they did not understand this saying; its meaning was hidden from them so that they should not understand it, and they were afraid to ask him about this saying. ^luke-09-45
+45. But they did not understand this saying; its meaning was hidden from them so that they should not understand it, and they were afraid to ask him about this saying. ^luke-09-45
 
 **The Greatest in the Kingdom.**
 
-46 An argument arose among the disciples about which of them was the greatest. ^luke-09-46
+46. An argument arose among the disciples about which of them was the greatest. ^luke-09-46
 
-47 Jesus realized the intention of their hearts and took a child and placed it by his side ^luke-09-47
+47. Jesus realized the intention of their hearts and took a child and placed it by his side ^luke-09-47
 
-48 and said to them, “Whoever receives this child in my name receives me, and whoever receives me receives the one who sent me. For the one who is least among all of you is the one who is the greatest.” ^luke-09-48
+48. and said to them, “Whoever receives this child in my name receives me, and whoever receives me receives the one who sent me. For the one who is least among all of you is the one who is the greatest.” ^luke-09-48
 
 **Another Exorcist.**
 
-49 Then John said in reply, “Master, we saw someone casting out demons in your name and we tried to prevent him because he does not follow in our company.” ^luke-09-49
+49. Then John said in reply, “Master, we saw someone casting out demons in your name and we tried to prevent him because he does not follow in our company.” ^luke-09-49
 
-50 Jesus said to him, “Do not prevent him, for whoever is not against you is for you.” ^luke-09-50
+50. Jesus said to him, “Do not prevent him, for whoever is not against you is for you.” ^luke-09-50
 
 # V. the Journey to Jerusalem: LUKE’S Travel Narrative
 
 **Departure for Jerusalem; Samaritan Inhospitality.**
 
-51 When the days for his being taken up were fulfilled, he resolutely determined to journey to Jerusalem, ^luke-09-51
+51. When the days for his being taken up were fulfilled, he resolutely determined to journey to Jerusalem, ^luke-09-51
 
-52 and he sent messengers ahead of him. On the way they entered a Samaritan village to prepare for his reception there, ^luke-09-52
+52. and he sent messengers ahead of him. On the way they entered a Samaritan village to prepare for his reception there, ^luke-09-52
 
-53 but they would not welcome him because the destination of his journey was Jerusalem. ^luke-09-53
+53. but they would not welcome him because the destination of his journey was Jerusalem. ^luke-09-53
 
-54 When the disciples James and John saw this they asked, “Lord, do you want us to call down fire from heaven to consume them?” ^luke-09-54
+54. When the disciples James and John saw this they asked, “Lord, do you want us to call down fire from heaven to consume them?” ^luke-09-54
 
-55 Jesus turned and rebuked them, ^luke-09-55
+55. Jesus turned and rebuked them, ^luke-09-55
 
-56 and they journeyed to another village. ^luke-09-56
+56. and they journeyed to another village. ^luke-09-56
 
 **The Would-be Followers of Jesus.**
 
-57 As they were proceeding on their journey someone said to him, “I will follow you wherever you go.” ^luke-09-57
+57. As they were proceeding on their journey someone said to him, “I will follow you wherever you go.” ^luke-09-57
 
-58 Jesus answered him, “Foxes have dens and birds of the sky have nests, but the Son of Man has nowhere to rest his head.” ^luke-09-58
+58. Jesus answered him, “Foxes have dens and birds of the sky have nests, but the Son of Man has nowhere to rest his head.” ^luke-09-58
 
-59 And to another he said, “Follow me.” But he replied, “[Lord,] let me go first and bury my father.” ^luke-09-59
+59. And to another he said, “Follow me.” But he replied, “[Lord,] let me go first and bury my father.” ^luke-09-59
 
-60 But he answered him, “Let the dead bury their dead. But you, go and proclaim the kingdom of God.” ^luke-09-60
+60. But he answered him, “Let the dead bury their dead. But you, go and proclaim the kingdom of God.” ^luke-09-60
 
-61 And another said, “I will follow you, Lord, but first let me say farewell to my family at home.” ^luke-09-61
+61. And another said, “I will follow you, Lord, but first let me say farewell to my family at home.” ^luke-09-61
 
-62 \[To him\] Jesus said, “No one who sets a hand to the plow and looks to what was left behind is fit for the kingdom of God.” ^luke-09-62
+62. \[To him\] Jesus said, “No one who sets a hand to the plow and looks to what was left behind is fit for the kingdom of God.” ^luke-09-62
 
 \* (9:1] – [6) Armed with the power and authority that Jesus himself has been displaying in the previous episodes, the Twelve are now sent out to continue the work that Jesus has been performing throughout his Galilean ministry: (1) proclaiming the kingdom (([[luke-04| [[luke-04|Lk 4]]:]]:43]; [8:1]); (2) exorcising demons (([[luke-04| [[luke-04|Lk 4]]:]]:33] – [37], [41]; [8:26] – [39]) and (3) healing the sick (([[luke-04| [[luke-04|Lk 4]]:]]:38] – [40]; [5:12] – [16], [17] – [26]; [6:6] – [10]; [7:1] – [10], [17], [22]; ([[luke-08|Lk 8]]:40] – [56]).
 

@@ -22,25 +22,25 @@ description: 1 Corinthians, Chapter 1
 
 **Greeting.**
 
-1 Paul, called to be an apostle of Christ Jesus by the will of God, and Sosthenes our brother, ^1-corinthians-01-1
+1. Paul, called to be an apostle of Christ Jesus by the will of God, and Sosthenes our brother, ^1-corinthians-01-1
 
-2 to the church of God that is in Corinth, to you who have been sanctified in Christ Jesus, called to be holy, with all those everywhere who call upon the name of our Lord Jesus Christ, their Lord and ours. ^1-corinthians-01-2
+2. to the church of God that is in Corinth, to you who have been sanctified in Christ Jesus, called to be holy, with all those everywhere who call upon the name of our Lord Jesus Christ, their Lord and ours. ^1-corinthians-01-2
 
-3 Grace to you and peace from God our Father and the Lord Jesus Christ. ^1-corinthians-01-3
+3. Grace to you and peace from God our Father and the Lord Jesus Christ. ^1-corinthians-01-3
 
 **Thanksgiving.**
 
-4 I give thanks to my God always on your account for the grace of God bestowed on you in Christ Jesus, ^1-corinthians-01-4
+4. I give thanks to my God always on your account for the grace of God bestowed on you in Christ Jesus, ^1-corinthians-01-4
 
-5 that in him you were enriched in every way, with all discourse and all knowledge, ^1-corinthians-01-5
+5. that in him you were enriched in every way, with all discourse and all knowledge, ^1-corinthians-01-5
 
-6 as the testimony to Christ was confirmed among you, ^1-corinthians-01-6
+6. as the testimony to Christ was confirmed among you, ^1-corinthians-01-6
 
-7 so that you are not lacking in any spiritual gift as you wait for the revelation of our Lord Jesus Christ. ^1-corinthians-01-7
+7. so that you are not lacking in any spiritual gift as you wait for the revelation of our Lord Jesus Christ. ^1-corinthians-01-7
 
-8 He will keep you firm to the end, irreproachable on the day of our Lord Jesus \[Christ\]. ^1-corinthians-01-8
+8. He will keep you firm to the end, irreproachable on the day of our Lord Jesus \[Christ\]. ^1-corinthians-01-8
 
-9 God is faithful, and by him you were called to fellowship with his Son, Jesus Christ our Lord. ^1-corinthians-01-9
+9. God is faithful, and by him you were called to fellowship with his Son, Jesus Christ our Lord. ^1-corinthians-01-9
 
 # Ii. Disorders in the Corinthian Community
 
@@ -48,53 +48,53 @@ description: 1 Corinthians, Chapter 1
 
 **Groups and Slogans.**
 
-10 I urge you, brothers, in the name of our Lord Jesus Christ, that all of you agree in what you say, and that there be no divisions among you, but that you be united in the same mind and in the same purpose. ^1-corinthians-01-10
+10. I urge you, brothers, in the name of our Lord Jesus Christ, that all of you agree in what you say, and that there be no divisions among you, but that you be united in the same mind and in the same purpose. ^1-corinthians-01-10
 
-11 For it has been reported to me about you, my brothers, by Chloe’s people, that there are rivalries among you. ^1-corinthians-01-11
+11. For it has been reported to me about you, my brothers, by Chloe’s people, that there are rivalries among you. ^1-corinthians-01-11
 
-12 I mean that each of you is saying, “I belong to Paul,” or “I belong to Apollos,” or “I belong to Cephas,” or “I belong to Christ.” ^1-corinthians-01-12
+12. I mean that each of you is saying, “I belong to Paul,” or “I belong to Apollos,” or “I belong to Cephas,” or “I belong to Christ.” ^1-corinthians-01-12
 
-13 Is Christ divided? Was Paul crucified for you? Or were you baptized in the name of Paul? ^1-corinthians-01-13
+13. Is Christ divided? Was Paul crucified for you? Or were you baptized in the name of Paul? ^1-corinthians-01-13
 
-14 I give thanks \[to God\] that I baptized none of you except Crispus and Gaius, ^1-corinthians-01-14
+14. I give thanks \[to God\] that I baptized none of you except Crispus and Gaius, ^1-corinthians-01-14
 
-15 so that no one can say you were baptized in my name. ^1-corinthians-01-15
+15. so that no one can say you were baptized in my name. ^1-corinthians-01-15
 
-16 (I baptized the household of Stephanas also; beyond that I do not know whether I baptized anyone else.) ^1-corinthians-01-16
+16. (I baptized the household of Stephanas also; beyond that I do not know whether I baptized anyone else.) ^1-corinthians-01-16
 
-17 For Christ did not send me to baptize but to preach the gospel, and not with the wisdom of human eloquence, so that the cross of Christ might not be emptied of its meaning. ^1-corinthians-01-17
+17. For Christ did not send me to baptize but to preach the gospel, and not with the wisdom of human eloquence, so that the cross of Christ might not be emptied of its meaning. ^1-corinthians-01-17
 
 **Paradox of the Cross.**
 
-18 The message of the cross is foolishness to those who are perishing, but to us who are being saved it is the power of God. ^1-corinthians-01-18
+18. The message of the cross is foolishness to those who are perishing, but to us who are being saved it is the power of God. ^1-corinthians-01-18
 
-19 For it is written:<br>“I will destroy the wisdom of the wise,<br>and the learning of the learned I will set aside.” ^1-corinthians-01-19
+19. For it is written:<br>“I will destroy the wisdom of the wise,<br>and the learning of the learned I will set aside.” ^1-corinthians-01-19
 
-20 Where is the wise one? Where is the scribe? Where is the debater of this age? Has not God made the wisdom of the world foolish? ^1-corinthians-01-20
+20. Where is the wise one? Where is the scribe? Where is the debater of this age? Has not God made the wisdom of the world foolish? ^1-corinthians-01-20
 
-21 For since in the wisdom of God the world did not come to know God through wisdom, it was the will of God through the foolishness of the proclamation to save those who have faith. ^1-corinthians-01-21
+21. For since in the wisdom of God the world did not come to know God through wisdom, it was the will of God through the foolishness of the proclamation to save those who have faith. ^1-corinthians-01-21
 
-22 For Jews demand signs and Greeks look for wisdom, ^1-corinthians-01-22
+22. For Jews demand signs and Greeks look for wisdom, ^1-corinthians-01-22
 
-23 but we proclaim Christ crucified, a stumbling block to Jews and foolishness to Gentiles, ^1-corinthians-01-23
+23. but we proclaim Christ crucified, a stumbling block to Jews and foolishness to Gentiles, ^1-corinthians-01-23
 
-24 but to those who are called, Jews and Greeks alike, Christ the power of God and the wisdom of God. ^1-corinthians-01-24
+24. but to those who are called, Jews and Greeks alike, Christ the power of God and the wisdom of God. ^1-corinthians-01-24
 
-25 For the foolishness of God is wiser than human wisdom, and the weakness of God is stronger than human strength. ^1-corinthians-01-25
+25. For the foolishness of God is wiser than human wisdom, and the weakness of God is stronger than human strength. ^1-corinthians-01-25
 
 **The Corinthians and Paul.**
 
-26 Consider your own calling, brothers. Not many of you were wise by human standards, not many were powerful, not many were of noble birth. ^1-corinthians-01-26
+26. Consider your own calling, brothers. Not many of you were wise by human standards, not many were powerful, not many were of noble birth. ^1-corinthians-01-26
 
-27 Rather, God chose the foolish of the world to shame the wise, and God chose the weak of the world to shame the strong, ^1-corinthians-01-27
+27. Rather, God chose the foolish of the world to shame the wise, and God chose the weak of the world to shame the strong, ^1-corinthians-01-27
 
-28 and God chose the lowly and despised of the world, those who count for nothing, to reduce to nothing those who are something, ^1-corinthians-01-28
+28. and God chose the lowly and despised of the world, those who count for nothing, to reduce to nothing those who are something, ^1-corinthians-01-28
 
-29 so that no human being might boast before God. ^1-corinthians-01-29
+29. so that no human being might boast before God. ^1-corinthians-01-29
 
-30 It is due to him that you are in Christ Jesus, who became for us wisdom from God, as well as righteousness, sanctification, and redemption, ^1-corinthians-01-30
+30. It is due to him that you are in Christ Jesus, who became for us wisdom from God, as well as righteousness, sanctification, and redemption, ^1-corinthians-01-30
 
-31 so that, as it is written, “Whoever boasts, should boast in the Lord.” ^1-corinthians-01-31
+31. so that, as it is written, “Whoever boasts, should boast in the Lord.” ^1-corinthians-01-31
 
 \* (1:1] – [9) Paul follows the conventional form for the opening of a Hellenistic letter (cf. ([[romans-01|Rom 1]]:1] – [7]), but expands the opening with details carefully chosen to remind the readers of their situation and to suggest some of the issues the letter will discuss.
 

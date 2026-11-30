@@ -22,67 +22,67 @@ description: romans-chapter 16
 
 **Phoebe Commended.**
 
-1 I commend to you Phoebe our sister, who is \[also\] a minister of the church at Cenchreae, ^romans-16-1
+1. I commend to you Phoebe our sister, who is \[also\] a minister of the church at Cenchreae, ^romans-16-1
 
-2 that you may receive her in the Lord in a manner worthy of the holy ones, and help her in whatever she may need from you, for she has been a benefactor to many and to me as well. ^romans-16-2
+2. that you may receive her in the Lord in a manner worthy of the holy ones, and help her in whatever she may need from you, for she has been a benefactor to many and to me as well. ^romans-16-2
 
 **Paul’s Greetings.**
 
-3 Greet Prisca and Aquila, my co-workers in Christ Jesus, ^romans-16-3
+3. Greet Prisca and Aquila, my co-workers in Christ Jesus, ^romans-16-3
 
-4 who risked their necks for my life, to whom not only I am grateful but also all the churches of the Gentiles; ^romans-16-4
+4. who risked their necks for my life, to whom not only I am grateful but also all the churches of the Gentiles; ^romans-16-4
 
-5 greet also the church at their house. Greet my beloved Epaenetus, who was the firstfruits in Asia for Christ. ^romans-16-5
+5. greet also the church at their house. Greet my beloved Epaenetus, who was the firstfruits in Asia for Christ. ^romans-16-5
 
-6 Greet Mary, who has worked hard for you. ^romans-16-6
+6. Greet Mary, who has worked hard for you. ^romans-16-6
 
-7 Greet Andronicus and Junia, my relatives and my fellow prisoners; they are prominent among the apostles and they were in Christ before me. ^romans-16-7
+7. Greet Andronicus and Junia, my relatives and my fellow prisoners; they are prominent among the apostles and they were in Christ before me. ^romans-16-7
 
-8 Greet Ampliatus, my beloved in the Lord. ^romans-16-8
+8. Greet Ampliatus, my beloved in the Lord. ^romans-16-8
 
-9 Greet Urbanus, our co-worker in Christ, and my beloved Stachys. ^romans-16-9
+9. Greet Urbanus, our co-worker in Christ, and my beloved Stachys. ^romans-16-9
 
-10 Greet Apelles, who is approved in Christ. Greet those who belong to the family of Aristobulus. ^romans-16-10
+10. Greet Apelles, who is approved in Christ. Greet those who belong to the family of Aristobulus. ^romans-16-10
 
-11 Greet my relative Herodion. Greet those in the Lord who belong to the family of Narcissus. ^romans-16-11
+11. Greet my relative Herodion. Greet those in the Lord who belong to the family of Narcissus. ^romans-16-11
 
-12 Greet those workers in the Lord, Tryphaena and Tryphosa. Greet the beloved Persis, who has worked hard in the Lord. ^romans-16-12
+12. Greet those workers in the Lord, Tryphaena and Tryphosa. Greet the beloved Persis, who has worked hard in the Lord. ^romans-16-12
 
-13 Greet Rufus, chosen in the Lord, and his mother and mine. ^romans-16-13
+13. Greet Rufus, chosen in the Lord, and his mother and mine. ^romans-16-13
 
-14 Greet Asyncritus, Phlegon, Hermes, Patrobas, Hermas, and the brothers who are with them. ^romans-16-14
+14. Greet Asyncritus, Phlegon, Hermes, Patrobas, Hermas, and the brothers who are with them. ^romans-16-14
 
-15 Greet Philologus, Julia, Nereus and his sister, and Olympas, and all the holy ones who are with them. ^romans-16-15
+15. Greet Philologus, Julia, Nereus and his sister, and Olympas, and all the holy ones who are with them. ^romans-16-15
 
-16 Greet one another with a holy kiss. All the churches of Christ greet you. ^romans-16-16
+16. Greet one another with a holy kiss. All the churches of Christ greet you. ^romans-16-16
 
 **Against Factions.**
 
-17 I urge you, brothers, to watch out for those who create dissensions and obstacles, in opposition to the teaching that you learned; avoid them. ^romans-16-17
+17. I urge you, brothers, to watch out for those who create dissensions and obstacles, in opposition to the teaching that you learned; avoid them. ^romans-16-17
 
-18 For such people do not serve our Lord Christ but their own appetites, and by fair and flattering speech they deceive the hearts of the innocent. ^romans-16-18
+18. For such people do not serve our Lord Christ but their own appetites, and by fair and flattering speech they deceive the hearts of the innocent. ^romans-16-18
 
-19 For while your obedience is known to all, so that I rejoice over you, I want you to be wise as to what is good, and simple as to what is evil; ^romans-16-19
+19. For while your obedience is known to all, so that I rejoice over you, I want you to be wise as to what is good, and simple as to what is evil; ^romans-16-19
 
-20 then the God of peace will quickly crush Satan under your feet. The grace of our Lord Jesus be with you. ^romans-16-20
+20. then the God of peace will quickly crush Satan under your feet. The grace of our Lord Jesus be with you. ^romans-16-20
 
 **Greetings from Corinth.**
 
-21 Timothy, my co-worker, greets you; so do Lucius and Jason and Sosipater, my relatives. ^romans-16-21
+21. Timothy, my co-worker, greets you; so do Lucius and Jason and Sosipater, my relatives. ^romans-16-21
 
-22 I, Tertius, the writer of this letter, greet you in the Lord. ^romans-16-22
+22. I, Tertius, the writer of this letter, greet you in the Lord. ^romans-16-22
 
-23 Gaius, who is host to me and to the whole church, greets you. Erastus, the city treasurer, and our brother Quartus greet you. ^romans-16-23
+23. Gaius, who is host to me and to the whole church, greets you. Erastus, the city treasurer, and our brother Quartus greet you. ^romans-16-23
 
-24 ( ^romans-16-24
+24. ( ^romans-16-24
 
 **Doxology.**
 
-25 \[Now to him who can strengthen you, according to my gospel and the proclamation of Jesus Christ, according to the revelation of the mystery kept secret for long ages ^romans-16-25
+25. \[Now to him who can strengthen you, according to my gospel and the proclamation of Jesus Christ, according to the revelation of the mystery kept secret for long ages ^romans-16-25
 
-26 but now manifested through the prophetic writings and, according to the command of the eternal God, made known to all nations to bring about the obedience of faith, ^romans-16-26
+26. but now manifested through the prophetic writings and, according to the command of the eternal God, made known to all nations to bring about the obedience of faith, ^romans-16-26
 
-27 to the only wise God, through Jesus Christ be glory forever and ever. Amen.\] ^romans-16-27
+27. to the only wise God, through Jesus Christ be glory forever and ever. Amen.\] ^romans-16-27
 
 \* (16:1] – [23) Some authorities regard these verses as a later addition to the letter, but in general the evidence favors the view that they were included in the original. Paul endeavors through the long list of greetings ([Rom 16:3] – [16], [21] – [23]) to establish strong personal contact with congregations that he has not personally encountered before. The combination of Jewish and Gentile names dramatically attests the unity in the gospel that transcends previous barriers of nationality, religious ceremony, or racial status.
 

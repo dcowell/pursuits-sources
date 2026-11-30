@@ -20,35 +20,35 @@ description: sirach-chapter 48
 
 ## Chapter 48
 
-1 Until like fire a prophet appeared,<br>his words a flaming furnace. ^sirach-48-1
+1. Until like fire a prophet appeared,<br>his words a flaming furnace. ^sirach-48-1
 
-2 The staff of life, their bread, he shattered,<br>and in his zeal he made them few in number. ^sirach-48-2
+2. The staff of life, their bread, he shattered,<br>and in his zeal he made them few in number. ^sirach-48-2
 
-3 By God’s word he shut up the heavens<br>and three times brought down fire. ^sirach-48-3
+3. By God’s word he shut up the heavens<br>and three times brought down fire. ^sirach-48-3
 
-4 How awesome are you, E LIJAH!<br>Whose glory is equal to yours? ^sirach-48-4
+4. How awesome are you, E LIJAH!<br>Whose glory is equal to yours? ^sirach-48-4
 
-5 You brought a dead body back to life<br>from Sheol, by the will of the LORD. ^sirach-48-5
+5. You brought a dead body back to life<br>from Sheol, by the will of the LORD. ^sirach-48-5
 
-6 You sent kings down to destruction,<br>and nobles, from their beds of sickness. ^sirach-48-6
+6. You sent kings down to destruction,<br>and nobles, from their beds of sickness. ^sirach-48-6
 
-7 You heard threats at Sinai,<br>at Horeb avenging judgments. ^sirach-48-7
+7. You heard threats at Sinai,<br>at Horeb avenging judgments. ^sirach-48-7
 
-8 You anointed the agent of these punishments,<br>the prophet to succeed in your place. ^sirach-48-8
+8. You anointed the agent of these punishments,<br>the prophet to succeed in your place. ^sirach-48-8
 
-9 You were taken aloft in a whirlwind,<br>in a chariot with fiery horses. ^sirach-48-9
+9. You were taken aloft in a whirlwind,<br>in a chariot with fiery horses. ^sirach-48-9
 
-10 You are destined, it is written, in time to come<br>to put an end to wrath before the day of the LORD,<br>To turn back the hearts of parents toward their children,<br>and to re-establish the tribes of Israel. ^sirach-48-10
+10. You are destined, it is written, in time to come<br>to put an end to wrath before the day of the LORD,<br>To turn back the hearts of parents toward their children,<br>and to re-establish the tribes of Israel. ^sirach-48-10
 
-11 Blessed is the one who shall have seen you before he dies! ^sirach-48-11
+11. Blessed is the one who shall have seen you before he dies! ^sirach-48-11
 
-12 When Elijah was enveloped in the whirlwind,<br>E LISHA was filled with his spirit;<br>He worked twice as many marvels,<br>and every utterance of his mouth was wonderful.<br>During his lifetime he feared no one,<br>nor was anyone able to intimidate his will. ^sirach-48-12
+12. When Elijah was enveloped in the whirlwind,<br>E LISHA was filled with his spirit;<br>He worked twice as many marvels,<br>and every utterance of his mouth was wonderful.<br>During his lifetime he feared no one,<br>nor was anyone able to intimidate his will. ^sirach-48-12
 
-13 Nothing was beyond his power;<br>and from where he lay buried, his body prophesied. ^sirach-48-13
+13. Nothing was beyond his power;<br>and from where he lay buried, his body prophesied. ^sirach-48-13
 
-14 In life he performed wonders,<br>and after death, marvelous deeds. ^sirach-48-14
+14. In life he performed wonders,<br>and after death, marvelous deeds. ^sirach-48-14
 
-15 Despite all this the people did not repent,<br>nor did they give up their sins,<br>Until they were uprooted from their land<br>and scattered all over the earth. ^sirach-48-15
+15. Despite all this the people did not repent,<br>nor did they give up their sins,<br>Until they were uprooted from their land<br>and scattered all over the earth. ^sirach-48-15
 
 ### Judah
 
@@ -56,27 +56,27 @@ But Judah remained, a tiny people,
 
 with its ruler from the house of David.
 
-16 Some of them did what was right,<br>but others were extremely sinful. ^sirach-48-16
+16. Some of them did what was right,<br>but others were extremely sinful. ^sirach-48-16
 
 ### Hezekiah and Isaiah
 
-17 H EZEKIAH fortified his city<br>and had water brought into it;<br>With bronze tools he cut through the rocks<br>and dammed up a mountain site for water. ^sirach-48-17
+17. H EZEKIAH fortified his city<br>and had water brought into it;<br>With bronze tools he cut through the rocks<br>and dammed up a mountain site for water. ^sirach-48-17
 
-18 During his reign Sennacherib led an invasion<br>and sent his adjutant;<br>He shook his fist at Zion<br>and blasphemed God in his pride. ^sirach-48-18
+18. During his reign Sennacherib led an invasion<br>and sent his adjutant;<br>He shook his fist at Zion<br>and blasphemed God in his pride. ^sirach-48-18
 
-19 The people’s hearts melted within them,<br>and they were in anguish like that of childbirth. ^sirach-48-19
+19. The people’s hearts melted within them,<br>and they were in anguish like that of childbirth. ^sirach-48-19
 
-20 But they called upon the Most High God<br>and lifted up their hands to him;<br>He heard the prayer they uttered,<br>and saved them through I SAIAH. ^sirach-48-20
+20. But they called upon the Most High God<br>and lifted up their hands to him;<br>He heard the prayer they uttered,<br>and saved them through I SAIAH. ^sirach-48-20
 
-21 God struck the camp of the Assyrians<br>and routed them with a plague. ^sirach-48-21
+21. God struck the camp of the Assyrians<br>and routed them with a plague. ^sirach-48-21
 
-22 For Hezekiah did what was right<br>and held fast to the paths of David,<br>As ordered by the illustrious prophet<br>Isaiah, who saw truth in visions. ^sirach-48-22
+22. For Hezekiah did what was right<br>and held fast to the paths of David,<br>As ordered by the illustrious prophet<br>Isaiah, who saw truth in visions. ^sirach-48-22
 
-23 In his lifetime he turned back the sun<br>and prolonged the life of the king. ^sirach-48-23
+23. In his lifetime he turned back the sun<br>and prolonged the life of the king. ^sirach-48-23
 
-24 By his powerful spirit he looked into the future<br>and consoled the mourners of Zion; ^sirach-48-24
+24. By his powerful spirit he looked into the future<br>and consoled the mourners of Zion; ^sirach-48-24
 
-25 He foretold what would happen till the end of time,<br>hidden things yet to be fulfilled. ^sirach-48-25
+25. He foretold what would happen till the end of time,<br>hidden things yet to be fulfilled. ^sirach-48-25
 
 \* (48:11) Verse [11b] is not extant in the Hebrew; it is represented in the Greek tradition by “for we too shall certainly live.” But this can hardly be the original reading.
 

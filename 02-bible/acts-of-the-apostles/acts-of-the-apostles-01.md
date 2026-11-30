@@ -23,63 +23,63 @@ description: Acts of the Apostles, Chapter 1
 
 **The Promise of the Spirit.**
 
-1 In the first book, Theophilus, I dealt with all that Jesus did and taught ^acts-of-the-apostles-01-1
+1. In the first book, Theophilus, I dealt with all that Jesus did and taught ^acts-of-the-apostles-01-1
 
-2 until the day he was taken up, after giving instructions through the holy Spirit to the apostles whom he had chosen. ^acts-of-the-apostles-01-2
+2. until the day he was taken up, after giving instructions through the holy Spirit to the apostles whom he had chosen. ^acts-of-the-apostles-01-2
 
-3 He presented himself alive to them by many proofs after he had suffered, appearing to them during forty days and speaking about the kingdom of God. ^acts-of-the-apostles-01-3
+3. He presented himself alive to them by many proofs after he had suffered, appearing to them during forty days and speaking about the kingdom of God. ^acts-of-the-apostles-01-3
 
-4 While meeting with them, he enjoined them not to depart from Jerusalem, but to wait for “the promise of the Father about which you have heard me speak; ^acts-of-the-apostles-01-4
+4. While meeting with them, he enjoined them not to depart from Jerusalem, but to wait for “the promise of the Father about which you have heard me speak; ^acts-of-the-apostles-01-4
 
-5 for John baptized with water, but in a few days you will be baptized with the holy Spirit.” ^acts-of-the-apostles-01-5
+5. for John baptized with water, but in a few days you will be baptized with the holy Spirit.” ^acts-of-the-apostles-01-5
 
 **The Ascension of Jesus.**
 
-6 When they had gathered together they asked him, “Lord, are you at this time going to restore the kingdom to Israel?” ^acts-of-the-apostles-01-6
+6. When they had gathered together they asked him, “Lord, are you at this time going to restore the kingdom to Israel?” ^acts-of-the-apostles-01-6
 
-7 He answered them, “It is not for you to know the times or seasons that the Father has established by his own authority. ^acts-of-the-apostles-01-7
+7. He answered them, “It is not for you to know the times or seasons that the Father has established by his own authority. ^acts-of-the-apostles-01-7
 
-8 But you will receive power when the holy Spirit comes upon you, and you will be my witnesses in Jerusalem, throughout Judea and Samaria, and to the ends of the earth.” ^acts-of-the-apostles-01-8
+8. But you will receive power when the holy Spirit comes upon you, and you will be my witnesses in Jerusalem, throughout Judea and Samaria, and to the ends of the earth.” ^acts-of-the-apostles-01-8
 
-9 When he had said this, as they were looking on, he was lifted up, and a cloud took him from their sight. ^acts-of-the-apostles-01-9
+9. When he had said this, as they were looking on, he was lifted up, and a cloud took him from their sight. ^acts-of-the-apostles-01-9
 
-10 While they were looking intently at the sky as he was going, suddenly two men dressed in white garments stood beside them. ^acts-of-the-apostles-01-10
+10. While they were looking intently at the sky as he was going, suddenly two men dressed in white garments stood beside them. ^acts-of-the-apostles-01-10
 
-11 They said, “Men of Galilee, why are you standing there looking at the sky? This Jesus who has been taken up from you into heaven will return in the same way as you have seen him going into heaven.” ^acts-of-the-apostles-01-11
+11. They said, “Men of Galilee, why are you standing there looking at the sky? This Jesus who has been taken up from you into heaven will return in the same way as you have seen him going into heaven.” ^acts-of-the-apostles-01-11
 
-12 Then they returned to Jerusalem from the mount called Olivet, which is near Jerusalem, a sabbath day’s journey away. ^acts-of-the-apostles-01-12
+12. Then they returned to Jerusalem from the mount called Olivet, which is near Jerusalem, a sabbath day’s journey away. ^acts-of-the-apostles-01-12
 
 **The First Community in Jerusalem.**
 
-13 When they entered the city they went to the upper room where they were staying, Peter and John and James and Andrew, Philip and Thomas, Bartholomew and Matthew, James son of Alphaeus, Simon the Zealot, and Judas son of James. ^acts-of-the-apostles-01-13
+13. When they entered the city they went to the upper room where they were staying, Peter and John and James and Andrew, Philip and Thomas, Bartholomew and Matthew, James son of Alphaeus, Simon the Zealot, and Judas son of James. ^acts-of-the-apostles-01-13
 
-14 All these devoted themselves with one accord to prayer, together with some women, and Mary the mother of Jesus, and his brothers. ^acts-of-the-apostles-01-14
+14. All these devoted themselves with one accord to prayer, together with some women, and Mary the mother of Jesus, and his brothers. ^acts-of-the-apostles-01-14
 
 **The Choice of Judas’s Successor.**
 
-15 During those days Peter stood up in the midst of the brothers (there was a group of about one hundred and twenty persons in the one place). He said, ^acts-of-the-apostles-01-15
+15. During those days Peter stood up in the midst of the brothers (there was a group of about one hundred and twenty persons in the one place). He said, ^acts-of-the-apostles-01-15
 
-16 “My brothers, the scripture had to be fulfilled which the holy Spirit spoke beforehand through the mouth of David, concerning Judas, who was the guide for those who arrested Jesus. ^acts-of-the-apostles-01-16
+16. “My brothers, the scripture had to be fulfilled which the holy Spirit spoke beforehand through the mouth of David, concerning Judas, who was the guide for those who arrested Jesus. ^acts-of-the-apostles-01-16
 
-17 He was numbered among us and was allotted a share in this ministry. ^acts-of-the-apostles-01-17
+17. He was numbered among us and was allotted a share in this ministry. ^acts-of-the-apostles-01-17
 
-18 He bought a parcel of land with the wages of his iniquity, and falling headlong, he burst open in the middle, and all his insides spilled out. ^acts-of-the-apostles-01-18
+18. He bought a parcel of land with the wages of his iniquity, and falling headlong, he burst open in the middle, and all his insides spilled out. ^acts-of-the-apostles-01-18
 
-19 This became known to everyone who lived in Jerusalem, so that the parcel of land was called in their language ‘Akeldama,’ that is, Field of Blood. ^acts-of-the-apostles-01-19
+19. This became known to everyone who lived in Jerusalem, so that the parcel of land was called in their language ‘Akeldama,’ that is, Field of Blood. ^acts-of-the-apostles-01-19
 
-20 For it is written in the Book of Psalms:<br>‘Let his encampment become desolate,<br>and may no one dwell in it.’<br>And:<br>‘May another take his office.’ ^acts-of-the-apostles-01-20
+20. For it is written in the Book of Psalms:<br>‘Let his encampment become desolate,<br>and may no one dwell in it.’<br>And:<br>‘May another take his office.’ ^acts-of-the-apostles-01-20
 
-21 Therefore, it is necessary that one of the men who accompanied us the whole time the Lord Jesus came and went among us, ^acts-of-the-apostles-01-21
+21. Therefore, it is necessary that one of the men who accompanied us the whole time the Lord Jesus came and went among us, ^acts-of-the-apostles-01-21
 
-22 beginning from the baptism of John until the day on which he was taken up from us, become with us a witness to his resurrection.” ^acts-of-the-apostles-01-22
+22. beginning from the baptism of John until the day on which he was taken up from us, become with us a witness to his resurrection.” ^acts-of-the-apostles-01-22
 
-23 So they proposed two, Joseph called Barsabbas, who was also known as Justus, and Matthias. ^acts-of-the-apostles-01-23
+23. So they proposed two, Joseph called Barsabbas, who was also known as Justus, and Matthias. ^acts-of-the-apostles-01-23
 
-24 Then they prayed, “You, Lord, who know the hearts of all, show which one of these two you have chosen ^acts-of-the-apostles-01-24
+24. Then they prayed, “You, Lord, who know the hearts of all, show which one of these two you have chosen ^acts-of-the-apostles-01-24
 
-25 to take the place in this apostolic ministry from which Judas turned away to go to his own place.” ^acts-of-the-apostles-01-25
+25. to take the place in this apostolic ministry from which Judas turned away to go to his own place.” ^acts-of-the-apostles-01-25
 
-26 Then they gave lots to them, and the lot fell upon Matthias, and he was counted with the eleven apostles. ^acts-of-the-apostles-01-26
+26. Then they gave lots to them, and the lot fell upon Matthias, and he was counted with the eleven apostles. ^acts-of-the-apostles-01-26
 
 \* \[[1:1] – [26]\] This introductory material ([.[[acts-of-the-apostles-01|Acts 1]]:1] – [2]) connects Acts with the Gospel of Luke, shows that the apostles were instructed by the risen Jesus ([.[[acts-of-the-apostles-01|Acts 1]]:3] – [5]), points out that the parousia or second coming in glory of Jesus will occur as certainly as his ascension occurred ([.[[acts-of-the-apostles-01|Acts 1]]:6] – [11]), and lists the members of the Twelve, stressing their role as a body of divinely mandated witnesses to his life, teaching, and resurrection ([.[[acts-of-the-apostles-01|Acts 1]]:12] – [26]).
 

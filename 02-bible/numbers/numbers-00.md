@@ -30,9 +30,9 @@ In the New Testament numerous allusions to incidents in the Book of Numbers appe
 
 The chief divisions of the Book of Numbers are as follows:
 
-1 Census and Preparation for the Departure from Sinai ([1:1] – [10:10]) ^numbers-00-1
-2 Departure, Rebellion, and Wandering in the Wilderness for Forty Years ([10:11] – [25:18]) ^numbers-00-2
-3 Second Census of a New Generation and Preparation to Enter the Promised Land ([25:19] – [36:13]) ^numbers-00-3
+1. Census and Preparation for the Departure from Sinai ([1:1] – [10:10]) ^numbers-00-1
+2. Departure, Rebellion, and Wandering in the Wilderness for Forty Years ([10:11] – [25:18]) ^numbers-00-2
+3. Second Census of a New Generation and Preparation to Enter the Promised Land ([25:19] – [36:13]) ^numbers-00-3
 
 ---
 

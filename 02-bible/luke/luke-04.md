@@ -22,107 +22,107 @@ description: Luke, Chapter 4
 
 **The Temptation of Jesus.**
 
-1 Filled with the holy Spirit, Jesus returned from the Jordan and was led by the Spirit into the desert ^luke-04-1
+1. Filled with the holy Spirit, Jesus returned from the Jordan and was led by the Spirit into the desert ^luke-04-1
 
-2 for forty days, to be tempted by the devil. He ate nothing during those days, and when they were over he was hungry. ^luke-04-2
+2. for forty days, to be tempted by the devil. He ate nothing during those days, and when they were over he was hungry. ^luke-04-2
 
-3 The devil said to him, “If you are the Son of God, command this stone to become bread.” ^luke-04-3
+3. The devil said to him, “If you are the Son of God, command this stone to become bread.” ^luke-04-3
 
-4 Jesus answered him, “It is written, ‘One does not live by bread alone.’” ^luke-04-4
+4. Jesus answered him, “It is written, ‘One does not live by bread alone.’” ^luke-04-4
 
-5 Then he took him up and showed him all the kingdoms of the world in a single instant. ^luke-04-5
+5. Then he took him up and showed him all the kingdoms of the world in a single instant. ^luke-04-5
 
-6 The devil said to him, “I shall give to you all this power and their glory; for it has been handed over to me, and I may give it to whomever I wish. ^luke-04-6
+6. The devil said to him, “I shall give to you all this power and their glory; for it has been handed over to me, and I may give it to whomever I wish. ^luke-04-6
 
-7 All this will be yours, if you worship me.” ^luke-04-7
+7. All this will be yours, if you worship me.” ^luke-04-7
 
-8 Jesus said to him in reply, “It is written:<br>‘You shall worship the Lord, your God,<br>and him alone shall you serve.’” ^luke-04-8
+8. Jesus said to him in reply, “It is written:<br>‘You shall worship the Lord, your God,<br>and him alone shall you serve.’” ^luke-04-8
 
-9 Then he led him to Jerusalem, made him stand on the parapet of the temple, and said to him, “If you are the Son of God, throw yourself down from here, ^luke-04-9
+9. Then he led him to Jerusalem, made him stand on the parapet of the temple, and said to him, “If you are the Son of God, throw yourself down from here, ^luke-04-9
 
-10 for it is written:<br>‘He will command his angels concerning you,<br>to guard you,’ ^luke-04-10
+10. for it is written:<br>‘He will command his angels concerning you,<br>to guard you,’ ^luke-04-10
 
-11 and:<br>‘With their hands they will support you,<br>lest you dash your foot against a stone.’” ^luke-04-11
+11. and:<br>‘With their hands they will support you,<br>lest you dash your foot against a stone.’” ^luke-04-11
 
-12 Jesus said to him in reply, “It also says, ‘You shall not put the Lord, your God, to the test.’” ^luke-04-12
+12. Jesus said to him in reply, “It also says, ‘You shall not put the Lord, your God, to the test.’” ^luke-04-12
 
-13 When the devil had finished every temptation, he departed from him for a time. ^luke-04-13
+13. When the devil had finished every temptation, he departed from him for a time. ^luke-04-13
 
 # Iv. the Ministry in Galilee
 
 **The Beginning of the Galilean Ministry.**
 
-14 Jesus returned to Galilee in the power of the Spirit, and news of him spread throughout the whole region. ^luke-04-14
+14. Jesus returned to Galilee in the power of the Spirit, and news of him spread throughout the whole region. ^luke-04-14
 
-15 He taught in their synagogues and was praised by all. ^luke-04-15
+15. He taught in their synagogues and was praised by all. ^luke-04-15
 
 **The Rejection at Nazareth.**
 
-16 He came to Nazareth, where he had grown up, and went according to his custom into the synagogue on the sabbath day. He stood up to read ^luke-04-16
+16. He came to Nazareth, where he had grown up, and went according to his custom into the synagogue on the sabbath day. He stood up to read ^luke-04-16
 
-17 and was handed a scroll of the prophet Isaiah. He unrolled the scroll and found the passage where it was written: ^luke-04-17
+17. and was handed a scroll of the prophet Isaiah. He unrolled the scroll and found the passage where it was written: ^luke-04-17
 
-18 “The Spirit of the Lord is upon me,<br>because he has anointed me<br>to bring glad tidings to the poor.<br>He has sent me to proclaim liberty to captives<br>and recovery of sight to the blind,<br>to let the oppressed go free, ^luke-04-18
+18. “The Spirit of the Lord is upon me,<br>because he has anointed me<br>to bring glad tidings to the poor.<br>He has sent me to proclaim liberty to captives<br>and recovery of sight to the blind,<br>to let the oppressed go free, ^luke-04-18
 
-19 and to proclaim a year acceptable to the Lord.” ^luke-04-19
+19. and to proclaim a year acceptable to the Lord.” ^luke-04-19
 
-20 Rolling up the scroll, he handed it back to the attendant and sat down, and the eyes of all in the synagogue looked intently at him. ^luke-04-20
+20. Rolling up the scroll, he handed it back to the attendant and sat down, and the eyes of all in the synagogue looked intently at him. ^luke-04-20
 
-21 He said to them, “Today this scripture passage is fulfilled in your hearing.” ^luke-04-21
+21. He said to them, “Today this scripture passage is fulfilled in your hearing.” ^luke-04-21
 
-22 And all spoke highly of him and were amazed at the gracious words that came from his mouth. They also asked, “Isn’t this the son of Joseph?” ^luke-04-22
+22. And all spoke highly of him and were amazed at the gracious words that came from his mouth. They also asked, “Isn’t this the son of Joseph?” ^luke-04-22
 
-23 He said to them, “Surely you will quote me this proverb, ‘Physician, cure yourself,’ and say, ‘Do here in your native place the things that we heard were done in Capernaum.’” ^luke-04-23
+23. He said to them, “Surely you will quote me this proverb, ‘Physician, cure yourself,’ and say, ‘Do here in your native place the things that we heard were done in Capernaum.’” ^luke-04-23
 
-24 And he said, “Amen, I say to you, no prophet is accepted in his own native place. ^luke-04-24
+24. And he said, “Amen, I say to you, no prophet is accepted in his own native place. ^luke-04-24
 
-25 Indeed, I tell you, there were many widows in Israel in the days of Elijah when the sky was closed for three and a half years and a severe famine spread over the entire land. ^luke-04-25
+25. Indeed, I tell you, there were many widows in Israel in the days of Elijah when the sky was closed for three and a half years and a severe famine spread over the entire land. ^luke-04-25
 
-26 It was to none of these that Elijah was sent, but only to a widow in Zarephath in the land of Sidon. ^luke-04-26
+26. It was to none of these that Elijah was sent, but only to a widow in Zarephath in the land of Sidon. ^luke-04-26
 
-27 Again, there were many lepers in Israel during the time of Elisha the prophet; yet not one of them was cleansed, but only Naaman the Syrian.” ^luke-04-27
+27. Again, there were many lepers in Israel during the time of Elisha the prophet; yet not one of them was cleansed, but only Naaman the Syrian.” ^luke-04-27
 
-28 When the people in the synagogue heard this, they were all filled with fury. ^luke-04-28
+28. When the people in the synagogue heard this, they were all filled with fury. ^luke-04-28
 
-29 They rose up, drove him out of the town, and led him to the brow of the hill on which their town had been built, to hurl him down headlong. ^luke-04-29
+29. They rose up, drove him out of the town, and led him to the brow of the hill on which their town had been built, to hurl him down headlong. ^luke-04-29
 
-30 But he passed through the midst of them and went away. ^luke-04-30
+30. But he passed through the midst of them and went away. ^luke-04-30
 
 **The Cure of a Demoniac.**
 
-31 Jesus then went down to Capernaum, a town of Galilee. He taught them on the sabbath, ^luke-04-31
+31. Jesus then went down to Capernaum, a town of Galilee. He taught them on the sabbath, ^luke-04-31
 
-32 and they were astonished at his teaching because he spoke with authority. ^luke-04-32
+32. and they were astonished at his teaching because he spoke with authority. ^luke-04-32
 
-33 In the synagogue there was a man with the spirit of an unclean demon, and he cried out in a loud voice, ^luke-04-33
+33. In the synagogue there was a man with the spirit of an unclean demon, and he cried out in a loud voice, ^luke-04-33
 
-34 “Ha! What have you to do with us, Jesus of Nazareth? Have you come to destroy us? I know who you are—the Holy One of God!” ^luke-04-34
+34. “Ha! What have you to do with us, Jesus of Nazareth? Have you come to destroy us? I know who you are—the Holy One of God!” ^luke-04-34
 
-35 Jesus rebuked him and said, “Be quiet! Come out of him!” Then the demon threw the man down in front of them and came out of him without doing him any harm. ^luke-04-35
+35. Jesus rebuked him and said, “Be quiet! Come out of him!” Then the demon threw the man down in front of them and came out of him without doing him any harm. ^luke-04-35
 
-36 They were all amazed and said to one another, “What is there about his word? For with authority and power he commands the unclean spirits, and they come out.” ^luke-04-36
+36. They were all amazed and said to one another, “What is there about his word? For with authority and power he commands the unclean spirits, and they come out.” ^luke-04-36
 
-37 And news of him spread everywhere in the surrounding region. ^luke-04-37
+37. And news of him spread everywhere in the surrounding region. ^luke-04-37
 
 **The Cure of Simon’s Mother-in-Law.**
 
-38 After he left the synagogue, he entered the house of Simon. Simon’s mother-in-law was afflicted with a severe fever, and they interceded with him about her. ^luke-04-38
+38. After he left the synagogue, he entered the house of Simon. Simon’s mother-in-law was afflicted with a severe fever, and they interceded with him about her. ^luke-04-38
 
-39 He stood over her, rebuked the fever, and it left her. She got up immediately and waited on them. ^luke-04-39
+39. He stood over her, rebuked the fever, and it left her. She got up immediately and waited on them. ^luke-04-39
 
 **Other Healings.**
 
-40 At sunset, all who had people sick with various diseases brought them to him. He laid his hands on each of them and cured them. ^luke-04-40
+40. At sunset, all who had people sick with various diseases brought them to him. He laid his hands on each of them and cured them. ^luke-04-40
 
-41 And demons also came out from many, shouting, “You are the Son of God.” But he rebuked them and did not allow them to speak because they knew that he was the Messiah. ^luke-04-41
+41. And demons also came out from many, shouting, “You are the Son of God.” But he rebuked them and did not allow them to speak because they knew that he was the Messiah. ^luke-04-41
 
 **Jesus Leaves Capernaum.**
 
-42 At daybreak, Jesus left and went to a deserted place. The crowds went looking for him, and when they came to him, they tried to prevent him from leaving them. ^luke-04-42
+42. At daybreak, Jesus left and went to a deserted place. The crowds went looking for him, and when they came to him, they tried to prevent him from leaving them. ^luke-04-42
 
-43 But he said to them, “To the other towns also I must proclaim the good news of the kingdom of God, because for this purpose I have been sent.” ^luke-04-43
+43. But he said to them, “To the other towns also I must proclaim the good news of the kingdom of God, because for this purpose I have been sent.” ^luke-04-43
 
-44 And he was preaching in the synagogues of Judea. ^luke-04-44
+44. And he was preaching in the synagogues of Judea. ^luke-04-44
 
 \* (4:1] – [13) See note on ([[matthew-04|Mt 4]]:1] – [11].
 

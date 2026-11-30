@@ -25,93 +25,93 @@ bible_chapter: "30"
 
 # Genesis, Chapter 30
 
-1 When Rachel saw that she had not borne children to Jacob, she became envious of her sister. She said to Jacob, “Give me children or I shall die!” ^genesis-30-1
+1. When Rachel saw that she had not borne children to Jacob, she became envious of her sister. She said to Jacob, “Give me children or I shall die!” ^genesis-30-1
 
-2 Jacob became angry with Rachel and said, “Can I take the place of God, who has denied you the fruit of the womb?” ^genesis-30-2
+2. Jacob became angry with Rachel and said, “Can I take the place of God, who has denied you the fruit of the womb?” ^genesis-30-2
 
-3 She replied, “Here is my maidservant Bilhah. Have intercourse with her, and let her give birth on my knees, so that I too may have children through her.” ^genesis-30-3
+3. She replied, “Here is my maidservant Bilhah. Have intercourse with her, and let her give birth on my knees, so that I too may have children through her.” ^genesis-30-3
 
-4 So she gave him her maidservant Bilhah as wife, and Jacob had intercourse with her. ^genesis-30-4
+4. So she gave him her maidservant Bilhah as wife, and Jacob had intercourse with her. ^genesis-30-4
 
-5 When Bilhah conceived and bore a son for Jacob, ^genesis-30-5
+5. When Bilhah conceived and bore a son for Jacob, ^genesis-30-5
 
-6 Rachel said, “God has vindicated me; indeed he has heeded my plea and given me a son.” Therefore she named him Dan. ^genesis-30-6
+6. Rachel said, “God has vindicated me; indeed he has heeded my plea and given me a son.” Therefore she named him Dan. ^genesis-30-6
 
-7 Rachel’s maidservant Bilhah conceived again and bore a second son for Jacob, ^genesis-30-7
+7. Rachel’s maidservant Bilhah conceived again and bore a second son for Jacob, ^genesis-30-7
 
-8 and Rachel said, “I have wrestled strenuously with my sister, and I have prevailed.” So she named him Naphtali. ^genesis-30-8
+8. and Rachel said, “I have wrestled strenuously with my sister, and I have prevailed.” So she named him Naphtali. ^genesis-30-8
 
-9 When Leah saw that she had ceased to bear children, she took her maidservant Zilpah and gave her to Jacob as wife. ^genesis-30-9
+9. When Leah saw that she had ceased to bear children, she took her maidservant Zilpah and gave her to Jacob as wife. ^genesis-30-9
 
-10 So Leah’s maidservant Zilpah bore a son for Jacob. ^genesis-30-10
+10. So Leah’s maidservant Zilpah bore a son for Jacob. ^genesis-30-10
 
-11 Leah then said, “What good luck!” So she named him Gad. ^genesis-30-11
+11. Leah then said, “What good luck!” So she named him Gad. ^genesis-30-11
 
-12 Then Leah’s maidservant Zilpah bore a second son to Jacob; ^genesis-30-12
+12. Then Leah’s maidservant Zilpah bore a second son to Jacob; ^genesis-30-12
 
-13 and Leah said, “What good fortune, because women will call me fortunate!” So she named him Asher. ^genesis-30-13
+13. and Leah said, “What good fortune, because women will call me fortunate!” So she named him Asher. ^genesis-30-13
 
-14 One day, during the wheat harvest, Reuben went out and came upon some mandrakes in the field which he brought home to his mother Leah. Rachel said to Leah, “Please give me some of your son’s mandrakes.” ^genesis-30-14
+14. One day, during the wheat harvest, Reuben went out and came upon some mandrakes in the field which he brought home to his mother Leah. Rachel said to Leah, “Please give me some of your son’s mandrakes.” ^genesis-30-14
 
-15 Leah replied, “Was it not enough for you to take away my husband, that you must now take my son’s mandrakes too?” Rachel answered, “In that case Jacob may lie with you tonight in exchange for your son’s mandrakes.” ^genesis-30-15
+15. Leah replied, “Was it not enough for you to take away my husband, that you must now take my son’s mandrakes too?” Rachel answered, “In that case Jacob may lie with you tonight in exchange for your son’s mandrakes.” ^genesis-30-15
 
-16 That evening, when Jacob came in from the field, Leah went out to meet him. She said, “You must have intercourse with me, because I have hired you with my son’s mandrakes.” So that night he lay with her, ^genesis-30-16
+16. That evening, when Jacob came in from the field, Leah went out to meet him. She said, “You must have intercourse with me, because I have hired you with my son’s mandrakes.” So that night he lay with her, ^genesis-30-16
 
-17 and God listened to Leah; she conceived and bore a fifth son to Jacob. ^genesis-30-17
+17. and God listened to Leah; she conceived and bore a fifth son to Jacob. ^genesis-30-17
 
-18 Leah then said, “God has given me my wages for giving my maidservant to my husband”; so she named him Issachar. ^genesis-30-18
+18. Leah then said, “God has given me my wages for giving my maidservant to my husband”; so she named him Issachar. ^genesis-30-18
 
-19 Leah conceived again and bore a sixth son to Jacob; ^genesis-30-19
+19. Leah conceived again and bore a sixth son to Jacob; ^genesis-30-19
 
-20 and Leah said, “God has brought me a precious gift. This time my husband will honor me, because I have borne him six sons”; so she named him Zebulun. ^genesis-30-20
+20. and Leah said, “God has brought me a precious gift. This time my husband will honor me, because I have borne him six sons”; so she named him Zebulun. ^genesis-30-20
 
-21 Afterwards she gave birth to a daughter, and she named her Dinah. ^genesis-30-21
+21. Afterwards she gave birth to a daughter, and she named her Dinah. ^genesis-30-21
 
-22 Then God remembered Rachel. God listened to her and made her fruitful. ^genesis-30-22
+22. Then God remembered Rachel. God listened to her and made her fruitful. ^genesis-30-22
 
-23 She conceived and bore a son, and she said, “God has removed my disgrace.” ^genesis-30-23
+23. She conceived and bore a son, and she said, “God has removed my disgrace.” ^genesis-30-23
 
-24 She named him Joseph, saying, “May the LORD add another son for me!” ^genesis-30-24
+24. She named him Joseph, saying, “May the LORD add another son for me!” ^genesis-30-24
 
 **Jacob Outwits Laban.**
 
-25 After Rachel gave birth to Joseph, Jacob said to Laban: “Allow me to go to my own region and land. ^genesis-30-25
+25. After Rachel gave birth to Joseph, Jacob said to Laban: “Allow me to go to my own region and land. ^genesis-30-25
 
-26 Give me my wives and my children for whom I served you and let me go, for you know the service that I rendered you.” ^genesis-30-26
+26. Give me my wives and my children for whom I served you and let me go, for you know the service that I rendered you.” ^genesis-30-26
 
-27 Laban answered him: “If you will please! I have learned through divination that the LORD has blessed me because of you.” ^genesis-30-27
+27. Laban answered him: “If you will please! I have learned through divination that the LORD has blessed me because of you.” ^genesis-30-27
 
-28 He continued, “State the wages I owe you, and I will pay them.” ^genesis-30-28
+28. He continued, “State the wages I owe you, and I will pay them.” ^genesis-30-28
 
-29 Jacob replied: “You know what work I did for you and how well your livestock fared under my care; ^genesis-30-29
+29. Jacob replied: “You know what work I did for you and how well your livestock fared under my care; ^genesis-30-29
 
-30 the little you had before I came has grown into an abundance, since the LORD has blessed you in my company. Now, when can I do something for my own household as well?” ^genesis-30-30
+30. the little you had before I came has grown into an abundance, since the LORD has blessed you in my company. Now, when can I do something for my own household as well?” ^genesis-30-30
 
-31 Laban asked, “What should I give you?” Jacob answered: “You do not have to give me anything. If you do this thing for me, I will again pasture and tend your sheep. ^genesis-30-31
+31. Laban asked, “What should I give you?” Jacob answered: “You do not have to give me anything. If you do this thing for me, I will again pasture and tend your sheep. ^genesis-30-31
 
-32 Let me go through your whole flock today and remove from it every dark animal among the lambs and every spotted or speckled one among the goats. These will be my wages. ^genesis-30-32
+32. Let me go through your whole flock today and remove from it every dark animal among the lambs and every spotted or speckled one among the goats. These will be my wages. ^genesis-30-32
 
-33 In the future, whenever you check on my wages, my honesty will testify for me: any animal that is not speckled or spotted among the goats, or dark among the lambs, got into my possession by theft!” ^genesis-30-33
+33. In the future, whenever you check on my wages, my honesty will testify for me: any animal that is not speckled or spotted among the goats, or dark among the lambs, got into my possession by theft!” ^genesis-30-33
 
-34 Laban said, “Very well. Let it be as you say.” ^genesis-30-34
+34. Laban said, “Very well. Let it be as you say.” ^genesis-30-34
 
-35 That same day Laban removed the streaked and spotted he-goats and all the speckled and spotted she-goats, all those with some white on them, as well as every dark lamb, and he put them in the care of his sons. ^genesis-30-35
+35. That same day Laban removed the streaked and spotted he-goats and all the speckled and spotted she-goats, all those with some white on them, as well as every dark lamb, and he put them in the care of his sons. ^genesis-30-35
 
-36 Then he put a three days’ journey between himself and Jacob, while Jacob was pasturing the rest of Laban’s flock. ^genesis-30-36
+36. Then he put a three days’ journey between himself and Jacob, while Jacob was pasturing the rest of Laban’s flock. ^genesis-30-36
 
-37 Jacob, however, got some fresh shoots of poplar, almond and plane trees, and he peeled white stripes in them by laying bare the white core of the shoots. ^genesis-30-37
+37. Jacob, however, got some fresh shoots of poplar, almond and plane trees, and he peeled white stripes in them by laying bare the white core of the shoots. ^genesis-30-37
 
-38 The shoots that he had peeled he then set upright in the watering troughs where the animals came to drink, so that they would be in front of them. When the animals were in heat as they came to drink, ^genesis-30-38
+38. The shoots that he had peeled he then set upright in the watering troughs where the animals came to drink, so that they would be in front of them. When the animals were in heat as they came to drink, ^genesis-30-38
 
-39 the goats mated by the shoots, and so they gave birth to streaked, speckled and spotted young. ^genesis-30-39
+39. the goats mated by the shoots, and so they gave birth to streaked, speckled and spotted young. ^genesis-30-39
 
-40 The sheep, on the other hand, Jacob kept apart, and he made these animals face the streaked or completely dark animals of Laban. Thus he produced flocks of his own, which he did not put with Laban’s flock. ^genesis-30-40
+40. The sheep, on the other hand, Jacob kept apart, and he made these animals face the streaked or completely dark animals of Laban. Thus he produced flocks of his own, which he did not put with Laban’s flock. ^genesis-30-40
 
-41 Whenever the hardier animals were in heat, Jacob would set the shoots in the troughs in full view of these animals, so that they mated by the shoots; ^genesis-30-41
+41. Whenever the hardier animals were in heat, Jacob would set the shoots in the troughs in full view of these animals, so that they mated by the shoots; ^genesis-30-41
 
-42 but with the weaker animals he would not put the shoots there. So the feeble animals would go to Laban, but the hardy ones to Jacob. ^genesis-30-42
+42. but with the weaker animals he would not put the shoots there. So the feeble animals would go to Laban, but the hardy ones to Jacob. ^genesis-30-42
 
-43 So the man grew exceedingly prosperous, and he owned large flocks, male and female servants, camels, and donkeys. ^genesis-30-43
+43. So the man grew exceedingly prosperous, and he owned large flocks, male and female servants, camels, and donkeys. ^genesis-30-43
 
 \* (30:3) On my knees: in the ancient Near East, a father would take a newborn child in his lap to signify that he acknowledged it as his own; Rachel uses the ceremony in order to adopt the child and establish her legal rights to it.
 

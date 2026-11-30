@@ -22,43 +22,43 @@ description: Isaiah, Chapter 21
 
 ### Fall of Babylon
 
-1 Oracle on the wastelands by the sea:<br>Like whirlwinds sweeping through the Negeb,<br>it comes from the desert,<br>from the fearful land. ^isaiah-21-1
+1. Oracle on the wastelands by the sea:<br>Like whirlwinds sweeping through the Negeb,<br>it comes from the desert,<br>from the fearful land. ^isaiah-21-1
 
-2 A harsh vision has been announced to me:<br>“The traitor betrays,<br>the despoiler spoils.<br>Go up, O Elam; besiege, O Media;<br>put an end to all its groaning!” ^isaiah-21-2
+2. A harsh vision has been announced to me:<br>“The traitor betrays,<br>the despoiler spoils.<br>Go up, O Elam; besiege, O Media;<br>put an end to all its groaning!” ^isaiah-21-2
 
-3 Therefore my loins are filled with anguish,<br>pangs have seized me like those of a woman in labor;<br>I am too bewildered to hear,<br>too dismayed to look. ^isaiah-21-3
+3. Therefore my loins are filled with anguish,<br>pangs have seized me like those of a woman in labor;<br>I am too bewildered to hear,<br>too dismayed to look. ^isaiah-21-3
 
-4 My mind reels,<br>shuddering assails me;<br>The twilight I yearned for<br>he has turned into dread. ^isaiah-21-4
+4. My mind reels,<br>shuddering assails me;<br>The twilight I yearned for<br>he has turned into dread. ^isaiah-21-4
 
-5 They set the table,<br>spread out the rugs;<br>they eat, they drink.<br>Rise up, O princes,<br>oil the shield! ^isaiah-21-5
+5. They set the table,<br>spread out the rugs;<br>they eat, they drink.<br>Rise up, O princes,<br>oil the shield! ^isaiah-21-5
 
-6 For thus my Lord said to me:<br>Go, station a watchman,<br>let him tell what he sees. ^isaiah-21-6
+6. For thus my Lord said to me:<br>Go, station a watchman,<br>let him tell what he sees. ^isaiah-21-6
 
-7 If he sees a chariot,<br>a pair of horses,<br>Someone riding a donkey,<br>someone riding a camel,<br>Then let him pay heed,<br>very close heed. ^isaiah-21-7
+7. If he sees a chariot,<br>a pair of horses,<br>Someone riding a donkey,<br>someone riding a camel,<br>Then let him pay heed,<br>very close heed. ^isaiah-21-7
 
-8 Then the watchman cried,<br>“On the watchtower, my Lord,<br>I stand constantly by day;<br>And I stay at my post<br>through all the watches of the night. ^isaiah-21-8
+8. Then the watchman cried,<br>“On the watchtower, my Lord,<br>I stand constantly by day;<br>And I stay at my post<br>through all the watches of the night. ^isaiah-21-8
 
-9 Here he comes—<br>a single chariot,<br>a pair of horses—<br>He calls out and says,<br>‘Fallen, fallen is Babylon!<br>All the images of her gods<br>are smashed to the ground!’” ^isaiah-21-9
+9. Here he comes—<br>a single chariot,<br>a pair of horses—<br>He calls out and says,<br>‘Fallen, fallen is Babylon!<br>All the images of her gods<br>are smashed to the ground!’” ^isaiah-21-9
 
-10 To you, who have been threshed,<br>beaten on my threshing floor,<br>What I have heard<br>from the LORD of hosts,<br>The God of Israel,<br>I have announced to you. ^isaiah-21-10
+10. To you, who have been threshed,<br>beaten on my threshing floor,<br>What I have heard<br>from the LORD of hosts,<br>The God of Israel,<br>I have announced to you. ^isaiah-21-10
 
 ### Dumah
 
-11 Oracle on Dumah:<br>They call to me from Seir,<br>“Watchman, how much longer the night?<br>Watchman, how much longer the night?” ^isaiah-21-11
+11. Oracle on Dumah:<br>They call to me from Seir,<br>“Watchman, how much longer the night?<br>Watchman, how much longer the night?” ^isaiah-21-11
 
-12 The watchman replies,<br>“Morning has come, and again night.<br>If you will ask, ask; come back again.” ^isaiah-21-12
+12. The watchman replies,<br>“Morning has come, and again night.<br>If you will ask, ask; come back again.” ^isaiah-21-12
 
 ### In the Steppe
 
-13 Oracle: in the steppe:<br>In the thicket in the steppe you will spend the night,<br>caravans of Dedanites. ^isaiah-21-13
+13. Oracle: in the steppe:<br>In the thicket in the steppe you will spend the night,<br>caravans of Dedanites. ^isaiah-21-13
 
-14 Meet the thirsty, bring them water,<br>inhabitants of the land of Tema,<br>greet the fugitives with bread. ^isaiah-21-14
+14. Meet the thirsty, bring them water,<br>inhabitants of the land of Tema,<br>greet the fugitives with bread. ^isaiah-21-14
 
-15 For they have fled from the sword,<br>from the drawn sword;<br>From the taut bow,<br>from the thick of battle. ^isaiah-21-15
+15. For they have fled from the sword,<br>from the drawn sword;<br>From the taut bow,<br>from the thick of battle. ^isaiah-21-15
 
-16 For thus the Lord has said to me: In another year, like the years of a hired laborer, all the glory of Kedar shall come to an end. ^isaiah-21-16
+16. For thus the Lord has said to me: In another year, like the years of a hired laborer, all the glory of Kedar shall come to an end. ^isaiah-21-16
 
-17 Few of Kedar’s stalwart archers shall remain, for the LORD, the God of Israel, has spoken. ^isaiah-21-17
+17. Few of Kedar’s stalwart archers shall remain, for the LORD, the God of Israel, has spoken. ^isaiah-21-17
 
 \* (21:1] – [10) This oracle against Babylon is probably to be dated to the period just before the fall of Babylon to the Persians in 539 B.C. (v. [9]).
 

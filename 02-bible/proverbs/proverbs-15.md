@@ -20,71 +20,71 @@ description: Proverbs, Chapter 15
 
 ## Chapter 15
 
-1 A mild answer turns back wrath,<br>but a harsh word stirs up anger. ^proverbs-15-1
+1. A mild answer turns back wrath,<br>but a harsh word stirs up anger. ^proverbs-15-1
 
-2 The tongue of the wise pours out knowledge,<br>but the mouth of fools spews folly. ^proverbs-15-2
+2. The tongue of the wise pours out knowledge,<br>but the mouth of fools spews folly. ^proverbs-15-2
 
-3 The eyes of the LORD are in every place,<br>keeping watch on the evil and the good. ^proverbs-15-3
+3. The eyes of the LORD are in every place,<br>keeping watch on the evil and the good. ^proverbs-15-3
 
-4 A soothing tongue is a tree of life,<br>but a perverse one breaks the spirit. ^proverbs-15-4
+4. A soothing tongue is a tree of life,<br>but a perverse one breaks the spirit. ^proverbs-15-4
 
-5 The fool spurns a father’s instruction,<br>but whoever heeds reproof is prudent. ^proverbs-15-5
+5. The fool spurns a father’s instruction,<br>but whoever heeds reproof is prudent. ^proverbs-15-5
 
-6 In the house of the just there are ample resources,<br>but the harvest of the wicked is in peril. ^proverbs-15-6
+6. In the house of the just there are ample resources,<br>but the harvest of the wicked is in peril. ^proverbs-15-6
 
-7 The lips of the wise spread knowledge,<br>but the heart of fools is not steadfast. ^proverbs-15-7
+7. The lips of the wise spread knowledge,<br>but the heart of fools is not steadfast. ^proverbs-15-7
 
-8 The sacrifice of the wicked is an abomination to the LORD,<br>but the prayer of the upright is his delight. ^proverbs-15-8
+8. The sacrifice of the wicked is an abomination to the LORD,<br>but the prayer of the upright is his delight. ^proverbs-15-8
 
-9 The way of the wicked is an abomination to the LORD,<br>but he loves one who pursues justice. ^proverbs-15-9
+9. The way of the wicked is an abomination to the LORD,<br>but he loves one who pursues justice. ^proverbs-15-9
 
-10 Discipline seems bad to those going astray;<br>one who hates reproof will die. ^proverbs-15-10
+10. Discipline seems bad to those going astray;<br>one who hates reproof will die. ^proverbs-15-10
 
-11 Sheol and Abaddon lie open before the LORD;<br>how much more the hearts of mortals! ^proverbs-15-11
+11. Sheol and Abaddon lie open before the LORD;<br>how much more the hearts of mortals! ^proverbs-15-11
 
-12 Scoffers do not love reproof;<br>to the wise they will not go. ^proverbs-15-12
+12. Scoffers do not love reproof;<br>to the wise they will not go. ^proverbs-15-12
 
-13 A glad heart lights up the face,<br>but an anguished heart breaks the spirit. ^proverbs-15-13
+13. A glad heart lights up the face,<br>but an anguished heart breaks the spirit. ^proverbs-15-13
 
-14 The discerning heart seeks knowledge,<br>but the mouth of fools feeds on folly. ^proverbs-15-14
+14. The discerning heart seeks knowledge,<br>but the mouth of fools feeds on folly. ^proverbs-15-14
 
-15 All the days of the poor are evil,<br>but a good heart is a continual feast. ^proverbs-15-15
+15. All the days of the poor are evil,<br>but a good heart is a continual feast. ^proverbs-15-15
 
-16 Better a little with fear of the LORD<br>than a great fortune with anxiety. ^proverbs-15-16
+16. Better a little with fear of the LORD<br>than a great fortune with anxiety. ^proverbs-15-16
 
-17 Better a dish of herbs where love is<br>than a fatted ox and hatred with it. ^proverbs-15-17
+17. Better a dish of herbs where love is<br>than a fatted ox and hatred with it. ^proverbs-15-17
 
-18 The ill-tempered stir up strife,<br>but the patient settle disputes. ^proverbs-15-18
+18. The ill-tempered stir up strife,<br>but the patient settle disputes. ^proverbs-15-18
 
-19 The way of the sluggard is like a thorn hedge,<br>but the path of the diligent is a highway. ^proverbs-15-19
+19. The way of the sluggard is like a thorn hedge,<br>but the path of the diligent is a highway. ^proverbs-15-19
 
-20 A wise son gives his father joy,<br>but a fool despises his mother. ^proverbs-15-20
+20. A wise son gives his father joy,<br>but a fool despises his mother. ^proverbs-15-20
 
-21 Folly is joy to the senseless,<br>but the person of understanding goes the straight way. ^proverbs-15-21
+21. Folly is joy to the senseless,<br>but the person of understanding goes the straight way. ^proverbs-15-21
 
-22 Plans fail when there is no counsel,<br>but they succeed when advisers are many. ^proverbs-15-22
+22. Plans fail when there is no counsel,<br>but they succeed when advisers are many. ^proverbs-15-22
 
-23 One has joy from an apt response;<br>a word in season, how good it is! ^proverbs-15-23
+23. One has joy from an apt response;<br>a word in season, how good it is! ^proverbs-15-23
 
-24 The path of life leads upward for the prudent,<br>turning them from Sheol below. ^proverbs-15-24
+24. The path of life leads upward for the prudent,<br>turning them from Sheol below. ^proverbs-15-24
 
-25 The LORD pulls down the house of the proud,<br>but preserves intact the widow’s landmark. ^proverbs-15-25
+25. The LORD pulls down the house of the proud,<br>but preserves intact the widow’s landmark. ^proverbs-15-25
 
-26 The schemes of the wicked are an abomination to the LORD,<br>but gracious words are pure. ^proverbs-15-26
+26. The schemes of the wicked are an abomination to the LORD,<br>but gracious words are pure. ^proverbs-15-26
 
-27 The greedy tear down their own house,<br>but those who hate bribes will live. ^proverbs-15-27
+27. The greedy tear down their own house,<br>but those who hate bribes will live. ^proverbs-15-27
 
-28 The heart of the just ponders a response,<br>but the mouth of the wicked spews evil. ^proverbs-15-28
+28. The heart of the just ponders a response,<br>but the mouth of the wicked spews evil. ^proverbs-15-28
 
-29 The LORD is far from the wicked,<br>but hears the prayer of the just. ^proverbs-15-29
+29. The LORD is far from the wicked,<br>but hears the prayer of the just. ^proverbs-15-29
 
-30 A cheerful glance brings joy to the heart;<br>good news invigorates the bones. ^proverbs-15-30
+30. A cheerful glance brings joy to the heart;<br>good news invigorates the bones. ^proverbs-15-30
 
-31 The ear that listens to salutary reproof<br>is at home among the wise. ^proverbs-15-31
+31. The ear that listens to salutary reproof<br>is at home among the wise. ^proverbs-15-31
 
-32 Those who disregard discipline hate themselves,<br>but those who heed reproof acquire understanding. ^proverbs-15-32
+32. Those who disregard discipline hate themselves,<br>but those who heed reproof acquire understanding. ^proverbs-15-32
 
-33 The fear of the LORD is training for wisdom,<br>and humility goes before honors. ^proverbs-15-33
+33. The fear of the LORD is training for wisdom,<br>and humility goes before honors. ^proverbs-15-33
 
 \* (15:1] – [7) These verses form a section beginning and ending with the topic of words.
 

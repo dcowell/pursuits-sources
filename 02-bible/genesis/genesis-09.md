@@ -27,65 +27,65 @@ bible_chapter: "09"
 
 **Covenant with Noah.**
 
-1 God blessed Noah and his sons and said to them: Be fertile and multiply and fill the earth. ^genesis-09-1
+1. God blessed Noah and his sons and said to them: Be fertile and multiply and fill the earth. ^genesis-09-1
 
-2 Fear and dread of you shall come upon all the animals of the earth and all the birds of the air, upon all the creatures that move about on the ground and all the fishes of the sea; into your power they are delivered. ^genesis-09-2
+2. Fear and dread of you shall come upon all the animals of the earth and all the birds of the air, upon all the creatures that move about on the ground and all the fishes of the sea; into your power they are delivered. ^genesis-09-2
 
-3 Any living creature that moves about shall be yours to eat; I give them all to you as I did the green plants. ^genesis-09-3
+3. Any living creature that moves about shall be yours to eat; I give them all to you as I did the green plants. ^genesis-09-3
 
-4 Only meat with its lifeblood still in it you shall not eat. ^genesis-09-4
+4. Only meat with its lifeblood still in it you shall not eat. ^genesis-09-4
 
-5 Indeed for your own lifeblood I will demand an accounting: from every animal I will demand it, and from a human being, each one for the blood of another, I will demand an accounting for human life. ^genesis-09-5
+5. Indeed for your own lifeblood I will demand an accounting: from every animal I will demand it, and from a human being, each one for the blood of another, I will demand an accounting for human life. ^genesis-09-5
 
-6 Anyone who sheds the blood of a human being,<br>by a human being shall that one’s blood be shed;<br>For in the image of God<br>have human beings been made. ^genesis-09-6
+6. Anyone who sheds the blood of a human being,<br>by a human being shall that one’s blood be shed;<br>For in the image of God<br>have human beings been made. ^genesis-09-6
 
-7 Be fertile, then, and multiply; abound on earth and subdue it. ^genesis-09-7
+7. Be fertile, then, and multiply; abound on earth and subdue it. ^genesis-09-7
 
-8 God said to Noah and to his sons with him: ^genesis-09-8
+8. God said to Noah and to his sons with him: ^genesis-09-8
 
-9 See, I am now establishing my covenant with you and your descendants after you ^genesis-09-9
+9. See, I am now establishing my covenant with you and your descendants after you ^genesis-09-9
 
-10 and with every living creature that was with you: the birds, the tame animals, and all the wild animals that were with you—all that came out of the ark. ^genesis-09-10
+10. and with every living creature that was with you: the birds, the tame animals, and all the wild animals that were with you—all that came out of the ark. ^genesis-09-10
 
-11 I will establish my covenant with you, that never again shall all creatures be destroyed by the waters of a flood; there shall not be another flood to devastate the earth. ^genesis-09-11
+11. I will establish my covenant with you, that never again shall all creatures be destroyed by the waters of a flood; there shall not be another flood to devastate the earth. ^genesis-09-11
 
-12 God said: This is the sign of the covenant that I am making between me and you and every living creature with you for all ages to come: ^genesis-09-12
+12. God said: This is the sign of the covenant that I am making between me and you and every living creature with you for all ages to come: ^genesis-09-12
 
-13 I set my bow in the clouds to serve as a sign of the covenant between me and the earth. ^genesis-09-13
+13. I set my bow in the clouds to serve as a sign of the covenant between me and the earth. ^genesis-09-13
 
-14 When I bring clouds over the earth, and the bow appears in the clouds, ^genesis-09-14
+14. When I bring clouds over the earth, and the bow appears in the clouds, ^genesis-09-14
 
-15 I will remember my covenant between me and you and every living creature—every mortal being—so that the waters will never again become a flood to destroy every mortal being. ^genesis-09-15
+15. I will remember my covenant between me and you and every living creature—every mortal being—so that the waters will never again become a flood to destroy every mortal being. ^genesis-09-15
 
-16 When the bow appears in the clouds, I will see it and remember the everlasting covenant between God and every living creature—every mortal being that is on earth. ^genesis-09-16
+16. When the bow appears in the clouds, I will see it and remember the everlasting covenant between God and every living creature—every mortal being that is on earth. ^genesis-09-16
 
-17 God told Noah: This is the sign of the covenant I have established between me and every mortal being that is on earth. ^genesis-09-17
+17. God told Noah: This is the sign of the covenant I have established between me and every mortal being that is on earth. ^genesis-09-17
 
 **Noah and His Sons.**
 
-18 The sons of Noah who came out of the ark were Shem, Ham and Japheth. Ham was the father of Canaan. ^genesis-09-18
+18. The sons of Noah who came out of the ark were Shem, Ham and Japheth. Ham was the father of Canaan. ^genesis-09-18
 
-19 These three were the sons of Noah, and from them the whole earth was populated. ^genesis-09-19
+19. These three were the sons of Noah, and from them the whole earth was populated. ^genesis-09-19
 
-20 Noah, a man of the soil, was the first to plant a vineyard. ^genesis-09-20
+20. Noah, a man of the soil, was the first to plant a vineyard. ^genesis-09-20
 
-21 He drank some of the wine, became drunk, and lay naked inside his tent. ^genesis-09-21
+21. He drank some of the wine, became drunk, and lay naked inside his tent. ^genesis-09-21
 
-22 Ham, the father of Canaan, saw his father’s nakedness, and he told his two brothers outside. ^genesis-09-22
+22. Ham, the father of Canaan, saw his father’s nakedness, and he told his two brothers outside. ^genesis-09-22
 
-23 Shem and Japheth, however, took a robe, and holding it on their shoulders, they walked backward and covered their father’s nakedness; since their faces were turned the other way, they did not see their father’s nakedness. ^genesis-09-23
+23. Shem and Japheth, however, took a robe, and holding it on their shoulders, they walked backward and covered their father’s nakedness; since their faces were turned the other way, they did not see their father’s nakedness. ^genesis-09-23
 
-24 When Noah woke up from his wine and learned what his youngest son had done to him, ^genesis-09-24
+24. When Noah woke up from his wine and learned what his youngest son had done to him, ^genesis-09-24
 
-25 he said:<br>“Cursed be Canaan!<br>The lowest of slaves<br>shall he be to his brothers.” ^genesis-09-25
+25. he said:<br>“Cursed be Canaan!<br>The lowest of slaves<br>shall he be to his brothers.” ^genesis-09-25
 
-26 He also said:<br>“Blessed be the LORD, the God of Shem!<br>Let Canaan be his slave. ^genesis-09-26
+26. He also said:<br>“Blessed be the LORD, the God of Shem!<br>Let Canaan be his slave. ^genesis-09-26
 
-27 May God expand Japheth,<br>and may he dwell among the tents of Shem;<br>and let Canaan be his slave.” ^genesis-09-27
+27. May God expand Japheth,<br>and may he dwell among the tents of Shem;<br>and let Canaan be his slave.” ^genesis-09-27
 
-28 Noah lived three hundred and fifty years after the flood. ^genesis-09-28
+28. Noah lived three hundred and fifty years after the flood. ^genesis-09-28
 
-29 The whole lifetime of Noah was nine hundred and fifty years; then he died. ^genesis-09-29
+29. The whole lifetime of Noah was nine hundred and fifty years; then he died. ^genesis-09-29
 
 \* (9:1) God reaffirms without change the original blessing and mandate of [1:28]. In the Mesopotamian epic Atrahasis, on which the Genesis story is partly modeled, the gods changed their original plan by restricting human population through such means as childhood diseases, birth demons, and mandating celibacy among certain groups of women.
 

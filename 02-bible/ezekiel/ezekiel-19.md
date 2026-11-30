@@ -22,35 +22,35 @@ description: Ezekiel, Chapter 19
 
 ### Allegory of the Lions
 
-1 As for you, raise a lamentation over the princes of Israel, ^ezekiel-19-1
+1. As for you, raise a lamentation over the princes of Israel, ^ezekiel-19-1
 
-2 and say:<br>What a lioness was your mother,<br>a lion among lions!<br>She made her lair among young lions,<br>to raise her cubs; ^ezekiel-19-2
+2. and say:<br>What a lioness was your mother,<br>a lion among lions!<br>She made her lair among young lions,<br>to raise her cubs; ^ezekiel-19-2
 
-3 One cub she raised up,<br>a young lion he became;<br>He learned to tear apart prey,<br>he devoured people. ^ezekiel-19-3
+3. One cub she raised up,<br>a young lion he became;<br>He learned to tear apart prey,<br>he devoured people. ^ezekiel-19-3
 
-4 Nations heard about him;<br>in their pit he was caught;<br>They took him away with hooks<br>to the land of Egypt. ^ezekiel-19-4
+4. Nations heard about him;<br>in their pit he was caught;<br>They took him away with hooks<br>to the land of Egypt. ^ezekiel-19-4
 
-5 When she realized she had waited in vain,<br>she lost hope.<br>She took another of her cubs,<br>and made him a young lion. ^ezekiel-19-5
+5. When she realized she had waited in vain,<br>she lost hope.<br>She took another of her cubs,<br>and made him a young lion. ^ezekiel-19-5
 
-6 He prowled among the lions,<br>became a young lion;<br>He learned to tear apart prey,<br>he devoured people. ^ezekiel-19-6
+6. He prowled among the lions,<br>became a young lion;<br>He learned to tear apart prey,<br>he devoured people. ^ezekiel-19-6
 
-7 He ravaged their strongholds,<br>laid waste their cities.<br>The earth and everything in it were terrified<br>at the sound of his roar. ^ezekiel-19-7
+7. He ravaged their strongholds,<br>laid waste their cities.<br>The earth and everything in it were terrified<br>at the sound of his roar. ^ezekiel-19-7
 
-8 Nations laid out against him<br>snares all around;<br>They spread their net for him,<br>in their pit he was caught. ^ezekiel-19-8
+8. Nations laid out against him<br>snares all around;<br>They spread their net for him,<br>in their pit he was caught. ^ezekiel-19-8
 
-9 They put him in fetters and took him away<br>to the king of Babylon,<br>So his roar would no longer be heard<br>on the mountains of Israel. ^ezekiel-19-9
+9. They put him in fetters and took him away<br>to the king of Babylon,<br>So his roar would no longer be heard<br>on the mountains of Israel. ^ezekiel-19-9
 
 ### Allegory of the Vine Branch
 
-10 Your mother was like a leafy vine<br>planted by water,<br>Fruitful and full of branches<br>because of abundant water. ^ezekiel-19-10
+10. Your mother was like a leafy vine<br>planted by water,<br>Fruitful and full of branches<br>because of abundant water. ^ezekiel-19-10
 
-11 One strong branch grew<br>into a royal scepter.<br>So tall it towered among the clouds,<br>conspicuous in height,<br>with dense foliage. ^ezekiel-19-11
+11. One strong branch grew<br>into a royal scepter.<br>So tall it towered among the clouds,<br>conspicuous in height,<br>with dense foliage. ^ezekiel-19-11
 
-12 But she was torn out in fury<br>and flung to the ground;<br>The east wind withered her up,<br>her fruit was plucked away;<br>Her strongest branch dried up,<br>fire devoured it. ^ezekiel-19-12
+12. But she was torn out in fury<br>and flung to the ground;<br>The east wind withered her up,<br>her fruit was plucked away;<br>Her strongest branch dried up,<br>fire devoured it. ^ezekiel-19-12
 
-13 Now she is planted in a wilderness,<br>in a dry, parched land. ^ezekiel-19-13
+13. Now she is planted in a wilderness,<br>in a dry, parched land. ^ezekiel-19-13
 
-14 Fire flashed from her branch,<br>and devoured her shoots;<br>Now she does not have a strong branch,<br>a royal scepter!<br>This is a lamentation and serves as a lamentation. ^ezekiel-19-14
+14. Fire flashed from her branch,<br>and devoured her shoots;<br>Now she does not have a strong branch,<br>a royal scepter!<br>This is a lamentation and serves as a lamentation. ^ezekiel-19-14
 
 \* (19:1] – [9) Some commentators identify Jehoahaz and Zedekiah, sons of the same mother, as the “two young lions”; they were deported to Egypt and Babylon respectively. Cf. [[2-kings-23|2 Kgs 23]]:31 – [34]; [24:18] – [20].
 

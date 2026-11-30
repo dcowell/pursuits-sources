@@ -24,49 +24,49 @@ Hallelujah!
 
 ### I
 
-1 How good to sing praise to our God;<br>how pleasant to give fitting praise. ^psalm-147-1
+1. How good to sing praise to our God;<br>how pleasant to give fitting praise. ^psalm-147-1
 
-2 The LORD rebuilds Jerusalem,<br>and gathers the dispersed of Israel, ^psalm-147-2
+2. The LORD rebuilds Jerusalem,<br>and gathers the dispersed of Israel, ^psalm-147-2
 
-3 Healing the brokenhearted,<br>and binding up their wounds. ^psalm-147-3
+3. Healing the brokenhearted,<br>and binding up their wounds. ^psalm-147-3
 
-4 He numbers the stars,<br>and gives to all of them their names. ^psalm-147-4
+4. He numbers the stars,<br>and gives to all of them their names. ^psalm-147-4
 
-5 Great is our Lord, vast in power,<br>with wisdom beyond measure. ^psalm-147-5
+5. Great is our Lord, vast in power,<br>with wisdom beyond measure. ^psalm-147-5
 
-6 The LORD gives aid to the poor,<br>but casts the wicked to the ground. ^psalm-147-6
+6. The LORD gives aid to the poor,<br>but casts the wicked to the ground. ^psalm-147-6
 
 ### II
 
-7 Sing to the LORD with thanksgiving;<br>with the lyre make music to our God, ^psalm-147-7
+7. Sing to the LORD with thanksgiving;<br>with the lyre make music to our God, ^psalm-147-7
 
-8 Who covers the heavens with clouds,<br>provides rain for the earth,<br>makes grass sprout on the mountains, ^psalm-147-8
+8. Who covers the heavens with clouds,<br>provides rain for the earth,<br>makes grass sprout on the mountains, ^psalm-147-8
 
-9 Who gives animals their food<br>and young ravens what they cry for. ^psalm-147-9
+9. Who gives animals their food<br>and young ravens what they cry for. ^psalm-147-9
 
-10 He takes no delight in the strength of horses,<br>no pleasure in the runner’s stride. ^psalm-147-10
+10. He takes no delight in the strength of horses,<br>no pleasure in the runner’s stride. ^psalm-147-10
 
-11 Rather the LORD takes pleasure in those who fear him,<br>those who put their hope in his mercy. ^psalm-147-11
+11. Rather the LORD takes pleasure in those who fear him,<br>those who put their hope in his mercy. ^psalm-147-11
 
 ### III
 
-12 Glorify the LORD, Jerusalem;<br>Zion, offer praise to your God, ^psalm-147-12
+12. Glorify the LORD, Jerusalem;<br>Zion, offer praise to your God, ^psalm-147-12
 
-13 For he has strengthened the bars of your gates,<br>blessed your children within you. ^psalm-147-13
+13. For he has strengthened the bars of your gates,<br>blessed your children within you. ^psalm-147-13
 
-14 He brings peace to your borders,<br>and satisfies you with finest wheat. ^psalm-147-14
+14. He brings peace to your borders,<br>and satisfies you with finest wheat. ^psalm-147-14
 
-15 He sends his command to earth;<br>his word runs swiftly! ^psalm-147-15
+15. He sends his command to earth;<br>his word runs swiftly! ^psalm-147-15
 
-16 Thus he makes the snow like wool,<br>and spreads the frost like ash; ^psalm-147-16
+16. Thus he makes the snow like wool,<br>and spreads the frost like ash; ^psalm-147-16
 
-17 He disperses hail like crumbs.<br>Who can withstand his cold? ^psalm-147-17
+17. He disperses hail like crumbs.<br>Who can withstand his cold? ^psalm-147-17
 
-18 Yet when again he issues his command, it melts them;<br>he raises his winds and the waters flow. ^psalm-147-18
+18. Yet when again he issues his command, it melts them;<br>he raises his winds and the waters flow. ^psalm-147-18
 
-19 He proclaims his word to Jacob,<br>his statutes and laws to Israel. ^psalm-147-19
+19. He proclaims his word to Jacob,<br>his statutes and laws to Israel. ^psalm-147-19
 
-20 He has not done this for any other nation;<br>of such laws they know nothing.<br>Hallelujah! ^psalm-147-20
+20. He has not done this for any other nation;<br>of such laws they know nothing.<br>Hallelujah! ^psalm-147-20
 
 \* (Psalm 147) The hymn is divided into three sections by the calls to praise in [Ps 147:1], [7], [12]. The first section praises the powerful creator who restores exiled Judah ([Ps 147:1] – [6]); the second section, the creator who provides food to animals and human beings; the third and climactic section exhorts the holy city to recognize it has been re-created and made the place of disclosure for God’s word, a word as life-giving as water.
 

@@ -24,129 +24,129 @@ description: John, Chapter 8
 
 7:53 Then each went to his own house,
 
-1 while Jesus went to the Mount of Olives. ^john-08-1
+1. while Jesus went to the Mount of Olives. ^john-08-1
 
-2 But early in the morning he arrived again in the temple area, and all the people started coming to him, and he sat down and taught them. ^john-08-2
+2. But early in the morning he arrived again in the temple area, and all the people started coming to him, and he sat down and taught them. ^john-08-2
 
-3 Then the scribes and the Pharisees brought a woman who had been caught in [[adultery]] and made her stand in the middle. ^john-08-3
+3. Then the scribes and the Pharisees brought a woman who had been caught in [[adultery]] and made her stand in the middle. ^john-08-3
 
-4 They said to him, “Teacher, this woman was caught in the very act of committing [[adultery]]. ^john-08-4
+4. They said to him, “Teacher, this woman was caught in the very act of committing [[adultery]]. ^john-08-4
 
-5 Now in the law, Moses commanded us to stone such women. So what do you say?” ^john-08-5
+5. Now in the law, Moses commanded us to stone such women. So what do you say?” ^john-08-5
 
-6 They said this to test him, so that they could have some charge to bring against him. Jesus bent down and began to write on the ground with his finger. ^john-08-6
+6. They said this to test him, so that they could have some charge to bring against him. Jesus bent down and began to write on the ground with his finger. ^john-08-6
 
-7 But when they continued asking him, he straightened up and said to them, “Let the one among you who is without sin be the first to throw a stone at her.” ^john-08-7
+7. But when they continued asking him, he straightened up and said to them, “Let the one among you who is without sin be the first to throw a stone at her.” ^john-08-7
 
-8 Again he bent down and wrote on the ground. ^john-08-8
+8. Again he bent down and wrote on the ground. ^john-08-8
 
-9 And in response, they went away one by one, beginning with the elders. So he was left alone with the woman before him. ^john-08-9
+9. And in response, they went away one by one, beginning with the elders. So he was left alone with the woman before him. ^john-08-9
 
-10 Then Jesus straightened up and said to her, “Woman, where are they? Has no one condemned you?” ^john-08-10
+10. Then Jesus straightened up and said to her, “Woman, where are they? Has no one condemned you?” ^john-08-10
 
-11 She replied, “No one, sir.” Then Jesus said, “Neither do I condemn you. Go, \[and\] from now on do not sin any more.”\] ^john-08-11
+11. She replied, “No one, sir.” Then Jesus said, “Neither do I condemn you. Go, \[and\] from now on do not sin any more.”\] ^john-08-11
 
 **The Light of the World.**
 
-12 Jesus spoke to them again, saying, “I am the light of the world. Whoever follows me will not walk in darkness, but will have the light of life.” ^john-08-12
+12. Jesus spoke to them again, saying, “I am the light of the world. Whoever follows me will not walk in darkness, but will have the light of life.” ^john-08-12
 
-13 So the Pharisees said to him, “You testify on your own behalf, so your testimony cannot be verified.” ^john-08-13
+13. So the Pharisees said to him, “You testify on your own behalf, so your testimony cannot be verified.” ^john-08-13
 
-14 Jesus answered and said to them, “Even if I do testify on my own behalf, my testimony can be verified, because I know where I came from and where I am going. But you do not know where I come from or where I am going. ^john-08-14
+14. Jesus answered and said to them, “Even if I do testify on my own behalf, my testimony can be verified, because I know where I came from and where I am going. But you do not know where I come from or where I am going. ^john-08-14
 
-15 You judge by appearances, but I do not judge anyone. ^john-08-15
+15. You judge by appearances, but I do not judge anyone. ^john-08-15
 
-16 And even if I should judge, my judgment is valid, because I am not alone, but it is I and the Father who sent me. ^john-08-16
+16. And even if I should judge, my judgment is valid, because I am not alone, but it is I and the Father who sent me. ^john-08-16
 
-17 Even in your law it is written that the testimony of two men can be verified. ^john-08-17
+17. Even in your law it is written that the testimony of two men can be verified. ^john-08-17
 
-18 I testify on my behalf and so does the Father who sent me.” ^john-08-18
+18. I testify on my behalf and so does the Father who sent me.” ^john-08-18
 
-19 So they said to him, “Where is your father?” Jesus answered, “You know neither me nor my Father. If you knew me, you would know my Father also.” ^john-08-19
+19. So they said to him, “Where is your father?” Jesus answered, “You know neither me nor my Father. If you knew me, you would know my Father also.” ^john-08-19
 
-20 He spoke these words while teaching in the treasury in the temple area. But no one arrested him, because his hour had not yet come. ^john-08-20
+20. He spoke these words while teaching in the treasury in the temple area. But no one arrested him, because his hour had not yet come. ^john-08-20
 
 **Jesus, the Father’s Ambassador.**
 
-21 He said to them again, “I am going away and you will look for me, but you will die in your sin. Where I am going you cannot come.” ^john-08-21
+21. He said to them again, “I am going away and you will look for me, but you will die in your sin. Where I am going you cannot come.” ^john-08-21
 
-22 So the Jews said, “He is not going to kill himself, is he, because he said, ‘Where I am going you cannot come’?” ^john-08-22
+22. So the Jews said, “He is not going to kill himself, is he, because he said, ‘Where I am going you cannot come’?” ^john-08-22
 
-23 He said to them, “You belong to what is below, I belong to what is above. You belong to this world, but I do not belong to this world. ^john-08-23
+23. He said to them, “You belong to what is below, I belong to what is above. You belong to this world, but I do not belong to this world. ^john-08-23
 
-24 That is why I told you that you will die in your sins. For if you do not believe that I AM, you will die in your sins.” ^john-08-24
+24. That is why I told you that you will die in your sins. For if you do not believe that I AM, you will die in your sins.” ^john-08-24
 
-25 So they said to him, “Who are you?” Jesus said to them, “What I told you from the beginning. ^john-08-25
+25. So they said to him, “Who are you?” Jesus said to them, “What I told you from the beginning. ^john-08-25
 
-26 I have much to say about you in condemnation. But the one who sent me is true, and what I heard from him I tell the world.” ^john-08-26
+26. I have much to say about you in condemnation. But the one who sent me is true, and what I heard from him I tell the world.” ^john-08-26
 
-27 They did not realize that he was speaking to them of the Father. ^john-08-27
+27. They did not realize that he was speaking to them of the Father. ^john-08-27
 
-28 So Jesus said (to them), “When you lift up the Son of Man, then you will realize that I AM, and that I do nothing on my own, but I say only what the Father taught me. ^john-08-28
+28. So Jesus said (to them), “When you lift up the Son of Man, then you will realize that I AM, and that I do nothing on my own, but I say only what the Father taught me. ^john-08-28
 
-29 The one who sent me is with me. He has not left me alone, because I always do what is pleasing to him.” ^john-08-29
+29. The one who sent me is with me. He has not left me alone, because I always do what is pleasing to him.” ^john-08-29
 
-30 Because he spoke this way, many came to believe in him. ^john-08-30
+30. Because he spoke this way, many came to believe in him. ^john-08-30
 
 **Jesus and [[abraham|Abraham]].**
 
-31 Jesus then said to those Jews who believed in him, “If you remain in my word, you will truly be my disciples, ^john-08-31
+31. Jesus then said to those Jews who believed in him, “If you remain in my word, you will truly be my disciples, ^john-08-31
 
-32 and you will know the truth, and the truth will set you free.” ^john-08-32
+32. and you will know the truth, and the truth will set you free.” ^john-08-32
 
-33 They answered him, “We are descendants of [[abraham|Abraham]] and have never been enslaved to anyone. How can you say, ‘You will become free’?” ^john-08-33
+33. They answered him, “We are descendants of [[abraham|Abraham]] and have never been enslaved to anyone. How can you say, ‘You will become free’?” ^john-08-33
 
-34 Jesus answered them, “Amen, amen, I say to you, everyone who commits sin is a slave of sin. ^john-08-34
+34. Jesus answered them, “Amen, amen, I say to you, everyone who commits sin is a slave of sin. ^john-08-34
 
-35 A slave does not remain in a household forever, but a son always remains. ^john-08-35
+35. A slave does not remain in a household forever, but a son always remains. ^john-08-35
 
-36 So if a son frees you, then you will truly be free. ^john-08-36
+36. So if a son frees you, then you will truly be free. ^john-08-36
 
-37 I know that you are descendants of [[abraham|Abraham]]. But you are trying to kill me, because my word has no room among you. ^john-08-37
+37. I know that you are descendants of [[abraham|Abraham]]. But you are trying to kill me, because my word has no room among you. ^john-08-37
 
-38 I tell you what I have seen in the Father’s presence; then do what you have heard from the Father.” ^john-08-38
+38. I tell you what I have seen in the Father’s presence; then do what you have heard from the Father.” ^john-08-38
 
-39 They answered and said to him, “Our father is [[abraham|Abraham]].” Jesus said to them, “If you were [[abraham|Abraham]]’s children, you would be doing the works of [[abraham|Abraham]]. ^john-08-39
+39. They answered and said to him, “Our father is [[abraham|Abraham]].” Jesus said to them, “If you were [[abraham|Abraham]]’s children, you would be doing the works of [[abraham|Abraham]]. ^john-08-39
 
-40 But now you are trying to kill me, a man who has told you the truth that I heard from God; [[abraham|Abraham]] did not do this. ^john-08-40
+40. But now you are trying to kill me, a man who has told you the truth that I heard from God; [[abraham|Abraham]] did not do this. ^john-08-40
 
-41 You are doing the works of your father!” \[So\] they said to him, “We are not illegitimate. We have one Father, God.” ^john-08-41
+41. You are doing the works of your father!” \[So\] they said to him, “We are not illegitimate. We have one Father, God.” ^john-08-41
 
-42 Jesus said to them, “If God were your Father, you would love me, for I came from God and am here; I did not come on my own, but he sent me. ^john-08-42
+42. Jesus said to them, “If God were your Father, you would love me, for I came from God and am here; I did not come on my own, but he sent me. ^john-08-42
 
-43 Why do you not understand what I am saying? Because you cannot bear to hear my word. ^john-08-43
+43. Why do you not understand what I am saying? Because you cannot bear to hear my word. ^john-08-43
 
-44 You belong to your father the devil and you willingly carry out your father’s desires. He was a murderer from the beginning and does not stand in truth, because there is no truth in him. When he tells a lie, he speaks in character, because he is a liar and the father of lies. ^john-08-44
+44. You belong to your father the devil and you willingly carry out your father’s desires. He was a murderer from the beginning and does not stand in truth, because there is no truth in him. When he tells a lie, he speaks in character, because he is a liar and the father of lies. ^john-08-44
 
-45 But because I speak the truth, you do not believe me. ^john-08-45
+45. But because I speak the truth, you do not believe me. ^john-08-45
 
-46 Can any of you charge me with sin? If I am telling the truth, why do you not believe me? ^john-08-46
+46. Can any of you charge me with sin? If I am telling the truth, why do you not believe me? ^john-08-46
 
-47 Whoever belongs to God hears the words of God; for this reason you do not listen, because you do not belong to God.” ^john-08-47
+47. Whoever belongs to God hears the words of God; for this reason you do not listen, because you do not belong to God.” ^john-08-47
 
-48 The Jews answered and said to him, “Are we not right in saying that you are a Samaritan and are possessed?” ^john-08-48
+48. The Jews answered and said to him, “Are we not right in saying that you are a Samaritan and are possessed?” ^john-08-48
 
-49 Jesus answered, “I am not possessed; I honor my Father, but you dishonor me. ^john-08-49
+49. Jesus answered, “I am not possessed; I honor my Father, but you dishonor me. ^john-08-49
 
-50 I do not seek my own glory; there is one who seeks it and he is the one who judges. ^john-08-50
+50. I do not seek my own glory; there is one who seeks it and he is the one who judges. ^john-08-50
 
-51 Amen, amen, I say to you, whoever keeps my word will never see death.” ^john-08-51
+51. Amen, amen, I say to you, whoever keeps my word will never see death.” ^john-08-51
 
-52 (So) the Jews said to him, “Now we are sure that you are possessed. [[abraham|Abraham]] died, as did the prophets, yet you say, ‘Whoever keeps my word will never taste death.’ ^john-08-52
+52. (So) the Jews said to him, “Now we are sure that you are possessed. [[abraham|Abraham]] died, as did the prophets, yet you say, ‘Whoever keeps my word will never taste death.’ ^john-08-52
 
-53 Are you greater than our father [[abraham|Abraham]], who died? Or the prophets, who died? Who do you make yourself out to be?” ^john-08-53
+53. Are you greater than our father [[abraham|Abraham]], who died? Or the prophets, who died? Who do you make yourself out to be?” ^john-08-53
 
-54 Jesus answered, “If I glorify myself, my glory is worth nothing; but it is my Father who glorifies me, of whom you say, ‘He is our God.’ ^john-08-54
+54. Jesus answered, “If I glorify myself, my glory is worth nothing; but it is my Father who glorifies me, of whom you say, ‘He is our God.’ ^john-08-54
 
-55 You do not know him, but I know him. And if I should say that I do not know him, I would be like you a liar. But I do know him and I keep his word. ^john-08-55
+55. You do not know him, but I know him. And if I should say that I do not know him, I would be like you a liar. But I do know him and I keep his word. ^john-08-55
 
-56 [[abraham|Abraham]] your father rejoiced to see my day; he saw it and was glad. ^john-08-56
+56. [[abraham|Abraham]] your father rejoiced to see my day; he saw it and was glad. ^john-08-56
 
-57 So the Jews said to him, “You are not yet fifty years old and you have seen [[abraham|Abraham]]?” ^john-08-57
+57. So the Jews said to him, “You are not yet fifty years old and you have seen [[abraham|Abraham]]?” ^john-08-57
 
-58 Jesus said to them, “Amen, amen, I say to you, before [[abraham|Abraham]] came to be, I AM.” ^john-08-58
+58. Jesus said to them, “Amen, amen, I say to you, before [[abraham|Abraham]] came to be, I AM.” ^john-08-58
 
-59 So they picked up stones to throw at him; but Jesus hid and went out of the temple area. ^john-08-59
+59. So they picked up stones to throw at him; but Jesus hid and went out of the temple area. ^john-08-59
 
 \* (7:53] – [8:11) The story of the woman caught in [[adultery]] is a later insertion here, missing from all early Greek manuscripts. A Western text-type insertion, attested mainly in Old Latin translations, it is found in different places in different manuscripts: here, or after [Jn 7:36] or at the end of this gospel, or after ([[luke-21|Lk 21]]:38], or at the end of that gospel. There are many non-Johannine features in the language, and there are also many doubtful readings within the passage. The style and motifs are similar to those of Luke, and it fits better with the general situation at the end of [Lk 21]: but it was probably inserted here because of the allusion to [Jer 17:13] (cf. note on [Jn 8:6]) and the statement, “I do not judge anyone,” in [Jn 8:15]. The Catholic Church accepts this passage as canonical scripture.
 

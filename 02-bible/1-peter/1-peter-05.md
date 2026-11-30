@@ -22,37 +22,37 @@ description: 1 Peter, Chapter 5
 
 **Advice to Presbyters.**
 
-1 So I exhort the presbyters* among you, as a fellow presbyter and witness to the sufferings of Christ and one who has a share in the glory to be revealed. ^1-peter-05-1
+1. So I exhort the presbyters* among you, as a fellow presbyter and witness to the sufferings of Christ and one who has a share in the glory to be revealed. ^1-peter-05-1
 
-2 Tend the flock of God in your midst, \[overseeing\] not by constraint but willingly, as God would have it, not for shameful profit but eagerly. ^1-peter-05-2
+2. Tend the flock of God in your midst, \[overseeing\] not by constraint but willingly, as God would have it, not for shameful profit but eagerly. ^1-peter-05-2
 
-3 Do not lord it over those assigned to you, but be examples to the flock. ^1-peter-05-3
+3. Do not lord it over those assigned to you, but be examples to the flock. ^1-peter-05-3
 
-4 And when the chief Shepherd is revealed, you will receive the unfading crown of glory. ^1-peter-05-4
+4. And when the chief Shepherd is revealed, you will receive the unfading crown of glory. ^1-peter-05-4
 
 **Advice to the Community.**
 
-5 Likewise, you younger members, be subject to the presbyters. And all of you, clothe yourselves with humility in your dealings with one another, for:<br>“God opposes the proud<br>but bestows favor on the humble.” ^1-peter-05-5
+5. Likewise, you younger members, be subject to the presbyters. And all of you, clothe yourselves with humility in your dealings with one another, for:<br>“God opposes the proud<br>but bestows favor on the humble.” ^1-peter-05-5
 
-6 So humble yourselves under the mighty hand of God, that he may exalt you in due time. ^1-peter-05-6
+6. So humble yourselves under the mighty hand of God, that he may exalt you in due time. ^1-peter-05-6
 
-7 Cast all your worries upon him because he cares for you. ^1-peter-05-7
+7. Cast all your worries upon him because he cares for you. ^1-peter-05-7
 
-8 Be sober and vigilant. Your opponent the devil is prowling around like a roaring lion looking for \[someone\] to devour. ^1-peter-05-8
+8. Be sober and vigilant. Your opponent the devil is prowling around like a roaring lion looking for \[someone\] to devour. ^1-peter-05-8
 
-9 Resist him, steadfast in faith, knowing that your fellow believers throughout the world undergo the same sufferings. ^1-peter-05-9
+9. Resist him, steadfast in faith, knowing that your fellow believers throughout the world undergo the same sufferings. ^1-peter-05-9
 
-10 The God of all grace who called you to his eternal glory through Christ \[Jesus\] will himself restore, confirm, strengthen, and establish you after you have suffered a little. ^1-peter-05-10
+10. The God of all grace who called you to his eternal glory through Christ \[Jesus\] will himself restore, confirm, strengthen, and establish you after you have suffered a little. ^1-peter-05-10
 
-11 To him be dominion forever. Amen. ^1-peter-05-11
+11. To him be dominion forever. Amen. ^1-peter-05-11
 
 # V. Conclusion
 
-12 I write you this briefly through Silvanus, whom I consider a faithful brother, exhorting you and testifying that this is the true grace of God. Remain firm in it. ^1-peter-05-12
+12. I write you this briefly through Silvanus, whom I consider a faithful brother, exhorting you and testifying that this is the true grace of God. Remain firm in it. ^1-peter-05-12
 
-13 The chosen one at Babylon sends you greeting, as does Mark, my son. ^1-peter-05-13
+13. The chosen one at Babylon sends you greeting, as does Mark, my son. ^1-peter-05-13
 
-14 Greet one another with a loving kiss. Peace to all of you who are in Christ. ^1-peter-05-14
+14. Greet one another with a loving kiss. Peace to all of you who are in Christ. ^1-peter-05-14
 
 \* (5:1] – [4) In imitation of Christ, the chief shepherd, those entrusted with a pastoral office are to tend the flock by their care and example.
 

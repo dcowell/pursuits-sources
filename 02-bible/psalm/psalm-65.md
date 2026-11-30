@@ -20,37 +20,37 @@ description: Psalms, Psalm 65
 
 ## Thanksgiving for God’s Blessings
 
-1 For the leader. A psalm of David. A song. ^psalm-65-1
+1. For the leader. A psalm of David. A song. ^psalm-65-1
 
 ### I
 
-2 To you we owe our hymn of praise,<br>O God on Zion;<br>To you our vows must be fulfilled, ^psalm-65-2
+2. To you we owe our hymn of praise,<br>O God on Zion;<br>To you our vows must be fulfilled, ^psalm-65-2
 
-3 you who hear our prayers.<br>To you all flesh must come ^psalm-65-3
+3. you who hear our prayers.<br>To you all flesh must come ^psalm-65-3
 
-4 with its burden of wicked deeds.<br>We are overcome by our sins;<br>only you can pardon them. ^psalm-65-4
+4. with its burden of wicked deeds.<br>We are overcome by our sins;<br>only you can pardon them. ^psalm-65-4
 
-5 Blessed the one whom you will choose and bring<br>to dwell in your courts.<br>May we be filled with the good things of your house,<br>your holy temple! ^psalm-65-5
+5. Blessed the one whom you will choose and bring<br>to dwell in your courts.<br>May we be filled with the good things of your house,<br>your holy temple! ^psalm-65-5
 
 ### II
 
-6 You answer us with awesome deeds of justice,<br>O God our savior,<br>The hope of all the ends of the earth<br>and of those far off across the sea. ^psalm-65-6
+6. You answer us with awesome deeds of justice,<br>O God our savior,<br>The hope of all the ends of the earth<br>and of those far off across the sea. ^psalm-65-6
 
-7 You are robed in power,<br>you set up the mountains by your might. ^psalm-65-7
+7. You are robed in power,<br>you set up the mountains by your might. ^psalm-65-7
 
-8 You still the roaring of the seas,<br>the roaring of their waves,<br>the tumult of the peoples. ^psalm-65-8
+8. You still the roaring of the seas,<br>the roaring of their waves,<br>the tumult of the peoples. ^psalm-65-8
 
-9 Distant peoples stand in awe of your marvels;<br>the places of morning and evening you make resound with joy. ^psalm-65-9
+9. Distant peoples stand in awe of your marvels;<br>the places of morning and evening you make resound with joy. ^psalm-65-9
 
-10 You visit the earth and water it,<br>make it abundantly fertile.<br>God’s stream is filled with water;<br>you supply their grain.<br>Thus do you prepare it: ^psalm-65-10
+10. You visit the earth and water it,<br>make it abundantly fertile.<br>God’s stream is filled with water;<br>you supply their grain.<br>Thus do you prepare it: ^psalm-65-10
 
-11 you drench its plowed furrows,<br>and level its ridges.<br>With showers you keep it soft,<br>blessing its young sprouts. ^psalm-65-11
+11. you drench its plowed furrows,<br>and level its ridges.<br>With showers you keep it soft,<br>blessing its young sprouts. ^psalm-65-11
 
-12 You adorn the year with your bounty;<br>your paths drip with fruitful rain. ^psalm-65-12
+12. You adorn the year with your bounty;<br>your paths drip with fruitful rain. ^psalm-65-12
 
-13 The meadows of the wilderness also drip;<br>the hills are robed with joy. ^psalm-65-13
+13. The meadows of the wilderness also drip;<br>the hills are robed with joy. ^psalm-65-13
 
-14 The pastures are clothed with flocks,<br>the valleys blanketed with grain;<br>they cheer and sing for joy. ^psalm-65-14
+14. The pastures are clothed with flocks,<br>the valleys blanketed with grain;<br>they cheer and sing for joy. ^psalm-65-14
 
 \* (Psalm 65) The community, aware of its unworthiness ([Ps 65:3] – [4]), gives thanks for divine bounty ([Ps 65:5]), a bounty resulting from God’s creation victory ([Ps 65:6] – [9]). At God’s touch the earth comes alive with vegetation and flocks ([Ps 65:10] – [13]).
 

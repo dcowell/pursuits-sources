@@ -22,61 +22,61 @@ description: Daniel, Chapter 7
 
 **The Beasts and the Judgment.**
 
-1 In the first year of King Belshazzar of Babylon, as Daniel lay in bed he had a dream, visions in his head. Then he wrote down the dream; the account began: ^daniel-07-1
+1. In the first year of King Belshazzar of Babylon, as Daniel lay in bed he had a dream, visions in his head. Then he wrote down the dream; the account began: ^daniel-07-1
 
-2 In the vision I saw during the night, suddenly the four winds of heaven stirred up the great sea, ^daniel-07-2
+2. In the vision I saw during the night, suddenly the four winds of heaven stirred up the great sea, ^daniel-07-2
 
-3 from which emerged four immense beasts, each different from the others. ^daniel-07-3
+3. from which emerged four immense beasts, each different from the others. ^daniel-07-3
 
-4 The first was like a lion, but with eagle’s wings. While I watched, the wings were plucked; it was raised from the ground to stand on two feet like a human being, and given a human mind. ^daniel-07-4
+4. The first was like a lion, but with eagle’s wings. While I watched, the wings were plucked; it was raised from the ground to stand on two feet like a human being, and given a human mind. ^daniel-07-4
 
-5 The second beast was like a bear; it was raised up on one side, and among the teeth in its mouth were three tusks. It was given the order, “Arise, devour much flesh.” ^daniel-07-5
+5. The second beast was like a bear; it was raised up on one side, and among the teeth in its mouth were three tusks. It was given the order, “Arise, devour much flesh.” ^daniel-07-5
 
-6 After this I looked and saw another beast, like a leopard; on its back were four wings like those of a bird, and it had four heads. To this beast dominion was given. ^daniel-07-6
+6. After this I looked and saw another beast, like a leopard; on its back were four wings like those of a bird, and it had four heads. To this beast dominion was given. ^daniel-07-6
 
-7 After this, in the visions of the night I saw a fourth beast, terrifying, horrible, and of extraordinary strength; it had great iron teeth with which it devoured and crushed, and it trampled with its feet what was left. It differed from the beasts that preceded it. It had ten horns. ^daniel-07-7
+7. After this, in the visions of the night I saw a fourth beast, terrifying, horrible, and of extraordinary strength; it had great iron teeth with which it devoured and crushed, and it trampled with its feet what was left. It differed from the beasts that preceded it. It had ten horns. ^daniel-07-7
 
-8 I was considering the ten horns it had, when suddenly another, a little horn, sprang out of their midst, and three of the previous horns were torn away to make room for it. This horn had eyes like human eyes, and a mouth that spoke arrogantly. ^daniel-07-8
+8. I was considering the ten horns it had, when suddenly another, a little horn, sprang out of their midst, and three of the previous horns were torn away to make room for it. This horn had eyes like human eyes, and a mouth that spoke arrogantly. ^daniel-07-8
 
-9 As I watched,<br>Thrones were set up<br>and the Ancient of Days took his throne.<br>His clothing was white as snow,<br>the hair on his head like pure wool;<br>His throne was flames of fire,<br>with wheels of burning fire. ^daniel-07-9
+9. As I watched,<br>Thrones were set up<br>and the Ancient of Days took his throne.<br>His clothing was white as snow,<br>the hair on his head like pure wool;<br>His throne was flames of fire,<br>with wheels of burning fire. ^daniel-07-9
 
-10 A river of fire surged forth,<br>flowing from where he sat;<br>Thousands upon thousands were ministering to him,<br>and myriads upon myriads stood before him.<br>The court was convened, and the books were opened. ^daniel-07-10
+10. A river of fire surged forth,<br>flowing from where he sat;<br>Thousands upon thousands were ministering to him,<br>and myriads upon myriads stood before him.<br>The court was convened, and the books were opened. ^daniel-07-10
 
-11 I watched, then, from the first of the arrogant words which the horn spoke, until the beast was slain and its body destroyed and thrown into the burning fire. ^daniel-07-11
+11. I watched, then, from the first of the arrogant words which the horn spoke, until the beast was slain and its body destroyed and thrown into the burning fire. ^daniel-07-11
 
-12 As for the other beasts, their dominion was taken away, but they were granted a prolongation of life for a time and a season. ^daniel-07-12
+12. As for the other beasts, their dominion was taken away, but they were granted a prolongation of life for a time and a season. ^daniel-07-12
 
-13 As the visions during the night continued, I saw coming with the clouds of heaven<br>One like a son of man.<br>When he reached the Ancient of Days<br>and was presented before him, ^daniel-07-13
+13. As the visions during the night continued, I saw coming with the clouds of heaven<br>One like a son of man.<br>When he reached the Ancient of Days<br>and was presented before him, ^daniel-07-13
 
-14 He received dominion, splendor, and kingship;<br>all nations, peoples and tongues will serve him.<br>His dominion is an everlasting dominion<br>that shall not pass away,<br>his kingship, one that shall not be destroyed. ^daniel-07-14
+14. He received dominion, splendor, and kingship;<br>all nations, peoples and tongues will serve him.<br>His dominion is an everlasting dominion<br>that shall not pass away,<br>his kingship, one that shall not be destroyed. ^daniel-07-14
 
-15 Because of this, my spirit was anguished and I, Daniel, was terrified by my visions. ^daniel-07-15
+15. Because of this, my spirit was anguished and I, Daniel, was terrified by my visions. ^daniel-07-15
 
-16 I approached one of those present and asked him the truth of all this; in answer, he made known to me its meaning: ^daniel-07-16
+16. I approached one of those present and asked him the truth of all this; in answer, he made known to me its meaning: ^daniel-07-16
 
-17 “These four great beasts stand for four kings which shall arise on the earth. ^daniel-07-17
+17. “These four great beasts stand for four kings which shall arise on the earth. ^daniel-07-17
 
-18 But the holy ones of the Most High shall receive the kingship, to possess it forever and ever.” ^daniel-07-18
+18. But the holy ones of the Most High shall receive the kingship, to possess it forever and ever.” ^daniel-07-18
 
-19 Then I wished to make certain about the fourth beast, so very terrible and different from the others, devouring and crushing with its iron teeth and bronze claws, and trampling with its feet what was left; ^daniel-07-19
+19. Then I wished to make certain about the fourth beast, so very terrible and different from the others, devouring and crushing with its iron teeth and bronze claws, and trampling with its feet what was left; ^daniel-07-19
 
-20 and about the ten horns on its head, and the other one that sprang up, before which three horns fell; and about the horn with the eyes and the mouth that spoke arrogantly, which appeared greater than its fellows. ^daniel-07-20
+20. and about the ten horns on its head, and the other one that sprang up, before which three horns fell; and about the horn with the eyes and the mouth that spoke arrogantly, which appeared greater than its fellows. ^daniel-07-20
 
-21 For, as I watched, that horn made war against the holy ones and was victorious ^daniel-07-21
+21. For, as I watched, that horn made war against the holy ones and was victorious ^daniel-07-21
 
-22 until the Ancient of Days came, and judgment was pronounced in favor of the holy ones of the Most High, and the time arrived for the holy ones to possess the kingship. ^daniel-07-22
+22. until the Ancient of Days came, and judgment was pronounced in favor of the holy ones of the Most High, and the time arrived for the holy ones to possess the kingship. ^daniel-07-22
 
-23 He answered me thus:<br>“The fourth beast shall be a fourth kingdom on earth,<br>different from all the others;<br>The whole earth it shall devour,<br>trample down and crush. ^daniel-07-23
+23. He answered me thus:<br>“The fourth beast shall be a fourth kingdom on earth,<br>different from all the others;<br>The whole earth it shall devour,<br>trample down and crush. ^daniel-07-23
 
-24 The ten horns shall be ten kings<br>rising out of that kingdom;<br>another shall rise up after them,<br>Different from those before him,<br>who shall lay low three kings. ^daniel-07-24
+24. The ten horns shall be ten kings<br>rising out of that kingdom;<br>another shall rise up after them,<br>Different from those before him,<br>who shall lay low three kings. ^daniel-07-24
 
-25 He shall speak against the Most High<br>and wear down the holy ones of the Most High,<br>intending to change the feast days and the law.<br>They shall be handed over to him<br>for a time, two times, and half a time. ^daniel-07-25
+25. He shall speak against the Most High<br>and wear down the holy ones of the Most High,<br>intending to change the feast days and the law.<br>They shall be handed over to him<br>for a time, two times, and half a time. ^daniel-07-25
 
-26 But when the court is convened,<br>and his dominion is taken away<br>to be abolished and completely destroyed, ^daniel-07-26
+26. But when the court is convened,<br>and his dominion is taken away<br>to be abolished and completely destroyed, ^daniel-07-26
 
-27 Then the kingship and dominion and majesty<br>of all the kingdoms under the heavens<br>shall be given to the people of the holy ones of the Most High,<br>Whose kingship shall be an everlasting kingship,<br>whom all dominions shall serve and obey.” ^daniel-07-27
+27. Then the kingship and dominion and majesty<br>of all the kingdoms under the heavens<br>shall be given to the people of the holy ones of the Most High,<br>Whose kingship shall be an everlasting kingship,<br>whom all dominions shall serve and obey.” ^daniel-07-27
 
-28 This is the end of the report. I, Daniel, was greatly terrified by my thoughts, and my face became pale, but I kept the matter to myself. ^daniel-07-28
+28. This is the end of the report. I, Daniel, was greatly terrified by my thoughts, and my face became pale, but I kept the matter to myself. ^daniel-07-28
 
 \* (7:1] – [27) This vision continues the motif of the four kingdoms from chap. [2]; see note on [2:36] – [45]. To the four succeeding world kingdoms, Babylonian, Median, Persian, and Greek, is opposed the heavenly kingdom of God and the kingdom of God’s people on earth. The beast imagery of this chapter has been used extensively in the Book of Revelation, where it is applied to the Roman empire, the persecutor of the Church.
 

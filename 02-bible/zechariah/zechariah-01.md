@@ -22,43 +22,43 @@ description: Zechariah, Chapter 1
 
 **Call for Obedience.**
 
-1 In the second year of Darius, in the eighth month, the word of the LORD came to the prophet Zechariah, son of Berechiah, son of Iddo: ^zechariah-01-1
+1. In the second year of Darius, in the eighth month, the word of the LORD came to the prophet Zechariah, son of Berechiah, son of Iddo: ^zechariah-01-1
 
-2 The LORD was very angry with your ancestors. ^zechariah-01-2
+2. The LORD was very angry with your ancestors. ^zechariah-01-2
 
-3 Say to them: Thus says the LORD of hosts, Return to me—oracle of the LORD of hosts—and I will return to you, says the LORD of hosts. ^zechariah-01-3
+3. Say to them: Thus says the LORD of hosts, Return to me—oracle of the LORD of hosts—and I will return to you, says the LORD of hosts. ^zechariah-01-3
 
-4 Do not be like your ancestors to whom the earlier prophets proclaimed: Thus says the LORD of hosts: Turn from your evil ways and from your wicked deeds. But they did not listen or pay attention to me—oracle of the LORD.— ^zechariah-01-4
+4. Do not be like your ancestors to whom the earlier prophets proclaimed: Thus says the LORD of hosts: Turn from your evil ways and from your wicked deeds. But they did not listen or pay attention to me—oracle of the LORD.— ^zechariah-01-4
 
-5 Your ancestors, where are they? And the prophets, can they live forever? ^zechariah-01-5
+5. Your ancestors, where are they? And the prophets, can they live forever? ^zechariah-01-5
 
-6 But my words and my statutes, with which I charged my servants the prophets, did these not overtake your ancestors? Then they repented and admitted: “Just as the LORD of hosts intended to treat us according to our ways and deeds, so the LORD has done.” ^zechariah-01-6
+6. But my words and my statutes, with which I charged my servants the prophets, did these not overtake your ancestors? Then they repented and admitted: “Just as the LORD of hosts intended to treat us according to our ways and deeds, so the LORD has done.” ^zechariah-01-6
 
 **First Vision: Horses Patrolling the Earth.**
 
-7 In the second year of Darius, on the twenty-fourth day of Shebat, the eleventh month, the word of the LORD came to the prophet Zechariah, son of Berechiah, son of Iddo: ^zechariah-01-7
+7. In the second year of Darius, on the twenty-fourth day of Shebat, the eleventh month, the word of the LORD came to the prophet Zechariah, son of Berechiah, son of Iddo: ^zechariah-01-7
 
-8 I looked out in the night, and there was a man mounted on a red horse standing in the shadows among myrtle trees; and behind him were red, sorrel, and white horses. ^zechariah-01-8
+8. I looked out in the night, and there was a man mounted on a red horse standing in the shadows among myrtle trees; and behind him were red, sorrel, and white horses. ^zechariah-01-8
 
-9 I asked, “What are these, my lord?” Then the angel who spoke with me answered, “I will show you what these are.” ^zechariah-01-9
+9. I asked, “What are these, my lord?” Then the angel who spoke with me answered, “I will show you what these are.” ^zechariah-01-9
 
-10 Then the man who was standing among the myrtle trees spoke up and said, “These are the ones whom the LORD has sent to patrol the earth.” ^zechariah-01-10
+10. Then the man who was standing among the myrtle trees spoke up and said, “These are the ones whom the LORD has sent to patrol the earth.” ^zechariah-01-10
 
-11 And they answered the angel of the LORD, who was standing among the myrtle trees: “We have been patrolling the earth, and now the whole earth rests quietly.” ^zechariah-01-11
+11. And they answered the angel of the LORD, who was standing among the myrtle trees: “We have been patrolling the earth, and now the whole earth rests quietly.” ^zechariah-01-11
 
-12 Then the angel of the LORD replied, “LORD of hosts, how long will you be without mercy for Jerusalem and the cities of Judah that have felt your anger these seventy years?” ^zechariah-01-12
+12. Then the angel of the LORD replied, “LORD of hosts, how long will you be without mercy for Jerusalem and the cities of Judah that have felt your anger these seventy years?” ^zechariah-01-12
 
-13 To the angel who spoke with me, the LORD replied favorably, with comforting words. ^zechariah-01-13
+13. To the angel who spoke with me, the LORD replied favorably, with comforting words. ^zechariah-01-13
 
 **Oracular Response.**
 
-14 The angel who spoke with me then said to me, Proclaim: Thus says the LORD of hosts:<br>I am jealous for Jerusalem<br>and for Zion intensely jealous. ^zechariah-01-14
+14. The angel who spoke with me then said to me, Proclaim: Thus says the LORD of hosts:<br>I am jealous for Jerusalem<br>and for Zion intensely jealous. ^zechariah-01-14
 
-15 I am consumed with anger<br>toward the complacent nations;<br>When I was only a little angry,<br>they compounded the disaster. ^zechariah-01-15
+15. I am consumed with anger<br>toward the complacent nations;<br>When I was only a little angry,<br>they compounded the disaster. ^zechariah-01-15
 
-16 Therefore, thus says the LORD:<br>I return to Jerusalem in mercy;<br>my house will be rebuilt there—oracle of the LORD of hosts—<br>and a measuring line will be stretched over Jerusalem. ^zechariah-01-16
+16. Therefore, thus says the LORD:<br>I return to Jerusalem in mercy;<br>my house will be rebuilt there—oracle of the LORD of hosts—<br>and a measuring line will be stretched over Jerusalem. ^zechariah-01-16
 
-17 Proclaim further: Thus says the LORD of hosts:<br>My cities will again overflow with prosperity;<br>the LORD will again comfort Zion,<br>and will again choose Jerusalem. ^zechariah-01-17
+17. Proclaim further: Thus says the LORD of hosts:<br>My cities will again overflow with prosperity;<br>the LORD will again comfort Zion,<br>and will again choose Jerusalem. ^zechariah-01-17
 
 \* (1:1) Darius: Darius I, emperor of Persia from 522 to 486 B.C. The second year…eighth month: October/November 520 B.C., i.e., prior to the latest date in Haggai (Dec. 18, 520 B.C., [Hg 2:10]). Unlike other prophets, Haggai and [Zechariah 1] – [8] contain specific chronological information, probably because they were sensitive to the imminent end of the expected seventy years of exile. See note on [Zec 1:12].
 

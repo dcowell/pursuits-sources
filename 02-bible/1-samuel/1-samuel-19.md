@@ -22,59 +22,59 @@ description: 1 Samuel, Chapter 19
 
 **Persecution of David.**
 
-1 Saul discussed his intention to kill David with his son Jonathan and with all his servants. But Saul’s son Jonathan, who was very fond of David, ^1-samuel-19-1
+1. Saul discussed his intention to kill David with his son Jonathan and with all his servants. But Saul’s son Jonathan, who was very fond of David, ^1-samuel-19-1
 
-2 told him: “My father Saul is trying to kill you. Therefore, please be on your guard tomorrow morning; stay out of sight and remain in hiding. ^1-samuel-19-2
+2. told him: “My father Saul is trying to kill you. Therefore, please be on your guard tomorrow morning; stay out of sight and remain in hiding. ^1-samuel-19-2
 
-3 I, however, will go out and stand beside my father in the countryside where you are, and will speak to him about you. If I learn anything, I will let you know.” ^1-samuel-19-3
+3. I, however, will go out and stand beside my father in the countryside where you are, and will speak to him about you. If I learn anything, I will let you know.” ^1-samuel-19-3
 
-4 Jonathan then spoke well of David to his father Saul, telling him: “The king should not harm his servant David. He has not harmed you, but has helped you very much by his deeds. ^1-samuel-19-4
+4. Jonathan then spoke well of David to his father Saul, telling him: “The king should not harm his servant David. He has not harmed you, but has helped you very much by his deeds. ^1-samuel-19-4
 
-5 When he took his life in his hands and killed the Philistine, and the LORD won a great victory for all Israel, you were glad to see it. Why, then, should you become guilty of shedding innocent blood by killing David without cause?” ^1-samuel-19-5
+5. When he took his life in his hands and killed the Philistine, and the LORD won a great victory for all Israel, you were glad to see it. Why, then, should you become guilty of shedding innocent blood by killing David without cause?” ^1-samuel-19-5
 
-6 Saul heeded Jonathan’s plea and swore, “As the LORD lives, he shall not be killed.” ^1-samuel-19-6
+6. Saul heeded Jonathan’s plea and swore, “As the LORD lives, he shall not be killed.” ^1-samuel-19-6
 
-7 So Jonathan summoned David and repeated the whole conversation to him. He then brought David to Saul, and David served him as before. ^1-samuel-19-7
+7. So Jonathan summoned David and repeated the whole conversation to him. He then brought David to Saul, and David served him as before. ^1-samuel-19-7
 
 **David Escapes from Saul.**
 
-8 When war broke out again, David went out to fight against the Philistines and inflicted such a great defeat upon them that they fled from him. ^1-samuel-19-8
+8. When war broke out again, David went out to fight against the Philistines and inflicted such a great defeat upon them that they fled from him. ^1-samuel-19-8
 
-9 Then an evil spirit from the LORD came upon Saul as he was sitting in his house with spear in hand while David was playing the harp nearby. ^1-samuel-19-9
+9. Then an evil spirit from the LORD came upon Saul as he was sitting in his house with spear in hand while David was playing the harp nearby. ^1-samuel-19-9
 
-10 Saul tried to pin David to the wall with the spear, but David eluded Saul, and the spear struck only the wall, while David got away safely. ^1-samuel-19-10
+10. Saul tried to pin David to the wall with the spear, but David eluded Saul, and the spear struck only the wall, while David got away safely. ^1-samuel-19-10
 
-11 The same night, Saul sent messengers to David’s house to guard it, planning to kill him in the morning. David’s wife Michal informed him, “Unless you run for your life tonight, tomorrow you will be killed.” ^1-samuel-19-11
+11. The same night, Saul sent messengers to David’s house to guard it, planning to kill him in the morning. David’s wife Michal informed him, “Unless you run for your life tonight, tomorrow you will be killed.” ^1-samuel-19-11
 
-12 Then Michal let David down through a window, and he made his escape in safety. ^1-samuel-19-12
+12. Then Michal let David down through a window, and he made his escape in safety. ^1-samuel-19-12
 
-13 Michal took the teraphim and laid it in the bed, putting a tangle of goat’s hair at its head and covering it with a blanket. ^1-samuel-19-13
+13. Michal took the teraphim and laid it in the bed, putting a tangle of goat’s hair at its head and covering it with a blanket. ^1-samuel-19-13
 
-14 When Saul sent officers to arrest David, she said, “He is sick.” ^1-samuel-19-14
+14. When Saul sent officers to arrest David, she said, “He is sick.” ^1-samuel-19-14
 
-15 Saul, however, sent the officers back to see David and commanded them, “Bring him up to me in his bed, that I may kill him.” ^1-samuel-19-15
+15. Saul, however, sent the officers back to see David and commanded them, “Bring him up to me in his bed, that I may kill him.” ^1-samuel-19-15
 
-16 But when the messengers entered, they found the teraphim in the bed, with the tangle of goat’s hair at its head. ^1-samuel-19-16
+16. But when the messengers entered, they found the teraphim in the bed, with the tangle of goat’s hair at its head. ^1-samuel-19-16
 
-17 Saul asked Michal: “Why did you lie to me like this? You have helped my enemy to get away!” Michal explained to Saul: “He threatened me, saying ‘Let me go or I will kill you.’” ^1-samuel-19-17
+17. Saul asked Michal: “Why did you lie to me like this? You have helped my enemy to get away!” Michal explained to Saul: “He threatened me, saying ‘Let me go or I will kill you.’” ^1-samuel-19-17
 
 **David and Saul in Ramah.**
 
-18 When David got safely away, he went to Samuel in Ramah, informing him of all that Saul had done to him. Then he and Samuel went to stay in Naioth. ^1-samuel-19-18
+18. When David got safely away, he went to Samuel in Ramah, informing him of all that Saul had done to him. Then he and Samuel went to stay in Naioth. ^1-samuel-19-18
 
-19 When Saul was told that David was at Naioth in Ramah, ^1-samuel-19-19
+19. When Saul was told that David was at Naioth in Ramah, ^1-samuel-19-19
 
-20 he sent officers to arrest David. But when they saw the band of prophets presided over by Samuel in a prophetic state, the spirit of God came upon them and they too fell into the prophetic ecstasy. ^1-samuel-19-20
+20. he sent officers to arrest David. But when they saw the band of prophets presided over by Samuel in a prophetic state, the spirit of God came upon them and they too fell into the prophetic ecstasy. ^1-samuel-19-20
 
-21 Informed of this, Saul sent other messengers, who also fell into the prophetic ecstasy. For the third time Saul sent messengers, but they too fell into a prophetic ecstasy. ^1-samuel-19-21
+21. Informed of this, Saul sent other messengers, who also fell into the prophetic ecstasy. For the third time Saul sent messengers, but they too fell into a prophetic ecstasy. ^1-samuel-19-21
 
 **Saul Among the Prophets.**
 
-22 Finally Saul went to Ramah himself. Arriving at the large cistern in Secu, he asked, “Where are Samuel and David?” Someone answered, “At Naioth in Ramah.” ^1-samuel-19-22
+22. Finally Saul went to Ramah himself. Arriving at the large cistern in Secu, he asked, “Where are Samuel and David?” Someone answered, “At Naioth in Ramah.” ^1-samuel-19-22
 
-23 As he walked from there to Naioth in Ramah, the spirit of God came upon him also, and he continued on, acting like a prophet until he reached Naioth in Ramah. ^1-samuel-19-23
+23. As he walked from there to Naioth in Ramah, the spirit of God came upon him also, and he continued on, acting like a prophet until he reached Naioth in Ramah. ^1-samuel-19-23
 
-24 Then he, too, stripped himself of his garments and remained in a prophetic state in the presence of Samuel; all that day and night he lay naked. That is why they say, “Is Saul also among the prophets?” ^1-samuel-19-24
+24. Then he, too, stripped himself of his garments and remained in a prophetic state in the presence of Samuel; all that day and night he lay naked. That is why they say, “Is Saul also among the prophets?” ^1-samuel-19-24
 
 \* (19:4) Jonathan reminds Saul that David has served him loyally and done nothing to earn a traitor’s death. Cf. [24:18] – [20].
 

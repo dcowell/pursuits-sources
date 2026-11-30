@@ -20,35 +20,35 @@ description: Judith, Chapter 15
 
 ## Chapter 15
 
-1 On hearing what had happened, those still in their tents were horrified. ^judith-15-1
+1. On hearing what had happened, those still in their tents were horrified. ^judith-15-1
 
-2 Overcome with fear and dread, no one kept ranks any longer. They scattered in all directions, and fled along every path, both through the valley and in the hill country. ^judith-15-2
+2. Overcome with fear and dread, no one kept ranks any longer. They scattered in all directions, and fled along every path, both through the valley and in the hill country. ^judith-15-2
 
-3 Those who were stationed in the hill country around Bethulia also took to flight. Then the Israelites, every warrior among them, came charging down upon them. ^judith-15-3
+3. Those who were stationed in the hill country around Bethulia also took to flight. Then the Israelites, every warrior among them, came charging down upon them. ^judith-15-3
 
-4 Uzziah sent messengers to Betomasthaim, to Choba and Kona, and to the whole territory of Israel to report what had happened and to urge them all to attack the enemy and destroy them. ^judith-15-4
+4. Uzziah sent messengers to Betomasthaim, to Choba and Kona, and to the whole territory of Israel to report what had happened and to urge them all to attack the enemy and destroy them. ^judith-15-4
 
-5 On hearing this, all the Israelites, with one accord, attacked them and cut them down as far as Choba. Even those from Jerusalem and the rest of the hill country took part in this, for they too had been notified of the happenings in the camp of their enemy. The Gileadites and the Galileans struck the enemy’s flanks with great slaughter, even beyond Damascus and its borders. ^judith-15-5
+5. On hearing this, all the Israelites, with one accord, attacked them and cut them down as far as Choba. Even those from Jerusalem and the rest of the hill country took part in this, for they too had been notified of the happenings in the camp of their enemy. The Gileadites and the Galileans struck the enemy’s flanks with great slaughter, even beyond Damascus and its borders. ^judith-15-5
 
-6 The remaining people of Bethulia swept down on the camp of the Assyrians, plundered it, and acquired great riches. ^judith-15-6
+6. The remaining people of Bethulia swept down on the camp of the Assyrians, plundered it, and acquired great riches. ^judith-15-6
 
-7 The Israelites, when they returned from the slaughter, took possession of what was left. Even the towns and villages in the hill country and on the plain got an enormous quantity of spoils, for there was a tremendous amount of it. ^judith-15-7
+7. The Israelites, when they returned from the slaughter, took possession of what was left. Even the towns and villages in the hill country and on the plain got an enormous quantity of spoils, for there was a tremendous amount of it. ^judith-15-7
 
 **Israel Celebrates Judith’s Victory.**
 
-8 Then the high priest Joakim and the senate of the Israelites who lived in Jerusalem came to see for themselves the good things that the Lord had done for Israel, and to meet and congratulate Judith. ^judith-15-8
+8. Then the high priest Joakim and the senate of the Israelites who lived in Jerusalem came to see for themselves the good things that the Lord had done for Israel, and to meet and congratulate Judith. ^judith-15-8
 
-9 When they came to her, all with one accord blessed her, saying:<br>“You are the glory of Jerusalem!<br>You are the great pride of Israel!<br>You are the great boast of our nation! ^judith-15-9
+9. When they came to her, all with one accord blessed her, saying:<br>“You are the glory of Jerusalem!<br>You are the great pride of Israel!<br>You are the great boast of our nation! ^judith-15-9
 
-10 By your own hand you have done all this.<br>You have done good things for Israel,<br>and God is pleased with them.<br>May the Almighty Lord bless you forever!”<br>And all the people said, “Amen!” ^judith-15-10
+10. By your own hand you have done all this.<br>You have done good things for Israel,<br>and God is pleased with them.<br>May the Almighty Lord bless you forever!”<br>And all the people said, “Amen!” ^judith-15-10
 
-11 For thirty days all the people plundered the camp, giving Judith the tent of Holofernes, with all his silver, his beds, his dishes, and all his furniture. She took them and loaded her mule, hitched her carts, and loaded these things on them. ^judith-15-11
+11. For thirty days all the people plundered the camp, giving Judith the tent of Holofernes, with all his silver, his beds, his dishes, and all his furniture. She took them and loaded her mule, hitched her carts, and loaded these things on them. ^judith-15-11
 
-12 All the women of Israel gathered to see her, and they blessed her and performed a dance in her honor. She took branches in her hands and distributed them to the women around her, ^judith-15-12
+12. All the women of Israel gathered to see her, and they blessed her and performed a dance in her honor. She took branches in her hands and distributed them to the women around her, ^judith-15-12
 
-13 and she and the other women crowned themselves with olive leaves. Then, at the head of all the people, she led the women in the dance, while the men of Israel followed, bearing their weapons, wearing garlands and singing songs of praise. ^judith-15-13
+13. and she and the other women crowned themselves with olive leaves. Then, at the head of all the people, she led the women in the dance, while the men of Israel followed, bearing their weapons, wearing garlands and singing songs of praise. ^judith-15-13
 
-14 Judith led all Israel in this song of thanksgiving, and the people loudly sang this hymn of praise: ^judith-15-14
+14. Judith led all Israel in this song of thanksgiving, and the people loudly sang this hymn of praise: ^judith-15-14
 
 \* (15:9) In the Lectionary of the Catholic Church, this passage is one of several choices for feasts of Mary (e.g., the Presentation of Mary). These words of praise are also echoed in antiphons for the Liturgy of the Hours on Marian feasts.
 

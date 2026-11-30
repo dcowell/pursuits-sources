@@ -22,59 +22,59 @@ description: 1 John, Chapter 3
 
 ## Chapter 3
 
-1 See what love the Father has bestowed on us that we may be called the children of God. Yet so we are. The reason the world does not know us is that it did not know him. ^1-john-03-1
+1. See what love the Father has bestowed on us that we may be called the children of God. Yet so we are. The reason the world does not know us is that it did not know him. ^1-john-03-1
 
-2 Beloved, we are God’s children now; what we shall be has not yet been revealed. We do know that when it is revealed we shall be like him, for we shall see him as he is. ^1-john-03-2
+2. Beloved, we are God’s children now; what we shall be has not yet been revealed. We do know that when it is revealed we shall be like him, for we shall see him as he is. ^1-john-03-2
 
-3 Everyone who has this hope based on him makes himself pure, as he is pure. ^1-john-03-3
+3. Everyone who has this hope based on him makes himself pure, as he is pure. ^1-john-03-3
 
 **Avoiding Sin.**
 
-4 Everyone who commits sin commits lawlessness, for sin is lawlessness. ^1-john-03-4
+4. Everyone who commits sin commits lawlessness, for sin is lawlessness. ^1-john-03-4
 
-5 You know that he was revealed to take away sins, and in him there is no sin. ^1-john-03-5
+5. You know that he was revealed to take away sins, and in him there is no sin. ^1-john-03-5
 
-6 No one who remains in him sins; no one who sins has seen him or known him. ^1-john-03-6
+6. No one who remains in him sins; no one who sins has seen him or known him. ^1-john-03-6
 
-7 Children, let no one deceive you. The person who acts in righteousness is righteous, just as he is righteous. ^1-john-03-7
+7. Children, let no one deceive you. The person who acts in righteousness is righteous, just as he is righteous. ^1-john-03-7
 
-8 Whoever sins belongs to the devil, because the devil has sinned from the beginning. Indeed, the Son of God was revealed to destroy the works of the devil. ^1-john-03-8
+8. Whoever sins belongs to the devil, because the devil has sinned from the beginning. Indeed, the Son of God was revealed to destroy the works of the devil. ^1-john-03-8
 
-9 No one who is begotten by God commits sin, because God’s seed remains in him; he cannot sin because he is begotten by God. ^1-john-03-9
+9. No one who is begotten by God commits sin, because God’s seed remains in him; he cannot sin because he is begotten by God. ^1-john-03-9
 
-10 In this way, the children of God and the children of the devil are made plain; no one who fails to act in righteousness belongs to God, nor anyone who does not love his brother. ^1-john-03-10
+10. In this way, the children of God and the children of the devil are made plain; no one who fails to act in righteousness belongs to God, nor anyone who does not love his brother. ^1-john-03-10
 
 # Iii. Love for One Another
 
-11 For this is the message you have heard from the beginning: we should love one another, ^1-john-03-11
+11. For this is the message you have heard from the beginning: we should love one another, ^1-john-03-11
 
-12 unlike Cain who belonged to the evil one and slaughtered his brother. Why did he slaughter him? Because his own works were evil, and those of his brother righteous. ^1-john-03-12
+12. unlike Cain who belonged to the evil one and slaughtered his brother. Why did he slaughter him? Because his own works were evil, and those of his brother righteous. ^1-john-03-12
 
-13 Do not be amazed, \[then,\] brothers, if the world hates you. ^1-john-03-13
+13. Do not be amazed, \[then,\] brothers, if the world hates you. ^1-john-03-13
 
-14 We know that we have passed from death to life because we love our brothers. Whoever does not love remains in death. ^1-john-03-14
+14. We know that we have passed from death to life because we love our brothers. Whoever does not love remains in death. ^1-john-03-14
 
-15 Everyone who hates his brother is a murderer, and you know that no murderer has eternal life remaining in him. ^1-john-03-15
+15. Everyone who hates his brother is a murderer, and you know that no murderer has eternal life remaining in him. ^1-john-03-15
 
-16 The way we came to know love was that he laid down his life for us; so we ought to lay down our lives for our brothers. ^1-john-03-16
+16. The way we came to know love was that he laid down his life for us; so we ought to lay down our lives for our brothers. ^1-john-03-16
 
-17 If someone who has worldly means sees a brother in need and refuses him compassion, how can the love of God remain in him? ^1-john-03-17
+17. If someone who has worldly means sees a brother in need and refuses him compassion, how can the love of God remain in him? ^1-john-03-17
 
-18 Children, let us love not in word or speech but in deed and truth. ^1-john-03-18
+18. Children, let us love not in word or speech but in deed and truth. ^1-john-03-18
 
 **Confidence before God.**
 
-19 \[Now\] this is how we shall know that we belong to the truth and reassure our hearts before him ^1-john-03-19
+19. \[Now\] this is how we shall know that we belong to the truth and reassure our hearts before him ^1-john-03-19
 
-20 in whatever our hearts condemn, for God is greater than our hearts and knows everything. ^1-john-03-20
+20. in whatever our hearts condemn, for God is greater than our hearts and knows everything. ^1-john-03-20
 
-21 Beloved, if \[our\] hearts do not condemn us, we have confidence in God ^1-john-03-21
+21. Beloved, if \[our\] hearts do not condemn us, we have confidence in God ^1-john-03-21
 
-22 and receive from him whatever we ask, because we keep his commandments and do what pleases him. ^1-john-03-22
+22. and receive from him whatever we ask, because we keep his commandments and do what pleases him. ^1-john-03-22
 
-23 And his commandment is this: we should believe in the name of his Son, Jesus Christ, and love one another just as he commanded us. ^1-john-03-23
+23. And his commandment is this: we should believe in the name of his Son, Jesus Christ, and love one another just as he commanded us. ^1-john-03-23
 
-24 Those who keep his commandments remain in him, and he in them, and the way we know that he remains in us is from the Spirit that he gave us. ^1-john-03-24
+24. Those who keep his commandments remain in him, and he in them, and the way we know that he remains in us is from the Spirit that he gave us. ^1-john-03-24
 
 \* (3:1] – [3) The greatest sign of God’s love is the gift of his Son ([Jn 3:16]) that has made Christians true children of God. This relationship is a present reality and also part of the life to come; true knowledge of God will ultimately be gained, and Christians prepare themselves now by virtuous lives in imitation of the Son.
 

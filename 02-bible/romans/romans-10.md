@@ -20,49 +20,49 @@ description: romans-chapter 10
 
 ## Chapter 10
 
-1 Brothers, my heart’s desire and prayer to God on their behalf is for salvation. ^romans-10-1
+1. Brothers, my heart’s desire and prayer to God on their behalf is for salvation. ^romans-10-1
 
-2 I testify with regard to them that they have zeal for God, but it is not discerning. ^romans-10-2
+2. I testify with regard to them that they have zeal for God, but it is not discerning. ^romans-10-2
 
-3 For, in their unawareness of the righteousness that comes from God and their attempt to establish their own \[righteousness\], they did not submit to the righteousness of God. ^romans-10-3
+3. For, in their unawareness of the righteousness that comes from God and their attempt to establish their own \[righteousness\], they did not submit to the righteousness of God. ^romans-10-3
 
-4 For Christ is the end of the law for the justification of everyone who has faith. ^romans-10-4
+4. For Christ is the end of the law for the justification of everyone who has faith. ^romans-10-4
 
-5 Moses writes about the righteousness that comes from \[the\] law, “The one who does these things will live by them.” ^romans-10-5
+5. Moses writes about the righteousness that comes from \[the\] law, “The one who does these things will live by them.” ^romans-10-5
 
-6 But the righteousness that comes from faith says, “Do not say in your heart, ‘Who will go up into heaven?’ (that is, to bring Christ down) ^romans-10-6
+6. But the righteousness that comes from faith says, “Do not say in your heart, ‘Who will go up into heaven?’ (that is, to bring Christ down) ^romans-10-6
 
-7 or ‘Who will go down into the abyss?’ (that is, to bring Christ up from the dead).” ^romans-10-7
+7. or ‘Who will go down into the abyss?’ (that is, to bring Christ up from the dead).” ^romans-10-7
 
-8 But what does it say?<br>“The word is near you,<br>in your mouth and in your heart” ^romans-10-8
+8. But what does it say?<br>“The word is near you,<br>in your mouth and in your heart” ^romans-10-8
 
 (that is, the word of faith that we preach),
 
-9 for, if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. ^romans-10-9
+9. for, if you confess with your mouth that Jesus is Lord and believe in your heart that God raised him from the dead, you will be saved. ^romans-10-9
 
-10 For one believes with the heart and so is justified, and one confesses with the mouth and so is saved. ^romans-10-10
+10. For one believes with the heart and so is justified, and one confesses with the mouth and so is saved. ^romans-10-10
 
-11 For the scripture says, “No one who believes in him will be put to shame.” ^romans-10-11
+11. For the scripture says, “No one who believes in him will be put to shame.” ^romans-10-11
 
-12 For there is no distinction between Jew and Greek; the same Lord is Lord of all, enriching all who call upon him. ^romans-10-12
+12. For there is no distinction between Jew and Greek; the same Lord is Lord of all, enriching all who call upon him. ^romans-10-12
 
-13 For “everyone who calls on the name of the Lord will be saved.” ^romans-10-13
+13. For “everyone who calls on the name of the Lord will be saved.” ^romans-10-13
 
-14 But how can they call on him in whom they have not believed? And how can they believe in him of whom they have not heard? And how can they hear without someone to preach? ^romans-10-14
+14. But how can they call on him in whom they have not believed? And how can they believe in him of whom they have not heard? And how can they hear without someone to preach? ^romans-10-14
 
-15 And how can people preach unless they are sent? As it is written, “How beautiful are the feet of those who bring \[the\] good news!” ^romans-10-15
+15. And how can people preach unless they are sent? As it is written, “How beautiful are the feet of those who bring \[the\] good news!” ^romans-10-15
 
-16 But not everyone has heeded the good news; for Isaiah says, “Lord, who has believed what was heard from us?” ^romans-10-16
+16. But not everyone has heeded the good news; for Isaiah says, “Lord, who has believed what was heard from us?” ^romans-10-16
 
-17 Thus faith comes from what is heard, and what is heard comes through the word of Christ. ^romans-10-17
+17. Thus faith comes from what is heard, and what is heard comes through the word of Christ. ^romans-10-17
 
-18 But I ask, did they not hear? Certainly they did; for<br>“Their voice has gone forth to all the earth,<br>and their words to the ends of the world.” ^romans-10-18
+18. But I ask, did they not hear? Certainly they did; for<br>“Their voice has gone forth to all the earth,<br>and their words to the ends of the world.” ^romans-10-18
 
-19 But I ask, did not Israel understand? First Moses says:<br>“I will make you jealous of those who are not a nation;<br>with a senseless nation I will make you angry.” ^romans-10-19
+19. But I ask, did not Israel understand? First Moses says:<br>“I will make you jealous of those who are not a nation;<br>with a senseless nation I will make you angry.” ^romans-10-19
 
-20 Then Isaiah speaks boldly and says:<br>“I was found \[by\] those who were not seeking me;<br>I revealed myself to those who were not asking for me.” ^romans-10-20
+20. Then Isaiah speaks boldly and says:<br>“I was found \[by\] those who were not seeking me;<br>I revealed myself to those who were not asking for me.” ^romans-10-20
 
-21 But regarding Israel he says, “All day long I stretched out my hands to a disobedient and contentious people.” ^romans-10-21
+21. But regarding Israel he says, “All day long I stretched out my hands to a disobedient and contentious people.” ^romans-10-21
 
 ---
 

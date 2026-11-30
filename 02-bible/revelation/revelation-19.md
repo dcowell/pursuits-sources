@@ -20,57 +20,57 @@ description: Revelation, Chapter 19
 
 ## Chapter 19
 
-1 After this I heard what sounded like the loud voice of a great multitude in heaven, saying:<br>“Alleluia!<br>Salvation, glory, and might belong to our God, ^revelation-19-1
+1. After this I heard what sounded like the loud voice of a great multitude in heaven, saying:<br>“Alleluia!<br>Salvation, glory, and might belong to our God, ^revelation-19-1
 
-2 for true and just are his judgments.<br>He has condemned the great harlot<br>who corrupted the earth with her harlotry.<br>He has avenged on her the blood of his servants.” ^revelation-19-2
+2. for true and just are his judgments.<br>He has condemned the great harlot<br>who corrupted the earth with her harlotry.<br>He has avenged on her the blood of his servants.” ^revelation-19-2
 
-3 They said a second time:<br>“Alleluia! Smoke will rise from her forever and ever.” ^revelation-19-3
+3. They said a second time:<br>“Alleluia! Smoke will rise from her forever and ever.” ^revelation-19-3
 
-4 The twenty-four elders and the four living creatures fell down and worshiped God who sat on the throne, saying, “Amen. Alleluia.” ^revelation-19-4
+4. The twenty-four elders and the four living creatures fell down and worshiped God who sat on the throne, saying, “Amen. Alleluia.” ^revelation-19-4
 
 **The Victory Song.**
 
-5 A voice coming from the throne said:<br>“Praise our God, all you his servants, ^revelation-19-5
+5. A voice coming from the throne said:<br>“Praise our God, all you his servants, ^revelation-19-5
 
 \[and\] you who revere him, small and great.”
 
-6 Then I heard something like the sound of a great multitude or the sound of rushing water or mighty peals of thunder, as they said:<br>“Alleluia!<br>The Lord has established his reign, ^revelation-19-6
+6. Then I heard something like the sound of a great multitude or the sound of rushing water or mighty peals of thunder, as they said:<br>“Alleluia!<br>The Lord has established his reign, ^revelation-19-6
 
 \[our\] God, the almighty.
 
-7 Let us rejoice and be glad<br>and give him glory.<br>For the wedding day of the Lamb has come,<br>his bride has made herself ready. ^revelation-19-7
+7. Let us rejoice and be glad<br>and give him glory.<br>For the wedding day of the Lamb has come,<br>his bride has made herself ready. ^revelation-19-7
 
-8 She was allowed to wear<br>a bright, clean linen garment.” ^revelation-19-8
+8. She was allowed to wear<br>a bright, clean linen garment.” ^revelation-19-8
 
 (The linen represents the righteous deeds of the holy ones.)
 
-9 Then the angel said to me, “Write this: Blessed are those who have been called to the wedding feast of the Lamb.” And he said to me, “These words are true; they come from God.” ^revelation-19-9
+9. Then the angel said to me, “Write this: Blessed are those who have been called to the wedding feast of the Lamb.” And he said to me, “These words are true; they come from God.” ^revelation-19-9
 
-10 I fell at his feet to worship him. But he said to me, “Don’t! I am a fellow servant of yours and of your brothers who bear witness to Jesus. Worship God. Witness to Jesus is the spirit of prophecy.” ^revelation-19-10
+10. I fell at his feet to worship him. But he said to me, “Don’t! I am a fellow servant of yours and of your brothers who bear witness to Jesus. Worship God. Witness to Jesus is the spirit of prophecy.” ^revelation-19-10
 
 **The King of Kings.**
 
-11 Then I saw the heavens opened, and there was a white horse; its rider was \[called\] “Faithful and True.” He judges and wages war in righteousness. ^revelation-19-11
+11. Then I saw the heavens opened, and there was a white horse; its rider was \[called\] “Faithful and True.” He judges and wages war in righteousness. ^revelation-19-11
 
-12 His eyes were \[like\] a fiery flame, and on his head were many diadems. He had a name inscribed that no one knows except himself. ^revelation-19-12
+12. His eyes were \[like\] a fiery flame, and on his head were many diadems. He had a name inscribed that no one knows except himself. ^revelation-19-12
 
-13 He wore a cloak that had been dipped in blood, and his name was called the Word of God. ^revelation-19-13
+13. He wore a cloak that had been dipped in blood, and his name was called the Word of God. ^revelation-19-13
 
-14 The armies of heaven followed him, mounted on white horses and wearing clean white linen. ^revelation-19-14
+14. The armies of heaven followed him, mounted on white horses and wearing clean white linen. ^revelation-19-14
 
-15 Out of his mouth came a sharp sword to strike the nations. He will rule them with an iron rod, and he himself will tread out in the wine press the wine of the fury and wrath of God the almighty. ^revelation-19-15
+15. Out of his mouth came a sharp sword to strike the nations. He will rule them with an iron rod, and he himself will tread out in the wine press the wine of the fury and wrath of God the almighty. ^revelation-19-15
 
-16 He has a name written on his cloak and on his thigh, “King of kings and Lord of lords.” ^revelation-19-16
+16. He has a name written on his cloak and on his thigh, “King of kings and Lord of lords.” ^revelation-19-16
 
-17 Then I saw an angel standing on the sun. He cried out \[in\] a loud voice to all the birds flying high overhead, “Come here. Gather for God’s great feast, ^revelation-19-17
+17. Then I saw an angel standing on the sun. He cried out \[in\] a loud voice to all the birds flying high overhead, “Come here. Gather for God’s great feast, ^revelation-19-17
 
-18 to eat the flesh of kings, the flesh of military officers, and the flesh of warriors, the flesh of horses and of their riders, and the flesh of all, free and slave, small and great.” ^revelation-19-18
+18. to eat the flesh of kings, the flesh of military officers, and the flesh of warriors, the flesh of horses and of their riders, and the flesh of all, free and slave, small and great.” ^revelation-19-18
 
-19 Then I saw the beast and the kings of the earth and their armies gathered to fight against the one riding the horse and against his army. ^revelation-19-19
+19. Then I saw the beast and the kings of the earth and their armies gathered to fight against the one riding the horse and against his army. ^revelation-19-19
 
-20 The beast was caught and with it the false prophet who had performed in its sight the signs by which he led astray those who had accepted the mark of the beast and those who had worshiped its image. The two were thrown alive into the fiery pool burning with sulfur. ^revelation-19-20
+20. The beast was caught and with it the false prophet who had performed in its sight the signs by which he led astray those who had accepted the mark of the beast and those who had worshiped its image. The two were thrown alive into the fiery pool burning with sulfur. ^revelation-19-20
 
-21 The rest were killed by the sword that came out of the mouth of the one riding the horse, and all the birds gorged themselves on their flesh. ^revelation-19-21
+21. The rest were killed by the sword that came out of the mouth of the one riding the horse, and all the birds gorged themselves on their flesh. ^revelation-19-21
 
 \* (19:1], [3], [4], [6) Alleluia: found only here in the New Testament, this frequent exclamation of praise in the Hebrew psalms was important in Jewish liturgy.
 

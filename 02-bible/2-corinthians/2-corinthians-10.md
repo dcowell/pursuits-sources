@@ -22,41 +22,41 @@ description: 2 Corinthians, Chapter 10
 
 **Accusation of Weakness.**
 
-1 Now I myself, Paul, urge you through the gentleness and clemency of Christ, I who am humble when face to face with you, but brave toward you when absent, ^2-corinthians-10-1
+1. Now I myself, Paul, urge you through the gentleness and clemency of Christ, I who am humble when face to face with you, but brave toward you when absent, ^2-corinthians-10-1
 
-2 I beg you that, when present, I may not have to be brave with that confidence with which I intend to act boldly against some who consider us as acting according to the flesh. ^2-corinthians-10-2
+2. I beg you that, when present, I may not have to be brave with that confidence with which I intend to act boldly against some who consider us as acting according to the flesh. ^2-corinthians-10-2
 
-3 For, although we are in the flesh, we do not battle according to the flesh, ^2-corinthians-10-3
+3. For, although we are in the flesh, we do not battle according to the flesh, ^2-corinthians-10-3
 
-4 for the weapons of our battle are not of flesh but are enormously powerful, capable of destroying fortresses. We destroy arguments ^2-corinthians-10-4
+4. for the weapons of our battle are not of flesh but are enormously powerful, capable of destroying fortresses. We destroy arguments ^2-corinthians-10-4
 
-5 and every pretension raising itself against the knowledge of God, and take every thought captive in obedience to Christ, ^2-corinthians-10-5
+5. and every pretension raising itself against the knowledge of God, and take every thought captive in obedience to Christ, ^2-corinthians-10-5
 
-6 and we are ready to punish every disobedience, once your obedience is complete. ^2-corinthians-10-6
+6. and we are ready to punish every disobedience, once your obedience is complete. ^2-corinthians-10-6
 
-7 Look at what confronts you. Whoever is confident of belonging to Christ should consider that as he belongs to Christ, so do we. ^2-corinthians-10-7
+7. Look at what confronts you. Whoever is confident of belonging to Christ should consider that as he belongs to Christ, so do we. ^2-corinthians-10-7
 
-8 And even if I should boast a little too much of our authority, which the Lord gave for building you up and not for tearing you down, I shall not be put to shame. ^2-corinthians-10-8
+8. And even if I should boast a little too much of our authority, which the Lord gave for building you up and not for tearing you down, I shall not be put to shame. ^2-corinthians-10-8
 
-9 May I not seem as one frightening you through letters. ^2-corinthians-10-9
+9. May I not seem as one frightening you through letters. ^2-corinthians-10-9
 
-10 For someone will say, “His letters are severe and forceful, but his bodily presence is weak, and his speech contemptible.” ^2-corinthians-10-10
+10. For someone will say, “His letters are severe and forceful, but his bodily presence is weak, and his speech contemptible.” ^2-corinthians-10-10
 
-11 Such a person must understand that what we are in word through letters when absent, that we also are in action when present. ^2-corinthians-10-11
+11. Such a person must understand that what we are in word through letters when absent, that we also are in action when present. ^2-corinthians-10-11
 
-12 Not that we dare to class or compare ourselves with some of those who recommend themselves. But when they measure themselves by one another and compare themselves with one another, they are without understanding. ^2-corinthians-10-12
+12. Not that we dare to class or compare ourselves with some of those who recommend themselves. But when they measure themselves by one another and compare themselves with one another, they are without understanding. ^2-corinthians-10-12
 
-13 But we will not boast beyond measure but will keep to the limits God has apportioned us, namely, to reach even to you. ^2-corinthians-10-13
+13. But we will not boast beyond measure but will keep to the limits God has apportioned us, namely, to reach even to you. ^2-corinthians-10-13
 
-14 For we are not overreaching ourselves, as though we did not reach you; we indeed first came to you with the gospel of Christ. ^2-corinthians-10-14
+14. For we are not overreaching ourselves, as though we did not reach you; we indeed first came to you with the gospel of Christ. ^2-corinthians-10-14
 
-15 We are not boasting beyond measure, in other people’s labors; yet our hope is that, as your faith increases, our influence among you may be greatly enlarged, within our proper limits, ^2-corinthians-10-15
+15. We are not boasting beyond measure, in other people’s labors; yet our hope is that, as your faith increases, our influence among you may be greatly enlarged, within our proper limits, ^2-corinthians-10-15
 
-16 so that we may preach the gospel even beyond you, not boasting of work already done in another’s sphere. ^2-corinthians-10-16
+16. so that we may preach the gospel even beyond you, not boasting of work already done in another’s sphere. ^2-corinthians-10-16
 
-17 “Whoever boasts, should boast in the Lord.” ^2-corinthians-10-17
+17. “Whoever boasts, should boast in the Lord.” ^2-corinthians-10-17
 
-18 For it is not the one who recommends himself who is approved, but the one whom the Lord recommends. ^2-corinthians-10-18
+18. For it is not the one who recommends himself who is approved, but the one whom the Lord recommends. ^2-corinthians-10-18
 
 \* (10:1] – [13:10) These final chapters have their own unity of structure and theme and could well have formed the body of a separate letter. They constitute an apologia on Paul’s part, i.e., a legal defense of his behavior and his ministry; the writing is emotionally charged and highly rhetorical. In the central section ([2 Cor 11:16] – [12:10]), the apologia takes the form of a boast. This section is prepared for by a prologue ([2 Cor 11:1] – [15]) and followed by an epilogue ([2 Cor 12:11] – [18]), which are similar in content and structure. These sections, in turn, are framed by an introduction ([2 Cor 10:1] – [18]) and a conclusion ([2 Cor 12:19] – [13:10]), both of which assert Paul’s apostolic authority and confidence and define the purpose of the letter. The structure that results from this disposition of the material is chiastic, i.e., the first element corresponds to the last, the second to the second last, etc., following the pattern a b c b’, a’.
 

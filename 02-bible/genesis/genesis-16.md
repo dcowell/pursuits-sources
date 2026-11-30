@@ -27,37 +27,37 @@ bible_chapter: "16"
 
 **Birth of Ishmael.**
 
-1 Abram’s wife Sarai had borne him no children. Now she had an Egyptian maidservant named Hagar. ^genesis-16-1
+1. Abram’s wife Sarai had borne him no children. Now she had an Egyptian maidservant named Hagar. ^genesis-16-1
 
-2 Sarai said to Abram: “The LORD has kept me from bearing children. Have intercourse with my maid; perhaps I will have sons through her.” Abram obeyed Sarai. ^genesis-16-2
+2. Sarai said to Abram: “The LORD has kept me from bearing children. Have intercourse with my maid; perhaps I will have sons through her.” Abram obeyed Sarai. ^genesis-16-2
 
-3 Thus, after Abram had lived ten years in the land of Canaan, his wife Sarai took her maid, Hagar the Egyptian, and gave her to her husband Abram to be his wife. ^genesis-16-3
+3. Thus, after Abram had lived ten years in the land of Canaan, his wife Sarai took her maid, Hagar the Egyptian, and gave her to her husband Abram to be his wife. ^genesis-16-3
 
-4 He had intercourse with her, and she became pregnant. As soon as Hagar knew she was pregnant, her mistress lost stature in her eyes. ^genesis-16-4
+4. He had intercourse with her, and she became pregnant. As soon as Hagar knew she was pregnant, her mistress lost stature in her eyes. ^genesis-16-4
 
-5 So Sarai said to Abram: “This outrage against me is your fault. I myself gave my maid to your embrace; but ever since she knew she was pregnant, I have lost stature in her eyes. May the LORD decide between you and me!” ^genesis-16-5
+5. So Sarai said to Abram: “This outrage against me is your fault. I myself gave my maid to your embrace; but ever since she knew she was pregnant, I have lost stature in her eyes. May the LORD decide between you and me!” ^genesis-16-5
 
-6 Abram told Sarai: “Your maid is in your power. Do to her what you regard as right.” Sarai then mistreated her so much that Hagar ran away from her. ^genesis-16-6
+6. Abram told Sarai: “Your maid is in your power. Do to her what you regard as right.” Sarai then mistreated her so much that Hagar ran away from her. ^genesis-16-6
 
-7 The LORD’s angel found her by a spring in the wilderness, the spring on the road to Shur, ^genesis-16-7
+7. The LORD’s angel found her by a spring in the wilderness, the spring on the road to Shur, ^genesis-16-7
 
-8 and he asked, “Hagar, maid of Sarai, where have you come from and where are you going?” She answered, “I am running away from my mistress, Sarai.” ^genesis-16-8
+8. and he asked, “Hagar, maid of Sarai, where have you come from and where are you going?” She answered, “I am running away from my mistress, Sarai.” ^genesis-16-8
 
-9 But the LORD’s angel told her: “Go back to your mistress and submit to her authority. ^genesis-16-9
+9. But the LORD’s angel told her: “Go back to your mistress and submit to her authority. ^genesis-16-9
 
-10 I will make your descendants so numerous,” added the LORD’s angel, “that they will be too many to count.” ^genesis-16-10
+10. I will make your descendants so numerous,” added the LORD’s angel, “that they will be too many to count.” ^genesis-16-10
 
-11 Then the LORD’s angel said to her:<br>“You are now pregnant and shall bear a son;<br>you shall name him Ishmael,<br>For the LORD has heeded your affliction. ^genesis-16-11
+11. Then the LORD’s angel said to her:<br>“You are now pregnant and shall bear a son;<br>you shall name him Ishmael,<br>For the LORD has heeded your affliction. ^genesis-16-11
 
-12 He shall be a wild ass of a man,<br>his hand against everyone,<br>and everyone’s hand against him;<br>Alongside all his kindred<br>shall he encamp.” ^genesis-16-12
+12. He shall be a wild ass of a man,<br>his hand against everyone,<br>and everyone’s hand against him;<br>Alongside all his kindred<br>shall he encamp.” ^genesis-16-12
 
-13 To the LORD who spoke to her she gave a name, saying, “You are God who sees me”; she meant, “Have I really seen God and remained alive after he saw me?” ^genesis-16-13
+13. To the LORD who spoke to her she gave a name, saying, “You are God who sees me”; she meant, “Have I really seen God and remained alive after he saw me?” ^genesis-16-13
 
-14 That is why the well is called Beer-lahai-roi. It is between Kadesh and Bered. ^genesis-16-14
+14. That is why the well is called Beer-lahai-roi. It is between Kadesh and Bered. ^genesis-16-14
 
-15 Hagar bore Abram a son, and Abram named the son whom Hagar bore him Ishmael. ^genesis-16-15
+15. Hagar bore Abram a son, and Abram named the son whom Hagar bore him Ishmael. ^genesis-16-15
 
-16 Abram was eighty-six years old when Hagar bore him Ishmael. ^genesis-16-16
+16. Abram was eighty-six years old when Hagar bore him Ishmael. ^genesis-16-16
 
 \* (16:1] – [16) In the previous chapter [[abraham|Abraham]] was given a timetable of possession of the land, but nothing was said about when the child was to be born. In this chapter, Sarah takes matters into her own hands, for she has been childless ten years since the promise (cf. [12:4] with [16:16]). The story is about the two women, Sarah the infertile mistress and Hagar the fertile slave; [[abraham|Abraham]] has only a single sentence. In the course of the story, God intervenes directly on the side of Hagar, for she is otherwise without resources.
 

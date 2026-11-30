@@ -20,43 +20,43 @@ description: Song of Songs, Chapter 8
 
 ## Chapter 8
 
-1 Would that you were a brother to me,<br>nursed at my mother’s breasts!<br>If I met you out of doors, I would kiss you<br>and none would despise me. ^song-of-songs-08-1
+1. Would that you were a brother to me,<br>nursed at my mother’s breasts!<br>If I met you out of doors, I would kiss you<br>and none would despise me. ^song-of-songs-08-1
 
-2 I would lead you, bring you to my mother’s house,<br>where you would teach me,<br>Where I would give you to drink<br>spiced wine, my pomegranate juice. ^song-of-songs-08-2
+2. I would lead you, bring you to my mother’s house,<br>where you would teach me,<br>Where I would give you to drink<br>spiced wine, my pomegranate juice. ^song-of-songs-08-2
 
-3 His left hand is under my head,<br>and his right arm embraces me. ^song-of-songs-08-3
+3. His left hand is under my head,<br>and his right arm embraces me. ^song-of-songs-08-3
 
-4 I adjure you, Daughters of Jerusalem,<br>do not awaken or stir up love<br>until it is ready! ^song-of-songs-08-4
+4. I adjure you, Daughters of Jerusalem,<br>do not awaken or stir up love<br>until it is ready! ^song-of-songs-08-4
 
 ### The Return from the Desert
 
-5 D? Who is this coming up from the desert,<br>leaning upon her lover?<br>W Beneath the apple tree I awakened you;<br>there your mother conceived you;<br>there she who bore you conceived. ^song-of-songs-08-5
+5. D? Who is this coming up from the desert,<br>leaning upon her lover?<br>W Beneath the apple tree I awakened you;<br>there your mother conceived you;<br>there she who bore you conceived. ^song-of-songs-08-5
 
 ### True Love
 
-6 Set me as a seal upon your heart,<br>as a seal upon your arm;<br>For Love is strong as Death,<br>longing is fierce as Sheol.<br>Its arrows are arrows of fire,<br>flames of the divine. ^song-of-songs-08-6
+6. Set me as a seal upon your heart,<br>as a seal upon your arm;<br>For Love is strong as Death,<br>longing is fierce as Sheol.<br>Its arrows are arrows of fire,<br>flames of the divine. ^song-of-songs-08-6
 
-7 Deep waters cannot quench love,<br>nor rivers sweep it away.<br>Were one to offer all the wealth of his house for love,<br>he would be utterly despised. ^song-of-songs-08-7
+7. Deep waters cannot quench love,<br>nor rivers sweep it away.<br>Were one to offer all the wealth of his house for love,<br>he would be utterly despised. ^song-of-songs-08-7
 
 ### An Answer to the Brothers
 
-8 W “We have a little sister;<br>she has no breasts as yet.<br>What shall we do for our sister<br>on the day she is spoken for? ^song-of-songs-08-8
+8. W “We have a little sister;<br>she has no breasts as yet.<br>What shall we do for our sister<br>on the day she is spoken for? ^song-of-songs-08-8
 
-9 If she is a wall,<br>we will build upon her a silver turret;<br>But if she is a door,<br>we will board her up with cedar planks.” ^song-of-songs-08-9
+9. If she is a wall,<br>we will build upon her a silver turret;<br>But if she is a door,<br>we will board her up with cedar planks.” ^song-of-songs-08-9
 
-10 I am a wall,<br>and my breasts are like towers.<br>I became in his eyes<br>as one who brings peace. ^song-of-songs-08-10
+10. I am a wall,<br>and my breasts are like towers.<br>I became in his eyes<br>as one who brings peace. ^song-of-songs-08-10
 
 ### A Boast
 
-11 M? Solomon had a vineyard at Baal-hamon;<br>he gave over the vineyard to caretakers.<br>For its fruit one would have to pay<br>a thousand silver pieces. ^song-of-songs-08-11
+11. M? Solomon had a vineyard at Baal-hamon;<br>he gave over the vineyard to caretakers.<br>For its fruit one would have to pay<br>a thousand silver pieces. ^song-of-songs-08-11
 
-12 My vineyard is at my own disposal;<br>the thousand pieces are for you, Solomon,<br>and two hundred for the caretakers of its fruit. ^song-of-songs-08-12
+12. My vineyard is at my own disposal;<br>the thousand pieces are for you, Solomon,<br>and two hundred for the caretakers of its fruit. ^song-of-songs-08-12
 
 ### The Lovers’ Yearnings
 
-13 M You who dwell in the gardens,<br>my companions are listening for your voice—<br>let me hear it! ^song-of-songs-08-13
+13. M You who dwell in the gardens,<br>my companions are listening for your voice—<br>let me hear it! ^song-of-songs-08-13
 
-14 W Swiftly, my lover,<br>be like a gazelle or a young stag<br>upon the mountains of spices. ^song-of-songs-08-14
+14. W Swiftly, my lover,<br>be like a gazelle or a young stag<br>upon the mountains of spices. ^song-of-songs-08-14
 
 \* (8:2) Wine…pomegranate: sexual connotations are implied, since the root “drink” (*shaqah*) is a wordplay on “kiss” (*nashaq*) in v. [1]; cf. [1:2].
 

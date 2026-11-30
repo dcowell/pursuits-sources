@@ -20,33 +20,33 @@ description: Psalms, Psalm 6
 
 ## Prayer in Distress
 
-1 For the leader; with stringed instruments, “upon the eighth.”<br>A psalm of David. ^psalm-06-1
+1. For the leader; with stringed instruments, “upon the eighth.”<br>A psalm of David. ^psalm-06-1
 
 ### I
 
-2 Do not reprove me in your anger, LORD,<br>nor punish me in your wrath. ^psalm-06-2
+2. Do not reprove me in your anger, LORD,<br>nor punish me in your wrath. ^psalm-06-2
 
-3 Have pity on me, LORD, for I am weak;<br>heal me, LORD, for my bones are shuddering. ^psalm-06-3
+3. Have pity on me, LORD, for I am weak;<br>heal me, LORD, for my bones are shuddering. ^psalm-06-3
 
-4 My soul too is shuddering greatly—<br>and you, LORD, how long? ^psalm-06-4
+4. My soul too is shuddering greatly—<br>and you, LORD, how long? ^psalm-06-4
 
-5 Turn back, LORD, rescue my soul;<br>save me because of your mercy. ^psalm-06-5
+5. Turn back, LORD, rescue my soul;<br>save me because of your mercy. ^psalm-06-5
 
-6 For in death there is no remembrance of you.<br>Who praises you in Sheol? ^psalm-06-6
+6. For in death there is no remembrance of you.<br>Who praises you in Sheol? ^psalm-06-6
 
 ### II
 
-7 I am wearied with sighing;<br>all night long I drench my bed with tears;<br>I soak my couch with weeping. ^psalm-06-7
+7. I am wearied with sighing;<br>all night long I drench my bed with tears;<br>I soak my couch with weeping. ^psalm-06-7
 
-8 My eyes are dimmed with sorrow,<br>worn out because of all my foes. ^psalm-06-8
+8. My eyes are dimmed with sorrow,<br>worn out because of all my foes. ^psalm-06-8
 
 ### III
 
-9 Away from me, all who do evil!<br>The LORD has heard the sound of my weeping. ^psalm-06-9
+9. Away from me, all who do evil!<br>The LORD has heard the sound of my weeping. ^psalm-06-9
 
-10 The LORD has heard my plea;<br>the LORD will receive my prayer. ^psalm-06-10
+10. The LORD has heard my plea;<br>the LORD will receive my prayer. ^psalm-06-10
 
-11 My foes will all be disgraced and will shudder greatly;<br>they will turn back in sudden disgrace. ^psalm-06-11
+11. My foes will all be disgraced and will shudder greatly;<br>they will turn back in sudden disgrace. ^psalm-06-11
 
 \* (Psalm 6) The first of the seven Penitential Psalms ([Ps 6], [32], [38], [51], [102], [130], [143]), a designation dating from the seventh century A.D. for Psalms suitable to express repentance. The psalmist does not, as in many laments, claim to be innocent but appeals to God’s mercy (([[psalm-06|Ps 6]]:5]). Sin here, as often in the Bible, is both the sinful act and its injurious consequences; here it is physical sickness (([[psalm-06|Ps 6]]:3] – [4], [7] – [8]) and the attacks of enemies (([[psalm-06|Ps 6]]:8], [9], [11]). The psalmist prays that the effects of personal and social sin be taken away.
 

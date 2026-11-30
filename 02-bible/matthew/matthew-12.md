@@ -22,119 +22,119 @@ description: Matthew, Chapter 12
 
 **Picking Grain on the Sabbath.**
 
-1 At that time Jesus was going through a field of grain on the sabbath. His disciples were hungry and began to pick the heads of grain and eat them. ^matthew-12-1
+1. At that time Jesus was going through a field of grain on the sabbath. His disciples were hungry and began to pick the heads of grain and eat them. ^matthew-12-1
 
-2 When the Pharisees saw this, they said to him, “See, your disciples are doing what is unlawful to do on the sabbath.” ^matthew-12-2
+2. When the Pharisees saw this, they said to him, “See, your disciples are doing what is unlawful to do on the sabbath.” ^matthew-12-2
 
-3 He said to them, “Have you not read what David did when he and his companions were hungry, ^matthew-12-3
+3. He said to them, “Have you not read what David did when he and his companions were hungry, ^matthew-12-3
 
-4 how he went into the house of God and ate the bread of offering, which neither he nor his companions but only the priests could lawfully eat? ^matthew-12-4
+4. how he went into the house of God and ate the bread of offering, which neither he nor his companions but only the priests could lawfully eat? ^matthew-12-4
 
-5 Or have you not read in the law that on the sabbath the priests serving in the temple violate the sabbath and are innocent? ^matthew-12-5
+5. Or have you not read in the law that on the sabbath the priests serving in the temple violate the sabbath and are innocent? ^matthew-12-5
 
-6 I say to you, something greater than the temple is here. ^matthew-12-6
+6. I say to you, something greater than the temple is here. ^matthew-12-6
 
-7 If you knew what this meant, ‘I desire mercy, not sacrifice,’ you would not have condemned these innocent men. ^matthew-12-7
+7. If you knew what this meant, ‘I desire mercy, not sacrifice,’ you would not have condemned these innocent men. ^matthew-12-7
 
-8 For the Son of Man is Lord of the sabbath.” ^matthew-12-8
+8. For the Son of Man is Lord of the sabbath.” ^matthew-12-8
 
 **The Man with a Withered Hand.**
 
-9 Moving on from there, he went into their synagogue. ^matthew-12-9
+9. Moving on from there, he went into their synagogue. ^matthew-12-9
 
-10 And behold, there was a man there who had a withered hand. They questioned him, “Is it lawful to cure on the sabbath?” so that they might accuse him. ^matthew-12-10
+10. And behold, there was a man there who had a withered hand. They questioned him, “Is it lawful to cure on the sabbath?” so that they might accuse him. ^matthew-12-10
 
-11 He said to them, “Which one of you who has a sheep that falls into a pit on the sabbath will not take hold of it and lift it out? ^matthew-12-11
+11. He said to them, “Which one of you who has a sheep that falls into a pit on the sabbath will not take hold of it and lift it out? ^matthew-12-11
 
-12 How much more valuable a person is than a sheep. So it is lawful to do good on the sabbath.” ^matthew-12-12
+12. How much more valuable a person is than a sheep. So it is lawful to do good on the sabbath.” ^matthew-12-12
 
-13 Then he said to the man, “Stretch out your hand.” He stretched it out, and it was restored as sound as the other. ^matthew-12-13
+13. Then he said to the man, “Stretch out your hand.” He stretched it out, and it was restored as sound as the other. ^matthew-12-13
 
-14 But the Pharisees went out and took counsel against him to put him to death. ^matthew-12-14
+14. But the Pharisees went out and took counsel against him to put him to death. ^matthew-12-14
 
 **The Chosen Servant.**
 
-15 When Jesus realized this, he withdrew from that place. Many \[people\] followed him, and he cured them all, ^matthew-12-15
+15. When Jesus realized this, he withdrew from that place. Many \[people\] followed him, and he cured them all, ^matthew-12-15
 
-16 but he warned them not to make him known. ^matthew-12-16
+16. but he warned them not to make him known. ^matthew-12-16
 
-17 This was to fulfill what had been spoken through Isaiah the prophet: ^matthew-12-17
+17. This was to fulfill what had been spoken through Isaiah the prophet: ^matthew-12-17
 
-18 “Behold, my servant whom I have chosen,<br>my beloved in whom I delight;<br>I shall place my spirit upon him,<br>and he will proclaim justice to the Gentiles. ^matthew-12-18
+18. “Behold, my servant whom I have chosen,<br>my beloved in whom I delight;<br>I shall place my spirit upon him,<br>and he will proclaim justice to the Gentiles. ^matthew-12-18
 
-19 He will not contend or cry out,<br>nor will anyone hear his voice in the streets. ^matthew-12-19
+19. He will not contend or cry out,<br>nor will anyone hear his voice in the streets. ^matthew-12-19
 
-20 A bruised reed he will not break,<br>a smoldering wick he will not quench,<br>until he brings justice to victory. ^matthew-12-20
+20. A bruised reed he will not break,<br>a smoldering wick he will not quench,<br>until he brings justice to victory. ^matthew-12-20
 
-21 And in his name the Gentiles will hope.” ^matthew-12-21
+21. And in his name the Gentiles will hope.” ^matthew-12-21
 
 **Jesus and Beelzebul.**
 
-22 Then they brought to him a demoniac who was blind and mute. He cured the mute person so that he could speak and see. ^matthew-12-22
+22. Then they brought to him a demoniac who was blind and mute. He cured the mute person so that he could speak and see. ^matthew-12-22
 
-23 All the crowd was astounded, and said, “Could this perhaps be the Son of David?” ^matthew-12-23
+23. All the crowd was astounded, and said, “Could this perhaps be the Son of David?” ^matthew-12-23
 
-24 But when the Pharisees heard this, they said, “This man drives out demons only by the power of Beelzebul, the prince of demons.” ^matthew-12-24
+24. But when the Pharisees heard this, they said, “This man drives out demons only by the power of Beelzebul, the prince of demons.” ^matthew-12-24
 
-25 But he knew what they were thinking and said to them, “Every kingdom divided against itself will be laid waste, and no town or house divided against itself will stand. ^matthew-12-25
+25. But he knew what they were thinking and said to them, “Every kingdom divided against itself will be laid waste, and no town or house divided against itself will stand. ^matthew-12-25
 
-26 And if Satan drives out Satan, he is divided against himself; how, then, will his kingdom stand? ^matthew-12-26
+26. And if Satan drives out Satan, he is divided against himself; how, then, will his kingdom stand? ^matthew-12-26
 
-27 And if I drive out demons by Beelzebul, by whom do your own people drive them out? Therefore they will be your judges. ^matthew-12-27
+27. And if I drive out demons by Beelzebul, by whom do your own people drive them out? Therefore they will be your judges. ^matthew-12-27
 
-28 But if it is by the Spirit of God that I drive out demons, then the kingdom of God has come upon you. ^matthew-12-28
+28. But if it is by the Spirit of God that I drive out demons, then the kingdom of God has come upon you. ^matthew-12-28
 
-29 How can anyone enter a strong man’s house and steal his property, unless he first ties up the strong man? Then he can plunder his house. ^matthew-12-29
+29. How can anyone enter a strong man’s house and steal his property, unless he first ties up the strong man? Then he can plunder his house. ^matthew-12-29
 
-30 Whoever is not with me is against me, and whoever does not gather with me scatters. ^matthew-12-30
+30. Whoever is not with me is against me, and whoever does not gather with me scatters. ^matthew-12-30
 
-31 Therefore, I say to you, every sin and blasphemy will be forgiven people, but blasphemy against the Spirit will not be forgiven. ^matthew-12-31
+31. Therefore, I say to you, every sin and blasphemy will be forgiven people, but blasphemy against the Spirit will not be forgiven. ^matthew-12-31
 
-32 And whoever speaks a word against the Son of Man will be forgiven; but whoever speaks against the holy Spirit will not be forgiven, either in this age or in the age to come. ^matthew-12-32
+32. And whoever speaks a word against the Son of Man will be forgiven; but whoever speaks against the holy Spirit will not be forgiven, either in this age or in the age to come. ^matthew-12-32
 
 **A Tree and Its Fruits.**
 
-33 “Either declare the tree good and its fruit is good, or declare the tree rotten and its fruit is rotten, for a tree is known by its fruit. ^matthew-12-33
+33. “Either declare the tree good and its fruit is good, or declare the tree rotten and its fruit is rotten, for a tree is known by its fruit. ^matthew-12-33
 
-34 You brood of vipers, how can you say good things when you are evil? For from the fullness of the heart the mouth speaks. ^matthew-12-34
+34. You brood of vipers, how can you say good things when you are evil? For from the fullness of the heart the mouth speaks. ^matthew-12-34
 
-35 A good person brings forth good out of a store of goodness, but an evil person brings forth evil out of a store of evil. ^matthew-12-35
+35. A good person brings forth good out of a store of goodness, but an evil person brings forth evil out of a store of evil. ^matthew-12-35
 
-36 I tell you, on the day of judgment people will render an account for every careless word they speak. ^matthew-12-36
+36. I tell you, on the day of judgment people will render an account for every careless word they speak. ^matthew-12-36
 
-37 By your words you will be acquitted, and by your words you will be condemned.” ^matthew-12-37
+37. By your words you will be acquitted, and by your words you will be condemned.” ^matthew-12-37
 
 **The Demand for a Sign.**
 
-38 Then some of the scribes and Pharisees said to him, “Teacher, we wish to see a sign from you.” ^matthew-12-38
+38. Then some of the scribes and Pharisees said to him, “Teacher, we wish to see a sign from you.” ^matthew-12-38
 
-39 He said to them in reply, “An evil and unfaithful generation seeks a sign, but no sign will be given it except the sign of Jonah the prophet. ^matthew-12-39
+39. He said to them in reply, “An evil and unfaithful generation seeks a sign, but no sign will be given it except the sign of Jonah the prophet. ^matthew-12-39
 
-40 Just as Jonah was in the belly of the whale three days and three nights, so will the Son of Man be in the heart of the earth three days and three nights. ^matthew-12-40
+40. Just as Jonah was in the belly of the whale three days and three nights, so will the Son of Man be in the heart of the earth three days and three nights. ^matthew-12-40
 
-41 At the judgment, the men of Nineveh will arise with this generation and condemn it, because they repented at the preaching of Jonah; and there is something greater than Jonah here. ^matthew-12-41
+41. At the judgment, the men of Nineveh will arise with this generation and condemn it, because they repented at the preaching of Jonah; and there is something greater than Jonah here. ^matthew-12-41
 
-42 At the judgment the queen of the south will arise with this generation and condemn it, because she came from the ends of the earth to hear the wisdom of Solomon; and there is something greater than Solomon here. ^matthew-12-42
+42. At the judgment the queen of the south will arise with this generation and condemn it, because she came from the ends of the earth to hear the wisdom of Solomon; and there is something greater than Solomon here. ^matthew-12-42
 
 **The Return of the Unclean Spirit.**
 
-43 “When an unclean spirit goes out of a person it roams through arid regions searching for rest but finds none. ^matthew-12-43
+43. “When an unclean spirit goes out of a person it roams through arid regions searching for rest but finds none. ^matthew-12-43
 
-44 Then it says, ‘I will return to my home from which I came.’ But upon returning, it finds it empty, swept clean, and put in order. ^matthew-12-44
+44. Then it says, ‘I will return to my home from which I came.’ But upon returning, it finds it empty, swept clean, and put in order. ^matthew-12-44
 
-45 Then it goes and brings back with itself seven other spirits more evil than itself, and they move in and dwell there; and the last condition of that person is worse than the first. Thus it will be with this evil generation.” ^matthew-12-45
+45. Then it goes and brings back with itself seven other spirits more evil than itself, and they move in and dwell there; and the last condition of that person is worse than the first. Thus it will be with this evil generation.” ^matthew-12-45
 
 **The True Family of Jesus.**
 
-46 While he was still speaking to the crowds, his mother and his brothers appeared outside, wishing to speak with him. ^matthew-12-46
+46. While he was still speaking to the crowds, his mother and his brothers appeared outside, wishing to speak with him. ^matthew-12-46
 
-47 \[Someone told him, “Your mother and your brothers are standing outside, asking to speak with you.”\] ^matthew-12-47
+47. \[Someone told him, “Your mother and your brothers are standing outside, asking to speak with you.”\] ^matthew-12-47
 
-48 But he said in reply to the one who told him, “Who is my mother? Who are my brothers?” ^matthew-12-48
+48. But he said in reply to the one who told him, “Who is my mother? Who are my brothers?” ^matthew-12-48
 
-49 And stretching out his hand toward his disciples, he said, “Here are my mother and my brothers. ^matthew-12-49
+49. And stretching out his hand toward his disciples, he said, “Here are my mother and my brothers. ^matthew-12-49
 
-50 For whoever does the will of my heavenly Father is my brother, and sister, and mother.” ^matthew-12-50
+50. For whoever does the will of my heavenly Father is my brother, and sister, and mother.” ^matthew-12-50
 
 \* (12:1] – [14) Matthew here returns to the Marcan order that he left in ([[matthew-09|Mt 9]]:18]. The two stories depend on ([[mark-02|Mk 2]]:23] – [28]; [3:1] – [6], respectively, and are the only places in either gospel that deal explicitly with Jesus’ attitude toward sabbath observance.
 

@@ -30,7 +30,6 @@ Ezra is sometimes accused of having been a legalist who gave excessive attention
 
 The Book of Ezra is divided as follows:
 
-1 The Return from Exile ([1:1] – [6:22]) ^ezra-00-1
 | --- | --- |
 | Cambyses | 530–522 B.C. |
 | Darius I | 522–486 B.C. |

@@ -20,41 +20,41 @@ description: Psalms, Psalm 62
 
 ## Trust in God Alone
 
-1 For the leader; *‘al Jeduthun*. A psalm of David. ^psalm-62-1
+1. For the leader; *‘al Jeduthun*. A psalm of David. ^psalm-62-1
 
 ### I
 
-2 My soul rests in God alone,<br>from whom comes my salvation. ^psalm-62-2
+2. My soul rests in God alone,<br>from whom comes my salvation. ^psalm-62-2
 
-3 God alone is my rock and salvation,<br>my fortress; I shall never fall. ^psalm-62-3
+3. God alone is my rock and salvation,<br>my fortress; I shall never fall. ^psalm-62-3
 
-4 How long will you set yourself against a man?<br>You shall all be destroyed,<br>Like a sagging wall<br>or a tumbled down fence! ^psalm-62-4
+4. How long will you set yourself against a man?<br>You shall all be destroyed,<br>Like a sagging wall<br>or a tumbled down fence! ^psalm-62-4
 
-5 Even highly placed people<br>plot to overthrow him.<br>They delight in lies;<br>they bless with their mouths,<br>but inwardly they curse. ^psalm-62-5
+5. Even highly placed people<br>plot to overthrow him.<br>They delight in lies;<br>they bless with their mouths,<br>but inwardly they curse. ^psalm-62-5
 
 *Selah*
 
 ### II
 
-6 My soul, be at rest in God alone,<br>from whom comes my hope. ^psalm-62-6
+6. My soul, be at rest in God alone,<br>from whom comes my hope. ^psalm-62-6
 
-7 God alone is my rock and my salvation,<br>my fortress; I shall not fall. ^psalm-62-7
+7. God alone is my rock and my salvation,<br>my fortress; I shall not fall. ^psalm-62-7
 
-8 My deliverance and honor are with God,<br>my strong rock;<br>my refuge is with God. ^psalm-62-8
+8. My deliverance and honor are with God,<br>my strong rock;<br>my refuge is with God. ^psalm-62-8
 
-9 Trust God at all times, my people!<br>Pour out your hearts to God our refuge! ^psalm-62-9
+9. Trust God at all times, my people!<br>Pour out your hearts to God our refuge! ^psalm-62-9
 
 *Selah*
 
 ### III
 
-10 Mortals are a mere breath,<br>the sons of man but an illusion;<br>On a balance they rise;<br>together they weigh nothing. ^psalm-62-10
+10. Mortals are a mere breath,<br>the sons of man but an illusion;<br>On a balance they rise;<br>together they weigh nothing. ^psalm-62-10
 
-11 Do not trust in extortion;<br>in plunder put no empty hope.<br>On wealth that increases,<br>do not set your heart. ^psalm-62-11
+11. Do not trust in extortion;<br>in plunder put no empty hope.<br>On wealth that increases,<br>do not set your heart. ^psalm-62-11
 
-12 One thing God has said;<br>two things I have heard:<br>Strength belongs to God; ^psalm-62-12
+12. One thing God has said;<br>two things I have heard:<br>Strength belongs to God; ^psalm-62-12
 
-13 so too, my Lord, does mercy,<br>For you repay each man<br>according to his deeds. ^psalm-62-13
+13. so too, my Lord, does mercy,<br>For you repay each man<br>according to his deeds. ^psalm-62-13
 
 \* (Psalm 62) A song of trust displaying serenity from experiencing God’s power (the refrains of [Ps 62:2] – [3] and [Ps 62:6] – [7]) and anger toward unjust enemies ([Ps 62:4] – [5]). From the experience of being rescued, the psalmist can teach others to trust in God ([Ps 62:9] – [12]).
 

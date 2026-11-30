@@ -20,61 +20,61 @@ description: Proverbs, Chapter 12
 
 ## Chapter 12
 
-1 Whoever loves discipline loves knowledge,<br>but whoever hates reproof is stupid. ^proverbs-12-1
+1. Whoever loves discipline loves knowledge,<br>but whoever hates reproof is stupid. ^proverbs-12-1
 
-2 A good person wins favor from the LORD,<br>but the schemer he condemns. ^proverbs-12-2
+2. A good person wins favor from the LORD,<br>but the schemer he condemns. ^proverbs-12-2
 
-3 No one is made secure by wickedness,<br>but the root of the just will never be disturbed. ^proverbs-12-3
+3. No one is made secure by wickedness,<br>but the root of the just will never be disturbed. ^proverbs-12-3
 
-4 A woman of worth is the crown of her husband,<br>but a disgraceful one is like rot in his bones. ^proverbs-12-4
+4. A woman of worth is the crown of her husband,<br>but a disgraceful one is like rot in his bones. ^proverbs-12-4
 
-5 The plans of the just are right;<br>the designs of the wicked are deceit. ^proverbs-12-5
+5. The plans of the just are right;<br>the designs of the wicked are deceit. ^proverbs-12-5
 
-6 The words of the wicked are a deadly ambush,<br>but the speech of the upright saves them. ^proverbs-12-6
+6. The words of the wicked are a deadly ambush,<br>but the speech of the upright saves them. ^proverbs-12-6
 
-7 Overthrow the wicked and they are no more,<br>but the house of the just stands firm. ^proverbs-12-7
+7. Overthrow the wicked and they are no more,<br>but the house of the just stands firm. ^proverbs-12-7
 
-8 For their good sense people are praised,<br>but the perverse of heart are despised. ^proverbs-12-8
+8. For their good sense people are praised,<br>but the perverse of heart are despised. ^proverbs-12-8
 
-9 Better to be slighted and have a servant<br>than put on airs and lack bread. ^proverbs-12-9
+9. Better to be slighted and have a servant<br>than put on airs and lack bread. ^proverbs-12-9
 
-10 The just take care of their livestock,<br>but the compassion of the wicked is cruel. ^proverbs-12-10
+10. The just take care of their livestock,<br>but the compassion of the wicked is cruel. ^proverbs-12-10
 
-11 Those who till their own land have food in plenty,<br>but those who engage in idle pursuits lack sense. ^proverbs-12-11
+11. Those who till their own land have food in plenty,<br>but those who engage in idle pursuits lack sense. ^proverbs-12-11
 
-12 A wicked person desires the catch of evil people,<br>but the root of the righteous will bear fruit. ^proverbs-12-12
+12. A wicked person desires the catch of evil people,<br>but the root of the righteous will bear fruit. ^proverbs-12-12
 
-13 By the sin of their lips the wicked are ensnared,<br>but the just escape from a tight spot. ^proverbs-12-13
+13. By the sin of their lips the wicked are ensnared,<br>but the just escape from a tight spot. ^proverbs-12-13
 
-14 From the fruit of their mouths people have their fill of good,<br>and the works of their hands come back upon them. ^proverbs-12-14
+14. From the fruit of their mouths people have their fill of good,<br>and the works of their hands come back upon them. ^proverbs-12-14
 
-15 The way of fools is right in their own eyes,<br>but those who listen to advice are the wise. ^proverbs-12-15
+15. The way of fools is right in their own eyes,<br>but those who listen to advice are the wise. ^proverbs-12-15
 
-16 Fools immediately show their anger,<br>but the shrewd conceal contempt. ^proverbs-12-16
+16. Fools immediately show their anger,<br>but the shrewd conceal contempt. ^proverbs-12-16
 
-17 Whoever speaks honestly testifies truly,<br>but the deceitful make lying witnesses. ^proverbs-12-17
+17. Whoever speaks honestly testifies truly,<br>but the deceitful make lying witnesses. ^proverbs-12-17
 
-18 The babble of some people is like sword thrusts,<br>but the tongue of the wise is healing. ^proverbs-12-18
+18. The babble of some people is like sword thrusts,<br>but the tongue of the wise is healing. ^proverbs-12-18
 
-19 Truthful lips endure forever,<br>the lying tongue, for only a moment. ^proverbs-12-19
+19. Truthful lips endure forever,<br>the lying tongue, for only a moment. ^proverbs-12-19
 
-20 Deceit is in the heart of those who plot evil,<br>but those who counsel peace have joy. ^proverbs-12-20
+20. Deceit is in the heart of those who plot evil,<br>but those who counsel peace have joy. ^proverbs-12-20
 
-21 No harm befalls the just,<br>but the wicked are overwhelmed with misfortune. ^proverbs-12-21
+21. No harm befalls the just,<br>but the wicked are overwhelmed with misfortune. ^proverbs-12-21
 
-22 Lying lips are an abomination to the LORD,<br>but those who are truthful, his delight. ^proverbs-12-22
+22. Lying lips are an abomination to the LORD,<br>but those who are truthful, his delight. ^proverbs-12-22
 
-23 The shrewd conceal knowledge,<br>but the hearts of fools proclaim folly. ^proverbs-12-23
+23. The shrewd conceal knowledge,<br>but the hearts of fools proclaim folly. ^proverbs-12-23
 
-24 The diligent hand will govern,<br>but sloth makes for forced labor. ^proverbs-12-24
+24. The diligent hand will govern,<br>but sloth makes for forced labor. ^proverbs-12-24
 
-25 Worry weighs down the heart,<br>but a kind word gives it joy. ^proverbs-12-25
+25. Worry weighs down the heart,<br>but a kind word gives it joy. ^proverbs-12-25
 
-26 The just act as guides to their neighbors,<br>but the way of the wicked leads them astray. ^proverbs-12-26
+26. The just act as guides to their neighbors,<br>but the way of the wicked leads them astray. ^proverbs-12-26
 
-27 Sloth does not catch its prey,<br>but the wealth of the diligent is splendid. ^proverbs-12-27
+27. Sloth does not catch its prey,<br>but the wealth of the diligent is splendid. ^proverbs-12-27
 
-28 In the path of justice is life,<br>but the way of abomination leads to death. ^proverbs-12-28
+28. In the path of justice is life,<br>but the way of abomination leads to death. ^proverbs-12-28
 
 \* (12:1) Discipline in Proverbs is both doctrine and training. The path to wisdom includes obedience to teachers and parents, acceptance of the community’s traditions.
 

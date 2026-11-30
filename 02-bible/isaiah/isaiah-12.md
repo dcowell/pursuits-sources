@@ -22,17 +22,17 @@ description: Isaiah, Chapter 12
 
 ### Song of Thanksgiving
 
-1 On that day, you will say:<br>I give you thanks, O LORD;<br>though you have been angry with me,<br>your anger has abated, and you have consoled me. ^isaiah-12-1
+1. On that day, you will say:<br>I give you thanks, O LORD;<br>though you have been angry with me,<br>your anger has abated, and you have consoled me. ^isaiah-12-1
 
-2 God indeed is my salvation;<br>I am confident and unafraid.<br>For the LORD is my strength and my might,<br>and he has been my salvation. ^isaiah-12-2
+2. God indeed is my salvation;<br>I am confident and unafraid.<br>For the LORD is my strength and my might,<br>and he has been my salvation. ^isaiah-12-2
 
-3 With joy you will draw water<br>from the fountains of salvation, ^isaiah-12-3
+3. With joy you will draw water<br>from the fountains of salvation, ^isaiah-12-3
 
-4 And you will say on that day:<br>give thanks to the LORD, acclaim his name;<br>Among the nations make known his deeds,<br>proclaim how exalted is his name. ^isaiah-12-4
+4. And you will say on that day:<br>give thanks to the LORD, acclaim his name;<br>Among the nations make known his deeds,<br>proclaim how exalted is his name. ^isaiah-12-4
 
-5 Sing praise to the LORD for he has done glorious things;<br>let this be known throughout all the earth. ^isaiah-12-5
+5. Sing praise to the LORD for he has done glorious things;<br>let this be known throughout all the earth. ^isaiah-12-5
 
-6 Shout with exultation, City of Zion,<br>for great in your midst<br>is the Holy One of Israel! ^isaiah-12-6
+6. Shout with exultation, City of Zion,<br>for great in your midst<br>is the Holy One of Israel! ^isaiah-12-6
 
 \* (12:1] – [6) Israel’s thanksgiving to the Lord, expressed in language like that of the Psalms.
 

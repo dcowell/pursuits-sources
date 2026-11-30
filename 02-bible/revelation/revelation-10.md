@@ -22,27 +22,27 @@ description: Revelation, Chapter 10
 
 **The Angel with the Small Scroll.**
 
-1 Then I saw another mighty angel come down from heaven wrapped in a cloud, with a halo around his head; his face was like the sun and his feet were like pillars of fire. ^revelation-10-1
+1. Then I saw another mighty angel come down from heaven wrapped in a cloud, with a halo around his head; his face was like the sun and his feet were like pillars of fire. ^revelation-10-1
 
-2 In his hand he held a small scroll that had been opened. He placed his right foot on the sea and his left foot on the land, ^revelation-10-2
+2. In his hand he held a small scroll that had been opened. He placed his right foot on the sea and his left foot on the land, ^revelation-10-2
 
-3 and then he cried out in a loud voice as a lion roars. When he cried out, the seven thunders raised their voices, too. ^revelation-10-3
+3. and then he cried out in a loud voice as a lion roars. When he cried out, the seven thunders raised their voices, too. ^revelation-10-3
 
-4 When the seven thunders had spoken, I was about to write it down; but I heard a voice from heaven say, “Seal up what the seven thunders have spoken, but do not write it down.” ^revelation-10-4
+4. When the seven thunders had spoken, I was about to write it down; but I heard a voice from heaven say, “Seal up what the seven thunders have spoken, but do not write it down.” ^revelation-10-4
 
-5 Then the angel I saw standing on the sea and on the land raised his right hand to heaven ^revelation-10-5
+5. Then the angel I saw standing on the sea and on the land raised his right hand to heaven ^revelation-10-5
 
-6 and swore by the one who lives forever and ever, who created heaven and earth and sea and all that is in them, “There shall be no more delay. ^revelation-10-6
+6. and swore by the one who lives forever and ever, who created heaven and earth and sea and all that is in them, “There shall be no more delay. ^revelation-10-6
 
-7 At the time when you hear the seventh angel blow his trumpet, the mysterious plan of God shall be fulfilled, as he promised to his servants the prophets.” ^revelation-10-7
+7. At the time when you hear the seventh angel blow his trumpet, the mysterious plan of God shall be fulfilled, as he promised to his servants the prophets.” ^revelation-10-7
 
-8 Then the voice that I had heard from heaven spoke to me again and said, “Go, take the scroll that lies open in the hand of the angel who is standing on the sea and on the land.” ^revelation-10-8
+8. Then the voice that I had heard from heaven spoke to me again and said, “Go, take the scroll that lies open in the hand of the angel who is standing on the sea and on the land.” ^revelation-10-8
 
-9 So I went up to the angel and told him to give me the small scroll. He said to me, “Take and swallow it. It will turn your stomach sour, but in your mouth it will taste as sweet as honey.” ^revelation-10-9
+9. So I went up to the angel and told him to give me the small scroll. He said to me, “Take and swallow it. It will turn your stomach sour, but in your mouth it will taste as sweet as honey.” ^revelation-10-9
 
-10 I took the small scroll from the angel’s hand and swallowed it. In my mouth it was like sweet honey, but when I had eaten it, my stomach turned sour. ^revelation-10-10
+10. I took the small scroll from the angel’s hand and swallowed it. In my mouth it was like sweet honey, but when I had eaten it, my stomach turned sour. ^revelation-10-10
 
-11 Then someone said to me, “You must prophesy again about many peoples, nations, tongues, and kings.” ^revelation-10-11
+11. Then someone said to me, “You must prophesy again about many peoples, nations, tongues, and kings.” ^revelation-10-11
 
 \* (10:1] – [11:14) An interlude in two scenes ([Rv 10:1] – [11] and [Rv 11:1] – [14]) precedes the sounding of the seventh trumpet; cf. ([[revelation-07|Rv 7]]:1] – [17]. The first vision describes an angel astride sea and land like a colossus, with a small scroll open, the contents of which indicate that the end is imminent ([Rv 10]). The second vision is of the measuring of the temple and of two witnesses, whose martyrdom means that the kingdom of God is about to be inaugurated.
 

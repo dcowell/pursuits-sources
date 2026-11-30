@@ -20,117 +20,117 @@ description: Mark, Chapter 1
 
 ## Chapter 1
 
-1 The beginning of the gospel of Jesus Christ \[the Son of God\]. ^mark-01-1
+1. The beginning of the gospel of Jesus Christ \[the Son of God\]. ^mark-01-1
 
 **The Preaching of John the Baptist.**
 
-2 As it is written in Isaiah the prophet:<br>“Behold, I am sending my messenger ahead of you;<br>he will prepare your way. ^mark-01-2
+2. As it is written in Isaiah the prophet:<br>“Behold, I am sending my messenger ahead of you;<br>he will prepare your way. ^mark-01-2
 
-3 A voice of one crying out in the desert:<br>‘Prepare the way of the Lord,<br>make straight his paths.’” ^mark-01-3
+3. A voice of one crying out in the desert:<br>‘Prepare the way of the Lord,<br>make straight his paths.’” ^mark-01-3
 
-4 John \[the\] Baptist appeared in the desert proclaiming a baptism of repentance for the forgiveness of sins. ^mark-01-4
+4. John \[the\] Baptist appeared in the desert proclaiming a baptism of repentance for the forgiveness of sins. ^mark-01-4
 
-5 People of the whole Judean countryside and all the inhabitants of Jerusalem were going out to him and were being baptized by him in the Jordan River as they acknowledged their sins. ^mark-01-5
+5. People of the whole Judean countryside and all the inhabitants of Jerusalem were going out to him and were being baptized by him in the Jordan River as they acknowledged their sins. ^mark-01-5
 
-6 John was clothed in camel’s hair, with a leather belt around his waist. He fed on locusts and wild honey. ^mark-01-6
+6. John was clothed in camel’s hair, with a leather belt around his waist. He fed on locusts and wild honey. ^mark-01-6
 
-7 And this is what he proclaimed: “One mightier than I is coming after me. I am not worthy to stoop and loosen the thongs of his sandals. ^mark-01-7
+7. And this is what he proclaimed: “One mightier than I is coming after me. I am not worthy to stoop and loosen the thongs of his sandals. ^mark-01-7
 
-8 I have baptized you with water; he will baptize you with the holy Spirit.” ^mark-01-8
+8. I have baptized you with water; he will baptize you with the holy Spirit.” ^mark-01-8
 
 **The Baptism of Jesus.**
 
-9 It happened in those days that Jesus came from Nazareth of Galilee and was baptized in the Jordan by John. ^mark-01-9
+9. It happened in those days that Jesus came from Nazareth of Galilee and was baptized in the Jordan by John. ^mark-01-9
 
-10 On coming up out of the water he saw the heavens being torn open and the Spirit, like a dove, descending upon him. ^mark-01-10
+10. On coming up out of the water he saw the heavens being torn open and the Spirit, like a dove, descending upon him. ^mark-01-10
 
-11 And a voice came from the heavens, “You are my beloved Son; with you I am well pleased.” ^mark-01-11
+11. And a voice came from the heavens, “You are my beloved Son; with you I am well pleased.” ^mark-01-11
 
 **The Temptation of Jesus.**
 
-12 At once the Spirit drove him out into the desert, ^mark-01-12
+12. At once the Spirit drove him out into the desert, ^mark-01-12
 
-13 and he remained in the desert for forty days, tempted by Satan. He was among wild beasts, and the angels ministered to him. ^mark-01-13
+13. and he remained in the desert for forty days, tempted by Satan. He was among wild beasts, and the angels ministered to him. ^mark-01-13
 
 # Ii. the Mystery of Jesus
 
 **The Beginning of the Galilean Ministry.**
 
-14 After John had been arrested, Jesus came to Galilee proclaiming the gospel of God: ^mark-01-14
+14. After John had been arrested, Jesus came to Galilee proclaiming the gospel of God: ^mark-01-14
 
-15 “This is the time of fulfillment. The kingdom of God is at hand. Repent, and believe in the gospel.” ^mark-01-15
+15. “This is the time of fulfillment. The kingdom of God is at hand. Repent, and believe in the gospel.” ^mark-01-15
 
 **The Call of the First Disciples.**
 
-16 As he passed by the Sea of Galilee, he saw Simon and his brother Andrew casting their nets into the sea; they were fishermen. ^mark-01-16
+16. As he passed by the Sea of Galilee, he saw Simon and his brother Andrew casting their nets into the sea; they were fishermen. ^mark-01-16
 
-17 Jesus said to them, “Come after me, and I will make you fishers of men.” ^mark-01-17
+17. Jesus said to them, “Come after me, and I will make you fishers of men.” ^mark-01-17
 
-18 Then they abandoned their nets and followed him. ^mark-01-18
+18. Then they abandoned their nets and followed him. ^mark-01-18
 
-19 He walked along a little farther and saw James, the son of Zebedee, and his brother John. They too were in a boat mending their nets. ^mark-01-19
+19. He walked along a little farther and saw James, the son of Zebedee, and his brother John. They too were in a boat mending their nets. ^mark-01-19
 
-20 Then he called them. So they left their father Zebedee in the boat along with the hired men and followed him. ^mark-01-20
+20. Then he called them. So they left their father Zebedee in the boat along with the hired men and followed him. ^mark-01-20
 
 **The Cure of a Demoniac.**
 
-21 Then they came to Capernaum, and on the sabbath he entered the synagogue and taught. ^mark-01-21
+21. Then they came to Capernaum, and on the sabbath he entered the synagogue and taught. ^mark-01-21
 
-22 The people were astonished at his teaching, for he taught them as one having authority and not as the scribes. ^mark-01-22
+22. The people were astonished at his teaching, for he taught them as one having authority and not as the scribes. ^mark-01-22
 
-23 In their synagogue was a man with an unclean spirit; ^mark-01-23
+23. In their synagogue was a man with an unclean spirit; ^mark-01-23
 
-24 he cried out, “What have you to do with us, Jesus of Nazareth? Have you come to destroy us? I know who you are—the Holy One of God!” ^mark-01-24
+24. he cried out, “What have you to do with us, Jesus of Nazareth? Have you come to destroy us? I know who you are—the Holy One of God!” ^mark-01-24
 
-25 Jesus rebuked him and said, “Quiet! Come out of him!” ^mark-01-25
+25. Jesus rebuked him and said, “Quiet! Come out of him!” ^mark-01-25
 
-26 The unclean spirit convulsed him and with a loud cry came out of him. ^mark-01-26
+26. The unclean spirit convulsed him and with a loud cry came out of him. ^mark-01-26
 
-27 All were amazed and asked one another, “What is this? A new teaching with authority. He commands even the unclean spirits and they obey him.” ^mark-01-27
+27. All were amazed and asked one another, “What is this? A new teaching with authority. He commands even the unclean spirits and they obey him.” ^mark-01-27
 
-28 His fame spread everywhere throughout the whole region of Galilee. ^mark-01-28
+28. His fame spread everywhere throughout the whole region of Galilee. ^mark-01-28
 
 **The Cure of Simon’s Mother-in-Law.**
 
-29 On leaving the synagogue he entered the house of Simon and Andrew with James and John. ^mark-01-29
+29. On leaving the synagogue he entered the house of Simon and Andrew with James and John. ^mark-01-29
 
-30 Simon’s mother-in-law lay sick with a fever. They immediately told him about her. ^mark-01-30
+30. Simon’s mother-in-law lay sick with a fever. They immediately told him about her. ^mark-01-30
 
-31 He approached, grasped her hand, and helped her up. Then the fever left her and she waited on them. ^mark-01-31
+31. He approached, grasped her hand, and helped her up. Then the fever left her and she waited on them. ^mark-01-31
 
 **Other Healings.**
 
-32 When it was evening, after sunset, they brought to him all who were ill or possessed by demons. ^mark-01-32
+32. When it was evening, after sunset, they brought to him all who were ill or possessed by demons. ^mark-01-32
 
-33 The whole town was gathered at the door. ^mark-01-33
+33. The whole town was gathered at the door. ^mark-01-33
 
-34 He cured many who were sick with various diseases, and he drove out many demons, not permitting them to speak because they knew him. ^mark-01-34
+34. He cured many who were sick with various diseases, and he drove out many demons, not permitting them to speak because they knew him. ^mark-01-34
 
 **Jesus Leaves Capernaum.**
 
-35 Rising very early before dawn, he left and went off to a deserted place, where he prayed. ^mark-01-35
+35. Rising very early before dawn, he left and went off to a deserted place, where he prayed. ^mark-01-35
 
-36 Simon and those who were with him pursued him ^mark-01-36
+36. Simon and those who were with him pursued him ^mark-01-36
 
-37 and on finding him said, “Everyone is looking for you.” ^mark-01-37
+37. and on finding him said, “Everyone is looking for you.” ^mark-01-37
 
-38 He told them, “Let us go on to the nearby villages that I may preach there also. For this purpose have I come.” ^mark-01-38
+38. He told them, “Let us go on to the nearby villages that I may preach there also. For this purpose have I come.” ^mark-01-38
 
-39 So he went into their synagogues, preaching and driving out demons throughout the whole of Galilee. ^mark-01-39
+39. So he went into their synagogues, preaching and driving out demons throughout the whole of Galilee. ^mark-01-39
 
 **The Cleansing of a Leper.**
 
-40 A leper came to him \[and kneeling down\] begged him and said, “If you wish, you can make me clean.” ^mark-01-40
+40. A leper came to him \[and kneeling down\] begged him and said, “If you wish, you can make me clean.” ^mark-01-40
 
-41 Moved with pity, he stretched out his hand, touched him, and said to him, “I do will it. Be made clean.” ^mark-01-41
+41. Moved with pity, he stretched out his hand, touched him, and said to him, “I do will it. Be made clean.” ^mark-01-41
 
-42 The leprosy left him immediately, and he was made clean. ^mark-01-42
+42. The leprosy left him immediately, and he was made clean. ^mark-01-42
 
-43 Then, warning him sternly, he dismissed him at once. ^mark-01-43
+43. Then, warning him sternly, he dismissed him at once. ^mark-01-43
 
-44 Then he said to him, “See that you tell no one anything, but go, show yourself to the priest and offer for your cleansing what Moses prescribed; that will be proof for them.” ^mark-01-44
+44. Then he said to him, “See that you tell no one anything, but go, show yourself to the priest and offer for your cleansing what Moses prescribed; that will be proof for them.” ^mark-01-44
 
-45 The man went away and began to publicize the whole matter. He spread the report abroad so that it was impossible for Jesus to enter a town openly. He remained outside in deserted places, and people kept coming to him from everywhere. ^mark-01-45
+45. The man went away and began to publicize the whole matter. He spread the report abroad so that it was impossible for Jesus to enter a town openly. He remained outside in deserted places, and people kept coming to him from everywhere. ^mark-01-45
 
 \* (1:1] – [13) The prologue of the Gospel according to Mark begins with the title (([[mark-01|Mk 1]]:1]) followed by three events preparatory to Jesus’ preaching: (1) the appearance in the Judean wilderness of John, baptizer, preacher of repentance, and precursor of Jesus (([[mark-01|Mk 1]]:2] – [8]); (2) the baptism of Jesus, at which a voice from heaven acknowledges Jesus to be God’s Son, and the holy Spirit descends on him (([[mark-01|Mk 1]]:9] – [11]); (3) the temptation of Jesus by Satan (([[mark-01|Mk 1]]:12] – [13]).
 

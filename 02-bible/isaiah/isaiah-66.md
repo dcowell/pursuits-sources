@@ -22,57 +22,57 @@ description: Isaiah, Chapter 66
 
 ### True and False Worship
 
-1 Thus says the LORD:<br>The heavens are my throne,<br>the earth, my footstool.<br>What house can you build for me?<br>Where is the place of my rest? ^isaiah-66-1
+1. Thus says the LORD:<br>The heavens are my throne,<br>the earth, my footstool.<br>What house can you build for me?<br>Where is the place of my rest? ^isaiah-66-1
 
-2 My hand made all these things<br>when all of them came to be—oracle of the LORD.<br>This is the one whom I approve:<br>the afflicted one, crushed in spirit,<br>who trembles at my word. ^isaiah-66-2
+2. My hand made all these things<br>when all of them came to be—oracle of the LORD.<br>This is the one whom I approve:<br>the afflicted one, crushed in spirit,<br>who trembles at my word. ^isaiah-66-2
 
-3 The one slaughtering an ox, striking a man,<br>sacrificing a lamb, breaking a dog’s neck,<br>Making an offering of pig’s blood,<br>burning incense, honoring an idol—<br>These have chosen their own ways,<br>and taken pleasure in their own abominations. ^isaiah-66-3
+3. The one slaughtering an ox, striking a man,<br>sacrificing a lamb, breaking a dog’s neck,<br>Making an offering of pig’s blood,<br>burning incense, honoring an idol—<br>These have chosen their own ways,<br>and taken pleasure in their own abominations. ^isaiah-66-3
 
-4 I in turn will choose affliction for them<br>and bring upon them what they fear.<br>Because when I called, no one answered,<br>when I spoke, no one listened.<br>Because they did what was evil in my sight,<br>and things I do not delight in they chose, ^isaiah-66-4
+4. I in turn will choose affliction for them<br>and bring upon them what they fear.<br>Because when I called, no one answered,<br>when I spoke, no one listened.<br>Because they did what was evil in my sight,<br>and things I do not delight in they chose, ^isaiah-66-4
 
-5 Hear the word of the LORD,<br>you who tremble at his word!<br>Your kin who hate you<br>and cast you out because of my name say,<br>“May the LORD show his glory,<br>that we may see your joy”;<br>but they shall be put to shame. ^isaiah-66-5
+5. Hear the word of the LORD,<br>you who tremble at his word!<br>Your kin who hate you<br>and cast you out because of my name say,<br>“May the LORD show his glory,<br>that we may see your joy”;<br>but they shall be put to shame. ^isaiah-66-5
 
-6 A voice roaring from the city,<br>a voice from the temple;<br>The voice of the LORD<br>rendering recompense to his enemies! ^isaiah-66-6
+6. A voice roaring from the city,<br>a voice from the temple;<br>The voice of the LORD<br>rendering recompense to his enemies! ^isaiah-66-6
 
 ### Blessings of Prosperity and Consolation
 
-7 Before she is in labor,<br>she gives birth;<br>Before her pangs come upon her,<br>she delivers a male child. ^isaiah-66-7
+7. Before she is in labor,<br>she gives birth;<br>Before her pangs come upon her,<br>she delivers a male child. ^isaiah-66-7
 
-8 Who ever heard of such a thing,<br>or who ever saw the like?<br>Can a land be brought forth in one day,<br>or a nation be born in a single moment?<br>Yet Zion was scarcely in labor<br>when she bore her children. ^isaiah-66-8
+8. Who ever heard of such a thing,<br>or who ever saw the like?<br>Can a land be brought forth in one day,<br>or a nation be born in a single moment?<br>Yet Zion was scarcely in labor<br>when she bore her children. ^isaiah-66-8
 
-9 Shall I bring a mother to the point of birth,<br>and yet not let her child be born? says the LORD.<br>Or shall I who bring to birth<br>yet close her womb? says your God. ^isaiah-66-9
+9. Shall I bring a mother to the point of birth,<br>and yet not let her child be born? says the LORD.<br>Or shall I who bring to birth<br>yet close her womb? says your God. ^isaiah-66-9
 
-10 Rejoice with Jerusalem and be glad because of her,<br>all you who love her;<br>Rejoice with her in her joy,<br>all you who mourn over her— ^isaiah-66-10
+10. Rejoice with Jerusalem and be glad because of her,<br>all you who love her;<br>Rejoice with her in her joy,<br>all you who mourn over her— ^isaiah-66-10
 
-11 So that you may nurse and be satisfied<br>from her consoling breast;<br>That you may drink with delight<br>at her abundant breasts! ^isaiah-66-11
+11. So that you may nurse and be satisfied<br>from her consoling breast;<br>That you may drink with delight<br>at her abundant breasts! ^isaiah-66-11
 
-12 For thus says the LORD:<br>I will spread prosperity over her like a river,<br>like an overflowing torrent,<br>the wealth of nations.<br>You shall nurse, carried in her arms,<br>cradled upon her knees; ^isaiah-66-12
+12. For thus says the LORD:<br>I will spread prosperity over her like a river,<br>like an overflowing torrent,<br>the wealth of nations.<br>You shall nurse, carried in her arms,<br>cradled upon her knees; ^isaiah-66-12
 
-13 As a mother comforts her child,<br>so I will comfort you;<br>in Jerusalem you shall find your comfort. ^isaiah-66-13
+13. As a mother comforts her child,<br>so I will comfort you;<br>in Jerusalem you shall find your comfort. ^isaiah-66-13
 
-14 You will see and your heart shall exult,<br>and your bodies shall flourish like the grass;<br>The LORD’s power shall be revealed to his servants,<br>but to his enemies, his wrath. ^isaiah-66-14
+14. You will see and your heart shall exult,<br>and your bodies shall flourish like the grass;<br>The LORD’s power shall be revealed to his servants,<br>but to his enemies, his wrath. ^isaiah-66-14
 
-15 For see, the LORD will come in fire,<br>his chariots like the stormwind;<br>To wreak his anger in burning rage<br>and his rebuke in fiery flames. ^isaiah-66-15
+15. For see, the LORD will come in fire,<br>his chariots like the stormwind;<br>To wreak his anger in burning rage<br>and his rebuke in fiery flames. ^isaiah-66-15
 
-16 For with fire the LORD shall enter into judgment,<br>and, with his sword, against all flesh;<br>Those slain by the LORD shall be many. ^isaiah-66-16
+16. For with fire the LORD shall enter into judgment,<br>and, with his sword, against all flesh;<br>Those slain by the LORD shall be many. ^isaiah-66-16
 
-17 Those who sanctify and purify themselves to go into the gardens, following one who stands within, eating pig’s flesh, abominable things, and mice, shall all together come to an end, with their deeds and purposes—oracle of the LORD. ^isaiah-66-17
+17. Those who sanctify and purify themselves to go into the gardens, following one who stands within, eating pig’s flesh, abominable things, and mice, shall all together come to an end, with their deeds and purposes—oracle of the LORD. ^isaiah-66-17
 
 **God Gathers the Nations.**
 
-18 I am coming to gather all nations and tongues; they shall come and see my glory. ^isaiah-66-18
+18. I am coming to gather all nations and tongues; they shall come and see my glory. ^isaiah-66-18
 
-19 I will place a sign among them; from them I will send survivors to the nations: to Tarshish, Put and Lud, Mosoch, Tubal and Javan, to the distant coastlands which have never heard of my fame, or seen my glory; and they shall proclaim my glory among the nations. ^isaiah-66-19
+19. I will place a sign among them; from them I will send survivors to the nations: to Tarshish, Put and Lud, Mosoch, Tubal and Javan, to the distant coastlands which have never heard of my fame, or seen my glory; and they shall proclaim my glory among the nations. ^isaiah-66-19
 
-20 They shall bring all your kin from all the nations as an offering to the LORD, on horses and in chariots, in carts, upon mules and dromedaries, to Jerusalem, my holy mountain, says the LORD, just as the Israelites bring their grain offering in a clean vessel to the house of the LORD. ^isaiah-66-20
+20. They shall bring all your kin from all the nations as an offering to the LORD, on horses and in chariots, in carts, upon mules and dromedaries, to Jerusalem, my holy mountain, says the LORD, just as the Israelites bring their grain offering in a clean vessel to the house of the LORD. ^isaiah-66-20
 
-21 Some of these I will take as priests and Levites, says the LORD. ^isaiah-66-21
+21. Some of these I will take as priests and Levites, says the LORD. ^isaiah-66-21
 
-22 Just as the new heavens and the new earth<br>which I am making<br>Shall endure before me—oracle of the LORD —<br>so shall your descendants and your name endure. ^isaiah-66-22
+22. Just as the new heavens and the new earth<br>which I am making<br>Shall endure before me—oracle of the LORD —<br>so shall your descendants and your name endure. ^isaiah-66-22
 
-23 From new moon to new moon,<br>and from sabbath to sabbath,<br>All flesh shall come to worship<br>before me, says the LORD. ^isaiah-66-23
+23. From new moon to new moon,<br>and from sabbath to sabbath,<br>All flesh shall come to worship<br>before me, says the LORD. ^isaiah-66-23
 
-24 They shall go out and see the corpses<br>of the people who rebelled against me;<br>For their worm shall not die,<br>their fire shall not be extinguished;<br>and they shall be an abhorrence to all flesh. ^isaiah-66-24
+24. They shall go out and see the corpses<br>of the people who rebelled against me;<br>For their worm shall not die,<br>their fire shall not be extinguished;<br>and they shall be an abhorrence to all flesh. ^isaiah-66-24
 
 \* (66:1] – [2) The Lord rejects the abuses associated with Temple worship in order to emphasize his concern for the sincere worshiper.
 

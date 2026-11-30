@@ -20,93 +20,93 @@ description: 1 Chronicles, Chapter 16
 
 ## Chapter 16
 
-1 They brought in the ark of God and set it within the tent which David had pitched for it. Then they sacrificed burnt offerings and communion offerings to God. ^1-chronicles-16-1
+1. They brought in the ark of God and set it within the tent which David had pitched for it. Then they sacrificed burnt offerings and communion offerings to God. ^1-chronicles-16-1
 
-2 When David had finished sacrificing the burnt offerings and communion offerings, he blessed the people in the name of the LORD, ^1-chronicles-16-2
+2. When David had finished sacrificing the burnt offerings and communion offerings, he blessed the people in the name of the LORD, ^1-chronicles-16-2
 
-3 and distributed to every Israelite, to every man and every woman, a loaf of bread, a piece of meat, and a raisin cake. ^1-chronicles-16-3
+3. and distributed to every Israelite, to every man and every woman, a loaf of bread, a piece of meat, and a raisin cake. ^1-chronicles-16-3
 
 **David’s Directives for the Levites.**
 
-4 He then appointed certain Levites to minister before the ark of the LORD, to celebrate, thank, and praise the LORD, the God of Israel. ^1-chronicles-16-4
+4. He then appointed certain Levites to minister before the ark of the LORD, to celebrate, thank, and praise the LORD, the God of Israel. ^1-chronicles-16-4
 
-5 Asaph was their chief, and second to him were Zechariah, Uzziel, Shemiramoth, Jehiel, Mattithiah, Eliab, Benaiah, Obed-edom, and Jeiel. These were to play on harps and lyres, while Asaph was to sound the cymbals, ^1-chronicles-16-5
+5. Asaph was their chief, and second to him were Zechariah, Uzziel, Shemiramoth, Jehiel, Mattithiah, Eliab, Benaiah, Obed-edom, and Jeiel. These were to play on harps and lyres, while Asaph was to sound the cymbals, ^1-chronicles-16-5
 
-6 and the priests Benaiah and Jahaziel were to be the regular trumpeters before the ark of the covenant of God. ^1-chronicles-16-6
+6. and the priests Benaiah and Jahaziel were to be the regular trumpeters before the ark of the covenant of God. ^1-chronicles-16-6
 
-7 On that same day, David appointed Asaph and his brothers to sing for the first time these praises of the LORD: ^1-chronicles-16-7
+7. On that same day, David appointed Asaph and his brothers to sing for the first time these praises of the LORD: ^1-chronicles-16-7
 
-8 Give thanks to the LORD, invoke his name;<br>make known among the peoples his deeds. ^1-chronicles-16-8
+8. Give thanks to the LORD, invoke his name;<br>make known among the peoples his deeds. ^1-chronicles-16-8
 
-9 Sing praise, play music;<br>proclaim all his wondrous deeds. ^1-chronicles-16-9
+9. Sing praise, play music;<br>proclaim all his wondrous deeds. ^1-chronicles-16-9
 
-10 Glory in his holy name;<br>rejoice, O hearts that seek the LORD! ^1-chronicles-16-10
+10. Glory in his holy name;<br>rejoice, O hearts that seek the LORD! ^1-chronicles-16-10
 
-11 Rely on the mighty LORD;<br>constantly seek his face. ^1-chronicles-16-11
+11. Rely on the mighty LORD;<br>constantly seek his face. ^1-chronicles-16-11
 
-12 Recall the wondrous deeds he has done,<br>his signs, and his words of judgment, ^1-chronicles-16-12
+12. Recall the wondrous deeds he has done,<br>his signs, and his words of judgment, ^1-chronicles-16-12
 
-13 You sons of Israel, his servants,<br>offspring of Jacob, the chosen ones! ^1-chronicles-16-13
+13. You sons of Israel, his servants,<br>offspring of Jacob, the chosen ones! ^1-chronicles-16-13
 
-14 The LORD is our God;<br>who rules the whole earth. ^1-chronicles-16-14
+14. The LORD is our God;<br>who rules the whole earth. ^1-chronicles-16-14
 
-15 He remembers forever his covenant<br>the pact imposed for a thousand generations— ^1-chronicles-16-15
+15. He remembers forever his covenant<br>the pact imposed for a thousand generations— ^1-chronicles-16-15
 
-16 Which was made with [[abraham|Abraham]],<br>confirmed by oath to Isaac, ^1-chronicles-16-16
+16. Which was made with [[abraham|Abraham]],<br>confirmed by oath to Isaac, ^1-chronicles-16-16
 
-17 And ratified as binding for Jacob,<br>an everlasting covenant for Israel: ^1-chronicles-16-17
+17. And ratified as binding for Jacob,<br>an everlasting covenant for Israel: ^1-chronicles-16-17
 
-18 “To you will I give the land of Canaan,<br>your own allotted heritage.” ^1-chronicles-16-18
+18. “To you will I give the land of Canaan,<br>your own allotted heritage.” ^1-chronicles-16-18
 
-19 When they were few in number,<br>a handful, and strangers there, ^1-chronicles-16-19
+19. When they were few in number,<br>a handful, and strangers there, ^1-chronicles-16-19
 
-20 Wandering from nation to nation,<br>from one kingdom to another, ^1-chronicles-16-20
+20. Wandering from nation to nation,<br>from one kingdom to another, ^1-chronicles-16-20
 
-21 He let no one oppress them;<br>for their sake he rebuked kings: ^1-chronicles-16-21
+21. He let no one oppress them;<br>for their sake he rebuked kings: ^1-chronicles-16-21
 
-22 “Do not touch my anointed,<br>to my prophets do no harm.” ^1-chronicles-16-22
+22. “Do not touch my anointed,<br>to my prophets do no harm.” ^1-chronicles-16-22
 
-23 Sing to the LORD, all the earth,<br>announce his salvation, day after day. ^1-chronicles-16-23
+23. Sing to the LORD, all the earth,<br>announce his salvation, day after day. ^1-chronicles-16-23
 
-24 Tell his glory among the nations;<br>among all peoples, his wondrous deeds. ^1-chronicles-16-24
+24. Tell his glory among the nations;<br>among all peoples, his wondrous deeds. ^1-chronicles-16-24
 
-25 For great is the LORD and highly to be praised;<br>to be feared above all gods. ^1-chronicles-16-25
+25. For great is the LORD and highly to be praised;<br>to be feared above all gods. ^1-chronicles-16-25
 
-26 For the gods of the nations all do nothing,<br>but the LORD made the heavens. ^1-chronicles-16-26
+26. For the gods of the nations all do nothing,<br>but the LORD made the heavens. ^1-chronicles-16-26
 
-27 Splendor and majesty go before him;<br>power and rejoicing are in his holy place. ^1-chronicles-16-27
+27. Splendor and majesty go before him;<br>power and rejoicing are in his holy place. ^1-chronicles-16-27
 
-28 Give to the LORD, you families of nations,<br>give to the LORD glory and might; ^1-chronicles-16-28
+28. Give to the LORD, you families of nations,<br>give to the LORD glory and might; ^1-chronicles-16-28
 
-29 Give to the LORD the glory due his name!<br>Bring gifts, and come before him;<br>bow down to the LORD, splendid in holiness. ^1-chronicles-16-29
+29. Give to the LORD the glory due his name!<br>Bring gifts, and come before him;<br>bow down to the LORD, splendid in holiness. ^1-chronicles-16-29
 
-30 Tremble before him, all the earth;<br>the world will surely stand fast, never to be moved. ^1-chronicles-16-30
+30. Tremble before him, all the earth;<br>the world will surely stand fast, never to be moved. ^1-chronicles-16-30
 
-31 Let the heavens be glad and the earth rejoice;<br>let them say among the nations: The LORD is king. ^1-chronicles-16-31
+31. Let the heavens be glad and the earth rejoice;<br>let them say among the nations: The LORD is king. ^1-chronicles-16-31
 
-32 Let the sea and what fills it resound;<br>let the plains be joyful and all that is in them! ^1-chronicles-16-32
+32. Let the sea and what fills it resound;<br>let the plains be joyful and all that is in them! ^1-chronicles-16-32
 
-33 Then let all the trees of the forest exult<br>before the LORD, who comes,<br>who comes to rule the earth. ^1-chronicles-16-33
+33. Then let all the trees of the forest exult<br>before the LORD, who comes,<br>who comes to rule the earth. ^1-chronicles-16-33
 
-34 Give thanks to the LORD, who is good,<br>whose love endures forever; ^1-chronicles-16-34
+34. Give thanks to the LORD, who is good,<br>whose love endures forever; ^1-chronicles-16-34
 
-35 And say, “Save us, O God, our savior,<br>gather us and deliver us from among the nations,<br>That we may give thanks to your holy name<br>and glory in praising you.” ^1-chronicles-16-35
+35. And say, “Save us, O God, our savior,<br>gather us and deliver us from among the nations,<br>That we may give thanks to your holy name<br>and glory in praising you.” ^1-chronicles-16-35
 
-36 Blessed be the LORD, the God of Israel,<br>from everlasting to everlasting!<br>Let all the people say, Amen! Hallelujah. ^1-chronicles-16-36
+36. Blessed be the LORD, the God of Israel,<br>from everlasting to everlasting!<br>Let all the people say, Amen! Hallelujah. ^1-chronicles-16-36
 
-37 Then David left Asaph and his brothers there before the ark of the covenant of the LORD to minister before the ark regularly according to the daily ritual; ^1-chronicles-16-37
+37. Then David left Asaph and his brothers there before the ark of the covenant of the LORD to minister before the ark regularly according to the daily ritual; ^1-chronicles-16-37
 
-38 he also left there Obed-edom and sixty-eight of his brothers, including Obed-edom, son of Jeduthun, and Hosah, to be gatekeepers. ^1-chronicles-16-38
+38. he also left there Obed-edom and sixty-eight of his brothers, including Obed-edom, son of Jeduthun, and Hosah, to be gatekeepers. ^1-chronicles-16-38
 
-39 But the priest Zadok and his priestly brothers he left before the tabernacle of the LORD on the high place at Gibeon, ^1-chronicles-16-39
+39. But the priest Zadok and his priestly brothers he left before the tabernacle of the LORD on the high place at Gibeon, ^1-chronicles-16-39
 
-40 to make burnt offerings to the LORD on the altar for burnt offerings regularly, morning and evening, and to do all that is written in the law of the LORD which he commanded Israel. ^1-chronicles-16-40
+40. to make burnt offerings to the LORD on the altar for burnt offerings regularly, morning and evening, and to do all that is written in the law of the LORD which he commanded Israel. ^1-chronicles-16-40
 
-41 With them were Heman and Jeduthun and the others who were chosen and designated by name to give thanks to the LORD, “whose love endures forever,” ^1-chronicles-16-41
+41. With them were Heman and Jeduthun and the others who were chosen and designated by name to give thanks to the LORD, “whose love endures forever,” ^1-chronicles-16-41
 
-42 with trumpets and cymbals for accompaniment, and instruments for sacred song. The sons of Jeduthun kept the gate. ^1-chronicles-16-42
+42. with trumpets and cymbals for accompaniment, and instruments for sacred song. The sons of Jeduthun kept the gate. ^1-chronicles-16-42
 
-43 Then all the people departed, each to their own homes, and David returned to bless his household. ^1-chronicles-16-43
+43. Then all the people departed, each to their own homes, and David returned to bless his household. ^1-chronicles-16-43
 
 \* \[[16:8] – [36]\] A hymn composed of parts of several psalms: vv. [8] – [22] = [Ps 105:1] – [15]; vv. [23] – [33] = [Ps 96:1] – [13]; vv. [34] – [36] = [Ps 106:1], [47] – [48]. There are minor textual variants between this hymn and the psalms it is drawn from.
 

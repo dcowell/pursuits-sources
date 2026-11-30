@@ -22,57 +22,57 @@ description: 1 Corinthians, Chapter 16
 
 **The Collection.**
 
-1 Now in regard to the collection for the holy ones, you also should do as I ordered the churches of Galatia. ^1-corinthians-16-1
+1. Now in regard to the collection for the holy ones, you also should do as I ordered the churches of Galatia. ^1-corinthians-16-1
 
-2 On the first day of the week each of you should set aside and save whatever one can afford, so that collections will not be going on when I come. ^1-corinthians-16-2
+2. On the first day of the week each of you should set aside and save whatever one can afford, so that collections will not be going on when I come. ^1-corinthians-16-2
 
-3 And when I arrive, I shall send those whom you have approved with letters of recommendation to take your gracious gift to Jerusalem. ^1-corinthians-16-3
+3. And when I arrive, I shall send those whom you have approved with letters of recommendation to take your gracious gift to Jerusalem. ^1-corinthians-16-3
 
-4 If it seems fitting that I should go also, they will go with me. ^1-corinthians-16-4
+4. If it seems fitting that I should go also, they will go with me. ^1-corinthians-16-4
 
 **Paul’s Travel Plans.**
 
-5 I shall come to you after I pass through Macedonia (for I am going to pass through Macedonia), ^1-corinthians-16-5
+5. I shall come to you after I pass through Macedonia (for I am going to pass through Macedonia), ^1-corinthians-16-5
 
-6 and perhaps I shall stay or even spend the winter with you, so that you may send me on my way wherever I may go. ^1-corinthians-16-6
+6. and perhaps I shall stay or even spend the winter with you, so that you may send me on my way wherever I may go. ^1-corinthians-16-6
 
-7 For I do not wish to see you now just in passing, but I hope to spend some time with you, if the Lord permits. ^1-corinthians-16-7
+7. For I do not wish to see you now just in passing, but I hope to spend some time with you, if the Lord permits. ^1-corinthians-16-7
 
-8 I shall stay in Ephesus until Pentecost, ^1-corinthians-16-8
+8. I shall stay in Ephesus until Pentecost, ^1-corinthians-16-8
 
-9 because a door has opened for me wide and productive for work, but there are many opponents. ^1-corinthians-16-9
+9. because a door has opened for me wide and productive for work, but there are many opponents. ^1-corinthians-16-9
 
-10 If Timothy comes, see that he is without fear in your company, for he is doing the work of the Lord just as I am. ^1-corinthians-16-10
+10. If Timothy comes, see that he is without fear in your company, for he is doing the work of the Lord just as I am. ^1-corinthians-16-10
 
-11 Therefore no one should disdain him. Rather, send him on his way in peace that he may come to me, for I am expecting him with the brothers. ^1-corinthians-16-11
+11. Therefore no one should disdain him. Rather, send him on his way in peace that he may come to me, for I am expecting him with the brothers. ^1-corinthians-16-11
 
-12 Now in regard to our brother Apollos, I urged him strongly to go to you with the brothers, but it was not at all his will that he go now. He will go when he has an opportunity. ^1-corinthians-16-12
+12. Now in regard to our brother Apollos, I urged him strongly to go to you with the brothers, but it was not at all his will that he go now. He will go when he has an opportunity. ^1-corinthians-16-12
 
 **Exhortation and Greetings.**
 
-13 Be on your guard, stand firm in the faith, be courageous, be strong. ^1-corinthians-16-13
+13. Be on your guard, stand firm in the faith, be courageous, be strong. ^1-corinthians-16-13
 
-14 Your every act should be done with love. ^1-corinthians-16-14
+14. Your every act should be done with love. ^1-corinthians-16-14
 
-15 I urge you, brothers—you know that the household of Stephanas is the firstfruits of Achaia and that they have devoted themselves to the service of the holy ones— ^1-corinthians-16-15
+15. I urge you, brothers—you know that the household of Stephanas is the firstfruits of Achaia and that they have devoted themselves to the service of the holy ones— ^1-corinthians-16-15
 
-16 be subordinate to such people and to everyone who works and toils with them. ^1-corinthians-16-16
+16. be subordinate to such people and to everyone who works and toils with them. ^1-corinthians-16-16
 
-17 I rejoice in the arrival of Stephanas, Fortunatus, and Achaicus, because they made up for your absence, ^1-corinthians-16-17
+17. I rejoice in the arrival of Stephanas, Fortunatus, and Achaicus, because they made up for your absence, ^1-corinthians-16-17
 
-18 for they refreshed my spirit as well as yours. So give recognition to such people. ^1-corinthians-16-18
+18. for they refreshed my spirit as well as yours. So give recognition to such people. ^1-corinthians-16-18
 
-19 The churches of Asia send you greetings. Aquila and Prisca together with the church at their house send you many greetings in the Lord. ^1-corinthians-16-19
+19. The churches of Asia send you greetings. Aquila and Prisca together with the church at their house send you many greetings in the Lord. ^1-corinthians-16-19
 
-20 All the brothers greet you. Greet one another with a holy kiss. ^1-corinthians-16-20
+20. All the brothers greet you. Greet one another with a holy kiss. ^1-corinthians-16-20
 
-21 I, Paul, write you this greeting in my own hand. ^1-corinthians-16-21
+21. I, Paul, write you this greeting in my own hand. ^1-corinthians-16-21
 
-22 If anyone does not love the Lord, let him be accursed.*Marana tha*. ^1-corinthians-16-22
+22. If anyone does not love the Lord, let him be accursed.*Marana tha*. ^1-corinthians-16-22
 
-23 The grace of the Lord Jesus be with you. ^1-corinthians-16-23
+23. The grace of the Lord Jesus be with you. ^1-corinthians-16-23
 
-24 My love to all of you in Christ Jesus. ^1-corinthians-16-24
+24. My love to all of you in Christ Jesus. ^1-corinthians-16-24
 
 \* (16:1] – [4) This paragraph contains our earliest evidence for a project that became a major undertaking of Paul’s ministry. The collection for the church at Jerusalem was a symbol in his mind for the unity of Jewish and Gentile Christianity. Cf. [Gal 2:10]; [Rom 15:25] – [29]; [2 Cor 8] – [9] and the notes to this last passage.
 

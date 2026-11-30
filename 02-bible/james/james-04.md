@@ -22,41 +22,41 @@ description: James, Chapter 4
 
 **Causes of Division.**
 
-1 Where do the wars and where do the conflicts among you come from? Is it not from your passions that make war within your members? ^james-04-1
+1. Where do the wars and where do the conflicts among you come from? Is it not from your passions that make war within your members? ^james-04-1
 
-2 You covet but do not possess. You kill and envy but you cannot obtain; you fight and wage war. You do not possess because you do not ask. ^james-04-2
+2. You covet but do not possess. You kill and envy but you cannot obtain; you fight and wage war. You do not possess because you do not ask. ^james-04-2
 
-3 You ask but do not receive, because you ask wrongly, to spend it on your passions. ^james-04-3
+3. You ask but do not receive, because you ask wrongly, to spend it on your passions. ^james-04-3
 
-4 Adulterers! Do you not know that to be a lover of the world means enmity with God? Therefore, whoever wants to be a lover of the world makes himself an enemy of God. ^james-04-4
+4. Adulterers! Do you not know that to be a lover of the world means enmity with God? Therefore, whoever wants to be a lover of the world makes himself an enemy of God. ^james-04-4
 
-5 Or do you suppose that the scripture speaks without meaning when it says, “The spirit that he has made to dwell in us tends toward jealousy”? ^james-04-5
+5. Or do you suppose that the scripture speaks without meaning when it says, “The spirit that he has made to dwell in us tends toward jealousy”? ^james-04-5
 
-6 But he bestows a greater grace; therefore, it says:<br>“God resists the proud,<br>but gives grace to the humble.” ^james-04-6
+6. But he bestows a greater grace; therefore, it says:<br>“God resists the proud,<br>but gives grace to the humble.” ^james-04-6
 
-7 So submit yourselves to God. Resist the devil, and he will flee from you. ^james-04-7
+7. So submit yourselves to God. Resist the devil, and he will flee from you. ^james-04-7
 
-8 Draw near to God, and he will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you of two minds. ^james-04-8
+8. Draw near to God, and he will draw near to you. Cleanse your hands, you sinners, and purify your hearts, you of two minds. ^james-04-8
 
-9 Begin to lament, to mourn, to weep. Let your laughter be turned into mourning and your joy into dejection. ^james-04-9
+9. Begin to lament, to mourn, to weep. Let your laughter be turned into mourning and your joy into dejection. ^james-04-9
 
-10 Humble yourselves before the Lord and he will exalt you. ^james-04-10
+10. Humble yourselves before the Lord and he will exalt you. ^james-04-10
 
-11 Do not speak evil of one another, brothers. Whoever speaks evil of a brother or judges his brother speaks evil of the law and judges the law. If you judge the law, you are not a doer of the law but a judge. ^james-04-11
+11. Do not speak evil of one another, brothers. Whoever speaks evil of a brother or judges his brother speaks evil of the law and judges the law. If you judge the law, you are not a doer of the law but a judge. ^james-04-11
 
-12 There is one lawgiver and judge who is able to save or to destroy. Who then are you to judge your neighbor? ^james-04-12
+12. There is one lawgiver and judge who is able to save or to destroy. Who then are you to judge your neighbor? ^james-04-12
 
 **Warning against Presumption.**
 
-13 Come now, you who say, “Today or tomorrow we shall go into such and such a town, spend a year there doing business, and make a profit”— ^james-04-13
+13. Come now, you who say, “Today or tomorrow we shall go into such and such a town, spend a year there doing business, and make a profit”— ^james-04-13
 
-14 you have no idea what your life will be like tomorrow. You are a puff of smoke that appears briefly and then disappears. ^james-04-14
+14. you have no idea what your life will be like tomorrow. You are a puff of smoke that appears briefly and then disappears. ^james-04-14
 
-15 Instead you should say, “If the Lord wills it, we shall live to do this or that.” ^james-04-15
+15. Instead you should say, “If the Lord wills it, we shall live to do this or that.” ^james-04-15
 
-16 But now you are boasting in your arrogance. All such boasting is evil. ^james-04-16
+16. But now you are boasting in your arrogance. All such boasting is evil. ^james-04-16
 
-17 So for one who knows the right thing to do and does not do it, it is a sin. ^james-04-17
+17. So for one who knows the right thing to do and does not do it, it is a sin. ^james-04-17
 
 \* \[[4:1] – [12) The concern here is with the origin of conflicts in the Christian community. These are occasioned by love of the world, which means enmity with God ([4]). Further, the conflicts are bound up with failure to pray properly (cf. ([[matthew-07|Mt 7]]:7] – [11]; [Jn 14:13]; [15:7]; [16:23]), that is, not asking God at all or using God’s kindness only for one’s pleasure ([Jas 4:2] – [3]). In contrast, the proper dispositions are submission to God, repentance, humility, and resistance to evil ([Jas 4:7] – [10]).
 

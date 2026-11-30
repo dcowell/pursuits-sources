@@ -22,65 +22,65 @@ description: 1 Peter, Chapter 1
 
 **Greeting.**
 
-1 Peter, an apostle of Jesus Christ, to the chosen sojourners of the dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia, ^1-peter-01-1
+1. Peter, an apostle of Jesus Christ, to the chosen sojourners of the dispersion in Pontus, Galatia, Cappadocia, Asia, and Bithynia, ^1-peter-01-1
 
-2 in the foreknowledge of God the Father, through sanctification by the Spirit, for obedience and sprinkling with the blood of Jesus Christ: may grace and peace be yours in abundance. ^1-peter-01-2
+2. in the foreknowledge of God the Father, through sanctification by the Spirit, for obedience and sprinkling with the blood of Jesus Christ: may grace and peace be yours in abundance. ^1-peter-01-2
 
 # Ii. the Gift and Call of God in Baptism
 
 **Blessing.**
 
-3 Blessed be the God and Father of our Lord Jesus Christ, who in his great mercy gave us a new birth to a living hope through the resurrection of Jesus Christ from the dead, ^1-peter-01-3
+3. Blessed be the God and Father of our Lord Jesus Christ, who in his great mercy gave us a new birth to a living hope through the resurrection of Jesus Christ from the dead, ^1-peter-01-3
 
-4 to an inheritance that is imperishable, undefiled, and unfading, kept in heaven for you ^1-peter-01-4
+4. to an inheritance that is imperishable, undefiled, and unfading, kept in heaven for you ^1-peter-01-4
 
-5 who by the power of God are safeguarded through faith, to a salvation that is ready to be revealed in the final time. ^1-peter-01-5
+5. who by the power of God are safeguarded through faith, to a salvation that is ready to be revealed in the final time. ^1-peter-01-5
 
-6 In this you rejoice, although now for a little while you may have to suffer through various trials, ^1-peter-01-6
+6. In this you rejoice, although now for a little while you may have to suffer through various trials, ^1-peter-01-6
 
-7 so that the genuineness of your faith, more precious than gold that is perishable even though tested by fire, may prove to be for praise, glory, and honor at the revelation of Jesus Christ. ^1-peter-01-7
+7. so that the genuineness of your faith, more precious than gold that is perishable even though tested by fire, may prove to be for praise, glory, and honor at the revelation of Jesus Christ. ^1-peter-01-7
 
-8 Although you have not seen him you love him; even though you do not see him now yet believe in him, you rejoice with an indescribable and glorious joy, ^1-peter-01-8
+8. Although you have not seen him you love him; even though you do not see him now yet believe in him, you rejoice with an indescribable and glorious joy, ^1-peter-01-8
 
-9 as you attain the goal of \[your\] faith, the salvation of your souls. ^1-peter-01-9
+9. as you attain the goal of \[your\] faith, the salvation of your souls. ^1-peter-01-9
 
-10 Concerning this salvation, prophets who prophesied about the grace that was to be yours searched and investigated it, ^1-peter-01-10
+10. Concerning this salvation, prophets who prophesied about the grace that was to be yours searched and investigated it, ^1-peter-01-10
 
-11 investigating the time and circumstances that the Spirit of Christ within them indicated when it testified in advance to the sufferings destined for Christ and the glories to follow them. ^1-peter-01-11
+11. investigating the time and circumstances that the Spirit of Christ within them indicated when it testified in advance to the sufferings destined for Christ and the glories to follow them. ^1-peter-01-11
 
-12 It was revealed to them that they were serving not themselves but you with regard to the things that have now been announced to you by those who preached the good news to you \[through\] the holy Spirit sent from heaven, things into which angels longed to look. ^1-peter-01-12
+12. It was revealed to them that they were serving not themselves but you with regard to the things that have now been announced to you by those who preached the good news to you \[through\] the holy Spirit sent from heaven, things into which angels longed to look. ^1-peter-01-12
 
 **Obedience.**
 
-13 Therefore, gird up the loins of your mind, live soberly, and set your hopes completely on the grace to be brought to you at the revelation of Jesus Christ. ^1-peter-01-13
+13. Therefore, gird up the loins of your mind, live soberly, and set your hopes completely on the grace to be brought to you at the revelation of Jesus Christ. ^1-peter-01-13
 
-14 Like obedient children, do not act in compliance with the desires of your former ignorance ^1-peter-01-14
+14. Like obedient children, do not act in compliance with the desires of your former ignorance ^1-peter-01-14
 
-15 but, as he who called you is holy, be holy yourselves in every aspect of your conduct, ^1-peter-01-15
+15. but, as he who called you is holy, be holy yourselves in every aspect of your conduct, ^1-peter-01-15
 
-16 for it is written, “Be holy because I \[am\] holy.” ^1-peter-01-16
+16. for it is written, “Be holy because I \[am\] holy.” ^1-peter-01-16
 
 **Reverence.**
 
-17 Now if you invoke as Father him who judges impartially according to each one’s works, conduct yourselves with reverence during the time of your sojourning, ^1-peter-01-17
+17. Now if you invoke as Father him who judges impartially according to each one’s works, conduct yourselves with reverence during the time of your sojourning, ^1-peter-01-17
 
-18 realizing that you were ransomed from your futile conduct, handed on by your ancestors, not with perishable things like silver or gold ^1-peter-01-18
+18. realizing that you were ransomed from your futile conduct, handed on by your ancestors, not with perishable things like silver or gold ^1-peter-01-18
 
-19 but with the precious blood of Christ as of a spotless unblemished lamb. ^1-peter-01-19
+19. but with the precious blood of Christ as of a spotless unblemished lamb. ^1-peter-01-19
 
-20 He was known before the foundation of the world but revealed in the final time for you, ^1-peter-01-20
+20. He was known before the foundation of the world but revealed in the final time for you, ^1-peter-01-20
 
-21 who through him believe in God who raised him from the dead and gave him glory, so that your faith and hope are in God. ^1-peter-01-21
+21. who through him believe in God who raised him from the dead and gave him glory, so that your faith and hope are in God. ^1-peter-01-21
 
 **Mutual Love.**
 
-22 Since you have purified yourselves by obedience to the truth for sincere mutual love, love one another intensely from a \[pure\] heart. ^1-peter-01-22
+22. Since you have purified yourselves by obedience to the truth for sincere mutual love, love one another intensely from a \[pure\] heart. ^1-peter-01-22
 
-23 You have been born anew, not from perishable but from imperishable seed, through the living and abiding word of God, ^1-peter-01-23
+23. You have been born anew, not from perishable but from imperishable seed, through the living and abiding word of God, ^1-peter-01-23
 
-24 for:<br>“All flesh is like grass,<br>and all its glory like the flower of the field;<br>the grass withers,<br>and the flower wilts; ^1-peter-01-24
+24. for:<br>“All flesh is like grass,<br>and all its glory like the flower of the field;<br>the grass withers,<br>and the flower wilts; ^1-peter-01-24
 
-25 but the word of the Lord remains forever.”<br>This is the word that has been proclaimed to you. ^1-peter-01-25
+25. but the word of the Lord remains forever.”<br>This is the word that has been proclaimed to you. ^1-peter-01-25
 
 \* (1:1] – [2) The introductory formula names Peter as the writer (but see Introduction). In his comments to the presbyters ([1 Pt 5:1]), the author calls himself a “fellow presbyter.” He addresses himself to the Gentile converts of Asia Minor. Their privileged status as a chosen and sanctified people makes them worthy of God’s grace and peace. In contrast is their actual existence as aliens and sojourners, scattered among pagans, far from their true country.
 

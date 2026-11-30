@@ -22,57 +22,57 @@ description: John, Chapter 17
 
 **The Prayer of Jesus.**
 
-1 When Jesus had said this, he raised his eyes to heaven and said, “Father, the hour has come. Give glory to your son, so that your son may glorify you, ^john-17-1
+1. When Jesus had said this, he raised his eyes to heaven and said, “Father, the hour has come. Give glory to your son, so that your son may glorify you, ^john-17-1
 
-2 just as you gave him authority over all people, so that he may give eternal life to all you gave him. ^john-17-2
+2. just as you gave him authority over all people, so that he may give eternal life to all you gave him. ^john-17-2
 
-3 Now this is eternal life, that they should know you, the only true God, and the one whom you sent, Jesus Christ. ^john-17-3
+3. Now this is eternal life, that they should know you, the only true God, and the one whom you sent, Jesus Christ. ^john-17-3
 
-4 I glorified you on earth by accomplishing the work that you gave me to do. ^john-17-4
+4. I glorified you on earth by accomplishing the work that you gave me to do. ^john-17-4
 
-5 Now glorify me, Father, with you, with the glory that I had with you before the world began. ^john-17-5
+5. Now glorify me, Father, with you, with the glory that I had with you before the world began. ^john-17-5
 
-6 “I revealed your name to those whom you gave me out of the world. They belonged to you, and you gave them to me, and they have kept your word. ^john-17-6
+6. “I revealed your name to those whom you gave me out of the world. They belonged to you, and you gave them to me, and they have kept your word. ^john-17-6
 
-7 Now they know that everything you gave me is from you, ^john-17-7
+7. Now they know that everything you gave me is from you, ^john-17-7
 
-8 because the words you gave to me I have given to them, and they accepted them and truly understood that I came from you, and they have believed that you sent me. ^john-17-8
+8. because the words you gave to me I have given to them, and they accepted them and truly understood that I came from you, and they have believed that you sent me. ^john-17-8
 
-9 I pray for them. I do not pray for the world but for the ones you have given me, because they are yours, ^john-17-9
+9. I pray for them. I do not pray for the world but for the ones you have given me, because they are yours, ^john-17-9
 
-10 and everything of mine is yours and everything of yours is mine, and I have been glorified in them. ^john-17-10
+10. and everything of mine is yours and everything of yours is mine, and I have been glorified in them. ^john-17-10
 
-11 And now I will no longer be in the world, but they are in the world, while I am coming to you. Holy Father, keep them in your name that you have given me, so that they may be one just as we are. ^john-17-11
+11. And now I will no longer be in the world, but they are in the world, while I am coming to you. Holy Father, keep them in your name that you have given me, so that they may be one just as we are. ^john-17-11
 
-12 When I was with them I protected them in your name that you gave me, and I guarded them, and none of them was lost except the son of destruction, in order that the scripture might be fulfilled. ^john-17-12
+12. When I was with them I protected them in your name that you gave me, and I guarded them, and none of them was lost except the son of destruction, in order that the scripture might be fulfilled. ^john-17-12
 
-13 But now I am coming to you. I speak this in the world so that they may share my joy completely. ^john-17-13
+13. But now I am coming to you. I speak this in the world so that they may share my joy completely. ^john-17-13
 
-14 I gave them your word, and the world hated them, because they do not belong to the world any more than I belong to the world. ^john-17-14
+14. I gave them your word, and the world hated them, because they do not belong to the world any more than I belong to the world. ^john-17-14
 
-15 I do not ask that you take them out of the world but that you keep them from the evil one. ^john-17-15
+15. I do not ask that you take them out of the world but that you keep them from the evil one. ^john-17-15
 
-16 They do not belong to the world any more than I belong to the world. ^john-17-16
+16. They do not belong to the world any more than I belong to the world. ^john-17-16
 
-17 Consecrate them in the truth. Your word is truth. ^john-17-17
+17. Consecrate them in the truth. Your word is truth. ^john-17-17
 
-18 As you sent me into the world, so I sent them into the world. ^john-17-18
+18. As you sent me into the world, so I sent them into the world. ^john-17-18
 
-19 And I consecrate myself for them, so that they also may be consecrated in truth. ^john-17-19
+19. And I consecrate myself for them, so that they also may be consecrated in truth. ^john-17-19
 
-20 “I pray not only for them, but also for those who will believe in me through their word, ^john-17-20
+20. “I pray not only for them, but also for those who will believe in me through their word, ^john-17-20
 
-21 so that they may all be one, as you, Father, are in me and I in you, that they also may be in us, that the world may believe that you sent me. ^john-17-21
+21. so that they may all be one, as you, Father, are in me and I in you, that they also may be in us, that the world may believe that you sent me. ^john-17-21
 
-22 And I have given them the glory you gave me, so that they may be one, as we are one, ^john-17-22
+22. And I have given them the glory you gave me, so that they may be one, as we are one, ^john-17-22
 
-23 I in them and you in me, that they may be brought to perfection as one, that the world may know that you sent me, and that you loved them even as you loved me. ^john-17-23
+23. I in them and you in me, that they may be brought to perfection as one, that the world may know that you sent me, and that you loved them even as you loved me. ^john-17-23
 
-24 Father, they are your gift to me. I wish that where I am they also may be with me, that they may see my glory that you gave me, because you loved me before the foundation of the world. ^john-17-24
+24. Father, they are your gift to me. I wish that where I am they also may be with me, that they may see my glory that you gave me, because you loved me before the foundation of the world. ^john-17-24
 
-25 Righteous Father, the world also does not know you, but I know you, and they know that you sent me. ^john-17-25
+25. Righteous Father, the world also does not know you, but I know you, and they know that you sent me. ^john-17-25
 
-26 I made known to them your name and I will make it known, that the love with which you loved me may be in them and I in them.” ^john-17-26
+26. I made known to them your name and I will make it known, that the love with which you loved me may be in them and I in them.” ^john-17-26
 
 ---
 

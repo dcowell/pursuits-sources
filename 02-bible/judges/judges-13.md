@@ -22,55 +22,55 @@ description: Judges, Chapter 13
 
 **The Birth of Samson.**
 
-1 The Israelites again did what was evil in the sight of the LORD, who therefore delivered them into the power of the Philistines for forty years. ^judges-13-1
+1. The Israelites again did what was evil in the sight of the LORD, who therefore delivered them into the power of the Philistines for forty years. ^judges-13-1
 
-2 There was a certain man from Zorah, of the clan of the Danites, whose name was Manoah. His wife was barren and had borne no children. ^judges-13-2
+2. There was a certain man from Zorah, of the clan of the Danites, whose name was Manoah. His wife was barren and had borne no children. ^judges-13-2
 
-3 An angel of the LORD appeared to the woman and said to her: Though you are barren and have had no children, you will conceive and bear a son. ^judges-13-3
+3. An angel of the LORD appeared to the woman and said to her: Though you are barren and have had no children, you will conceive and bear a son. ^judges-13-3
 
-4 Now, then, be careful to drink no wine or beer and to eat nothing unclean, ^judges-13-4
+4. Now, then, be careful to drink no wine or beer and to eat nothing unclean, ^judges-13-4
 
-5 for you will conceive and bear a son. No razor shall touch his head, for the boy is to be a nazirite for God from the womb. It is he who will begin to save Israel from the power of the Philistines. ^judges-13-5
+5. for you will conceive and bear a son. No razor shall touch his head, for the boy is to be a nazirite for God from the womb. It is he who will begin to save Israel from the power of the Philistines. ^judges-13-5
 
-6 The woman went and told her husband, “A man of God came to me; he had the appearance of an angel of God, fearsome indeed. I did not ask him where he came from, nor did he tell me his name. ^judges-13-6
+6. The woman went and told her husband, “A man of God came to me; he had the appearance of an angel of God, fearsome indeed. I did not ask him where he came from, nor did he tell me his name. ^judges-13-6
 
-7 But he said to me, ‘You will conceive and bear a son. So drink no wine or beer, and eat nothing unclean. For the boy shall be a nazirite for God from the womb, until the day of his death.’” ^judges-13-7
+7. But he said to me, ‘You will conceive and bear a son. So drink no wine or beer, and eat nothing unclean. For the boy shall be a nazirite for God from the womb, until the day of his death.’” ^judges-13-7
 
-8 Manoah then prayed to the LORD. “Please, my Lord,” he said, “may the man of God whom you sent return to us to teach us what to do for the boy who is to be born.” ^judges-13-8
+8. Manoah then prayed to the LORD. “Please, my Lord,” he said, “may the man of God whom you sent return to us to teach us what to do for the boy who is to be born.” ^judges-13-8
 
-9 God heard the prayer of Manoah, and the angel of God came again to the woman as she was sitting in the field; but her husband Manoah was not with her. ^judges-13-9
+9. God heard the prayer of Manoah, and the angel of God came again to the woman as she was sitting in the field; but her husband Manoah was not with her. ^judges-13-9
 
-10 The woman ran quickly and told her husband. “The man who came to me the other day has appeared to me,” she said to him; ^judges-13-10
+10. The woman ran quickly and told her husband. “The man who came to me the other day has appeared to me,” she said to him; ^judges-13-10
 
-11 so Manoah got up and followed his wife. When he reached the man, he said to him, “Are you the one who spoke to my wife?” I am, he answered. ^judges-13-11
+11. so Manoah got up and followed his wife. When he reached the man, he said to him, “Are you the one who spoke to my wife?” I am, he answered. ^judges-13-11
 
-12 Then Manoah asked, “Now, when what you say comes true, what rules must the boy follow? What must he do?” ^judges-13-12
+12. Then Manoah asked, “Now, when what you say comes true, what rules must the boy follow? What must he do?” ^judges-13-12
 
-13 The angel of the LORD answered Manoah: Your wife must be careful about all the things of which I spoke to her. ^judges-13-13
+13. The angel of the LORD answered Manoah: Your wife must be careful about all the things of which I spoke to her. ^judges-13-13
 
-14 She must not eat anything that comes from the vine, she must not drink wine or beer, and she must not eat anything unclean. Let her observe all that I have commanded her. ^judges-13-14
+14. She must not eat anything that comes from the vine, she must not drink wine or beer, and she must not eat anything unclean. Let her observe all that I have commanded her. ^judges-13-14
 
-15 Then Manoah said to the angel of the LORD, “Permit us to detain you, so that we may prepare a young goat for you.” ^judges-13-15
+15. Then Manoah said to the angel of the LORD, “Permit us to detain you, so that we may prepare a young goat for you.” ^judges-13-15
 
-16 But the angel of the LORD answered Manoah: Though you detained me, I would not eat your food. But if you want to prepare a burnt offering, then offer it up to the LORD. For Manoah did not know that he was the angel of the LORD. ^judges-13-16
+16. But the angel of the LORD answered Manoah: Though you detained me, I would not eat your food. But if you want to prepare a burnt offering, then offer it up to the LORD. For Manoah did not know that he was the angel of the LORD. ^judges-13-16
 
-17 Then Manoah said to the angel of the LORD, “What is your name, that we may honor you when your words come true?” ^judges-13-17
+17. Then Manoah said to the angel of the LORD, “What is your name, that we may honor you when your words come true?” ^judges-13-17
 
-18 The angel of the LORD answered him: Why do you ask my name? It is wondrous. ^judges-13-18
+18. The angel of the LORD answered him: Why do you ask my name? It is wondrous. ^judges-13-18
 
-19 Then Manoah took a young goat with a grain offering and offered it on the rock to the LORD, who works wonders. While Manoah and his wife were looking on, ^judges-13-19
+19. Then Manoah took a young goat with a grain offering and offered it on the rock to the LORD, who works wonders. While Manoah and his wife were looking on, ^judges-13-19
 
-20 as the flame rose to the heavens from the altar, the angel of the LORD ascended in the flame of the altar. When Manoah and his wife saw this, they fell on their faces to the ground; ^judges-13-20
+20. as the flame rose to the heavens from the altar, the angel of the LORD ascended in the flame of the altar. When Manoah and his wife saw this, they fell on their faces to the ground; ^judges-13-20
 
-21 but the angel of the LORD was seen no more by Manoah and his wife. Then Manoah, realizing that it was the angel of the LORD, ^judges-13-21
+21. but the angel of the LORD was seen no more by Manoah and his wife. Then Manoah, realizing that it was the angel of the LORD, ^judges-13-21
 
-22 said to his wife, “We will certainly die, for we have seen God.” ^judges-13-22
+22. said to his wife, “We will certainly die, for we have seen God.” ^judges-13-22
 
-23 But his wife said to him, “If the LORD had meant to kill us, he would not have accepted a burnt offering and grain offering from our hands! Nor would he have let us see all this, or hear what we have heard.” ^judges-13-23
+23. But his wife said to him, “If the LORD had meant to kill us, he would not have accepted a burnt offering and grain offering from our hands! Nor would he have let us see all this, or hear what we have heard.” ^judges-13-23
 
-24 The woman bore a son and named him Samson, and when the boy grew up the LORD blessed him. ^judges-13-24
+24. The woman bore a son and named him Samson, and when the boy grew up the LORD blessed him. ^judges-13-24
 
-25 The spirit of the LORD came upon him for the first time in Mahaneh-dan, between Zorah and Eshtaol. ^judges-13-25
+25. The spirit of the LORD came upon him for the first time in Mahaneh-dan, between Zorah and Eshtaol. ^judges-13-25
 
 \* (13:2) The clan of the Danites: before the migration described in chap. [18] the tribe of Dan occupied a small territory west of Benjamin, adjacent to the Philistine plain; see note on [3:3].
 

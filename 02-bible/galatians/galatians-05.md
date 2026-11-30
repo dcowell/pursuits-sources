@@ -24,61 +24,61 @@ description: Galatians, Chapter 5
 
 **The Importance of Faith.**
 
-1 For freedom Christ set us free; so stand firm and do not submit again to the yoke of slavery. ^galatians-05-1
+1. For freedom Christ set us free; so stand firm and do not submit again to the yoke of slavery. ^galatians-05-1
 
-2 It is I, Paul, who am telling you that if you have yourselves circumcised, Christ will be of no benefit to you. ^galatians-05-2
+2. It is I, Paul, who am telling you that if you have yourselves circumcised, Christ will be of no benefit to you. ^galatians-05-2
 
-3 Once again I declare to every man who has himself circumcised that he is bound to observe the entire law. ^galatians-05-3
+3. Once again I declare to every man who has himself circumcised that he is bound to observe the entire law. ^galatians-05-3
 
-4 You are separated from Christ, you who are trying to be justified by law; you have fallen from grace. ^galatians-05-4
+4. You are separated from Christ, you who are trying to be justified by law; you have fallen from grace. ^galatians-05-4
 
-5 For through the Spirit, by faith, we await the hope of righteousness. ^galatians-05-5
+5. For through the Spirit, by faith, we await the hope of righteousness. ^galatians-05-5
 
-6 For in Christ Jesus, neither circumcision nor uncircumcision counts for anything, but only faith working through love. ^galatians-05-6
+6. For in Christ Jesus, neither circumcision nor uncircumcision counts for anything, but only faith working through love. ^galatians-05-6
 
 **Be Not Misled.**
 
-7 You were running well; who hindered you from following \[the\] truth? ^galatians-05-7
+7. You were running well; who hindered you from following \[the\] truth? ^galatians-05-7
 
-8 That enticement does not come from the one who called you. ^galatians-05-8
+8. That enticement does not come from the one who called you. ^galatians-05-8
 
-9 A little yeast leavens the whole batch of dough. ^galatians-05-9
+9. A little yeast leavens the whole batch of dough. ^galatians-05-9
 
-10 I am confident of you in the Lord that you will not take a different view, and that the one who is troubling you will bear the condemnation, whoever he may be. ^galatians-05-10
+10. I am confident of you in the Lord that you will not take a different view, and that the one who is troubling you will bear the condemnation, whoever he may be. ^galatians-05-10
 
-11 As for me, brothers, if I am still preaching circumcision, why am I still being persecuted? In that case, the stumbling block of the cross has been abolished. ^galatians-05-11
+11. As for me, brothers, if I am still preaching circumcision, why am I still being persecuted? In that case, the stumbling block of the cross has been abolished. ^galatians-05-11
 
-12 Would that those who are upsetting you might also castrate themselves! ^galatians-05-12
+12. Would that those who are upsetting you might also castrate themselves! ^galatians-05-12
 
 **Freedom for Service.**
 
-13 For you were called for freedom, brothers. But do not use this freedom as an opportunity for the flesh; rather, serve one another through love. ^galatians-05-13
+13. For you were called for freedom, brothers. But do not use this freedom as an opportunity for the flesh; rather, serve one another through love. ^galatians-05-13
 
-14 For the whole law is fulfilled in one statement, namely, “You shall love your neighbor as yourself.” ^galatians-05-14
+14. For the whole law is fulfilled in one statement, namely, “You shall love your neighbor as yourself.” ^galatians-05-14
 
-15 But if you go on biting and devouring one another, beware that you are not consumed by one another. ^galatians-05-15
+15. But if you go on biting and devouring one another, beware that you are not consumed by one another. ^galatians-05-15
 
-16 I say, then: live by the Spirit and you will certainly not gratify the desire of the flesh. ^galatians-05-16
+16. I say, then: live by the Spirit and you will certainly not gratify the desire of the flesh. ^galatians-05-16
 
-17 For the flesh has desires against the Spirit, and the Spirit against the flesh; these are opposed to each other, so that you may not do what you want. ^galatians-05-17
+17. For the flesh has desires against the Spirit, and the Spirit against the flesh; these are opposed to each other, so that you may not do what you want. ^galatians-05-17
 
-18 But if you are guided by the Spirit, you are not under the law. ^galatians-05-18
+18. But if you are guided by the Spirit, you are not under the law. ^galatians-05-18
 
-19 Now the works of the flesh are obvious: immorality, impurity, licentiousness, ^galatians-05-19
+19. Now the works of the flesh are obvious: immorality, impurity, licentiousness, ^galatians-05-19
 
-20 idolatry, sorcery, hatreds, rivalry, jealousy, outbursts of fury, acts of selfishness, dissensions, factions, ^galatians-05-20
+20. idolatry, sorcery, hatreds, rivalry, jealousy, outbursts of fury, acts of selfishness, dissensions, factions, ^galatians-05-20
 
-21 occasions of envy, drinking bouts, orgies, and the like. I warn you, as I warned you before, that those who do such things will not inherit the kingdom of God. ^galatians-05-21
+21. occasions of envy, drinking bouts, orgies, and the like. I warn you, as I warned you before, that those who do such things will not inherit the kingdom of God. ^galatians-05-21
 
-22 In contrast, the fruit of the Spirit is love, joy, peace, patience, kindness, generosity, faithfulness, ^galatians-05-22
+22. In contrast, the fruit of the Spirit is love, joy, peace, patience, kindness, generosity, faithfulness, ^galatians-05-22
 
-23 gentleness, self-control. Against such there is no law. ^galatians-05-23
+23. gentleness, self-control. Against such there is no law. ^galatians-05-23
 
-24 Now those who belong to Christ \[Jesus\] have crucified their flesh with its passions and desires. ^galatians-05-24
+24. Now those who belong to Christ \[Jesus\] have crucified their flesh with its passions and desires. ^galatians-05-24
 
-25 If we live in the Spirit, let us also follow the Spirit. ^galatians-05-25
+25. If we live in the Spirit, let us also follow the Spirit. ^galatians-05-25
 
-26 Let us not be conceited, provoking one another, envious of one another. ^galatians-05-26
+26. Let us not be conceited, provoking one another, envious of one another. ^galatians-05-26
 
 \* (5:1] – [6) Paul begins the exhortations, continuing through [Gal 6:10], with an appeal to the Galatians to side with freedom instead of slavery ([Gal 5:1]). He reiterates his message of justification or righteousness by faith instead of law and circumcision ([Gal 5:2] – [5]); cf. [Gal 2:16]; [3:3]. Faith, not circumcision, is what counts ([Gal 5:6]).
 

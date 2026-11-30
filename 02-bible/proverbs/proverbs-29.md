@@ -20,59 +20,59 @@ description: Proverbs, Chapter 29
 
 ## Chapter 29
 
-1 Those stiff-necked in the face of reproof<br>in an instant will be shattered beyond cure. ^proverbs-29-1
+1. Those stiff-necked in the face of reproof<br>in an instant will be shattered beyond cure. ^proverbs-29-1
 
-2 When the just flourish, the people rejoice;<br>but when the wicked rule, the people groan. ^proverbs-29-2
+2. When the just flourish, the people rejoice;<br>but when the wicked rule, the people groan. ^proverbs-29-2
 
-3 Whoever loves wisdom gives joy to his father,<br>but whoever consorts with harlots squanders his wealth. ^proverbs-29-3
+3. Whoever loves wisdom gives joy to his father,<br>but whoever consorts with harlots squanders his wealth. ^proverbs-29-3
 
-4 By justice a king builds up the land;<br>but one who raises taxes tears it down. ^proverbs-29-4
+4. By justice a king builds up the land;<br>but one who raises taxes tears it down. ^proverbs-29-4
 
-5 Those who speak flattery to their neighbor<br>cast a net at their feet. ^proverbs-29-5
+5. Those who speak flattery to their neighbor<br>cast a net at their feet. ^proverbs-29-5
 
-6 The sin of the wicked is a trap,<br>but the just run along joyfully. ^proverbs-29-6
+6. The sin of the wicked is a trap,<br>but the just run along joyfully. ^proverbs-29-6
 
-7 The just care for the cause of the poor;<br>the wicked do not understand such care. ^proverbs-29-7
+7. The just care for the cause of the poor;<br>the wicked do not understand such care. ^proverbs-29-7
 
-8 Scoffers enflame the city,<br>but the wise calm the fury. ^proverbs-29-8
+8. Scoffers enflame the city,<br>but the wise calm the fury. ^proverbs-29-8
 
-9 If a wise person disputes with a fool,<br>there is railing and ridicule but no resolution. ^proverbs-29-9
+9. If a wise person disputes with a fool,<br>there is railing and ridicule but no resolution. ^proverbs-29-9
 
-10 The bloodthirsty hate the blameless,<br>but the upright seek his life. ^proverbs-29-10
+10. The bloodthirsty hate the blameless,<br>but the upright seek his life. ^proverbs-29-10
 
-11 Fools give vent to all their anger;<br>but the wise, biding their time, control it. ^proverbs-29-11
+11. Fools give vent to all their anger;<br>but the wise, biding their time, control it. ^proverbs-29-11
 
-12 If rulers listen to lying words,<br>their servants all become wicked. ^proverbs-29-12
+12. If rulers listen to lying words,<br>their servants all become wicked. ^proverbs-29-12
 
-13 The poor and the oppressor meet:<br>the LORD gives light to the eyes of both. ^proverbs-29-13
+13. The poor and the oppressor meet:<br>the LORD gives light to the eyes of both. ^proverbs-29-13
 
-14 If a king is honestly for the rights of the poor,<br>his throne stands firm forever. ^proverbs-29-14
+14. If a king is honestly for the rights of the poor,<br>his throne stands firm forever. ^proverbs-29-14
 
-15 The rod of correction gives wisdom,<br>but uncontrolled youths disgrace their mothers. ^proverbs-29-15
+15. The rod of correction gives wisdom,<br>but uncontrolled youths disgrace their mothers. ^proverbs-29-15
 
-16 When the wicked increase, crime increases;<br>but the just will behold their downfall. ^proverbs-29-16
+16. When the wicked increase, crime increases;<br>but the just will behold their downfall. ^proverbs-29-16
 
-17 Discipline your children, and they will bring you comfort,<br>and give delight to your soul. ^proverbs-29-17
+17. Discipline your children, and they will bring you comfort,<br>and give delight to your soul. ^proverbs-29-17
 
-18 Without a vision the people lose restraint;<br>but happy is the one who follows instruction. ^proverbs-29-18
+18. Without a vision the people lose restraint;<br>but happy is the one who follows instruction. ^proverbs-29-18
 
-19 Not by words alone can servants be trained;<br>for they understand but do not respond. ^proverbs-29-19
+19. Not by words alone can servants be trained;<br>for they understand but do not respond. ^proverbs-29-19
 
-20 Do you see someone hasty in speech?<br>There is more hope for a fool! ^proverbs-29-20
+20. Do you see someone hasty in speech?<br>There is more hope for a fool! ^proverbs-29-20
 
-21 If servants are pampered from childhood<br>they will turn out to be stubborn. ^proverbs-29-21
+21. If servants are pampered from childhood<br>they will turn out to be stubborn. ^proverbs-29-21
 
-22 The ill-tempered stir up strife,<br>and the hotheaded cause many sins. ^proverbs-29-22
+22. The ill-tempered stir up strife,<br>and the hotheaded cause many sins. ^proverbs-29-22
 
-23 Haughtiness brings humiliation,<br>but the humble of spirit acquire honor. ^proverbs-29-23
+23. Haughtiness brings humiliation,<br>but the humble of spirit acquire honor. ^proverbs-29-23
 
-24 Partners of a thief hate themselves;<br>they hear the imprecation but do not testify. ^proverbs-29-24
+24. Partners of a thief hate themselves;<br>they hear the imprecation but do not testify. ^proverbs-29-24
 
-25 Fear of others becomes a snare,<br>but the one who trusts in the LORD is safe. ^proverbs-29-25
+25. Fear of others becomes a snare,<br>but the one who trusts in the LORD is safe. ^proverbs-29-25
 
-26 Many curry favor with a ruler,<br>but it is from the LORD that one receives justice. ^proverbs-29-26
+26. Many curry favor with a ruler,<br>but it is from the LORD that one receives justice. ^proverbs-29-26
 
-27 An abomination to the just, the evildoer;<br>an abomination to the wicked, one whose way is straight. ^proverbs-29-27
+27. An abomination to the just, the evildoer;<br>an abomination to the wicked, one whose way is straight. ^proverbs-29-27
 
 \* (29:1) The idiom “to stiffen one’s neck” occurs in a context of not heeding a message in [Dt 10:16] and [[2-kings-17|2 Kgs 17]]:14. To stiffen one’s neck in this sense risks having it broken, as in [1 Sm 4:18].
 

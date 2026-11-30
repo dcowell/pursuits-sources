@@ -22,55 +22,55 @@ description: Haggai, Chapter 2
 
 **Assurance of God’s Presence.**
 
-1 On the twenty-first day of the seventh month, the word of the LORD came through Haggai the prophet: ^haggai-02-1
+1. On the twenty-first day of the seventh month, the word of the LORD came through Haggai the prophet: ^haggai-02-1
 
-2 Speak to the governor of Judah, Zerubbabel, son of Shealtiel, and to the high priest Joshua, son of Jehozadak, and to the remnant of the people: ^haggai-02-2
+2. Speak to the governor of Judah, Zerubbabel, son of Shealtiel, and to the high priest Joshua, son of Jehozadak, and to the remnant of the people: ^haggai-02-2
 
-3 Who is left among you<br>who saw this house in its former glory?<br>And how do you see it now?<br>Does it not seem like nothing in your eyes? ^haggai-02-3
+3. Who is left among you<br>who saw this house in its former glory?<br>And how do you see it now?<br>Does it not seem like nothing in your eyes? ^haggai-02-3
 
-4 Now be strong, Zerubbabel—oracle of the LORD —<br>be strong, Joshua, son of Jehozadak, high priest,<br>Be strong, all you people of the land—oracle of the LORD —<br>and work! For I am with you—oracle of the LORD of hosts. ^haggai-02-4
+4. Now be strong, Zerubbabel—oracle of the LORD —<br>be strong, Joshua, son of Jehozadak, high priest,<br>Be strong, all you people of the land—oracle of the LORD —<br>and work! For I am with you—oracle of the LORD of hosts. ^haggai-02-4
 
-5 This is the commitment I made to you<br>when you came out of Egypt.<br>My spirit remains in your midst;<br>do not fear! ^haggai-02-5
+5. This is the commitment I made to you<br>when you came out of Egypt.<br>My spirit remains in your midst;<br>do not fear! ^haggai-02-5
 
-6 For thus says the LORD of hosts:<br>In just a little while,<br>I will shake the heavens and the earth,<br>the sea and the dry land. ^haggai-02-6
+6. For thus says the LORD of hosts:<br>In just a little while,<br>I will shake the heavens and the earth,<br>the sea and the dry land. ^haggai-02-6
 
-7 I will shake all the nations,<br>so that the treasures of all the nations will come in.<br>And I will fill this house with glory—<br>says the LORD of hosts. ^haggai-02-7
+7. I will shake all the nations,<br>so that the treasures of all the nations will come in.<br>And I will fill this house with glory—<br>says the LORD of hosts. ^haggai-02-7
 
-8 Mine is the silver and mine the gold—oracle of the LORD of hosts. ^haggai-02-8
+8. Mine is the silver and mine the gold—oracle of the LORD of hosts. ^haggai-02-8
 
-9 Greater will be the glory of this house<br>the latter more than the former—says the LORD of hosts;<br>And in this place I will give you peace—<br>oracle of the LORD of hosts. ^haggai-02-9
+9. Greater will be the glory of this house<br>the latter more than the former—says the LORD of hosts;<br>And in this place I will give you peace—<br>oracle of the LORD of hosts. ^haggai-02-9
 
 **Priestly Ruling with Prophetic Interpretation.**
 
-10 On the twenty-fourth day of the ninth month in the second year of Darius, the word of the LORD came to Haggai the prophet: ^haggai-02-10
+10. On the twenty-fourth day of the ninth month in the second year of Darius, the word of the LORD came to Haggai the prophet: ^haggai-02-10
 
-11 Thus says the LORD of hosts: Ask the priests for a ruling: ^haggai-02-11
+11. Thus says the LORD of hosts: Ask the priests for a ruling: ^haggai-02-11
 
-12 If someone carries sanctified meat in the fold of a garment and the fold touches bread, soup, wine, oil, or any other food, do they become sanctified? “No,” the priests answered. ^haggai-02-12
+12. If someone carries sanctified meat in the fold of a garment and the fold touches bread, soup, wine, oil, or any other food, do they become sanctified? “No,” the priests answered. ^haggai-02-12
 
-13 Then Haggai asked: “If a person defiled from contact with a corpse touches any of these, do they become defiled?” The priests answered, “They become defiled.” ^haggai-02-13
+13. Then Haggai asked: “If a person defiled from contact with a corpse touches any of these, do they become defiled?” The priests answered, “They become defiled.” ^haggai-02-13
 
-14 Then Haggai replied:<br>So is this people, and so is this nation<br>in my sight—oracle of the LORD —<br>And so is all the work of their hands;<br>what they offer there is defiled. ^haggai-02-14
+14. Then Haggai replied:<br>So is this people, and so is this nation<br>in my sight—oracle of the LORD —<br>And so is all the work of their hands;<br>what they offer there is defiled. ^haggai-02-14
 
-15 Now reflect, from this day forward—before you set stone to stone in the temple of the LORD, ^haggai-02-15
+15. Now reflect, from this day forward—before you set stone to stone in the temple of the LORD, ^haggai-02-15
 
-16 what was your experience?<br>When one went to a heap of grain for twenty ephahs,<br>there were only ten;<br>When one went to a vat to draw fifty ephahs,<br>there were only twenty. ^haggai-02-16
+16. what was your experience?<br>When one went to a heap of grain for twenty ephahs,<br>there were only ten;<br>When one went to a vat to draw fifty ephahs,<br>there were only twenty. ^haggai-02-16
 
-17 I struck you, and all the work of your hands,<br>with searing wind, blight, and hail,<br>yet you did not return to me—oracle of the LORD. ^haggai-02-17
+17. I struck you, and all the work of your hands,<br>with searing wind, blight, and hail,<br>yet you did not return to me—oracle of the LORD. ^haggai-02-17
 
-18 Reflect from this day forward, from the twenty-fourth day of the ninth month. From the day on which the temple of the LORD was founded, reflect! ^haggai-02-18
+18. Reflect from this day forward, from the twenty-fourth day of the ninth month. From the day on which the temple of the LORD was founded, reflect! ^haggai-02-18
 
-19 Is there still seed in the storehouse?<br>Have the vine, the fig, the pomegranate,<br>and the olive tree still not borne fruit?<br>From this day, I will bless you. ^haggai-02-19
+19. Is there still seed in the storehouse?<br>Have the vine, the fig, the pomegranate,<br>and the olive tree still not borne fruit?<br>From this day, I will bless you. ^haggai-02-19
 
 **Future Hope.**
 
-20 The word of the LORD came a second time to Haggai on the twenty-fourth day of the month: ^haggai-02-20
+20. The word of the LORD came a second time to Haggai on the twenty-fourth day of the month: ^haggai-02-20
 
-21 Speak to Zerubbabel, the governor of Judah:<br>I will shake the heavens and the earth; ^haggai-02-21
+21. Speak to Zerubbabel, the governor of Judah:<br>I will shake the heavens and the earth; ^haggai-02-21
 
-22 I will overthrow the thrones of kingdoms,<br>and destroy the power of the kingdoms of the nations.<br>I will overthrow the chariots and their riders,<br>and the riders with their horses<br>will fall by each other’s swords. ^haggai-02-22
+22. I will overthrow the thrones of kingdoms,<br>and destroy the power of the kingdoms of the nations.<br>I will overthrow the chariots and their riders,<br>and the riders with their horses<br>will fall by each other’s swords. ^haggai-02-22
 
-23 On that day—oracle of the LORD of hosts—I will take you, my servant, Zerubbabel, son of Shealtiel—oracle of the LORD —and I will make you like a signet ring, for I have chosen you—oracle of the LORD of hosts. ^haggai-02-23
+23. On that day—oracle of the LORD of hosts—I will take you, my servant, Zerubbabel, son of Shealtiel—oracle of the LORD —and I will make you like a signet ring, for I have chosen you—oracle of the LORD of hosts. ^haggai-02-23
 
 \* (2:1) Twenty-first day of the seventh month: October 17, 520 B.C.
 

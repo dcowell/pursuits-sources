@@ -20,33 +20,33 @@ description: esther-chapter 8
 
 ## Chapter 8
 
-1 That day King Ahasuerus gave the house of Haman, enemy of the Jews, to Queen Esther; and Mordecai was admitted to the king’s presence, for Esther had revealed his relationship to her. ^esther-08-1
+1. That day King Ahasuerus gave the house of Haman, enemy of the Jews, to Queen Esther; and Mordecai was admitted to the king’s presence, for Esther had revealed his relationship to her. ^esther-08-1
 
-2 The king removed his signet ring that he had taken away from Haman, and gave it to Mordecai; and Esther put Mordecai in charge of the house of Haman. ^esther-08-2
+2. The king removed his signet ring that he had taken away from Haman, and gave it to Mordecai; and Esther put Mordecai in charge of the house of Haman. ^esther-08-2
 
 # Vi. the Jewish Victory and the Feast of Purim
 
 **The Second Royal Decree.**
 
-3 Esther again spoke to the king. She fell at his feet and tearfully implored him to revoke the harm done by Haman the Agagite and the plan he had devised against the Jews. ^esther-08-3
+3. Esther again spoke to the king. She fell at his feet and tearfully implored him to revoke the harm done by Haman the Agagite and the plan he had devised against the Jews. ^esther-08-3
 
-4 The king stretched forth the golden scepter to Esther. So she rose and, standing before him, ^esther-08-4
+4. The king stretched forth the golden scepter to Esther. So she rose and, standing before him, ^esther-08-4
 
-5 said: “If it seems good to the king and if I have found favor with him, if the thing seems right to the king and I am pleasing in his eyes, let a document be issued to revoke the letters that the schemer Haman, son of Hammedatha the Agagite, wrote for the destruction of the Jews in all the royal provinces. ^esther-08-5
+5. said: “If it seems good to the king and if I have found favor with him, if the thing seems right to the king and I am pleasing in his eyes, let a document be issued to revoke the letters that the schemer Haman, son of Hammedatha the Agagite, wrote for the destruction of the Jews in all the royal provinces. ^esther-08-5
 
-6 For how can I witness the evil that is to befall my people, and how can I behold the destruction of my kindred?” ^esther-08-6
+6. For how can I witness the evil that is to befall my people, and how can I behold the destruction of my kindred?” ^esther-08-6
 
-7 King Ahasuerus then said to Queen Esther and to the Jew Mordecai: “Now that I have given Esther the house of Haman, and they have impaled him on the stake because he was going to attack the Jews, ^esther-08-7
+7. King Ahasuerus then said to Queen Esther and to the Jew Mordecai: “Now that I have given Esther the house of Haman, and they have impaled him on the stake because he was going to attack the Jews, ^esther-08-7
 
-8 you in turn may write in the king’s name what you see fit concerning the Jews and seal the letter with the royal signet ring.” For a decree written in the name of the king and sealed with the royal signet ring cannot be revoked. ^esther-08-8
+8. you in turn may write in the king’s name what you see fit concerning the Jews and seal the letter with the royal signet ring.” For a decree written in the name of the king and sealed with the royal signet ring cannot be revoked. ^esther-08-8
 
-9 At that time, on the twenty-third day of the third month, Sivan, the royal scribes were summoned. Exactly as Mordecai dictated, they wrote to the Jews and to the satraps, governors, and officials of the hundred and twenty-seven provinces from India to Ethiopia: to each province in its own script and to each people in its own language, and to the Jews in their own script and language. ^esther-08-9
+9. At that time, on the twenty-third day of the third month, Sivan, the royal scribes were summoned. Exactly as Mordecai dictated, they wrote to the Jews and to the satraps, governors, and officials of the hundred and twenty-seven provinces from India to Ethiopia: to each province in its own script and to each people in its own language, and to the Jews in their own script and language. ^esther-08-9
 
-10 These letters, which he wrote in the name of King Ahasuerus and sealed with the royal signet ring, he sent by mounted couriers riding thoroughbred royal steeds. ^esther-08-10
+10. These letters, which he wrote in the name of King Ahasuerus and sealed with the royal signet ring, he sent by mounted couriers riding thoroughbred royal steeds. ^esther-08-10
 
-11 In these letters the king authorized the Jews in each and every city to gather and defend their lives, to destroy, kill, and annihilate every armed group of any nation or province that might attack them, along with their wives and children, and to seize their goods as spoil ^esther-08-11
+11. In these letters the king authorized the Jews in each and every city to gather and defend their lives, to destroy, kill, and annihilate every armed group of any nation or province that might attack them, along with their wives and children, and to seize their goods as spoil ^esther-08-11
 
-12 on a single day throughout the provinces of King Ahasuerus, the thirteenth day of the twelfth month, Adar. ^esther-08-12
+12. on a single day throughout the provinces of King Ahasuerus, the thirteenth day of the twelfth month, Adar. ^esther-08-12
 
 ## CHAPTER E
 
@@ -114,15 +114,15 @@ e. (8:12x) [Est 3:8] – [9]; [3:13d].
 
 ## (CHAPTER 8)
 
-13 A copy of the letter to be promulgated as law in each and every province was published among all the peoples, so that the Jews might be prepared on that day to avenge themselves on their enemies. ^esther-08-13
+13. A copy of the letter to be promulgated as law in each and every province was published among all the peoples, so that the Jews might be prepared on that day to avenge themselves on their enemies. ^esther-08-13
 
-14 Couriers mounted on royal steeds sped forth in haste at the king’s order, and the decree was promulgated in the royal precinct of Susa. ^esther-08-14
+14. Couriers mounted on royal steeds sped forth in haste at the king’s order, and the decree was promulgated in the royal precinct of Susa. ^esther-08-14
 
-15 Mordecai left the king’s presence clothed in a royal robe of violet and of white cotton, with a large crown of gold and a mantle of fine crimson linen. The city of Susa shouted with joy, ^esther-08-15
+15. Mordecai left the king’s presence clothed in a royal robe of violet and of white cotton, with a large crown of gold and a mantle of fine crimson linen. The city of Susa shouted with joy, ^esther-08-15
 
-16 and for the Jews there was splendor and gladness, joy and triumph. ^esther-08-16
+16. and for the Jews there was splendor and gladness, joy and triumph. ^esther-08-16
 
-17 In each and every province and in each and every city, wherever the king’s order arrived, there was merriment and joy, banqueting and feasting for the Jews. And many of the peoples of the land identified themselves as Jews, for fear of the Jews fell upon them. ^esther-08-17
+17. In each and every province and in each and every city, wherever the king’s order arrived, there was merriment and joy, banqueting and feasting for the Jews. And many of the peoples of the land identified themselves as Jews, for fear of the Jews fell upon them. ^esther-08-17
 
 \* (8:8) A decree written…cannot be revoked: the king cannot directly grant Esther’s request (v. [5]) to revoke the previous decree against the Jews because of the irrevocable character of the laws of the Medes and Persians (see [1:19] and note). He can, however, empower Esther to issue another decree in his name to counteract the earlier one. The second decree authorizes the Jews to defend themselves against those who would kill them, which is what they do in [9:2]. This is why the outcome of the two decrees is that the attackers are killed instead of the Jews, rather than a simple cancellation of all hostilities.
 

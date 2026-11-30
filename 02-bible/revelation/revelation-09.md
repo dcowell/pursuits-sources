@@ -22,49 +22,49 @@ description: Revelation, Chapter 9
 
 **The Fifth Trumpet.**
 
-1 Then the fifth angel blew his trumpet, and I saw a star that had fallen from the sky to the earth. It was given the key for the passage to the abyss. ^revelation-09-1
+1. Then the fifth angel blew his trumpet, and I saw a star that had fallen from the sky to the earth. It was given the key for the passage to the abyss. ^revelation-09-1
 
-2 It opened the passage to the abyss, and smoke came up out of the passage like smoke from a huge furnace. The sun and the air were darkened by the smoke from the passage. ^revelation-09-2
+2. It opened the passage to the abyss, and smoke came up out of the passage like smoke from a huge furnace. The sun and the air were darkened by the smoke from the passage. ^revelation-09-2
 
-3 Locusts came out of the smoke onto the land, and they were given the same power as scorpions of the earth. ^revelation-09-3
+3. Locusts came out of the smoke onto the land, and they were given the same power as scorpions of the earth. ^revelation-09-3
 
-4 They were told not to harm the grass of the earth or any plant or any tree, but only those people who did not have the seal of God on their foreheads. ^revelation-09-4
+4. They were told not to harm the grass of the earth or any plant or any tree, but only those people who did not have the seal of God on their foreheads. ^revelation-09-4
 
-5 They were not allowed to kill them but only to torment them for five months; the torment they inflicted was like that of a scorpion when it stings a person. ^revelation-09-5
+5. They were not allowed to kill them but only to torment them for five months; the torment they inflicted was like that of a scorpion when it stings a person. ^revelation-09-5
 
-6 During that time these people will seek death but will not find it, and they will long to die but death will escape them. ^revelation-09-6
+6. During that time these people will seek death but will not find it, and they will long to die but death will escape them. ^revelation-09-6
 
-7 The appearance of the locusts was like that of horses ready for battle. On their heads they wore what looked like crowns of gold; their faces were like human faces, ^revelation-09-7
+7. The appearance of the locusts was like that of horses ready for battle. On their heads they wore what looked like crowns of gold; their faces were like human faces, ^revelation-09-7
 
-8 and they had hair like women’s hair. Their teeth were like lions’ teeth, ^revelation-09-8
+8. and they had hair like women’s hair. Their teeth were like lions’ teeth, ^revelation-09-8
 
-9 and they had chests like iron breastplates. The sound of their wings was like the sound of many horse-drawn chariots racing into battle. ^revelation-09-9
+9. and they had chests like iron breastplates. The sound of their wings was like the sound of many horse-drawn chariots racing into battle. ^revelation-09-9
 
-10 They had tails like scorpions, with stingers; with their tails they had power to harm people for five months. ^revelation-09-10
+10. They had tails like scorpions, with stingers; with their tails they had power to harm people for five months. ^revelation-09-10
 
-11 They had as their king the angel of the abyss, whose name in Hebrew is Abaddon and in Greek Apollyon. ^revelation-09-11
+11. They had as their king the angel of the abyss, whose name in Hebrew is Abaddon and in Greek Apollyon. ^revelation-09-11
 
-12 The first woe has passed, but there are two more to come. ^revelation-09-12
+12. The first woe has passed, but there are two more to come. ^revelation-09-12
 
 **The Sixth Trumpet.**
 
-13 Then the sixth angel blew his trumpet, and I heard a voice coming from the \[four\] horns of the gold altar before God, ^revelation-09-13
+13. Then the sixth angel blew his trumpet, and I heard a voice coming from the \[four\] horns of the gold altar before God, ^revelation-09-13
 
-14 telling the sixth angel who held the trumpet, “Release the four angels who are bound at the banks of the great river Euphrates.” ^revelation-09-14
+14. telling the sixth angel who held the trumpet, “Release the four angels who are bound at the banks of the great river Euphrates.” ^revelation-09-14
 
-15 So the four angels were released, who were prepared for this hour, day, month, and year to kill a third of the human race. ^revelation-09-15
+15. So the four angels were released, who were prepared for this hour, day, month, and year to kill a third of the human race. ^revelation-09-15
 
-16 The number of cavalry troops was two hundred million; I heard their number. ^revelation-09-16
+16. The number of cavalry troops was two hundred million; I heard their number. ^revelation-09-16
 
-17 Now in my vision this is how I saw the horses and their riders. They wore red, blue, and yellow breastplates, and the horses’ heads were like heads of lions, and out of their mouths came fire, smoke, and sulfur. ^revelation-09-17
+17. Now in my vision this is how I saw the horses and their riders. They wore red, blue, and yellow breastplates, and the horses’ heads were like heads of lions, and out of their mouths came fire, smoke, and sulfur. ^revelation-09-17
 
-18 By these three plagues of fire, smoke, and sulfur that came out of their mouths a third of the human race was killed. ^revelation-09-18
+18. By these three plagues of fire, smoke, and sulfur that came out of their mouths a third of the human race was killed. ^revelation-09-18
 
-19 For the power of the horses is in their mouths and in their tails; for their tails are like snakes, with heads that inflict harm. ^revelation-09-19
+19. For the power of the horses is in their mouths and in their tails; for their tails are like snakes, with heads that inflict harm. ^revelation-09-19
 
-20 The rest of the human race, who were not killed by these plagues, did not repent of the works of their hands, to give up the worship of demons and idols made from gold, silver, bronze, stone, and wood, which cannot see or hear or walk. ^revelation-09-20
+20. The rest of the human race, who were not killed by these plagues, did not repent of the works of their hands, to give up the worship of demons and idols made from gold, silver, bronze, stone, and wood, which cannot see or hear or walk. ^revelation-09-20
 
-21 Nor did they repent of their murders, their magic potions, their unchastity, or their robberies. ^revelation-09-21
+21. Nor did they repent of their murders, their magic potions, their unchastity, or their robberies. ^revelation-09-21
 
 \* (9:1] – [12) The fifth trumpet heralds a woe containing elements from the eighth and ninth plagues of Egypt (([[exodus-10|Ex 10]]:12] – [15], [21] – [23]) but specifically reminiscent of the invasion of locusts in [Jl 1:4] – [2:10].
 

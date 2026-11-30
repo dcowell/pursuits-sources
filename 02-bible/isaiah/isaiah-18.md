@@ -22,19 +22,19 @@ description: Isaiah, Chapter 18
 
 ### Ethiopia
 
-1 Ah! Land of buzzing insects,<br>beyond the rivers of Ethiopia, ^isaiah-18-1
+1. Ah! Land of buzzing insects,<br>beyond the rivers of Ethiopia, ^isaiah-18-1
 
-2 Sending ambassadors by sea,<br>in papyrus boats on the waters!<br>Go, swift messengers,<br>to a nation tall and bronzed,<br>To a people dreaded near and far,<br>a nation strong and conquering,<br>whose land is washed by rivers. ^isaiah-18-2
+2. Sending ambassadors by sea,<br>in papyrus boats on the waters!<br>Go, swift messengers,<br>to a nation tall and bronzed,<br>To a people dreaded near and far,<br>a nation strong and conquering,<br>whose land is washed by rivers. ^isaiah-18-2
 
-3 All you who inhabit the world,<br>who dwell on earth,<br>When the signal is raised on the mountain, look!<br>When the trumpet blows, listen! ^isaiah-18-3
+3. All you who inhabit the world,<br>who dwell on earth,<br>When the signal is raised on the mountain, look!<br>When the trumpet blows, listen! ^isaiah-18-3
 
-4 For thus says the LORD to me:<br>I will be quiet, looking on from where I dwell,<br>Like the shimmering heat in sunshine,<br>like a cloud of dew at harvest time. ^isaiah-18-4
+4. For thus says the LORD to me:<br>I will be quiet, looking on from where I dwell,<br>Like the shimmering heat in sunshine,<br>like a cloud of dew at harvest time. ^isaiah-18-4
 
-5 Before the vintage, when the flowering has ended,<br>and the blooms are succeeded by ripening grapes,<br>Then comes the cutting of branches with pruning hooks,<br>and the discarding of the lopped-off shoots. ^isaiah-18-5
+5. Before the vintage, when the flowering has ended,<br>and the blooms are succeeded by ripening grapes,<br>Then comes the cutting of branches with pruning hooks,<br>and the discarding of the lopped-off shoots. ^isaiah-18-5
 
-6 They shall all be left to the mountain vultures<br>and to the beasts of the earth;<br>The vultures shall summer on them,<br>all the beasts of the earth shall winter on them. ^isaiah-18-6
+6. They shall all be left to the mountain vultures<br>and to the beasts of the earth;<br>The vultures shall summer on them,<br>all the beasts of the earth shall winter on them. ^isaiah-18-6
 
-7 Then will gifts be brought to the LORD of hosts—to the place of the name of the LORD of hosts, Mount Zion—from a people tall and bronzed, from a people dreaded near and far, a nation strong and conquering, whose land is washed by rivers. ^isaiah-18-7
+7. Then will gifts be brought to the LORD of hosts—to the place of the name of the LORD of hosts, Mount Zion—from a people tall and bronzed, from a people dreaded near and far, a nation strong and conquering, whose land is washed by rivers. ^isaiah-18-7
 
 \* (18:1] – [2) Land of buzzing insects: the region of the Upper Nile where these multiplied with great rapidity. Ethiopia: in Hebrew, *Kush*. The center of this ancient kingdom corresponds geographically to the modern Sudan, Roman Nubia. Papyrus boats: light and serviceable vessels made of bundles of papyrus stalks and sealed with pitch. Egypt, ruled by a dynasty from Ethiopia, had invited Judah to join a coalition against Assyria, but Isaiah told the ambassadors to return to their own people.
 

@@ -24,67 +24,67 @@ description: Galatians, Chapter 3
 
 **Justification by Faith.**
 
-1 O stupid Galatians! Who has bewitched you, before whose eyes Jesus Christ was publicly portrayed as crucified? ^galatians-03-1
+1. O stupid Galatians! Who has bewitched you, before whose eyes Jesus Christ was publicly portrayed as crucified? ^galatians-03-1
 
-2 I want to learn only this from you: did you receive the Spirit from works of the law, or from faith in what you heard? ^galatians-03-2
+2. I want to learn only this from you: did you receive the Spirit from works of the law, or from faith in what you heard? ^galatians-03-2
 
-3 Are you so stupid? After beginning with the Spirit, are you now ending with the flesh? ^galatians-03-3
+3. Are you so stupid? After beginning with the Spirit, are you now ending with the flesh? ^galatians-03-3
 
-4 Did you experience so many things in vain?—if indeed it was in vain. ^galatians-03-4
+4. Did you experience so many things in vain?—if indeed it was in vain. ^galatians-03-4
 
-5 Does, then, the one who supplies the Spirit to you and works mighty deeds among you do so from works of the law or from faith in what you heard? ^galatians-03-5
+5. Does, then, the one who supplies the Spirit to you and works mighty deeds among you do so from works of the law or from faith in what you heard? ^galatians-03-5
 
-6 Thus [[abraham|Abraham]] “believed God, and it was credited to him as righteousness.” ^galatians-03-6
+6. Thus [[abraham|Abraham]] “believed God, and it was credited to him as righteousness.” ^galatians-03-6
 
-7 Realize then that it is those who have faith who are children of [[abraham|Abraham]]. ^galatians-03-7
+7. Realize then that it is those who have faith who are children of [[abraham|Abraham]]. ^galatians-03-7
 
-8 Scripture, which saw in advance that God would justify the Gentiles by faith, foretold the good news to [[abraham|Abraham]], saying, “Through you shall all the nations be blessed.” ^galatians-03-8
+8. Scripture, which saw in advance that God would justify the Gentiles by faith, foretold the good news to [[abraham|Abraham]], saying, “Through you shall all the nations be blessed.” ^galatians-03-8
 
-9 Consequently, those who have faith are blessed along with [[abraham|Abraham]] who had faith. ^galatians-03-9
+9. Consequently, those who have faith are blessed along with [[abraham|Abraham]] who had faith. ^galatians-03-9
 
-10 For all who depend on works of the law are under a curse; for it is written, “Cursed be everyone who does not persevere in doing all the things written in the book of the law.” ^galatians-03-10
+10. For all who depend on works of the law are under a curse; for it is written, “Cursed be everyone who does not persevere in doing all the things written in the book of the law.” ^galatians-03-10
 
-11 And that no one is justified before God by the law is clear, for “the one who is righteous by faith will live.” ^galatians-03-11
+11. And that no one is justified before God by the law is clear, for “the one who is righteous by faith will live.” ^galatians-03-11
 
-12 But the law does not depend on faith; rather, “the one who does these things will live by them.” ^galatians-03-12
+12. But the law does not depend on faith; rather, “the one who does these things will live by them.” ^galatians-03-12
 
-13 Christ ransomed us from the curse of the law by becoming a curse for us, for it is written, “Cursed be everyone who hangs on a tree,” ^galatians-03-13
+13. Christ ransomed us from the curse of the law by becoming a curse for us, for it is written, “Cursed be everyone who hangs on a tree,” ^galatians-03-13
 
-14 that the blessing of [[abraham|Abraham]] might be extended to the Gentiles through Christ Jesus, so that we might receive the promise of the Spirit through faith. ^galatians-03-14
+14. that the blessing of [[abraham|Abraham]] might be extended to the Gentiles through Christ Jesus, so that we might receive the promise of the Spirit through faith. ^galatians-03-14
 
 **The Law Did Not Nullify the Promise.**
 
-15 Brothers, in human terms I say that no one can annul or amend even a human will once ratified. ^galatians-03-15
+15. Brothers, in human terms I say that no one can annul or amend even a human will once ratified. ^galatians-03-15
 
-16 Now the promises were made to [[abraham|Abraham]] and to his descendant. It does not say, “And to descendants,” as referring to many, but as referring to one, “And to your descendant,” who is Christ. ^galatians-03-16
+16. Now the promises were made to [[abraham|Abraham]] and to his descendant. It does not say, “And to descendants,” as referring to many, but as referring to one, “And to your descendant,” who is Christ. ^galatians-03-16
 
-17 This is what I mean: the law, which came four hundred and thirty years afterward, does not annul a covenant previously ratified by God, so as to cancel the promise. ^galatians-03-17
+17. This is what I mean: the law, which came four hundred and thirty years afterward, does not annul a covenant previously ratified by God, so as to cancel the promise. ^galatians-03-17
 
-18 For if the inheritance comes from the law, it is no longer from a promise; but God bestowed it on [[abraham|Abraham]] through a promise. ^galatians-03-18
+18. For if the inheritance comes from the law, it is no longer from a promise; but God bestowed it on [[abraham|Abraham]] through a promise. ^galatians-03-18
 
-19 Why, then, the law? It was added for transgressions, until the descendant came to whom the promise had been made; it was promulgated by angels at the hand of a mediator. ^galatians-03-19
+19. Why, then, the law? It was added for transgressions, until the descendant came to whom the promise had been made; it was promulgated by angels at the hand of a mediator. ^galatians-03-19
 
-20 Now there is no mediator when only one party is involved, and God is one. ^galatians-03-20
+20. Now there is no mediator when only one party is involved, and God is one. ^galatians-03-20
 
-21 Is the law then opposed to the promises \[of God\]? Of course not! For if a law had been given that could bring life, then righteousness would in reality come from the law. ^galatians-03-21
+21. Is the law then opposed to the promises \[of God\]? Of course not! For if a law had been given that could bring life, then righteousness would in reality come from the law. ^galatians-03-21
 
-22 But scripture confined all things under the power of sin, that through faith in Jesus Christ the promise might be given to those who believe. ^galatians-03-22
+22. But scripture confined all things under the power of sin, that through faith in Jesus Christ the promise might be given to those who believe. ^galatians-03-22
 
 **What Faith Has Brought Us.**
 
-23 Before faith came, we were held in custody under law, confined for the faith that was to be revealed. ^galatians-03-23
+23. Before faith came, we were held in custody under law, confined for the faith that was to be revealed. ^galatians-03-23
 
-24 Consequently, the law was our disciplinarian for Christ, that we might be justified by faith. ^galatians-03-24
+24. Consequently, the law was our disciplinarian for Christ, that we might be justified by faith. ^galatians-03-24
 
-25 But now that faith has come, we are no longer under a disciplinarian. ^galatians-03-25
+25. But now that faith has come, we are no longer under a disciplinarian. ^galatians-03-25
 
-26 For through faith you are all children of God in Christ Jesus. ^galatians-03-26
+26. For through faith you are all children of God in Christ Jesus. ^galatians-03-26
 
-27 For all of you who were baptized into Christ have clothed yourselves with Christ. ^galatians-03-27
+27. For all of you who were baptized into Christ have clothed yourselves with Christ. ^galatians-03-27
 
-28 There is neither Jew nor Greek, there is neither slave nor free person, there is not male and female; for you are all one in Christ Jesus. ^galatians-03-28
+28. There is neither Jew nor Greek, there is neither slave nor free person, there is not male and female; for you are all one in Christ Jesus. ^galatians-03-28
 
-29 And if you belong to Christ, then you are [[abraham|Abraham]]’s descendant, heirs according to the promise. ^galatians-03-29
+29. And if you belong to Christ, then you are [[abraham|Abraham]]’s descendant, heirs according to the promise. ^galatians-03-29
 
 \* (3:1] – [14) Paul’s contention that justification comes not through the law or the works of the law but by faith in Christ and in his death ([Gal 2:16], [21]) is supported by appeals to Christian experience ([Gal 3:1] – [5]) and to scripture ([Gal 3:6] – [14]). The gift of God’s Spirit to the Galatians came from the gospel received in faith, not from doing what the law enjoins. The story of [[abraham|Abraham]] shows that faith in God brings righteousness ([Gal 3:6]; [[genesis-15|Gen 15]]:6). The promise to [[abraham|Abraham]] ([Gal 3:8]; [[genesis-12|Gen 12]]:3) extends to the Gentiles ([Gal 3:14]).
 

@@ -51,9 +51,9 @@ The historical and prophetic books constantly refer to the covenant with the anc
 
 ## Outline of Genesis
 
-1 Preamble. The Creation of the World ([1:1] – [2:3]) ^genesis-00-1
-2 I. The Story of the Nations ([2:4] – [11:26])<br>	1. The Creation of the Man and the Woman, Their Offspring, and the Spread of Civilization ([2:4] – [4:26])<br>	2. The Pre-flood Generations ([5:1] – [6:8])<br>	3. The Flood and the Renewed Blessing ([6:9] – [9:29])<br>	4. The Populating of the World and the Prideful City ([10:1] – [11:9])<br>	5. The Genealogy from Shem to Terah ([11:10] – [26]) ^genesis-00-2
-3 II. The Story of the Ancestors of Israel ([11:27] – [50:26])<br>	1. The Story of [[abraham|Abraham]] and Sarah ([11:27] – [25:18])<br>	2. The Story of Isaac and Jacob ([25:19] – [36:43])<br>	3. The Story of Joseph ([37:1] – [50:26]). ^genesis-00-3
+1. Preamble. The Creation of the World ([1:1] – [2:3]) ^genesis-00-1
+2. I. The Story of the Nations ([2:4] – [11:26])<br>	1. The Creation of the Man and the Woman, Their Offspring, and the Spread of Civilization ([2:4] – [4:26])<br>	2. The Pre-flood Generations ([5:1] – [6:8])<br>	3. The Flood and the Renewed Blessing ([6:9] – [9:29])<br>	4. The Populating of the World and the Prideful City ([10:1] – [11:9])<br>	5. The Genealogy from Shem to Terah ([11:10] – [26]) ^genesis-00-2
+3. II. The Story of the Ancestors of Israel ([11:27] – [50:26])<br>	1. The Story of [[abraham|Abraham]] and Sarah ([11:27] – [25:18])<br>	2. The Story of Isaac and Jacob ([25:19] – [36:43])<br>	3. The Story of Joseph ([37:1] – [50:26]). ^genesis-00-3
 
 ---
 

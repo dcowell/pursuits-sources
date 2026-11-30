@@ -20,41 +20,41 @@ description: Song of Songs, Chapter 2
 
 ## Chapter 2
 
-1 W I am a flower of Sharon,<br>a lily of the valleys. ^song-of-songs-02-1
+1. W I am a flower of Sharon,<br>a lily of the valleys. ^song-of-songs-02-1
 
-2 M Like a lily among thorns,<br>so is my friend among women. ^song-of-songs-02-2
+2. M Like a lily among thorns,<br>so is my friend among women. ^song-of-songs-02-2
 
-3 W Like an apple tree among the trees of the woods,<br>so is my lover among men.<br>In his shadow I delight to sit,<br>and his fruit is sweet to my taste. ^song-of-songs-02-3
+3. W Like an apple tree among the trees of the woods,<br>so is my lover among men.<br>In his shadow I delight to sit,<br>and his fruit is sweet to my taste. ^song-of-songs-02-3
 
-4 He brought me to the banquet hall<br>and his glance at me signaled love. ^song-of-songs-02-4
+4. He brought me to the banquet hall<br>and his glance at me signaled love. ^song-of-songs-02-4
 
-5 Strengthen me with raisin cakes,<br>refresh me with apples,<br>for I am sick with love. ^song-of-songs-02-5
+5. Strengthen me with raisin cakes,<br>refresh me with apples,<br>for I am sick with love. ^song-of-songs-02-5
 
-6 His left hand is under my head<br>and his right arm embraces me. ^song-of-songs-02-6
+6. His left hand is under my head<br>and his right arm embraces me. ^song-of-songs-02-6
 
-7 I adjure you, Daughters of Jerusalem,<br>by the gazelles and the does of the field,<br>Do not awaken, or stir up love<br>until it is ready. ^song-of-songs-02-7
+7. I adjure you, Daughters of Jerusalem,<br>by the gazelles and the does of the field,<br>Do not awaken, or stir up love<br>until it is ready. ^song-of-songs-02-7
 
 ### Her Lover’s Visit Remembered
 
-8 W The sound of my lover! here he comes<br>springing across the mountains,<br>leaping across the hills. ^song-of-songs-02-8
+8. W The sound of my lover! here he comes<br>springing across the mountains,<br>leaping across the hills. ^song-of-songs-02-8
 
-9 My lover is like a gazelle<br>or a young stag.<br>See! He is standing behind our wall,<br>gazing through the windows,<br>peering through the lattices. ^song-of-songs-02-9
+9. My lover is like a gazelle<br>or a young stag.<br>See! He is standing behind our wall,<br>gazing through the windows,<br>peering through the lattices. ^song-of-songs-02-9
 
-10 My lover speaks and says to me,<br>M “Arise, my friend, my beautiful one,<br>and come! ^song-of-songs-02-10
+10. My lover speaks and says to me,<br>M “Arise, my friend, my beautiful one,<br>and come! ^song-of-songs-02-10
 
-11 For see, the winter is past,<br>the rains are over and gone. ^song-of-songs-02-11
+11. For see, the winter is past,<br>the rains are over and gone. ^song-of-songs-02-11
 
-12 The flowers appear on the earth,<br>the time of pruning the vines has come,<br>and the song of the turtledove is heard in our land. ^song-of-songs-02-12
+12. The flowers appear on the earth,<br>the time of pruning the vines has come,<br>and the song of the turtledove is heard in our land. ^song-of-songs-02-12
 
-13 The fig tree puts forth its figs,<br>and the vines, in bloom, give forth fragrance.<br>Arise, my friend, my beautiful one,<br>and come! ^song-of-songs-02-13
+13. The fig tree puts forth its figs,<br>and the vines, in bloom, give forth fragrance.<br>Arise, my friend, my beautiful one,<br>and come! ^song-of-songs-02-13
 
-14 My dove in the clefts of the rock,<br>in the secret recesses of the cliff,<br>Let me see your face,<br>let me hear your voice,<br>For your voice is sweet,<br>and your face is lovely.” ^song-of-songs-02-14
+14. My dove in the clefts of the rock,<br>in the secret recesses of the cliff,<br>Let me see your face,<br>let me hear your voice,<br>For your voice is sweet,<br>and your face is lovely.” ^song-of-songs-02-14
 
-15 W Catch us the foxes, the little foxes<br>that damage the vineyards; for our vineyards are in bloom! ^song-of-songs-02-15
+15. W Catch us the foxes, the little foxes<br>that damage the vineyards; for our vineyards are in bloom! ^song-of-songs-02-15
 
-16 My lover belongs to me and I to him;<br>he feeds among the lilies. ^song-of-songs-02-16
+16. My lover belongs to me and I to him;<br>he feeds among the lilies. ^song-of-songs-02-16
 
-17 Until the day grows cool and the shadows flee,<br>roam, my lover,<br>Like a gazelle or a young stag<br>upon the rugged mountains. ^song-of-songs-02-17
+17. Until the day grows cool and the shadows flee,<br>roam, my lover,<br>Like a gazelle or a young stag<br>upon the rugged mountains. ^song-of-songs-02-17
 
 \* (2:1) Flower of Sharon: probably the narcissus, which grows in the fertile Plain of Sharon lying between Mount Carmel and Jaffa on the Mediterranean coast. Lily: the lotus plant.
 

@@ -22,33 +22,33 @@ description: Hebrews, Chapter 8
 
 **Heavenly Priesthood of Jesus.**
 
-1 The main point of what has been said is this: we have such a high priest, who has taken his seat at the right hand of the throne of the Majesty in heaven, ^hebrews-08-1
+1. The main point of what has been said is this: we have such a high priest, who has taken his seat at the right hand of the throne of the Majesty in heaven, ^hebrews-08-1
 
-2 a minister of the sanctuary and of the true tabernacle that the Lord, not man, set up. ^hebrews-08-2
+2. a minister of the sanctuary and of the true tabernacle that the Lord, not man, set up. ^hebrews-08-2
 
-3 Now every high priest is appointed to offer gifts and sacrifices; thus the necessity for this one also to have something to offer. ^hebrews-08-3
+3. Now every high priest is appointed to offer gifts and sacrifices; thus the necessity for this one also to have something to offer. ^hebrews-08-3
 
-4 If then he were on earth, he would not be a priest, since there are those who offer gifts according to the law. ^hebrews-08-4
+4. If then he were on earth, he would not be a priest, since there are those who offer gifts according to the law. ^hebrews-08-4
 
-5 They worship in a copy and shadow of the heavenly sanctuary, as Moses was warned when he was about to erect the tabernacle. For he says, “See that you make everything according to the pattern shown you on the mountain.” ^hebrews-08-5
+5. They worship in a copy and shadow of the heavenly sanctuary, as Moses was warned when he was about to erect the tabernacle. For he says, “See that you make everything according to the pattern shown you on the mountain.” ^hebrews-08-5
 
-6 Now he has obtained so much more excellent a ministry as he is mediator of a better covenant, enacted on better promises. ^hebrews-08-6
+6. Now he has obtained so much more excellent a ministry as he is mediator of a better covenant, enacted on better promises. ^hebrews-08-6
 
 **Old and New Covenants.**
 
-7 For if that first covenant had been faultless, no place would have been sought for a second one. ^hebrews-08-7
+7. For if that first covenant had been faultless, no place would have been sought for a second one. ^hebrews-08-7
 
-8 But he finds fault with them and says:<br>“Behold, the days are coming, says the Lord,<br>when I will conclude a new covenant with the house of Israel and the house of Judah. ^hebrews-08-8
+8. But he finds fault with them and says:<br>“Behold, the days are coming, says the Lord,<br>when I will conclude a new covenant with the house of Israel and the house of Judah. ^hebrews-08-8
 
-9 It will not be like the covenant I made with their fathers<br>the day I took them by the hand to lead them forth from the land of Egypt;<br>for they did not stand by my covenant<br>and I ignored them, says the Lord. ^hebrews-08-9
+9. It will not be like the covenant I made with their fathers<br>the day I took them by the hand to lead them forth from the land of Egypt;<br>for they did not stand by my covenant<br>and I ignored them, says the Lord. ^hebrews-08-9
 
-10 But this is the covenant I will establish with the house of Israel<br>after those days, says the Lord:<br>I will put my laws in their minds<br>and I will write them upon their hearts.<br>I will be their God,<br>and they shall be my people. ^hebrews-08-10
+10. But this is the covenant I will establish with the house of Israel<br>after those days, says the Lord:<br>I will put my laws in their minds<br>and I will write them upon their hearts.<br>I will be their God,<br>and they shall be my people. ^hebrews-08-10
 
-11 And they shall not teach, each one his fellow citizen<br>and kinsman, saying, ‘Know the Lord,’<br>for all shall know me,<br>from least to greatest. ^hebrews-08-11
+11. And they shall not teach, each one his fellow citizen<br>and kinsman, saying, ‘Know the Lord,’<br>for all shall know me,<br>from least to greatest. ^hebrews-08-11
 
-12 For I will forgive their evildoing<br>and remember their sins no more.” ^hebrews-08-12
+12. For I will forgive their evildoing<br>and remember their sins no more.” ^hebrews-08-12
 
-13 When he speaks of a “new” covenant, he declares the first one obsolete. And what has become obsolete and has grown old is close to disappearing. ^hebrews-08-13
+13. When he speaks of a “new” covenant, he declares the first one obsolete. And what has become obsolete and has grown old is close to disappearing. ^hebrews-08-13
 
 \* (8:1] – [6) The Christian community has in Jesus the kind of high priest described in [Heb 7:26] – [28]. In virtue of his ascension Jesus has taken his place at God’s right hand in accordance with [Ps 110:1] ([Heb 8:1]), where he presides over the heavenly sanctuary established by God himself ([Heb 8:2]). Like every high priest, he has his offering to make ([Heb 8:3]; cf. [Heb 9:12], [14]), but it differs from that of the levitical priesthood in which he had no share ([Heb 8:4]) and which was in any case but a shadowy reflection of the true offering in the heavenly sanctuary ([Heb 8:5]). But Jesus’ ministry in the heavenly sanctuary is that of mediator of a superior covenant that accomplishes what it signifies ([Heb 8:6]).
 

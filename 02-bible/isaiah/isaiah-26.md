@@ -22,49 +22,49 @@ description: Isaiah, Chapter 26
 
 **Judah’s Praise and Prayer for Deliverance.**
 
-1 On that day this song shall be sung in the land of Judah:<br>“A strong city have we;<br>he sets up victory as our walls and ramparts. ^isaiah-26-1
+1. On that day this song shall be sung in the land of Judah:<br>“A strong city have we;<br>he sets up victory as our walls and ramparts. ^isaiah-26-1
 
-2 Open up the gates<br>that a righteous nation may enter,<br>one that keeps faith. ^isaiah-26-2
+2. Open up the gates<br>that a righteous nation may enter,<br>one that keeps faith. ^isaiah-26-2
 
-3 With firm purpose you maintain peace;<br>in peace, because of our trust in you.” ^isaiah-26-3
+3. With firm purpose you maintain peace;<br>in peace, because of our trust in you.” ^isaiah-26-3
 
-4 Trust in the LORD forever!<br>For the LORD is an eternal Rock. ^isaiah-26-4
+4. Trust in the LORD forever!<br>For the LORD is an eternal Rock. ^isaiah-26-4
 
-5 He humbles those who dwell on high,<br>the lofty city he brings down,<br>Brings it down to the ground,<br>levels it to the dust. ^isaiah-26-5
+5. He humbles those who dwell on high,<br>the lofty city he brings down,<br>Brings it down to the ground,<br>levels it to the dust. ^isaiah-26-5
 
-6 The feet of the needy trample on it—<br>the feet of the poor. ^isaiah-26-6
+6. The feet of the needy trample on it—<br>the feet of the poor. ^isaiah-26-6
 
-7 The way of the just is smooth;<br>the path of the just you make level. ^isaiah-26-7
+7. The way of the just is smooth;<br>the path of the just you make level. ^isaiah-26-7
 
-8 The course of your judgments, LORD, we await;<br>your name and your memory are the desire of our souls. ^isaiah-26-8
+8. The course of your judgments, LORD, we await;<br>your name and your memory are the desire of our souls. ^isaiah-26-8
 
-9 My soul yearns for you at night,<br>yes, my spirit within me seeks you at dawn;<br>When your judgment comes upon the earth,<br>the world’s inhabitants learn justice. ^isaiah-26-9
+9. My soul yearns for you at night,<br>yes, my spirit within me seeks you at dawn;<br>When your judgment comes upon the earth,<br>the world’s inhabitants learn justice. ^isaiah-26-9
 
-10 The wicked, when spared, do not learn justice;<br>in an upright land they act perversely,<br>and do not see the majesty of the LORD. ^isaiah-26-10
+10. The wicked, when spared, do not learn justice;<br>in an upright land they act perversely,<br>and do not see the majesty of the LORD. ^isaiah-26-10
 
-11 LORD, your hand is raised high,<br>but they do not perceive it;<br>Let them be put to shame when they see your zeal for your people:<br>let the fire prepared for your enemies consume them. ^isaiah-26-11
+11. LORD, your hand is raised high,<br>but they do not perceive it;<br>Let them be put to shame when they see your zeal for your people:<br>let the fire prepared for your enemies consume them. ^isaiah-26-11
 
-12 LORD, you will decree peace for us,<br>for you have accomplished all we have done. ^isaiah-26-12
+12. LORD, you will decree peace for us,<br>for you have accomplished all we have done. ^isaiah-26-12
 
-13 LORD, our God, lords other than you have ruled us;<br>only because of you can we call upon your name. ^isaiah-26-13
+13. LORD, our God, lords other than you have ruled us;<br>only because of you can we call upon your name. ^isaiah-26-13
 
-14 Dead they are, they cannot live,<br>shades that cannot rise;<br>Indeed, you have punished and destroyed them,<br>and wiped out all memory of them. ^isaiah-26-14
+14. Dead they are, they cannot live,<br>shades that cannot rise;<br>Indeed, you have punished and destroyed them,<br>and wiped out all memory of them. ^isaiah-26-14
 
-15 You have increased the nation, LORD,<br>you have increased the nation, have added to your glory,<br>you have extended far all the boundaries of the land. ^isaiah-26-15
+15. You have increased the nation, LORD,<br>you have increased the nation, have added to your glory,<br>you have extended far all the boundaries of the land. ^isaiah-26-15
 
-16 LORD, oppressed by your punishment,<br>we cried out in anguish under your discipline. ^isaiah-26-16
+16. LORD, oppressed by your punishment,<br>we cried out in anguish under your discipline. ^isaiah-26-16
 
-17 As a woman about to give birth<br>writhes and cries out in pain,<br>so were we before you, LORD. ^isaiah-26-17
+17. As a woman about to give birth<br>writhes and cries out in pain,<br>so were we before you, LORD. ^isaiah-26-17
 
-18 We conceived and writhed in pain,<br>giving birth only to wind;<br>Salvation we have not achieved for the earth,<br>no inhabitants for the world were born. ^isaiah-26-18
+18. We conceived and writhed in pain,<br>giving birth only to wind;<br>Salvation we have not achieved for the earth,<br>no inhabitants for the world were born. ^isaiah-26-18
 
-19 But your dead shall live, their corpses shall rise!<br>Awake and sing, you who lie in the dust!<br>For your dew is a dew of light,<br>and you cause the land of shades to give birth. ^isaiah-26-19
+19. But your dead shall live, their corpses shall rise!<br>Awake and sing, you who lie in the dust!<br>For your dew is a dew of light,<br>and you cause the land of shades to give birth. ^isaiah-26-19
 
 ### The Lord’s Response
 
-20 Go, my people, enter your chambers,<br>and close the doors behind you;<br>Hide yourselves for a brief moment,<br>until the wrath is past. ^isaiah-26-20
+20. Go, my people, enter your chambers,<br>and close the doors behind you;<br>Hide yourselves for a brief moment,<br>until the wrath is past. ^isaiah-26-20
 
-21 See, the LORD goes forth from his place,<br>to punish the wickedness of the earth’s inhabitants;<br>The earth will reveal the blood shed upon it,<br>and no longer conceal the slain. ^isaiah-26-21
+21. See, the LORD goes forth from his place,<br>to punish the wickedness of the earth’s inhabitants;<br>The earth will reveal the blood shed upon it,<br>and no longer conceal the slain. ^isaiah-26-21
 
 \* (26:1] – [19) This text is a mixture of praise for the salvation that will take place, a confession of Judah’s inability to achieve deliverance on its own, and earnest prayer that God may quickly bring about the longed-for salvation.
 

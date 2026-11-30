@@ -22,117 +22,117 @@ description: exodus-chapter 12
 
 **The Passover Ritual Prescribed.**
 
-1 The LORD said to Moses and Aaron in the land of Egypt: ^exodus-12-1
+1. The LORD said to Moses and Aaron in the land of Egypt: ^exodus-12-1
 
-2 This month will stand at the head of your calendar; you will reckon it the first month of the year. ^exodus-12-2
+2. This month will stand at the head of your calendar; you will reckon it the first month of the year. ^exodus-12-2
 
-3 Tell the whole community of Israel: On the tenth of this month every family must procure for itself a lamb, one apiece for each household. ^exodus-12-3
+3. Tell the whole community of Israel: On the tenth of this month every family must procure for itself a lamb, one apiece for each household. ^exodus-12-3
 
-4 If a household is too small for a lamb, it along with its nearest neighbor will procure one, and apportion the lamb’s cost in proportion to the number of persons, according to what each household consumes. ^exodus-12-4
+4. If a household is too small for a lamb, it along with its nearest neighbor will procure one, and apportion the lamb’s cost in proportion to the number of persons, according to what each household consumes. ^exodus-12-4
 
-5 Your lamb must be a year-old male and without blemish. You may take it from either the sheep or the goats. ^exodus-12-5
+5. Your lamb must be a year-old male and without blemish. You may take it from either the sheep or the goats. ^exodus-12-5
 
-6 You will keep it until the fourteenth day of this month, and then, with the whole community of Israel assembled, it will be slaughtered during the evening twilight. ^exodus-12-6
+6. You will keep it until the fourteenth day of this month, and then, with the whole community of Israel assembled, it will be slaughtered during the evening twilight. ^exodus-12-6
 
-7 They will take some of its blood and apply it to the two doorposts and the lintel of the houses in which they eat it. ^exodus-12-7
+7. They will take some of its blood and apply it to the two doorposts and the lintel of the houses in which they eat it. ^exodus-12-7
 
-8 They will consume its meat that same night, eating it roasted with unleavened bread and bitter herbs. ^exodus-12-8
+8. They will consume its meat that same night, eating it roasted with unleavened bread and bitter herbs. ^exodus-12-8
 
-9 Do not eat any of it raw or even boiled in water, but roasted, with its head and shanks and inner organs. ^exodus-12-9
+9. Do not eat any of it raw or even boiled in water, but roasted, with its head and shanks and inner organs. ^exodus-12-9
 
-10 You must not keep any of it beyond the morning; whatever is left over in the morning must be burned up. ^exodus-12-10
+10. You must not keep any of it beyond the morning; whatever is left over in the morning must be burned up. ^exodus-12-10
 
-11 This is how you are to eat it: with your loins girt, sandals on your feet and your staff in hand, you will eat it in a hurry. It is the LORD’s Passover. ^exodus-12-11
+11. This is how you are to eat it: with your loins girt, sandals on your feet and your staff in hand, you will eat it in a hurry. It is the LORD’s Passover. ^exodus-12-11
 
-12 For on this same night I will go through Egypt, striking down every firstborn in the land, human being and beast alike, and executing judgment on all the gods of Egypt—I, the LORD! ^exodus-12-12
+12. For on this same night I will go through Egypt, striking down every firstborn in the land, human being and beast alike, and executing judgment on all the gods of Egypt—I, the LORD! ^exodus-12-12
 
-13 But for you the blood will mark the houses where you are. Seeing the blood, I will pass over you; thereby, when I strike the land of Egypt, no destructive blow will come upon you. ^exodus-12-13
+13. But for you the blood will mark the houses where you are. Seeing the blood, I will pass over you; thereby, when I strike the land of Egypt, no destructive blow will come upon you. ^exodus-12-13
 
-14 This day will be a day of remembrance for you, which your future generations will celebrate with pilgrimage to the LORD; you will celebrate it as a statute forever. ^exodus-12-14
+14. This day will be a day of remembrance for you, which your future generations will celebrate with pilgrimage to the LORD; you will celebrate it as a statute forever. ^exodus-12-14
 
-15 For seven days you must eat unleavened bread. From the very first day you will have your houses clear of all leaven. For whoever eats leavened bread from the first day to the seventh will be cut off from Israel. ^exodus-12-15
+15. For seven days you must eat unleavened bread. From the very first day you will have your houses clear of all leaven. For whoever eats leavened bread from the first day to the seventh will be cut off from Israel. ^exodus-12-15
 
-16 On the first day you will hold a sacred assembly, and likewise on the seventh. On these days no sort of work shall be done, except to prepare the food that everyone needs. ^exodus-12-16
+16. On the first day you will hold a sacred assembly, and likewise on the seventh. On these days no sort of work shall be done, except to prepare the food that everyone needs. ^exodus-12-16
 
-17 Keep, then, the custom of the unleavened bread, since it was on this very day that I brought your armies out of the land of Egypt. You must observe this day throughout your generations as a statute forever. ^exodus-12-17
+17. Keep, then, the custom of the unleavened bread, since it was on this very day that I brought your armies out of the land of Egypt. You must observe this day throughout your generations as a statute forever. ^exodus-12-17
 
-18 From the evening of the fourteenth day of the first month until the evening of the twenty-first day of this month you will eat unleavened bread. ^exodus-12-18
+18. From the evening of the fourteenth day of the first month until the evening of the twenty-first day of this month you will eat unleavened bread. ^exodus-12-18
 
-19 For seven days no leaven may be found in your houses; for anyone, a resident alien or a native, who eats leavened food will be cut off from the community of Israel. ^exodus-12-19
+19. For seven days no leaven may be found in your houses; for anyone, a resident alien or a native, who eats leavened food will be cut off from the community of Israel. ^exodus-12-19
 
-20 You shall eat nothing leavened; wherever you dwell you may eat only unleavened bread. ^exodus-12-20
+20. You shall eat nothing leavened; wherever you dwell you may eat only unleavened bread. ^exodus-12-20
 
 **Promulgation of the Passover.**
 
-21 Moses summoned all the elders of Israel and said to them, “Go and procure lambs for your families, and slaughter the Passover victims. ^exodus-12-21
+21. Moses summoned all the elders of Israel and said to them, “Go and procure lambs for your families, and slaughter the Passover victims. ^exodus-12-21
 
-22 Then take a bunch of hyssop, and dipping it in the blood that is in the basin, apply some of this blood to the lintel and the two doorposts. And none of you shall go outdoors until morning. ^exodus-12-22
+22. Then take a bunch of hyssop, and dipping it in the blood that is in the basin, apply some of this blood to the lintel and the two doorposts. And none of you shall go outdoors until morning. ^exodus-12-22
 
-23 For when the LORD goes by to strike down the Egyptians, seeing the blood on the lintel and the two doorposts, the LORD will pass over that door and not let the destroyer come into your houses to strike you down. ^exodus-12-23
+23. For when the LORD goes by to strike down the Egyptians, seeing the blood on the lintel and the two doorposts, the LORD will pass over that door and not let the destroyer come into your houses to strike you down. ^exodus-12-23
 
-24 “You will keep this practice forever as a statute for yourselves and your descendants. ^exodus-12-24
+24. “You will keep this practice forever as a statute for yourselves and your descendants. ^exodus-12-24
 
-25 Thus, when you have entered the land which the LORD will give you as he promised, you must observe this rite. ^exodus-12-25
+25. Thus, when you have entered the land which the LORD will give you as he promised, you must observe this rite. ^exodus-12-25
 
-26 When your children ask you, ‘What does this rite of yours mean?’ ^exodus-12-26
+26. When your children ask you, ‘What does this rite of yours mean?’ ^exodus-12-26
 
-27 you will reply, ‘It is the Passover sacrifice for the LORD, who passed over the houses of the Israelites in Egypt; when he struck down the Egyptians, he delivered our houses.’”<br>Then the people knelt and bowed down, ^exodus-12-27
+27. you will reply, ‘It is the Passover sacrifice for the LORD, who passed over the houses of the Israelites in Egypt; when he struck down the Egyptians, he delivered our houses.’”<br>Then the people knelt and bowed down, ^exodus-12-27
 
-28 and the Israelites went and did exactly as the LORD had commanded Moses and Aaron. ^exodus-12-28
+28. and the Israelites went and did exactly as the LORD had commanded Moses and Aaron. ^exodus-12-28
 
 **Death of the Firstborn.**
 
-29 And so at midnight the LORD struck down every firstborn in the land of Egypt, from the firstborn of Pharaoh sitting on his throne to the firstborn of the prisoner in the dungeon, as well as all the firstborn of the animals. ^exodus-12-29
+29. And so at midnight the LORD struck down every firstborn in the land of Egypt, from the firstborn of Pharaoh sitting on his throne to the firstborn of the prisoner in the dungeon, as well as all the firstborn of the animals. ^exodus-12-29
 
-30 Pharaoh arose in the night, he and all his servants and all the Egyptians; and there was loud wailing throughout Egypt, for there was not a house without its dead. ^exodus-12-30
+30. Pharaoh arose in the night, he and all his servants and all the Egyptians; and there was loud wailing throughout Egypt, for there was not a house without its dead. ^exodus-12-30
 
 **Permission to Depart.**
 
-31 During the night Pharaoh summoned Moses and Aaron and said, “Leave my people at once, you and the Israelites! Go and serve the LORD as you said. ^exodus-12-31
+31. During the night Pharaoh summoned Moses and Aaron and said, “Leave my people at once, you and the Israelites! Go and serve the LORD as you said. ^exodus-12-31
 
-32 Take your flocks, too, and your herds, as you said, and go; and bless me, too!” ^exodus-12-32
+32. Take your flocks, too, and your herds, as you said, and go; and bless me, too!” ^exodus-12-32
 
-33 The Egyptians, in a hurry to send them away from the land, urged the people on, for they said, “All of us will die!” ^exodus-12-33
+33. The Egyptians, in a hurry to send them away from the land, urged the people on, for they said, “All of us will die!” ^exodus-12-33
 
-34 The people, therefore, took their dough before it was leavened, in their kneading bowls wrapped in their cloaks on their shoulders. ^exodus-12-34
+34. The people, therefore, took their dough before it was leavened, in their kneading bowls wrapped in their cloaks on their shoulders. ^exodus-12-34
 
-35 And the Israelites did as Moses had commanded: they asked the Egyptians for articles of silver and gold and for clothing. ^exodus-12-35
+35. And the Israelites did as Moses had commanded: they asked the Egyptians for articles of silver and gold and for clothing. ^exodus-12-35
 
-36 Indeed the LORD had made the Egyptians so well-disposed toward the people that they let them have whatever they asked for. And so they despoiled the Egyptians. ^exodus-12-36
+36. Indeed the LORD had made the Egyptians so well-disposed toward the people that they let them have whatever they asked for. And so they despoiled the Egyptians. ^exodus-12-36
 
 **Departure from Egypt.**
 
-37 The Israelites set out from Rameses for Succoth, about six hundred thousand men on foot, not counting the children. ^exodus-12-37
+37. The Israelites set out from Rameses for Succoth, about six hundred thousand men on foot, not counting the children. ^exodus-12-37
 
-38 A crowd of mixed ancestry also went up with them, with livestock in great abundance, both flocks and herds. ^exodus-12-38
+38. A crowd of mixed ancestry also went up with them, with livestock in great abundance, both flocks and herds. ^exodus-12-38
 
-39 The dough they had brought out of Egypt they baked into unleavened loaves. It was not leavened, because they had been driven out of Egypt and could not wait. They did not even prepare food for the journey. ^exodus-12-39
+39. The dough they had brought out of Egypt they baked into unleavened loaves. It was not leavened, because they had been driven out of Egypt and could not wait. They did not even prepare food for the journey. ^exodus-12-39
 
-40 The time the Israelites had stayed in Egypt was four hundred and thirty years. ^exodus-12-40
+40. The time the Israelites had stayed in Egypt was four hundred and thirty years. ^exodus-12-40
 
-41 At the end of four hundred and thirty years, on this very date, all the armies of the LORD left the land of Egypt. ^exodus-12-41
+41. At the end of four hundred and thirty years, on this very date, all the armies of the LORD left the land of Egypt. ^exodus-12-41
 
-42 This was a night of vigil for the LORD, when he brought them out of the land of Egypt; so on this night all Israelites must keep a vigil for the LORD throughout their generations. ^exodus-12-42
+42. This was a night of vigil for the LORD, when he brought them out of the land of Egypt; so on this night all Israelites must keep a vigil for the LORD throughout their generations. ^exodus-12-42
 
 **Law of the Passover.**
 
-43 The LORD said to Moses and Aaron: This is the Passover statute. No foreigner may eat of it. ^exodus-12-43
+43. The LORD said to Moses and Aaron: This is the Passover statute. No foreigner may eat of it. ^exodus-12-43
 
-44 However, every slave bought for money you will circumcise; then he may eat of it. ^exodus-12-44
+44. However, every slave bought for money you will circumcise; then he may eat of it. ^exodus-12-44
 
-45 But no tenant or hired worker may eat of it. ^exodus-12-45
+45. But no tenant or hired worker may eat of it. ^exodus-12-45
 
-46 It must be eaten in one house; you may not take any of its meat outside the house. You shall not break any of its bones. ^exodus-12-46
+46. It must be eaten in one house; you may not take any of its meat outside the house. You shall not break any of its bones. ^exodus-12-46
 
-47 The whole community of Israel must celebrate this feast. ^exodus-12-47
+47. The whole community of Israel must celebrate this feast. ^exodus-12-47
 
-48 If any alien residing among you would celebrate the Passover for the LORD, all his males must be circumcised, and then he may join in its celebration just like the natives. But no one who is uncircumcised may eat of it. ^exodus-12-48
+48. If any alien residing among you would celebrate the Passover for the LORD, all his males must be circumcised, and then he may join in its celebration just like the natives. But no one who is uncircumcised may eat of it. ^exodus-12-48
 
-49 There will be one law for the native and for the alien residing among you. ^exodus-12-49
+49. There will be one law for the native and for the alien residing among you. ^exodus-12-49
 
-50 All the Israelites did exactly as the LORD had commanded Moses and Aaron. ^exodus-12-50
+50. All the Israelites did exactly as the LORD had commanded Moses and Aaron. ^exodus-12-50
 
-51 On that same day the LORD brought the Israelites out of the land of Egypt company by company. ^exodus-12-51
+51. On that same day the LORD brought the Israelites out of the land of Egypt company by company. ^exodus-12-51
 
 \* (12:1] – [20) This section, which interrupts the narrative of the exodus, contains later legislation concerning the celebration of Passover.
 

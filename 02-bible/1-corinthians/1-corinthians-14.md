@@ -22,91 +22,91 @@ description: 1 Corinthians, Chapter 14
 
 **Prophecy Greater than Tongues.**
 
-1 Pursue love, but strive eagerly for the spiritual gifts, above all that you may prophesy. ^1-corinthians-14-1
+1. Pursue love, but strive eagerly for the spiritual gifts, above all that you may prophesy. ^1-corinthians-14-1
 
-2 For one who speaks in a tongue does not speak to human beings but to God, for no one listens; he utters mysteries in spirit. ^1-corinthians-14-2
+2. For one who speaks in a tongue does not speak to human beings but to God, for no one listens; he utters mysteries in spirit. ^1-corinthians-14-2
 
-3 On the other hand, one who prophesies does speak to human beings, for their building up, encouragement, and solace. ^1-corinthians-14-3
+3. On the other hand, one who prophesies does speak to human beings, for their building up, encouragement, and solace. ^1-corinthians-14-3
 
-4 Whoever speaks in a tongue builds himself up, but whoever prophesies builds up the church. ^1-corinthians-14-4
+4. Whoever speaks in a tongue builds himself up, but whoever prophesies builds up the church. ^1-corinthians-14-4
 
-5 Now I should like all of you to speak in tongues, but even more to prophesy. One who prophesies is greater than one who speaks in tongues, unless he interprets, so that the church may be built up. ^1-corinthians-14-5
+5. Now I should like all of you to speak in tongues, but even more to prophesy. One who prophesies is greater than one who speaks in tongues, unless he interprets, so that the church may be built up. ^1-corinthians-14-5
 
-6 Now, brothers, if I should come to you speaking in tongues, what good will I do you if I do not speak to you by way of revelation, or knowledge, or prophecy, or instruction? ^1-corinthians-14-6
+6. Now, brothers, if I should come to you speaking in tongues, what good will I do you if I do not speak to you by way of revelation, or knowledge, or prophecy, or instruction? ^1-corinthians-14-6
 
-7 Likewise, if inanimate things that produce sound, such as flute or harp, do not give out the tones distinctly, how will what is being played on flute or harp be recognized? ^1-corinthians-14-7
+7. Likewise, if inanimate things that produce sound, such as flute or harp, do not give out the tones distinctly, how will what is being played on flute or harp be recognized? ^1-corinthians-14-7
 
-8 And if the bugle gives an indistinct sound, who will get ready for battle? ^1-corinthians-14-8
+8. And if the bugle gives an indistinct sound, who will get ready for battle? ^1-corinthians-14-8
 
-9 Similarly, if you, because of speaking in tongues, do not utter intelligible speech, how will anyone know what is being said? For you will be talking to the air. ^1-corinthians-14-9
+9. Similarly, if you, because of speaking in tongues, do not utter intelligible speech, how will anyone know what is being said? For you will be talking to the air. ^1-corinthians-14-9
 
-10 It happens that there are many different languages in the world, and none is meaningless; ^1-corinthians-14-10
+10. It happens that there are many different languages in the world, and none is meaningless; ^1-corinthians-14-10
 
-11 but if I do not know the meaning of a language, I shall be a foreigner to one who speaks it, and one who speaks it a foreigner to me. ^1-corinthians-14-11
+11. but if I do not know the meaning of a language, I shall be a foreigner to one who speaks it, and one who speaks it a foreigner to me. ^1-corinthians-14-11
 
-12 So with yourselves: since you strive eagerly for spirits, seek to have an abundance of them for building up the church. ^1-corinthians-14-12
+12. So with yourselves: since you strive eagerly for spirits, seek to have an abundance of them for building up the church. ^1-corinthians-14-12
 
 **Need for Interpretation.**
 
-13 Therefore, one who speaks in a tongue should pray to be able to interpret. ^1-corinthians-14-13
+13. Therefore, one who speaks in a tongue should pray to be able to interpret. ^1-corinthians-14-13
 
-14 \[For\] if I pray in a tongue, my spirit is at prayer but my mind is unproductive. ^1-corinthians-14-14
+14. \[For\] if I pray in a tongue, my spirit is at prayer but my mind is unproductive. ^1-corinthians-14-14
 
-15 So what is to be done? I will pray with the spirit, but I will also pray with the mind. I will sing praise with the spirit, but I will also sing praise with the mind. ^1-corinthians-14-15
+15. So what is to be done? I will pray with the spirit, but I will also pray with the mind. I will sing praise with the spirit, but I will also sing praise with the mind. ^1-corinthians-14-15
 
-16 Otherwise, if you pronounce a blessing \[with\] the spirit, how shall one who holds the place of the uninstructed say the “Amen” to your thanksgiving, since he does not know what you are saying? ^1-corinthians-14-16
+16. Otherwise, if you pronounce a blessing \[with\] the spirit, how shall one who holds the place of the uninstructed say the “Amen” to your thanksgiving, since he does not know what you are saying? ^1-corinthians-14-16
 
-17 For you may be giving thanks very well, but the other is not built up. ^1-corinthians-14-17
+17. For you may be giving thanks very well, but the other is not built up. ^1-corinthians-14-17
 
-18 I give thanks to God that I speak in tongues more than any of you, ^1-corinthians-14-18
+18. I give thanks to God that I speak in tongues more than any of you, ^1-corinthians-14-18
 
-19 but in the church I would rather speak five words with my mind, so as to instruct others also, than ten thousand words in a tongue. ^1-corinthians-14-19
+19. but in the church I would rather speak five words with my mind, so as to instruct others also, than ten thousand words in a tongue. ^1-corinthians-14-19
 
 **Functions of These Gifts.**
 
-20 Brothers, stop being childish in your thinking. In respect to evil be like infants, but in your thinking be mature. ^1-corinthians-14-20
+20. Brothers, stop being childish in your thinking. In respect to evil be like infants, but in your thinking be mature. ^1-corinthians-14-20
 
-21 It is written in the law:<br>“By people speaking strange tongues<br>and by the lips of foreigners<br>I will speak to this people,<br>and even so they will not listen to me,<br>says the Lord.” ^1-corinthians-14-21
+21. It is written in the law:<br>“By people speaking strange tongues<br>and by the lips of foreigners<br>I will speak to this people,<br>and even so they will not listen to me,<br>says the Lord.” ^1-corinthians-14-21
 
-22 Thus, tongues are a sign not for those who believe but for unbelievers, whereas prophecy is not for unbelievers but for those who believe. ^1-corinthians-14-22
+22. Thus, tongues are a sign not for those who believe but for unbelievers, whereas prophecy is not for unbelievers but for those who believe. ^1-corinthians-14-22
 
-23 So if the whole church meets in one place and everyone speaks in tongues, and then uninstructed people or unbelievers should come in, will they not say that you are out of your minds? ^1-corinthians-14-23
+23. So if the whole church meets in one place and everyone speaks in tongues, and then uninstructed people or unbelievers should come in, will they not say that you are out of your minds? ^1-corinthians-14-23
 
-24 But if everyone is prophesying, and an unbeliever or uninstructed person should come in, he will be convinced by everyone and judged by everyone, ^1-corinthians-14-24
+24. But if everyone is prophesying, and an unbeliever or uninstructed person should come in, he will be convinced by everyone and judged by everyone, ^1-corinthians-14-24
 
-25 and the secrets of his heart will be disclosed, and so he will fall down and worship God, declaring, “God is really in your midst.” ^1-corinthians-14-25
+25. and the secrets of his heart will be disclosed, and so he will fall down and worship God, declaring, “God is really in your midst.” ^1-corinthians-14-25
 
 **Rules of Order.**
 
-26 So what is to be done, brothers? When you assemble, one has a psalm, another an instruction, a revelation, a tongue, or an interpretation. Everything should be done for building up. ^1-corinthians-14-26
+26. So what is to be done, brothers? When you assemble, one has a psalm, another an instruction, a revelation, a tongue, or an interpretation. Everything should be done for building up. ^1-corinthians-14-26
 
-27 If anyone speaks in a tongue, let it be two or at most three, and each in turn, and one should interpret. ^1-corinthians-14-27
+27. If anyone speaks in a tongue, let it be two or at most three, and each in turn, and one should interpret. ^1-corinthians-14-27
 
-28 But if there is no interpreter, the person should keep silent in the church and speak to himself and to God. ^1-corinthians-14-28
+28. But if there is no interpreter, the person should keep silent in the church and speak to himself and to God. ^1-corinthians-14-28
 
-29 Two or three prophets should speak, and the others discern. ^1-corinthians-14-29
+29. Two or three prophets should speak, and the others discern. ^1-corinthians-14-29
 
-30 But if a revelation is given to another person sitting there, the first one should be silent. ^1-corinthians-14-30
+30. But if a revelation is given to another person sitting there, the first one should be silent. ^1-corinthians-14-30
 
-31 For you can all prophesy one by one, so that all may learn and all be encouraged. ^1-corinthians-14-31
+31. For you can all prophesy one by one, so that all may learn and all be encouraged. ^1-corinthians-14-31
 
-32 Indeed, the spirits of prophets are under the prophets’ control, ^1-corinthians-14-32
+32. Indeed, the spirits of prophets are under the prophets’ control, ^1-corinthians-14-32
 
-33 since he is not the God of disorder but of peace.<br>As in all the churches of the holy ones, ^1-corinthians-14-33
+33. since he is not the God of disorder but of peace.<br>As in all the churches of the holy ones, ^1-corinthians-14-33
 
-34 women should keep silent in the churches, for they are not allowed to speak, but should be subordinate, as even the law says. ^1-corinthians-14-34
+34. women should keep silent in the churches, for they are not allowed to speak, but should be subordinate, as even the law says. ^1-corinthians-14-34
 
-35 But if they want to learn anything, they should ask their husbands at home. For it is improper for a woman to speak in the church. ^1-corinthians-14-35
+35. But if they want to learn anything, they should ask their husbands at home. For it is improper for a woman to speak in the church. ^1-corinthians-14-35
 
-36 Did the word of God go forth from you? Or has it come to you alone? ^1-corinthians-14-36
+36. Did the word of God go forth from you? Or has it come to you alone? ^1-corinthians-14-36
 
-37 If anyone thinks that he is a prophet or a spiritual person, he should recognize that what I am writing to you is a commandment of the Lord. ^1-corinthians-14-37
+37. If anyone thinks that he is a prophet or a spiritual person, he should recognize that what I am writing to you is a commandment of the Lord. ^1-corinthians-14-37
 
-38 If anyone does not acknowledge this, he is not acknowledged. ^1-corinthians-14-38
+38. If anyone does not acknowledge this, he is not acknowledged. ^1-corinthians-14-38
 
-39 So, (my) brothers, strive eagerly to prophesy, and do not forbid speaking in tongues, ^1-corinthians-14-39
+39. So, (my) brothers, strive eagerly to prophesy, and do not forbid speaking in tongues, ^1-corinthians-14-39
 
-40 but everything must be done properly and in order. ^1-corinthians-14-40
+40. but everything must be done properly and in order. ^1-corinthians-14-40
 
 \* (14:1] – [5) [1 Cor 14:1b] returns to the thought of [1 Cor 12:31a] and reveals Paul’s primary concern. The series of contrasts in [1 Cor 14:2] – [5] discloses the problem at Corinth: a disproportionate interest in tongues, with a corresponding failure to appreciate the worth of prophecy. Paul attempts to clarify the relative values of those gifts by indicating the kind of communication achieved in each and the kind of effect each produces.
 

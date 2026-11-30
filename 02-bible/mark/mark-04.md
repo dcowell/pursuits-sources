@@ -22,97 +22,97 @@ description: Mark, Chapter 4
 
 **The Parable of the Sower.**
 
-1 On another occasion he began to teach by the sea. A very large crowd gathered around him so that he got into a boat on the sea and sat down. And the whole crowd was beside the sea on land. ^mark-04-1
+1. On another occasion he began to teach by the sea. A very large crowd gathered around him so that he got into a boat on the sea and sat down. And the whole crowd was beside the sea on land. ^mark-04-1
 
-2 And he taught them at length in parables, and in the course of his instruction he said to them, ^mark-04-2
+2. And he taught them at length in parables, and in the course of his instruction he said to them, ^mark-04-2
 
-3 “Hear this! A sower went out to sow. ^mark-04-3
+3. “Hear this! A sower went out to sow. ^mark-04-3
 
-4 And as he sowed, some seed fell on the path, and the birds came and ate it up. ^mark-04-4
+4. And as he sowed, some seed fell on the path, and the birds came and ate it up. ^mark-04-4
 
-5 Other seed fell on rocky ground where it had little soil. It sprang up at once because the soil was not deep. ^mark-04-5
+5. Other seed fell on rocky ground where it had little soil. It sprang up at once because the soil was not deep. ^mark-04-5
 
-6 And when the sun rose, it was scorched and it withered for lack of roots. ^mark-04-6
+6. And when the sun rose, it was scorched and it withered for lack of roots. ^mark-04-6
 
-7 Some seed fell among thorns, and the thorns grew up and choked it and it produced no grain. ^mark-04-7
+7. Some seed fell among thorns, and the thorns grew up and choked it and it produced no grain. ^mark-04-7
 
-8 And some seed fell on rich soil and produced fruit. It came up and grew and yielded thirty, sixty, and a hundredfold.” ^mark-04-8
+8. And some seed fell on rich soil and produced fruit. It came up and grew and yielded thirty, sixty, and a hundredfold.” ^mark-04-8
 
-9 He added, “Whoever has ears to hear ought to hear.” ^mark-04-9
+9. He added, “Whoever has ears to hear ought to hear.” ^mark-04-9
 
 **The Purpose of the Parables.**
 
-10 And when he was alone, those present along with the Twelve questioned him about the parables. ^mark-04-10
+10. And when he was alone, those present along with the Twelve questioned him about the parables. ^mark-04-10
 
-11 He answered them, “The mystery of the kingdom of God has been granted to you. But to those outside everything comes in parables, ^mark-04-11
+11. He answered them, “The mystery of the kingdom of God has been granted to you. But to those outside everything comes in parables, ^mark-04-11
 
-12 so that<br>‘they may look and see but not perceive,<br>and hear and listen but not understand,<br>in order that they may not be converted and be forgiven.’” ^mark-04-12
+12. so that<br>‘they may look and see but not perceive,<br>and hear and listen but not understand,<br>in order that they may not be converted and be forgiven.’” ^mark-04-12
 
-13 Jesus said to them, “Do you not understand this parable? Then how will you understand any of the parables? ^mark-04-13
+13. Jesus said to them, “Do you not understand this parable? Then how will you understand any of the parables? ^mark-04-13
 
-14 The sower sows the word. ^mark-04-14
+14. The sower sows the word. ^mark-04-14
 
-15 These are the ones on the path where the word is sown. As soon as they hear, Satan comes at once and takes away the word sown in them. ^mark-04-15
+15. These are the ones on the path where the word is sown. As soon as they hear, Satan comes at once and takes away the word sown in them. ^mark-04-15
 
-16 And these are the ones sown on rocky ground who, when they hear the word, receive it at once with joy. ^mark-04-16
+16. And these are the ones sown on rocky ground who, when they hear the word, receive it at once with joy. ^mark-04-16
 
-17 But they have no root; they last only for a time. Then when tribulation or persecution comes because of the word, they quickly fall away. ^mark-04-17
+17. But they have no root; they last only for a time. Then when tribulation or persecution comes because of the word, they quickly fall away. ^mark-04-17
 
-18 Those sown among thorns are another sort. They are the people who hear the word, ^mark-04-18
+18. Those sown among thorns are another sort. They are the people who hear the word, ^mark-04-18
 
-19 but worldly anxiety, the lure of riches, and the craving for other things intrude and choke the word, and it bears no fruit. ^mark-04-19
+19. but worldly anxiety, the lure of riches, and the craving for other things intrude and choke the word, and it bears no fruit. ^mark-04-19
 
-20 But those sown on rich soil are the ones who hear the word and accept it and bear fruit thirty and sixty and a hundredfold.” ^mark-04-20
+20. But those sown on rich soil are the ones who hear the word and accept it and bear fruit thirty and sixty and a hundredfold.” ^mark-04-20
 
 **Parable of the Lamp.**
 
-21 He said to them, “Is a lamp brought in to be placed under a bushel basket or under a bed, and not to be placed on a lampstand? ^mark-04-21
+21. He said to them, “Is a lamp brought in to be placed under a bushel basket or under a bed, and not to be placed on a lampstand? ^mark-04-21
 
-22 For there is nothing hidden except to be made visible; nothing is secret except to come to light. ^mark-04-22
+22. For there is nothing hidden except to be made visible; nothing is secret except to come to light. ^mark-04-22
 
-23 Anyone who has ears to hear ought to hear.” ^mark-04-23
+23. Anyone who has ears to hear ought to hear.” ^mark-04-23
 
-24 He also told them, “Take care what you hear. The measure with which you measure will be measured out to you, and still more will be given to you. ^mark-04-24
+24. He also told them, “Take care what you hear. The measure with which you measure will be measured out to you, and still more will be given to you. ^mark-04-24
 
-25 To the one who has, more will be given; from the one who has not, even what he has will be taken away.” ^mark-04-25
+25. To the one who has, more will be given; from the one who has not, even what he has will be taken away.” ^mark-04-25
 
 **Seed Grows of Itself.**
 
-26 He said, “This is how it is with the kingdom of God; it is as if a man were to scatter seed on the land ^mark-04-26
+26. He said, “This is how it is with the kingdom of God; it is as if a man were to scatter seed on the land ^mark-04-26
 
-27 and would sleep and rise night and day and the seed would sprout and grow, he knows not how. ^mark-04-27
+27. and would sleep and rise night and day and the seed would sprout and grow, he knows not how. ^mark-04-27
 
-28 Of its own accord the land yields fruit, first the blade, then the ear, then the full grain in the ear. ^mark-04-28
+28. Of its own accord the land yields fruit, first the blade, then the ear, then the full grain in the ear. ^mark-04-28
 
-29 And when the grain is ripe, he wields the sickle at once, for the harvest has come.” ^mark-04-29
+29. And when the grain is ripe, he wields the sickle at once, for the harvest has come.” ^mark-04-29
 
 **The Mustard Seed.**
 
-30 He said, “To what shall we compare the kingdom of God, or what parable can we use for it? ^mark-04-30
+30. He said, “To what shall we compare the kingdom of God, or what parable can we use for it? ^mark-04-30
 
-31 It is like a mustard seed that, when it is sown in the ground, is the smallest of all the seeds on the earth. ^mark-04-31
+31. It is like a mustard seed that, when it is sown in the ground, is the smallest of all the seeds on the earth. ^mark-04-31
 
-32 But once it is sown, it springs up and becomes the largest of plants and puts forth large branches, so that the birds of the sky can dwell in its shade.” ^mark-04-32
+32. But once it is sown, it springs up and becomes the largest of plants and puts forth large branches, so that the birds of the sky can dwell in its shade.” ^mark-04-32
 
-33 With many such parables he spoke the word to them as they were able to understand it. ^mark-04-33
+33. With many such parables he spoke the word to them as they were able to understand it. ^mark-04-33
 
-34 Without parables he did not speak to them, but to his own disciples he explained everything in private. ^mark-04-34
+34. Without parables he did not speak to them, but to his own disciples he explained everything in private. ^mark-04-34
 
 **The Calming of a Storm at Sea.**
 
-35 On that day, as evening drew on, he said to them, “Let us cross to the other side.” ^mark-04-35
+35. On that day, as evening drew on, he said to them, “Let us cross to the other side.” ^mark-04-35
 
-36 Leaving the crowd, they took him with them in the boat just as he was. And other boats were with him. ^mark-04-36
+36. Leaving the crowd, they took him with them in the boat just as he was. And other boats were with him. ^mark-04-36
 
-37 A violent squall came up and waves were breaking over the boat, so that it was already filling up. ^mark-04-37
+37. A violent squall came up and waves were breaking over the boat, so that it was already filling up. ^mark-04-37
 
-38 Jesus was in the stern, asleep on a cushion. They woke him and said to him, “Teacher, do you not care that we are perishing?” ^mark-04-38
+38. Jesus was in the stern, asleep on a cushion. They woke him and said to him, “Teacher, do you not care that we are perishing?” ^mark-04-38
 
-39 He woke up, rebuked the wind, and said to the sea, “Quiet! Be still!” The wind ceased and there was great calm. ^mark-04-39
+39. He woke up, rebuked the wind, and said to the sea, “Quiet! Be still!” The wind ceased and there was great calm. ^mark-04-39
 
-40 Then he asked them, “Why are you terrified? Do you not yet have faith?” ^mark-04-40
+40. Then he asked them, “Why are you terrified? Do you not yet have faith?” ^mark-04-40
 
-41 They were filled with great awe and said to one another, “Who then is this whom even wind and sea obey?” ^mark-04-41
+41. They were filled with great awe and said to one another, “Who then is this whom even wind and sea obey?” ^mark-04-41
 
 \* (4:1] – [34) In parables (([[mark-04|Mk 4]]:2]): see note on ([[matthew-13|Mt 13]]:3]. The use of parables is typical of Jesus’ enigmatic method of teaching the crowds (([[mark-04|Mk 4]]:2] – [9], [12]) as compared with the interpretation of the parables he gives to his disciples (([[mark-04|Mk 4]]:10] – [25], [33] – [34]) to each group according to its capacity to understand (([[mark-04|Mk 4]]:9] – [11]). The key feature of the parable at hand is the sowing of the seed (([[mark-04|Mk 4]]:3]), representing the breakthrough of the kingdom of God into the world. The various types of soil refer to the diversity of response accorded the word of God (([[mark-04|Mk 4]]:4] – [7]). The climax of the parable is the harvest of thirty, sixty, and a hundredfold, indicating the consummation of the kingdom (([[mark-04|Mk 4]]:8]). Thus both the present and the future action of God, from the initiation to the fulfillment of the kingdom, is presented through this and other parables (([[mark-04|Mk 4]]:26] – [29], [30] – [32]).
 

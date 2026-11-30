@@ -22,35 +22,35 @@ description: Jeremiah, Chapter 21
 
 **Fate of Zedekiah and Jerusalem.**
 
-1 The word which came to Jeremiah from the LORD when King Zedekiah sent Pashhur, son of Malchiah, and the priest Zephaniah, son of Maaseiah, to him with this request: ^jeremiah-21-1
+1. The word which came to Jeremiah from the LORD when King Zedekiah sent Pashhur, son of Malchiah, and the priest Zephaniah, son of Maaseiah, to him with this request: ^jeremiah-21-1
 
-2 Inquire for us of the LORD, because Nebuchadnezzar, king of Babylon, is attacking us. Perhaps the LORD will act for us in accord with his wonderful works by making him withdraw from us. ^jeremiah-21-2
+2. Inquire for us of the LORD, because Nebuchadnezzar, king of Babylon, is attacking us. Perhaps the LORD will act for us in accord with his wonderful works by making him withdraw from us. ^jeremiah-21-2
 
-3 But Jeremiah answered them: This is what you shall report to Zedekiah: ^jeremiah-21-3
+3. But Jeremiah answered them: This is what you shall report to Zedekiah: ^jeremiah-21-3
 
-4 Thus says the LORD, the God of Israel: I will turn against you the weapons with which you are fighting the king of Babylon and the Chaldeans who besiege you outside the walls. These weapons I will pile up in the midst of this city, ^jeremiah-21-4
+4. Thus says the LORD, the God of Israel: I will turn against you the weapons with which you are fighting the king of Babylon and the Chaldeans who besiege you outside the walls. These weapons I will pile up in the midst of this city, ^jeremiah-21-4
 
-5 and I myself will fight against you with outstretched hand and mighty arm, in anger, wrath, and great rage! ^jeremiah-21-5
+5. and I myself will fight against you with outstretched hand and mighty arm, in anger, wrath, and great rage! ^jeremiah-21-5
 
-6 I will strike down the inhabitants of this city, human being and beast; they shall die in a great pestilence. ^jeremiah-21-6
+6. I will strike down the inhabitants of this city, human being and beast; they shall die in a great pestilence. ^jeremiah-21-6
 
-7 After that—oracle of the LORD —I will hand over Zedekiah, king of Judah, and his ministers and the people in this city who survive pestilence, sword, and famine, to Nebuchadnezzar, king of Babylon, to their enemies and those who seek their lives. He shall strike them down with the edge of the sword, without quarter, without mercy or compassion. ^jeremiah-21-7
+7. After that—oracle of the LORD —I will hand over Zedekiah, king of Judah, and his ministers and the people in this city who survive pestilence, sword, and famine, to Nebuchadnezzar, king of Babylon, to their enemies and those who seek their lives. He shall strike them down with the edge of the sword, without quarter, without mercy or compassion. ^jeremiah-21-7
 
-8 And to this people you shall say: Thus says the LORD: See, I am giving you a choice between the way to life and the way to death. ^jeremiah-21-8
+8. And to this people you shall say: Thus says the LORD: See, I am giving you a choice between the way to life and the way to death. ^jeremiah-21-8
 
-9 Whoever remains in this city shall die by the sword or famine or pestilence. But whoever leaves and surrenders to the Chaldeans who are besieging you shall live and escape with his life. ^jeremiah-21-9
+9. Whoever remains in this city shall die by the sword or famine or pestilence. But whoever leaves and surrenders to the Chaldeans who are besieging you shall live and escape with his life. ^jeremiah-21-9
 
-10 I have set my face against this city, for evil and not for good—oracle of the LORD. It shall be given into the power of the king of Babylon who shall set it on fire. ^jeremiah-21-10
+10. I have set my face against this city, for evil and not for good—oracle of the LORD. It shall be given into the power of the king of Babylon who shall set it on fire. ^jeremiah-21-10
 
 ### Oracles Regarding the Kings
 
-11 To the royal house of Judah:<br>Hear the word of the LORD, ^jeremiah-21-11
+11. To the royal house of Judah:<br>Hear the word of the LORD, ^jeremiah-21-11
 
-12 house of David!<br>Thus says the LORD:<br>Each morning dispense justice,<br>rescue the oppressed from the hand of the oppressor,<br>Or my fury will break out like fire<br>and burn with no one to quench it<br>because of your evil deeds. ^jeremiah-21-12
+12. house of David!<br>Thus says the LORD:<br>Each morning dispense justice,<br>rescue the oppressed from the hand of the oppressor,<br>Or my fury will break out like fire<br>and burn with no one to quench it<br>because of your evil deeds. ^jeremiah-21-12
 
-13 Beware! I am against you, Ruler of the Valley,<br>Rock of the Plain—oracle of the LORD.<br>You say, “Who will attack us,<br>who can storm our defenses?” ^jeremiah-21-13
+13. Beware! I am against you, Ruler of the Valley,<br>Rock of the Plain—oracle of the LORD.<br>You say, “Who will attack us,<br>who can storm our defenses?” ^jeremiah-21-13
 
-14 I will punish you—oracle of the LORD —<br>as your deeds deserve!<br>I will kindle a fire in its forest<br>that shall devour all its surroundings. ^jeremiah-21-14
+14. I will punish you—oracle of the LORD —<br>as your deeds deserve!<br>I will kindle a fire in its forest<br>that shall devour all its surroundings. ^jeremiah-21-14
 
 \* (21:1) Zedekiah: brother of Jehoiakim, appointed king by Nebuchadnezzar after he had carried Jehoiachin away to captivity ([[2-kings-24|2 Kgs 24]]:17). Pashhur: different from the one in [20:1] – [3] but also one of Jeremiah’s enemies; cf. [38:1], [4].
 

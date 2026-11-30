@@ -42,13 +42,13 @@ Paul’s Letter to the Romans is a powerful exposition of the doctrine of the su
 
 The principal divisions of the Letter to the Romans are the following:
 
-1 Address ([1:1] – [15]) ^romans-00-1
-2 Humanity Lost without the Gospel ([1:16] – [3:20]) ^romans-00-2
-3 Justification through Faith in Christ ([3:21] – [5:21]) ^romans-00-3
-4 Justification and the Christian Life ([6:1] – [8:39]) ^romans-00-4
-5 Jews and Gentiles in God’s Plan ([9:1] – [11:36]) ^romans-00-5
-6 The Duties of Christians ([12:1] – [15:13]) ^romans-00-6
-7 Conclusion ([15:14] – [16:27]) ^romans-00-7
+1. Address ([1:1] – [15]) ^romans-00-1
+2. Humanity Lost without the Gospel ([1:16] – [3:20]) ^romans-00-2
+3. Justification through Faith in Christ ([3:21] – [5:21]) ^romans-00-3
+4. Justification and the Christian Life ([6:1] – [8:39]) ^romans-00-4
+5. Jews and Gentiles in God’s Plan ([9:1] – [11:36]) ^romans-00-5
+6. The Duties of Christians ([12:1] – [15:13]) ^romans-00-6
+7. Conclusion ([15:14] – [16:27]) ^romans-00-7
 
 ---
 

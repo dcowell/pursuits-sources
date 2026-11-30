@@ -22,131 +22,131 @@ description: Mark, Chapter 6
 
 **The Rejection at Nazareth.**
 
-1 He departed from there and came to his native place, accompanied by his disciples. ^mark-06-1
+1. He departed from there and came to his native place, accompanied by his disciples. ^mark-06-1
 
-2 When the sabbath came he began to teach in the synagogue, and many who heard him were astonished. They said, “Where did this man get all this? What kind of wisdom has been given him? What mighty deeds are wrought by his hands! ^mark-06-2
+2. When the sabbath came he began to teach in the synagogue, and many who heard him were astonished. They said, “Where did this man get all this? What kind of wisdom has been given him? What mighty deeds are wrought by his hands! ^mark-06-2
 
-3 Is he not the carpenter, the son of Mary, and the brother of James and Joses and Judas and Simon? And are not his sisters here with us?” And they took offense at him. ^mark-06-3
+3. Is he not the carpenter, the son of Mary, and the brother of James and Joses and Judas and Simon? And are not his sisters here with us?” And they took offense at him. ^mark-06-3
 
-4 Jesus said to them, “A prophet is not without honor except in his native place and among his own kin and in his own house.” ^mark-06-4
+4. Jesus said to them, “A prophet is not without honor except in his native place and among his own kin and in his own house.” ^mark-06-4
 
-5 So he was not able to perform any mighty deed there, apart from curing a few sick people by laying his hands on them. ^mark-06-5
+5. So he was not able to perform any mighty deed there, apart from curing a few sick people by laying his hands on them. ^mark-06-5
 
-6 He was amazed at their lack of faith. ^mark-06-6
+6. He was amazed at their lack of faith. ^mark-06-6
 
 **The Mission of the Twelve.**He went around to the villages in the vicinity teaching.
 
-7 He summoned the Twelve and began to send them out two by two and gave them authority over unclean spirits. ^mark-06-7
+7. He summoned the Twelve and began to send them out two by two and gave them authority over unclean spirits. ^mark-06-7
 
-8 He instructed them to take nothing for the journey but a walking stick—no food, no sack, no money in their belts. ^mark-06-8
+8. He instructed them to take nothing for the journey but a walking stick—no food, no sack, no money in their belts. ^mark-06-8
 
-9 They were, however, to wear sandals but not a second tunic. ^mark-06-9
+9. They were, however, to wear sandals but not a second tunic. ^mark-06-9
 
-10 He said to them, “Wherever you enter a house, stay there until you leave from there. ^mark-06-10
+10. He said to them, “Wherever you enter a house, stay there until you leave from there. ^mark-06-10
 
-11 Whatever place does not welcome you or listen to you, leave there and shake the dust off your feet in testimony against them.” ^mark-06-11
+11. Whatever place does not welcome you or listen to you, leave there and shake the dust off your feet in testimony against them.” ^mark-06-11
 
-12 So they went off and preached repentance. ^mark-06-12
+12. So they went off and preached repentance. ^mark-06-12
 
-13 They drove out many demons, and they anointed with oil many who were sick and cured them. ^mark-06-13
+13. They drove out many demons, and they anointed with oil many who were sick and cured them. ^mark-06-13
 
 **Herod’s Opinion of Jesus.**
 
-14 King Herod heard about it, for his fame had become widespread, and people were saying, “John the Baptist has been raised from the dead; that is why mighty powers are at work in him.” ^mark-06-14
+14. King Herod heard about it, for his fame had become widespread, and people were saying, “John the Baptist has been raised from the dead; that is why mighty powers are at work in him.” ^mark-06-14
 
-15 Others were saying, “He is Elijah”; still others, “He is a prophet like any of the prophets.” ^mark-06-15
+15. Others were saying, “He is Elijah”; still others, “He is a prophet like any of the prophets.” ^mark-06-15
 
-16 But when Herod learned of it, he said, “It is John whom I beheaded. He has been raised up.” ^mark-06-16
+16. But when Herod learned of it, he said, “It is John whom I beheaded. He has been raised up.” ^mark-06-16
 
 **The Death of John the Baptist.**
 
-17 Herod was the one who had John arrested and bound in prison on account of Herodias, the wife of his brother Philip, whom he had married. ^mark-06-17
+17. Herod was the one who had John arrested and bound in prison on account of Herodias, the wife of his brother Philip, whom he had married. ^mark-06-17
 
-18 John had said to Herod, “It is not lawful for you to have your brother’s wife.” ^mark-06-18
+18. John had said to Herod, “It is not lawful for you to have your brother’s wife.” ^mark-06-18
 
-19 Herodias harbored a grudge against him and wanted to kill him but was unable to do so. ^mark-06-19
+19. Herodias harbored a grudge against him and wanted to kill him but was unable to do so. ^mark-06-19
 
-20 Herod feared John, knowing him to be a righteous and holy man, and kept him in custody. When he heard him speak he was very much perplexed, yet he liked to listen to him. ^mark-06-20
+20. Herod feared John, knowing him to be a righteous and holy man, and kept him in custody. When he heard him speak he was very much perplexed, yet he liked to listen to him. ^mark-06-20
 
-21 She had an opportunity one day when Herod, on his birthday, gave a banquet for his courtiers, his military officers, and the leading men of Galilee. ^mark-06-21
+21. She had an opportunity one day when Herod, on his birthday, gave a banquet for his courtiers, his military officers, and the leading men of Galilee. ^mark-06-21
 
-22 Herodias’s own daughter came in and performed a dance that delighted Herod and his guests. The king said to the girl, “Ask of me whatever you wish and I will grant it to you.” ^mark-06-22
+22. Herodias’s own daughter came in and performed a dance that delighted Herod and his guests. The king said to the girl, “Ask of me whatever you wish and I will grant it to you.” ^mark-06-22
 
-23 He even swore \[many things\] to her, “I will grant you whatever you ask of me, even to half of my kingdom.” ^mark-06-23
+23. He even swore \[many things\] to her, “I will grant you whatever you ask of me, even to half of my kingdom.” ^mark-06-23
 
-24 She went out and said to her mother, “What shall I ask for?” She replied, “The head of John the Baptist.” ^mark-06-24
+24. She went out and said to her mother, “What shall I ask for?” She replied, “The head of John the Baptist.” ^mark-06-24
 
-25 The girl hurried back to the king’s presence and made her request, “I want you to give me at once on a platter the head of John the Baptist.” ^mark-06-25
+25. The girl hurried back to the king’s presence and made her request, “I want you to give me at once on a platter the head of John the Baptist.” ^mark-06-25
 
-26 The king was deeply distressed, but because of his oaths and the guests he did not wish to break his word to her. ^mark-06-26
+26. The king was deeply distressed, but because of his oaths and the guests he did not wish to break his word to her. ^mark-06-26
 
-27 So he promptly dispatched an executioner with orders to bring back his head. He went off and beheaded him in the prison. ^mark-06-27
+27. So he promptly dispatched an executioner with orders to bring back his head. He went off and beheaded him in the prison. ^mark-06-27
 
-28 He brought in the head on a platter and gave it to the girl. The girl in turn gave it to her mother. ^mark-06-28
+28. He brought in the head on a platter and gave it to the girl. The girl in turn gave it to her mother. ^mark-06-28
 
-29 When his disciples heard about it, they came and took his body and laid it in a tomb. ^mark-06-29
+29. When his disciples heard about it, they came and took his body and laid it in a tomb. ^mark-06-29
 
 **The Return of the Twelve.**
 
-30 The apostles gathered together with Jesus and reported all they had done and taught. ^mark-06-30
+30. The apostles gathered together with Jesus and reported all they had done and taught. ^mark-06-30
 
-31 He said to them, “Come away by yourselves to a deserted place and rest a while.” People were coming and going in great numbers, and they had no opportunity even to eat. ^mark-06-31
+31. He said to them, “Come away by yourselves to a deserted place and rest a while.” People were coming and going in great numbers, and they had no opportunity even to eat. ^mark-06-31
 
-32 So they went off in the boat by themselves to a deserted place. ^mark-06-32
+32. So they went off in the boat by themselves to a deserted place. ^mark-06-32
 
-33 People saw them leaving and many came to know about it. They hastened there on foot from all the towns and arrived at the place before them. ^mark-06-33
+33. People saw them leaving and many came to know about it. They hastened there on foot from all the towns and arrived at the place before them. ^mark-06-33
 
 **The Feeding of the Five Thousand.**
 
-34 When he disembarked and saw the vast crowd, his heart was moved with pity for them, for they were like sheep without a shepherd; and he began to teach them many things. ^mark-06-34
+34. When he disembarked and saw the vast crowd, his heart was moved with pity for them, for they were like sheep without a shepherd; and he began to teach them many things. ^mark-06-34
 
-35 By now it was already late and his disciples approached him and said, “This is a deserted place and it is already very late. ^mark-06-35
+35. By now it was already late and his disciples approached him and said, “This is a deserted place and it is already very late. ^mark-06-35
 
-36 Dismiss them so that they can go to the surrounding farms and villages and buy themselves something to eat.” ^mark-06-36
+36. Dismiss them so that they can go to the surrounding farms and villages and buy themselves something to eat.” ^mark-06-36
 
-37 He said to them in reply, “Give them some food yourselves.” But they said to him, “Are we to buy two hundred days’ wages worth of food and give it to them to eat?” ^mark-06-37
+37. He said to them in reply, “Give them some food yourselves.” But they said to him, “Are we to buy two hundred days’ wages worth of food and give it to them to eat?” ^mark-06-37
 
-38 He asked them, “How many loaves do you have? Go and see.” And when they had found out they said, “Five loaves and two fish.” ^mark-06-38
+38. He asked them, “How many loaves do you have? Go and see.” And when they had found out they said, “Five loaves and two fish.” ^mark-06-38
 
-39 So he gave orders to have them sit down in groups on the green grass. ^mark-06-39
+39. So he gave orders to have them sit down in groups on the green grass. ^mark-06-39
 
-40 The people took their places in rows by hundreds and by fifties. ^mark-06-40
+40. The people took their places in rows by hundreds and by fifties. ^mark-06-40
 
-41 Then, taking the five loaves and the two fish and looking up to heaven, he said the blessing, broke the loaves, and gave them to \[his\] disciples to set before the people; he also divided the two fish among them all. ^mark-06-41
+41. Then, taking the five loaves and the two fish and looking up to heaven, he said the blessing, broke the loaves, and gave them to \[his\] disciples to set before the people; he also divided the two fish among them all. ^mark-06-41
 
-42 They all ate and were satisfied. ^mark-06-42
+42. They all ate and were satisfied. ^mark-06-42
 
-43 And they picked up twelve wicker baskets full of fragments and what was left of the fish. ^mark-06-43
+43. And they picked up twelve wicker baskets full of fragments and what was left of the fish. ^mark-06-43
 
-44 Those who ate \[of the loaves\] were five thousand men. ^mark-06-44
+44. Those who ate \[of the loaves\] were five thousand men. ^mark-06-44
 
 **The Walking on the Water.**
 
-45 Then he made his disciples get into the boat and precede him to the other side toward Bethsaida, while he dismissed the crowd. ^mark-06-45
+45. Then he made his disciples get into the boat and precede him to the other side toward Bethsaida, while he dismissed the crowd. ^mark-06-45
 
-46 And when he had taken leave of them, he went off to the mountain to pray. ^mark-06-46
+46. And when he had taken leave of them, he went off to the mountain to pray. ^mark-06-46
 
-47 When it was evening, the boat was far out on the sea and he was alone on shore. ^mark-06-47
+47. When it was evening, the boat was far out on the sea and he was alone on shore. ^mark-06-47
 
-48 Then he saw that they were tossed about while rowing, for the wind was against them. About the fourth watch of the night, he came toward them walking on the sea. He meant to pass by them. ^mark-06-48
+48. Then he saw that they were tossed about while rowing, for the wind was against them. About the fourth watch of the night, he came toward them walking on the sea. He meant to pass by them. ^mark-06-48
 
-49 But when they saw him walking on the sea, they thought it was a ghost and cried out. ^mark-06-49
+49. But when they saw him walking on the sea, they thought it was a ghost and cried out. ^mark-06-49
 
-50 They had all seen him and were terrified. But at once he spoke with them, “Take courage, it is I, do not be afraid!” ^mark-06-50
+50. They had all seen him and were terrified. But at once he spoke with them, “Take courage, it is I, do not be afraid!” ^mark-06-50
 
-51 He got into the boat with them and the wind died down. They were \[completely\] astounded. ^mark-06-51
+51. He got into the boat with them and the wind died down. They were \[completely\] astounded. ^mark-06-51
 
-52 They had not understood the incident of the loaves. On the contrary, their hearts were hardened. ^mark-06-52
+52. They had not understood the incident of the loaves. On the contrary, their hearts were hardened. ^mark-06-52
 
 **The Healings at Gennesaret.**
 
-53 After making the crossing, they came to land at Gennesaret and tied up there. ^mark-06-53
+53. After making the crossing, they came to land at Gennesaret and tied up there. ^mark-06-53
 
-54 As they were leaving the boat, people immediately recognized him. ^mark-06-54
+54. As they were leaving the boat, people immediately recognized him. ^mark-06-54
 
-55 They scurried about the surrounding country and began to bring in the sick on mats to wherever they heard he was. ^mark-06-55
+55. They scurried about the surrounding country and began to bring in the sick on mats to wherever they heard he was. ^mark-06-55
 
-56 Whatever villages or towns or countryside he entered, they laid the sick in the marketplaces and begged him that they might touch only the tassel on his cloak; and as many as touched it were healed. ^mark-06-56
+56. Whatever villages or towns or countryside he entered, they laid the sick in the marketplaces and begged him that they might touch only the tassel on his cloak; and as many as touched it were healed. ^mark-06-56
 
 \* (6:1) His native place: the Greek word *patris* here refers to Nazareth (cf. ([[mark-01|Mk 1]]:9]; ([[luke-04| [[luke-04|Lk 4]]:]]:16], [23] – [24]) though it can also mean native land.
 

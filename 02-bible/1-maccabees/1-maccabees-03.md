@@ -22,129 +22,129 @@ description: 1 Maccabees, Chapter 3
 
 **Judas and His Early Victories.**
 
-1 Then his son Judas, who was called Maccabeus, took his place. ^1-maccabees-03-1
+1. Then his son Judas, who was called Maccabeus, took his place. ^1-maccabees-03-1
 
-2 All his brothers and all who had joined his father supported him, and they gladly carried on Israel’s war. ^1-maccabees-03-2
+2. All his brothers and all who had joined his father supported him, and they gladly carried on Israel’s war. ^1-maccabees-03-2
 
-3 He spread abroad the glory of his people,<br>and put on his breastplate like a giant.<br>He armed himself with weapons of war;<br>he fought battles and protected the camp with his sword. ^1-maccabees-03-3
+3. He spread abroad the glory of his people,<br>and put on his breastplate like a giant.<br>He armed himself with weapons of war;<br>he fought battles and protected the camp with his sword. ^1-maccabees-03-3
 
-4 In his deeds he was like a lion,<br>like a young lion roaring for prey. ^1-maccabees-03-4
+4. In his deeds he was like a lion,<br>like a young lion roaring for prey. ^1-maccabees-03-4
 
-5 He pursued the lawless, hunting them out,<br>and those who troubled his people he destroyed by fire. ^1-maccabees-03-5
+5. He pursued the lawless, hunting them out,<br>and those who troubled his people he destroyed by fire. ^1-maccabees-03-5
 
-6 The lawless were cowed by fear of him,<br>and all evildoers were dismayed.<br>By his hand deliverance was happily achieved, ^1-maccabees-03-6
+6. The lawless were cowed by fear of him,<br>and all evildoers were dismayed.<br>By his hand deliverance was happily achieved, ^1-maccabees-03-6
 
-7 and he afflicted many kings.<br>He gave joy to Jacob by his deeds,<br>and his memory is blessed forever. ^1-maccabees-03-7
+7. and he afflicted many kings.<br>He gave joy to Jacob by his deeds,<br>and his memory is blessed forever. ^1-maccabees-03-7
 
-8 He went about the cities of Judah<br>destroying the renegades there.<br>He turned away wrath from Israel, ^1-maccabees-03-8
+8. He went about the cities of Judah<br>destroying the renegades there.<br>He turned away wrath from Israel, ^1-maccabees-03-8
 
-9 was renowned to the ends of the earth;<br>and gathered together those who were perishing. ^1-maccabees-03-9
+9. was renowned to the ends of the earth;<br>and gathered together those who were perishing. ^1-maccabees-03-9
 
-10 Then Apollonius gathered together the Gentiles, along with a large army from Samaria, to fight against Israel. ^1-maccabees-03-10
+10. Then Apollonius gathered together the Gentiles, along with a large army from Samaria, to fight against Israel. ^1-maccabees-03-10
 
-11 When Judas learned of it, he went out to meet him and struck and killed him. Many fell wounded, and the rest fled. ^1-maccabees-03-11
+11. When Judas learned of it, he went out to meet him and struck and killed him. Many fell wounded, and the rest fled. ^1-maccabees-03-11
 
-12 They took their spoils, and Judas took the sword of Apollonius and fought with it the rest of his life. ^1-maccabees-03-12
+12. They took their spoils, and Judas took the sword of Apollonius and fought with it the rest of his life. ^1-maccabees-03-12
 
-13 But Seron, commander of the Syrian army, heard that Judas had mustered an assembly of faithful men ready for war. ^1-maccabees-03-13
+13. But Seron, commander of the Syrian army, heard that Judas had mustered an assembly of faithful men ready for war. ^1-maccabees-03-13
 
-14 So he said, “I will make a name for myself and win honor in the kingdom. I will wage war against Judas and his followers, who have despised the king’s command.” ^1-maccabees-03-14
+14. So he said, “I will make a name for myself and win honor in the kingdom. I will wage war against Judas and his followers, who have despised the king’s command.” ^1-maccabees-03-14
 
-15 And again a large company of renegades advanced with him to help him take revenge on the Israelites. ^1-maccabees-03-15
+15. And again a large company of renegades advanced with him to help him take revenge on the Israelites. ^1-maccabees-03-15
 
-16 When he reached the ascent of Beth-horon, Judas went out to meet him with a few men. ^1-maccabees-03-16
+16. When he reached the ascent of Beth-horon, Judas went out to meet him with a few men. ^1-maccabees-03-16
 
-17 But when they saw the army coming against them, they said to Judas: “How can we, few as we are, fight such a strong host as this? Besides, we are weak since we have not eaten today.” ^1-maccabees-03-17
+17. But when they saw the army coming against them, they said to Judas: “How can we, few as we are, fight such a strong host as this? Besides, we are weak since we have not eaten today.” ^1-maccabees-03-17
 
-18 But Judas said: “Many are easily hemmed in by a few; in the sight of Heaven there is no difference between deliverance by many or by few; ^1-maccabees-03-18
+18. But Judas said: “Many are easily hemmed in by a few; in the sight of Heaven there is no difference between deliverance by many or by few; ^1-maccabees-03-18
 
-19 for victory in war does not depend upon the size of the army, but on strength that comes from Heaven. ^1-maccabees-03-19
+19. for victory in war does not depend upon the size of the army, but on strength that comes from Heaven. ^1-maccabees-03-19
 
-20 With great presumption and lawlessness they come against us to destroy us and our wives and children and to despoil us; ^1-maccabees-03-20
+20. With great presumption and lawlessness they come against us to destroy us and our wives and children and to despoil us; ^1-maccabees-03-20
 
-21 but we are fighting for our lives and our laws. ^1-maccabees-03-21
+21. but we are fighting for our lives and our laws. ^1-maccabees-03-21
 
-22 He will crush them before us; so do not fear them.” ^1-maccabees-03-22
+22. He will crush them before us; so do not fear them.” ^1-maccabees-03-22
 
-23 When he finished speaking, he rushed suddenly upon Seron and his army, who were crushed before him. ^1-maccabees-03-23
+23. When he finished speaking, he rushed suddenly upon Seron and his army, who were crushed before him. ^1-maccabees-03-23
 
-24 He pursued Seron down the descent of Beth-horon into the plain. About eight hundred of their men fell, and the rest fled to the land of the Philistines. ^1-maccabees-03-24
+24. He pursued Seron down the descent of Beth-horon into the plain. About eight hundred of their men fell, and the rest fled to the land of the Philistines. ^1-maccabees-03-24
 
-25 Then Judas and his brothers began to be feared, and dread fell upon the Gentiles about them. ^1-maccabees-03-25
+25. Then Judas and his brothers began to be feared, and dread fell upon the Gentiles about them. ^1-maccabees-03-25
 
-26 His fame reached the king, and the Gentiles talked about the battles of Judas. ^1-maccabees-03-26
+26. His fame reached the king, and the Gentiles talked about the battles of Judas. ^1-maccabees-03-26
 
 **The King’s Strategy.**
 
-27 When King Antiochus heard these reports, he was filled with rage; so he ordered that all the forces of his kingdom be gathered, a very strong army. ^1-maccabees-03-27
+27. When King Antiochus heard these reports, he was filled with rage; so he ordered that all the forces of his kingdom be gathered, a very strong army. ^1-maccabees-03-27
 
-28 He opened his treasury, gave his soldiers a year’s pay, and commanded them to be prepared for anything. ^1-maccabees-03-28
+28. He opened his treasury, gave his soldiers a year’s pay, and commanded them to be prepared for anything. ^1-maccabees-03-28
 
-29 But then he saw that this exhausted the money in his treasury; moreover the tribute from the province was small because of the dissension and distress he had brought upon the land by abolishing the laws which had been in effect from of old. ^1-maccabees-03-29
+29. But then he saw that this exhausted the money in his treasury; moreover the tribute from the province was small because of the dissension and distress he had brought upon the land by abolishing the laws which had been in effect from of old. ^1-maccabees-03-29
 
-30 He feared that, as had happened once or twice, he would not have enough for his expenses and for the gifts that he was accustomed to give with a lavish hand—more so than all previous kings. ^1-maccabees-03-30
+30. He feared that, as had happened once or twice, he would not have enough for his expenses and for the gifts that he was accustomed to give with a lavish hand—more so than all previous kings. ^1-maccabees-03-30
 
-31 Greatly perplexed, he decided to go to Persia and levy tribute on those provinces, and so raise a large sum of money. ^1-maccabees-03-31
+31. Greatly perplexed, he decided to go to Persia and levy tribute on those provinces, and so raise a large sum of money. ^1-maccabees-03-31
 
-32 He left Lysias, a noble of royal descent, in charge of the king’s affairs from the Euphrates River to the frontier of Egypt, ^1-maccabees-03-32
+32. He left Lysias, a noble of royal descent, in charge of the king’s affairs from the Euphrates River to the frontier of Egypt, ^1-maccabees-03-32
 
-33 and commissioned him to take care of his son Antiochus until his return. ^1-maccabees-03-33
+33. and commissioned him to take care of his son Antiochus until his return. ^1-maccabees-03-33
 
-34 He entrusted to him half of his forces, and the elephants, and gave him instructions concerning everything he wanted done. As for the inhabitants of Judea and Jerusalem, ^1-maccabees-03-34
+34. He entrusted to him half of his forces, and the elephants, and gave him instructions concerning everything he wanted done. As for the inhabitants of Judea and Jerusalem, ^1-maccabees-03-34
 
-35 Lysias was to send an army against them to crush and destroy the power of Israel and the remnant of Jerusalem and efface their memory from the place. ^1-maccabees-03-35
+35. Lysias was to send an army against them to crush and destroy the power of Israel and the remnant of Jerusalem and efface their memory from the place. ^1-maccabees-03-35
 
-36 He was to settle foreigners in all their territory and distribute their land by lot. ^1-maccabees-03-36
+36. He was to settle foreigners in all their territory and distribute their land by lot. ^1-maccabees-03-36
 
-37 The king took the remaining half of the army and set out from Antioch, his capital, in the year one hundred and forty-seven; he crossed the Euphrates River and went through the provinces beyond. ^1-maccabees-03-37
+37. The king took the remaining half of the army and set out from Antioch, his capital, in the year one hundred and forty-seven; he crossed the Euphrates River and went through the provinces beyond. ^1-maccabees-03-37
 
 **Preparations for Battle.**
 
-38 Lysias chose Ptolemy, son of Dorymenes, and Nicanor and Gorgias, powerful men among the King’s Friends, ^1-maccabees-03-38
+38. Lysias chose Ptolemy, son of Dorymenes, and Nicanor and Gorgias, powerful men among the King’s Friends, ^1-maccabees-03-38
 
-39 and with them he sent forty thousand foot soldiers and seven thousand cavalry to invade and ravage the land of Judah according to the king’s orders. ^1-maccabees-03-39
+39. and with them he sent forty thousand foot soldiers and seven thousand cavalry to invade and ravage the land of Judah according to the king’s orders. ^1-maccabees-03-39
 
-40 Setting out with their whole force, they came and pitched their camp near Emmaus in the plain. ^1-maccabees-03-40
+40. Setting out with their whole force, they came and pitched their camp near Emmaus in the plain. ^1-maccabees-03-40
 
-41 When the merchants of the region heard of their prowess, they came to the camp, bringing a huge sum of silver and gold, along with fetters, to buy the Israelites as slaves. A force from Edom and from Philistia joined with them. ^1-maccabees-03-41
+41. When the merchants of the region heard of their prowess, they came to the camp, bringing a huge sum of silver and gold, along with fetters, to buy the Israelites as slaves. A force from Edom and from Philistia joined with them. ^1-maccabees-03-41
 
-42 Judas and his brothers saw that evils had multiplied and that armies were encamped within their territory. They learned of the orders which the king had given to destroy and utterly wipe out the people. ^1-maccabees-03-42
+42. Judas and his brothers saw that evils had multiplied and that armies were encamped within their territory. They learned of the orders which the king had given to destroy and utterly wipe out the people. ^1-maccabees-03-42
 
-43 So they said to one another, “Let us raise our people from their ruin and fight for them and for our sanctuary!” ^1-maccabees-03-43
+43. So they said to one another, “Let us raise our people from their ruin and fight for them and for our sanctuary!” ^1-maccabees-03-43
 
-44 The assembly gathered together to prepare for battle and to pray and ask for mercy and compassion. ^1-maccabees-03-44
+44. The assembly gathered together to prepare for battle and to pray and ask for mercy and compassion. ^1-maccabees-03-44
 
-45 Jerusalem was uninhabited, like a wilderness;<br>not one of her children came in or went out.<br>The sanctuary was trampled on,<br>and foreigners were in the citadel;<br>it was a habitation for Gentiles.<br>Joy had disappeared from Jacob,<br>and the flute and the harp were silent. ^1-maccabees-03-45
+45. Jerusalem was uninhabited, like a wilderness;<br>not one of her children came in or went out.<br>The sanctuary was trampled on,<br>and foreigners were in the citadel;<br>it was a habitation for Gentiles.<br>Joy had disappeared from Jacob,<br>and the flute and the harp were silent. ^1-maccabees-03-45
 
-46 Thus they assembled and went to Mizpah near Jerusalem, because formerly at Mizpah there was a place of prayer for Israel. ^1-maccabees-03-46
+46. Thus they assembled and went to Mizpah near Jerusalem, because formerly at Mizpah there was a place of prayer for Israel. ^1-maccabees-03-46
 
-47 That day they fasted and wore sackcloth; they sprinkled ashes on their heads and tore their garments. ^1-maccabees-03-47
+47. That day they fasted and wore sackcloth; they sprinkled ashes on their heads and tore their garments. ^1-maccabees-03-47
 
-48 They unrolled the scroll of the law, to learn about the things for which the Gentiles consulted the images of their idols. ^1-maccabees-03-48
+48. They unrolled the scroll of the law, to learn about the things for which the Gentiles consulted the images of their idols. ^1-maccabees-03-48
 
-49 They brought with them the priestly garments, the first fruits, and the tithes; and they brought forward the nazirites who had completed the time of their vows. ^1-maccabees-03-49
+49. They brought with them the priestly garments, the first fruits, and the tithes; and they brought forward the nazirites who had completed the time of their vows. ^1-maccabees-03-49
 
-50 And they cried aloud to Heaven: “What shall we do with these, and where shall we take them? ^1-maccabees-03-50
+50. And they cried aloud to Heaven: “What shall we do with these, and where shall we take them? ^1-maccabees-03-50
 
-51 For your sanctuary has been trampled on and profaned, and your priests are in mourning and humbled. ^1-maccabees-03-51
+51. For your sanctuary has been trampled on and profaned, and your priests are in mourning and humbled. ^1-maccabees-03-51
 
-52 Now the Gentiles are gathered together against us to destroy us. You know what they plot against us. ^1-maccabees-03-52
+52. Now the Gentiles are gathered together against us to destroy us. You know what they plot against us. ^1-maccabees-03-52
 
-53 How shall we be able to resist them unless you help us?” ^1-maccabees-03-53
+53. How shall we be able to resist them unless you help us?” ^1-maccabees-03-53
 
-54 Then they blew the trumpets and cried out loudly. ^1-maccabees-03-54
+54. Then they blew the trumpets and cried out loudly. ^1-maccabees-03-54
 
-55 After this Judas appointed officers for the people, over thousands, over hundreds, over fifties, and over tens. ^1-maccabees-03-55
+55. After this Judas appointed officers for the people, over thousands, over hundreds, over fifties, and over tens. ^1-maccabees-03-55
 
-56 He proclaimed that those who were building houses, or were just married, or were planting vineyards, and those who were afraid, could each return home, according to the law. ^1-maccabees-03-56
+56. He proclaimed that those who were building houses, or were just married, or were planting vineyards, and those who were afraid, could each return home, according to the law. ^1-maccabees-03-56
 
-57 Then the army moved off, and they camped to the south of Emmaus. ^1-maccabees-03-57
+57. Then the army moved off, and they camped to the south of Emmaus. ^1-maccabees-03-57
 
-58 Judas said: “Arm yourselves and be brave; in the morning be ready to fight these Gentiles who have assembled against us to destroy us and our sanctuary. ^1-maccabees-03-58
+58. Judas said: “Arm yourselves and be brave; in the morning be ready to fight these Gentiles who have assembled against us to destroy us and our sanctuary. ^1-maccabees-03-58
 
-59 It is better for us to die in battle than to witness the evils befalling our nation and our sanctuary. ^1-maccabees-03-59
+59. It is better for us to die in battle than to witness the evils befalling our nation and our sanctuary. ^1-maccabees-03-59
 
-60 Whatever is willed in heaven will be done.” ^1-maccabees-03-60
+60. Whatever is willed in heaven will be done.” ^1-maccabees-03-60
 
 \* (3:10) Apollonius: the Mysian commander mentioned in [1 Mc 1:29]; [2 Mc 5:24].
 

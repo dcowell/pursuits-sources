@@ -22,83 +22,83 @@ description: romans-chapter 11
 
 **The Remnant of Israel.**
 
-1 I ask, then, has God rejected his people? Of course not! For I too am an Israelite, a descendant of [[abraham|Abraham]], of the tribe of Benjamin. ^romans-11-1
+1. I ask, then, has God rejected his people? Of course not! For I too am an Israelite, a descendant of [[abraham|Abraham]], of the tribe of Benjamin. ^romans-11-1
 
-2 God has not rejected his people whom he foreknew. Do you not know what the scripture says about Elijah, how he pleads with God against Israel? ^romans-11-2
+2. God has not rejected his people whom he foreknew. Do you not know what the scripture says about Elijah, how he pleads with God against Israel? ^romans-11-2
 
-3 “Lord, they have killed your prophets, they have torn down your altars, and I alone am left, and they are seeking my life.” ^romans-11-3
+3. “Lord, they have killed your prophets, they have torn down your altars, and I alone am left, and they are seeking my life.” ^romans-11-3
 
-4 But what is God’s response to him? “I have left for myself seven thousand men who have not knelt to Baal.” ^romans-11-4
+4. But what is God’s response to him? “I have left for myself seven thousand men who have not knelt to Baal.” ^romans-11-4
 
-5 So also at the present time there is a remnant, chosen by grace. ^romans-11-5
+5. So also at the present time there is a remnant, chosen by grace. ^romans-11-5
 
-6 But if by grace, it is no longer because of works; otherwise grace would no longer be grace. ^romans-11-6
+6. But if by grace, it is no longer because of works; otherwise grace would no longer be grace. ^romans-11-6
 
-7 What then? What Israel was seeking it did not attain, but the elect attained it; the rest were hardened, ^romans-11-7
+7. What then? What Israel was seeking it did not attain, but the elect attained it; the rest were hardened, ^romans-11-7
 
-8 as it is written:<br>“God gave them a spirit of deep sleep,<br>eyes that should not see<br>and ears that should not hear,<br>down to this very day.” ^romans-11-8
+8. as it is written:<br>“God gave them a spirit of deep sleep,<br>eyes that should not see<br>and ears that should not hear,<br>down to this very day.” ^romans-11-8
 
-9 And David says:<br>“Let their table become a snare and a trap,<br>a stumbling block and a retribution for them; ^romans-11-9
+9. And David says:<br>“Let their table become a snare and a trap,<br>a stumbling block and a retribution for them; ^romans-11-9
 
-10 let their eyes grow dim so that they may not see,<br>and keep their backs bent forever.” ^romans-11-10
+10. let their eyes grow dim so that they may not see,<br>and keep their backs bent forever.” ^romans-11-10
 
 **The Gentiles’ Salvation.**
 
-11 Hence I ask, did they stumble so as to fall? Of course not! But through their transgression salvation has come to the Gentiles, so as to make them jealous. ^romans-11-11
+11. Hence I ask, did they stumble so as to fall? Of course not! But through their transgression salvation has come to the Gentiles, so as to make them jealous. ^romans-11-11
 
-12 Now if their transgression is enrichment for the world, and if their diminished number is enrichment for the Gentiles, how much more their full number. ^romans-11-12
+12. Now if their transgression is enrichment for the world, and if their diminished number is enrichment for the Gentiles, how much more their full number. ^romans-11-12
 
-13 Now I am speaking to you Gentiles. Inasmuch then as I am the apostle to the Gentiles, I glory in my ministry ^romans-11-13
+13. Now I am speaking to you Gentiles. Inasmuch then as I am the apostle to the Gentiles, I glory in my ministry ^romans-11-13
 
-14 in order to make my race jealous and thus save some of them. ^romans-11-14
+14. in order to make my race jealous and thus save some of them. ^romans-11-14
 
-15 For if their rejection is the reconciliation of the world, what will their acceptance be but life from the dead? ^romans-11-15
+15. For if their rejection is the reconciliation of the world, what will their acceptance be but life from the dead? ^romans-11-15
 
-16 If the firstfruits are holy, so is the whole batch of dough; and if the root is holy, so are the branches. ^romans-11-16
+16. If the firstfruits are holy, so is the whole batch of dough; and if the root is holy, so are the branches. ^romans-11-16
 
-17 But if some of the branches were broken off, and you, a wild olive shoot, were grafted in their place and have come to share in the rich root of the olive tree, ^romans-11-17
+17. But if some of the branches were broken off, and you, a wild olive shoot, were grafted in their place and have come to share in the rich root of the olive tree, ^romans-11-17
 
-18 do not boast against the branches. If you do boast, consider that you do not support the root; the root supports you. ^romans-11-18
+18. do not boast against the branches. If you do boast, consider that you do not support the root; the root supports you. ^romans-11-18
 
-19 Indeed you will say, “Branches were broken off so that I might be grafted in.” ^romans-11-19
+19. Indeed you will say, “Branches were broken off so that I might be grafted in.” ^romans-11-19
 
-20 That is so. They were broken off because of unbelief, but you are there because of faith. So do not become haughty, but stand in awe. ^romans-11-20
+20. That is so. They were broken off because of unbelief, but you are there because of faith. So do not become haughty, but stand in awe. ^romans-11-20
 
-21 For if God did not spare the natural branches, \[perhaps\] he will not spare you either. ^romans-11-21
+21. For if God did not spare the natural branches, \[perhaps\] he will not spare you either. ^romans-11-21
 
-22 See, then, the kindness and severity of God: severity toward those who fell, but God’s kindness to you, provided you remain in his kindness; otherwise you too will be cut off. ^romans-11-22
+22. See, then, the kindness and severity of God: severity toward those who fell, but God’s kindness to you, provided you remain in his kindness; otherwise you too will be cut off. ^romans-11-22
 
-23 And they also, if they do not remain in unbelief, will be grafted in, for God is able to graft them in again. ^romans-11-23
+23. And they also, if they do not remain in unbelief, will be grafted in, for God is able to graft them in again. ^romans-11-23
 
-24 For if you were cut from what is by nature a wild olive tree, and grafted, contrary to nature, into a cultivated one, how much more will they who belong to it by nature be grafted back into their own olive tree. ^romans-11-24
+24. For if you were cut from what is by nature a wild olive tree, and grafted, contrary to nature, into a cultivated one, how much more will they who belong to it by nature be grafted back into their own olive tree. ^romans-11-24
 
 **God’s Irrevocable Call.**
 
-25 I do not want you to be unaware of this mystery, brothers, so that you will not become wise \[in\] your own estimation: a hardening has come upon Israel in part, until the full number of the Gentiles comes in, ^romans-11-25
+25. I do not want you to be unaware of this mystery, brothers, so that you will not become wise \[in\] your own estimation: a hardening has come upon Israel in part, until the full number of the Gentiles comes in, ^romans-11-25
 
-26 and thus all Israel will be saved, as it is written:<br>“The deliverer will come out of Zion,<br>he will turn away godlessness from Jacob; ^romans-11-26
+26. and thus all Israel will be saved, as it is written:<br>“The deliverer will come out of Zion,<br>he will turn away godlessness from Jacob; ^romans-11-26
 
-27 and this is my covenant with them<br>when I take away their sins.” ^romans-11-27
+27. and this is my covenant with them<br>when I take away their sins.” ^romans-11-27
 
-28 In respect to the gospel, they are enemies on your account; but in respect to election, they are beloved because of the patriarchs. ^romans-11-28
+28. In respect to the gospel, they are enemies on your account; but in respect to election, they are beloved because of the patriarchs. ^romans-11-28
 
-29 For the gifts and the call of God are irrevocable. ^romans-11-29
+29. For the gifts and the call of God are irrevocable. ^romans-11-29
 
 **Triumph of God’s Mercy.**
 
-30 Just as you once disobeyed God but have now received mercy because of their disobedience, ^romans-11-30
+30. Just as you once disobeyed God but have now received mercy because of their disobedience, ^romans-11-30
 
-31 so they have now disobeyed in order that, by virtue of the mercy shown to you, they too may \[now\] receive mercy. ^romans-11-31
+31. so they have now disobeyed in order that, by virtue of the mercy shown to you, they too may \[now\] receive mercy. ^romans-11-31
 
-32 For God delivered all to disobedience, that he might have mercy upon all. ^romans-11-32
+32. For God delivered all to disobedience, that he might have mercy upon all. ^romans-11-32
 
-33 Oh, the depth of the riches and wisdom and knowledge of God! How inscrutable are his judgments and how unsearchable his ways! ^romans-11-33
+33. Oh, the depth of the riches and wisdom and knowledge of God! How inscrutable are his judgments and how unsearchable his ways! ^romans-11-33
 
-34 “For who has known the mind of the Lord<br>or who has been his counselor?” ^romans-11-34
+34. “For who has known the mind of the Lord<br>or who has been his counselor?” ^romans-11-34
 
-35 “Or who has given him anything<br>that he may be repaid?” ^romans-11-35
+35. “Or who has given him anything<br>that he may be repaid?” ^romans-11-35
 
-36 For from him and through him and for him are all things. To him be glory forever. Amen. ^romans-11-36
+36. For from him and through him and for him are all things. To him be glory forever. Amen. ^romans-11-36
 
 \* (11:1] – [10) Although Israel has been unfaithful to the prophetic message of the gospel ([Rom 10:14] – [21]), God remains faithful to Israel. Proof of the divine fidelity lies in the existence of Jewish Christians like Paul himself. The unbelieving Jews, says Paul, have been blinded by the Christian teaching concerning the Messiah.
 

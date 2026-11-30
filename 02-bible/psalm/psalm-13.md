@@ -20,23 +20,23 @@ description: Psalms, Psalm 13
 
 ## Prayer for Help
 
-1 For the leader. A psalm of David. ^psalm-13-1
+1. For the leader. A psalm of David. ^psalm-13-1
 
 ### I
 
-2 How long, LORD? Will you utterly forget me?<br>How long will you hide your face from me? ^psalm-13-2
+2. How long, LORD? Will you utterly forget me?<br>How long will you hide your face from me? ^psalm-13-2
 
-3 How long must I carry sorrow in my soul,<br>grief in my heart day after day?<br>How long will my enemy triumph over me? ^psalm-13-3
+3. How long must I carry sorrow in my soul,<br>grief in my heart day after day?<br>How long will my enemy triumph over me? ^psalm-13-3
 
 ### II
 
-4 Look upon me, answer me, LORD, my God!<br>Give light to my eyes lest I sleep in death, ^psalm-13-4
+4. Look upon me, answer me, LORD, my God!<br>Give light to my eyes lest I sleep in death, ^psalm-13-4
 
-5 Lest my enemy say, “I have prevailed,”<br>lest my foes rejoice at my downfall. ^psalm-13-5
+5. Lest my enemy say, “I have prevailed,”<br>lest my foes rejoice at my downfall. ^psalm-13-5
 
 ### III
 
-6 But I trust in your mercy.<br>Grant my heart joy in your salvation,<br>I will sing to the LORD,<br>for he has dealt bountifully with me! ^psalm-13-6
+6. But I trust in your mercy.<br>Grant my heart joy in your salvation,<br>I will sing to the LORD,<br>for he has dealt bountifully with me! ^psalm-13-6
 
 \* (Psalm 13) A typical lament, in which the psalmist feels forgotten by God (([[psalm-13|Ps 13]]:2] – [3])—note the force of the repetition of “How long.” The references to enemies may suggest some have wished evil on the psalmist. The heartfelt prayer (([[psalm-13|Ps 13]]:4] – [5]) passes on a statement of trust (([[psalm-13|Ps 13]]:6a]), intended to reinforce the prayer, and a vow to thank God when deliverance has come (([[psalm-13|Ps 13]]:6b]).
 

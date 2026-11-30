@@ -22,49 +22,49 @@ description: Lamentations, Chapter 4
 
 ### Miseries of the Besieged City
 
-1 How the gold has lost its luster,<br>the noble metal changed;<br>Jewels lie scattered<br>at the corner of every street. ^lamentations-04-1
+1. How the gold has lost its luster,<br>the noble metal changed;<br>Jewels lie scattered<br>at the corner of every street. ^lamentations-04-1
 
-2 And Zion’s precious children,<br>worth their weight in gold—<br>How they are treated like clay jugs,<br>the work of any potter! ^lamentations-04-2
+2. And Zion’s precious children,<br>worth their weight in gold—<br>How they are treated like clay jugs,<br>the work of any potter! ^lamentations-04-2
 
-3 Even jackals offer their breasts<br>to nurse their young;<br>But the daughter of my people is as cruel<br>as the ostrich in the wilderness. ^lamentations-04-3
+3. Even jackals offer their breasts<br>to nurse their young;<br>But the daughter of my people is as cruel<br>as the ostrich in the wilderness. ^lamentations-04-3
 
-4 The tongue of the infant cleaves<br>to the roof of its mouth in thirst;<br>Children beg for bread,<br>but no one gives them a piece. ^lamentations-04-4
+4. The tongue of the infant cleaves<br>to the roof of its mouth in thirst;<br>Children beg for bread,<br>but no one gives them a piece. ^lamentations-04-4
 
-5 Those who feasted on delicacies<br>are abandoned in the streets;<br>Those who reclined on crimson<br>now embrace dung heaps. ^lamentations-04-5
+5. Those who feasted on delicacies<br>are abandoned in the streets;<br>Those who reclined on crimson<br>now embrace dung heaps. ^lamentations-04-5
 
-6 The punishment of the daughter of my people<br>surpassed the penalty of Sodom,<br>Which was overthrown in an instant<br>with no hand laid on it. ^lamentations-04-6
+6. The punishment of the daughter of my people<br>surpassed the penalty of Sodom,<br>Which was overthrown in an instant<br>with no hand laid on it. ^lamentations-04-6
 
-7 Her princes were brighter than snow,<br>whiter than milk,<br>Their bodies more ruddy than coral,<br>their beauty like the sapphire. ^lamentations-04-7
+7. Her princes were brighter than snow,<br>whiter than milk,<br>Their bodies more ruddy than coral,<br>their beauty like the sapphire. ^lamentations-04-7
 
-8 Now their appearance is blacker than soot,<br>they go unrecognized in the streets;<br>Their skin has shrunk on their bones,<br>and become dry as wood. ^lamentations-04-8
+8. Now their appearance is blacker than soot,<br>they go unrecognized in the streets;<br>Their skin has shrunk on their bones,<br>and become dry as wood. ^lamentations-04-8
 
-9 Better for those pierced by the sword<br>than for those pierced by hunger,<br>Better for those who bleed from wounds<br>than for those who lack food. ^lamentations-04-9
+9. Better for those pierced by the sword<br>than for those pierced by hunger,<br>Better for those who bleed from wounds<br>than for those who lack food. ^lamentations-04-9
 
-10 The hands of compassionate women<br>have boiled their own children!<br>They became their food<br>when the daughter of my people was shattered. ^lamentations-04-10
+10. The hands of compassionate women<br>have boiled their own children!<br>They became their food<br>when the daughter of my people was shattered. ^lamentations-04-10
 
-11 The LORD has exhausted his anger,<br>poured out his blazing wrath;<br>He has kindled a fire in Zion<br>that has consumed her foundations. ^lamentations-04-11
+11. The LORD has exhausted his anger,<br>poured out his blazing wrath;<br>He has kindled a fire in Zion<br>that has consumed her foundations. ^lamentations-04-11
 
-12 The kings of the earth did not believe,<br>nor any of the world’s inhabitants,<br>That foe or enemy could enter<br>the gates of Jerusalem. ^lamentations-04-12
+12. The kings of the earth did not believe,<br>nor any of the world’s inhabitants,<br>That foe or enemy could enter<br>the gates of Jerusalem. ^lamentations-04-12
 
-13 Except for the sins of her prophets<br>and the crimes of her priests,<br>Who poured out in her midst<br>the blood of the just. ^lamentations-04-13
+13. Except for the sins of her prophets<br>and the crimes of her priests,<br>Who poured out in her midst<br>the blood of the just. ^lamentations-04-13
 
-14 They staggered blindly in the streets,<br>defiled with blood,<br>So that people could not touch<br>even their garments: ^lamentations-04-14
+14. They staggered blindly in the streets,<br>defiled with blood,<br>So that people could not touch<br>even their garments: ^lamentations-04-14
 
-15 “Go away! Unclean!” they cried to them,<br>“Away, away, do not touch!”<br>If they went away and wandered,<br>it would be said among the nations,<br>“They can no longer live here! ^lamentations-04-15
+15. “Go away! Unclean!” they cried to them,<br>“Away, away, do not touch!”<br>If they went away and wandered,<br>it would be said among the nations,<br>“They can no longer live here! ^lamentations-04-15
 
-16 The presence of the LORD was their portion,<br>but he no longer looks upon them.<br>The priests are shown no regard,<br>the elders, no mercy. ^lamentations-04-16
+16. The presence of the LORD was their portion,<br>but he no longer looks upon them.<br>The priests are shown no regard,<br>the elders, no mercy. ^lamentations-04-16
 
-17 Even now our eyes are worn out,<br>searching in vain for help;<br>From our watchtower we have watched<br>for a nation unable to save. ^lamentations-04-17
+17. Even now our eyes are worn out,<br>searching in vain for help;<br>From our watchtower we have watched<br>for a nation unable to save. ^lamentations-04-17
 
-18 They dogged our every step,<br>we could not walk in our squares;<br>Our end drew near, our time was up;<br>yes, our end had come. ^lamentations-04-18
+18. They dogged our every step,<br>we could not walk in our squares;<br>Our end drew near, our time was up;<br>yes, our end had come. ^lamentations-04-18
 
-19 Our pursuers were swifter<br>than eagles in the sky,<br>In the mountains they were hot on our trail,<br>they ambushed us in the wilderness. ^lamentations-04-19
+19. Our pursuers were swifter<br>than eagles in the sky,<br>In the mountains they were hot on our trail,<br>they ambushed us in the wilderness. ^lamentations-04-19
 
-20 The LORD’s anointed—our very lifebreath!—<br>was caught in their snares,<br>He in whose shade we thought<br>to live among the nations. ^lamentations-04-20
+20. The LORD’s anointed—our very lifebreath!—<br>was caught in their snares,<br>He in whose shade we thought<br>to live among the nations. ^lamentations-04-20
 
-21 Rejoice and gloat, daughter Edom,<br>dwelling in the land of Uz,<br>The cup will pass to you as well;<br>you shall become drunk and strip yourself naked! ^lamentations-04-21
+21. Rejoice and gloat, daughter Edom,<br>dwelling in the land of Uz,<br>The cup will pass to you as well;<br>you shall become drunk and strip yourself naked! ^lamentations-04-21
 
-22 Your punishment is completed, daughter Zion,<br>the Lord will not prolong your exile;<br>The Lord will punish your iniquity, daughter Edom,<br>will lay bare your sins. ^lamentations-04-22
+22. Your punishment is completed, daughter Zion,<br>the Lord will not prolong your exile;<br>The Lord will punish your iniquity, daughter Edom,<br>will lay bare your sins. ^lamentations-04-22
 
 \* (4:1] – [22) This chapter returns to the focus of chaps. [1] and [2], namely the horrors of a siege. Unlike chaps. [1] and [2], however, the character of personified Zion never interrupts the voice of the poet to protest her abject state. As a result, the emotion of the poem is less intense, while at the same time seeming more grim on account of its lack of petition to the Lord.
 

@@ -22,61 +22,61 @@ description: Isaiah, Chapter 43
 
 ### Promises of Redemption and Restoration
 
-1 But now, thus says the LORD,<br>who created you, Jacob, and formed you, Israel:<br>Do not fear, for I have redeemed you;<br>I have called you by name: you are mine. ^isaiah-43-1
+1. But now, thus says the LORD,<br>who created you, Jacob, and formed you, Israel:<br>Do not fear, for I have redeemed you;<br>I have called you by name: you are mine. ^isaiah-43-1
 
-2 When you pass through waters, I will be with you;<br>through rivers, you shall not be swept away.<br>When you walk through fire, you shall not be burned,<br>nor will flames consume you. ^isaiah-43-2
+2. When you pass through waters, I will be with you;<br>through rivers, you shall not be swept away.<br>When you walk through fire, you shall not be burned,<br>nor will flames consume you. ^isaiah-43-2
 
-3 For I, the LORD, am your God,<br>the Holy One of Israel, your savior.<br>I give Egypt as ransom for you,<br>Ethiopia and Seba in exchange for you. ^isaiah-43-3
+3. For I, the LORD, am your God,<br>the Holy One of Israel, your savior.<br>I give Egypt as ransom for you,<br>Ethiopia and Seba in exchange for you. ^isaiah-43-3
 
-4 Because you are precious in my eyes<br>and honored, and I love you,<br>I give people in return for you<br>and nations in exchange for your life. ^isaiah-43-4
+4. Because you are precious in my eyes<br>and honored, and I love you,<br>I give people in return for you<br>and nations in exchange for your life. ^isaiah-43-4
 
-5 Fear not, for I am with you;<br>from the east I will bring back your offspring,<br>from the west I will gather you. ^isaiah-43-5
+5. Fear not, for I am with you;<br>from the east I will bring back your offspring,<br>from the west I will gather you. ^isaiah-43-5
 
-6 I will say to the north: Give them up!<br>and to the south: Do not hold them!<br>Bring back my sons from afar,<br>and my daughters from the ends of the earth: ^isaiah-43-6
+6. I will say to the north: Give them up!<br>and to the south: Do not hold them!<br>Bring back my sons from afar,<br>and my daughters from the ends of the earth: ^isaiah-43-6
 
-7 All who are called by my name<br>I created for my glory;<br>I formed them, made them. ^isaiah-43-7
+7. All who are called by my name<br>I created for my glory;<br>I formed them, made them. ^isaiah-43-7
 
-8 Lead out the people, blind though they have eyes,<br>deaf though they have ears. ^isaiah-43-8
+8. Lead out the people, blind though they have eyes,<br>deaf though they have ears. ^isaiah-43-8
 
-9 Let all the nations gather together,<br>let the peoples assemble!<br>Who among them could have declared this,<br>or announced to us the earlier things?<br>Let them produce witnesses to prove themselves right,<br>that one may hear and say, “It is true!” ^isaiah-43-9
+9. Let all the nations gather together,<br>let the peoples assemble!<br>Who among them could have declared this,<br>or announced to us the earlier things?<br>Let them produce witnesses to prove themselves right,<br>that one may hear and say, “It is true!” ^isaiah-43-9
 
-10 You are my witnesses—oracle of the LORD —<br>my servant whom I have chosen<br>To know and believe in me<br>and understand that I am he.<br>Before me no god was formed,<br>and after me there shall be none. ^isaiah-43-10
+10. You are my witnesses—oracle of the LORD —<br>my servant whom I have chosen<br>To know and believe in me<br>and understand that I am he.<br>Before me no god was formed,<br>and after me there shall be none. ^isaiah-43-10
 
-11 I, I am the LORD;<br>there is no savior but me. ^isaiah-43-11
+11. I, I am the LORD;<br>there is no savior but me. ^isaiah-43-11
 
-12 It is I who declared, who saved,<br>who announced, not some strange god among you;<br>You are my witnesses—oracle of the LORD.<br>I am God, ^isaiah-43-12
+12. It is I who declared, who saved,<br>who announced, not some strange god among you;<br>You are my witnesses—oracle of the LORD.<br>I am God, ^isaiah-43-12
 
-13 yes, from eternity I am he;<br>There is none who can deliver from my hand:<br>I act and who can cancel it? ^isaiah-43-13
+13. yes, from eternity I am he;<br>There is none who can deliver from my hand:<br>I act and who can cancel it? ^isaiah-43-13
 
-14 Thus says the LORD, your redeemer,<br>the Holy One of Israel:<br>For your sake I send to Babylon;<br>I will bring down all her defenses,<br>and the Chaldeans shall cry out in lamentation. ^isaiah-43-14
+14. Thus says the LORD, your redeemer,<br>the Holy One of Israel:<br>For your sake I send to Babylon;<br>I will bring down all her defenses,<br>and the Chaldeans shall cry out in lamentation. ^isaiah-43-14
 
-15 I am the LORD, your Holy One,<br>the creator of Israel, your King. ^isaiah-43-15
+15. I am the LORD, your Holy One,<br>the creator of Israel, your King. ^isaiah-43-15
 
-16 Thus says the LORD,<br>who opens a way in the sea,<br>a path in the mighty waters, ^isaiah-43-16
+16. Thus says the LORD,<br>who opens a way in the sea,<br>a path in the mighty waters, ^isaiah-43-16
 
-17 Who leads out chariots and horsemen,<br>a powerful army,<br>Till they lie prostrate together, never to rise,<br>snuffed out, quenched like a wick. ^isaiah-43-17
+17. Who leads out chariots and horsemen,<br>a powerful army,<br>Till they lie prostrate together, never to rise,<br>snuffed out, quenched like a wick. ^isaiah-43-17
 
-18 Remember not the events of the past,<br>the things of long ago consider not; ^isaiah-43-18
+18. Remember not the events of the past,<br>the things of long ago consider not; ^isaiah-43-18
 
-19 See, I am doing something new!<br>Now it springs forth, do you not perceive it?<br>In the wilderness I make a way,<br>in the wasteland, rivers. ^isaiah-43-19
+19. See, I am doing something new!<br>Now it springs forth, do you not perceive it?<br>In the wilderness I make a way,<br>in the wasteland, rivers. ^isaiah-43-19
 
-20 Wild beasts honor me,<br>jackals and ostriches,<br>For I put water in the wilderness<br>and rivers in the wasteland<br>for my chosen people to drink, ^isaiah-43-20
+20. Wild beasts honor me,<br>jackals and ostriches,<br>For I put water in the wilderness<br>and rivers in the wasteland<br>for my chosen people to drink, ^isaiah-43-20
 
-21 The people whom I formed for myself,<br>that they might recount my praise. ^isaiah-43-21
+21. The people whom I formed for myself,<br>that they might recount my praise. ^isaiah-43-21
 
-22 Yet you did not call upon me, Jacob,<br>for you grew weary of me, Israel. ^isaiah-43-22
+22. Yet you did not call upon me, Jacob,<br>for you grew weary of me, Israel. ^isaiah-43-22
 
-23 You did not bring me sheep for your burnt offerings,<br>nor honor me with your sacrifices.<br>I did not exact from you the service of offerings,<br>nor weary you for frankincense. ^isaiah-43-23
+23. You did not bring me sheep for your burnt offerings,<br>nor honor me with your sacrifices.<br>I did not exact from you the service of offerings,<br>nor weary you for frankincense. ^isaiah-43-23
 
-24 You did not buy me sweet cane,<br>nor did you fill me with the fat of your sacrifices;<br>Instead, you burdened me with your sins,<br>wearied me with your crimes. ^isaiah-43-24
+24. You did not buy me sweet cane,<br>nor did you fill me with the fat of your sacrifices;<br>Instead, you burdened me with your sins,<br>wearied me with your crimes. ^isaiah-43-24
 
-25 It is I, I, who wipe out,<br>for my own sake, your offenses;<br>your sins I remember no more. ^isaiah-43-25
+25. It is I, I, who wipe out,<br>for my own sake, your offenses;<br>your sins I remember no more. ^isaiah-43-25
 
-26 Would you have me remember, have us come to trial?<br>Speak up, prove your innocence! ^isaiah-43-26
+26. Would you have me remember, have us come to trial?<br>Speak up, prove your innocence! ^isaiah-43-26
 
-27 Your first father sinned;<br>your spokesmen rebelled against me ^isaiah-43-27
+27. Your first father sinned;<br>your spokesmen rebelled against me ^isaiah-43-27
 
-28 Till I repudiated the holy princes,<br>put Jacob under the ban,<br>exposed Israel to scorn. ^isaiah-43-28
+28. Till I repudiated the holy princes,<br>put Jacob under the ban,<br>exposed Israel to scorn. ^isaiah-43-28
 
 \* (43:3] – [4) Egypt…Ethiopia and Seba: countries which God permitted the Persians to conquer in return for having given Israel its freedom.
 

@@ -20,65 +20,65 @@ description: Wisdom, Chapter 16
 
 ## Chapter 16
 
-1 Therefore they were fittingly punished by similar creatures,<br>and were tormented by a swarm of insects. ^wisdom-16-1
+1. Therefore they were fittingly punished by similar creatures,<br>and were tormented by a swarm of insects. ^wisdom-16-1
 
-2 Instead of this punishment, you benefited your people<br>with a novel dish, the delight they craved,<br>by providing quail for their food, ^wisdom-16-2
+2. Instead of this punishment, you benefited your people<br>with a novel dish, the delight they craved,<br>by providing quail for their food, ^wisdom-16-2
 
-3 So that those others, when they desired food,<br>should lose their appetite even for necessities,<br>since the creatures sent to plague them were so loathsome,<br>While these, after a brief period of privation,<br>partook of a novel dish. ^wisdom-16-3
+3. So that those others, when they desired food,<br>should lose their appetite even for necessities,<br>since the creatures sent to plague them were so loathsome,<br>While these, after a brief period of privation,<br>partook of a novel dish. ^wisdom-16-3
 
-4 For inexorable want had to come upon those oppressors;<br>but these needed only to be shown how their enemies were being tormented. ^wisdom-16-4
+4. For inexorable want had to come upon those oppressors;<br>but these needed only to be shown how their enemies were being tormented. ^wisdom-16-4
 
-5 For when the dire venom of beasts came upon them<br>and they were dying from the bite of crooked serpents,<br>your anger endured not to the end. ^wisdom-16-5
+5. For when the dire venom of beasts came upon them<br>and they were dying from the bite of crooked serpents,<br>your anger endured not to the end. ^wisdom-16-5
 
-6 But as a warning, for a short time they were terrorized,<br>though they had a sign of salvation, to remind them of the precept of your law. ^wisdom-16-6
+6. But as a warning, for a short time they were terrorized,<br>though they had a sign of salvation, to remind them of the precept of your law. ^wisdom-16-6
 
-7 For the one who turned toward it was saved,<br>not by what was seen,<br>but by you, the savior of all. ^wisdom-16-7
+7. For the one who turned toward it was saved,<br>not by what was seen,<br>but by you, the savior of all. ^wisdom-16-7
 
-8 By this also you convinced our foes<br>that you are the one who delivers from all evil. ^wisdom-16-8
+8. By this also you convinced our foes<br>that you are the one who delivers from all evil. ^wisdom-16-8
 
-9 For the bites of locusts and of flies slew them,<br>and no remedy was found to save their lives<br>because they deserved to be punished by such means; ^wisdom-16-9
+9. For the bites of locusts and of flies slew them,<br>and no remedy was found to save their lives<br>because they deserved to be punished by such means; ^wisdom-16-9
 
-10 But not even the fangs of poisonous reptiles overcame your children,<br>for your mercy came forth and healed them. ^wisdom-16-10
+10. But not even the fangs of poisonous reptiles overcame your children,<br>for your mercy came forth and healed them. ^wisdom-16-10
 
-11 For as a reminder of your injunctions, they were stung,<br>and swiftly they were saved,<br>Lest they should fall into deep forgetfulness<br>and become unresponsive to your beneficence. ^wisdom-16-11
+11. For as a reminder of your injunctions, they were stung,<br>and swiftly they were saved,<br>Lest they should fall into deep forgetfulness<br>and become unresponsive to your beneficence. ^wisdom-16-11
 
-12 For indeed, neither herb nor application cured them,<br>but your all-healing word, O LORD! ^wisdom-16-12
+12. For indeed, neither herb nor application cured them,<br>but your all-healing word, O LORD! ^wisdom-16-12
 
-13 For you have dominion over life and death;<br>you lead down to the gates of Hades and lead back. ^wisdom-16-13
+13. For you have dominion over life and death;<br>you lead down to the gates of Hades and lead back. ^wisdom-16-13
 
-14 Human beings, however, may kill another with malice,<br>but they cannot bring back the departed spirit,<br>or release the soul that death has confined. ^wisdom-16-14
+14. Human beings, however, may kill another with malice,<br>but they cannot bring back the departed spirit,<br>or release the soul that death has confined. ^wisdom-16-14
 
-15 Your hand no one can escape. ^wisdom-16-15
+15. Your hand no one can escape. ^wisdom-16-15
 
 ### Third Example: a Rain of Manna for Israel Instead of the Plague of Storms
 
-16 For the wicked who refused to know you<br>were punished by the might of your arm,<br>Were pursued by unusual rains and hailstorms and unremitting downpours,<br>and were consumed by fire. ^wisdom-16-16
+16. For the wicked who refused to know you<br>were punished by the might of your arm,<br>Were pursued by unusual rains and hailstorms and unremitting downpours,<br>and were consumed by fire. ^wisdom-16-16
 
-17 For against all expectation, in water which quenches everything,<br>the fire grew more active;<br>For the universe fights on behalf of the righteous. ^wisdom-16-17
+17. For against all expectation, in water which quenches everything,<br>the fire grew more active;<br>For the universe fights on behalf of the righteous. ^wisdom-16-17
 
-18 Then the flame was tempered<br>so that the beasts that were sent upon the wicked might not be burnt up,<br>but that these might see and know that they were struck by the judgment of God; ^wisdom-16-18
+18. Then the flame was tempered<br>so that the beasts that were sent upon the wicked might not be burnt up,<br>but that these might see and know that they were struck by the judgment of God; ^wisdom-16-18
 
-19 And again, even in the water, fire blazed beyond its strength<br>so as to consume the produce of the wicked land. ^wisdom-16-19
+19. And again, even in the water, fire blazed beyond its strength<br>so as to consume the produce of the wicked land. ^wisdom-16-19
 
-20 Instead of this, you nourished your people with food of angels<br>and furnished them bread from heaven, ready to hand, untoiled-for,<br>endowed with all delights and conforming to every taste. ^wisdom-16-20
+20. Instead of this, you nourished your people with food of angels<br>and furnished them bread from heaven, ready to hand, untoiled-for,<br>endowed with all delights and conforming to every taste. ^wisdom-16-20
 
-21 For this substance of yours revealed your sweetness toward your children,<br>and serving the desire of the one who received it,<br>was changed to whatever flavor each one wished. ^wisdom-16-21
+21. For this substance of yours revealed your sweetness toward your children,<br>and serving the desire of the one who received it,<br>was changed to whatever flavor each one wished. ^wisdom-16-21
 
-22 Yet snow and ice withstood fire and were not melted,<br>so that they might know that their enemies’ fruits<br>Were consumed by a fire that blazed in the hail<br>and flashed lightning in the rain. ^wisdom-16-22
+22. Yet snow and ice withstood fire and were not melted,<br>so that they might know that their enemies’ fruits<br>Were consumed by a fire that blazed in the hail<br>and flashed lightning in the rain. ^wisdom-16-22
 
-23 But this fire, again, in order that the righteous might be nourished,<br>forgot even its proper strength; ^wisdom-16-23
+23. But this fire, again, in order that the righteous might be nourished,<br>forgot even its proper strength; ^wisdom-16-23
 
-24 For your creation, serving you, its maker,<br>grows tense for punishment against the wicked,<br>but is relaxed in benefit for those who trust in you. ^wisdom-16-24
+24. For your creation, serving you, its maker,<br>grows tense for punishment against the wicked,<br>but is relaxed in benefit for those who trust in you. ^wisdom-16-24
 
-25 Therefore at that very time, transformed in all sorts of ways,<br>it was serving your all-nourishing bounty<br>according to what they needed and desired; ^wisdom-16-25
+25. Therefore at that very time, transformed in all sorts of ways,<br>it was serving your all-nourishing bounty<br>according to what they needed and desired; ^wisdom-16-25
 
-26 That your children whom you loved might learn, O LORD,<br>that it is not the various kinds of fruits that nourish,<br>but your word that preserves those who believe you! ^wisdom-16-26
+26. That your children whom you loved might learn, O LORD,<br>that it is not the various kinds of fruits that nourish,<br>but your word that preserves those who believe you! ^wisdom-16-26
 
-27 For what was not destroyed by fire,<br>melted when merely warmed by a momentary sunbeam; ^wisdom-16-27
+27. For what was not destroyed by fire,<br>melted when merely warmed by a momentary sunbeam; ^wisdom-16-27
 
-28 To make known that one must give you thanks before sunrise,<br>and turn to you at daybreak. ^wisdom-16-28
+28. To make known that one must give you thanks before sunrise,<br>and turn to you at daybreak. ^wisdom-16-28
 
-29 For the hope of the ungrateful melts like a wintry frost<br>and runs off like useless water. ^wisdom-16-29
+29. For the hope of the ungrateful melts like a wintry frost<br>and runs off like useless water. ^wisdom-16-29
 
 \* (16:1) They: the Egyptian idolaters, who are punished according to the principle laid down in [11:5], [15] – [16].
 

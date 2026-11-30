@@ -20,49 +20,49 @@ description: Psalms, Psalm 83
 
 ## Prayer Against a Hostile Alliance
 
-1 A song; a psalm of Asaph. ^psalm-83-1
+1. A song; a psalm of Asaph. ^psalm-83-1
 
 ### I
 
-2 God, do not be silent;<br>God, do not be deaf or remain unmoved! ^psalm-83-2
+2. God, do not be silent;<br>God, do not be deaf or remain unmoved! ^psalm-83-2
 
-3 See how your enemies rage;<br>your foes proudly raise their heads. ^psalm-83-3
+3. See how your enemies rage;<br>your foes proudly raise their heads. ^psalm-83-3
 
-4 They conspire against your people,<br>plot against those you protect. ^psalm-83-4
+4. They conspire against your people,<br>plot against those you protect. ^psalm-83-4
 
-5 They say, “Come, let us wipe them out as a nation;<br>let Israel’s name be remembered no more!” ^psalm-83-5
+5. They say, “Come, let us wipe them out as a nation;<br>let Israel’s name be remembered no more!” ^psalm-83-5
 
-6 They scheme with one mind,<br>they have entered into a covenant against you: ^psalm-83-6
+6. They scheme with one mind,<br>they have entered into a covenant against you: ^psalm-83-6
 
-7 The tents of Edom and the Ishmaelites,<br>of Moab and the Hagrites, ^psalm-83-7
+7. The tents of Edom and the Ishmaelites,<br>of Moab and the Hagrites, ^psalm-83-7
 
-8 Gebal, Ammon, and Amalek,<br>Philistia and the inhabitants of Tyre. ^psalm-83-8
+8. Gebal, Ammon, and Amalek,<br>Philistia and the inhabitants of Tyre. ^psalm-83-8
 
-9 Assyria, too, in league with them,<br>backs the descendants of Lot. ^psalm-83-9
+9. Assyria, too, in league with them,<br>backs the descendants of Lot. ^psalm-83-9
 
 *Selah*
 
 ### II
 
-10 Deal with them as with Midian;<br>as with Sisera and Jabin at the wadi Kishon, ^psalm-83-10
+10. Deal with them as with Midian;<br>as with Sisera and Jabin at the wadi Kishon, ^psalm-83-10
 
-11 Those destroyed at Endor,<br>who became dung for the ground. ^psalm-83-11
+11. Those destroyed at Endor,<br>who became dung for the ground. ^psalm-83-11
 
-12 Make their nobles like Oreb and Zeeb,<br>all their princes like Zebah and Zalmunna, ^psalm-83-12
+12. Make their nobles like Oreb and Zeeb,<br>all their princes like Zebah and Zalmunna, ^psalm-83-12
 
-13 Who made a plan together,<br>“Let us take for ourselves the pastures of God.” ^psalm-83-13
+13. Who made a plan together,<br>“Let us take for ourselves the pastures of God.” ^psalm-83-13
 
-14 My God, make them like tumbleweed,<br>into chaff flying before the wind. ^psalm-83-14
+14. My God, make them like tumbleweed,<br>into chaff flying before the wind. ^psalm-83-14
 
-15 As a fire raging through a forest,<br>a flame setting mountains ablaze, ^psalm-83-15
+15. As a fire raging through a forest,<br>a flame setting mountains ablaze, ^psalm-83-15
 
-16 Pursue them with your tempest;<br>terrify them with your storm-wind. ^psalm-83-16
+16. Pursue them with your tempest;<br>terrify them with your storm-wind. ^psalm-83-16
 
-17 Cover their faces with shame,<br>till they seek your name, LORD. ^psalm-83-17
+17. Cover their faces with shame,<br>till they seek your name, LORD. ^psalm-83-17
 
-18 Let them be ashamed and terrified forever;<br>let them perish in disgrace. ^psalm-83-18
+18. Let them be ashamed and terrified forever;<br>let them perish in disgrace. ^psalm-83-18
 
-19 Let them know that your name is LORD,<br>you alone are the Most High over all the earth. ^psalm-83-19
+19. Let them know that your name is LORD,<br>you alone are the Most High over all the earth. ^psalm-83-19
 
 \* (Psalm 83) The community lament complains to God of the nations’ attempts to wipe out the name of Israel ([Ps 83:1] – [8]). The psalmist sees all Israel’s enemies throughout its history united in a conspiracy ([Ps 83:2] – [8]). May God destroy the current crop of enemies as the enemies of old were destroyed ([Ps 83:9] – [12]), and may they be pursued until they acknowledge the name of Israel’s God ([Ps 83:13] – [18]).
 

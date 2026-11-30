@@ -20,39 +20,39 @@ description: 1 Corinthians, Chapter 2
 
 ## Chapter 2
 
-1 When I came to you, brothers, proclaiming the mystery of God, I did not come with sublimity of words or of wisdom. ^1-corinthians-02-1
+1. When I came to you, brothers, proclaiming the mystery of God, I did not come with sublimity of words or of wisdom. ^1-corinthians-02-1
 
-2 For I resolved to know nothing while I was with you except Jesus Christ, and him crucified. ^1-corinthians-02-2
+2. For I resolved to know nothing while I was with you except Jesus Christ, and him crucified. ^1-corinthians-02-2
 
-3 I came to you in weakness and fear and much trembling, ^1-corinthians-02-3
+3. I came to you in weakness and fear and much trembling, ^1-corinthians-02-3
 
-4 and my message and my proclamation were not with persuasive (words of) wisdom, but with a demonstration of spirit and power, ^1-corinthians-02-4
+4. and my message and my proclamation were not with persuasive (words of) wisdom, but with a demonstration of spirit and power, ^1-corinthians-02-4
 
-5 so that your faith might rest not on human wisdom but on the power of God. ^1-corinthians-02-5
+5. so that your faith might rest not on human wisdom but on the power of God. ^1-corinthians-02-5
 
 **The True Wisdom.**
 
-6 Yet we do speak a wisdom to those who are mature, but not a wisdom of this age, nor of the rulers of this age who are passing away. ^1-corinthians-02-6
+6. Yet we do speak a wisdom to those who are mature, but not a wisdom of this age, nor of the rulers of this age who are passing away. ^1-corinthians-02-6
 
-7 Rather, we speak God’s wisdom, mysterious, hidden, which God predetermined before the ages for our glory, ^1-corinthians-02-7
+7. Rather, we speak God’s wisdom, mysterious, hidden, which God predetermined before the ages for our glory, ^1-corinthians-02-7
 
-8 and which none of the rulers of this age knew; for if they had known it, they would not have crucified the Lord of glory. ^1-corinthians-02-8
+8. and which none of the rulers of this age knew; for if they had known it, they would not have crucified the Lord of glory. ^1-corinthians-02-8
 
-9 But as it is written:<br>“What eye has not seen, and ear has not heard,<br>and what has not entered the human heart,<br>what God has prepared for those who love him,” ^1-corinthians-02-9
+9. But as it is written:<br>“What eye has not seen, and ear has not heard,<br>and what has not entered the human heart,<br>what God has prepared for those who love him,” ^1-corinthians-02-9
 
-10 this God has revealed to us through the Spirit.<br>For the Spirit scrutinizes everything, even the depths of God. ^1-corinthians-02-10
+10. this God has revealed to us through the Spirit.<br>For the Spirit scrutinizes everything, even the depths of God. ^1-corinthians-02-10
 
-11 Among human beings, who knows what pertains to a person except the spirit of the person that is within? Similarly, no one knows what pertains to God except the Spirit of God. ^1-corinthians-02-11
+11. Among human beings, who knows what pertains to a person except the spirit of the person that is within? Similarly, no one knows what pertains to God except the Spirit of God. ^1-corinthians-02-11
 
-12 We have not received the spirit of the world but the Spirit that is from God, so that we may understand the things freely given us by God. ^1-corinthians-02-12
+12. We have not received the spirit of the world but the Spirit that is from God, so that we may understand the things freely given us by God. ^1-corinthians-02-12
 
-13 And we speak about them not with words taught by human wisdom, but with words taught by the Spirit, describing spiritual realities in spiritual terms. ^1-corinthians-02-13
+13. And we speak about them not with words taught by human wisdom, but with words taught by the Spirit, describing spiritual realities in spiritual terms. ^1-corinthians-02-13
 
-14 Now the natural person does not accept what pertains to the Spirit of God, for to him it is foolishness, and he cannot understand it, because it is judged spiritually. ^1-corinthians-02-14
+14. Now the natural person does not accept what pertains to the Spirit of God, for to him it is foolishness, and he cannot understand it, because it is judged spiritually. ^1-corinthians-02-14
 
-15 The spiritual person, however, can judge everything but is not subject to judgment by anyone. ^1-corinthians-02-15
+15. The spiritual person, however, can judge everything but is not subject to judgment by anyone. ^1-corinthians-02-15
 
-16 For “who has known the mind of the Lord, so as to counsel him?” But we have the mind of Christ. ^1-corinthians-02-16
+16. For “who has known the mind of the Lord, so as to counsel him?” But we have the mind of Christ. ^1-corinthians-02-16
 
 \* (2:1) The mystery of God: God’s secret, known only to himself, is his plan for the salvation of his people; it is clear from ([[1-corinthians-01|1 Cor 1]]:18] – [25]; [2:2], [8] – [10] that this secret involves Jesus and the cross. In place of mystery, other good manuscripts read “testimony” (cf. ([[1-corinthians-01|1 Cor 1]]:6]).
 

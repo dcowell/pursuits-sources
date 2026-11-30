@@ -22,117 +22,117 @@ description: Luke, Chapter 6
 
 **Debates About the Sabbath.**
 
-1 While he was going through a field of grain on a sabbath, his disciples were picking the heads of grain, rubbing them in their hands, and eating them. ^luke-06-1
+1. While he was going through a field of grain on a sabbath, his disciples were picking the heads of grain, rubbing them in their hands, and eating them. ^luke-06-1
 
-2 Some Pharisees said, “Why are you doing what is unlawful on the sabbath?” ^luke-06-2
+2. Some Pharisees said, “Why are you doing what is unlawful on the sabbath?” ^luke-06-2
 
-3 Jesus said to them in reply, “Have you not read what David did when he and those \[who were\] with him were hungry? ^luke-06-3
+3. Jesus said to them in reply, “Have you not read what David did when he and those \[who were\] with him were hungry? ^luke-06-3
 
-4 [How] he went ino the house of God, took the bread of offering,* which only the priests could lawfully eat, ate of it, and shared it with his companions.”d ^luke-06-4
+4. [How] he went ino the house of God, took the bread of offering,* which only the priests could lawfully eat, ate of it, and shared it with his companions.”d ^luke-06-4
 
-5 Then he said to them, “The Son of Man is lord of the sabbath.” ^luke-06-5
+5. Then he said to them, “The Son of Man is lord of the sabbath.” ^luke-06-5
 
-6 On another sabbath he went into the synagogue and taught, and there was a man there whose right hand was withered. ^luke-06-6
+6. On another sabbath he went into the synagogue and taught, and there was a man there whose right hand was withered. ^luke-06-6
 
-7 The scribes and the Pharisees watched him closely to see if he would cure on the sabbath so that they might discover a reason to accuse him. ^luke-06-7
+7. The scribes and the Pharisees watched him closely to see if he would cure on the sabbath so that they might discover a reason to accuse him. ^luke-06-7
 
-8 But he realized their intentions and said to the man with the withered hand, “Come up and stand before us.” And he rose and stood there. ^luke-06-8
+8. But he realized their intentions and said to the man with the withered hand, “Come up and stand before us.” And he rose and stood there. ^luke-06-8
 
-9 Then Jesus said to them, “I ask you, is it lawful to do good on the sabbath rather than to do evil, to save life rather than to destroy it?” ^luke-06-9
+9. Then Jesus said to them, “I ask you, is it lawful to do good on the sabbath rather than to do evil, to save life rather than to destroy it?” ^luke-06-9
 
-10 Looking around at them all, he then said to him, “Stretch out your hand.” He did so and his hand was restored. ^luke-06-10
+10. Looking around at them all, he then said to him, “Stretch out your hand.” He did so and his hand was restored. ^luke-06-10
 
-11 But they became enraged and discussed together what they might do to Jesus. ^luke-06-11
+11. But they became enraged and discussed together what they might do to Jesus. ^luke-06-11
 
 **The Mission of the Twelve.**
 
-12 In those days he departed to the mountain to pray, and he spent the night in prayer to God. ^luke-06-12
+12. In those days he departed to the mountain to pray, and he spent the night in prayer to God. ^luke-06-12
 
-13 When day came, he called his disciples to himself, and from them he chose Twelve, whom he also named apostles: ^luke-06-13
+13. When day came, he called his disciples to himself, and from them he chose Twelve, whom he also named apostles: ^luke-06-13
 
-14 Simon, whom he named Peter, and his brother Andrew, James, John, Philip, Bartholomew, ^luke-06-14
+14. Simon, whom he named Peter, and his brother Andrew, James, John, Philip, Bartholomew, ^luke-06-14
 
-15 Matthew, Thomas, James the son of Alphaeus, Simon who was called a Zealot, ^luke-06-15
+15. Matthew, Thomas, James the son of Alphaeus, Simon who was called a Zealot, ^luke-06-15
 
-16 and Judas the son of James, and Judas Iscariot, who became a traitor. ^luke-06-16
+16. and Judas the son of James, and Judas Iscariot, who became a traitor. ^luke-06-16
 
 **Ministering to a Great Multitude.**
 
-17 And he came down with them and stood on a stretch of level ground. A great crowd of his disciples and a large number of the people from all Judea and Jerusalem and the coastal region of Tyre and Sidon ^luke-06-17
+17. And he came down with them and stood on a stretch of level ground. A great crowd of his disciples and a large number of the people from all Judea and Jerusalem and the coastal region of Tyre and Sidon ^luke-06-17
 
-18 came to hear him and to be healed of their diseases; and even those who were tormented by unclean spirits were cured. ^luke-06-18
+18. came to hear him and to be healed of their diseases; and even those who were tormented by unclean spirits were cured. ^luke-06-18
 
-19 Everyone in the crowd sought to touch him because power came forth from him and healed them all. ^luke-06-19
+19. Everyone in the crowd sought to touch him because power came forth from him and healed them all. ^luke-06-19
 
 **Sermon on the Plain.**
 
-20 And raising his eyes toward his disciples he said:<br>“Blessed are you who are poor,<br>for the kingdom of God is yours. ^luke-06-20
+20. And raising his eyes toward his disciples he said:<br>“Blessed are you who are poor,<br>for the kingdom of God is yours. ^luke-06-20
 
-21 Blessed are you who are now hungry,<br>for you will be satisfied.<br>Blessed are you who are now weeping,<br>for you will laugh. ^luke-06-21
+21. Blessed are you who are now hungry,<br>for you will be satisfied.<br>Blessed are you who are now weeping,<br>for you will laugh. ^luke-06-21
 
-22 Blessed are you when people hate you,<br>and when they exclude and insult you,<br>and denounce your name as evil<br>on account of the Son of Man. ^luke-06-22
+22. Blessed are you when people hate you,<br>and when they exclude and insult you,<br>and denounce your name as evil<br>on account of the Son of Man. ^luke-06-22
 
-23 Rejoice and leap for joy on that day! Behold, your reward will be great in heaven. For their ancestors treated the prophets in the same way. ^luke-06-23
+23. Rejoice and leap for joy on that day! Behold, your reward will be great in heaven. For their ancestors treated the prophets in the same way. ^luke-06-23
 
-24 But woe to you who are rich,<br>for you have received your consolation. ^luke-06-24
+24. But woe to you who are rich,<br>for you have received your consolation. ^luke-06-24
 
-25 But woe to you who are filled now,<br>for you will be hungry.<br>Woe to you who laugh now,<br>for you will grieve and weep. ^luke-06-25
+25. But woe to you who are filled now,<br>for you will be hungry.<br>Woe to you who laugh now,<br>for you will grieve and weep. ^luke-06-25
 
-26 Woe to you when all speak well of you,<br>for their ancestors treated the false prophets in this way. ^luke-06-26
+26. Woe to you when all speak well of you,<br>for their ancestors treated the false prophets in this way. ^luke-06-26
 
 **Love of Enemies.**
 
-27 “But to you who hear I say, love your enemies, do good to those who hate you, ^luke-06-27
+27. “But to you who hear I say, love your enemies, do good to those who hate you, ^luke-06-27
 
-28 bless those who curse you, pray for those who mistreat you. ^luke-06-28
+28. bless those who curse you, pray for those who mistreat you. ^luke-06-28
 
-29 To the person who strikes you on one cheek, offer the other one as well, and from the person who takes your cloak, do not withhold even your tunic. ^luke-06-29
+29. To the person who strikes you on one cheek, offer the other one as well, and from the person who takes your cloak, do not withhold even your tunic. ^luke-06-29
 
-30 Give to everyone who asks of you, and from the one who takes what is yours do not demand it back. ^luke-06-30
+30. Give to everyone who asks of you, and from the one who takes what is yours do not demand it back. ^luke-06-30
 
-31 Do to others as you would have them do to you. ^luke-06-31
+31. Do to others as you would have them do to you. ^luke-06-31
 
-32 For if you love those who love you, what credit is that to you? Even sinners love those who love them. ^luke-06-32
+32. For if you love those who love you, what credit is that to you? Even sinners love those who love them. ^luke-06-32
 
-33 And if you do good to those who do good to you, what credit is that to you? Even sinners do the same. ^luke-06-33
+33. And if you do good to those who do good to you, what credit is that to you? Even sinners do the same. ^luke-06-33
 
-34 If you lend money to those from whom you expect repayment, what credit \[is\] that to you? Even sinners lend to sinners, and get back the same amount. ^luke-06-34
+34. If you lend money to those from whom you expect repayment, what credit \[is\] that to you? Even sinners lend to sinners, and get back the same amount. ^luke-06-34
 
-35 But rather, love your enemies and do good to them, and lend expecting nothing back; then your reward will be great and you will be children of the Most High, for he himself is kind to the ungrateful and the wicked. ^luke-06-35
+35. But rather, love your enemies and do good to them, and lend expecting nothing back; then your reward will be great and you will be children of the Most High, for he himself is kind to the ungrateful and the wicked. ^luke-06-35
 
-36 Be merciful, just as \[also\] your Father is merciful. ^luke-06-36
+36. Be merciful, just as \[also\] your Father is merciful. ^luke-06-36
 
 **Judging Others.**
 
-37 “Stop judging and you will not be judged. Stop condemning and you will not be condemned. Forgive and you will be forgiven. ^luke-06-37
+37. “Stop judging and you will not be judged. Stop condemning and you will not be condemned. Forgive and you will be forgiven. ^luke-06-37
 
-38 Give and gifts will be given to you; a good measure, packed together, shaken down, and overflowing, will be poured into your lap. For the measure with which you measure will in return be measured out to you.” ^luke-06-38
+38. Give and gifts will be given to you; a good measure, packed together, shaken down, and overflowing, will be poured into your lap. For the measure with which you measure will in return be measured out to you.” ^luke-06-38
 
-39 And he told them a parable, “Can a blind person guide a blind person? Will not both fall into a pit? ^luke-06-39
+39. And he told them a parable, “Can a blind person guide a blind person? Will not both fall into a pit? ^luke-06-39
 
-40 No disciple is superior to the teacher; but when fully trained, every disciple will be like his teacher. ^luke-06-40
+40. No disciple is superior to the teacher; but when fully trained, every disciple will be like his teacher. ^luke-06-40
 
-41 Why do you notice the splinter in your brother’s eye, but do not perceive the wooden beam in your own? ^luke-06-41
+41. Why do you notice the splinter in your brother’s eye, but do not perceive the wooden beam in your own? ^luke-06-41
 
-42 How can you say to your brother, ‘Brother, let me remove that splinter in your eye,’ when you do not even notice the wooden beam in your own eye? You hypocrite! Remove the wooden beam from your eye first; then you will see clearly to remove the splinter in your brother’s eye. ^luke-06-42
+42. How can you say to your brother, ‘Brother, let me remove that splinter in your eye,’ when you do not even notice the wooden beam in your own eye? You hypocrite! Remove the wooden beam from your eye first; then you will see clearly to remove the splinter in your brother’s eye. ^luke-06-42
 
 **A Tree Known by Its Fruit.**
 
-43 “A good tree does not bear rotten fruit, nor does a rotten tree bear good fruit. ^luke-06-43
+43. “A good tree does not bear rotten fruit, nor does a rotten tree bear good fruit. ^luke-06-43
 
-44 For every tree is known by its own fruit. For people do not pick figs from thornbushes, nor do they gather grapes from brambles. ^luke-06-44
+44. For every tree is known by its own fruit. For people do not pick figs from thornbushes, nor do they gather grapes from brambles. ^luke-06-44
 
-45 A good person out of the store of goodness in his heart produces good, but an evil person out of a store of evil produces evil; for from the fullness of the heart the mouth speaks. ^luke-06-45
+45. A good person out of the store of goodness in his heart produces good, but an evil person out of a store of evil produces evil; for from the fullness of the heart the mouth speaks. ^luke-06-45
 
 **The Two Foundations.**
 
-46 “Why do you call me, ‘Lord, Lord,’ but not do what I command? ^luke-06-46
+46. “Why do you call me, ‘Lord, Lord,’ but not do what I command? ^luke-06-46
 
-47 I will show you what someone is like who comes to me, listens to my words, and acts on them. ^luke-06-47
+47. I will show you what someone is like who comes to me, listens to my words, and acts on them. ^luke-06-47
 
-48 That one is like a person building a house, who dug deeply and laid the foundation on rock; when the flood came, the river burst against that house but could not shake it because it had been well built. ^luke-06-48
+48. That one is like a person building a house, who dug deeply and laid the foundation on rock; when the flood came, the river burst against that house but could not shake it because it had been well built. ^luke-06-48
 
-49 But the one who listens and does not act is like a person who built a house on the ground without a foundation. When the river burst against it, it collapsed at once and was completely destroyed.” ^luke-06-49
+49. But the one who listens and does not act is like a person who built a house on the ground without a foundation. When the river burst against it, it collapsed at once and was completely destroyed.” ^luke-06-49
 
 ---
 

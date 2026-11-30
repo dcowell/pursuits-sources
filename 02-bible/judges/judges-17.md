@@ -22,31 +22,31 @@ description: Judges, Chapter 17
 
 **Micah and the Levite.**
 
-1 There was a man from the mountain region of Ephraim whose name was Micah. ^judges-17-1
+1. There was a man from the mountain region of Ephraim whose name was Micah. ^judges-17-1
 
-2 He said to his mother, “The eleven hundred pieces of silver that were taken from you, about which you pronounced a curse and even said it in my hearing—I have that silver. I took it. So now I will restore it to you.” Then his mother said, “May my son be blessed by the LORD!” ^judges-17-2
+2. He said to his mother, “The eleven hundred pieces of silver that were taken from you, about which you pronounced a curse and even said it in my hearing—I have that silver. I took it. So now I will restore it to you.” Then his mother said, “May my son be blessed by the LORD!” ^judges-17-2
 
-3 When he restored the eleven hundred pieces of silver to his mother, she said, “I consecrate the silver to the LORD from my own hand on behalf of my son to make an idol overlaid with silver.” ^judges-17-3
+3. When he restored the eleven hundred pieces of silver to his mother, she said, “I consecrate the silver to the LORD from my own hand on behalf of my son to make an idol overlaid with silver.” ^judges-17-3
 
-4 So when he restored the silver to his mother, she took two hundred pieces and gave them to the silversmith, who made of them an idol overlaid with silver. So it remained in the house of Micah. ^judges-17-4
+4. So when he restored the silver to his mother, she took two hundred pieces and gave them to the silversmith, who made of them an idol overlaid with silver. So it remained in the house of Micah. ^judges-17-4
 
-5 The man Micah had a shrine, and he made an ephod and teraphim, and installed one of his sons, who became his priest. ^judges-17-5
+5. The man Micah had a shrine, and he made an ephod and teraphim, and installed one of his sons, who became his priest. ^judges-17-5
 
-6 In those days there was no king in Israel; everyone did what was right in their own eyes. ^judges-17-6
+6. In those days there was no king in Israel; everyone did what was right in their own eyes. ^judges-17-6
 
-7 There was a young man from Bethlehem of Judah, from the clan of Judah; he was a Levite residing there. ^judges-17-7
+7. There was a young man from Bethlehem of Judah, from the clan of Judah; he was a Levite residing there. ^judges-17-7
 
-8 The man set out from the city, Bethlehem of Judah, to take up residence wherever he could find a place. On his journey he came into the mountain region of Ephraim as far as the house of Micah. ^judges-17-8
+8. The man set out from the city, Bethlehem of Judah, to take up residence wherever he could find a place. On his journey he came into the mountain region of Ephraim as far as the house of Micah. ^judges-17-8
 
-9 “Where do you come from?” Micah asked him. He answered him, “I am a Levite, from Bethlehem in Judah, and I am on my way to take up residence wherever I can find a place.” ^judges-17-9
+9. “Where do you come from?” Micah asked him. He answered him, “I am a Levite, from Bethlehem in Judah, and I am on my way to take up residence wherever I can find a place.” ^judges-17-9
 
-10 “Stay with me,” Micah said to him. “Be father and priest to me, and I will give you ten silver pieces a year, a set of garments, and your living.” He pressed the Levite, ^judges-17-10
+10. “Stay with me,” Micah said to him. “Be father and priest to me, and I will give you ten silver pieces a year, a set of garments, and your living.” He pressed the Levite, ^judges-17-10
 
-11 and he agreed to stay with the man. The young man became like one of his own sons. ^judges-17-11
+11. and he agreed to stay with the man. The young man became like one of his own sons. ^judges-17-11
 
-12 Micah installed the Levite, and the young man became his priest, remaining in the house of Micah. ^judges-17-12
+12. Micah installed the Levite, and the young man became his priest, remaining in the house of Micah. ^judges-17-12
 
-13 Then Micah said, “Now I know that the LORD will prosper me, since I have the Levite as my priest.” ^judges-17-13
+13. Then Micah said, “Now I know that the LORD will prosper me, since I have the Levite as my priest.” ^judges-17-13
 
 \* (17:2) The narrator picks up the story after a number of events, including a theft and a mother’s curse, have already taken place.
 

@@ -22,75 +22,75 @@ description: Deuteronomy, Chapter 11
 
 **Recalling the Wonders of the Lord.**
 
-1 Love the LORD, your God, therefore, and keep his charge, statutes, ordinances, and commandments always. ^deuteronomy-11-1
+1. Love the LORD, your God, therefore, and keep his charge, statutes, ordinances, and commandments always. ^deuteronomy-11-1
 
-2 Recall today that it was not your children, who have neither known nor seen the discipline of the LORD, your God—his greatness, his strong hand and outstretched arm; ^deuteronomy-11-2
+2. Recall today that it was not your children, who have neither known nor seen the discipline of the LORD, your God—his greatness, his strong hand and outstretched arm; ^deuteronomy-11-2
 
-3 the signs and deeds he wrought in the midst of Egypt, on Pharaoh, king of Egypt, and on all his land; ^deuteronomy-11-3
+3. the signs and deeds he wrought in the midst of Egypt, on Pharaoh, king of Egypt, and on all his land; ^deuteronomy-11-3
 
-4 what he did to the Egyptian army and to their horses and chariots, engulfing them in the waters of the Red Sea as they pursued you, so that the LORD destroyed them even to this day; ^deuteronomy-11-4
+4. what he did to the Egyptian army and to their horses and chariots, engulfing them in the waters of the Red Sea as they pursued you, so that the LORD destroyed them even to this day; ^deuteronomy-11-4
 
-5 what he did for you in the wilderness until you came to this place; ^deuteronomy-11-5
+5. what he did for you in the wilderness until you came to this place; ^deuteronomy-11-5
 
-6 and what he did to the Reubenites Dathan and Abiram, sons of Eliab, when the earth opened its mouth and swallowed them up out of the midst of Israel, with their families and tents and every living thing that belonged to them— ^deuteronomy-11-6
+6. and what he did to the Reubenites Dathan and Abiram, sons of Eliab, when the earth opened its mouth and swallowed them up out of the midst of Israel, with their families and tents and every living thing that belonged to them— ^deuteronomy-11-6
 
-7 but it was you who saw with your own eyes all these great deeds that the LORD has done. ^deuteronomy-11-7
+7. but it was you who saw with your own eyes all these great deeds that the LORD has done. ^deuteronomy-11-7
 
 **The Gift of Rain.**
 
-8 So keep all the commandments I give you today, that you may be strong enough to enter in and take possession of the land that you are crossing over to possess, ^deuteronomy-11-8
+8. So keep all the commandments I give you today, that you may be strong enough to enter in and take possession of the land that you are crossing over to possess, ^deuteronomy-11-8
 
-9 and that you may have long life on the land which the LORD swore to your ancestors he would give to them and their descendants, a land flowing with milk and honey. ^deuteronomy-11-9
+9. and that you may have long life on the land which the LORD swore to your ancestors he would give to them and their descendants, a land flowing with milk and honey. ^deuteronomy-11-9
 
-10 The land you are to enter and possess is not like the land of Egypt from which you have come, where you would sow your seed and then water it by hand, as in a vegetable garden. ^deuteronomy-11-10
+10. The land you are to enter and possess is not like the land of Egypt from which you have come, where you would sow your seed and then water it by hand, as in a vegetable garden. ^deuteronomy-11-10
 
-11 No, the land into which you are crossing to take possession is a land of mountains and valleys that drinks in rain from the heavens, ^deuteronomy-11-11
+11. No, the land into which you are crossing to take possession is a land of mountains and valleys that drinks in rain from the heavens, ^deuteronomy-11-11
 
-12 a land which the LORD, your God, looks after; the eyes of the LORD, your God, are upon it continually through the year, from beginning to end. ^deuteronomy-11-12
+12. a land which the LORD, your God, looks after; the eyes of the LORD, your God, are upon it continually through the year, from beginning to end. ^deuteronomy-11-12
 
-13 If, then, you truly listen to my commandments which I give you today, loving and serving the LORD, your God, with your whole heart and your whole being, ^deuteronomy-11-13
+13. If, then, you truly listen to my commandments which I give you today, loving and serving the LORD, your God, with your whole heart and your whole being, ^deuteronomy-11-13
 
-14 I will give the seasonal rain to your land, the early rain and the late rain, that you may have your grain, wine and oil to gather in; ^deuteronomy-11-14
+14. I will give the seasonal rain to your land, the early rain and the late rain, that you may have your grain, wine and oil to gather in; ^deuteronomy-11-14
 
-15 and I will bring forth grass in your fields for your animals. Thus you may eat and be satisfied. ^deuteronomy-11-15
+15. and I will bring forth grass in your fields for your animals. Thus you may eat and be satisfied. ^deuteronomy-11-15
 
-16 But be careful lest your heart be so lured away that you serve other gods and bow down to them. ^deuteronomy-11-16
+16. But be careful lest your heart be so lured away that you serve other gods and bow down to them. ^deuteronomy-11-16
 
-17 For then the anger of the LORD will flare up against you and he will close up the heavens, so that no rain will fall, and the soil will not yield its crops, and you will soon perish from the good land the LORD is giving you. ^deuteronomy-11-17
+17. For then the anger of the LORD will flare up against you and he will close up the heavens, so that no rain will fall, and the soil will not yield its crops, and you will soon perish from the good land the LORD is giving you. ^deuteronomy-11-17
 
 **Need for Fidelity.**
 
-18 Therefore, take these words of mine into your heart and soul. Bind them on your arm as a sign, and let them be as a pendant on your forehead. ^deuteronomy-11-18
+18. Therefore, take these words of mine into your heart and soul. Bind them on your arm as a sign, and let them be as a pendant on your forehead. ^deuteronomy-11-18
 
-19 Teach them to your children, speaking of them when you are at home and when you are away, when you lie down and when you get up, ^deuteronomy-11-19
+19. Teach them to your children, speaking of them when you are at home and when you are away, when you lie down and when you get up, ^deuteronomy-11-19
 
-20 and write them on the doorposts of your houses and on your gates, ^deuteronomy-11-20
+20. and write them on the doorposts of your houses and on your gates, ^deuteronomy-11-20
 
-21 so that, as long as the heavens are above the earth, you and your children may live on in the land which the LORD swore to your ancestors he would give them. ^deuteronomy-11-21
+21. so that, as long as the heavens are above the earth, you and your children may live on in the land which the LORD swore to your ancestors he would give them. ^deuteronomy-11-21
 
-22 For if you are careful to observe this entire commandment I am giving you, loving the LORD, your God, following his ways exactly, and holding fast to him, ^deuteronomy-11-22
+22. For if you are careful to observe this entire commandment I am giving you, loving the LORD, your God, following his ways exactly, and holding fast to him, ^deuteronomy-11-22
 
-23 the LORD will dispossess all these nations before you, and you will dispossess nations greater and mightier than yourselves. ^deuteronomy-11-23
+23. the LORD will dispossess all these nations before you, and you will dispossess nations greater and mightier than yourselves. ^deuteronomy-11-23
 
-24 Every place where you set foot shall be yours: from the wilderness and the Lebanon, from the Euphrates River to the Western Sea, shall be your territory. ^deuteronomy-11-24
+24. Every place where you set foot shall be yours: from the wilderness and the Lebanon, from the Euphrates River to the Western Sea, shall be your territory. ^deuteronomy-11-24
 
-25 None shall stand up against you; the LORD, your God, will spread the fear and dread of you through any land where you set foot, as he promised you. ^deuteronomy-11-25
+25. None shall stand up against you; the LORD, your God, will spread the fear and dread of you through any land where you set foot, as he promised you. ^deuteronomy-11-25
 
 **Blessing and Curse.**
 
-26 See, I set before you this day a blessing and a curse: ^deuteronomy-11-26
+26. See, I set before you this day a blessing and a curse: ^deuteronomy-11-26
 
-27 a blessing for obeying the commandments of the LORD, your God, which I give you today; ^deuteronomy-11-27
+27. a blessing for obeying the commandments of the LORD, your God, which I give you today; ^deuteronomy-11-27
 
-28 a curse if you do not obey the commandments of the LORD, your God, but turn aside from the way I command you today, to go after other gods, whom you do not know. ^deuteronomy-11-28
+28. a curse if you do not obey the commandments of the LORD, your God, but turn aside from the way I command you today, to go after other gods, whom you do not know. ^deuteronomy-11-28
 
-29 When the LORD, your God, brings you into the land which you are to enter and possess, then on Mount Gerizim you shall pronounce the blessing, on Mount Ebal, the curse. ^deuteronomy-11-29
+29. When the LORD, your God, brings you into the land which you are to enter and possess, then on Mount Gerizim you shall pronounce the blessing, on Mount Ebal, the curse. ^deuteronomy-11-29
 
-30 (These are beyond the Jordan, on the other side of the western road in the land of the Canaanites who live in the Arabah, opposite Gilgal beside the oak of Moreh.) ^deuteronomy-11-30
+30. (These are beyond the Jordan, on the other side of the western road in the land of the Canaanites who live in the Arabah, opposite Gilgal beside the oak of Moreh.) ^deuteronomy-11-30
 
-31 Now you are about to cross the Jordan to enter and possess the land which the LORD, your God, is giving you. When, therefore, you take possession of it and settle there, ^deuteronomy-11-31
+31. Now you are about to cross the Jordan to enter and possess the land which the LORD, your God, is giving you. When, therefore, you take possession of it and settle there, ^deuteronomy-11-31
 
-32 be careful to observe all the statutes and ordinances that I set before you today. ^deuteronomy-11-32
+32. be careful to observe all the statutes and ordinances that I set before you today. ^deuteronomy-11-32
 
 \* (11:4) The Red Sea: Hebrew *yam suph*, that is, “sea of reeds” or “reedy sea.”
 

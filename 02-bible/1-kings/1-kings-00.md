@@ -36,17 +36,17 @@ Into the stories of the kings, almost as a counterpoint, are woven numerous stor
 
 The Books of Kings may be divided as follows:
 
-1 The Reign of Solomon ([1 Kgs 1:1] – [11:43]) ^1-kings-00-1
-2 The Reign of Jeroboam ([[1-kings-12|1 Kgs 12]]:1 – [14:20]) ^1-kings-00-2
-3 Kings of Judah and Israel ([[1-kings-14|1 Kgs 14]]:21 – [16:34]) ^1-kings-00-3
-4 The Story of Elijah ([[1-kings-17|1 Kgs 17]]:1 – [19:21]) ^1-kings-00-4
-5 The Story of Ahab ([[1-kings-20|1 Kgs 20]]:1 – [2 Kgs 1:18]) ^1-kings-00-5
-6 Elisha Succeeds Elijah ([2 Kgs 2:1] – [25]) ^1-kings-00-6
-7 Stories of Elisha and Joram ([2 Kgs 3:1] – [9:13]) ^1-kings-00-7
-8 The End of the Omrid Dynasty ([2 Kgs 9:14] – [11:20]) ^1-kings-00-8
-9 Kings of Judah and Israel ([[2-kings-12|2 Kgs 12]]:1 – [17:5]) ^1-kings-00-9
-10 The End of Israel ([[2-kings-17|2 Kgs 17]]:6 – [41]) ^1-kings-00-10
-11 The End of Judah ([[2-kings-18|2 Kgs 18]]:1 – [25:30]) ^1-kings-00-11
+1. The Reign of Solomon ([1 Kgs 1:1] – [11:43]) ^1-kings-00-1
+2. The Reign of Jeroboam ([[1-kings-12|1 Kgs 12]]:1 – [14:20]) ^1-kings-00-2
+3. Kings of Judah and Israel ([[1-kings-14|1 Kgs 14]]:21 – [16:34]) ^1-kings-00-3
+4. The Story of Elijah ([[1-kings-17|1 Kgs 17]]:1 – [19:21]) ^1-kings-00-4
+5. The Story of Ahab ([[1-kings-20|1 Kgs 20]]:1 – [2 Kgs 1:18]) ^1-kings-00-5
+6. Elisha Succeeds Elijah ([2 Kgs 2:1] – [25]) ^1-kings-00-6
+7. Stories of Elisha and Joram ([2 Kgs 3:1] – [9:13]) ^1-kings-00-7
+8. The End of the Omrid Dynasty ([2 Kgs 9:14] – [11:20]) ^1-kings-00-8
+9. Kings of Judah and Israel ([[2-kings-12|2 Kgs 12]]:1 – [17:5]) ^1-kings-00-9
+10. The End of Israel ([[2-kings-17|2 Kgs 17]]:6 – [41]) ^1-kings-00-10
+11. The End of Judah ([[2-kings-18|2 Kgs 18]]:1 – [25:30]) ^1-kings-00-11
 
 ---
 

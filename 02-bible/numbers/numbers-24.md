@@ -20,57 +20,57 @@ description: Numbers, Chapter 24
 
 ## Chapter 24
 
-1 Balaam, however, perceiving that the LORD was pleased to bless Israel, did not go aside as before to seek omens, but turned his gaze toward the wilderness. ^numbers-24-1
+1. Balaam, however, perceiving that the LORD was pleased to bless Israel, did not go aside as before to seek omens, but turned his gaze toward the wilderness. ^numbers-24-1
 
-2 When Balaam looked up and saw Israel encamped, tribe by tribe, the spirit of God came upon him, ^numbers-24-2
+2. When Balaam looked up and saw Israel encamped, tribe by tribe, the spirit of God came upon him, ^numbers-24-2
 
-3 and he recited his poem:<br>The oracle of Balaam, son of Beor,<br>the oracle of the man whose eye is true, ^numbers-24-3
+3. and he recited his poem:<br>The oracle of Balaam, son of Beor,<br>the oracle of the man whose eye is true, ^numbers-24-3
 
-4 The oracle of one who hears what God says,<br>and knows what the Most High knows,<br>Of one who sees what the Almighty sees,<br>in rapture and with eyes unveiled: ^numbers-24-4
+4. The oracle of one who hears what God says,<br>and knows what the Most High knows,<br>Of one who sees what the Almighty sees,<br>in rapture and with eyes unveiled: ^numbers-24-4
 
-5 How pleasant are your tents, Jacob;<br>your encampments, Israel! ^numbers-24-5
+5. How pleasant are your tents, Jacob;<br>your encampments, Israel! ^numbers-24-5
 
-6 Like palm trees spread out,<br>like gardens beside a river,<br>Like aloes the LORD planted,<br>like cedars beside water; ^numbers-24-6
+6. Like palm trees spread out,<br>like gardens beside a river,<br>Like aloes the LORD planted,<br>like cedars beside water; ^numbers-24-6
 
-7 Water will drip from their buckets,<br>their seed will have plentiful water;<br>Their king will rise higher than Agag<br>and their dominion will be exalted. ^numbers-24-7
+7. Water will drip from their buckets,<br>their seed will have plentiful water;<br>Their king will rise higher than Agag<br>and their dominion will be exalted. ^numbers-24-7
 
-8 They have the like of a wild ox’s horns:<br>God who brought them out of Egypt.<br>They will devour hostile nations,<br>break their bones, and crush their loins. ^numbers-24-8
+8. They have the like of a wild ox’s horns:<br>God who brought them out of Egypt.<br>They will devour hostile nations,<br>break their bones, and crush their loins. ^numbers-24-8
 
-9 Crouching, they lie like a lion,<br>or like a lioness; who will arouse them?<br>Blessed are those who bless you,<br>and cursed are those who curse you! ^numbers-24-9
+9. Crouching, they lie like a lion,<br>or like a lioness; who will arouse them?<br>Blessed are those who bless you,<br>and cursed are those who curse you! ^numbers-24-9
 
-10 In a blaze of anger at Balaam, Balak clapped his hands and said to him, “It was to lay a curse on my foes that I summoned you here; yet three times now you have actually blessed them! ^numbers-24-10
+10. In a blaze of anger at Balaam, Balak clapped his hands and said to him, “It was to lay a curse on my foes that I summoned you here; yet three times now you have actually blessed them! ^numbers-24-10
 
-11 Now flee to your home. I promised to reward you richly, but the LORD has withheld the reward from you!” ^numbers-24-11
+11. Now flee to your home. I promised to reward you richly, but the LORD has withheld the reward from you!” ^numbers-24-11
 
-12 Balaam replied to Balak, “Did I not even tell the messengers whom you sent to me, ^numbers-24-12
+12. Balaam replied to Balak, “Did I not even tell the messengers whom you sent to me, ^numbers-24-12
 
-13 ‘Even if Balak gave me his house full of silver and gold, I could not of my own accord do anything, good or evil, contrary to the command of the LORD’? Whatever the LORD says I must say. ^numbers-24-13
+13. ‘Even if Balak gave me his house full of silver and gold, I could not of my own accord do anything, good or evil, contrary to the command of the LORD’? Whatever the LORD says I must say. ^numbers-24-13
 
 **The Fourth Oracle.**
 
-14 “But now that I am about to go to my own people, let me warn you what this people will do to your people in the days to come.” ^numbers-24-14
+14. “But now that I am about to go to my own people, let me warn you what this people will do to your people in the days to come.” ^numbers-24-14
 
-15 Then he recited his poem:<br>The oracle of Balaam, son of Beor,<br>the oracle of the man whose eye is true, ^numbers-24-15
+15. Then he recited his poem:<br>The oracle of Balaam, son of Beor,<br>the oracle of the man whose eye is true, ^numbers-24-15
 
-16 The oracle of one who hears what God says,<br>and knows what the Most High knows,<br>Of one who sees what the Almighty sees,<br>in rapture and with eyes unveiled. ^numbers-24-16
+16. The oracle of one who hears what God says,<br>and knows what the Most High knows,<br>Of one who sees what the Almighty sees,<br>in rapture and with eyes unveiled. ^numbers-24-16
 
-17 I see him, though not now;<br>I observe him, though not near:<br>A star shall advance from Jacob,<br>and a scepter shall rise from Israel,<br>That will crush the brows of Moab,<br>and the skull of all the Sethites, ^numbers-24-17
+17. I see him, though not now;<br>I observe him, though not near:<br>A star shall advance from Jacob,<br>and a scepter shall rise from Israel,<br>That will crush the brows of Moab,<br>and the skull of all the Sethites, ^numbers-24-17
 
-18 Edom will be dispossessed,<br>and no survivor is left in Seir.<br>Israel will act boldly, ^numbers-24-18
+18. Edom will be dispossessed,<br>and no survivor is left in Seir.<br>Israel will act boldly, ^numbers-24-18
 
-19 and Jacob will rule his foes. ^numbers-24-19
+19. and Jacob will rule his foes. ^numbers-24-19
 
-20 Upon seeing Amalek, Balaam recited his poem:<br>First of the nations is Amalek,<br>but their end is to perish forever. ^numbers-24-20
+20. Upon seeing Amalek, Balaam recited his poem:<br>First of the nations is Amalek,<br>but their end is to perish forever. ^numbers-24-20
 
-21 Upon seeing the Kenites, he recited his poem:<br>Though your dwelling is safe,<br>and your nest is set on a cliff; ^numbers-24-21
+21. Upon seeing the Kenites, he recited his poem:<br>Though your dwelling is safe,<br>and your nest is set on a cliff; ^numbers-24-21
 
-22 Yet Kain will be destroyed<br>when Asshur takes you captive. ^numbers-24-22
+22. Yet Kain will be destroyed<br>when Asshur takes you captive. ^numbers-24-22
 
-23 Upon seeing \[the Ishmaelites?\] he recited his poem:<br>Alas, who shall survive of Ishmael, ^numbers-24-23
+23. Upon seeing \[the Ishmaelites?\] he recited his poem:<br>Alas, who shall survive of Ishmael, ^numbers-24-23
 
-24 to deliver them from the hands of the Kittim?<br>When they have conquered Asshur and conquered Eber,<br>They too shall perish forever. ^numbers-24-24
+24. to deliver them from the hands of the Kittim?<br>When they have conquered Asshur and conquered Eber,<br>They too shall perish forever. ^numbers-24-24
 
-25 Then Balaam set out on his journey home; and Balak also went his way. ^numbers-24-25
+25. Then Balaam set out on his journey home; and Balak also went his way. ^numbers-24-25
 
 \* (24:4) In rapture: lit., “falling,” therefore possibly “in a trance.” However, this interpretation is uncertain.
 

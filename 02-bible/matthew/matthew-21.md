@@ -22,107 +22,107 @@ description: Matthew, Chapter 21
 
 **The Entry into Jerusalem.**
 
-1 When they drew near Jerusalem and came to Bethphage on the Mount of Olives, Jesus sent two disciples, ^matthew-21-1
+1. When they drew near Jerusalem and came to Bethphage on the Mount of Olives, Jesus sent two disciples, ^matthew-21-1
 
-2 saying to them, “Go into the village opposite you, and immediately you will find an ass tethered, and a colt with her. Untie them and bring them here to me. ^matthew-21-2
+2. saying to them, “Go into the village opposite you, and immediately you will find an ass tethered, and a colt with her. Untie them and bring them here to me. ^matthew-21-2
 
-3 And if anyone should say anything to you, reply, ‘The master has need of them.’ Then he will send them at once.” ^matthew-21-3
+3. And if anyone should say anything to you, reply, ‘The master has need of them.’ Then he will send them at once.” ^matthew-21-3
 
-4 This happened so that what had been spoken through the prophet might be fulfilled: ^matthew-21-4
+4. This happened so that what had been spoken through the prophet might be fulfilled: ^matthew-21-4
 
-5 “Say to daughter Zion,<br>‘Behold, your king comes to you,<br>meek and riding on an ass,<br>and on a colt, the foal of a beast of burden.’” ^matthew-21-5
+5. “Say to daughter Zion,<br>‘Behold, your king comes to you,<br>meek and riding on an ass,<br>and on a colt, the foal of a beast of burden.’” ^matthew-21-5
 
-6 The disciples went and did as Jesus had ordered them. ^matthew-21-6
+6. The disciples went and did as Jesus had ordered them. ^matthew-21-6
 
-7 They brought the ass and the colt and laid their cloaks over them, and he sat upon them. ^matthew-21-7
+7. They brought the ass and the colt and laid their cloaks over them, and he sat upon them. ^matthew-21-7
 
-8 The very large crowd spread their cloaks on the road, while others cut branches from the trees and strewed them on the road. ^matthew-21-8
+8. The very large crowd spread their cloaks on the road, while others cut branches from the trees and strewed them on the road. ^matthew-21-8
 
-9 The crowds preceding him and those following kept crying out and saying:<br>“Hosanna to the Son of David;<br>blessed is he who comes in the name of the Lord;<br>hosanna in the highest.” ^matthew-21-9
+9. The crowds preceding him and those following kept crying out and saying:<br>“Hosanna to the Son of David;<br>blessed is he who comes in the name of the Lord;<br>hosanna in the highest.” ^matthew-21-9
 
-10 And when he entered Jerusalem the whole city was shaken and asked, “Who is this?” ^matthew-21-10
+10. And when he entered Jerusalem the whole city was shaken and asked, “Who is this?” ^matthew-21-10
 
-11 And the crowds replied, “This is Jesus the prophet, from Nazareth in Galilee.” ^matthew-21-11
+11. And the crowds replied, “This is Jesus the prophet, from Nazareth in Galilee.” ^matthew-21-11
 
 **The Cleansing of the Temple.**
 
-12 Jesus entered the temple area and drove out all those engaged in selling and buying there. He overturned the tables of the money changers and the seats of those who were selling doves. ^matthew-21-12
+12. Jesus entered the temple area and drove out all those engaged in selling and buying there. He overturned the tables of the money changers and the seats of those who were selling doves. ^matthew-21-12
 
-13 And he said to them, “It is written:<br>‘My house shall be a house of prayer,’<br>but you are making it a den of thieves.” ^matthew-21-13
+13. And he said to them, “It is written:<br>‘My house shall be a house of prayer,’<br>but you are making it a den of thieves.” ^matthew-21-13
 
-14 The blind and the lame approached him in the temple area, and he cured them. ^matthew-21-14
+14. The blind and the lame approached him in the temple area, and he cured them. ^matthew-21-14
 
-15 When the chief priests and the scribes saw the wondrous things he was doing, and the children crying out in the temple area, “Hosanna to the Son of David,” they were indignant ^matthew-21-15
+15. When the chief priests and the scribes saw the wondrous things he was doing, and the children crying out in the temple area, “Hosanna to the Son of David,” they were indignant ^matthew-21-15
 
-16 and said to him, “Do you hear what they are saying?” Jesus said to them, “Yes; and have you never read the text, ‘Out of the mouths of infants and nurslings you have brought forth praise’?” ^matthew-21-16
+16. and said to him, “Do you hear what they are saying?” Jesus said to them, “Yes; and have you never read the text, ‘Out of the mouths of infants and nurslings you have brought forth praise’?” ^matthew-21-16
 
-17 And leaving them, he went out of the city to Bethany, and there he spent the night. ^matthew-21-17
+17. And leaving them, he went out of the city to Bethany, and there he spent the night. ^matthew-21-17
 
 **The Cursing of the Fig Tree.**
 
-18 When he was going back to the city in the morning, he was hungry. ^matthew-21-18
+18. When he was going back to the city in the morning, he was hungry. ^matthew-21-18
 
-19 Seeing a fig tree by the road, he went over to it, but found nothing on it except leaves. And he said to it, “May no fruit ever come from you again.” And immediately the fig tree withered. ^matthew-21-19
+19. Seeing a fig tree by the road, he went over to it, but found nothing on it except leaves. And he said to it, “May no fruit ever come from you again.” And immediately the fig tree withered. ^matthew-21-19
 
-20 When the disciples saw this, they were amazed and said, “How was it that the fig tree withered immediately?” ^matthew-21-20
+20. When the disciples saw this, they were amazed and said, “How was it that the fig tree withered immediately?” ^matthew-21-20
 
-21 Jesus said to them in reply, “Amen, I say to you, if you have faith and do not waver, not only will you do what has been done to the fig tree, but even if you say to this mountain, ‘Be lifted up and thrown into the sea,’ it will be done. ^matthew-21-21
+21. Jesus said to them in reply, “Amen, I say to you, if you have faith and do not waver, not only will you do what has been done to the fig tree, but even if you say to this mountain, ‘Be lifted up and thrown into the sea,’ it will be done. ^matthew-21-21
 
-22 Whatever you ask for in prayer with faith, you will receive.” ^matthew-21-22
+22. Whatever you ask for in prayer with faith, you will receive.” ^matthew-21-22
 
 **The Authority of Jesus Questioned.**
 
-23 When he had come into the temple area, the chief priests and the elders of the people approached him as he was teaching and said, “By what authority are you doing these things? And who gave you this authority?” ^matthew-21-23
+23. When he had come into the temple area, the chief priests and the elders of the people approached him as he was teaching and said, “By what authority are you doing these things? And who gave you this authority?” ^matthew-21-23
 
-24 Jesus said to them in reply, “I shall ask you one question, and if you answer it for me, then I shall tell you by what authority I do these things. ^matthew-21-24
+24. Jesus said to them in reply, “I shall ask you one question, and if you answer it for me, then I shall tell you by what authority I do these things. ^matthew-21-24
 
-25 Where was John’s baptism from? Was it of heavenly or of human origin?” They discussed this among themselves and said, “If we say ‘Of heavenly origin,’ he will say to us, ‘Then why did you not believe him?’ ^matthew-21-25
+25. Where was John’s baptism from? Was it of heavenly or of human origin?” They discussed this among themselves and said, “If we say ‘Of heavenly origin,’ he will say to us, ‘Then why did you not believe him?’ ^matthew-21-25
 
-26 But if we say, ‘Of human origin,’ we fear the crowd, for they all regard John as a prophet.” ^matthew-21-26
+26. But if we say, ‘Of human origin,’ we fear the crowd, for they all regard John as a prophet.” ^matthew-21-26
 
-27 So they said to Jesus in reply, “We do not know.” He himself said to them, “Neither shall I tell you by what authority I do these things. ^matthew-21-27
+27. So they said to Jesus in reply, “We do not know.” He himself said to them, “Neither shall I tell you by what authority I do these things. ^matthew-21-27
 
 **The Parable of the Two Sons.**
 
-28 “What is your opinion? A man had two sons. He came to the first and said, ‘Son, go out and work in the vineyard today.’ ^matthew-21-28
+28. “What is your opinion? A man had two sons. He came to the first and said, ‘Son, go out and work in the vineyard today.’ ^matthew-21-28
 
-29 He said in reply, ‘I will not,’ but afterwards he changed his mind and went. ^matthew-21-29
+29. He said in reply, ‘I will not,’ but afterwards he changed his mind and went. ^matthew-21-29
 
-30 The man came to the other son and gave the same order. He said in reply, ‘Yes, sir,’ but did not go. ^matthew-21-30
+30. The man came to the other son and gave the same order. He said in reply, ‘Yes, sir,’ but did not go. ^matthew-21-30
 
-31 Which of the two did his father’s will?” They answered, “The first.” Jesus said to them, “Amen, I say to you, tax collectors and prostitutes are entering the kingdom of God before you. ^matthew-21-31
+31. Which of the two did his father’s will?” They answered, “The first.” Jesus said to them, “Amen, I say to you, tax collectors and prostitutes are entering the kingdom of God before you. ^matthew-21-31
 
-32 When John came to you in the way of righteousness, you did not believe him; but tax collectors and prostitutes did. Yet even when you saw that, you did not later change your minds and believe him. ^matthew-21-32
+32. When John came to you in the way of righteousness, you did not believe him; but tax collectors and prostitutes did. Yet even when you saw that, you did not later change your minds and believe him. ^matthew-21-32
 
 **The Parable of the Tenants.**
 
-33 “Hear another parable. There was a landowner who planted a vineyard, put a hedge around it, dug a wine press in it, and built a tower. Then he leased it to tenants and went on a journey. ^matthew-21-33
+33. “Hear another parable. There was a landowner who planted a vineyard, put a hedge around it, dug a wine press in it, and built a tower. Then he leased it to tenants and went on a journey. ^matthew-21-33
 
-34 When vintage time drew near, he sent his servants to the tenants to obtain his produce. ^matthew-21-34
+34. When vintage time drew near, he sent his servants to the tenants to obtain his produce. ^matthew-21-34
 
-35 But the tenants seized the servants and one they beat, another they killed, and a third they stoned. ^matthew-21-35
+35. But the tenants seized the servants and one they beat, another they killed, and a third they stoned. ^matthew-21-35
 
-36 Again he sent other servants, more numerous than the first ones, but they treated them in the same way. ^matthew-21-36
+36. Again he sent other servants, more numerous than the first ones, but they treated them in the same way. ^matthew-21-36
 
-37 Finally, he sent his son to them, thinking, ‘They will respect my son.’ ^matthew-21-37
+37. Finally, he sent his son to them, thinking, ‘They will respect my son.’ ^matthew-21-37
 
-38 But when the tenants saw the son, they said to one another, ‘This is the heir. Come, let us kill him and acquire his inheritance.’ ^matthew-21-38
+38. But when the tenants saw the son, they said to one another, ‘This is the heir. Come, let us kill him and acquire his inheritance.’ ^matthew-21-38
 
-39 They seized him, threw him out of the vineyard, and killed him. ^matthew-21-39
+39. They seized him, threw him out of the vineyard, and killed him. ^matthew-21-39
 
-40 What will the owner of the vineyard do to those tenants when he comes?” ^matthew-21-40
+40. What will the owner of the vineyard do to those tenants when he comes?” ^matthew-21-40
 
-41 They answered him, “He will put those wretched men to a wretched death and lease his vineyard to other tenants who will give him the produce at the proper times.” ^matthew-21-41
+41. They answered him, “He will put those wretched men to a wretched death and lease his vineyard to other tenants who will give him the produce at the proper times.” ^matthew-21-41
 
-42 Jesus said to them, “Did you never read in the scriptures:<br>‘The stone that the builders rejected<br>has become the cornerstone;<br>by the Lord has this been done,<br>and it is wonderful in our eyes’? ^matthew-21-42
+42. Jesus said to them, “Did you never read in the scriptures:<br>‘The stone that the builders rejected<br>has become the cornerstone;<br>by the Lord has this been done,<br>and it is wonderful in our eyes’? ^matthew-21-42
 
-43 Therefore, I say to you, the kingdom of God will be taken away from you and given to a people that will produce its fruit. ^matthew-21-43
+43. Therefore, I say to you, the kingdom of God will be taken away from you and given to a people that will produce its fruit. ^matthew-21-43
 
-44 \[The one who falls on this stone will be dashed to pieces; and it will crush anyone on whom it falls.\]” ^matthew-21-44
+44. \[The one who falls on this stone will be dashed to pieces; and it will crush anyone on whom it falls.\]” ^matthew-21-44
 
-45 When the chief priests and the Pharisees heard his parables, they knew that he was speaking about them. ^matthew-21-45
+45. When the chief priests and the Pharisees heard his parables, they knew that he was speaking about them. ^matthew-21-45
 
-46 And although they were attempting to arrest him, they feared the crowds, for they regarded him as a prophet. ^matthew-21-46
+46. And although they were attempting to arrest him, they feared the crowds, for they regarded him as a prophet. ^matthew-21-46
 
 \* (21:1] – [11) Jesus’ coming to Jerusalem is in accordance with the divine will that he must go there (cf. ([[matthew-16|Mt 16]]:21]) to suffer, die, and be raised. He prepares for his entry into the city in such a way as to make it a fulfillment of the prophecy of [Zec 9:9] (([[matthew-21|Mt 21]]:2]) that emphasizes the humility of the king who comes (([[matthew-21|Mt 21]]:5]). That prophecy, absent from the Marcan parallel account (([[mark-11|Mk 11]]:1] – [11]) although found also in the Johannine account of the entry ([Jn 12:15]), is the center of the Matthean story. During the procession from Bethphage to Jerusalem, Jesus is acclaimed as the Davidic messianic king by the crowds who accompany him (([[matthew-21|Mt 21]]:9]). On his arrival the whole city was shaken, and to the inquiry of the amazed populace about Jesus’ identity the crowds with him reply that he is the prophet, from Nazareth in Galilee (([[matthew-21|Mt 21]]:10], [11]).
 

@@ -24,25 +24,25 @@ A psalm of the Korahites. A song.
 
 ### I
 
-1 His foundation is on holy mountains, ^psalm-87-1
+1. His foundation is on holy mountains, ^psalm-87-1
 
-2 The LORD loves the gates of Zion<br>more than any dwelling in Jacob. ^psalm-87-2
+2. The LORD loves the gates of Zion<br>more than any dwelling in Jacob. ^psalm-87-2
 
-3 Glorious things are said of you,<br>O city of God! ^psalm-87-3
+3. Glorious things are said of you,<br>O city of God! ^psalm-87-3
 
 *Selah*
 
 ### II
 
-4 Rahab and Babylon I count<br>among those who know me.<br>See, Philistia and Tyre, with Ethiopia,<br>“This one was born there.” ^psalm-87-4
+4. Rahab and Babylon I count<br>among those who know me.<br>See, Philistia and Tyre, with Ethiopia,<br>“This one was born there.” ^psalm-87-4
 
-5 And of Zion it will be said:<br>“Each one was born in it.”<br>The Most High will establish it; ^psalm-87-5
+5. And of Zion it will be said:<br>“Each one was born in it.”<br>The Most High will establish it; ^psalm-87-5
 
-6 the LORD notes in the register of the peoples<br>“This one was born there.” ^psalm-87-6
+6. the LORD notes in the register of the peoples<br>“This one was born there.” ^psalm-87-6
 
 *Selah*
 
-7 So singers and dancers:<br>“All my springs are in you.” ^psalm-87-7
+7. So singers and dancers:<br>“All my springs are in you.” ^psalm-87-7
 
 \* (Psalm 87) A song of Zion, like [Ps 46]; [48]; [76]; [132].
 

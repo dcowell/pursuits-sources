@@ -20,51 +20,51 @@ description: Isaiah, Chapter 57
 
 ## Chapter 57
 
-1 The just have perished,<br>but no one takes it to heart;<br>The steadfast are swept away,<br>while no one understands.<br>Yet the just are taken away from the presence of evil, ^isaiah-57-1
+1. The just have perished,<br>but no one takes it to heart;<br>The steadfast are swept away,<br>while no one understands.<br>Yet the just are taken away from the presence of evil, ^isaiah-57-1
 
-2 and enter into peace;<br>They rest upon their couches,<br>the sincere, who walk in integrity. ^isaiah-57-2
+2. and enter into peace;<br>They rest upon their couches,<br>the sincere, who walk in integrity. ^isaiah-57-2
 
 ### An Idolatrous People
 
-3 But you, draw near,<br>you children of a sorceress,<br>offspring of an adulterer and a prostitute! ^isaiah-57-3
+3. But you, draw near,<br>you children of a sorceress,<br>offspring of an adulterer and a prostitute! ^isaiah-57-3
 
-4 Against whom do you make sport,<br>against whom do you open wide your mouth,<br>and stick out your tongue?<br>Are you not rebellious children,<br>deceitful offspring— ^isaiah-57-4
+4. Against whom do you make sport,<br>against whom do you open wide your mouth,<br>and stick out your tongue?<br>Are you not rebellious children,<br>deceitful offspring— ^isaiah-57-4
 
-5 You who burn with lust among the oaks,<br>under every green tree;<br>You who immolate children in the wadies,<br>among the clefts of the rocks? ^isaiah-57-5
+5. You who burn with lust among the oaks,<br>under every green tree;<br>You who immolate children in the wadies,<br>among the clefts of the rocks? ^isaiah-57-5
 
-6 Among the smooth stones of the wadi is your portion,<br>they, they are your allotment;<br>Indeed, you poured out a drink offering to them,<br>and brought up grain offerings.<br>With these things, should I be appeased? ^isaiah-57-6
+6. Among the smooth stones of the wadi is your portion,<br>they, they are your allotment;<br>Indeed, you poured out a drink offering to them,<br>and brought up grain offerings.<br>With these things, should I be appeased? ^isaiah-57-6
 
-7 Upon a towering and lofty mountain<br>you set up your bed,<br>and there you went up to offer sacrifice. ^isaiah-57-7
+7. Upon a towering and lofty mountain<br>you set up your bed,<br>and there you went up to offer sacrifice. ^isaiah-57-7
 
-8 Behind the door and the doorpost<br>you set up your symbol.<br>Yes, deserting me, you carried up your bedding;<br>and spread it wide.<br>You entered an agreement with them,<br>you loved their couch, you gazed upon nakedness. ^isaiah-57-8
+8. Behind the door and the doorpost<br>you set up your symbol.<br>Yes, deserting me, you carried up your bedding;<br>and spread it wide.<br>You entered an agreement with them,<br>you loved their couch, you gazed upon nakedness. ^isaiah-57-8
 
-9 You approached the king with oil,<br>and multiplied your perfumes;<br>You sent your ambassadors far away,<br>down even to deepest Sheol. ^isaiah-57-9
+9. You approached the king with oil,<br>and multiplied your perfumes;<br>You sent your ambassadors far away,<br>down even to deepest Sheol. ^isaiah-57-9
 
-10 Though worn out with the length of your journey,<br>you never said, “It is hopeless”;<br>You found your strength revived,<br>and so you did not weaken. ^isaiah-57-10
+10. Though worn out with the length of your journey,<br>you never said, “It is hopeless”;<br>You found your strength revived,<br>and so you did not weaken. ^isaiah-57-10
 
-11 Whom did you dread and fear,<br>that you told lies,<br>And me you did not remember<br>nor take to heart?<br>Am I to keep silent and conceal,<br>while you show no fear of me? ^isaiah-57-11
+11. Whom did you dread and fear,<br>that you told lies,<br>And me you did not remember<br>nor take to heart?<br>Am I to keep silent and conceal,<br>while you show no fear of me? ^isaiah-57-11
 
-12 I will proclaim your justice<br>and your works;<br>but they shall not help you. ^isaiah-57-12
+12. I will proclaim your justice<br>and your works;<br>but they shall not help you. ^isaiah-57-12
 
-13 When you cry out,<br>let your collection of idols save you.<br>All these the wind shall carry off,<br>a mere breath shall bear them away;<br>But whoever takes refuge in me shall inherit the land,<br>and possess my holy mountain. ^isaiah-57-13
+13. When you cry out,<br>let your collection of idols save you.<br>All these the wind shall carry off,<br>a mere breath shall bear them away;<br>But whoever takes refuge in me shall inherit the land,<br>and possess my holy mountain. ^isaiah-57-13
 
 ### The Way to Peace for God’s People
 
-14 And I say:<br>Build up, build up, prepare the way,<br>remove every obstacle from my people’s way. ^isaiah-57-14
+14. And I say:<br>Build up, build up, prepare the way,<br>remove every obstacle from my people’s way. ^isaiah-57-14
 
-15 For thus says the high and lofty One,<br>the One who dwells forever, whose name is holy:<br>I dwell in a high and holy place,<br>but also with the contrite and lowly of spirit,<br>To revive the spirit of the lowly,<br>to revive the heart of the crushed. ^isaiah-57-15
+15. For thus says the high and lofty One,<br>the One who dwells forever, whose name is holy:<br>I dwell in a high and holy place,<br>but also with the contrite and lowly of spirit,<br>To revive the spirit of the lowly,<br>to revive the heart of the crushed. ^isaiah-57-15
 
-16 For I will not accuse forever,<br>nor always be angry;<br>For without me their spirit fails,<br>the life breath that I have given. ^isaiah-57-16
+16. For I will not accuse forever,<br>nor always be angry;<br>For without me their spirit fails,<br>the life breath that I have given. ^isaiah-57-16
 
-17 Because of their wicked avarice I grew angry;<br>I struck them, hiding myself from them in wrath.<br>But they turned back, following the way<br>of their own heart. ^isaiah-57-17
+17. Because of their wicked avarice I grew angry;<br>I struck them, hiding myself from them in wrath.<br>But they turned back, following the way<br>of their own heart. ^isaiah-57-17
 
-18 I saw their ways,<br>but I will heal them.<br>I will lead them and restore full comfort to them<br>and to those who mourn for them, ^isaiah-57-18
+18. I saw their ways,<br>but I will heal them.<br>I will lead them and restore full comfort to them<br>and to those who mourn for them, ^isaiah-57-18
 
-19 creating words of comfort.<br>Peace! Peace to those who are far and near,<br>says the LORD; and I will heal them. ^isaiah-57-19
+19. creating words of comfort.<br>Peace! Peace to those who are far and near,<br>says the LORD; and I will heal them. ^isaiah-57-19
 
-20 But the wicked are like the tossing sea<br>which cannot be still,<br>Its waters cast up mire and mud. ^isaiah-57-20
+20. But the wicked are like the tossing sea<br>which cannot be still,<br>Its waters cast up mire and mud. ^isaiah-57-20
 
-21 There is no peace for the wicked!<br>says my God. ^isaiah-57-21
+21. There is no peace for the wicked!<br>says my God. ^isaiah-57-21
 
 \* (57:2) Despite their sad fate, the just will ultimately attain peace (most likely in this world); cf. v. [13].
 

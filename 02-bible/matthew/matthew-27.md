@@ -22,155 +22,155 @@ description: Matthew, Chapter 27
 
 **Jesus Before Pilate.**
 
-1 When it was morning, all the chief priests and the elders of the people took counsel against Jesus to put him to death. ^matthew-27-1
+1. When it was morning, all the chief priests and the elders of the people took counsel against Jesus to put him to death. ^matthew-27-1
 
-2 They bound him, led him away, and handed him over to Pilate, the governor. ^matthew-27-2
+2. They bound him, led him away, and handed him over to Pilate, the governor. ^matthew-27-2
 
 **The Death of Judas.**
 
-3 Then Judas, his betrayer, seeing that Jesus had been condemned, deeply regretted what he had done. He returned the thirty pieces of silver to the chief priests and elders, ^matthew-27-3
+3. Then Judas, his betrayer, seeing that Jesus had been condemned, deeply regretted what he had done. He returned the thirty pieces of silver to the chief priests and elders, ^matthew-27-3
 
-4 saying, “I have sinned in betraying innocent blood.” They said, “What is that to us? Look to it yourself.” ^matthew-27-4
+4. saying, “I have sinned in betraying innocent blood.” They said, “What is that to us? Look to it yourself.” ^matthew-27-4
 
-5 Flinging the money into the temple, he departed and went off and hanged himself. ^matthew-27-5
+5. Flinging the money into the temple, he departed and went off and hanged himself. ^matthew-27-5
 
-6 The chief priests gathered up the money, but said, “It is not lawful to deposit this in the temple treasury, for it is the price of blood.” ^matthew-27-6
+6. The chief priests gathered up the money, but said, “It is not lawful to deposit this in the temple treasury, for it is the price of blood.” ^matthew-27-6
 
-7 After consultation, they used it to buy the potter’s field as a burial place for foreigners. ^matthew-27-7
+7. After consultation, they used it to buy the potter’s field as a burial place for foreigners. ^matthew-27-7
 
-8 That is why that field even today is called the Field of Blood. ^matthew-27-8
+8. That is why that field even today is called the Field of Blood. ^matthew-27-8
 
-9 Then was fulfilled what had been said through Jeremiah the prophet, “And they took the thirty pieces of silver, the value of a man with a price on his head, a price set by some of the Israelites, ^matthew-27-9
+9. Then was fulfilled what had been said through Jeremiah the prophet, “And they took the thirty pieces of silver, the value of a man with a price on his head, a price set by some of the Israelites, ^matthew-27-9
 
-10 and they paid it out for the potter’s field just as the Lord had commanded me.” ^matthew-27-10
+10. and they paid it out for the potter’s field just as the Lord had commanded me.” ^matthew-27-10
 
 **Jesus Questioned by Pilate.**
 
-11 Now Jesus stood before the governor, and he questioned him, “Are you the king of the Jews?” Jesus said, “You say so.” ^matthew-27-11
+11. Now Jesus stood before the governor, and he questioned him, “Are you the king of the Jews?” Jesus said, “You say so.” ^matthew-27-11
 
-12 And when he was accused by the chief priests and elders, he made no answer. ^matthew-27-12
+12. And when he was accused by the chief priests and elders, he made no answer. ^matthew-27-12
 
-13 Then Pilate said to him, “Do you not hear how many things they are testifying against you?” ^matthew-27-13
+13. Then Pilate said to him, “Do you not hear how many things they are testifying against you?” ^matthew-27-13
 
-14 But he did not answer him one word, so that the governor was greatly amazed. ^matthew-27-14
+14. But he did not answer him one word, so that the governor was greatly amazed. ^matthew-27-14
 
 **The Sentence of Death.**
 
-15 Now on the occasion of the feast the governor was accustomed to release to the crowd one prisoner whom they wished. ^matthew-27-15
+15. Now on the occasion of the feast the governor was accustomed to release to the crowd one prisoner whom they wished. ^matthew-27-15
 
-16 And at that time they had a notorious prisoner called \[Jesus\] Barabbas. ^matthew-27-16
+16. And at that time they had a notorious prisoner called \[Jesus\] Barabbas. ^matthew-27-16
 
-17 So when they had assembled, Pilate said to them, “Which one do you want me to release to you, \[Jesus\] Barabbas, or Jesus called Messiah?” ^matthew-27-17
+17. So when they had assembled, Pilate said to them, “Which one do you want me to release to you, \[Jesus\] Barabbas, or Jesus called Messiah?” ^matthew-27-17
 
-18 For he knew that it was out of envy that they had handed him over. ^matthew-27-18
+18. For he knew that it was out of envy that they had handed him over. ^matthew-27-18
 
-19 While he was still seated on the bench, his wife sent him a message, “Have nothing to do with that righteous man. I suffered much in a dream today because of him.” ^matthew-27-19
+19. While he was still seated on the bench, his wife sent him a message, “Have nothing to do with that righteous man. I suffered much in a dream today because of him.” ^matthew-27-19
 
-20 The chief priests and the elders persuaded the crowds to ask for Barabbas but to destroy Jesus. ^matthew-27-20
+20. The chief priests and the elders persuaded the crowds to ask for Barabbas but to destroy Jesus. ^matthew-27-20
 
-21 The governor said to them in reply, “Which of the two do you want me to release to you?” They answered, “Barabbas!” ^matthew-27-21
+21. The governor said to them in reply, “Which of the two do you want me to release to you?” They answered, “Barabbas!” ^matthew-27-21
 
-22 Pilate said to them, “Then what shall I do with Jesus called Messiah?” They all said, “Let him be crucified!” ^matthew-27-22
+22. Pilate said to them, “Then what shall I do with Jesus called Messiah?” They all said, “Let him be crucified!” ^matthew-27-22
 
-23 But he said, “Why? What evil has he done?” They only shouted the louder, “Let him be crucified!” ^matthew-27-23
+23. But he said, “Why? What evil has he done?” They only shouted the louder, “Let him be crucified!” ^matthew-27-23
 
-24 When Pilate saw that he was not succeeding at all, but that a riot was breaking out instead, he took water and washed his hands in the sight of the crowd, saying, “I am innocent of this man’s blood. Look to it yourselves.” ^matthew-27-24
+24. When Pilate saw that he was not succeeding at all, but that a riot was breaking out instead, he took water and washed his hands in the sight of the crowd, saying, “I am innocent of this man’s blood. Look to it yourselves.” ^matthew-27-24
 
-25 And the whole people said in reply, “His blood be upon us and upon our children.” ^matthew-27-25
+25. And the whole people said in reply, “His blood be upon us and upon our children.” ^matthew-27-25
 
-26 Then he released Barabbas to them, but after he had Jesus scourged, he handed him over to be crucified. ^matthew-27-26
+26. Then he released Barabbas to them, but after he had Jesus scourged, he handed him over to be crucified. ^matthew-27-26
 
 **Mockery by the Soldiers.**
 
-27 Then the soldiers of the governor took Jesus inside the praetorium and gathered the whole cohort around him. ^matthew-27-27
+27. Then the soldiers of the governor took Jesus inside the praetorium and gathered the whole cohort around him. ^matthew-27-27
 
-28 They stripped off his clothes and threw a scarlet military cloak about him. ^matthew-27-28
+28. They stripped off his clothes and threw a scarlet military cloak about him. ^matthew-27-28
 
-29 Weaving a crown out of thorns, they placed it on his head, and a reed in his right hand. And kneeling before him, they mocked him, saying, “Hail, King of the Jews!” ^matthew-27-29
+29. Weaving a crown out of thorns, they placed it on his head, and a reed in his right hand. And kneeling before him, they mocked him, saying, “Hail, King of the Jews!” ^matthew-27-29
 
-30 They spat upon him and took the reed and kept striking him on the head. ^matthew-27-30
+30. They spat upon him and took the reed and kept striking him on the head. ^matthew-27-30
 
-31 And when they had mocked him, they stripped him of the cloak, dressed him in his own clothes, and led him off to crucify him. ^matthew-27-31
+31. And when they had mocked him, they stripped him of the cloak, dressed him in his own clothes, and led him off to crucify him. ^matthew-27-31
 
 **The Way of the Cross.**
 
-32 As they were going out, they met a Cyrenian named Simon; this man they pressed into service to carry his cross. ^matthew-27-32
+32. As they were going out, they met a Cyrenian named Simon; this man they pressed into service to carry his cross. ^matthew-27-32
 
 **The Crucifixion.**
 
-33 And when they came to a place called Golgotha (which means Place of the Skull), ^matthew-27-33
+33. And when they came to a place called Golgotha (which means Place of the Skull), ^matthew-27-33
 
-34 they gave Jesus wine to drink mixed with gall. But when he had tasted it, he refused to drink. ^matthew-27-34
+34. they gave Jesus wine to drink mixed with gall. But when he had tasted it, he refused to drink. ^matthew-27-34
 
-35 After they had crucified him, they divided his garments by casting lots; ^matthew-27-35
+35. After they had crucified him, they divided his garments by casting lots; ^matthew-27-35
 
-36 then they sat down and kept watch over him there. ^matthew-27-36
+36. then they sat down and kept watch over him there. ^matthew-27-36
 
-37 And they placed over his head the written charge against him: This is Jesus, the King of the Jews. ^matthew-27-37
+37. And they placed over his head the written charge against him: This is Jesus, the King of the Jews. ^matthew-27-37
 
-38 Two revolutionaries were crucified with him, one on his right and the other on his left. ^matthew-27-38
+38. Two revolutionaries were crucified with him, one on his right and the other on his left. ^matthew-27-38
 
-39 Those passing by reviled him, shaking their heads ^matthew-27-39
+39. Those passing by reviled him, shaking their heads ^matthew-27-39
 
-40 and saying, “You who would destroy the temple and rebuild it in three days, save yourself, if you are the Son of God, \[and\] come down from the cross!” ^matthew-27-40
+40. and saying, “You who would destroy the temple and rebuild it in three days, save yourself, if you are the Son of God, \[and\] come down from the cross!” ^matthew-27-40
 
-41 Likewise the chief priests with the scribes and elders mocked him and said, ^matthew-27-41
+41. Likewise the chief priests with the scribes and elders mocked him and said, ^matthew-27-41
 
-42 “He saved others; he cannot save himself. So he is the king of Israel! Let him come down from the cross now, and we will believe in him. ^matthew-27-42
+42. “He saved others; he cannot save himself. So he is the king of Israel! Let him come down from the cross now, and we will believe in him. ^matthew-27-42
 
-43 He trusted in God; let him deliver him now if he wants him. For he said, ‘I am the Son of God.’” ^matthew-27-43
+43. He trusted in God; let him deliver him now if he wants him. For he said, ‘I am the Son of God.’” ^matthew-27-43
 
-44 The revolutionaries who were crucified with him also kept abusing him in the same way. ^matthew-27-44
+44. The revolutionaries who were crucified with him also kept abusing him in the same way. ^matthew-27-44
 
 **The Death of Jesus.**
 
-45 From noon onward, darkness came over the whole land until three in the afternoon. ^matthew-27-45
+45. From noon onward, darkness came over the whole land until three in the afternoon. ^matthew-27-45
 
-46 And about three o’clock Jesus cried out in a loud voice, “*Eli, Eli, lema sabachthani?*” which means, “My God, my God, why have you forsaken me?” ^matthew-27-46
+46. And about three o’clock Jesus cried out in a loud voice, “*Eli, Eli, lema sabachthani?*” which means, “My God, my God, why have you forsaken me?” ^matthew-27-46
 
-47 Some of the bystanders who heard it said, “This one is calling for Elijah.” ^matthew-27-47
+47. Some of the bystanders who heard it said, “This one is calling for Elijah.” ^matthew-27-47
 
-48 Immediately one of them ran to get a sponge; he soaked it in wine, and putting it on a reed, gave it to him to drink. ^matthew-27-48
+48. Immediately one of them ran to get a sponge; he soaked it in wine, and putting it on a reed, gave it to him to drink. ^matthew-27-48
 
-49 But the rest said, “Wait, let us see if Elijah comes to save him.” ^matthew-27-49
+49. But the rest said, “Wait, let us see if Elijah comes to save him.” ^matthew-27-49
 
-50 But Jesus cried out again in a loud voice, and gave up his spirit. ^matthew-27-50
+50. But Jesus cried out again in a loud voice, and gave up his spirit. ^matthew-27-50
 
-51 And behold, the veil of the sanctuary was torn in two from top to bottom. The earth quaked, rocks were split, ^matthew-27-51
+51. And behold, the veil of the sanctuary was torn in two from top to bottom. The earth quaked, rocks were split, ^matthew-27-51
 
-52 tombs were opened, and the bodies of many saints who had fallen asleep were raised. ^matthew-27-52
+52. tombs were opened, and the bodies of many saints who had fallen asleep were raised. ^matthew-27-52
 
-53 And coming forth from their tombs after his resurrection, they entered the holy city and appeared to many. ^matthew-27-53
+53. And coming forth from their tombs after his resurrection, they entered the holy city and appeared to many. ^matthew-27-53
 
-54 The centurion and the men with him who were keeping watch over Jesus feared greatly when they saw the earthquake and all that was happening, and they said, “Truly, this was the Son of God!” ^matthew-27-54
+54. The centurion and the men with him who were keeping watch over Jesus feared greatly when they saw the earthquake and all that was happening, and they said, “Truly, this was the Son of God!” ^matthew-27-54
 
-55 There were many women there, looking on from a distance, who had followed Jesus from Galilee, ministering to him. ^matthew-27-55
+55. There were many women there, looking on from a distance, who had followed Jesus from Galilee, ministering to him. ^matthew-27-55
 
-56 Among them were Mary Magdalene and Mary the mother of James and Joseph, and the mother of the sons of Zebedee. ^matthew-27-56
+56. Among them were Mary Magdalene and Mary the mother of James and Joseph, and the mother of the sons of Zebedee. ^matthew-27-56
 
 **The Burial of Jesus.**
 
-57 When it was evening, there came a rich man from Arimathea named Joseph, who was himself a disciple of Jesus. ^matthew-27-57
+57. When it was evening, there came a rich man from Arimathea named Joseph, who was himself a disciple of Jesus. ^matthew-27-57
 
-58 He went to Pilate and asked for the body of Jesus; then Pilate ordered it to be handed over. ^matthew-27-58
+58. He went to Pilate and asked for the body of Jesus; then Pilate ordered it to be handed over. ^matthew-27-58
 
-59 Taking the body, Joseph wrapped it \[in\] clean linen ^matthew-27-59
+59. Taking the body, Joseph wrapped it \[in\] clean linen ^matthew-27-59
 
-60 and laid it in his new tomb that he had hewn in the rock. Then he rolled a huge stone across the entrance to the tomb and departed. ^matthew-27-60
+60. and laid it in his new tomb that he had hewn in the rock. Then he rolled a huge stone across the entrance to the tomb and departed. ^matthew-27-60
 
-61 But Mary Magdalene and the other Mary remained sitting there, facing the tomb. ^matthew-27-61
+61. But Mary Magdalene and the other Mary remained sitting there, facing the tomb. ^matthew-27-61
 
 **The Guard at the Tomb.**
 
-62 The next day, the one following the day of preparation, the chief priests and the Pharisees gathered before Pilate ^matthew-27-62
+62. The next day, the one following the day of preparation, the chief priests and the Pharisees gathered before Pilate ^matthew-27-62
 
-63 and said, “Sir, we remember that this impostor while still alive said, ‘After three days I will be raised up.’ ^matthew-27-63
+63. and said, “Sir, we remember that this impostor while still alive said, ‘After three days I will be raised up.’ ^matthew-27-63
 
-64 Give orders, then, that the grave be secured until the third day, lest his disciples come and steal him and say to the people, ‘He has been raised from the dead.’ This last imposture would be worse than the first.” ^matthew-27-64
+64. Give orders, then, that the grave be secured until the third day, lest his disciples come and steal him and say to the people, ‘He has been raised from the dead.’ This last imposture would be worse than the first.” ^matthew-27-64
 
-65 Pilate said to them, “The guard is yours; go secure it as best you can.” ^matthew-27-65
+65. Pilate said to them, “The guard is yours; go secure it as best you can.” ^matthew-27-65
 
-66 So they went and secured the tomb by fixing a seal to the stone and setting the guard. ^matthew-27-66
+66. So they went and secured the tomb by fixing a seal to the stone and setting the guard. ^matthew-27-66
 
 \* (27:1] – [31) Cf. ([[mark-15|Mk 15]]:1] – [20]. Matthew’s account of the Roman trial before Pilate is introduced by a consultation of the Sanhedrin after which Jesus is handed over to…the governor (([[matthew-27|Mt 27]]:1] – [2]). Matthew follows his Marcan source closely but adds some material that is peculiar to him, the death of Judas (([[matthew-27|Mt 27]]:3] – [10]), possibly the name Jesus as the name of Barabbas also (([[matthew-27|Mt 27]]:16] – [17]), the intervention of Pilate’s wife (([[matthew-27|Mt 27]]:19]), Pilate’s washing his hands in token of his disclaiming responsibility for Jesus’ death (([[matthew-27|Mt 27]]:24]), and the assuming of that responsibility by the whole people (([[matthew-27|Mt 27]]:25]).
 

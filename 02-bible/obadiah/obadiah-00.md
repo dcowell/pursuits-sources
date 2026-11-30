@@ -28,9 +28,9 @@ The prophecy is a bitter cry for vengeance against Edom for its pride and its cr
 
 The book may be divided as follows:
 
-1 Edom’s Fall Decreed ([1] – [7]) ^obadiah-00-1
-2 Edom’s Betrayal of Judah ([8] – [14]) ^obadiah-00-2
-3 Edom’s Fall and Judah’s Restoration ([15] – [21]) ^obadiah-00-3
+1. Edom’s Fall Decreed ([1] – [7]) ^obadiah-00-1
+2. Edom’s Betrayal of Judah ([8] – [14]) ^obadiah-00-2
+3. Edom’s Fall and Judah’s Restoration ([15] – [21]) ^obadiah-00-3
 
 ---
 

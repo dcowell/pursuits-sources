@@ -20,115 +20,115 @@ description: John, Chapter 1
 
 ## Chapter 1
 
-1 In the beginning was the Word,<br>and the Word was with God,<br>and the Word was God. ^john-01-1
+1. In the beginning was the Word,<br>and the Word was with God,<br>and the Word was God. ^john-01-1
 
-2 He was in the beginning with God. ^john-01-2
+2. He was in the beginning with God. ^john-01-2
 
-3 All things came to be through him,<br>and without him nothing came to be.<br>What came to be ^john-01-3
+3. All things came to be through him,<br>and without him nothing came to be.<br>What came to be ^john-01-3
 
-4 through him was life,<br>and this life was the light of the human race; ^john-01-4
+4. through him was life,<br>and this life was the light of the human race; ^john-01-4
 
-5 the light shines in the darkness,<br>and the darkness has not overcome it. ^john-01-5
+5. the light shines in the darkness,<br>and the darkness has not overcome it. ^john-01-5
 
-6 A man named John was sent from God. ^john-01-6
+6. A man named John was sent from God. ^john-01-6
 
-7 He came for testimony, to testify to the light, so that all might believe through him. ^john-01-7
+7. He came for testimony, to testify to the light, so that all might believe through him. ^john-01-7
 
-8 He was not the light, but came to testify to the light. ^john-01-8
+8. He was not the light, but came to testify to the light. ^john-01-8
 
-9 The true light, which enlightens everyone, was coming into the world. ^john-01-9
+9. The true light, which enlightens everyone, was coming into the world. ^john-01-9
 
-10 He was in the world,<br>and the world came to be through him,<br>but the world did not know him. ^john-01-10
+10. He was in the world,<br>and the world came to be through him,<br>but the world did not know him. ^john-01-10
 
-11 He came to what was his own,<br>but his own people did not accept him. ^john-01-11
+11. He came to what was his own,<br>but his own people did not accept him. ^john-01-11
 
-12 But to those who did accept him he gave power to become children of God, to those who believe in his name, ^john-01-12
+12. But to those who did accept him he gave power to become children of God, to those who believe in his name, ^john-01-12
 
-13 who were born not by natural generation nor by human choice nor by a man’s decision but of God. ^john-01-13
+13. who were born not by natural generation nor by human choice nor by a man’s decision but of God. ^john-01-13
 
-14 And the Word became flesh<br>and made his dwelling among us,<br>and we saw his glory,<br>the glory as of the Father’s only Son,<br>full of grace and truth. ^john-01-14
+14. And the Word became flesh<br>and made his dwelling among us,<br>and we saw his glory,<br>the glory as of the Father’s only Son,<br>full of grace and truth. ^john-01-14
 
-15 John testified to him and cried out, saying, “This was he of whom I said, ‘The one who is coming after me ranks ahead of me because he existed before me.’” ^john-01-15
+15. John testified to him and cried out, saying, “This was he of whom I said, ‘The one who is coming after me ranks ahead of me because he existed before me.’” ^john-01-15
 
-16 From his fullness we have all received, grace in place of grace, ^john-01-16
+16. From his fullness we have all received, grace in place of grace, ^john-01-16
 
-17 because while the law was given through Moses, grace and truth came through Jesus Christ. ^john-01-17
+17. because while the law was given through Moses, grace and truth came through Jesus Christ. ^john-01-17
 
-18 No one has ever seen God. The only Son, God, who is at the Father’s side, has revealed him. ^john-01-18
+18. No one has ever seen God. The only Son, God, who is at the Father’s side, has revealed him. ^john-01-18
 
 # Ii. the Book of Signs
 
 **John the Baptist’s Testimony to Himself.**
 
-19 And this is the testimony of John. When the Jews from Jerusalem sent priests and Levites \[to him\] to ask him, “Who are you?” ^john-01-19
+19. And this is the testimony of John. When the Jews from Jerusalem sent priests and Levites \[to him\] to ask him, “Who are you?” ^john-01-19
 
-20 he admitted and did not deny it, but admitted, “I am not the Messiah.” ^john-01-20
+20. he admitted and did not deny it, but admitted, “I am not the Messiah.” ^john-01-20
 
-21 So they asked him, “What are you then? Are you Elijah?” And he said, “I am not.” “Are you the Prophet?” He answered, “No.” ^john-01-21
+21. So they asked him, “What are you then? Are you Elijah?” And he said, “I am not.” “Are you the Prophet?” He answered, “No.” ^john-01-21
 
-22 So they said to him, “Who are you, so we can give an answer to those who sent us? What do you have to say for yourself?” ^john-01-22
+22. So they said to him, “Who are you, so we can give an answer to those who sent us? What do you have to say for yourself?” ^john-01-22
 
-23 He said:<br>“I am ‘the voice of one crying out in the desert,<br>“Make straight the way of the Lord,”’<br>as Isaiah the prophet said.” ^john-01-23
+23. He said:<br>“I am ‘the voice of one crying out in the desert,<br>“Make straight the way of the Lord,”’<br>as Isaiah the prophet said.” ^john-01-23
 
-24 Some Pharisees were also sent. ^john-01-24
+24. Some Pharisees were also sent. ^john-01-24
 
-25 They asked him, “Why then do you baptize if you are not the Messiah or Elijah or the Prophet?” ^john-01-25
+25. They asked him, “Why then do you baptize if you are not the Messiah or Elijah or the Prophet?” ^john-01-25
 
-26 John answered them, “I baptize with water; but there is one among you whom you do not recognize, ^john-01-26
+26. John answered them, “I baptize with water; but there is one among you whom you do not recognize, ^john-01-26
 
-27 the one who is coming after me, whose sandal strap I am not worthy to untie.” ^john-01-27
+27. the one who is coming after me, whose sandal strap I am not worthy to untie.” ^john-01-27
 
-28 This happened in Bethany across the Jordan, where John was baptizing. ^john-01-28
+28. This happened in Bethany across the Jordan, where John was baptizing. ^john-01-28
 
 **John the Baptist’s Testimony to Jesus.**
 
-29 The next day he saw Jesus coming toward him and said, “Behold, the Lamb of God, who takes away the sin of the world. ^john-01-29
+29. The next day he saw Jesus coming toward him and said, “Behold, the Lamb of God, who takes away the sin of the world. ^john-01-29
 
-30 He is the one of whom I said, ‘A man is coming after me who ranks ahead of me because he existed before me.’ ^john-01-30
+30. He is the one of whom I said, ‘A man is coming after me who ranks ahead of me because he existed before me.’ ^john-01-30
 
-31 I did not know him, but the reason why I came baptizing with water was that he might be made known to Israel.” ^john-01-31
+31. I did not know him, but the reason why I came baptizing with water was that he might be made known to Israel.” ^john-01-31
 
-32 John testified further, saying, “I saw the Spirit come down like a dove from the sky and remain upon him. ^john-01-32
+32. John testified further, saying, “I saw the Spirit come down like a dove from the sky and remain upon him. ^john-01-32
 
-33 I did not know him, but the one who sent me to baptize with water told me, ‘On whomever you see the Spirit come down and remain, he is the one who will baptize with the holy Spirit.’ ^john-01-33
+33. I did not know him, but the one who sent me to baptize with water told me, ‘On whomever you see the Spirit come down and remain, he is the one who will baptize with the holy Spirit.’ ^john-01-33
 
-34 Now I have seen and testified that he is the Son of God.” ^john-01-34
+34. Now I have seen and testified that he is the Son of God.” ^john-01-34
 
 **The First Disciples.**
 
-35 The next day John was there again with two of his disciples, ^john-01-35
+35. The next day John was there again with two of his disciples, ^john-01-35
 
-36 and as he watched Jesus walk by, he said, “Behold, the Lamb of God.” ^john-01-36
+36. and as he watched Jesus walk by, he said, “Behold, the Lamb of God.” ^john-01-36
 
-37 The two disciples heard what he said and followed Jesus. ^john-01-37
+37. The two disciples heard what he said and followed Jesus. ^john-01-37
 
-38 Jesus turned and saw them following him and said to them, “What are you looking for?” They said to him, “Rabbi” (which translated means Teacher), “where are you staying?” ^john-01-38
+38. Jesus turned and saw them following him and said to them, “What are you looking for?” They said to him, “Rabbi” (which translated means Teacher), “where are you staying?” ^john-01-38
 
-39 He said to them, “Come, and you will see.” So they went and saw where he was staying, and they stayed with him that day. It was about four in the afternoon. ^john-01-39
+39. He said to them, “Come, and you will see.” So they went and saw where he was staying, and they stayed with him that day. It was about four in the afternoon. ^john-01-39
 
-40 Andrew, the brother of Simon Peter, was one of the two who heard John and followed Jesus. ^john-01-40
+40. Andrew, the brother of Simon Peter, was one of the two who heard John and followed Jesus. ^john-01-40
 
-41 He first found his own brother Simon and told him, “We have found the Messiah” (which is translated Anointed). ^john-01-41
+41. He first found his own brother Simon and told him, “We have found the Messiah” (which is translated Anointed). ^john-01-41
 
-42 Then he brought him to Jesus. Jesus looked at him and said, “You are Simon the son of John; you will be called Cephas” (which is translated Peter). ^john-01-42
+42. Then he brought him to Jesus. Jesus looked at him and said, “You are Simon the son of John; you will be called Cephas” (which is translated Peter). ^john-01-42
 
-43 The next day he* decided to go to Galilee, and he found Philip. And Jesus said to him, “Follow me.” ^john-01-43
+43. The next day he* decided to go to Galilee, and he found Philip. And Jesus said to him, “Follow me.” ^john-01-43
 
-44 Now Philip was from Bethsaida, the town of Andrew and Peter. ^john-01-44
+44. Now Philip was from Bethsaida, the town of Andrew and Peter. ^john-01-44
 
-45 Philip found Nathanael and told him, “We have found the one about whom Moses wrote in the law, and also the prophets, Jesus, son of Joseph, from Nazareth.” ^john-01-45
+45. Philip found Nathanael and told him, “We have found the one about whom Moses wrote in the law, and also the prophets, Jesus, son of Joseph, from Nazareth.” ^john-01-45
 
-46 But Nathanael said to him, “Can anything good come from Nazareth?” Philip said to him, “Come and see.” ^john-01-46
+46. But Nathanael said to him, “Can anything good come from Nazareth?” Philip said to him, “Come and see.” ^john-01-46
 
-47 Jesus saw Nathanael coming toward him and said of him, “Here is a true Israelite. There is no duplicity in him.” ^john-01-47
+47. Jesus saw Nathanael coming toward him and said of him, “Here is a true Israelite. There is no duplicity in him.” ^john-01-47
 
-48 Nathanael said to him, “How do you know me?” Jesus answered and said to him, “Before Philip called you, I saw you under the fig tree.” ^john-01-48
+48. Nathanael said to him, “How do you know me?” Jesus answered and said to him, “Before Philip called you, I saw you under the fig tree.” ^john-01-48
 
-49 Nathanael answered him, “Rabbi, you are the Son of God; you are the King of Israel.” ^john-01-49
+49. Nathanael answered him, “Rabbi, you are the Son of God; you are the King of Israel.” ^john-01-49
 
-50 Jesus answered and said to him, “Do you believe because I told you that I saw you under the fig tree? You will see greater things than this.” ^john-01-50
+50. Jesus answered and said to him, “Do you believe because I told you that I saw you under the fig tree? You will see greater things than this.” ^john-01-50
 
-51 And he said to him, “Amen, amen, I say to you, you will see the sky opened and the angels of God ascending and descending on the Son of Man.” ^john-01-51
+51. And he said to him, “Amen, amen, I say to you, you will see the sky opened and the angels of God ascending and descending on the Son of Man.” ^john-01-51
 
 \* (1:1] – [18) The prologue states the main themes of the gospel: life, light, truth, the world, testimony, and the preexistence of Jesus Christ, the incarnate *Logos*, who reveals God the Father. In origin, it was probably an early Christian hymn. Its closest parallel is in other christological hymns, [Col 1:15] – [20] and [Phil 2:6] – [11]. Its core (([[john-01|Jn 1]]:1] – [5], [10] – [11], [14]) is poetic in structure, with short phrases linked by “staircase parallelism,” in which the last word of one phrase becomes the first word of the next. Prose inserts (at least ([[john-01|Jn 1]]:6] – [8], [15]) deal with John the Baptist.
 

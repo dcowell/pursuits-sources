@@ -22,49 +22,49 @@ description: 1 Peter, Chapter 4
 
 **Christian Restraint.**
 
-1 Therefore, since Christ suffered in the flesh, arm yourselves also with the same attitude (for whoever suffers in the flesh has broken with sin), ^1-peter-04-1
+1. Therefore, since Christ suffered in the flesh, arm yourselves also with the same attitude (for whoever suffers in the flesh has broken with sin), ^1-peter-04-1
 
-2 so as not to spend what remains of one’s life in the flesh on human desires, but on the will of God. ^1-peter-04-2
+2. so as not to spend what remains of one’s life in the flesh on human desires, but on the will of God. ^1-peter-04-2
 
-3 For the time that has passed is sufficient for doing what the Gentiles like to do: living in debauchery, evil desires, drunkenness, orgies, carousing, and wanton idolatry. ^1-peter-04-3
+3. For the time that has passed is sufficient for doing what the Gentiles like to do: living in debauchery, evil desires, drunkenness, orgies, carousing, and wanton idolatry. ^1-peter-04-3
 
-4 They are surprised that you do not plunge into the same swamp of profligacy, and they vilify you; ^1-peter-04-4
+4. They are surprised that you do not plunge into the same swamp of profligacy, and they vilify you; ^1-peter-04-4
 
-5 but they will give an account to him who stands ready to judge the living and the dead. ^1-peter-04-5
+5. but they will give an account to him who stands ready to judge the living and the dead. ^1-peter-04-5
 
-6 For this is why the gospel was preached even to the dead that, though condemned in the flesh in human estimation, they might live in the spirit in the estimation of God. ^1-peter-04-6
+6. For this is why the gospel was preached even to the dead that, though condemned in the flesh in human estimation, they might live in the spirit in the estimation of God. ^1-peter-04-6
 
 **Christian Charity.**
 
-7 The end of all things is at hand. Therefore, be serious and sober for prayers. ^1-peter-04-7
+7. The end of all things is at hand. Therefore, be serious and sober for prayers. ^1-peter-04-7
 
-8 Above all, let your love for one another be intense, because love covers a multitude of sins. ^1-peter-04-8
+8. Above all, let your love for one another be intense, because love covers a multitude of sins. ^1-peter-04-8
 
-9 Be hospitable to one another without complaining. ^1-peter-04-9
+9. Be hospitable to one another without complaining. ^1-peter-04-9
 
-10 As each one has received a gift, use it to serve one another as good stewards of God’s varied grace. ^1-peter-04-10
+10. As each one has received a gift, use it to serve one another as good stewards of God’s varied grace. ^1-peter-04-10
 
-11 Whoever preaches, let it be with the words of God; whoever serves, let it be with the strength that God supplies, so that in all things God may be glorified through Jesus Christ, to whom belong glory and dominion forever and ever. Amen. ^1-peter-04-11
+11. Whoever preaches, let it be with the words of God; whoever serves, let it be with the strength that God supplies, so that in all things God may be glorified through Jesus Christ, to whom belong glory and dominion forever and ever. Amen. ^1-peter-04-11
 
 # Iv. Advice to the Persecuted
 
 **Trial of Persecution.**
 
-12 Beloved, do not be surprised that a trial by fire is occurring among you, as if something strange were happening to you. ^1-peter-04-12
+12. Beloved, do not be surprised that a trial by fire is occurring among you, as if something strange were happening to you. ^1-peter-04-12
 
-13 But rejoice to the extent that you share in the sufferings of Christ, so that when his glory is revealed you may also rejoice exultantly. ^1-peter-04-13
+13. But rejoice to the extent that you share in the sufferings of Christ, so that when his glory is revealed you may also rejoice exultantly. ^1-peter-04-13
 
-14 If you are insulted for the name of Christ, blessed are you, for the Spirit of glory and of God rests upon you. ^1-peter-04-14
+14. If you are insulted for the name of Christ, blessed are you, for the Spirit of glory and of God rests upon you. ^1-peter-04-14
 
-15 But let no one among you be made to suffer as a murderer, a thief, an evildoer, or as an intriguer. ^1-peter-04-15
+15. But let no one among you be made to suffer as a murderer, a thief, an evildoer, or as an intriguer. ^1-peter-04-15
 
-16 But whoever is made to suffer as a Christian should not be ashamed but glorify God because of the name. ^1-peter-04-16
+16. But whoever is made to suffer as a Christian should not be ashamed but glorify God because of the name. ^1-peter-04-16
 
-17 For it is time for the judgment to begin with the household of God; if it begins with us, how will it end for those who fail to obey the gospel of God? ^1-peter-04-17
+17. For it is time for the judgment to begin with the household of God; if it begins with us, how will it end for those who fail to obey the gospel of God? ^1-peter-04-17
 
-18 “And if the righteous one is barely saved, where will the godless and the sinner appear?” ^1-peter-04-18
+18. “And if the righteous one is barely saved, where will the godless and the sinner appear?” ^1-peter-04-18
 
-19 As a result, those who suffer in accord with God’s will hand their souls over to a faithful creator as they do good. ^1-peter-04-19
+19. As a result, those who suffer in accord with God’s will hand their souls over to a faithful creator as they do good. ^1-peter-04-19
 
 \* (4:1] – [6) Willingness to suffer with Christ equips the Christian with the power to conquer sin ([1]). Christ is here portrayed as the judge to whom those guilty of pagan vices must render an account ([1 Pt 4:5]; cf. [Jn 5:22] – [27]; ([[acts-of-the-apostles-10|Acts 10]]:42]; [2 Tm 4:1]).
 

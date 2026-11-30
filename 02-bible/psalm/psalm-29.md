@@ -24,31 +24,31 @@ A psalm of David.
 
 ### I
 
-1 Give to the LORD, you sons of God,<br>give to the LORD glory and might; ^psalm-29-1
+1. Give to the LORD, you sons of God,<br>give to the LORD glory and might; ^psalm-29-1
 
-2 Give to the LORD the glory due his name.<br>Bow down before the LORD’s holy splendor! ^psalm-29-2
+2. Give to the LORD the glory due his name.<br>Bow down before the LORD’s holy splendor! ^psalm-29-2
 
 ### II
 
-3 The voice of the LORD is over the waters;<br>the God of glory thunders,<br>the LORD, over the mighty waters. ^psalm-29-3
+3. The voice of the LORD is over the waters;<br>the God of glory thunders,<br>the LORD, over the mighty waters. ^psalm-29-3
 
-4 The voice of the LORD is power;<br>the voice of the LORD is splendor. ^psalm-29-4
+4. The voice of the LORD is power;<br>the voice of the LORD is splendor. ^psalm-29-4
 
-5 The voice of the LORD cracks the cedars;<br>the LORD splinters the cedars of Lebanon, ^psalm-29-5
+5. The voice of the LORD cracks the cedars;<br>the LORD splinters the cedars of Lebanon, ^psalm-29-5
 
-6 Makes Lebanon leap like a calf,<br>and Sirion like a young bull. ^psalm-29-6
+6. Makes Lebanon leap like a calf,<br>and Sirion like a young bull. ^psalm-29-6
 
-7 The voice of the LORD strikes with fiery flame; ^psalm-29-7
+7. The voice of the LORD strikes with fiery flame; ^psalm-29-7
 
-8 the voice of the LORD shakes the desert;<br>the LORD shakes the desert of Kadesh. ^psalm-29-8
+8. the voice of the LORD shakes the desert;<br>the LORD shakes the desert of Kadesh. ^psalm-29-8
 
-9 The voice of the LORD makes the deer dance<br>and strips the forests bare.<br>All in his Temple say, “Glory!” ^psalm-29-9
+9. The voice of the LORD makes the deer dance<br>and strips the forests bare.<br>All in his Temple say, “Glory!” ^psalm-29-9
 
 ### III
 
-10 The LORD sits enthroned above the flood!<br>The LORD reigns as king forever! ^psalm-29-10
+10. The LORD sits enthroned above the flood!<br>The LORD reigns as king forever! ^psalm-29-10
 
-11 May the LORD give might to his people;<br>may the LORD bless his people with peace! ^psalm-29-11
+11. May the LORD give might to his people;<br>may the LORD bless his people with peace! ^psalm-29-11
 
 \* (Psalm 29) The hymn invites the members of the heavenly court to acknowledge God’s supremacy by ascribing glory and might to God alone (([[psalm-29|Ps 29]]:1] – [2a], [9b]). Divine glory and might are dramatically visible in the storm (([[psalm-29|Ps 29]]:3] – [9a]). The storm apparently comes from the Mediterranean onto the coast of Syria-Palestine and then moves inland. In ([[psalm-29|Ps 29]]:10] the divine beings acclaim God’s eternal kingship. The Psalm concludes with a prayer that God will impart the power just displayed to the Israelite king and through the king to Israel.
 

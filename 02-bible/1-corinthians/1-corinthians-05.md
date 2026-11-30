@@ -22,31 +22,31 @@ description: 1 Corinthians, Chapter 5
 
 **A Case of Incest.**
 
-1 It is widely reported that there is immorality among you, and immorality of a kind not found even among pagans—a man living with his father’s wife. ^1-corinthians-05-1
+1. It is widely reported that there is immorality among you, and immorality of a kind not found even among pagans—a man living with his father’s wife. ^1-corinthians-05-1
 
-2 And you are inflated with pride. Should you not rather have been sorrowful? The one who did this deed should be expelled from your midst. ^1-corinthians-05-2
+2. And you are inflated with pride. Should you not rather have been sorrowful? The one who did this deed should be expelled from your midst. ^1-corinthians-05-2
 
-3 I, for my part, although absent in body but present in spirit, have already, as if present, pronounced judgment on the one who has committed this deed, ^1-corinthians-05-3
+3. I, for my part, although absent in body but present in spirit, have already, as if present, pronounced judgment on the one who has committed this deed, ^1-corinthians-05-3
 
-4 in the name of \[our\] Lord Jesus: when you have gathered together and I am with you in spirit with the power of the Lord Jesus, ^1-corinthians-05-4
+4. in the name of \[our\] Lord Jesus: when you have gathered together and I am with you in spirit with the power of the Lord Jesus, ^1-corinthians-05-4
 
-5 you are to deliver this man to Satan for the destruction of his flesh, so that his spirit may be saved on the day of the Lord. ^1-corinthians-05-5
+5. you are to deliver this man to Satan for the destruction of his flesh, so that his spirit may be saved on the day of the Lord. ^1-corinthians-05-5
 
-6 Your boasting is not appropriate. Do you not know that a little yeast leavens all the dough? ^1-corinthians-05-6
+6. Your boasting is not appropriate. Do you not know that a little yeast leavens all the dough? ^1-corinthians-05-6
 
-7 Clear out the old yeast, so that you may become a fresh batch of dough, inasmuch as you are unleavened. For our paschal lamb, Christ, has been sacrificed. ^1-corinthians-05-7
+7. Clear out the old yeast, so that you may become a fresh batch of dough, inasmuch as you are unleavened. For our paschal lamb, Christ, has been sacrificed. ^1-corinthians-05-7
 
-8 Therefore let us celebrate the feast, not with the old yeast, the yeast of malice and wickedness, but with the unleavened bread of sincerity and truth. ^1-corinthians-05-8
+8. Therefore let us celebrate the feast, not with the old yeast, the yeast of malice and wickedness, but with the unleavened bread of sincerity and truth. ^1-corinthians-05-8
 
-9 I wrote you in my letter not to associate with immoral people, ^1-corinthians-05-9
+9. I wrote you in my letter not to associate with immoral people, ^1-corinthians-05-9
 
-10 not at all referring to the immoral of this world or the greedy and robbers or idolaters; for you would then have to leave the world. ^1-corinthians-05-10
+10. not at all referring to the immoral of this world or the greedy and robbers or idolaters; for you would then have to leave the world. ^1-corinthians-05-10
 
-11 But I now write to you not to associate with anyone named a brother, if he is immoral, greedy, an idolater, a slanderer, a drunkard, or a robber, not even to eat with such a person. ^1-corinthians-05-11
+11. But I now write to you not to associate with anyone named a brother, if he is immoral, greedy, an idolater, a slanderer, a drunkard, or a robber, not even to eat with such a person. ^1-corinthians-05-11
 
-12 For why should I be judging outsiders? Is it not your business to judge those within? ^1-corinthians-05-12
+12. For why should I be judging outsiders? Is it not your business to judge those within? ^1-corinthians-05-12
 
-13 God will judge those outside. “Purge the evil person from your midst.” ^1-corinthians-05-13
+13. God will judge those outside. “Purge the evil person from your midst.” ^1-corinthians-05-13
 
 \* (5:1] – [6:20) Paul now takes up a number of other matters that require regulation. These have come to his attention by hearsay (([[1-corinthians-05|1 Cor 5]]:1]), probably in reports brought by “Chloe’s people” (([[1-corinthians-01|1 Cor 1]]:11]).
 

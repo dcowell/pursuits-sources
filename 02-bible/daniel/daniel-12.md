@@ -22,31 +22,31 @@ description: Daniel, Chapter 12
 
 ### The Resurrection
 
-1 “At that time there shall arise Michael,<br>the great prince,<br>guardian of your people;<br>It shall be a time unsurpassed in distress<br>since the nation began until that time.<br>At that time your people shall escape,<br>everyone who is found written in the book. ^daniel-12-1
+1. “At that time there shall arise Michael,<br>the great prince,<br>guardian of your people;<br>It shall be a time unsurpassed in distress<br>since the nation began until that time.<br>At that time your people shall escape,<br>everyone who is found written in the book. ^daniel-12-1
 
-2 Many of those who sleep<br>in the dust of the earth shall awake;<br>Some to everlasting life,<br>others to reproach and everlasting disgrace. ^daniel-12-2
+2. Many of those who sleep<br>in the dust of the earth shall awake;<br>Some to everlasting life,<br>others to reproach and everlasting disgrace. ^daniel-12-2
 
-3 But those with insight shall shine brightly<br>like the splendor of the firmament,<br>And those who lead the many to justice<br>shall be like the stars forever. ^daniel-12-3
+3. But those with insight shall shine brightly<br>like the splendor of the firmament,<br>And those who lead the many to justice<br>shall be like the stars forever. ^daniel-12-3
 
-4 “As for you, Daniel, keep secret the message and seal the book until the end time; many shall wander aimlessly and evil shall increase.” ^daniel-12-4
+4. “As for you, Daniel, keep secret the message and seal the book until the end time; many shall wander aimlessly and evil shall increase.” ^daniel-12-4
 
-5 I, Daniel, looked and saw two others, one standing on either bank of the river. ^daniel-12-5
+5. I, Daniel, looked and saw two others, one standing on either bank of the river. ^daniel-12-5
 
-6 One of them said to the man clothed in linen, who was upstream, “How long shall it be to the end of these appalling things?” ^daniel-12-6
+6. One of them said to the man clothed in linen, who was upstream, “How long shall it be to the end of these appalling things?” ^daniel-12-6
 
-7 The man clothed in linen, who was upstream, lifted his hands to heaven; and I heard him swear by him who lives forever that it should be for a time, two times, and half a time; and that, when the power of the destroyer of the holy people was brought to an end, all these things should end. ^daniel-12-7
+7. The man clothed in linen, who was upstream, lifted his hands to heaven; and I heard him swear by him who lives forever that it should be for a time, two times, and half a time; and that, when the power of the destroyer of the holy people was brought to an end, all these things should end. ^daniel-12-7
 
-8 I heard, but I did not understand; so I asked, “My lord, what follows this?” ^daniel-12-8
+8. I heard, but I did not understand; so I asked, “My lord, what follows this?” ^daniel-12-8
 
-9 “Go, Daniel,” he said, “because the words are to be kept secret and sealed until the end time. ^daniel-12-9
+9. “Go, Daniel,” he said, “because the words are to be kept secret and sealed until the end time. ^daniel-12-9
 
-10 Many shall be refined, purified, and tested, but the wicked shall prove wicked; the wicked shall have no understanding, but those with insight shall. ^daniel-12-10
+10. Many shall be refined, purified, and tested, but the wicked shall prove wicked; the wicked shall have no understanding, but those with insight shall. ^daniel-12-10
 
-11 From the time that the daily sacrifice is abolished and the desolating abomination is set up, there shall be one thousand two hundred and ninety days. ^daniel-12-11
+11. From the time that the daily sacrifice is abolished and the desolating abomination is set up, there shall be one thousand two hundred and ninety days. ^daniel-12-11
 
-12 Blessed are they who have patience and persevere for the one thousand three hundred and thirty-five days. ^daniel-12-12
+12. Blessed are they who have patience and persevere for the one thousand three hundred and thirty-five days. ^daniel-12-12
 
-13 Go, take your rest, you shall rise for your reward at the end of days.” ^daniel-12-13
+13. Go, take your rest, you shall rise for your reward at the end of days.” ^daniel-12-13
 
 \* (12:1) Written in the book: cf. [10:21].
 

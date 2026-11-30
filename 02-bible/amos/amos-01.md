@@ -20,47 +20,47 @@ description: Amos, Chapter 1
 
 ## Chapter 1
 
-1 The words of Amos, who was one of the sheepbreeders from Tekoa, which he received in a vision concerning Israel in the days of Uzziah, king of Judah, and in the days of Jeroboam, son of Joash, king of Israel, two years before the earthquake. ^amos-01-1
+1. The words of Amos, who was one of the sheepbreeders from Tekoa, which he received in a vision concerning Israel in the days of Uzziah, king of Judah, and in the days of Jeroboam, son of Joash, king of Israel, two years before the earthquake. ^amos-01-1
 
-2 He said:<br>The LORD roars from Zion,<br>and raises his voice from Jerusalem;<br>The pastures of the shepherds languish,<br>and the summit of Carmel withers. ^amos-01-2
+2. He said:<br>The LORD roars from Zion,<br>and raises his voice from Jerusalem;<br>The pastures of the shepherds languish,<br>and the summit of Carmel withers. ^amos-01-2
 
 # Ii. Oracles Against the Nations
 
 ## Aram
 
-3 Thus says the LORD:<br>For three crimes of Damascus, and now four—<br>I will not take it back—<br>Because they threshed Gilead<br>with sledges of iron, ^amos-01-3
+3. Thus says the LORD:<br>For three crimes of Damascus, and now four—<br>I will not take it back—<br>Because they threshed Gilead<br>with sledges of iron, ^amos-01-3
 
-4 I will send fire upon the house of Hazael,<br>and it will devour the strongholds of Ben-hadad. ^amos-01-4
+4. I will send fire upon the house of Hazael,<br>and it will devour the strongholds of Ben-hadad. ^amos-01-4
 
-5 I will break the barred gate of Damascus;<br>From the Valley of Aven I will cut off the one enthroned,<br>And the sceptered ruler from Beth-eden;<br>the people of Aram shall be exiled to Kir, says the LORD. ^amos-01-5
+5. I will break the barred gate of Damascus;<br>From the Valley of Aven I will cut off the one enthroned,<br>And the sceptered ruler from Beth-eden;<br>the people of Aram shall be exiled to Kir, says the LORD. ^amos-01-5
 
 ## Philistia
 
-6 Thus says the LORD:<br>For three crimes of Gaza, and now four—<br>I will not take it back—<br>Because they exiled an entire population,<br>handing them over to Edom, ^amos-01-6
+6. Thus says the LORD:<br>For three crimes of Gaza, and now four—<br>I will not take it back—<br>Because they exiled an entire population,<br>handing them over to Edom, ^amos-01-6
 
-7 I will send fire upon the wall of Gaza,<br>and it will devour its strongholds; ^amos-01-7
+7. I will send fire upon the wall of Gaza,<br>and it will devour its strongholds; ^amos-01-7
 
-8 From Ashdod I will cut off the one enthroned<br>and the sceptered ruler from Ashkelon;<br>I will turn my hand against Ekron,<br>and the last of the Philistines shall perish,<br>says the Lord G OD. ^amos-01-8
+8. From Ashdod I will cut off the one enthroned<br>and the sceptered ruler from Ashkelon;<br>I will turn my hand against Ekron,<br>and the last of the Philistines shall perish,<br>says the Lord G OD. ^amos-01-8
 
 ## Tyre
 
-9 Thus says the LORD:<br>For three crimes of Tyre, and now four—<br>I will not take it back—<br>Because they handed over an entire population to Edom,<br>and did not remember their covenant of brotherhood, ^amos-01-9
+9. Thus says the LORD:<br>For three crimes of Tyre, and now four—<br>I will not take it back—<br>Because they handed over an entire population to Edom,<br>and did not remember their covenant of brotherhood, ^amos-01-9
 
-10 I will send fire upon the wall of Tyre,<br>and it will devour its strongholds. ^amos-01-10
+10. I will send fire upon the wall of Tyre,<br>and it will devour its strongholds. ^amos-01-10
 
 ## Edom
 
-11 Thus says the LORD:<br>For three crimes of Edom, and now four—<br>I will not take it back—<br>Because he pursued his brother with the sword,<br>suppressing all pity,<br>Persisting in his anger,<br>his wrath raging without end, ^amos-01-11
+11. Thus says the LORD:<br>For three crimes of Edom, and now four—<br>I will not take it back—<br>Because he pursued his brother with the sword,<br>suppressing all pity,<br>Persisting in his anger,<br>his wrath raging without end, ^amos-01-11
 
-12 I will send fire upon Teman,<br>and it will devour the strongholds of Bozrah. ^amos-01-12
+12. I will send fire upon Teman,<br>and it will devour the strongholds of Bozrah. ^amos-01-12
 
 ## Ammon
 
-13 Thus says the LORD:<br>For three crimes of the Ammonites, and now four—<br>I will not take it back—<br>Because they ripped open pregnant women in Gilead,<br>in order to extend their territory, ^amos-01-13
+13. Thus says the LORD:<br>For three crimes of the Ammonites, and now four—<br>I will not take it back—<br>Because they ripped open pregnant women in Gilead,<br>in order to extend their territory, ^amos-01-13
 
-14 I will kindle a fire upon the wall of Rabbah,<br>and it will devour its strongholds<br>Amid war cries on the day of battle,<br>amid stormwind on the day of tempest. ^amos-01-14
+14. I will kindle a fire upon the wall of Rabbah,<br>and it will devour its strongholds<br>Amid war cries on the day of battle,<br>amid stormwind on the day of tempest. ^amos-01-14
 
-15 Their king shall go into exile,<br>he and his princes with him, says the LORD. ^amos-01-15
+15. Their king shall go into exile,<br>he and his princes with him, says the LORD. ^amos-01-15
 
 \* (1:1) The earthquake: a major earthquake during the reign of Uzziah (ca. 783–742 B.C.), so devastating that it was remembered long afterwards (cf. [Zec 14:5]). See the description of an earthquake in Amos’s final vision ([9:1]).
 

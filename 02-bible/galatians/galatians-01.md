@@ -24,59 +24,59 @@ description: Galatians, Chapter 1
 
 **Greeting.**
 
-1 Paul, an apostle not from human beings nor through a human being but through Jesus Christ and God the Father who raised him from the dead, ^galatians-01-1
+1. Paul, an apostle not from human beings nor through a human being but through Jesus Christ and God the Father who raised him from the dead, ^galatians-01-1
 
-2 and all the brothers who are with me, to the churches of Galatia: ^galatians-01-2
+2. and all the brothers who are with me, to the churches of Galatia: ^galatians-01-2
 
-3 grace to you and peace from God our Father and the Lord Jesus Christ, ^galatians-01-3
+3. grace to you and peace from God our Father and the Lord Jesus Christ, ^galatians-01-3
 
-4 who gave himself for our sins that he might rescue us from the present evil age in accord with the will of our God and Father, ^galatians-01-4
+4. who gave himself for our sins that he might rescue us from the present evil age in accord with the will of our God and Father, ^galatians-01-4
 
-5 to whom be glory forever and ever. Amen. ^galatians-01-5
+5. to whom be glory forever and ever. Amen. ^galatians-01-5
 
 # Ii. Loyalty to the Gospel
 
-6 I am amazed that you are so quickly forsaking the one who called you by \[the\] grace \[of Christ\] for a different gospel ^galatians-01-6
+6. I am amazed that you are so quickly forsaking the one who called you by \[the\] grace \[of Christ\] for a different gospel ^galatians-01-6
 
-7 (not that there is another). But there are some who are disturbing you and wish to pervert the gospel of Christ. ^galatians-01-7
+7. (not that there is another). But there are some who are disturbing you and wish to pervert the gospel of Christ. ^galatians-01-7
 
-8 But even if we or an angel from heaven should preach \[to you\] a gospel other than the one that we preached to you, let that one be accursed! ^galatians-01-8
+8. But even if we or an angel from heaven should preach \[to you\] a gospel other than the one that we preached to you, let that one be accursed! ^galatians-01-8
 
-9 As we have said before, and now I say again, if anyone preaches to you a gospel other than the one that you received, let that one be accursed! ^galatians-01-9
+9. As we have said before, and now I say again, if anyone preaches to you a gospel other than the one that you received, let that one be accursed! ^galatians-01-9
 
-10 Am I now currying favor with human beings or God? Or am I seeking to please people? If I were still trying to please people, I would not be a slave of Christ. ^galatians-01-10
+10. Am I now currying favor with human beings or God? Or am I seeking to please people? If I were still trying to please people, I would not be a slave of Christ. ^galatians-01-10
 
 # Iii. Paul’s Defense of His Gospel and His Authority
 
 **His Call by Christ.**
 
-11 Now I want you to know, brothers, that the gospel preached by me is not of human origin. ^galatians-01-11
+11. Now I want you to know, brothers, that the gospel preached by me is not of human origin. ^galatians-01-11
 
-12 For I did not receive it from a human being, nor was I taught it, but it came through a revelation of Jesus Christ. ^galatians-01-12
+12. For I did not receive it from a human being, nor was I taught it, but it came through a revelation of Jesus Christ. ^galatians-01-12
 
-13 For you heard of my former way of life in Judaism, how I persecuted the church of God beyond measure and tried to destroy it, ^galatians-01-13
+13. For you heard of my former way of life in Judaism, how I persecuted the church of God beyond measure and tried to destroy it, ^galatians-01-13
 
-14 and progressed in Judaism beyond many of my contemporaries among my race, since I was even more a zealot for my ancestral traditions. ^galatians-01-14
+14. and progressed in Judaism beyond many of my contemporaries among my race, since I was even more a zealot for my ancestral traditions. ^galatians-01-14
 
-15 But when \[God\], who from my mother’s womb had set me apart and called me through his grace, was pleased ^galatians-01-15
+15. But when \[God\], who from my mother’s womb had set me apart and called me through his grace, was pleased ^galatians-01-15
 
-16 to reveal his Son to me, so that I might proclaim him to the Gentiles, I did not immediately consult flesh and blood, ^galatians-01-16
+16. to reveal his Son to me, so that I might proclaim him to the Gentiles, I did not immediately consult flesh and blood, ^galatians-01-16
 
-17 nor did I go up to Jerusalem to those who were apostles before me; rather, I went into Arabia and then returned to Damascus. ^galatians-01-17
+17. nor did I go up to Jerusalem to those who were apostles before me; rather, I went into Arabia and then returned to Damascus. ^galatians-01-17
 
-18 Then after three years I went up to Jerusalem to confer with Cephas and remained with him for fifteen days. ^galatians-01-18
+18. Then after three years I went up to Jerusalem to confer with Cephas and remained with him for fifteen days. ^galatians-01-18
 
-19 But I did not see any other of the apostles, only James the brother of the Lord. ^galatians-01-19
+19. But I did not see any other of the apostles, only James the brother of the Lord. ^galatians-01-19
 
-20 (As to what I am writing to you, behold, before God, I am not lying.) ^galatians-01-20
+20. (As to what I am writing to you, behold, before God, I am not lying.) ^galatians-01-20
 
-21 Then I went into the regions of Syria and Cilicia. ^galatians-01-21
+21. Then I went into the regions of Syria and Cilicia. ^galatians-01-21
 
-22 And I was unknown personally to the churches of Judea that are in Christ; ^galatians-01-22
+22. And I was unknown personally to the churches of Judea that are in Christ; ^galatians-01-22
 
-23 they only kept hearing that “the one who once was persecuting us is now preaching the faith he once tried to destroy.” ^galatians-01-23
+23. they only kept hearing that “the one who once was persecuting us is now preaching the faith he once tried to destroy.” ^galatians-01-23
 
-24 So they glorified God because of me. ^galatians-01-24
+24. So they glorified God because of me. ^galatians-01-24
 
 \* (1:1] – [5) See note on ([[romans-01|Rom 1]]:1] – [7], concerning the greeting.
 

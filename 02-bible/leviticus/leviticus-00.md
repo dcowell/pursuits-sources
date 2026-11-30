@@ -30,11 +30,11 @@ The book is part of the Priestly tradition (P) of the Pentateuch, to which belon
 
 The main divisions of Leviticus are:
 
-1 Ritual of Sacrifices ([1:1] – [7:38])<br>	1. Instructions for the Israelites ([1:1] – [5:26])<br>	2. Instructions for the Priests ([6:1] – [7:38]) ^leviticus-00-1
-2 Ceremony of Ordination ([8:1] – [10:20]) ^leviticus-00-2
-3 Laws Regarding Ritual Purity ([11:1] – [16:34]) ^leviticus-00-3
-4 Holiness Laws ([17:1] – [26:46]) ^leviticus-00-4
-5 Redemption of Offerings ([27:1] – [34]) ^leviticus-00-5
+1. Ritual of Sacrifices ([1:1] – [7:38])<br>	1. Instructions for the Israelites ([1:1] – [5:26])<br>	2. Instructions for the Priests ([6:1] – [7:38]) ^leviticus-00-1
+2. Ceremony of Ordination ([8:1] – [10:20]) ^leviticus-00-2
+3. Laws Regarding Ritual Purity ([11:1] – [16:34]) ^leviticus-00-3
+4. Holiness Laws ([17:1] – [26:46]) ^leviticus-00-4
+5. Redemption of Offerings ([27:1] – [34]) ^leviticus-00-5
 
 ---
 

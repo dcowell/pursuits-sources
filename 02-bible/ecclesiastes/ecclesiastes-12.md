@@ -20,35 +20,35 @@ description: Ecclesiastes, Chapter 12
 
 ## Chapter 12
 
-1 Remember your Creator in the days of your youth,<br>before the evil days come<br>And the years approach of which you will say,<br>“I have no pleasure in them”; ^ecclesiastes-12-1
+1. Remember your Creator in the days of your youth,<br>before the evil days come<br>And the years approach of which you will say,<br>“I have no pleasure in them”; ^ecclesiastes-12-1
 
-2 Before the sun is darkened<br>and the light and the moon and the stars<br>and the clouds return after the rain; ^ecclesiastes-12-2
+2. Before the sun is darkened<br>and the light and the moon and the stars<br>and the clouds return after the rain; ^ecclesiastes-12-2
 
-3 When the guardians of the house tremble,<br>and the strong men are bent;<br>When the women who grind are idle because they are few,<br>and those who look through the windows grow blind; ^ecclesiastes-12-3
+3. When the guardians of the house tremble,<br>and the strong men are bent;<br>When the women who grind are idle because they are few,<br>and those who look through the windows grow blind; ^ecclesiastes-12-3
 
-4 When the doors to the street are shut,<br>and the sound of the mill is low;<br>When one rises at the call of a bird,<br>and all the daughters of song are quiet; ^ecclesiastes-12-4
+4. When the doors to the street are shut,<br>and the sound of the mill is low;<br>When one rises at the call of a bird,<br>and all the daughters of song are quiet; ^ecclesiastes-12-4
 
-5 When one is afraid of heights,<br>and perils in the street;<br>When the almond tree blooms,<br>and the locust grows sluggish<br>and the caper berry is without effect,<br>Because mortals go to their lasting home,<br>and mourners go about the streets; ^ecclesiastes-12-5
+5. When one is afraid of heights,<br>and perils in the street;<br>When the almond tree blooms,<br>and the locust grows sluggish<br>and the caper berry is without effect,<br>Because mortals go to their lasting home,<br>and mourners go about the streets; ^ecclesiastes-12-5
 
-6 Before the silver cord is snapped<br>and the golden bowl is broken,<br>And the pitcher is shattered at the spring,<br>and the pulley is broken at the well, ^ecclesiastes-12-6
+6. Before the silver cord is snapped<br>and the golden bowl is broken,<br>And the pitcher is shattered at the spring,<br>and the pulley is broken at the well, ^ecclesiastes-12-6
 
-7 And the dust returns to the earth as it once was,<br>and the life breath returns to God who gave it. ^ecclesiastes-12-7
+7. And the dust returns to the earth as it once was,<br>and the life breath returns to God who gave it. ^ecclesiastes-12-7
 
-8 Vanity of vanities, says Qoheleth,<br>all things are vanity! ^ecclesiastes-12-8
+8. Vanity of vanities, says Qoheleth,<br>all things are vanity! ^ecclesiastes-12-8
 
 **Epilogue.**
 
-9 Besides being wise, Qoheleth taught the people knowledge, and weighed, scrutinized and arranged many proverbs. ^ecclesiastes-12-9
+9. Besides being wise, Qoheleth taught the people knowledge, and weighed, scrutinized and arranged many proverbs. ^ecclesiastes-12-9
 
-10 Qoheleth sought to find appropriate sayings, and to write down true sayings with precision. ^ecclesiastes-12-10
+10. Qoheleth sought to find appropriate sayings, and to write down true sayings with precision. ^ecclesiastes-12-10
 
-11 The sayings of the wise are like goads; like fixed spikes are the collected sayings given by one shepherd. ^ecclesiastes-12-11
+11. The sayings of the wise are like goads; like fixed spikes are the collected sayings given by one shepherd. ^ecclesiastes-12-11
 
-12 As to more than these, my son, beware. Of the making of many books there is no end, and in much study there is weariness for the flesh. ^ecclesiastes-12-12
+12. As to more than these, my son, beware. Of the making of many books there is no end, and in much study there is weariness for the flesh. ^ecclesiastes-12-12
 
-13 The last word, when all is heard: Fear God and keep his commandments, for this concerns all humankind; ^ecclesiastes-12-13
+13. The last word, when all is heard: Fear God and keep his commandments, for this concerns all humankind; ^ecclesiastes-12-13
 
-14 because God will bring to judgment every work, with all its hidden qualities, whether good or bad. ^ecclesiastes-12-14
+14. because God will bring to judgment every work, with all its hidden qualities, whether good or bad. ^ecclesiastes-12-14
 
 \* (:1] – [7]\] The homage to life of [11:7] – [10] is deliberately balanced by the sombre yet shimmering radiance of this poem on old age and death. The poem’s enigmatic imagery has often been interpreted allegorically, especially in vv. [3] – [5]. Above all it seeks to evoke an atmosphere as well as an attitude toward death and old age.
 

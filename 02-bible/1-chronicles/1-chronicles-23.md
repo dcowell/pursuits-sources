@@ -22,69 +22,69 @@ description: 1 Chronicles, Chapter 23
 
 **The Levitical Divisions.**
 
-1 When David had grown old and was near the end of his days, he made his son Solomon king over Israel. ^1-chronicles-23-1
+1. When David had grown old and was near the end of his days, he made his son Solomon king over Israel. ^1-chronicles-23-1
 
-2 He then gathered together all the officials of Israel, along with the priests and the Levites. ^1-chronicles-23-2
+2. He then gathered together all the officials of Israel, along with the priests and the Levites. ^1-chronicles-23-2
 
-3 The Levites thirty years old and above were counted, and their total number was found to be thirty-eight thousand. ^1-chronicles-23-3
+3. The Levites thirty years old and above were counted, and their total number was found to be thirty-eight thousand. ^1-chronicles-23-3
 
-4 Of these, twenty-four thousand were to direct the service of the house of the LORD, six thousand were to be officials and judges, ^1-chronicles-23-4
+4. Of these, twenty-four thousand were to direct the service of the house of the LORD, six thousand were to be officials and judges, ^1-chronicles-23-4
 
-5 four thousand were to be gatekeepers, and four thousand were to praise the LORD with the instruments which \[David\] had devised for praise. ^1-chronicles-23-5
+5. four thousand were to be gatekeepers, and four thousand were to praise the LORD with the instruments which \[David\] had devised for praise. ^1-chronicles-23-5
 
-6 David apportioned them into divisions according to the sons of Levi: Gershon, Kohath, and Merari. ^1-chronicles-23-6
+6. David apportioned them into divisions according to the sons of Levi: Gershon, Kohath, and Merari. ^1-chronicles-23-6
 
-7 To the Gershonites belonged Ladan and Shimei. ^1-chronicles-23-7
+7. To the Gershonites belonged Ladan and Shimei. ^1-chronicles-23-7
 
-8 The sons of Ladan: Jehiel the chief, then Zetham and Joel; three in all. ^1-chronicles-23-8
+8. The sons of Ladan: Jehiel the chief, then Zetham and Joel; three in all. ^1-chronicles-23-8
 
-9 The sons of Shimei were Shelomoth, Haziel, and Haran; three. These were the heads of the families of Ladan. ^1-chronicles-23-9
+9. The sons of Shimei were Shelomoth, Haziel, and Haran; three. These were the heads of the families of Ladan. ^1-chronicles-23-9
 
-10 The sons of Shimei were Jahath, Zizah, Jeush, and Beriah; these were the sons of Shimei, four in all. ^1-chronicles-23-10
+10. The sons of Shimei were Jahath, Zizah, Jeush, and Beriah; these were the sons of Shimei, four in all. ^1-chronicles-23-10
 
-11 Jahath was the chief and Zizah was second to him; but Jeush and Beriah had few sons, and therefore they were classed as a single family, exercising a single office. ^1-chronicles-23-11
+11. Jahath was the chief and Zizah was second to him; but Jeush and Beriah had few sons, and therefore they were classed as a single family, exercising a single office. ^1-chronicles-23-11
 
-12 The sons of Kohath: Amram, Izhar, Hebron, and Uzziel; four in all. ^1-chronicles-23-12
+12. The sons of Kohath: Amram, Izhar, Hebron, and Uzziel; four in all. ^1-chronicles-23-12
 
-13 The sons of Amram were Aaron and Moses. Aaron was set apart to be consecrated as most holy, he and his sons forever, to offer sacrifice before the LORD, to minister to him, and to bless in his name forever. ^1-chronicles-23-13
+13. The sons of Amram were Aaron and Moses. Aaron was set apart to be consecrated as most holy, he and his sons forever, to offer sacrifice before the LORD, to minister to him, and to bless in his name forever. ^1-chronicles-23-13
 
-14 As for Moses, however, the man of God, his sons were counted as part of the tribe of Levi. ^1-chronicles-23-14
+14. As for Moses, however, the man of God, his sons were counted as part of the tribe of Levi. ^1-chronicles-23-14
 
-15 The sons of Moses were Gershom and Eliezer. ^1-chronicles-23-15
+15. The sons of Moses were Gershom and Eliezer. ^1-chronicles-23-15
 
-16 The sons of Gershom: Shubael the chief. ^1-chronicles-23-16
+16. The sons of Gershom: Shubael the chief. ^1-chronicles-23-16
 
-17 The sons of Eliezer were Rehabiah the chief—Eliezer had no other sons, but the sons of Rehabiah were very numerous. ^1-chronicles-23-17
+17. The sons of Eliezer were Rehabiah the chief—Eliezer had no other sons, but the sons of Rehabiah were very numerous. ^1-chronicles-23-17
 
-18 The sons of Izhar: Shelomith the chief. ^1-chronicles-23-18
+18. The sons of Izhar: Shelomith the chief. ^1-chronicles-23-18
 
-19 The sons of Hebron: Jeriah, the chief, Amariah, the second, Jahaziel, the third, and Jekameam, the fourth. ^1-chronicles-23-19
+19. The sons of Hebron: Jeriah, the chief, Amariah, the second, Jahaziel, the third, and Jekameam, the fourth. ^1-chronicles-23-19
 
-20 The sons of Uzziel: Micah, the chief, and Isshiah, the second. ^1-chronicles-23-20
+20. The sons of Uzziel: Micah, the chief, and Isshiah, the second. ^1-chronicles-23-20
 
-21 The sons of Merari: Mahli and Mushi. The sons of Mahli: Eleazar and Kish. ^1-chronicles-23-21
+21. The sons of Merari: Mahli and Mushi. The sons of Mahli: Eleazar and Kish. ^1-chronicles-23-21
 
-22 Eleazar died leaving no sons, only daughters; the sons of Kish, their kinsmen, married them. ^1-chronicles-23-22
+22. Eleazar died leaving no sons, only daughters; the sons of Kish, their kinsmen, married them. ^1-chronicles-23-22
 
-23 The sons of Mushi: Mahli, Eder, and Jeremoth; three in all. ^1-chronicles-23-23
+23. The sons of Mushi: Mahli, Eder, and Jeremoth; three in all. ^1-chronicles-23-23
 
-24 These were the sons of Levi according to their ancestral houses, the family heads as they were enrolled one by one according to their names. They performed the work of the service of the house of the LORD beginning at twenty years of age. ^1-chronicles-23-24
+24. These were the sons of Levi according to their ancestral houses, the family heads as they were enrolled one by one according to their names. They performed the work of the service of the house of the LORD beginning at twenty years of age. ^1-chronicles-23-24
 
-25 David said: “The LORD, the God of Israel, has given rest to his people, and has taken up his dwelling in Jerusalem forever. ^1-chronicles-23-25
+25. David said: “The LORD, the God of Israel, has given rest to his people, and has taken up his dwelling in Jerusalem forever. ^1-chronicles-23-25
 
-26 Henceforth the Levites need not carry the tabernacle or any of the equipment for its service.” ^1-chronicles-23-26
+26. Henceforth the Levites need not carry the tabernacle or any of the equipment for its service.” ^1-chronicles-23-26
 
-27 For by David’s last words the Levites were enlisted from the time they were twenty years old. ^1-chronicles-23-27
+27. For by David’s last words the Levites were enlisted from the time they were twenty years old. ^1-chronicles-23-27
 
-28 Their duty is to assist the sons of Aaron in the service of the house of the LORD, having charge of the courts, the chambers, and the preservation of everything holy: they take part in the service of the house of God. ^1-chronicles-23-28
+28. Their duty is to assist the sons of Aaron in the service of the house of the LORD, having charge of the courts, the chambers, and the preservation of everything holy: they take part in the service of the house of God. ^1-chronicles-23-28
 
-29 They also have charge of the showbread, of the fine flour for the grain offering, of the wafers of unleavened bread, and of the baking and mixing, and of all measures of quantity and size. ^1-chronicles-23-29
+29. They also have charge of the showbread, of the fine flour for the grain offering, of the wafers of unleavened bread, and of the baking and mixing, and of all measures of quantity and size. ^1-chronicles-23-29
 
-30 They are to be present every morning to offer thanks and to praise the LORD, and likewise in the evening; ^1-chronicles-23-30
+30. They are to be present every morning to offer thanks and to praise the LORD, and likewise in the evening; ^1-chronicles-23-30
 
-31 and at every sacrifice of burnt offerings to the LORD on sabbaths, new moons, and feast days, in such numbers as are prescribed, they must always be present before the LORD ^1-chronicles-23-31
+31. and at every sacrifice of burnt offerings to the LORD on sabbaths, new moons, and feast days, in such numbers as are prescribed, they must always be present before the LORD ^1-chronicles-23-31
 
-32 and observe what is prescribed for them concerning the tent of meeting, the sanctuary, and the sons of Aaron, their kinsmen, in the service of the house of the LORD. ^1-chronicles-23-32
+32. and observe what is prescribed for them concerning the tent of meeting, the sanctuary, and the sons of Aaron, their kinsmen, in the service of the house of the LORD. ^1-chronicles-23-32
 
 a. \[[23:1]\] [1 Chr 28:5]; [1 Kgs 1:30].
 

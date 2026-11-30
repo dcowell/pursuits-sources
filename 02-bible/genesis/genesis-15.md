@@ -27,47 +27,47 @@ bible_chapter: "15"
 
 **The Covenant with Abram.**
 
-1 Some time afterward, the word of the LORD came to Abram in a vision: Do not fear, Abram! I am your shield; I will make your reward very great. ^genesis-15-1
+1. Some time afterward, the word of the LORD came to Abram in a vision: Do not fear, Abram! I am your shield; I will make your reward very great. ^genesis-15-1
 
-2 But Abram said, “Lord G OD, what can you give me, if I die childless and have only a servant of my household, Eliezer of Damascus?” ^genesis-15-2
+2. But Abram said, “Lord G OD, what can you give me, if I die childless and have only a servant of my household, Eliezer of Damascus?” ^genesis-15-2
 
-3 Abram continued, “Look, you have given me no offspring, so a servant of my household will be my heir.” ^genesis-15-3
+3. Abram continued, “Look, you have given me no offspring, so a servant of my household will be my heir.” ^genesis-15-3
 
-4 Then the word of the LORD came to him: No, that one will not be your heir; your own offspring will be your heir. ^genesis-15-4
+4. Then the word of the LORD came to him: No, that one will not be your heir; your own offspring will be your heir. ^genesis-15-4
 
-5 He took him outside and said: Look up at the sky and count the stars, if you can. Just so, he added, will your descendants be. ^genesis-15-5
+5. He took him outside and said: Look up at the sky and count the stars, if you can. Just so, he added, will your descendants be. ^genesis-15-5
 
-6 Abram put his faith in the LORD, who attributed it to him as an act of righteousness. ^genesis-15-6
+6. Abram put his faith in the LORD, who attributed it to him as an act of righteousness. ^genesis-15-6
 
-7 He then said to him: I am the LORD who brought you from Ur of the Chaldeans to give you this land as a possession. ^genesis-15-7
+7. He then said to him: I am the LORD who brought you from Ur of the Chaldeans to give you this land as a possession. ^genesis-15-7
 
-8 “Lord G OD,” he asked, “how will I know that I will possess it?” ^genesis-15-8
+8. “Lord G OD,” he asked, “how will I know that I will possess it?” ^genesis-15-8
 
-9 He answered him: Bring me a three-year-old heifer, a three-year-old female goat, a three-year-old ram, a turtledove, and a young pigeon. ^genesis-15-9
+9. He answered him: Bring me a three-year-old heifer, a three-year-old female goat, a three-year-old ram, a turtledove, and a young pigeon. ^genesis-15-9
 
-10 He brought him all these, split them in two, and placed each half opposite the other; but the birds he did not cut up. ^genesis-15-10
+10. He brought him all these, split them in two, and placed each half opposite the other; but the birds he did not cut up. ^genesis-15-10
 
-11 Birds of prey swooped down on the carcasses, but Abram scared them away. ^genesis-15-11
+11. Birds of prey swooped down on the carcasses, but Abram scared them away. ^genesis-15-11
 
-12 As the sun was about to set, a deep sleep fell upon Abram, and a great, dark dread descended upon him. ^genesis-15-12
+12. As the sun was about to set, a deep sleep fell upon Abram, and a great, dark dread descended upon him. ^genesis-15-12
 
-13 Then the LORD said to Abram: Know for certain that your descendants will reside as aliens in a land not their own, where they shall be enslaved and oppressed for four hundred years. ^genesis-15-13
+13. Then the LORD said to Abram: Know for certain that your descendants will reside as aliens in a land not their own, where they shall be enslaved and oppressed for four hundred years. ^genesis-15-13
 
-14 But I will bring judgment on the nation they must serve, and after this they will go out with great wealth. ^genesis-15-14
+14. But I will bring judgment on the nation they must serve, and after this they will go out with great wealth. ^genesis-15-14
 
-15 You, however, will go to your ancestors in peace; you will be buried at a ripe old age. ^genesis-15-15
+15. You, however, will go to your ancestors in peace; you will be buried at a ripe old age. ^genesis-15-15
 
-16 In the fourth generation your descendants will return here, for the wickedness of the Amorites is not yet complete. ^genesis-15-16
+16. In the fourth generation your descendants will return here, for the wickedness of the Amorites is not yet complete. ^genesis-15-16
 
-17 When the sun had set and it was dark, there appeared a smoking fire pot and a flaming torch, which passed between those pieces. ^genesis-15-17
+17. When the sun had set and it was dark, there appeared a smoking fire pot and a flaming torch, which passed between those pieces. ^genesis-15-17
 
-18 On that day the LORD made a covenant with Abram, saying: To your descendants I give this land, from the Wadi of Egypt to the Great River, the Euphrates, ^genesis-15-18
+18. On that day the LORD made a covenant with Abram, saying: To your descendants I give this land, from the Wadi of Egypt to the Great River, the Euphrates, ^genesis-15-18
 
-19 the land of the Kenites, the Kenizzites, the Kadmonites, ^genesis-15-19
+19. the land of the Kenites, the Kenizzites, the Kadmonites, ^genesis-15-19
 
-20 the Hittites, the Perizzites, the Rephaim, ^genesis-15-20
+20. the Hittites, the Perizzites, the Rephaim, ^genesis-15-20
 
-21 the Amorites, the Canaanites, the Girgashites, and the Jebusites. ^genesis-15-21
+21. the Amorites, the Canaanites, the Girgashites, and the Jebusites. ^genesis-15-21
 
 \* (15:1] – [21) In the first section (vv. [1] – [6]), [[abraham|Abraham]] is promised a son and heir, and in the second (vv. [7] – [21]), he is promised a land. The structure is similar in both: each of the two promises is not immediately accepted; the first is met with a complaint (vv. [2] – [3]) and the second with a request for a sign (v. [8]). God’s answer differs in each section—a sign in v. [5] and an oath in vv. [9] – [21]. Some scholars believe that the Genesis promises of progeny and land were originally separate and only later combined, but progeny and land are persistent concerns especially of ancient peoples and it is hard to imagine one without the other.
 

@@ -22,65 +22,65 @@ description: 1 Kings, Chapter 9
 
 **Promise and Warning to Solomon.**
 
-1 After Solomon finished building the house of the LORD, the house of the king, and everything else that he wanted to do, ^1-kings-09-1
+1. After Solomon finished building the house of the LORD, the house of the king, and everything else that he wanted to do, ^1-kings-09-1
 
-2 the LORD appeared to Solomon a second time, as he had appeared to him in Gibeon. ^1-kings-09-2
+2. the LORD appeared to Solomon a second time, as he had appeared to him in Gibeon. ^1-kings-09-2
 
-3 The LORD said to him: I have heard the prayer of petition which you offered in my presence. I have consecrated this house which you have built and I set my name there forever; my eyes and my heart shall be there always. ^1-kings-09-3
+3. The LORD said to him: I have heard the prayer of petition which you offered in my presence. I have consecrated this house which you have built and I set my name there forever; my eyes and my heart shall be there always. ^1-kings-09-3
 
-4 As for you, if you walk before me as David your father did, wholeheartedly and uprightly, doing all that I have commanded you, keeping my statutes and ordinances, ^1-kings-09-4
+4. As for you, if you walk before me as David your father did, wholeheartedly and uprightly, doing all that I have commanded you, keeping my statutes and ordinances, ^1-kings-09-4
 
-5 I will establish your royal throne over Israel forever, as I promised David your father: There shall never be wanting someone from your line on the throne of Israel. ^1-kings-09-5
+5. I will establish your royal throne over Israel forever, as I promised David your father: There shall never be wanting someone from your line on the throne of Israel. ^1-kings-09-5
 
-6 But if ever you and your descendants turn from following me, fail to keep my commandments and statutes which I set before you, and proceed to serve other gods and bow down to them, ^1-kings-09-6
+6. But if ever you and your descendants turn from following me, fail to keep my commandments and statutes which I set before you, and proceed to serve other gods and bow down to them, ^1-kings-09-6
 
-7 I will cut off Israel from the land I gave them and repudiate the house I have consecrated for my name. Israel shall become a proverb and a byword among all nations, ^1-kings-09-7
+7. I will cut off Israel from the land I gave them and repudiate the house I have consecrated for my name. Israel shall become a proverb and a byword among all nations, ^1-kings-09-7
 
-8 and this house shall become a heap of ruins. Every passerby shall gasp in horror and ask, “Why has the LORD done such things to this land and to this house?” ^1-kings-09-8
+8. and this house shall become a heap of ruins. Every passerby shall gasp in horror and ask, “Why has the LORD done such things to this land and to this house?” ^1-kings-09-8
 
-9 And the answer will come: “Because they abandoned the LORD, their God, who brought their ancestors out of the land of Egypt, and they embraced other gods, bowing down to them and serving them. That is why the LORD has brought upon them all this evil.” ^1-kings-09-9
+9. And the answer will come: “Because they abandoned the LORD, their God, who brought their ancestors out of the land of Egypt, and they embraced other gods, bowing down to them and serving them. That is why the LORD has brought upon them all this evil.” ^1-kings-09-9
 
 **After Building the Temple.**
 
-10 After the twenty years during which Solomon built the two houses, the house of the LORD and the house of the king— ^1-kings-09-10
+10. After the twenty years during which Solomon built the two houses, the house of the LORD and the house of the king— ^1-kings-09-10
 
-11 Hiram, king of Tyre, supplying Solomon with all the cedar wood, fir wood, and gold he wished, and King Solomon giving Hiram in return twenty cities in the land of Galilee— ^1-kings-09-11
+11. Hiram, king of Tyre, supplying Solomon with all the cedar wood, fir wood, and gold he wished, and King Solomon giving Hiram in return twenty cities in the land of Galilee— ^1-kings-09-11
 
-12 Hiram left Tyre to see the cities Solomon had given him, but he was not satisfied with them. ^1-kings-09-12
+12. Hiram left Tyre to see the cities Solomon had given him, but he was not satisfied with them. ^1-kings-09-12
 
-13 So he said, “What are these cities you have given me, my brother?” And he called them the land of Cabul, as they are called to this day. ^1-kings-09-13
+13. So he said, “What are these cities you have given me, my brother?” And he called them the land of Cabul, as they are called to this day. ^1-kings-09-13
 
-14 Hiram, however, had sent King Solomon one hundred and twenty talents of gold. ^1-kings-09-14
+14. Hiram, however, had sent King Solomon one hundred and twenty talents of gold. ^1-kings-09-14
 
-15 This is an account of the conscript labor force King Solomon raised in order to build the house of the LORD, his own house, Millo, the wall of Jerusalem, Hazor, Megiddo, Gezer ^1-kings-09-15
+15. This is an account of the conscript labor force King Solomon raised in order to build the house of the LORD, his own house, Millo, the wall of Jerusalem, Hazor, Megiddo, Gezer ^1-kings-09-15
 
-16 (Pharaoh, king of Egypt, had come up and taken Gezer and, after destroying it by fire and slaying all the Canaanites living in the city, had given it as a farewell gift to his daughter, Solomon’s wife; ^1-kings-09-16
+16. (Pharaoh, king of Egypt, had come up and taken Gezer and, after destroying it by fire and slaying all the Canaanites living in the city, had given it as a farewell gift to his daughter, Solomon’s wife; ^1-kings-09-16
 
-17 Solomon then rebuilt Gezer), Lower Beth-horon, ^1-kings-09-17
+17. Solomon then rebuilt Gezer), Lower Beth-horon, ^1-kings-09-17
 
-18 Baalath, Tamar in the desert of Judah, ^1-kings-09-18
+18. Baalath, Tamar in the desert of Judah, ^1-kings-09-18
 
-19 all his cities for supplies, cities for chariots and cities for cavalry, and whatever Solomon desired to build in Jerusalem, in Lebanon, and in the entire land under his dominion. ^1-kings-09-19
+19. all his cities for supplies, cities for chariots and cities for cavalry, and whatever Solomon desired to build in Jerusalem, in Lebanon, and in the entire land under his dominion. ^1-kings-09-19
 
-20 All the people who were left of the Amorites, Hittites, Perizzites, Hivites, and Jebusites, who were not Israelites— ^1-kings-09-20
+20. All the people who were left of the Amorites, Hittites, Perizzites, Hivites, and Jebusites, who were not Israelites— ^1-kings-09-20
 
-21 those of their descendants who were left in the land and whom the Israelites had not been able to destroy under the ban—these Solomon conscripted as forced laborers, as they are to this day. ^1-kings-09-21
+21. those of their descendants who were left in the land and whom the Israelites had not been able to destroy under the ban—these Solomon conscripted as forced laborers, as they are to this day. ^1-kings-09-21
 
-22 But Solomon made none of the Israelites forced laborers, for they were his fighting force, his ministers, commanders, adjutants, chariot officers, and cavalry. ^1-kings-09-22
+22. But Solomon made none of the Israelites forced laborers, for they were his fighting force, his ministers, commanders, adjutants, chariot officers, and cavalry. ^1-kings-09-22
 
-23 There were five hundred fifty overseers answerable to Solomon’s governors for the work, directing the people engaged in the work. ^1-kings-09-23
+23. There were five hundred fifty overseers answerable to Solomon’s governors for the work, directing the people engaged in the work. ^1-kings-09-23
 
-24 As soon as Pharaoh’s daughter went up from the City of David to her house, which he had built for her, Solomon built Millo. ^1-kings-09-24
+24. As soon as Pharaoh’s daughter went up from the City of David to her house, which he had built for her, Solomon built Millo. ^1-kings-09-24
 
-25 Three times a year Solomon used to offer burnt offerings and communion offerings on the altar which he had built to the LORD, and to burn incense before the LORD.<br>Thus he completed the temple. ^1-kings-09-25
+25. Three times a year Solomon used to offer burnt offerings and communion offerings on the altar which he had built to the LORD, and to burn incense before the LORD.<br>Thus he completed the temple. ^1-kings-09-25
 
 **Solomon’s Gifts.**
 
-26 King Solomon also built a fleet at Ezion-geber, which is near Elath on the shore of the Red Sea in the land of Edom. ^1-kings-09-26
+26. King Solomon also built a fleet at Ezion-geber, which is near Elath on the shore of the Red Sea in the land of Edom. ^1-kings-09-26
 
-27 To this fleet Hiram sent his own servants, expert sailors, with the servants of Solomon. ^1-kings-09-27
+27. To this fleet Hiram sent his own servants, expert sailors, with the servants of Solomon. ^1-kings-09-27
 
-28 They went to Ophir, and obtained four hundred and twenty talents of gold and brought it to King Solomon. ^1-kings-09-28
+28. They went to Ophir, and obtained four hundred and twenty talents of gold and brought it to King Solomon. ^1-kings-09-28
 
 \* (9:10] – [25]\] This unit of the Solomon story corresponds to [5:15] – [32]. It comprises the same two themes, negotiations with Hiram of Tyre (vv. [10] – [14]) and use of conscripted labor (vv. [15] – [23]); the last two verses mark the end of the account of Solomon’s building projects (vv. [24] – [25]). Chronicles has an incomplete parallel in [2 Chr 8:1] – [13].
 

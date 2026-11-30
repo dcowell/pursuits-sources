@@ -22,131 +22,131 @@ description: Ezekiel, Chapter 16
 
 **A Parable of Infidelity.**
 
-1 The word of the LORD came to me: ^ezekiel-16-1
+1. The word of the LORD came to me: ^ezekiel-16-1
 
-2 Son of man, make known to Jerusalem her abominations. ^ezekiel-16-2
+2. Son of man, make known to Jerusalem her abominations. ^ezekiel-16-2
 
-3 You shall say, Thus says the Lord G OD to Jerusalem: By origin and birth you belong to the land of the Canaanites; your father was an Amorite, your mother a Hittite. ^ezekiel-16-3
+3. You shall say, Thus says the Lord G OD to Jerusalem: By origin and birth you belong to the land of the Canaanites; your father was an Amorite, your mother a Hittite. ^ezekiel-16-3
 
-4 As for your birth, on the day you were born your navel cord was not cut; you were not washed with water or anointed; you were not rubbed with salt or wrapped in swaddling clothes. ^ezekiel-16-4
+4. As for your birth, on the day you were born your navel cord was not cut; you were not washed with water or anointed; you were not rubbed with salt or wrapped in swaddling clothes. ^ezekiel-16-4
 
-5 No eye looked on you with pity or compassion to do any of these things for you. Rather, on the day you were born you were left out in the field, rejected. ^ezekiel-16-5
+5. No eye looked on you with pity or compassion to do any of these things for you. Rather, on the day you were born you were left out in the field, rejected. ^ezekiel-16-5
 
-6 Then I passed by and saw you struggling in your blood, and I said to you in your blood, “Live!” ^ezekiel-16-6
+6. Then I passed by and saw you struggling in your blood, and I said to you in your blood, “Live!” ^ezekiel-16-6
 
-7 I helped you grow up like a field plant, so that you grew, maturing into a woman with breasts developed and hair grown; but still you were stark naked. ^ezekiel-16-7
+7. I helped you grow up like a field plant, so that you grew, maturing into a woman with breasts developed and hair grown; but still you were stark naked. ^ezekiel-16-7
 
-8 I passed by you again and saw that you were now old enough for love. So I spread the corner of my cloak over you to cover your nakedness; I swore an oath to you and entered into covenant with you—oracle of the Lord G OD —and you became mine. ^ezekiel-16-8
+8. I passed by you again and saw that you were now old enough for love. So I spread the corner of my cloak over you to cover your nakedness; I swore an oath to you and entered into covenant with you—oracle of the Lord G OD —and you became mine. ^ezekiel-16-8
 
-9 Then I bathed you with water, washed away your blood, and anointed you with oil. ^ezekiel-16-9
+9. Then I bathed you with water, washed away your blood, and anointed you with oil. ^ezekiel-16-9
 
-10 I clothed you with an embroidered gown, put leather sandals on your feet; I gave you a fine linen sash and silk robes to wear. ^ezekiel-16-10
+10. I clothed you with an embroidered gown, put leather sandals on your feet; I gave you a fine linen sash and silk robes to wear. ^ezekiel-16-10
 
-11 I adorned you with jewelry, putting bracelets on your arms, a necklace about your neck, ^ezekiel-16-11
+11. I adorned you with jewelry, putting bracelets on your arms, a necklace about your neck, ^ezekiel-16-11
 
-12 a ring in your nose, earrings in your ears, and a beautiful crown on your head. ^ezekiel-16-12
+12. a ring in your nose, earrings in your ears, and a beautiful crown on your head. ^ezekiel-16-12
 
-13 Thus you were adorned with gold and silver; your garments made of fine linen, silk, and embroidered cloth. Fine flour, honey, and olive oil were your food. You were very, very beautiful, fit for royalty. ^ezekiel-16-13
+13. Thus you were adorned with gold and silver; your garments made of fine linen, silk, and embroidered cloth. Fine flour, honey, and olive oil were your food. You were very, very beautiful, fit for royalty. ^ezekiel-16-13
 
-14 You were renowned among the nations for your beauty, perfected by the splendor I showered on you—oracle of the Lord G OD. ^ezekiel-16-14
+14. You were renowned among the nations for your beauty, perfected by the splendor I showered on you—oracle of the Lord G OD. ^ezekiel-16-14
 
-15 But you trusted in your own beauty and used your renown to serve as a prostitute. You poured out your prostitution on every passerby—let it be his. ^ezekiel-16-15
+15. But you trusted in your own beauty and used your renown to serve as a prostitute. You poured out your prostitution on every passerby—let it be his. ^ezekiel-16-15
 
-16 You took some of your garments and made for yourself gaudy high places, where you served as a prostitute. It has never happened before, nor will it happen again! ^ezekiel-16-16
+16. You took some of your garments and made for yourself gaudy high places, where you served as a prostitute. It has never happened before, nor will it happen again! ^ezekiel-16-16
 
-17 You took the splendid gold and silver ornaments that I had given you and made for yourself male images and served as a prostitute with them. ^ezekiel-16-17
+17. You took the splendid gold and silver ornaments that I had given you and made for yourself male images and served as a prostitute with them. ^ezekiel-16-17
 
-18 You took your embroidered garments to cover them; my oil and my incense you set before them; ^ezekiel-16-18
+18. You took your embroidered garments to cover them; my oil and my incense you set before them; ^ezekiel-16-18
 
-19 the food I had given you, the fine flour, the oil, and the honey with which I fed you, you set before them as a pleasant odor, says the Lord G OD. ^ezekiel-16-19
+19. the food I had given you, the fine flour, the oil, and the honey with which I fed you, you set before them as a pleasant odor, says the Lord G OD. ^ezekiel-16-19
 
-20 The sons and daughters you bore for me you took and offered as sacrifices for them to devour! Was it not enough that you had become a prostitute? ^ezekiel-16-20
+20. The sons and daughters you bore for me you took and offered as sacrifices for them to devour! Was it not enough that you had become a prostitute? ^ezekiel-16-20
 
-21 You slaughtered and immolated my children to them, making them pass through fire. ^ezekiel-16-21
+21. You slaughtered and immolated my children to them, making them pass through fire. ^ezekiel-16-21
 
-22 In all your abominations and prostitutions you did not remember the days of your youth when you were stark naked, struggling in your blood. ^ezekiel-16-22
+22. In all your abominations and prostitutions you did not remember the days of your youth when you were stark naked, struggling in your blood. ^ezekiel-16-22
 
-23 Then after all your evildoing—woe, woe to you! oracle of the Lord G OD — ^ezekiel-16-23
+23. Then after all your evildoing—woe, woe to you! oracle of the Lord G OD — ^ezekiel-16-23
 
-24 you built yourself a platform and raised up a dais in every public place. ^ezekiel-16-24
+24. you built yourself a platform and raised up a dais in every public place. ^ezekiel-16-24
 
-25 At every intersection you built yourself a dais so that you could degrade your beauty by spreading your legs for every passerby, multiplying your prostitutions. ^ezekiel-16-25
+25. At every intersection you built yourself a dais so that you could degrade your beauty by spreading your legs for every passerby, multiplying your prostitutions. ^ezekiel-16-25
 
-26 You served as a prostitute with the Egyptians, your big-membered neighbors, and multiplied your prostitutions to provoke me. ^ezekiel-16-26
+26. You served as a prostitute with the Egyptians, your big-membered neighbors, and multiplied your prostitutions to provoke me. ^ezekiel-16-26
 
-27 Therefore I stretched out my hand against you and reduced your allotment, and delivered you over to the whim of your enemies, the Philistines, who were revolted by your depraved conduct. ^ezekiel-16-27
+27. Therefore I stretched out my hand against you and reduced your allotment, and delivered you over to the whim of your enemies, the Philistines, who were revolted by your depraved conduct. ^ezekiel-16-27
 
-28 You also served as a prostitute for the Assyrians, because you were not satisfied. Even after serving as a prostitute for them, you were still not satisfied. ^ezekiel-16-28
+28. You also served as a prostitute for the Assyrians, because you were not satisfied. Even after serving as a prostitute for them, you were still not satisfied. ^ezekiel-16-28
 
-29 You increased your prostitutions again, now going to Chaldea, the land of traders; but despite this, you were still not satisfied. ^ezekiel-16-29
+29. You increased your prostitutions again, now going to Chaldea, the land of traders; but despite this, you were still not satisfied. ^ezekiel-16-29
 
-30 How wild your lust!—oracle of the Lord G OD —that you did all these works of a shameless prostitute, ^ezekiel-16-30
+30. How wild your lust!—oracle of the Lord G OD —that you did all these works of a shameless prostitute, ^ezekiel-16-30
 
-31 when you built your platform at every intersection and set up your high place in every public square. But unlike a prostitute, you disdained payment. ^ezekiel-16-31
+31. when you built your platform at every intersection and set up your high place in every public square. But unlike a prostitute, you disdained payment. ^ezekiel-16-31
 
-32 Adulterous wife, taking strangers in place of her husband! ^ezekiel-16-32
+32. Adulterous wife, taking strangers in place of her husband! ^ezekiel-16-32
 
-33 Prostitutes usually receive gifts. But you bestowed gifts on all your lovers, bribing them to come to you for prostitution from every side. ^ezekiel-16-33
+33. Prostitutes usually receive gifts. But you bestowed gifts on all your lovers, bribing them to come to you for prostitution from every side. ^ezekiel-16-33
 
-34 Thus in your prostitution you were different from any other woman. No one solicited you for prostitution. Instead, you yourself offered payment; what a reversal! ^ezekiel-16-34
+34. Thus in your prostitution you were different from any other woman. No one solicited you for prostitution. Instead, you yourself offered payment; what a reversal! ^ezekiel-16-34
 
-35 Therefore, prostitute, hear the word of the LORD! ^ezekiel-16-35
+35. Therefore, prostitute, hear the word of the LORD! ^ezekiel-16-35
 
-36 Thus says the Lord G OD: Because you poured out your lust and exposed your nakedness in your prostitution with your lovers and your abominable idols, because you gave the life-blood of your children to them, ^ezekiel-16-36
+36. Thus says the Lord G OD: Because you poured out your lust and exposed your nakedness in your prostitution with your lovers and your abominable idols, because you gave the life-blood of your children to them, ^ezekiel-16-36
 
-37 therefore, I will now gather together all your lovers with whom you found pleasure, both those you loved and those you hated; I will gather them against you from all sides and expose you naked for them to see. ^ezekiel-16-37
+37. therefore, I will now gather together all your lovers with whom you found pleasure, both those you loved and those you hated; I will gather them against you from all sides and expose you naked for them to see. ^ezekiel-16-37
 
-38 I will inflict on you the sentence of [[adultery]] and murder; I will bring on you bloody wrath and jealous anger. ^ezekiel-16-38
+38. I will inflict on you the sentence of [[adultery]] and murder; I will bring on you bloody wrath and jealous anger. ^ezekiel-16-38
 
-39 I will hand you over to them to tear down your platform and demolish your high place, to strip you of your garments and take away your splendid ornaments, leaving you stark naked. ^ezekiel-16-39
+39. I will hand you over to them to tear down your platform and demolish your high place, to strip you of your garments and take away your splendid ornaments, leaving you stark naked. ^ezekiel-16-39
 
-40 They shall lead an assembly against you to stone you and hack you to pieces with their swords. ^ezekiel-16-40
+40. They shall lead an assembly against you to stone you and hack you to pieces with their swords. ^ezekiel-16-40
 
-41 They shall set fire to your homes and inflict punishments on you while many women watch. Thus I will put an end to your prostitution, and you shall never again offer payment. ^ezekiel-16-41
+41. They shall set fire to your homes and inflict punishments on you while many women watch. Thus I will put an end to your prostitution, and you shall never again offer payment. ^ezekiel-16-41
 
-42 When I have spent my fury upon you I will stop being jealous about you, and calm down, no longer angry. ^ezekiel-16-42
+42. When I have spent my fury upon you I will stop being jealous about you, and calm down, no longer angry. ^ezekiel-16-42
 
-43 Because you did not remember the days of your youth but enraged me with all these things, see, I am bringing down your ways upon your head—oracle of the Lord G OD. Have you not added depravity to your other abominations? ^ezekiel-16-43
+43. Because you did not remember the days of your youth but enraged me with all these things, see, I am bringing down your ways upon your head—oracle of the Lord G OD. Have you not added depravity to your other abominations? ^ezekiel-16-43
 
-44 See, everyone who makes proverbs will make this proverb about you, “Like mother, like daughter.” ^ezekiel-16-44
+44. See, everyone who makes proverbs will make this proverb about you, “Like mother, like daughter.” ^ezekiel-16-44
 
-45 Yes, you are truly the daughter of your mother who rejected her husband and children: you are truly a sister to your sisters who rejected their husbands and children—your mother was a Hittite and your father an Amorite. ^ezekiel-16-45
+45. Yes, you are truly the daughter of your mother who rejected her husband and children: you are truly a sister to your sisters who rejected their husbands and children—your mother was a Hittite and your father an Amorite. ^ezekiel-16-45
 
-46 Your elder sister was Samaria with her daughters to the north of you; and your younger sister was Sodom and her daughters, south of you. ^ezekiel-16-46
+46. Your elder sister was Samaria with her daughters to the north of you; and your younger sister was Sodom and her daughters, south of you. ^ezekiel-16-46
 
-47 Not only did you walk in their ways and act as abominably as they did, but in a very short time you became more corrupt in all your ways than they were. ^ezekiel-16-47
+47. Not only did you walk in their ways and act as abominably as they did, but in a very short time you became more corrupt in all your ways than they were. ^ezekiel-16-47
 
-48 As I live—oracle of the Lord G OD —I swear that your sister Sodom with her daughters have not done the things you and your daughters have done! ^ezekiel-16-48
+48. As I live—oracle of the Lord G OD —I swear that your sister Sodom with her daughters have not done the things you and your daughters have done! ^ezekiel-16-48
 
-49 Now look at the guilt of your sister Sodom: she and her daughters were proud, sated with food, complacent in prosperity. They did not give any help to the poor and needy. ^ezekiel-16-49
+49. Now look at the guilt of your sister Sodom: she and her daughters were proud, sated with food, complacent in prosperity. They did not give any help to the poor and needy. ^ezekiel-16-49
 
-50 Instead, they became arrogant and committed abominations before me; then, as you have seen, I removed them. ^ezekiel-16-50
+50. Instead, they became arrogant and committed abominations before me; then, as you have seen, I removed them. ^ezekiel-16-50
 
-51 Samaria did not commit half the sins you did. You have done more abominable things than they did. You even made your sisters look righteous, with all the abominations you have done. ^ezekiel-16-51
+51. Samaria did not commit half the sins you did. You have done more abominable things than they did. You even made your sisters look righteous, with all the abominations you have done. ^ezekiel-16-51
 
-52 You, then, must bear your disgrace, for you have made a case for your sisters! Because your sins are more abominable than theirs, they seem righteous compared to you. Blush for shame, and bear the disgrace of having made your sisters appear righteous. ^ezekiel-16-52
+52. You, then, must bear your disgrace, for you have made a case for your sisters! Because your sins are more abominable than theirs, they seem righteous compared to you. Blush for shame, and bear the disgrace of having made your sisters appear righteous. ^ezekiel-16-52
 
-53 I will restore their fortunes, the fortunes of Sodom and her daughters, the fortunes of Samaria and her daughters—and your fortunes along with them. ^ezekiel-16-53
+53. I will restore their fortunes, the fortunes of Sodom and her daughters, the fortunes of Samaria and her daughters—and your fortunes along with them. ^ezekiel-16-53
 
-54 Thus you must bear your disgrace and be ashamed of all you have done to bring them comfort. ^ezekiel-16-54
+54. Thus you must bear your disgrace and be ashamed of all you have done to bring them comfort. ^ezekiel-16-54
 
-55 Yes, your sisters, Sodom and her daughters, Samaria and her daughters, shall return to the way they were, and you and your daughters shall return to the way you were. ^ezekiel-16-55
+55. Yes, your sisters, Sodom and her daughters, Samaria and her daughters, shall return to the way they were, and you and your daughters shall return to the way you were. ^ezekiel-16-55
 
-56 Did you not hold your sister Sodom in bad repute while you felt proud of yourself, ^ezekiel-16-56
+56. Did you not hold your sister Sodom in bad repute while you felt proud of yourself, ^ezekiel-16-56
 
-57 before your evil was exposed? Now you are like her, reproached by the Arameans and all their neighbors, despised on all sides by the Philistines. ^ezekiel-16-57
+57. before your evil was exposed? Now you are like her, reproached by the Arameans and all their neighbors, despised on all sides by the Philistines. ^ezekiel-16-57
 
-58 The penalty of your depravity and your abominations—you must bear it all—oracle of the LORD. ^ezekiel-16-58
+58. The penalty of your depravity and your abominations—you must bear it all—oracle of the LORD. ^ezekiel-16-58
 
-59 For thus says the Lord G OD: I will deal with you for what you did; you despised an oath by breaking a covenant. ^ezekiel-16-59
+59. For thus says the Lord G OD: I will deal with you for what you did; you despised an oath by breaking a covenant. ^ezekiel-16-59
 
-60 But I will remember the covenant I made with you when you were young; I will set up an everlasting covenant with you. ^ezekiel-16-60
+60. But I will remember the covenant I made with you when you were young; I will set up an everlasting covenant with you. ^ezekiel-16-60
 
-61 Then you shall remember your ways and be ashamed when you receive your sisters, those older and younger than you; I give them to you as daughters, but not by reason of your covenant. ^ezekiel-16-61
+61. Then you shall remember your ways and be ashamed when you receive your sisters, those older and younger than you; I give them to you as daughters, but not by reason of your covenant. ^ezekiel-16-61
 
-62 For I will re-establish my covenant with you, that you may know that I am the LORD, ^ezekiel-16-62
+62. For I will re-establish my covenant with you, that you may know that I am the LORD, ^ezekiel-16-62
 
-63 that you may remember and be ashamed, and never again open your mouth because of your disgrace, when I pardon you for all you have done—oracle of the Lord G OD. ^ezekiel-16-63
+63. that you may remember and be ashamed, and never again open your mouth because of your disgrace, when I pardon you for all you have done—oracle of the Lord G OD. ^ezekiel-16-63
 
 \* (16:3] – [4) By origin and birth…Hittite: Jerusalem’s pre-Israelite origins are the breeding ground for its inability to respond faithfully to the Lord’s generosity.
 

@@ -32,9 +32,9 @@ The principal contribution of the Deuteronomistic historian to the Book of Judge
 
 Thus the principal divisions of the book in outline are as follows:
 
-1 The Situation in Canaan Following the Israelite Conquest ([1:1] – [3:6]) ^judges-00-1
-2 Stories of the Judges ([3:7] – [16:31]) ^judges-00-2
-3 Further Stories of the Tribes of Dan and Benjamin ([17:1] – [21:25])<br>Judges – Chapter Index ^judges-00-3
+1. The Situation in Canaan Following the Israelite Conquest ([1:1] – [3:6]) ^judges-00-1
+2. Stories of the Judges ([3:7] – [16:31]) ^judges-00-2
+3. Further Stories of the Tribes of Dan and Benjamin ([17:1] – [21:25])<br>Judges – Chapter Index ^judges-00-3
 
 - [[judges-00|Judges, the Book of Judges]]
 - [[judges-01|Judges, Chapter 1]]

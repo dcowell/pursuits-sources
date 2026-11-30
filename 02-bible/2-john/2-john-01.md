@@ -20,31 +20,31 @@ description: 2 John, the Second Letter of John
 
 ## The Second Letter of John
 
-1 The Presbyter to the chosen Lady and to her children whom I love in truth—and not only I but also all who know the truth— ^2-john-01-1
+1. The Presbyter to the chosen Lady and to her children whom I love in truth—and not only I but also all who know the truth— ^2-john-01-1
 
-2 because of the truth that dwells in us and will be with us forever. ^2-john-01-2
+2. because of the truth that dwells in us and will be with us forever. ^2-john-01-2
 
-3 Grace, mercy, and peace will be with us from God the Father and from Jesus Christ the Father’s Son in truth and love. ^2-john-01-3
+3. Grace, mercy, and peace will be with us from God the Father and from Jesus Christ the Father’s Son in truth and love. ^2-john-01-3
 
-4 I rejoiced greatly to find some of your children walking in the truth just as we were commanded by the Father. ^2-john-01-4
+4. I rejoiced greatly to find some of your children walking in the truth just as we were commanded by the Father. ^2-john-01-4
 
-5 But now, Lady, I ask you, not as though I were writing a new commandment but the one we have had from the beginning: let us love one another. ^2-john-01-5
+5. But now, Lady, I ask you, not as though I were writing a new commandment but the one we have had from the beginning: let us love one another. ^2-john-01-5
 
-6 For this is love, that we walk according to his commandments; this is the commandment, as you heard from the beginning, in which you should walk. ^2-john-01-6
+6. For this is love, that we walk according to his commandments; this is the commandment, as you heard from the beginning, in which you should walk. ^2-john-01-6
 
-7 Many deceivers have gone out into the world, those who do not acknowledge Jesus Christ as coming in the flesh; such is the deceitful one and the antichrist. ^2-john-01-7
+7. Many deceivers have gone out into the world, those who do not acknowledge Jesus Christ as coming in the flesh; such is the deceitful one and the antichrist. ^2-john-01-7
 
-8 Look to yourselves that you do not lose what we worked for but may receive a full recompense. ^2-john-01-8
+8. Look to yourselves that you do not lose what we worked for but may receive a full recompense. ^2-john-01-8
 
-9 Anyone who is so “progressive” as not to remain in the teaching of the Christ does not have God; whoever remains in the teaching has the Father and the Son. ^2-john-01-9
+9. Anyone who is so “progressive” as not to remain in the teaching of the Christ does not have God; whoever remains in the teaching has the Father and the Son. ^2-john-01-9
 
-10 If anyone comes to you and does not bring this doctrine, do not receive him in your house or even greet him; ^2-john-01-10
+10. If anyone comes to you and does not bring this doctrine, do not receive him in your house or even greet him; ^2-john-01-10
 
-11 for whoever greets him shares in his evil works. ^2-john-01-11
+11. for whoever greets him shares in his evil works. ^2-john-01-11
 
-12 Although I have much to write to you, I do not intend to use paper and ink. Instead, I hope to visit you and to speak face to face so that our joy may be complete. ^2-john-01-12
+12. Although I have much to write to you, I do not intend to use paper and ink. Instead, I hope to visit you and to speak face to face so that our joy may be complete. ^2-john-01-12
 
-13 The children of your chosen sister send you greetings. ^2-john-01-13
+13. The children of your chosen sister send you greetings. ^2-john-01-13
 
 \* (1) The chosen Lady: literally, “elected”; this could also be translated “Kyria (a woman’s name) chosen (by God)” or “the lady Electa” or “Electa Kyria.” The adjective “chosen” is applied to all Christians at the beginning of other New Testament letters ([1 Pt 1:1]; [Ti 1:1]). The description is of a specific community with “children” who are its members. The truth: the affirmation of Jesus in the flesh and in contrast to false teaching (([[1-john-01|1 Jn 1]]:7]).
 

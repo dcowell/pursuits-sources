@@ -22,51 +22,51 @@ description: Galatians, Chapter 2
 
 **The Council of Jerusalem.**
 
-1 Then after fourteen years I again went up to Jerusalem with Barnabas, taking Titus along also. ^galatians-02-1
+1. Then after fourteen years I again went up to Jerusalem with Barnabas, taking Titus along also. ^galatians-02-1
 
-2 I went up in accord with a revelation, and I presented to them the gospel that I preach to the Gentiles—but privately to those of repute—so that I might not be running, or have run, in vain. ^galatians-02-2
+2. I went up in accord with a revelation, and I presented to them the gospel that I preach to the Gentiles—but privately to those of repute—so that I might not be running, or have run, in vain. ^galatians-02-2
 
-3 Moreover, not even Titus, who was with me, although he was a Greek, was compelled to be circumcised, ^galatians-02-3
+3. Moreover, not even Titus, who was with me, although he was a Greek, was compelled to be circumcised, ^galatians-02-3
 
-4 but because of the false brothers secretly brought in, who slipped in to spy on our freedom that we have in Christ Jesus, that they might enslave us— ^galatians-02-4
+4. but because of the false brothers secretly brought in, who slipped in to spy on our freedom that we have in Christ Jesus, that they might enslave us— ^galatians-02-4
 
-5 to them we did not submit even for a moment, so that the truth of the gospel might remain intact for you. ^galatians-02-5
+5. to them we did not submit even for a moment, so that the truth of the gospel might remain intact for you. ^galatians-02-5
 
-6 But from those who were reputed to be important (what they once were makes no difference to me; God shows no partiality)—those of repute made me add nothing. ^galatians-02-6
+6. But from those who were reputed to be important (what they once were makes no difference to me; God shows no partiality)—those of repute made me add nothing. ^galatians-02-6
 
-7 On the contrary, when they saw that I had been entrusted with the gospel to the uncircumcised, just as Peter to the circumcised, ^galatians-02-7
+7. On the contrary, when they saw that I had been entrusted with the gospel to the uncircumcised, just as Peter to the circumcised, ^galatians-02-7
 
-8 for the one who worked in Peter for an apostolate to the circumcised worked also in me for the Gentiles, ^galatians-02-8
+8. for the one who worked in Peter for an apostolate to the circumcised worked also in me for the Gentiles, ^galatians-02-8
 
-9 and when they recognized the grace bestowed upon me, James and Cephas and John, who were reputed to be pillars, gave me and Barnabas their right hands in partnership, that we should go to the Gentiles and they to the circumcised. ^galatians-02-9
+9. and when they recognized the grace bestowed upon me, James and Cephas and John, who were reputed to be pillars, gave me and Barnabas their right hands in partnership, that we should go to the Gentiles and they to the circumcised. ^galatians-02-9
 
-10 Only, we were to be mindful of the poor, which is the very thing I was eager to do. ^galatians-02-10
+10. Only, we were to be mindful of the poor, which is the very thing I was eager to do. ^galatians-02-10
 
 **Peter’s Inconsistency at Antioch.**
 
-11 And when Cephas came to Antioch, I opposed him to his face because he clearly was wrong. ^galatians-02-11
+11. And when Cephas came to Antioch, I opposed him to his face because he clearly was wrong. ^galatians-02-11
 
-12 For, until some people came from James, he used to eat with the Gentiles; but when they came, he began to draw back and separated himself, because he was afraid of the circumcised. ^galatians-02-12
+12. For, until some people came from James, he used to eat with the Gentiles; but when they came, he began to draw back and separated himself, because he was afraid of the circumcised. ^galatians-02-12
 
-13 And the rest of the Jews \[also\] acted hypocritically along with him, with the result that even Barnabas was carried away by their hypocrisy. ^galatians-02-13
+13. And the rest of the Jews \[also\] acted hypocritically along with him, with the result that even Barnabas was carried away by their hypocrisy. ^galatians-02-13
 
-14 But when I saw that they were not on the right road in line with the truth of the gospel, I said to Cephas in front of all, “If you, though a Jew, are living like a Gentile and not like a Jew, how can you compel the Gentiles to live like Jews?” ^galatians-02-14
+14. But when I saw that they were not on the right road in line with the truth of the gospel, I said to Cephas in front of all, “If you, though a Jew, are living like a Gentile and not like a Jew, how can you compel the Gentiles to live like Jews?” ^galatians-02-14
 
 **Faith and Works.**
 
-15 We, who are Jews by nature and not sinners from among the Gentiles, ^galatians-02-15
+15. We, who are Jews by nature and not sinners from among the Gentiles, ^galatians-02-15
 
-16 \[yet\] who know that a person is not justified by works of the law but through faith in Jesus Christ, even we have believed in Christ Jesus that we may be justified by faith in Christ and not by works of the law, because by works of the law no one will be justified. ^galatians-02-16
+16. \[yet\] who know that a person is not justified by works of the law but through faith in Jesus Christ, even we have believed in Christ Jesus that we may be justified by faith in Christ and not by works of the law, because by works of the law no one will be justified. ^galatians-02-16
 
-17 But if, in seeking to be justified in Christ, we ourselves are found to be sinners, is Christ then a minister of sin? Of course not! ^galatians-02-17
+17. But if, in seeking to be justified in Christ, we ourselves are found to be sinners, is Christ then a minister of sin? Of course not! ^galatians-02-17
 
-18 But if I am building up again those things that I tore down, then I show myself to be a transgressor. ^galatians-02-18
+18. But if I am building up again those things that I tore down, then I show myself to be a transgressor. ^galatians-02-18
 
-19 For through the law I died to the law, that I might live for God. I have been crucified with Christ; ^galatians-02-19
+19. For through the law I died to the law, that I might live for God. I have been crucified with Christ; ^galatians-02-19
 
-20 yet I live, no longer I, but Christ lives in me; insofar as I now live in the flesh, I live by faith in the Son of God who has loved me and given himself up for me. ^galatians-02-20
+20. yet I live, no longer I, but Christ lives in me; insofar as I now live in the flesh, I live by faith in the Son of God who has loved me and given himself up for me. ^galatians-02-20
 
-21 I do not nullify the grace of God; for if justification comes through the law, then Christ died for nothing. ^galatians-02-21
+21. I do not nullify the grace of God; for if justification comes through the law, then Christ died for nothing. ^galatians-02-21
 
 \* (2:1] – [10) Paul’s second journey to Jerusalem, according to Galatians, involved a private meeting with those of repute ([Gal 2:2]). At issue was a Gentile, Titus, and the question of circumcision, which false brothers ([Gal 2:4]) evidently demanded for him. Paul insists that the gospel he preaches ([Gal 2:2]; cf. [Gal 1:9], [11]) remained intact with no addition by those of repute ([Gal 2:6]); that Titus was not compelled to accept circumcision ([Gal 2:3]); and that he and the reputed pillars in Jerusalem agreed on how each would advance the missionary task ([Gal 1:7] – [10]). Usually, [Gal 1:1] – [10] is equated with the “Council of Jerusalem,” as it is called, described in [Acts 15]. See notes on ([[acts-of-the-apostles-15|Acts 15]]:6] – [12], [13] – [35], the latter concerning the “decree” that Paul does not mention.
 

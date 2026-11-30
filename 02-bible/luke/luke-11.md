@@ -22,129 +22,129 @@ description: luke-chapter 11
 
 **The Lord’s Prayer.**
 
-1 He was praying in a certain place, and when he had finished, one of his disciples said to him, “Lord, teach us to pray just as John taught his disciples.” ^luke-11-1
+1. He was praying in a certain place, and when he had finished, one of his disciples said to him, “Lord, teach us to pray just as John taught his disciples.” ^luke-11-1
 
-2 He said to them, “When you pray, say:<br>Father, hallowed be your name,<br>your kingdom come. ^luke-11-2
+2. He said to them, “When you pray, say:<br>Father, hallowed be your name,<br>your kingdom come. ^luke-11-2
 
-3 Give us each day our daily bread ^luke-11-3
+3. Give us each day our daily bread ^luke-11-3
 
-4 and forgive us our sins<br>for we ourselves forgive everyone in debt to us,<br>and do not subject us to the final test.” ^luke-11-4
+4. and forgive us our sins<br>for we ourselves forgive everyone in debt to us,<br>and do not subject us to the final test.” ^luke-11-4
 
 **Further Teachings on Prayer.**
 
-5 And he said to them, “Suppose one of you has a friend to whom he goes at midnight and says, ‘Friend, lend me three loaves of bread, ^luke-11-5
+5. And he said to them, “Suppose one of you has a friend to whom he goes at midnight and says, ‘Friend, lend me three loaves of bread, ^luke-11-5
 
-6 for a friend of mine has arrived at my house from a journey and I have nothing to offer him,’ ^luke-11-6
+6. for a friend of mine has arrived at my house from a journey and I have nothing to offer him,’ ^luke-11-6
 
-7 and he says in reply from within, ‘Do not bother me; the door has already been locked and my children and I are already in bed. I cannot get up to give you anything.’ ^luke-11-7
+7. and he says in reply from within, ‘Do not bother me; the door has already been locked and my children and I are already in bed. I cannot get up to give you anything.’ ^luke-11-7
 
-8 I tell you, if he does not get up to give him the loaves because of their friendship, he will get up to give him whatever he needs because of his persistence. ^luke-11-8
+8. I tell you, if he does not get up to give him the loaves because of their friendship, he will get up to give him whatever he needs because of his persistence. ^luke-11-8
 
 **The Answer to Prayer.**
 
-9 “And I tell you, ask and you will receive; seek and you will find; knock and the door will be opened to you. ^luke-11-9
+9. “And I tell you, ask and you will receive; seek and you will find; knock and the door will be opened to you. ^luke-11-9
 
-10 For everyone who asks, receives; and the one who seeks, finds; and to the one who knocks, the door will be opened. ^luke-11-10
+10. For everyone who asks, receives; and the one who seeks, finds; and to the one who knocks, the door will be opened. ^luke-11-10
 
-11 What father among you would hand his son a snake when he asks for a fish? ^luke-11-11
+11. What father among you would hand his son a snake when he asks for a fish? ^luke-11-11
 
-12 Or hand him a scorpion when he asks for an egg? ^luke-11-12
+12. Or hand him a scorpion when he asks for an egg? ^luke-11-12
 
-13 If you then, who are wicked, know how to give good gifts to your children, how much more will the Father in heaven give the holy Spirit to those who ask him?” ^luke-11-13
+13. If you then, who are wicked, know how to give good gifts to your children, how much more will the Father in heaven give the holy Spirit to those who ask him?” ^luke-11-13
 
 **Jesus and Beelzebul.**
 
-14 He was driving out a demon \[that was\] mute, and when the demon had gone out, the mute person spoke and the crowds were amazed. ^luke-11-14
+14. He was driving out a demon \[that was\] mute, and when the demon had gone out, the mute person spoke and the crowds were amazed. ^luke-11-14
 
-15 Some of them said, “By the power of Beelzebul, the prince of demons, he drives out demons.” ^luke-11-15
+15. Some of them said, “By the power of Beelzebul, the prince of demons, he drives out demons.” ^luke-11-15
 
-16 Others, to test him, asked him for a sign from heaven. ^luke-11-16
+16. Others, to test him, asked him for a sign from heaven. ^luke-11-16
 
-17 But he knew their thoughts and said to them, “Every kingdom divided against itself will be laid waste and house will fall against house. ^luke-11-17
+17. But he knew their thoughts and said to them, “Every kingdom divided against itself will be laid waste and house will fall against house. ^luke-11-17
 
-18 And if Satan is divided against himself, how will his kingdom stand? For you say that it is by Beelzebul that I drive out demons. ^luke-11-18
+18. And if Satan is divided against himself, how will his kingdom stand? For you say that it is by Beelzebul that I drive out demons. ^luke-11-18
 
-19 If I, then, drive out demons by Beelzebul, by whom do your own people drive them out? Therefore they will be your judges. ^luke-11-19
+19. If I, then, drive out demons by Beelzebul, by whom do your own people drive them out? Therefore they will be your judges. ^luke-11-19
 
-20 But if it is by the finger of God that \[I\] drive out demons, then the kingdom of God has come upon you. ^luke-11-20
+20. But if it is by the finger of God that \[I\] drive out demons, then the kingdom of God has come upon you. ^luke-11-20
 
-21 When a strong man fully armed guards his palace, his possessions are safe. ^luke-11-21
+21. When a strong man fully armed guards his palace, his possessions are safe. ^luke-11-21
 
-22 But when one stronger than he attacks and overcomes him, he takes away the armor on which he relied and distributes the spoils. ^luke-11-22
+22. But when one stronger than he attacks and overcomes him, he takes away the armor on which he relied and distributes the spoils. ^luke-11-22
 
-23 Whoever is not with me is against me, and whoever does not gather with me scatters. ^luke-11-23
+23. Whoever is not with me is against me, and whoever does not gather with me scatters. ^luke-11-23
 
 **The Return of the Unclean Spirit.**
 
-24 “When an unclean spirit goes out of someone, it roams through arid regions searching for rest but, finding none, it says, ‘I shall return to my home from which I came.’ ^luke-11-24
+24. “When an unclean spirit goes out of someone, it roams through arid regions searching for rest but, finding none, it says, ‘I shall return to my home from which I came.’ ^luke-11-24
 
-25 But upon returning, it finds it swept clean and put in order. ^luke-11-25
+25. But upon returning, it finds it swept clean and put in order. ^luke-11-25
 
-26 Then it goes and brings back seven other spirits more wicked than itself who move in and dwell there, and the last condition of that person is worse than the first.” ^luke-11-26
+26. Then it goes and brings back seven other spirits more wicked than itself who move in and dwell there, and the last condition of that person is worse than the first.” ^luke-11-26
 
 **True Blessedness.**
 
-27 While he was speaking, a woman from the crowd called out and said to him, “Blessed is the womb that carried you and the breasts at which you nursed.” ^luke-11-27
+27. While he was speaking, a woman from the crowd called out and said to him, “Blessed is the womb that carried you and the breasts at which you nursed.” ^luke-11-27
 
-28 He replied, “Rather, blessed are those who hear the word of God and observe it.” ^luke-11-28
+28. He replied, “Rather, blessed are those who hear the word of God and observe it.” ^luke-11-28
 
 **The Demand for a Sign.**
 
-29 While still more people gathered in the crowd, he said to them, “This generation is an evil generation; it seeks a sign, but no sign will be given it, except the sign of Jonah. ^luke-11-29
+29. While still more people gathered in the crowd, he said to them, “This generation is an evil generation; it seeks a sign, but no sign will be given it, except the sign of Jonah. ^luke-11-29
 
-30 Just as Jonah became a sign to the Ninevites, so will the Son of Man be to this generation. ^luke-11-30
+30. Just as Jonah became a sign to the Ninevites, so will the Son of Man be to this generation. ^luke-11-30
 
-31 At the judgment the queen of the south will rise with the men of this generation and she will condemn them, because she came from the ends of the earth to hear the wisdom of Solomon, and there is something greater than Solomon here. ^luke-11-31
+31. At the judgment the queen of the south will rise with the men of this generation and she will condemn them, because she came from the ends of the earth to hear the wisdom of Solomon, and there is something greater than Solomon here. ^luke-11-31
 
-32 At the judgment the men of Nineveh will arise with this generation and condemn it, because at the preaching of Jonah they repented, and there is something greater than Jonah here. ^luke-11-32
+32. At the judgment the men of Nineveh will arise with this generation and condemn it, because at the preaching of Jonah they repented, and there is something greater than Jonah here. ^luke-11-32
 
 **The Simile of Light.**
 
-33 “No one who lights a lamp hides it away or places it \[under a bushel basket\], but on a lampstand so that those who enter might see the light. ^luke-11-33
+33. “No one who lights a lamp hides it away or places it \[under a bushel basket\], but on a lampstand so that those who enter might see the light. ^luke-11-33
 
-34 The lamp of the body is your eye. When your eye is sound, then your whole body is filled with light, but when it is bad, then your body is in darkness. ^luke-11-34
+34. The lamp of the body is your eye. When your eye is sound, then your whole body is filled with light, but when it is bad, then your body is in darkness. ^luke-11-34
 
-35 Take care, then, that the light in you not become darkness. ^luke-11-35
+35. Take care, then, that the light in you not become darkness. ^luke-11-35
 
-36 If your whole body is full of light, and no part of it is in darkness, then it will be as full of light as a lamp illuminating you with its brightness.” ^luke-11-36
+36. If your whole body is full of light, and no part of it is in darkness, then it will be as full of light as a lamp illuminating you with its brightness.” ^luke-11-36
 
 **Denunciation of the Pharisees and Scholars of the Law.**
 
-37 After he had spoken, a Pharisee invited him to dine at his home. He entered and reclined at table to eat. ^luke-11-37
+37. After he had spoken, a Pharisee invited him to dine at his home. He entered and reclined at table to eat. ^luke-11-37
 
-38 The Pharisee was amazed to see that he did not observe the prescribed washing before the meal. ^luke-11-38
+38. The Pharisee was amazed to see that he did not observe the prescribed washing before the meal. ^luke-11-38
 
-39 The Lord said to him, “Oh you Pharisees! Although you cleanse the outside of the cup and the dish, inside you are filled with plunder and evil. ^luke-11-39
+39. The Lord said to him, “Oh you Pharisees! Although you cleanse the outside of the cup and the dish, inside you are filled with plunder and evil. ^luke-11-39
 
-40 You fools! Did not the maker of the outside also make the inside? ^luke-11-40
+40. You fools! Did not the maker of the outside also make the inside? ^luke-11-40
 
-41 But as to what is within, give alms, and behold, everything will be clean for you. ^luke-11-41
+41. But as to what is within, give alms, and behold, everything will be clean for you. ^luke-11-41
 
-42 Woe to you Pharisees! You pay tithes of mint and of rue and of every garden herb, but you pay no attention to judgment and to love for God. These you should have done, without overlooking the others. ^luke-11-42
+42. Woe to you Pharisees! You pay tithes of mint and of rue and of every garden herb, but you pay no attention to judgment and to love for God. These you should have done, without overlooking the others. ^luke-11-42
 
-43 Woe to you Pharisees! You love the seat of honor in synagogues and greetings in marketplaces. ^luke-11-43
+43. Woe to you Pharisees! You love the seat of honor in synagogues and greetings in marketplaces. ^luke-11-43
 
-44 Woe to you! You are like unseen graves over which people unknowingly walk.” ^luke-11-44
+44. Woe to you! You are like unseen graves over which people unknowingly walk.” ^luke-11-44
 
-45 Then one of the scholars of the law said to him in reply, “Teacher, by saying this you are insulting us too.” ^luke-11-45
+45. Then one of the scholars of the law said to him in reply, “Teacher, by saying this you are insulting us too.” ^luke-11-45
 
-46 And he said, “Woe also to you scholars of the law! You impose on people burdens hard to carry, but you yourselves do not lift one finger to touch them. ^luke-11-46
+46. And he said, “Woe also to you scholars of the law! You impose on people burdens hard to carry, but you yourselves do not lift one finger to touch them. ^luke-11-46
 
-47 Woe to you! You build the memorials of the prophets whom your ancestors killed. ^luke-11-47
+47. Woe to you! You build the memorials of the prophets whom your ancestors killed. ^luke-11-47
 
-48 Consequently, you bear witness and give consent to the deeds of your ancestors, for they killed them and you do the building. ^luke-11-48
+48. Consequently, you bear witness and give consent to the deeds of your ancestors, for they killed them and you do the building. ^luke-11-48
 
-49 Therefore, the wisdom of God said, ‘I will send to them prophets and apostles; some of them they will kill and persecute’ ^luke-11-49
+49. Therefore, the wisdom of God said, ‘I will send to them prophets and apostles; some of them they will kill and persecute’ ^luke-11-49
 
-50 in order that this generation might be charged with the blood of all the prophets shed since the foundation of the world, ^luke-11-50
+50. in order that this generation might be charged with the blood of all the prophets shed since the foundation of the world, ^luke-11-50
 
-51 from the blood of Abel to the blood of Zechariah who died between the altar and the temple building. Yes, I tell you, this generation will be charged with their blood! ^luke-11-51
+51. from the blood of Abel to the blood of Zechariah who died between the altar and the temple building. Yes, I tell you, this generation will be charged with their blood! ^luke-11-51
 
-52 Woe to you, scholars of the law! You have taken away the key of knowledge. You yourselves did not enter and you stopped those trying to enter.” ^luke-11-52
+52. Woe to you, scholars of the law! You have taken away the key of knowledge. You yourselves did not enter and you stopped those trying to enter.” ^luke-11-52
 
-53 When he left, the scribes and Pharisees began to act with hostility toward him and to interrogate him about many things, ^luke-11-53
+53. When he left, the scribes and Pharisees began to act with hostility toward him and to interrogate him about many things, ^luke-11-53
 
-54 for they were plotting to catch him at something he might say. ^luke-11-54
+54. for they were plotting to catch him at something he might say. ^luke-11-54
 
 \* (11:1] – [13) Luke presents three episodes concerned with prayer. The first (([[luke-11|Lk 11]]:1] – [4]) recounts Jesus teaching his disciples the Christian communal prayer, the “Our Father”; the second (([[luke-11|Lk 11]]:5] – [8]), the importance of persistence in prayer; the third (([[luke-11|Lk 11]]:9] – [13]), the effectiveness of prayer.
 

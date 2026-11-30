@@ -20,53 +20,53 @@ description: 1 Corinthians, Chapter 3
 
 ## Chapter 3
 
-1 Brothers, I could not talk to you as spiritual people, but as fleshly people, as infants in Christ. ^1-corinthians-03-1
+1. Brothers, I could not talk to you as spiritual people, but as fleshly people, as infants in Christ. ^1-corinthians-03-1
 
-2 I fed you milk, not solid food, because you were unable to take it. Indeed, you are still not able, even now, ^1-corinthians-03-2
+2. I fed you milk, not solid food, because you were unable to take it. Indeed, you are still not able, even now, ^1-corinthians-03-2
 
-3 for you are still of the flesh. While there is jealousy and rivalry among you, are you not of the flesh, and behaving in an ordinary human way? ^1-corinthians-03-3
+3. for you are still of the flesh. While there is jealousy and rivalry among you, are you not of the flesh, and behaving in an ordinary human way? ^1-corinthians-03-3
 
-4 Whenever someone says, “I belong to Paul,” and another, “I belong to Apollos,” are you not merely human? ^1-corinthians-03-4
+4. Whenever someone says, “I belong to Paul,” and another, “I belong to Apollos,” are you not merely human? ^1-corinthians-03-4
 
 **The Role of God’s Ministers.**
 
-5 What is Apollos, after all, and what is Paul? Ministers through whom you became believers, just as the Lord assigned each one. ^1-corinthians-03-5
+5. What is Apollos, after all, and what is Paul? Ministers through whom you became believers, just as the Lord assigned each one. ^1-corinthians-03-5
 
-6 I planted, Apollos watered, but God caused the growth. ^1-corinthians-03-6
+6. I planted, Apollos watered, but God caused the growth. ^1-corinthians-03-6
 
-7 Therefore, neither the one who plants nor the one who waters is anything, but only God, who causes the growth. ^1-corinthians-03-7
+7. Therefore, neither the one who plants nor the one who waters is anything, but only God, who causes the growth. ^1-corinthians-03-7
 
-8 The one who plants and the one who waters are equal, and each will receive wages in proportion to his labor. ^1-corinthians-03-8
+8. The one who plants and the one who waters are equal, and each will receive wages in proportion to his labor. ^1-corinthians-03-8
 
-9 For we are God’s co-workers; you are God’s field, God’s building. ^1-corinthians-03-9
+9. For we are God’s co-workers; you are God’s field, God’s building. ^1-corinthians-03-9
 
-10 According to the grace of God given to me, like a wise master builder I laid a foundation, and another is building upon it. But each one must be careful how he builds upon it, ^1-corinthians-03-10
+10. According to the grace of God given to me, like a wise master builder I laid a foundation, and another is building upon it. But each one must be careful how he builds upon it, ^1-corinthians-03-10
 
-11 for no one can lay a foundation other than the one that is there, namely, Jesus Christ. ^1-corinthians-03-11
+11. for no one can lay a foundation other than the one that is there, namely, Jesus Christ. ^1-corinthians-03-11
 
-12 If anyone builds on this foundation with gold, silver, precious stones, wood, hay, or straw, ^1-corinthians-03-12
+12. If anyone builds on this foundation with gold, silver, precious stones, wood, hay, or straw, ^1-corinthians-03-12
 
-13 the work of each will come to light, for the Day will disclose it. It will be revealed with fire, and the fire \[itself\] will test the quality of each one’s work. ^1-corinthians-03-13
+13. the work of each will come to light, for the Day will disclose it. It will be revealed with fire, and the fire \[itself\] will test the quality of each one’s work. ^1-corinthians-03-13
 
-14 If the work stands that someone built upon the foundation, that person will receive a wage. ^1-corinthians-03-14
+14. If the work stands that someone built upon the foundation, that person will receive a wage. ^1-corinthians-03-14
 
-15 But if someone’s work is burned up, that one will suffer loss; the person will be saved, but only as through fire. ^1-corinthians-03-15
+15. But if someone’s work is burned up, that one will suffer loss; the person will be saved, but only as through fire. ^1-corinthians-03-15
 
-16 Do you not know that you are the temple of God, and that the Spirit of God dwells in you? ^1-corinthians-03-16
+16. Do you not know that you are the temple of God, and that the Spirit of God dwells in you? ^1-corinthians-03-16
 
-17 If anyone destroys God’s temple, God will destroy that person; for the temple of God, which you are, is holy. ^1-corinthians-03-17
+17. If anyone destroys God’s temple, God will destroy that person; for the temple of God, which you are, is holy. ^1-corinthians-03-17
 
-18 Let no one deceive himself. If any one among you considers himself wise in this age, let him become a fool so as to become wise. ^1-corinthians-03-18
+18. Let no one deceive himself. If any one among you considers himself wise in this age, let him become a fool so as to become wise. ^1-corinthians-03-18
 
-19 For the wisdom of this world is foolishness in the eyes of God, for it is written:<br>“He catches the wise in their own ruses,” ^1-corinthians-03-19
+19. For the wisdom of this world is foolishness in the eyes of God, for it is written:<br>“He catches the wise in their own ruses,” ^1-corinthians-03-19
 
-20 and again:<br>“The Lord knows the thoughts of the wise, that they are vain.” ^1-corinthians-03-20
+20. and again:<br>“The Lord knows the thoughts of the wise, that they are vain.” ^1-corinthians-03-20
 
-21 So let no one boast about human beings, for everything belongs to you, ^1-corinthians-03-21
+21. So let no one boast about human beings, for everything belongs to you, ^1-corinthians-03-21
 
-22 Paul or Apollos or Cephas, or the world or life or death, or the present or the future: all belong to you, ^1-corinthians-03-22
+22. Paul or Apollos or Cephas, or the world or life or death, or the present or the future: all belong to you, ^1-corinthians-03-22
 
-23 and you to Christ, and Christ to God. ^1-corinthians-03-23
+23. and you to Christ, and Christ to God. ^1-corinthians-03-23
 
 \* (3:1] – [4) The Corinthians desire a sort of wisdom dialogue or colloquy with Paul; they are looking for solid, adult food, and he appears to disappoint their expectations. Paul counters: if such a dialogue has not yet taken place, the reason is that they are still at an immature stage of development (cf. ([[1-corinthians-02|1 Cor 2]]:6]).
 

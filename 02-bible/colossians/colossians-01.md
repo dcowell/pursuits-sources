@@ -22,73 +22,73 @@ description: Colossians, Chapter 1
 
 **Greeting.**
 
-1 Paul, an apostle of Christ Jesus by the will of God, and Timothy our brother, ^colossians-01-1
+1. Paul, an apostle of Christ Jesus by the will of God, and Timothy our brother, ^colossians-01-1
 
-2 to the holy ones and faithful brothers in Christ in Colossae: grace to you and peace from God our Father. ^colossians-01-2
+2. to the holy ones and faithful brothers in Christ in Colossae: grace to you and peace from God our Father. ^colossians-01-2
 
 **Thanksgiving.**
 
-3 We always give thanks to God, the Father of our Lord Jesus Christ, when we pray for you, ^colossians-01-3
+3. We always give thanks to God, the Father of our Lord Jesus Christ, when we pray for you, ^colossians-01-3
 
-4 for we have heard of your faith in Christ Jesus and the love that you have for all the holy ones ^colossians-01-4
+4. for we have heard of your faith in Christ Jesus and the love that you have for all the holy ones ^colossians-01-4
 
-5 because of the hope reserved for you in heaven. Of this you have already heard through the word of truth, the gospel, ^colossians-01-5
+5. because of the hope reserved for you in heaven. Of this you have already heard through the word of truth, the gospel, ^colossians-01-5
 
-6 that has come to you. Just as in the whole world it is bearing fruit and growing, so also among you, from the day you heard it and came to know the grace of God in truth, ^colossians-01-6
+6. that has come to you. Just as in the whole world it is bearing fruit and growing, so also among you, from the day you heard it and came to know the grace of God in truth, ^colossians-01-6
 
-7 as you learned it from Epaphras our beloved fellow slave, who is a trustworthy minister of Christ on your behalf ^colossians-01-7
+7. as you learned it from Epaphras our beloved fellow slave, who is a trustworthy minister of Christ on your behalf ^colossians-01-7
 
-8 and who also told us of your love in the Spirit. ^colossians-01-8
+8. and who also told us of your love in the Spirit. ^colossians-01-8
 
 **Prayer for Continued Progress.**
 
-9 Therefore, from the day we heard this, we do not cease praying for you and asking that you may be filled with the knowledge of his will through all spiritual wisdom and understanding ^colossians-01-9
+9. Therefore, from the day we heard this, we do not cease praying for you and asking that you may be filled with the knowledge of his will through all spiritual wisdom and understanding ^colossians-01-9
 
-10 to live in a manner worthy of the Lord, so as to be fully pleasing, in every good work bearing fruit and growing in the knowledge of God, ^colossians-01-10
+10. to live in a manner worthy of the Lord, so as to be fully pleasing, in every good work bearing fruit and growing in the knowledge of God, ^colossians-01-10
 
-11 strengthened with every power, in accord with his glorious might, for all endurance and patience, with joy ^colossians-01-11
+11. strengthened with every power, in accord with his glorious might, for all endurance and patience, with joy ^colossians-01-11
 
-12 giving thanks to the Father, who has made you fit to share in the inheritance of the holy ones in light. ^colossians-01-12
+12. giving thanks to the Father, who has made you fit to share in the inheritance of the holy ones in light. ^colossians-01-12
 
-13 He delivered us from the power of darkness and transferred us to the kingdom of his beloved Son, ^colossians-01-13
+13. He delivered us from the power of darkness and transferred us to the kingdom of his beloved Son, ^colossians-01-13
 
-14 in whom we have redemption, the forgiveness of sins. ^colossians-01-14
+14. in whom we have redemption, the forgiveness of sins. ^colossians-01-14
 
 # II. the Preeminence of Christ
 
 ## His Person and Work
 
-15 He is the image of the invisible God, the firstborn of all creation. ^colossians-01-15
+15. He is the image of the invisible God, the firstborn of all creation. ^colossians-01-15
 
-16 For in him were created all things in heaven and on earth, the visible and the invisible, whether thrones or dominions or principalities or powers; all things were created through him and for him. ^colossians-01-16
+16. For in him were created all things in heaven and on earth, the visible and the invisible, whether thrones or dominions or principalities or powers; all things were created through him and for him. ^colossians-01-16
 
-17 He is before all things,<br>and in him all things hold together. ^colossians-01-17
+17. He is before all things,<br>and in him all things hold together. ^colossians-01-17
 
-18 He is the head of the body, the church. He is the beginning, the firstborn from the dead, that in all things he himself might be preeminent. ^colossians-01-18
+18. He is the head of the body, the church. He is the beginning, the firstborn from the dead, that in all things he himself might be preeminent. ^colossians-01-18
 
-19 For in him all the fullness was pleased to dwell, ^colossians-01-19
+19. For in him all the fullness was pleased to dwell, ^colossians-01-19
 
-20 and through him to reconcile all things for him, making peace by the blood of his cross \[through him\], whether those on earth or those in heaven. ^colossians-01-20
+20. and through him to reconcile all things for him, making peace by the blood of his cross \[through him\], whether those on earth or those in heaven. ^colossians-01-20
 
-21 And you who once were alienated and hostile in mind because of evil deeds ^colossians-01-21
+21. And you who once were alienated and hostile in mind because of evil deeds ^colossians-01-21
 
-22 he has now reconciled in his fleshly body through his death, to present you holy, without blemish, and irreproachable before him, ^colossians-01-22
+22. he has now reconciled in his fleshly body through his death, to present you holy, without blemish, and irreproachable before him, ^colossians-01-22
 
-23 provided that you persevere in the faith, firmly grounded, stable, and not shifting from the hope of the gospel that you heard, which has been preached to every creature under heaven, of which I, Paul, am a minister. ^colossians-01-23
+23. provided that you persevere in the faith, firmly grounded, stable, and not shifting from the hope of the gospel that you heard, which has been preached to every creature under heaven, of which I, Paul, am a minister. ^colossians-01-23
 
 **Christ in Us.**
 
-24 Now I rejoice in my sufferings for your sake, and in my flesh I am filling up what is lacking in the afflictions of Christ on behalf of his body, which is the church, ^colossians-01-24
+24. Now I rejoice in my sufferings for your sake, and in my flesh I am filling up what is lacking in the afflictions of Christ on behalf of his body, which is the church, ^colossians-01-24
 
-25 of which I am a minister in accordance with God’s stewardship given to me to bring to completion for you the word of God, ^colossians-01-25
+25. of which I am a minister in accordance with God’s stewardship given to me to bring to completion for you the word of God, ^colossians-01-25
 
-26 the mystery hidden from ages and from generations past. But now it has been manifested to his holy ones, ^colossians-01-26
+26. the mystery hidden from ages and from generations past. But now it has been manifested to his holy ones, ^colossians-01-26
 
-27 to whom God chose to make known the riches of the glory of this mystery among the Gentiles; it is Christ in you, the hope for glory. ^colossians-01-27
+27. to whom God chose to make known the riches of the glory of this mystery among the Gentiles; it is Christ in you, the hope for glory. ^colossians-01-27
 
-28 It is he whom we proclaim, admonishing everyone and teaching everyone with all wisdom, that we may present everyone perfect in Christ. ^colossians-01-28
+28. It is he whom we proclaim, admonishing everyone and teaching everyone with all wisdom, that we may present everyone perfect in Christ. ^colossians-01-28
 
-29 For this I labor and struggle, in accord with the exercise of his power working within me. ^colossians-01-29
+29. For this I labor and struggle, in accord with the exercise of his power working within me. ^colossians-01-29
 
 \* (1:1] – [2) For the epistolary form used by Paul at the beginning of his letters, see note on ([[romans-01|Rom 1]]:1] – [7]. On holy ones or “God’s people,” see note on ([[romans-01|Rom 1]]:7]. Awareness of their calling helps this group to be faithful brothers and sisters in Christ, i.e., dedicated to the tasks implied in their calling.
 

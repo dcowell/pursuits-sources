@@ -22,33 +22,33 @@ description: Job, Chapter 26
 
 **Job’s Reply.**
 
-1 Then Job answered and said: ^job-26-1
+1. Then Job answered and said: ^job-26-1
 
-2 What help you give to the powerless,<br>what strength to the feeble arm! ^job-26-2
+2. What help you give to the powerless,<br>what strength to the feeble arm! ^job-26-2
 
-3 How you give counsel to one without wisdom;<br>how profuse is the advice you offer! ^job-26-3
+3. How you give counsel to one without wisdom;<br>how profuse is the advice you offer! ^job-26-3
 
-4 With whose help have you uttered those words,<br>whose breath comes forth from you? ^job-26-4
+4. With whose help have you uttered those words,<br>whose breath comes forth from you? ^job-26-4
 
-5 The shades beneath writhe in terror,<br>the waters, and their inhabitants. ^job-26-5
+5. The shades beneath writhe in terror,<br>the waters, and their inhabitants. ^job-26-5
 
-6 Naked before him is Sheol,<br>and Abaddon has no covering. ^job-26-6
+6. Naked before him is Sheol,<br>and Abaddon has no covering. ^job-26-6
 
-7 He stretches out Zaphon over the void,<br>and suspends the earth over nothing at all; ^job-26-7
+7. He stretches out Zaphon over the void,<br>and suspends the earth over nothing at all; ^job-26-7
 
-8 He binds up the waters in his clouds,<br>yet the cloud is not split by their weight; ^job-26-8
+8. He binds up the waters in his clouds,<br>yet the cloud is not split by their weight; ^job-26-8
 
-9 He holds back the appearance of the full moon<br>by spreading his clouds before it. ^job-26-9
+9. He holds back the appearance of the full moon<br>by spreading his clouds before it. ^job-26-9
 
-10 He has marked out a circle on the surface of the deep<br>as the boundary of light and darkness. ^job-26-10
+10. He has marked out a circle on the surface of the deep<br>as the boundary of light and darkness. ^job-26-10
 
-11 The pillars of the heavens tremble<br>and are stunned at his thunderous rebuke; ^job-26-11
+11. The pillars of the heavens tremble<br>and are stunned at his thunderous rebuke; ^job-26-11
 
-12 By his power he stilled Sea,<br>by his skill he crushed Rahab; ^job-26-12
+12. By his power he stilled Sea,<br>by his skill he crushed Rahab; ^job-26-12
 
-13 By his wind the heavens were made clear,<br>his hand pierced the fleeing serpent. ^job-26-13
+13. By his wind the heavens were made clear,<br>his hand pierced the fleeing serpent. ^job-26-13
 
-14 Lo, these are but the outlines of his ways,<br>and what a whisper of a word we hear of him:<br>Who can comprehend the thunder of his power? ^job-26-14
+14. Lo, these are but the outlines of his ways,<br>and what a whisper of a word we hear of him:<br>Who can comprehend the thunder of his power? ^job-26-14
 
 \* (26:1] – [14) Perhaps to be read as Job’s reply to Bildad’s short speech.
 

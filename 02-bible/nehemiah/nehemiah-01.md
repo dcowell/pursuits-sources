@@ -22,27 +22,27 @@ description: Nehemiah, Chapter 1
 
 **Nehemiah Hears Bad News.**
 
-1 The words of Nehemiah, son of Hacaliah.<br>In the month Kislev of the twentieth year, I was in the citadel of Susa ^nehemiah-01-1
+1. The words of Nehemiah, son of Hacaliah.<br>In the month Kislev of the twentieth year, I was in the citadel of Susa ^nehemiah-01-1
 
-2 when Hanani, one of my brothers, came with other men from Judah. I asked them about the Jews, the remnant preserved after the captivity, and about Jerusalem. ^nehemiah-01-2
+2. when Hanani, one of my brothers, came with other men from Judah. I asked them about the Jews, the remnant preserved after the captivity, and about Jerusalem. ^nehemiah-01-2
 
-3 They answered me: “The survivors of the captivity there in the province are in great distress and under reproach. The wall of Jerusalem has been breached, its gates gutted by fire.” ^nehemiah-01-3
+3. They answered me: “The survivors of the captivity there in the province are in great distress and under reproach. The wall of Jerusalem has been breached, its gates gutted by fire.” ^nehemiah-01-3
 
-4 When I heard this report, I began to weep and continued mourning for several days, fasting and praying before the God of heaven. ^nehemiah-01-4
+4. When I heard this report, I began to weep and continued mourning for several days, fasting and praying before the God of heaven. ^nehemiah-01-4
 
-5 I prayed: “LORD, God of heaven, great and awesome God, you preserve your covenant of mercy with those who love you and keep your commandments. ^nehemiah-01-5
+5. I prayed: “LORD, God of heaven, great and awesome God, you preserve your covenant of mercy with those who love you and keep your commandments. ^nehemiah-01-5
 
-6 May your ears be attentive, and your eyes open, to hear the prayer that I, your servant, now offer in your presence day and night for your servants the Israelites, confessing the sins we have committed against you, I and my ancestral house included. ^nehemiah-01-6
+6. May your ears be attentive, and your eyes open, to hear the prayer that I, your servant, now offer in your presence day and night for your servants the Israelites, confessing the sins we have committed against you, I and my ancestral house included. ^nehemiah-01-6
 
-7 We have greatly offended you, not keeping the commandments, the statutes, and the ordinances you entrusted to your servant Moses. ^nehemiah-01-7
+7. We have greatly offended you, not keeping the commandments, the statutes, and the ordinances you entrusted to your servant Moses. ^nehemiah-01-7
 
-8 But remember the admonition which you addressed to Moses, your servant, when you said: If you prove faithless, I will scatter you among the peoples; ^nehemiah-01-8
+8. But remember the admonition which you addressed to Moses, your servant, when you said: If you prove faithless, I will scatter you among the peoples; ^nehemiah-01-8
 
-9 but if you return to me and carefully keep my commandments, even though your outcasts have been driven to the farthest corner of the world, I will gather them from there, and bring them back to the place I have chosen as the dwelling place for my name. ^nehemiah-01-9
+9. but if you return to me and carefully keep my commandments, even though your outcasts have been driven to the farthest corner of the world, I will gather them from there, and bring them back to the place I have chosen as the dwelling place for my name. ^nehemiah-01-9
 
-10 They are your servants, your people, whom you freed by your great might and strong hand. ^nehemiah-01-10
+10. They are your servants, your people, whom you freed by your great might and strong hand. ^nehemiah-01-10
 
-11 LORD, may your ears be attentive to the prayer of your servant and that of all your servants who willingly revere your name. Grant success to your servant this day, and let him find favor with this man”—for I was cupbearer to the king. ^nehemiah-01-11
+11. LORD, may your ears be attentive to the prayer of your servant and that of all your servants who willingly revere your name. Grant success to your servant this day, and let him find favor with this man”—for I was cupbearer to the king. ^nehemiah-01-11
 
 \* (1:1) The first mission of Nehemiah, from the twentieth year of Artaxerxes I, lasted from the spring ([2:1]) of 445 B.C. until 433 B.C. ([5:14]). It is recounted in [1:1] – [6:15]; [12:27] – [43]; [6:16] – [7:5]; [11:1] – [21]; in terms of chronology, these texts may usefully be read in that order. Kislev: the ninth month (November–December). Susa: the winter residence of the Persian kings, in southwest Iran.
 

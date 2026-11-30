@@ -22,51 +22,51 @@ description: Ephesians, Chapter 2
 
 **Generosity of God’s Plan.**
 
-1 You were dead in your transgressions and sins ^ephesians-02-1
+1. You were dead in your transgressions and sins ^ephesians-02-1
 
-2 in which you once lived following the age of this world, following the ruler of the power of the air, the spirit that is now at work in the disobedient. ^ephesians-02-2
+2. in which you once lived following the age of this world, following the ruler of the power of the air, the spirit that is now at work in the disobedient. ^ephesians-02-2
 
-3 All of us once lived among them in the desires of our flesh, following the wishes of the flesh and the impulses, and we were by nature children of wrath, like the rest. ^ephesians-02-3
+3. All of us once lived among them in the desires of our flesh, following the wishes of the flesh and the impulses, and we were by nature children of wrath, like the rest. ^ephesians-02-3
 
-4 But God, who is rich in mercy, because of the great love he had for us, ^ephesians-02-4
+4. But God, who is rich in mercy, because of the great love he had for us, ^ephesians-02-4
 
-5 even when we were dead in our transgressions, brought us to life with Christ (by grace you have been saved), ^ephesians-02-5
+5. even when we were dead in our transgressions, brought us to life with Christ (by grace you have been saved), ^ephesians-02-5
 
-6 raised us up with him, and seated us with him in the heavens in Christ Jesus, ^ephesians-02-6
+6. raised us up with him, and seated us with him in the heavens in Christ Jesus, ^ephesians-02-6
 
-7 that in the ages to come he might show the immeasurable riches of his grace in his kindness to us in Christ Jesus. ^ephesians-02-7
+7. that in the ages to come he might show the immeasurable riches of his grace in his kindness to us in Christ Jesus. ^ephesians-02-7
 
-8 For by grace you have been saved through faith, and this is not from you; it is the gift of God; ^ephesians-02-8
+8. For by grace you have been saved through faith, and this is not from you; it is the gift of God; ^ephesians-02-8
 
-9 it is not from works, so no one may boast. ^ephesians-02-9
+9. it is not from works, so no one may boast. ^ephesians-02-9
 
-10 For we are his handiwork, created in Christ Jesus for the good works that God has prepared in advance, that we should live in them. ^ephesians-02-10
+10. For we are his handiwork, created in Christ Jesus for the good works that God has prepared in advance, that we should live in them. ^ephesians-02-10
 
 **One in Christ.**
 
-11 Therefore, remember that at one time you, Gentiles in the flesh, called the uncircumcision by those called the circumcision, which is done in the flesh by human hands, ^ephesians-02-11
+11. Therefore, remember that at one time you, Gentiles in the flesh, called the uncircumcision by those called the circumcision, which is done in the flesh by human hands, ^ephesians-02-11
 
-12 were at that time without Christ, alienated from the community of Israel and strangers to the covenants of promise, without hope and without God in the world. ^ephesians-02-12
+12. were at that time without Christ, alienated from the community of Israel and strangers to the covenants of promise, without hope and without God in the world. ^ephesians-02-12
 
-13 But now in Christ Jesus you who once were far off have become near by the blood of Christ. ^ephesians-02-13
+13. But now in Christ Jesus you who once were far off have become near by the blood of Christ. ^ephesians-02-13
 
-14 For he is our peace, he who made both one and broke down the dividing wall of enmity, through his flesh, ^ephesians-02-14
+14. For he is our peace, he who made both one and broke down the dividing wall of enmity, through his flesh, ^ephesians-02-14
 
-15 abolishing the law with its commandments and legal claims, that he might create in himself one new person in place of the two, thus establishing peace, ^ephesians-02-15
+15. abolishing the law with its commandments and legal claims, that he might create in himself one new person in place of the two, thus establishing peace, ^ephesians-02-15
 
-16 and might reconcile both with God, in one body, through the cross, putting that enmity to death by it. ^ephesians-02-16
+16. and might reconcile both with God, in one body, through the cross, putting that enmity to death by it. ^ephesians-02-16
 
-17 He came and preached peace to you who were far off and peace to those who were near, ^ephesians-02-17
+17. He came and preached peace to you who were far off and peace to those who were near, ^ephesians-02-17
 
-18 for through him we both have access in one Spirit to the Father. ^ephesians-02-18
+18. for through him we both have access in one Spirit to the Father. ^ephesians-02-18
 
-19 So then you are no longer strangers and sojourners, but you are fellow citizens with the holy ones and members of the household of God, ^ephesians-02-19
+19. So then you are no longer strangers and sojourners, but you are fellow citizens with the holy ones and members of the household of God, ^ephesians-02-19
 
-20 built upon the foundation of the apostles and prophets, with Christ Jesus himself as the capstone. ^ephesians-02-20
+20. built upon the foundation of the apostles and prophets, with Christ Jesus himself as the capstone. ^ephesians-02-20
 
-21 Through him the whole structure is held together and grows into a temple sacred in the Lord; ^ephesians-02-21
+21. Through him the whole structure is held together and grows into a temple sacred in the Lord; ^ephesians-02-21
 
-22 in him you also are being built together into a dwelling place of God in the Spirit. ^ephesians-02-22
+22. in him you also are being built together into a dwelling place of God in the Spirit. ^ephesians-02-22
 
 \* (2:1] – [22) The gospel of salvation ([Eph 1:13]) that God worked in Christ ([Eph 1:20]) is reiterated in terms of what God’s great love ([Eph 2:4]), expressed in Christ, means for us. The passage sometimes addresses you, Gentiles ([Eph 2:1] – [2], [8], [11] – [13], [19], [22]), but other times speaks of all of us who believe ([Eph 2:3] – [7], [10], [14], [18]). In urging people to remember their grim past when they were dead in sins ([Eph 2:1] – [3], [11] – [12]) and what they are now in Christ ([Eph 2:4] – [10], [13]), the author sees both Jew and Gentile reconciled with God, now one new person, a new humanity, one body, the household of God, a temple and dwelling place of God’s Spirit ([Eph 2:15] – [16], [19] – [22]). The presentation falls into two parts, the second stressing more the meaning for the church.
 

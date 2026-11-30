@@ -22,61 +22,61 @@ description: Ephesians, Chapter 1
 
 **Greeting.**
 
-1 Paul, an apostle of Christ Jesus by the will of God, to the holy ones who are \[in Ephesus\] faithful in Christ Jesus: ^ephesians-01-1
+1. Paul, an apostle of Christ Jesus by the will of God, to the holy ones who are \[in Ephesus\] faithful in Christ Jesus: ^ephesians-01-1
 
-2 grace to you and peace from God our Father and the Lord Jesus Christ. ^ephesians-01-2
+2. grace to you and peace from God our Father and the Lord Jesus Christ. ^ephesians-01-2
 
 **The Father’s Plan of Salvation.**
 
-3 Blessed be the God and Father of our Lord Jesus Christ, who has blessed us in Christ with every spiritual blessing in the heavens, ^ephesians-01-3
+3. Blessed be the God and Father of our Lord Jesus Christ, who has blessed us in Christ with every spiritual blessing in the heavens, ^ephesians-01-3
 
-4 as he chose us in him, before the foundation of the world, to be holy and without blemish before him. In love ^ephesians-01-4
+4. as he chose us in him, before the foundation of the world, to be holy and without blemish before him. In love ^ephesians-01-4
 
-5 he destined us for adoption to himself through Jesus Christ, in accord with the favor of his will, ^ephesians-01-5
+5. he destined us for adoption to himself through Jesus Christ, in accord with the favor of his will, ^ephesians-01-5
 
-6 for the praise of the glory of his grace that he granted us in the beloved. ^ephesians-01-6
+6. for the praise of the glory of his grace that he granted us in the beloved. ^ephesians-01-6
 
 **Fulfillment through Christ.**
 
-7 In him we have redemption by his blood, the forgiveness of transgressions, in accord with the riches of his grace ^ephesians-01-7
+7. In him we have redemption by his blood, the forgiveness of transgressions, in accord with the riches of his grace ^ephesians-01-7
 
-8 that he lavished upon us. In all wisdom and insight, ^ephesians-01-8
+8. that he lavished upon us. In all wisdom and insight, ^ephesians-01-8
 
-9 he has made known to us the mystery of his will in accord with his favor that he set forth in him ^ephesians-01-9
+9. he has made known to us the mystery of his will in accord with his favor that he set forth in him ^ephesians-01-9
 
-10 as a plan for the fullness of times, to sum up all things in Christ, in heaven and on earth. ^ephesians-01-10
+10. as a plan for the fullness of times, to sum up all things in Christ, in heaven and on earth. ^ephesians-01-10
 
 **Inheritance through the Spirit.**
 
-11 In him we were also chosen, destined in accord with the purpose of the One who accomplishes all things according to the intention of his will, ^ephesians-01-11
+11. In him we were also chosen, destined in accord with the purpose of the One who accomplishes all things according to the intention of his will, ^ephesians-01-11
 
-12 so that we might exist for the praise of his glory, we who first hoped in Christ. ^ephesians-01-12
+12. so that we might exist for the praise of his glory, we who first hoped in Christ. ^ephesians-01-12
 
-13 In him you also, who have heard the word of truth, the gospel of your salvation, and have believed in him, were sealed with the promised holy Spirit, ^ephesians-01-13
+13. In him you also, who have heard the word of truth, the gospel of your salvation, and have believed in him, were sealed with the promised holy Spirit, ^ephesians-01-13
 
-14 which is the first installment of our inheritance toward redemption as God’s possession, to the praise of his glory. ^ephesians-01-14
+14. which is the first installment of our inheritance toward redemption as God’s possession, to the praise of his glory. ^ephesians-01-14
 
 # Ii. Unity of the Church in Christ
 
 **The Church as Christ’s Body.**
 
-15 Therefore, I, too, hearing of your faith in the Lord Jesus and of your love for all the holy ones, ^ephesians-01-15
+15. Therefore, I, too, hearing of your faith in the Lord Jesus and of your love for all the holy ones, ^ephesians-01-15
 
-16 do not cease giving thanks for you, remembering you in my prayers, ^ephesians-01-16
+16. do not cease giving thanks for you, remembering you in my prayers, ^ephesians-01-16
 
-17 that the God of our Lord Jesus Christ, the Father of glory, may give you a spirit of wisdom and revelation resulting in knowledge of him. ^ephesians-01-17
+17. that the God of our Lord Jesus Christ, the Father of glory, may give you a spirit of wisdom and revelation resulting in knowledge of him. ^ephesians-01-17
 
-18 May the eyes of \[your\] hearts be enlightened, that you may know what is the hope that belongs to his call, what are the riches of glory in his inheritance among the holy ones, ^ephesians-01-18
+18. May the eyes of \[your\] hearts be enlightened, that you may know what is the hope that belongs to his call, what are the riches of glory in his inheritance among the holy ones, ^ephesians-01-18
 
-19 and what is the surpassing greatness of his power for us who believe, in accord with the exercise of his great might, ^ephesians-01-19
+19. and what is the surpassing greatness of his power for us who believe, in accord with the exercise of his great might, ^ephesians-01-19
 
-20 which he worked in Christ, raising him from the dead and seating him at his right hand in the heavens, ^ephesians-01-20
+20. which he worked in Christ, raising him from the dead and seating him at his right hand in the heavens, ^ephesians-01-20
 
-21 far above every principality, authority, power, and dominion, and every name that is named not only in this age but also in the one to come. ^ephesians-01-21
+21. far above every principality, authority, power, and dominion, and every name that is named not only in this age but also in the one to come. ^ephesians-01-21
 
-22 And he put all things beneath his feet and gave him as head over all things to the church, ^ephesians-01-22
+22. And he put all things beneath his feet and gave him as head over all things to the church, ^ephesians-01-22
 
-23 which is his body, the fullness of the one who fills all things in every way. ^ephesians-01-23
+23. which is his body, the fullness of the one who fills all things in every way. ^ephesians-01-23
 
 \* (1:1] – [2) For the epistolary form used at the beginning of letters, see note on ([[romans-01|Rom 1]]:1] – [7]. Twenty-two of the thirty Greek words in [Eph 1:1] – [2] also occur in [Col 1:1] – [2].
 

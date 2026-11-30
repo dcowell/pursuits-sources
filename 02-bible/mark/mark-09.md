@@ -20,123 +20,123 @@ description: Mark, Chapter 9
 
 ## Chapter 9
 
-1 He also said to them, “Amen, I say to you, there are some standing here who will not taste death until they see that the kingdom of God has come in power.” ^mark-09-1
+1. He also said to them, “Amen, I say to you, there are some standing here who will not taste death until they see that the kingdom of God has come in power.” ^mark-09-1
 
 **The Transfiguration of Jesus.**
 
-2 After six days Jesus took Peter, James, and John and led them up a high mountain apart by themselves. And he was transfigured before them, ^mark-09-2
+2. After six days Jesus took Peter, James, and John and led them up a high mountain apart by themselves. And he was transfigured before them, ^mark-09-2
 
-3 and his clothes became dazzling white, such as no fuller on earth could bleach them. ^mark-09-3
+3. and his clothes became dazzling white, such as no fuller on earth could bleach them. ^mark-09-3
 
-4 Then Elijah appeared to them along with Moses, and they were conversing with Jesus. ^mark-09-4
+4. Then Elijah appeared to them along with Moses, and they were conversing with Jesus. ^mark-09-4
 
-5 Then Peter said to Jesus in reply, “Rabbi, it is good that we are here! Let us make three tents: one for you, one for Moses, and one for Elijah.” ^mark-09-5
+5. Then Peter said to Jesus in reply, “Rabbi, it is good that we are here! Let us make three tents: one for you, one for Moses, and one for Elijah.” ^mark-09-5
 
-6 He hardly knew what to say, they were so terrified. ^mark-09-6
+6. He hardly knew what to say, they were so terrified. ^mark-09-6
 
-7 Then a cloud came, casting a shadow over them; then from the cloud came a voice, “This is my beloved Son. Listen to him.” ^mark-09-7
+7. Then a cloud came, casting a shadow over them; then from the cloud came a voice, “This is my beloved Son. Listen to him.” ^mark-09-7
 
-8 Suddenly, looking around, they no longer saw anyone but Jesus alone with them. ^mark-09-8
+8. Suddenly, looking around, they no longer saw anyone but Jesus alone with them. ^mark-09-8
 
 **The Coming of Elijah.**
 
-9 As they were coming down from the mountain, he charged them not to relate what they had seen to anyone, except when the Son of Man had risen from the dead. ^mark-09-9
+9. As they were coming down from the mountain, he charged them not to relate what they had seen to anyone, except when the Son of Man had risen from the dead. ^mark-09-9
 
-10 So they kept the matter to themselves, questioning what rising from the dead meant. ^mark-09-10
+10. So they kept the matter to themselves, questioning what rising from the dead meant. ^mark-09-10
 
-11 Then they asked him, “Why do the scribes say that Elijah must come first?” ^mark-09-11
+11. Then they asked him, “Why do the scribes say that Elijah must come first?” ^mark-09-11
 
-12 He told them, “Elijah will indeed come first and restore all things, yet how is it written regarding the Son of Man that he must suffer greatly and be treated with contempt? ^mark-09-12
+12. He told them, “Elijah will indeed come first and restore all things, yet how is it written regarding the Son of Man that he must suffer greatly and be treated with contempt? ^mark-09-12
 
-13 But I tell you that Elijah has come and they did to him whatever they pleased, as it is written of him.” ^mark-09-13
+13. But I tell you that Elijah has come and they did to him whatever they pleased, as it is written of him.” ^mark-09-13
 
 **The Healing of a Boy with a Demon.**
 
-14 When they came to the disciples, they saw a large crowd around them and scribes arguing with them. ^mark-09-14
+14. When they came to the disciples, they saw a large crowd around them and scribes arguing with them. ^mark-09-14
 
-15 Immediately on seeing him, the whole crowd was utterly amazed. They ran up to him and greeted him. ^mark-09-15
+15. Immediately on seeing him, the whole crowd was utterly amazed. They ran up to him and greeted him. ^mark-09-15
 
-16 He asked them, “What are you arguing about with them?” ^mark-09-16
+16. He asked them, “What are you arguing about with them?” ^mark-09-16
 
-17 Someone from the crowd answered him, “Teacher, I have brought to you my son possessed by a mute spirit. ^mark-09-17
+17. Someone from the crowd answered him, “Teacher, I have brought to you my son possessed by a mute spirit. ^mark-09-17
 
-18 Wherever it seizes him, it throws him down; he foams at the mouth, grinds his teeth, and becomes rigid. I asked your disciples to drive it out, but they were unable to do so.” ^mark-09-18
+18. Wherever it seizes him, it throws him down; he foams at the mouth, grinds his teeth, and becomes rigid. I asked your disciples to drive it out, but they were unable to do so.” ^mark-09-18
 
-19 He said to them in reply, “O faithless generation, how long will I be with you? How long will I endure you? Bring him to me.” ^mark-09-19
+19. He said to them in reply, “O faithless generation, how long will I be with you? How long will I endure you? Bring him to me.” ^mark-09-19
 
-20 They brought the boy to him. And when he saw him, the spirit immediately threw the boy into convulsions. As he fell to the ground, he began to roll around and foam at the mouth. ^mark-09-20
+20. They brought the boy to him. And when he saw him, the spirit immediately threw the boy into convulsions. As he fell to the ground, he began to roll around and foam at the mouth. ^mark-09-20
 
-21 Then he questioned his father, “How long has this been happening to him?” He replied, “Since childhood. ^mark-09-21
+21. Then he questioned his father, “How long has this been happening to him?” He replied, “Since childhood. ^mark-09-21
 
-22 It has often thrown him into fire and into water to kill him. But if you can do anything, have compassion on us and help us.” ^mark-09-22
+22. It has often thrown him into fire and into water to kill him. But if you can do anything, have compassion on us and help us.” ^mark-09-22
 
-23 Jesus said to him, “‘If you can!’ Everything is possible to one who has faith.” ^mark-09-23
+23. Jesus said to him, “‘If you can!’ Everything is possible to one who has faith.” ^mark-09-23
 
-24 Then the boy’s father cried out, “I do believe, help my unbelief!” ^mark-09-24
+24. Then the boy’s father cried out, “I do believe, help my unbelief!” ^mark-09-24
 
-25 Jesus, on seeing a crowd rapidly gathering, rebuked the unclean spirit and said to it, “Mute and deaf spirit, I command you: come out of him and never enter him again!” ^mark-09-25
+25. Jesus, on seeing a crowd rapidly gathering, rebuked the unclean spirit and said to it, “Mute and deaf spirit, I command you: come out of him and never enter him again!” ^mark-09-25
 
-26 Shouting and throwing the boy into convulsions, it came out. He became like a corpse, which caused many to say, “He is dead!” ^mark-09-26
+26. Shouting and throwing the boy into convulsions, it came out. He became like a corpse, which caused many to say, “He is dead!” ^mark-09-26
 
-27 But Jesus took him by the hand, raised him, and he stood up. ^mark-09-27
+27. But Jesus took him by the hand, raised him, and he stood up. ^mark-09-27
 
-28 When he entered the house, his disciples asked him in private, “Why could we not drive it out?” ^mark-09-28
+28. When he entered the house, his disciples asked him in private, “Why could we not drive it out?” ^mark-09-28
 
-29 He said to them, “This kind can only come out through prayer.” ^mark-09-29
+29. He said to them, “This kind can only come out through prayer.” ^mark-09-29
 
 **The Second Prediction of the Passion.**
 
-30 They left from there and began a journey through Galilee, but he did not wish anyone to know about it. ^mark-09-30
+30. They left from there and began a journey through Galilee, but he did not wish anyone to know about it. ^mark-09-30
 
-31 He was teaching his disciples and telling them, “The Son of Man is to be handed over to men and they will kill him, and three days after his death he will rise.” ^mark-09-31
+31. He was teaching his disciples and telling them, “The Son of Man is to be handed over to men and they will kill him, and three days after his death he will rise.” ^mark-09-31
 
-32 But they did not understand the saying, and they were afraid to question him. ^mark-09-32
+32. But they did not understand the saying, and they were afraid to question him. ^mark-09-32
 
 # Iv. the Full Revelation of the Mystery
 
 **The Greatest in the Kingdom.**
 
-33 They came to Capernaum and, once inside the house, he began to ask them, “What were you arguing about on the way?” ^mark-09-33
+33. They came to Capernaum and, once inside the house, he began to ask them, “What were you arguing about on the way?” ^mark-09-33
 
-34 But they remained silent. They had been discussing among themselves on the way who was the greatest. ^mark-09-34
+34. But they remained silent. They had been discussing among themselves on the way who was the greatest. ^mark-09-34
 
-35 Then he sat down, called the Twelve, and said to them, “If anyone wishes to be first, he shall be the last of all and the servant of all.” ^mark-09-35
+35. Then he sat down, called the Twelve, and said to them, “If anyone wishes to be first, he shall be the last of all and the servant of all.” ^mark-09-35
 
-36 Taking a child he placed it in their midst, and putting his arms around it he said to them, ^mark-09-36
+36. Taking a child he placed it in their midst, and putting his arms around it he said to them, ^mark-09-36
 
-37 “Whoever receives one child such as this in my name, receives me; and whoever receives me, receives not me but the One who sent me.” ^mark-09-37
+37. “Whoever receives one child such as this in my name, receives me; and whoever receives me, receives not me but the One who sent me.” ^mark-09-37
 
 **Another Exorcist.**
 
-38 John said to him, “Teacher, we saw someone driving out demons in your name, and we tried to prevent him because he does not follow us.” ^mark-09-38
+38. John said to him, “Teacher, we saw someone driving out demons in your name, and we tried to prevent him because he does not follow us.” ^mark-09-38
 
-39 Jesus replied, “Do not prevent him. There is no one who performs a mighty deed in my name who can at the same time speak ill of me. ^mark-09-39
+39. Jesus replied, “Do not prevent him. There is no one who performs a mighty deed in my name who can at the same time speak ill of me. ^mark-09-39
 
-40 For whoever is not against us is for us. ^mark-09-40
+40. For whoever is not against us is for us. ^mark-09-40
 
-41 Anyone who gives you a cup of water to drink because you belong to Christ, amen, I say to you, will surely not lose his reward. ^mark-09-41
+41. Anyone who gives you a cup of water to drink because you belong to Christ, amen, I say to you, will surely not lose his reward. ^mark-09-41
 
 **Temptations to Sin.**
 
-42 “Whoever causes one of these little ones who believe \[in me\] to sin, it would be better for him if a great millstone were put around his neck and he were thrown into the sea. ^mark-09-42
+42. “Whoever causes one of these little ones who believe \[in me\] to sin, it would be better for him if a great millstone were put around his neck and he were thrown into the sea. ^mark-09-42
 
-43 If your hand causes you to sin, cut it off. It is better for you to enter into life maimed than with two hands to go into Gehenna, into the unquenchable fire. ^mark-09-43
+43. If your hand causes you to sin, cut it off. It is better for you to enter into life maimed than with two hands to go into Gehenna, into the unquenchable fire. ^mark-09-43
 
-44 * ^mark-09-44
+44. * ^mark-09-44
 
-45 And if your foot causes you to sin, cut it off. It is better for you to enter into life crippled than with two feet to be thrown into Gehenna. ^mark-09-45
+45. And if your foot causes you to sin, cut it off. It is better for you to enter into life crippled than with two feet to be thrown into Gehenna. ^mark-09-45
 
-46 * ^mark-09-46
+46. * ^mark-09-46
 
-47 And if your eye causes you to sin, pluck it out. Better for you to enter into the kingdom of God with one eye than with two eyes to be thrown into Gehenna, ^mark-09-47
+47. And if your eye causes you to sin, pluck it out. Better for you to enter into the kingdom of God with one eye than with two eyes to be thrown into Gehenna, ^mark-09-47
 
-48 where ‘their worm does not die, and the fire is not quenched.’ ^mark-09-48
+48. where ‘their worm does not die, and the fire is not quenched.’ ^mark-09-48
 
 **The Simile of Salt.**
 
-49 “Everyone will be salted with fire. ^mark-09-49
+49. “Everyone will be salted with fire. ^mark-09-49
 
-50 Salt is good, but if salt becomes insipid, with what will you restore its flavor? Keep salt in yourselves and you will have peace with one another.” ^mark-09-50
+50. Salt is good, but if salt becomes insipid, with what will you restore its flavor? Keep salt in yourselves and you will have peace with one another.” ^mark-09-50
 
 \* (9:1) There are some standing…come in power: understood by some to refer to the establishment by God’s power of his kingdom on earth in and through the church; more likely, as understood by others, a reference to the imminent parousia.
 

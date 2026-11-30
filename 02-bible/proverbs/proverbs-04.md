@@ -22,63 +22,63 @@ description: Proverbs, Chapter 4
 
 ### The Teacher as Model Disciple
 
-1 Hear, O children, a father’s instruction,<br>be attentive, that you may gain understanding! ^proverbs-04-1
+1. Hear, O children, a father’s instruction,<br>be attentive, that you may gain understanding! ^proverbs-04-1
 
-2 Yes, excellent advice I give you;<br>my teaching do not forsake. ^proverbs-04-2
+2. Yes, excellent advice I give you;<br>my teaching do not forsake. ^proverbs-04-2
 
-3 When I was my father’s child,<br>tender, the darling of my mother, ^proverbs-04-3
+3. When I was my father’s child,<br>tender, the darling of my mother, ^proverbs-04-3
 
-4 He taught me and said to me:<br>“Let your heart hold fast my words:<br>keep my commands, and live! ^proverbs-04-4
+4. He taught me and said to me:<br>“Let your heart hold fast my words:<br>keep my commands, and live! ^proverbs-04-4
 
-5 Get wisdom, get understanding!<br>Do not forget or turn aside from the words of my mouth. ^proverbs-04-5
+5. Get wisdom, get understanding!<br>Do not forget or turn aside from the words of my mouth. ^proverbs-04-5
 
-6 Do not forsake her, and she will preserve you;<br>love her, and she will safeguard you; ^proverbs-04-6
+6. Do not forsake her, and she will preserve you;<br>love her, and she will safeguard you; ^proverbs-04-6
 
-7 The beginning of wisdom is: get wisdom;<br>whatever else you get, get understanding. ^proverbs-04-7
+7. The beginning of wisdom is: get wisdom;<br>whatever else you get, get understanding. ^proverbs-04-7
 
-8 Extol her, and she will exalt you;<br>she will bring you honors if you embrace her; ^proverbs-04-8
+8. Extol her, and she will exalt you;<br>she will bring you honors if you embrace her; ^proverbs-04-8
 
-9 She will put on your head a graceful diadem;<br>a glorious crown will she bestow on you.” ^proverbs-04-9
+9. She will put on your head a graceful diadem;<br>a glorious crown will she bestow on you.” ^proverbs-04-9
 
 ### The Two Ways
 
-10 Hear, my son, and receive my words,<br>and the years of your life shall be many. ^proverbs-04-10
+10. Hear, my son, and receive my words,<br>and the years of your life shall be many. ^proverbs-04-10
 
-11 On the way of wisdom I direct you,<br>I lead you on straight paths. ^proverbs-04-11
+11. On the way of wisdom I direct you,<br>I lead you on straight paths. ^proverbs-04-11
 
-12 When you walk, your step will not be impeded,<br>and should you run, you will not stumble. ^proverbs-04-12
+12. When you walk, your step will not be impeded,<br>and should you run, you will not stumble. ^proverbs-04-12
 
-13 Hold fast to instruction, never let it go;<br>keep it, for it is your life. ^proverbs-04-13
+13. Hold fast to instruction, never let it go;<br>keep it, for it is your life. ^proverbs-04-13
 
-14 The path of the wicked do not enter,<br>nor walk in the way of the evil; ^proverbs-04-14
+14. The path of the wicked do not enter,<br>nor walk in the way of the evil; ^proverbs-04-14
 
-15 Shun it, do not cross it,<br>turn aside from it, pass on. ^proverbs-04-15
+15. Shun it, do not cross it,<br>turn aside from it, pass on. ^proverbs-04-15
 
-16 For they cannot rest unless they have done evil;<br>if they do not trip anyone they lose sleep. ^proverbs-04-16
+16. For they cannot rest unless they have done evil;<br>if they do not trip anyone they lose sleep. ^proverbs-04-16
 
-17 For they eat the bread of wickedness<br>and drink the wine of violence. ^proverbs-04-17
+17. For they eat the bread of wickedness<br>and drink the wine of violence. ^proverbs-04-17
 
-18 But the path of the just is like shining light,<br>that grows in brilliance till perfect day. ^proverbs-04-18
+18. But the path of the just is like shining light,<br>that grows in brilliance till perfect day. ^proverbs-04-18
 
-19 The way of the wicked is like darkness;<br>they do not know on what they stumble. ^proverbs-04-19
+19. The way of the wicked is like darkness;<br>they do not know on what they stumble. ^proverbs-04-19
 
 ### With Your Whole Being Heed My Words and Live
 
-20 My son, to my words be attentive,<br>to my sayings incline your ear; ^proverbs-04-20
+20. My son, to my words be attentive,<br>to my sayings incline your ear; ^proverbs-04-20
 
-21 Let them not slip from your sight,<br>keep them within your heart; ^proverbs-04-21
+21. Let them not slip from your sight,<br>keep them within your heart; ^proverbs-04-21
 
-22 For they are life to those who find them,<br>bringing health to one’s whole being. ^proverbs-04-22
+22. For they are life to those who find them,<br>bringing health to one’s whole being. ^proverbs-04-22
 
-23 With all vigilance guard your heart,<br>for in it are the sources of life. ^proverbs-04-23
+23. With all vigilance guard your heart,<br>for in it are the sources of life. ^proverbs-04-23
 
-24 Dishonest mouth put away from you,<br>deceitful lips put far from you. ^proverbs-04-24
+24. Dishonest mouth put away from you,<br>deceitful lips put far from you. ^proverbs-04-24
 
-25 Let your eyes look straight ahead<br>and your gaze be focused forward. ^proverbs-04-25
+25. Let your eyes look straight ahead<br>and your gaze be focused forward. ^proverbs-04-25
 
-26 Survey the path for your feet,<br>and all your ways will be sure. ^proverbs-04-26
+26. Survey the path for your feet,<br>and all your ways will be sure. ^proverbs-04-26
 
-27 Turn neither to right nor to left,<br>keep your foot far from evil. ^proverbs-04-27
+27. Turn neither to right nor to left,<br>keep your foot far from evil. ^proverbs-04-27
 
 \* (4:1] – [9) The teacher draws a parallel between his teaching the disciples now and his father’s teaching him in his youth (vv. [3] – [4]): what my father taught me about wisdom is what I am teaching you. The poem implies that the teacher has acquired wisdom and has in fact been protected and honored as his father promised long ago. Thus the teacher has the authority of someone who has been under wisdom’s sway since earliest youth.
 

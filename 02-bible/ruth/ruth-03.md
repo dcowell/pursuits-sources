@@ -22,41 +22,41 @@ description: Ruth, Chapter 3
 
 **Ruth Again Presents Herself.**When Ruth was back with her mother-in-law,
 
-1 Naomi said to her, “My daughter, should I not be seeking a pleasing home for you? ^ruth-03-1
+1. Naomi said to her, “My daughter, should I not be seeking a pleasing home for you? ^ruth-03-1
 
-2 Now! Is not Boaz, whose young women you were working with, a relative of ours? This very night he will be winnowing barley at the threshing floor. ^ruth-03-2
+2. Now! Is not Boaz, whose young women you were working with, a relative of ours? This very night he will be winnowing barley at the threshing floor. ^ruth-03-2
 
-3 Now, go bathe and anoint yourself; then put on your best attire and go down to the threshing floor. Do not make yourself known to the man before he has finished eating and drinking. ^ruth-03-3
+3. Now, go bathe and anoint yourself; then put on your best attire and go down to the threshing floor. Do not make yourself known to the man before he has finished eating and drinking. ^ruth-03-3
 
-4 But when he lies down, take note of the place where he lies; then go uncover a place at his feet and you lie down. He will then tell you what to do.” ^ruth-03-4
+4. But when he lies down, take note of the place where he lies; then go uncover a place at his feet and you lie down. He will then tell you what to do.” ^ruth-03-4
 
-5 “I will do whatever you say,” Ruth replied. ^ruth-03-5
+5. “I will do whatever you say,” Ruth replied. ^ruth-03-5
 
-6 She went down to the threshing floor and did just as her mother-in-law had instructed her. ^ruth-03-6
+6. She went down to the threshing floor and did just as her mother-in-law had instructed her. ^ruth-03-6
 
-7 Boaz ate and drank to his heart’s content, and went to lie down at the edge of the pile of grain. She crept up, uncovered a place at his feet, and lay down. ^ruth-03-7
+7. Boaz ate and drank to his heart’s content, and went to lie down at the edge of the pile of grain. She crept up, uncovered a place at his feet, and lay down. ^ruth-03-7
 
-8 Midway through the night, the man gave a start and groped about, only to find a woman lying at his feet. ^ruth-03-8
+8. Midway through the night, the man gave a start and groped about, only to find a woman lying at his feet. ^ruth-03-8
 
-9 “Who are you?” he asked. She replied, “I am your servant Ruth. Spread the wing of your cloak over your servant, for you are a redeemer.” ^ruth-03-9
+9. “Who are you?” he asked. She replied, “I am your servant Ruth. Spread the wing of your cloak over your servant, for you are a redeemer.” ^ruth-03-9
 
-10 He said, “May the LORD bless you, my daughter! You have been even more loyal now than before in not going after the young men, whether poor or rich. ^ruth-03-10
+10. He said, “May the LORD bless you, my daughter! You have been even more loyal now than before in not going after the young men, whether poor or rich. ^ruth-03-10
 
-11 Now rest assured, my daughter, I will do for you whatever you say; all my townspeople know you to be a worthy woman. ^ruth-03-11
+11. Now rest assured, my daughter, I will do for you whatever you say; all my townspeople know you to be a worthy woman. ^ruth-03-11
 
-12 Now, I am in fact a redeemer, but there is another redeemer closer than I. ^ruth-03-12
+12. Now, I am in fact a redeemer, but there is another redeemer closer than I. ^ruth-03-12
 
-13 Stay where you are for tonight, and tomorrow, if he will act as redeemer for you, good. But if he will not, as the LORD lives, I will do it myself. Lie there until morning.” ^ruth-03-13
+13. Stay where you are for tonight, and tomorrow, if he will act as redeemer for you, good. But if he will not, as the LORD lives, I will do it myself. Lie there until morning.” ^ruth-03-13
 
-14 So she lay at his feet until morning, but rose before anyone could recognize another, for Boaz had said, “Let it not be known that this woman came to the threshing floor.” ^ruth-03-14
+14. So she lay at his feet until morning, but rose before anyone could recognize another, for Boaz had said, “Let it not be known that this woman came to the threshing floor.” ^ruth-03-14
 
-15 Then he said to her, “Take off the shawl you are wearing; hold it firmly.” When she did so, he poured out six measures of barley and helped her lift the bundle; then he himself left for the town. ^ruth-03-15
+15. Then he said to her, “Take off the shawl you are wearing; hold it firmly.” When she did so, he poured out six measures of barley and helped her lift the bundle; then he himself left for the town. ^ruth-03-15
 
-16 She, meanwhile, went home to her mother-in-law, who asked, “How did things go, my daughter?” So she told her all the man had done for her, ^ruth-03-16
+16. She, meanwhile, went home to her mother-in-law, who asked, “How did things go, my daughter?” So she told her all the man had done for her, ^ruth-03-16
 
-17 and concluded, “He gave me these six measures of barley and said, ‘Do not go back to your mother-in-law empty.’” ^ruth-03-17
+17. and concluded, “He gave me these six measures of barley and said, ‘Do not go back to your mother-in-law empty.’” ^ruth-03-17
 
-18 Naomi then said, “Wait here, my daughter, until you learn what happens, for the man will not rest, but will settle the matter today.” ^ruth-03-18
+18. Naomi then said, “Wait here, my daughter, until you learn what happens, for the man will not rest, but will settle the matter today.” ^ruth-03-18
 
 \* (3:2) Ruth’s determined action to bring relief to Naomi’s and her own circumstances now impels Naomi to move, using means available in Israelite custom which no one in the story has up to this point brought into play.
 

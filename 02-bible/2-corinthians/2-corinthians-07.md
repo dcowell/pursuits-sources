@@ -20,41 +20,41 @@ description: 2 Corinthians, Chapter 7
 
 ## Chapter 7
 
-1 Since we have these promises, beloved, let us cleanse ourselves from every defilement of flesh and spirit, making holiness perfect in the fear of God. ^2-corinthians-07-1
+1. Since we have these promises, beloved, let us cleanse ourselves from every defilement of flesh and spirit, making holiness perfect in the fear of God. ^2-corinthians-07-1
 
-2 Make room for us; we have not wronged anyone, or ruined anyone, or taken advantage of anyone. ^2-corinthians-07-2
+2. Make room for us; we have not wronged anyone, or ruined anyone, or taken advantage of anyone. ^2-corinthians-07-2
 
-3 I do not say this in condemnation, for I have already said that you are in our hearts, that we may die together and live together. ^2-corinthians-07-3
+3. I do not say this in condemnation, for I have already said that you are in our hearts, that we may die together and live together. ^2-corinthians-07-3
 
-4 I have great confidence in you, I have great pride in you; I am filled with encouragement, I am overflowing with joy all the more because of all our affliction. ^2-corinthians-07-4
+4. I have great confidence in you, I have great pride in you; I am filled with encouragement, I am overflowing with joy all the more because of all our affliction. ^2-corinthians-07-4
 
 ## C. Resolution of the Crisis
 
 **Paul’s Joy in Macedonia.**
 
-5 For even when we came into Macedonia, our flesh had no rest, but we were afflicted in every way—external conflicts, internal fears. ^2-corinthians-07-5
+5. For even when we came into Macedonia, our flesh had no rest, but we were afflicted in every way—external conflicts, internal fears. ^2-corinthians-07-5
 
-6 But God, who encourages the downcast, encouraged us by the arrival of Titus, ^2-corinthians-07-6
+6. But God, who encourages the downcast, encouraged us by the arrival of Titus, ^2-corinthians-07-6
 
-7 and not only by his arrival but also by the encouragement with which he was encouraged in regard to you, as he told us of your yearning, your lament, your zeal for me, so that I rejoiced even more. ^2-corinthians-07-7
+7. and not only by his arrival but also by the encouragement with which he was encouraged in regard to you, as he told us of your yearning, your lament, your zeal for me, so that I rejoiced even more. ^2-corinthians-07-7
 
-8 For even if I saddened you by my letter, I do not regret it; and if I did regret it (\[for\] I see that that letter saddened you, if only for a while), ^2-corinthians-07-8
+8. For even if I saddened you by my letter, I do not regret it; and if I did regret it (\[for\] I see that that letter saddened you, if only for a while), ^2-corinthians-07-8
 
-9 I rejoice now, not because you were saddened, but because you were saddened into repentance; for you were saddened in a godly way, so that you did not suffer loss in anything because of us. ^2-corinthians-07-9
+9. I rejoice now, not because you were saddened, but because you were saddened into repentance; for you were saddened in a godly way, so that you did not suffer loss in anything because of us. ^2-corinthians-07-9
 
-10 For godly sorrow produces a salutary repentance without regret, but worldly sorrow produces death. ^2-corinthians-07-10
+10. For godly sorrow produces a salutary repentance without regret, but worldly sorrow produces death. ^2-corinthians-07-10
 
-11 For behold what earnestness this godly sorrow has produced for you, as well as readiness for a defense, and indignation, and fear, and yearning, and zeal, and punishment. In every way you have shown yourselves to be innocent in the matter. ^2-corinthians-07-11
+11. For behold what earnestness this godly sorrow has produced for you, as well as readiness for a defense, and indignation, and fear, and yearning, and zeal, and punishment. In every way you have shown yourselves to be innocent in the matter. ^2-corinthians-07-11
 
-12 So then even though I wrote to you, it was not on account of the one who did the wrong, or on account of the one who suffered the wrong, but in order that your concern for us might be made plain to you in the sight of God. ^2-corinthians-07-12
+12. So then even though I wrote to you, it was not on account of the one who did the wrong, or on account of the one who suffered the wrong, but in order that your concern for us might be made plain to you in the sight of God. ^2-corinthians-07-12
 
-13 For this reason we are encouraged.<br>And besides our encouragement, we rejoice even more because of the joy of Titus, since his spirit has been refreshed by all of you. ^2-corinthians-07-13
+13. For this reason we are encouraged.<br>And besides our encouragement, we rejoice even more because of the joy of Titus, since his spirit has been refreshed by all of you. ^2-corinthians-07-13
 
-14 For if I have boasted to him about you, I was not put to shame. No, just as everything we said to you was true, so our boasting before Titus proved to be the truth. ^2-corinthians-07-14
+14. For if I have boasted to him about you, I was not put to shame. No, just as everything we said to you was true, so our boasting before Titus proved to be the truth. ^2-corinthians-07-14
 
-15 And his heart goes out to you all the more, as he remembers the obedience of all of you, when you received him with fear and trembling. ^2-corinthians-07-15
+15. And his heart goes out to you all the more, as he remembers the obedience of all of you, when you received him with fear and trembling. ^2-corinthians-07-15
 
-16 I rejoice, because I have confidence in you in every respect. ^2-corinthians-07-16
+16. I rejoice, because I have confidence in you in every respect. ^2-corinthians-07-16
 
 \* (7:2] – [4] These verses continue the thought of ([[2-corinthians-06|2 Cor 6]]:11] – [13], before the interruption of ([[2-corinthians-06|2 Cor 6]]:14] – [7:1]. ([[2-corinthians-07|2 Cor 7]]:4] serves as a transition to the next section: the four themes it introduces (confidence; pride or “boasting”; encouragement; joy in affliction) are developed in ([[2-corinthians-07|2 Cor 7]]:5] – [16]. All have appeared previously in the letter.
 

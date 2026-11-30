@@ -22,39 +22,39 @@ description: Song of Songs, Chapter 4
 
 ### The Beauty of the Woman
 
-1 M<sup>, </sup> How beautiful you are, my friend,<br>how beautiful you are!<br>Your eyes are doves<br>behind your veil.<br>Your hair is like a flock of goats<br>streaming down Mount Gilead. ^song-of-songs-04-1
+1. M<sup>, </sup> How beautiful you are, my friend,<br>how beautiful you are!<br>Your eyes are doves<br>behind your veil.<br>Your hair is like a flock of goats<br>streaming down Mount Gilead. ^song-of-songs-04-1
 
-2 Your teeth are like a flock of ewes to be shorn,<br>that come up from the washing,<br>All of them big with twins,<br>none of them barren. ^song-of-songs-04-2
+2. Your teeth are like a flock of ewes to be shorn,<br>that come up from the washing,<br>All of them big with twins,<br>none of them barren. ^song-of-songs-04-2
 
-3 Like a scarlet strand, your lips,<br>and your mouth—lovely!<br>Like pomegranate halves, your cheeks<br>behind your veil. ^song-of-songs-04-3
+3. Like a scarlet strand, your lips,<br>and your mouth—lovely!<br>Like pomegranate halves, your cheeks<br>behind your veil. ^song-of-songs-04-3
 
-4 Like a tower of David, your neck,<br>built in courses,<br>A thousand shields hanging upon it,<br>all the armor of warriors. ^song-of-songs-04-4
+4. Like a tower of David, your neck,<br>built in courses,<br>A thousand shields hanging upon it,<br>all the armor of warriors. ^song-of-songs-04-4
 
-5 Your breasts are like two fawns,<br>twins of a gazelle<br>feeding among the lilies. ^song-of-songs-04-5
+5. Your breasts are like two fawns,<br>twins of a gazelle<br>feeding among the lilies. ^song-of-songs-04-5
 
-6 Until the day grows cool<br>and the shadows flee,<br>I shall go to the mountain of myrrh,<br>to the hill of frankincense. ^song-of-songs-04-6
+6. Until the day grows cool<br>and the shadows flee,<br>I shall go to the mountain of myrrh,<br>to the hill of frankincense. ^song-of-songs-04-6
 
-7 You are beautiful in every way, my friend,<br>there is no flaw in you! ^song-of-songs-04-7
+7. You are beautiful in every way, my friend,<br>there is no flaw in you! ^song-of-songs-04-7
 
-8 With me from Lebanon, my bride!<br>With me from Lebanon, come!<br>Descend from the peak of Amana,<br>from the peak of Senir and Hermon,<br>From the lairs of lions,<br>from the leopards’ heights. ^song-of-songs-04-8
+8. With me from Lebanon, my bride!<br>With me from Lebanon, come!<br>Descend from the peak of Amana,<br>from the peak of Senir and Hermon,<br>From the lairs of lions,<br>from the leopards’ heights. ^song-of-songs-04-8
 
-9 You have ravished my heart, my sister, my bride;<br>you have ravished my heart with one glance of your eyes,<br>with one bead of your necklace. ^song-of-songs-04-9
+9. You have ravished my heart, my sister, my bride;<br>you have ravished my heart with one glance of your eyes,<br>with one bead of your necklace. ^song-of-songs-04-9
 
-10 How beautiful is your love,<br>my sister, my bride,<br>How much better is your love than wine,<br>and the fragrance of your perfumes than any spice! ^song-of-songs-04-10
+10. How beautiful is your love,<br>my sister, my bride,<br>How much better is your love than wine,<br>and the fragrance of your perfumes than any spice! ^song-of-songs-04-10
 
-11 Your lips drip honey, my bride,<br>honey and milk are under your tongue;<br>And the fragrance of your garments<br>is like the fragrance of Lebanon. ^song-of-songs-04-11
+11. Your lips drip honey, my bride,<br>honey and milk are under your tongue;<br>And the fragrance of your garments<br>is like the fragrance of Lebanon. ^song-of-songs-04-11
 
 ### The Lover’s Garden
 
-12 M A garden enclosed, my sister, my bride,<br>a garden enclosed, a fountain sealed! ^song-of-songs-04-12
+12. M A garden enclosed, my sister, my bride,<br>a garden enclosed, a fountain sealed! ^song-of-songs-04-12
 
-13 Your branches are a grove of pomegranates,<br>with fruits of choicest yield:<br>Henna with spikenard, ^song-of-songs-04-13
+13. Your branches are a grove of pomegranates,<br>with fruits of choicest yield:<br>Henna with spikenard, ^song-of-songs-04-13
 
-14 spikenard and saffron,<br>Sweet cane and cinnamon,<br>with all kinds of frankincense;<br>Myrrh and aloes,<br>with all the finest spices; ^song-of-songs-04-14
+14. spikenard and saffron,<br>Sweet cane and cinnamon,<br>with all kinds of frankincense;<br>Myrrh and aloes,<br>with all the finest spices; ^song-of-songs-04-14
 
-15 A garden fountain, a well of living water,<br>streams flowing from Lebanon. ^song-of-songs-04-15
+15. A garden fountain, a well of living water,<br>streams flowing from Lebanon. ^song-of-songs-04-15
 
-16 Awake, north wind!<br>Come, south wind!<br>Blow upon my garden<br>that its perfumes may spread abroad.<br>W Let my lover come to his garden<br>and eat its fruits of choicest yield. ^song-of-songs-04-16
+16. Awake, north wind!<br>Come, south wind!<br>Blow upon my garden<br>that its perfumes may spread abroad.<br>W Let my lover come to his garden<br>and eat its fruits of choicest yield. ^song-of-songs-04-16
 
 \* (4:1) This section (vv. [1] – [7]) begins a *wasf*, a traditional poetic form describing the physical attributes of one’s partner in terms of the natural world (cf. [5:10] – [16]; [6:5b] – [7]; [7:1] – [7]). Veil: women of the region customarily veiled their faces for some occasions (cf. [4:3]; [6:7]; [[genesis-24|Gen 24]]:65 – [67]; [38:14] – [19]).
 

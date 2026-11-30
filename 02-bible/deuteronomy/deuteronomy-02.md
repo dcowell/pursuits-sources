@@ -22,85 +22,85 @@ description: Deuteronomy, Chapter 2
 
 **Northward Along Edom.**
 
-1 Then we turned and proceeded into the wilderness on the Red Sea road, as the LORD had told me, and circled around the highlands of Seir for a long time. ^deuteronomy-02-1
+1. Then we turned and proceeded into the wilderness on the Red Sea road, as the LORD had told me, and circled around the highlands of Seir for a long time. ^deuteronomy-02-1
 
-2 Finally the LORD said to me, ^deuteronomy-02-2
+2. Finally the LORD said to me, ^deuteronomy-02-2
 
-3 You have wandered round these highlands long enough; turn and go north. ^deuteronomy-02-3
+3. You have wandered round these highlands long enough; turn and go north. ^deuteronomy-02-3
 
-4 Command the people: You are now about to pass through the territory of your relatives, the descendants of Esau, who live in Seir. Though they are afraid of you, be very careful ^deuteronomy-02-4
+4. Command the people: You are now about to pass through the territory of your relatives, the descendants of Esau, who live in Seir. Though they are afraid of you, be very careful ^deuteronomy-02-4
 
-5 not to come in conflict with them, for I will not give you so much as a foot of their land, since I have already given Esau possession of the highlands of Seir. ^deuteronomy-02-5
+5. not to come in conflict with them, for I will not give you so much as a foot of their land, since I have already given Esau possession of the highlands of Seir. ^deuteronomy-02-5
 
-6 You shall purchase from them with money the food you eat; even the water you drink you shall buy from them with money. ^deuteronomy-02-6
+6. You shall purchase from them with money the food you eat; even the water you drink you shall buy from them with money. ^deuteronomy-02-6
 
-7 Surely, the LORD, your God, has blessed you in all your undertakings; he has been concerned about your journey through this vast wilderness. It is now forty years that the LORD, your God, has been with you, and you have lacked nothing. ^deuteronomy-02-7
+7. Surely, the LORD, your God, has blessed you in all your undertakings; he has been concerned about your journey through this vast wilderness. It is now forty years that the LORD, your God, has been with you, and you have lacked nothing. ^deuteronomy-02-7
 
-8 So we passed by our relatives, the descendants of Esau who live in Seir, leaving behind us the Arabah route, Elath, and Ezion-geber. ^deuteronomy-02-8
+8. So we passed by our relatives, the descendants of Esau who live in Seir, leaving behind us the Arabah route, Elath, and Ezion-geber. ^deuteronomy-02-8
 
 **Along Moab.**Then we turned and passed on toward the wilderness of Moab.
 
-9 And the LORD said to me, Do not show hostility to the Moabites or engage them in battle, for I will not give you possession of any of their land, since I have given Ar to the descendants of Lot as their possession. ^deuteronomy-02-9
+9. And the LORD said to me, Do not show hostility to the Moabites or engage them in battle, for I will not give you possession of any of their land, since I have given Ar to the descendants of Lot as their possession. ^deuteronomy-02-9
 
-10 (Formerly the Emim lived there, a people great and numerous and as tall as the Anakim; ^deuteronomy-02-10
+10. (Formerly the Emim lived there, a people great and numerous and as tall as the Anakim; ^deuteronomy-02-10
 
-11 like the Anakim they are considered Rephaim, though the Moabites call them Emim. ^deuteronomy-02-11
+11. like the Anakim they are considered Rephaim, though the Moabites call them Emim. ^deuteronomy-02-11
 
-12 In Seir, however, the former inhabitants were the Horites; the descendants of Esau dispossessed them, clearing them out of the way and dwelling in their place, just as Israel has done in the land of its possession which the LORD gave it.) ^deuteronomy-02-12
+12. In Seir, however, the former inhabitants were the Horites; the descendants of Esau dispossessed them, clearing them out of the way and dwelling in their place, just as Israel has done in the land of its possession which the LORD gave it.) ^deuteronomy-02-12
 
-13 Now get ready to cross the Wadi Zered.<br>So we crossed the Wadi Zered. ^deuteronomy-02-13
+13. Now get ready to cross the Wadi Zered.<br>So we crossed the Wadi Zered. ^deuteronomy-02-13
 
-14 Now thirty-eight years had elapsed between our departure from Kadesh-barnea and the crossing of the Wadi Zered; in the meantime the whole generation of soldiers had perished from the camp, as the LORD had sworn they should. ^deuteronomy-02-14
+14. Now thirty-eight years had elapsed between our departure from Kadesh-barnea and the crossing of the Wadi Zered; in the meantime the whole generation of soldiers had perished from the camp, as the LORD had sworn they should. ^deuteronomy-02-14
 
-15 Indeed the LORD’s own hand was against them, to rout them from the camp completely. ^deuteronomy-02-15
+15. Indeed the LORD’s own hand was against them, to rout them from the camp completely. ^deuteronomy-02-15
 
 **Along Ammon.**
 
-16 When at length death had put an end to all the soldiers among the people, ^deuteronomy-02-16
+16. When at length death had put an end to all the soldiers among the people, ^deuteronomy-02-16
 
-17 the LORD said to me, ^deuteronomy-02-17
+17. the LORD said to me, ^deuteronomy-02-17
 
-18 You are now about to leave Ar and the territory of Moab behind. ^deuteronomy-02-18
+18. You are now about to leave Ar and the territory of Moab behind. ^deuteronomy-02-18
 
-19 As you come opposite the Ammonites, do not show hostility or come in conflict with them, for I will not give you possession of any land of the Ammonites, since I have given it to the descendants of Lot as their possession. ^deuteronomy-02-19
+19. As you come opposite the Ammonites, do not show hostility or come in conflict with them, for I will not give you possession of any land of the Ammonites, since I have given it to the descendants of Lot as their possession. ^deuteronomy-02-19
 
-20 (This also is considered a country of the Rephaim; formerly the Rephaim dwelt there. The Ammonites call them Zamzummim, ^deuteronomy-02-20
+20. (This also is considered a country of the Rephaim; formerly the Rephaim dwelt there. The Ammonites call them Zamzummim, ^deuteronomy-02-20
 
-21 a people great and numerous and as tall as the Anakim. But these, too, the LORD cleared out of the way for the Ammonites, so that they dispossessed them and dwelt in their place. ^deuteronomy-02-21
+21. a people great and numerous and as tall as the Anakim. But these, too, the LORD cleared out of the way for the Ammonites, so that they dispossessed them and dwelt in their place. ^deuteronomy-02-21
 
-22 He did the same for the descendants of Esau, who live in Seir, by clearing the Horites out of their way, so that they dispossessed them and dwelt in their place down to the present. ^deuteronomy-02-22
+22. He did the same for the descendants of Esau, who live in Seir, by clearing the Horites out of their way, so that they dispossessed them and dwelt in their place down to the present. ^deuteronomy-02-22
 
-23 As for the Avvim, who once lived in villages in the vicinity of Gaza, the Caphtorim, migrating from Caphtor, cleared them away and dwelt in their place.) ^deuteronomy-02-23
+23. As for the Avvim, who once lived in villages in the vicinity of Gaza, the Caphtorim, migrating from Caphtor, cleared them away and dwelt in their place.) ^deuteronomy-02-23
 
 **Defeat of Sihon.**
 
-24 Advance now across the Wadi Arnon. I now deliver into your power Sihon, the Amorite king of Heshbon, and his land. Begin to take possession; engage him in battle. ^deuteronomy-02-24
+24. Advance now across the Wadi Arnon. I now deliver into your power Sihon, the Amorite king of Heshbon, and his land. Begin to take possession; engage him in battle. ^deuteronomy-02-24
 
-25 This day I will begin to put a fear and dread of you into the peoples everywhere under heaven, so that at the mention of your name they will quake and tremble before you. ^deuteronomy-02-25
+25. This day I will begin to put a fear and dread of you into the peoples everywhere under heaven, so that at the mention of your name they will quake and tremble before you. ^deuteronomy-02-25
 
-26 So I sent messengers from the wilderness of Kedemoth to Sihon, king of Heshbon, with this offer of peace: ^deuteronomy-02-26
+26. So I sent messengers from the wilderness of Kedemoth to Sihon, king of Heshbon, with this offer of peace: ^deuteronomy-02-26
 
-27 “Let me pass through your country. I will travel only on the road. I will not turn aside either to the right or to the left. ^deuteronomy-02-27
+27. “Let me pass through your country. I will travel only on the road. I will not turn aside either to the right or to the left. ^deuteronomy-02-27
 
-28 The food I eat you will sell me for money, and the water I drink, you will give me for money. Only let me march through, ^deuteronomy-02-28
+28. The food I eat you will sell me for money, and the water I drink, you will give me for money. Only let me march through, ^deuteronomy-02-28
 
-29 as the descendants of Esau who dwell in Seir and the Moabites who dwell in Ar have done, until I cross the Jordan into the land the LORD, our God, is about to give us.” ^deuteronomy-02-29
+29. as the descendants of Esau who dwell in Seir and the Moabites who dwell in Ar have done, until I cross the Jordan into the land the LORD, our God, is about to give us.” ^deuteronomy-02-29
 
-30 But Sihon, king of Heshbon, refused to let us pass through his land, because the LORD, your God, made him stubborn in mind and obstinate in heart that he might deliver him into your power, as indeed he has now done. ^deuteronomy-02-30
+30. But Sihon, king of Heshbon, refused to let us pass through his land, because the LORD, your God, made him stubborn in mind and obstinate in heart that he might deliver him into your power, as indeed he has now done. ^deuteronomy-02-30
 
-31 Then the LORD said to me, Now that I have already begun to give over to you Sihon and his land, begin to take possession. ^deuteronomy-02-31
+31. Then the LORD said to me, Now that I have already begun to give over to you Sihon and his land, begin to take possession. ^deuteronomy-02-31
 
-32 So Sihon and all his people advanced against us to join battle at Jahaz; ^deuteronomy-02-32
+32. So Sihon and all his people advanced against us to join battle at Jahaz; ^deuteronomy-02-32
 
-33 but since the LORD, our God, had given him over to us, we defeated him and his sons and all his people. ^deuteronomy-02-33
+33. but since the LORD, our God, had given him over to us, we defeated him and his sons and all his people. ^deuteronomy-02-33
 
-34 At that time we captured all his cities and put every city under the ban, men, women and children; we left no survivor. ^deuteronomy-02-34
+34. At that time we captured all his cities and put every city under the ban, men, women and children; we left no survivor. ^deuteronomy-02-34
 
-35 Our only plunder was the livestock and the spoils of the captured cities. ^deuteronomy-02-35
+35. Our only plunder was the livestock and the spoils of the captured cities. ^deuteronomy-02-35
 
-36 From Aroer on the edge of the Wadi Arnon and from the town in the wadi itself, as far as Gilead, no city was too well fortified for us. All of them the LORD, our God, gave over to us. ^deuteronomy-02-36
+36. From Aroer on the edge of the Wadi Arnon and from the town in the wadi itself, as far as Gilead, no city was too well fortified for us. All of them the LORD, our God, gave over to us. ^deuteronomy-02-36
 
-37 However, just as the LORD, our God, commanded us, you did not encroach upon any of the Ammonite land, neither the region bordering on the Wadi Jabbok, nor the cities of the highlands. ^deuteronomy-02-37
+37. However, just as the LORD, our God, commanded us, you did not encroach upon any of the Ammonite land, neither the region bordering on the Wadi Jabbok, nor the cities of the highlands. ^deuteronomy-02-37
 
 \* (2:7) Concerned: lit., “known”; cf. ([[exodus-02|Ex 2]]:25].
 

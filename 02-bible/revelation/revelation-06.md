@@ -22,39 +22,39 @@ description: Revelation, Chapter 6
 
 **The First Six Seals.**
 
-1 Then I watched while the Lamb broke open the first of the seven seals, and I heard one of the four living creatures cry out in a voice like thunder, “Come forward.” ^revelation-06-1
+1. Then I watched while the Lamb broke open the first of the seven seals, and I heard one of the four living creatures cry out in a voice like thunder, “Come forward.” ^revelation-06-1
 
-2 I looked, and there was a white horse, and its rider had a bow. He was given a crown, and he rode forth victorious to further his victories. ^revelation-06-2
+2. I looked, and there was a white horse, and its rider had a bow. He was given a crown, and he rode forth victorious to further his victories. ^revelation-06-2
 
-3 When he broke open the second seal, I heard the second living creature cry out, “Come forward.” ^revelation-06-3
+3. When he broke open the second seal, I heard the second living creature cry out, “Come forward.” ^revelation-06-3
 
-4 Another horse came out, a red one. Its rider was given power to take peace away from the earth, so that people would slaughter one another. And he was given a huge sword. ^revelation-06-4
+4. Another horse came out, a red one. Its rider was given power to take peace away from the earth, so that people would slaughter one another. And he was given a huge sword. ^revelation-06-4
 
-5 When he broke open the third seal, I heard the third living creature cry out, “Come forward.” I looked, and there was a black horse, and its rider held a scale in his hand. ^revelation-06-5
+5. When he broke open the third seal, I heard the third living creature cry out, “Come forward.” I looked, and there was a black horse, and its rider held a scale in his hand. ^revelation-06-5
 
-6 I heard what seemed to be a voice in the midst of the four living creatures. It said, “A ration of wheat costs a day’s pay, and three rations of barley cost a day’s pay. But do not damage the olive oil or the wine.” ^revelation-06-6
+6. I heard what seemed to be a voice in the midst of the four living creatures. It said, “A ration of wheat costs a day’s pay, and three rations of barley cost a day’s pay. But do not damage the olive oil or the wine.” ^revelation-06-6
 
-7 When he broke open the fourth seal, I heard the voice of the fourth living creature cry out, “Come forward.” ^revelation-06-7
+7. When he broke open the fourth seal, I heard the voice of the fourth living creature cry out, “Come forward.” ^revelation-06-7
 
-8 I looked, and there was a pale green horse. Its rider was named Death, and Hades accompanied him. They were given authority over a quarter of the earth, to kill with sword, famine, and plague, and by means of the beasts of the earth. ^revelation-06-8
+8. I looked, and there was a pale green horse. Its rider was named Death, and Hades accompanied him. They were given authority over a quarter of the earth, to kill with sword, famine, and plague, and by means of the beasts of the earth. ^revelation-06-8
 
-9 When he broke open the fifth seal, I saw underneath the altar the souls of those who had been slaughtered because of the witness they bore to the word of God. ^revelation-06-9
+9. When he broke open the fifth seal, I saw underneath the altar the souls of those who had been slaughtered because of the witness they bore to the word of God. ^revelation-06-9
 
-10 They cried out in a loud voice, “How long will it be, holy and true master, before you sit in judgment and avenge our blood on the inhabitants of the earth?” ^revelation-06-10
+10. They cried out in a loud voice, “How long will it be, holy and true master, before you sit in judgment and avenge our blood on the inhabitants of the earth?” ^revelation-06-10
 
-11 Each of them was given a white robe, and they were told to be patient a little while longer until the number was filled of their fellow servants and brothers who were going to be killed as they had been. ^revelation-06-11
+11. Each of them was given a white robe, and they were told to be patient a little while longer until the number was filled of their fellow servants and brothers who were going to be killed as they had been. ^revelation-06-11
 
-12 Then I watched while he broke open the sixth seal, and there was a great earthquake; the sun turned as black as dark sackcloth and the whole moon became like blood. ^revelation-06-12
+12. Then I watched while he broke open the sixth seal, and there was a great earthquake; the sun turned as black as dark sackcloth and the whole moon became like blood. ^revelation-06-12
 
-13 The stars in the sky fell to the earth like unripe figs shaken loose from the tree in a strong wind. ^revelation-06-13
+13. The stars in the sky fell to the earth like unripe figs shaken loose from the tree in a strong wind. ^revelation-06-13
 
-14 Then the sky was divided like a torn scroll curling up, and every mountain and island was moved from its place. ^revelation-06-14
+14. Then the sky was divided like a torn scroll curling up, and every mountain and island was moved from its place. ^revelation-06-14
 
-15 The kings of the earth, the nobles, the military officers, the rich, the powerful, and every slave and free person hid themselves in caves and among mountain crags. ^revelation-06-15
+15. The kings of the earth, the nobles, the military officers, the rich, the powerful, and every slave and free person hid themselves in caves and among mountain crags. ^revelation-06-15
 
-16 They cried out to the mountains and the rocks, “Fall on us and hide us from the face of the one who sits on the throne and from the wrath of the Lamb, ^revelation-06-16
+16. They cried out to the mountains and the rocks, “Fall on us and hide us from the face of the one who sits on the throne and from the wrath of the Lamb, ^revelation-06-16
 
-17 because the great day of their wrath has come and who can withstand it?” ^revelation-06-17
+17. because the great day of their wrath has come and who can withstand it?” ^revelation-06-17
 
 ---
 

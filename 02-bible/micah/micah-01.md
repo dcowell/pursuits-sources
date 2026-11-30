@@ -20,39 +20,39 @@ description: Micah, Chapter 1
 
 ## Chapter 1
 
-1 The word of the LORD which came to Micah of Moresheth in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem. ^micah-01-1
+1. The word of the LORD which came to Micah of Moresheth in the days of Jotham, Ahaz, and Hezekiah, kings of Judah, which he saw concerning Samaria and Jerusalem. ^micah-01-1
 
 # I. Oracles of Punishment
 
-2 Hear, O peoples, all of you,<br>give heed, O earth, and all that is in it!<br>Let the Lord G OD be witness against you,<br>the Lord from his holy temple! ^micah-01-2
+2. Hear, O peoples, all of you,<br>give heed, O earth, and all that is in it!<br>Let the Lord G OD be witness against you,<br>the Lord from his holy temple! ^micah-01-2
 
-3 For see, the LORD goes out from his place<br>and descending, treads upon the heights of the earth. ^micah-01-3
+3. For see, the LORD goes out from his place<br>and descending, treads upon the heights of the earth. ^micah-01-3
 
-4 The mountains melt under him<br>and the valleys split open,<br>Like wax before the fire,<br>like water poured down a slope. ^micah-01-4
+4. The mountains melt under him<br>and the valleys split open,<br>Like wax before the fire,<br>like water poured down a slope. ^micah-01-4
 
-5 All this is for the crime of Jacob,<br>for the sins of the house of Israel.<br>What is the crime of Jacob? Is it not Samaria?<br>And what is the sin of the house of Judah?<br>Is it not Jerusalem? ^micah-01-5
+5. All this is for the crime of Jacob,<br>for the sins of the house of Israel.<br>What is the crime of Jacob? Is it not Samaria?<br>And what is the sin of the house of Judah?<br>Is it not Jerusalem? ^micah-01-5
 
-6 So I will make Samaria a ruin in the field,<br>a place to plant vineyards;<br>I will throw its stones into the valley,<br>and lay bare its foundations. ^micah-01-6
+6. So I will make Samaria a ruin in the field,<br>a place to plant vineyards;<br>I will throw its stones into the valley,<br>and lay bare its foundations. ^micah-01-6
 
-7 All its carved figures shall be broken to pieces,<br>all its wages shall be burned in the fire,<br>and all its idols I will destroy.<br>As the wages of a prostitute it gathered them,<br>and to the wages of a prostitute they shall return. ^micah-01-7
+7. All its carved figures shall be broken to pieces,<br>all its wages shall be burned in the fire,<br>and all its idols I will destroy.<br>As the wages of a prostitute it gathered them,<br>and to the wages of a prostitute they shall return. ^micah-01-7
 
-8 For this I will lament and wail,<br>go barefoot and naked;<br>I will utter lamentation like the jackals,<br>mourning like the ostriches, ^micah-01-8
+8. For this I will lament and wail,<br>go barefoot and naked;<br>I will utter lamentation like the jackals,<br>mourning like the ostriches, ^micah-01-8
 
-9 For her wound is incurable;<br>it has come even to Judah.<br>It has reached to the gate of my people,<br>even to Jerusalem. ^micah-01-9
+9. For her wound is incurable;<br>it has come even to Judah.<br>It has reached to the gate of my people,<br>even to Jerusalem. ^micah-01-9
 
-10 Do not announce it in Gath,<br>do not weep at all;<br>In Beth-leaphrah<br>roll in the dust. ^micah-01-10
+10. Do not announce it in Gath,<br>do not weep at all;<br>In Beth-leaphrah<br>roll in the dust. ^micah-01-10
 
-11 Pass by,<br>you who dwell in Shaphir!<br>The inhabitants of Zaanan<br>do not come forth from their city.<br>There is lamentation in Beth-ezel.<br>It will withdraw its support from you. ^micah-01-11
+11. Pass by,<br>you who dwell in Shaphir!<br>The inhabitants of Zaanan<br>do not come forth from their city.<br>There is lamentation in Beth-ezel.<br>It will withdraw its support from you. ^micah-01-11
 
-12 The inhabitants of Maroth<br>hope for good,<br>But evil has come down from the LORD<br>to the gate of Jerusalem. ^micah-01-12
+12. The inhabitants of Maroth<br>hope for good,<br>But evil has come down from the LORD<br>to the gate of Jerusalem. ^micah-01-12
 
-13 Harness steeds to the chariots,<br>inhabitants of Lachish;<br>You are the beginning of sin<br>for daughter Zion,<br>For in you were found<br>the crimes of Israel. ^micah-01-13
+13. Harness steeds to the chariots,<br>inhabitants of Lachish;<br>You are the beginning of sin<br>for daughter Zion,<br>For in you were found<br>the crimes of Israel. ^micah-01-13
 
-14 Therefore you must give back the dowry<br>to Moresheth-gath;<br>The houses of Achzib are a dry stream bed<br>to the kings of Israel. ^micah-01-14
+14. Therefore you must give back the dowry<br>to Moresheth-gath;<br>The houses of Achzib are a dry stream bed<br>to the kings of Israel. ^micah-01-14
 
-15 Again I will bring the conqueror to you,<br>inhabitants of Mareshah;<br>The glory of Israel shall come<br>even to Adullam. ^micah-01-15
+15. Again I will bring the conqueror to you,<br>inhabitants of Mareshah;<br>The glory of Israel shall come<br>even to Adullam. ^micah-01-15
 
-16 Make yourself bald, cut off your hair,<br>for the children whom you cherish;<br>Make yourself bald as a vulture,<br>for they are taken from you into exile. ^micah-01-16
+16. Make yourself bald, cut off your hair,<br>for the children whom you cherish;<br>Make yourself bald as a vulture,<br>for they are taken from you into exile. ^micah-01-16
 
 \* (1:2) The prophet summons all the peoples to hear the divine accusations against them. What follows in [1:2] – [3:12] is a series of prophecies of punishment addressed to the capital cities of both the Northern and Southern Kingdoms, Samaria and Jerusalem. The prophecies indict the leaders and main officials, including prophets. Because of the corruption and selfishness of their leaders, Samaria and Jerusalem will fall to their enemies.
 

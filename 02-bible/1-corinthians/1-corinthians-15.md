@@ -22,135 +22,135 @@ description: 1 Corinthians, Chapter 15
 
 **The Gospel Teaching.**
 
-1 Now I am reminding you, brothers, of the gospel I preached to you, which you indeed received and in which you also stand. ^1-corinthians-15-1
+1. Now I am reminding you, brothers, of the gospel I preached to you, which you indeed received and in which you also stand. ^1-corinthians-15-1
 
-2 Through it you are also being saved, if you hold fast to the word I preached to you, unless you believed in vain. ^1-corinthians-15-2
+2. Through it you are also being saved, if you hold fast to the word I preached to you, unless you believed in vain. ^1-corinthians-15-2
 
-3 For I handed on to you as of first importance what I also received: that Christ died for our sins in accordance with the scriptures; ^1-corinthians-15-3
+3. For I handed on to you as of first importance what I also received: that Christ died for our sins in accordance with the scriptures; ^1-corinthians-15-3
 
-4 that he was buried; that he was raised on the third day in accordance with the scriptures; ^1-corinthians-15-4
+4. that he was buried; that he was raised on the third day in accordance with the scriptures; ^1-corinthians-15-4
 
-5 that he appeared to Cephas, then to the Twelve. ^1-corinthians-15-5
+5. that he appeared to Cephas, then to the Twelve. ^1-corinthians-15-5
 
-6 After that, he appeared to more than five hundred brothers at once, most of whom are still living, though some have fallen asleep. ^1-corinthians-15-6
+6. After that, he appeared to more than five hundred brothers at once, most of whom are still living, though some have fallen asleep. ^1-corinthians-15-6
 
-7 After that he appeared to James, then to all the apostles. ^1-corinthians-15-7
+7. After that he appeared to James, then to all the apostles. ^1-corinthians-15-7
 
-8 Last of all, as to one born abnormally, he appeared to me. ^1-corinthians-15-8
+8. Last of all, as to one born abnormally, he appeared to me. ^1-corinthians-15-8
 
-9 For I am the least of the apostles, not fit to be called an apostle, because I persecuted the church of God. ^1-corinthians-15-9
+9. For I am the least of the apostles, not fit to be called an apostle, because I persecuted the church of God. ^1-corinthians-15-9
 
-10 But by the grace of God I am what I am, and his grace to me has not been ineffective. Indeed, I have toiled harder than all of them; not I, however, but the grace of God \[that is\] with me. ^1-corinthians-15-10
+10. But by the grace of God I am what I am, and his grace to me has not been ineffective. Indeed, I have toiled harder than all of them; not I, however, but the grace of God \[that is\] with me. ^1-corinthians-15-10
 
-11 Therefore, whether it be I or they, so we preach and so you believed. ^1-corinthians-15-11
+11. Therefore, whether it be I or they, so we preach and so you believed. ^1-corinthians-15-11
 
 ## B. the Resurrection of the Dead
 
 **Results of Denial.**
 
-12 But if Christ is preached as raised from the dead, how can some among you say there is no resurrection of the dead? ^1-corinthians-15-12
+12. But if Christ is preached as raised from the dead, how can some among you say there is no resurrection of the dead? ^1-corinthians-15-12
 
-13 If there is no resurrection of the dead, then neither has Christ been raised. ^1-corinthians-15-13
+13. If there is no resurrection of the dead, then neither has Christ been raised. ^1-corinthians-15-13
 
-14 And if Christ has not been raised, then empty \[too\] is our preaching; empty, too, your faith. ^1-corinthians-15-14
+14. And if Christ has not been raised, then empty \[too\] is our preaching; empty, too, your faith. ^1-corinthians-15-14
 
-15 Then we are also false witnesses to God, because we testified against God that he raised Christ, whom he did not raise if in fact the dead are not raised. ^1-corinthians-15-15
+15. Then we are also false witnesses to God, because we testified against God that he raised Christ, whom he did not raise if in fact the dead are not raised. ^1-corinthians-15-15
 
-16 For if the dead are not raised, neither has Christ been raised, ^1-corinthians-15-16
+16. For if the dead are not raised, neither has Christ been raised, ^1-corinthians-15-16
 
-17 and if Christ has not been raised, your faith is vain; you are still in your sins. ^1-corinthians-15-17
+17. and if Christ has not been raised, your faith is vain; you are still in your sins. ^1-corinthians-15-17
 
-18 Then those who have fallen asleep in Christ have perished. ^1-corinthians-15-18
+18. Then those who have fallen asleep in Christ have perished. ^1-corinthians-15-18
 
-19 If for this life only we have hoped in Christ, we are the most pitiable people of all. ^1-corinthians-15-19
+19. If for this life only we have hoped in Christ, we are the most pitiable people of all. ^1-corinthians-15-19
 
 **Christ the Firstfruits.**
 
-20 But now Christ has been raised from the dead, the firstfruits of those who have fallen asleep. ^1-corinthians-15-20
+20. But now Christ has been raised from the dead, the firstfruits of those who have fallen asleep. ^1-corinthians-15-20
 
-21 For since death came through a human being, the resurrection of the dead came also through a human being. ^1-corinthians-15-21
+21. For since death came through a human being, the resurrection of the dead came also through a human being. ^1-corinthians-15-21
 
-22 For just as in Adam all die, so too in Christ shall all be brought to life, ^1-corinthians-15-22
+22. For just as in Adam all die, so too in Christ shall all be brought to life, ^1-corinthians-15-22
 
-23 but each one in proper order: Christ the firstfruits; then, at his coming, those who belong to Christ; ^1-corinthians-15-23
+23. but each one in proper order: Christ the firstfruits; then, at his coming, those who belong to Christ; ^1-corinthians-15-23
 
-24 then comes the end, when he hands over the kingdom to his God and Father, when he has destroyed every sovereignty and every authority and power. ^1-corinthians-15-24
+24. then comes the end, when he hands over the kingdom to his God and Father, when he has destroyed every sovereignty and every authority and power. ^1-corinthians-15-24
 
-25 For he must reign until he has put all his enemies under his feet. ^1-corinthians-15-25
+25. For he must reign until he has put all his enemies under his feet. ^1-corinthians-15-25
 
-26 The last enemy to be destroyed is death, ^1-corinthians-15-26
+26. The last enemy to be destroyed is death, ^1-corinthians-15-26
 
-27 for “he subjected everything under his feet.” But when it says that everything has been subjected, it is clear that it excludes the one who subjected everything to him. ^1-corinthians-15-27
+27. for “he subjected everything under his feet.” But when it says that everything has been subjected, it is clear that it excludes the one who subjected everything to him. ^1-corinthians-15-27
 
-28 When everything is subjected to him, then the Son himself will \[also\] be subjected to the one who subjected everything to him, so that God may be all in all. ^1-corinthians-15-28
+28. When everything is subjected to him, then the Son himself will \[also\] be subjected to the one who subjected everything to him, so that God may be all in all. ^1-corinthians-15-28
 
 **Practical Arguments.**
 
-29 Otherwise, what will people accomplish by having themselves baptized for the dead? If the dead are not raised at all, then why are they having themselves baptized for them? ^1-corinthians-15-29
+29. Otherwise, what will people accomplish by having themselves baptized for the dead? If the dead are not raised at all, then why are they having themselves baptized for them? ^1-corinthians-15-29
 
-30 Moreover, why are we endangering ourselves all the time? ^1-corinthians-15-30
+30. Moreover, why are we endangering ourselves all the time? ^1-corinthians-15-30
 
-31 Every day I face death; I swear it by the pride in you \[brothers\] that I have in Christ Jesus our Lord. ^1-corinthians-15-31
+31. Every day I face death; I swear it by the pride in you \[brothers\] that I have in Christ Jesus our Lord. ^1-corinthians-15-31
 
-32 If at Ephesus I fought with beasts, so to speak, what benefit was it to me? If the dead are not raised:<br>“Let us eat and drink,<br>for tomorrow we die.” ^1-corinthians-15-32
+32. If at Ephesus I fought with beasts, so to speak, what benefit was it to me? If the dead are not raised:<br>“Let us eat and drink,<br>for tomorrow we die.” ^1-corinthians-15-32
 
-33 Do not be led astray:<br>“Bad company corrupts good morals.” ^1-corinthians-15-33
+33. Do not be led astray:<br>“Bad company corrupts good morals.” ^1-corinthians-15-33
 
-34 Become sober as you ought and stop sinning. For some have no knowledge of God; I say this to your shame. ^1-corinthians-15-34
+34. Become sober as you ought and stop sinning. For some have no knowledge of God; I say this to your shame. ^1-corinthians-15-34
 
 ## C. the Manner of the Resurrection
 
-35 But someone may say, “How are the dead raised? With what kind of body will they come back?” ^1-corinthians-15-35
+35. But someone may say, “How are the dead raised? With what kind of body will they come back?” ^1-corinthians-15-35
 
 **The Resurrection Body.**
 
-36 You fool! What you sow is not brought to life unless it dies. ^1-corinthians-15-36
+36. You fool! What you sow is not brought to life unless it dies. ^1-corinthians-15-36
 
-37 And what you sow is not the body that is to be but a bare kernel of wheat, perhaps, or of some other kind; ^1-corinthians-15-37
+37. And what you sow is not the body that is to be but a bare kernel of wheat, perhaps, or of some other kind; ^1-corinthians-15-37
 
-38 but God gives it a body as he chooses, and to each of the seeds its own body. ^1-corinthians-15-38
+38. but God gives it a body as he chooses, and to each of the seeds its own body. ^1-corinthians-15-38
 
-39 Not all flesh is the same, but there is one kind for human beings, another kind of flesh for animals, another kind of flesh for birds, and another for fish. ^1-corinthians-15-39
+39. Not all flesh is the same, but there is one kind for human beings, another kind of flesh for animals, another kind of flesh for birds, and another for fish. ^1-corinthians-15-39
 
-40 There are both heavenly bodies and earthly bodies, but the brightness of the heavenly is one kind and that of the earthly another. ^1-corinthians-15-40
+40. There are both heavenly bodies and earthly bodies, but the brightness of the heavenly is one kind and that of the earthly another. ^1-corinthians-15-40
 
-41 The brightness of the sun is one kind, the brightness of the moon another, and the brightness of the stars another. For star differs from star in brightness. ^1-corinthians-15-41
+41. The brightness of the sun is one kind, the brightness of the moon another, and the brightness of the stars another. For star differs from star in brightness. ^1-corinthians-15-41
 
-42 So also is the resurrection of the dead. It is sown corruptible; it is raised incorruptible. ^1-corinthians-15-42
+42. So also is the resurrection of the dead. It is sown corruptible; it is raised incorruptible. ^1-corinthians-15-42
 
-43 It is sown dishonorable; it is raised glorious. It is sown weak; it is raised powerful. ^1-corinthians-15-43
+43. It is sown dishonorable; it is raised glorious. It is sown weak; it is raised powerful. ^1-corinthians-15-43
 
-44 It is sown a natural body; it is raised a spiritual body. If there is a natural body, there is also a spiritual one. ^1-corinthians-15-44
+44. It is sown a natural body; it is raised a spiritual body. If there is a natural body, there is also a spiritual one. ^1-corinthians-15-44
 
-45 So, too, it is written, “The first man, Adam, became a living being,” the last Adam a life-giving spirit. ^1-corinthians-15-45
+45. So, too, it is written, “The first man, Adam, became a living being,” the last Adam a life-giving spirit. ^1-corinthians-15-45
 
-46 But the spiritual was not first; rather the natural and then the spiritual. ^1-corinthians-15-46
+46. But the spiritual was not first; rather the natural and then the spiritual. ^1-corinthians-15-46
 
-47 The first man was from the earth, earthly; the second man, from heaven. ^1-corinthians-15-47
+47. The first man was from the earth, earthly; the second man, from heaven. ^1-corinthians-15-47
 
-48 As was the earthly one, so also are the earthly, and as is the heavenly one, so also are the heavenly. ^1-corinthians-15-48
+48. As was the earthly one, so also are the earthly, and as is the heavenly one, so also are the heavenly. ^1-corinthians-15-48
 
-49 Just as we have borne the image of the earthly one, we shall also bear the image of the heavenly one. ^1-corinthians-15-49
+49. Just as we have borne the image of the earthly one, we shall also bear the image of the heavenly one. ^1-corinthians-15-49
 
 **The Resurrection Event.**
 
-50 This I declare, brothers: flesh and blood cannot inherit the kingdom of God, nor does corruption inherit incorruption. ^1-corinthians-15-50
+50. This I declare, brothers: flesh and blood cannot inherit the kingdom of God, nor does corruption inherit incorruption. ^1-corinthians-15-50
 
-51 Behold, I tell you a mystery. We shall not all fall asleep, but we will all be changed, ^1-corinthians-15-51
+51. Behold, I tell you a mystery. We shall not all fall asleep, but we will all be changed, ^1-corinthians-15-51
 
-52 in an instant, in the blink of an eye, at the last trumpet. For the trumpet will sound, the dead will be raised incorruptible, and we shall be changed. ^1-corinthians-15-52
+52. in an instant, in the blink of an eye, at the last trumpet. For the trumpet will sound, the dead will be raised incorruptible, and we shall be changed. ^1-corinthians-15-52
 
-53 For that which is corruptible must clothe itself with incorruptibility, and that which is mortal must clothe itself with immortality. ^1-corinthians-15-53
+53. For that which is corruptible must clothe itself with incorruptibility, and that which is mortal must clothe itself with immortality. ^1-corinthians-15-53
 
-54 And when this which is corruptible clothes itself with incorruptibility and this which is mortal clothes itself with immortality, then the word that is written shall come about:<br>“Death is swallowed up in victory. ^1-corinthians-15-54
+54. And when this which is corruptible clothes itself with incorruptibility and this which is mortal clothes itself with immortality, then the word that is written shall come about:<br>“Death is swallowed up in victory. ^1-corinthians-15-54
 
-55 Where, O death, is your victory?<br>Where, O death, is your sting?” ^1-corinthians-15-55
+55. Where, O death, is your victory?<br>Where, O death, is your sting?” ^1-corinthians-15-55
 
-56 The sting of death is sin, and the power of sin is the law. ^1-corinthians-15-56
+56. The sting of death is sin, and the power of sin is the law. ^1-corinthians-15-56
 
-57 But thanks be to God who gives us the victory through our Lord Jesus Christ. ^1-corinthians-15-57
+57. But thanks be to God who gives us the victory through our Lord Jesus Christ. ^1-corinthians-15-57
 
-58 Therefore, my beloved brothers, be firm, steadfast, always fully devoted to the work of the Lord, knowing that in the Lord your labor is not in vain. ^1-corinthians-15-58
+58. Therefore, my beloved brothers, be firm, steadfast, always fully devoted to the work of the Lord, knowing that in the Lord your labor is not in vain. ^1-corinthians-15-58
 
 \* (15:1] – [58) Some consider this chapter an earlier Pauline composition inserted into the present letter. The problem that Paul treats is clear to a degree: some of the Corinthians are denying the resurrection of the dead ([1 Cor 15:12]), apparently because of their inability to imagine how any kind of bodily existence could be possible after death ([1 Cor 15:35]). It is plausibly supposed that their attitude stems from Greek anthropology, which looks with contempt upon matter and would be content with the survival of the soul, and perhaps also from an overrealized eschatology of gnostic coloration, such as that reflected in [2 Tm 2:18], which considers the resurrection a purely spiritual experience already achieved in baptism and in the forgiveness of sins. Paul, on the other hand, will affirm both the essential corporeity of the resurrection and its futurity. His response moves through three steps: a recall of the basic kerygma about Jesus’ resurrection ([1 Cor 15:1] – [11]), an assertion of the logical inconsistencies involved in denial of the resurrection ([1 Cor 15:12] – [34]), and an attempt to perceive theologically what the properties of the resurrected body must be ([1 Cor 15:35] – [58]).
 

@@ -28,8 +28,8 @@ The Chronicler used a variety of sources in writing his history. Besides the can
 
 The principal divisions of 1 Chronicles are as follows:
 
-1 Genealogical Tables ([1:1] – [9:34]) ^1-chronicles-00-1
-2 The History of David ([9:35] – [29:30]) ^1-chronicles-00-2
+1. Genealogical Tables ([1:1] – [9:34]) ^1-chronicles-00-1
+2. The History of David ([9:35] – [29:30]) ^1-chronicles-00-2
 
 ---
 

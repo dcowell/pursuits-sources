@@ -22,39 +22,39 @@ description: Isaiah, Chapter 34
 
 ### Judgment upon Edom
 
-1 Come near, nations, and listen;<br>be attentive, you peoples!<br>Let the earth and what fills it listen,<br>the world and all it produces. ^isaiah-34-1
+1. Come near, nations, and listen;<br>be attentive, you peoples!<br>Let the earth and what fills it listen,<br>the world and all it produces. ^isaiah-34-1
 
-2 The LORD is angry with all the nations,<br>enraged against all their host;<br>He has placed them under the ban,<br>given them up to slaughter. ^isaiah-34-2
+2. The LORD is angry with all the nations,<br>enraged against all their host;<br>He has placed them under the ban,<br>given them up to slaughter. ^isaiah-34-2
 
-3 Their slain shall be cast out,<br>their corpses shall send up a stench;<br>the mountains shall run with their blood, ^isaiah-34-3
+3. Their slain shall be cast out,<br>their corpses shall send up a stench;<br>the mountains shall run with their blood, ^isaiah-34-3
 
-4 All the host of heaven shall rot;<br>the heavens shall be rolled up like a scroll.<br>All their host shall wither away,<br>as the leaf wilts on the vine,<br>or as the fig withers on the tree. ^isaiah-34-4
+4. All the host of heaven shall rot;<br>the heavens shall be rolled up like a scroll.<br>All their host shall wither away,<br>as the leaf wilts on the vine,<br>or as the fig withers on the tree. ^isaiah-34-4
 
-5 When my sword has drunk its fill in the heavens,<br>it shall come down upon Edom for judgment,<br>upon a people under my ban. ^isaiah-34-5
+5. When my sword has drunk its fill in the heavens,<br>it shall come down upon Edom for judgment,<br>upon a people under my ban. ^isaiah-34-5
 
-6 The LORD has a sword sated with blood,<br>greasy with fat,<br>With the blood of lambs and goats,<br>with the fat of rams’ kidneys;<br>For the LORD has a sacrifice in Bozrah,<br>a great slaughter in the land of Edom. ^isaiah-34-6
+6. The LORD has a sword sated with blood,<br>greasy with fat,<br>With the blood of lambs and goats,<br>with the fat of rams’ kidneys;<br>For the LORD has a sacrifice in Bozrah,<br>a great slaughter in the land of Edom. ^isaiah-34-6
 
-7 Wild oxen shall be struck down with fatlings,<br>and bullocks with bulls;<br>Their land shall be soaked with blood,<br>and their soil greasy with fat. ^isaiah-34-7
+7. Wild oxen shall be struck down with fatlings,<br>and bullocks with bulls;<br>Their land shall be soaked with blood,<br>and their soil greasy with fat. ^isaiah-34-7
 
-8 For the LORD has a day of vengeance,<br>a year of requital for the cause of Zion. ^isaiah-34-8
+8. For the LORD has a day of vengeance,<br>a year of requital for the cause of Zion. ^isaiah-34-8
 
-9 Edom’s streams shall be changed into pitch,<br>its soil into sulfur,<br>and its land shall become burning pitch; ^isaiah-34-9
+9. Edom’s streams shall be changed into pitch,<br>its soil into sulfur,<br>and its land shall become burning pitch; ^isaiah-34-9
 
-10 Night and day it shall not be quenched,<br>its smoke shall rise forever.<br>From generation to generation it shall lie waste,<br>never again shall anyone pass through it. ^isaiah-34-10
+10. Night and day it shall not be quenched,<br>its smoke shall rise forever.<br>From generation to generation it shall lie waste,<br>never again shall anyone pass through it. ^isaiah-34-10
 
-11 But the desert owl and hoot owl shall possess it,<br>the screech owl and raven shall dwell in it.<br>The LORD will stretch over it the measuring line of chaos,<br>the plumb line of confusion. ^isaiah-34-11
+11. But the desert owl and hoot owl shall possess it,<br>the screech owl and raven shall dwell in it.<br>The LORD will stretch over it the measuring line of chaos,<br>the plumb line of confusion. ^isaiah-34-11
 
-12 Its nobles shall be no more,<br>nor shall kings be proclaimed there;<br>all its princes are gone. ^isaiah-34-12
+12. Its nobles shall be no more,<br>nor shall kings be proclaimed there;<br>all its princes are gone. ^isaiah-34-12
 
-13 Its castles shall be overgrown with thorns,<br>its fortresses with thistles and briers.<br>It shall become an abode for jackals,<br>a haunt for ostriches. ^isaiah-34-13
+13. Its castles shall be overgrown with thorns,<br>its fortresses with thistles and briers.<br>It shall become an abode for jackals,<br>a haunt for ostriches. ^isaiah-34-13
 
-14 Wildcats shall meet with desert beasts,<br>satyrs shall call to one another;<br>There shall the lilith repose,<br>and find for herself a place to rest. ^isaiah-34-14
+14. Wildcats shall meet with desert beasts,<br>satyrs shall call to one another;<br>There shall the lilith repose,<br>and find for herself a place to rest. ^isaiah-34-14
 
-15 There the hoot owl shall nest and lay eggs,<br>hatch them out and gather them in her shadow;<br>There shall the kites assemble,<br>each with its mate. ^isaiah-34-15
+15. There the hoot owl shall nest and lay eggs,<br>hatch them out and gather them in her shadow;<br>There shall the kites assemble,<br>each with its mate. ^isaiah-34-15
 
-16 Search through the book of the LORD and read:<br>not one of these shall be lacking,<br>For the mouth of the LORD has ordered it,<br>and his spirit gathers them there. ^isaiah-34-16
+16. Search through the book of the LORD and read:<br>not one of these shall be lacking,<br>For the mouth of the LORD has ordered it,<br>and his spirit gathers them there. ^isaiah-34-16
 
-17 It is he who casts the lot for them;<br>his hand measures off their portions;<br>They shall possess it forever,<br>and dwell in it from generation to generation. ^isaiah-34-17
+17. It is he who casts the lot for them;<br>his hand measures off their portions;<br>They shall possess it forever,<br>and dwell in it from generation to generation. ^isaiah-34-17
 
 \* (34:1] – [35:10) These two chapters form a small collection which looks forward to the vindication of Zion, first by defeat of its enemies (chap. [34]), then by its restoration (chap. [35]). They are generally judged to be later than the time of Isaiah (eighth century), perhaps during the Babylonian exile or thereafter; they are strongly influenced by Deutero-Isaiah (sixth century). In places they reflect themes from other parts of the Isaian collection.
 

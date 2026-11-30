@@ -22,35 +22,35 @@ description: 1 Timothy, Chapter 2
 
 **Prayer and Conduct.**
 
-1 First of all, then, I ask that supplications, prayers, petitions, and thanksgivings be offered for everyone, ^1-timothy-02-1
+1. First of all, then, I ask that supplications, prayers, petitions, and thanksgivings be offered for everyone, ^1-timothy-02-1
 
-2 for kings and for all in authority, that we may lead a quiet and tranquil life in all devotion and dignity. ^1-timothy-02-2
+2. for kings and for all in authority, that we may lead a quiet and tranquil life in all devotion and dignity. ^1-timothy-02-2
 
-3 This is good and pleasing to God our savior, ^1-timothy-02-3
+3. This is good and pleasing to God our savior, ^1-timothy-02-3
 
-4 who wills everyone to be saved and to come to knowledge of the truth. ^1-timothy-02-4
+4. who wills everyone to be saved and to come to knowledge of the truth. ^1-timothy-02-4
 
-5 For there is one God. There is also one mediator between God and the human race, Christ Jesus, himself human, ^1-timothy-02-5
+5. For there is one God. There is also one mediator between God and the human race, Christ Jesus, himself human, ^1-timothy-02-5
 
-6 who gave himself as ransom for all. This was the testimony at the proper time. ^1-timothy-02-6
+6. who gave himself as ransom for all. This was the testimony at the proper time. ^1-timothy-02-6
 
-7 For this I was appointed preacher and apostle (I am speaking the truth, I am not lying), teacher of the Gentiles in faith and truth. ^1-timothy-02-7
+7. For this I was appointed preacher and apostle (I am speaking the truth, I am not lying), teacher of the Gentiles in faith and truth. ^1-timothy-02-7
 
-8 It is my wish, then, that in every place the men should pray, lifting up holy hands, without anger or argument. ^1-timothy-02-8
+8. It is my wish, then, that in every place the men should pray, lifting up holy hands, without anger or argument. ^1-timothy-02-8
 
-9 Similarly, \[too,\] women should adorn themselves with proper conduct, with modesty and self-control, not with braided hairstyles and gold ornaments, or pearls, or expensive clothes, ^1-timothy-02-9
+9. Similarly, \[too,\] women should adorn themselves with proper conduct, with modesty and self-control, not with braided hairstyles and gold ornaments, or pearls, or expensive clothes, ^1-timothy-02-9
 
-10 but rather, as befits women who profess reverence for God, with good deeds. ^1-timothy-02-10
+10. but rather, as befits women who profess reverence for God, with good deeds. ^1-timothy-02-10
 
-11 A woman must receive instruction silently and under complete control. ^1-timothy-02-11
+11. A woman must receive instruction silently and under complete control. ^1-timothy-02-11
 
-12 I do not permit a woman to teach or to have authority over a man. She must be quiet. ^1-timothy-02-12
+12. I do not permit a woman to teach or to have authority over a man. She must be quiet. ^1-timothy-02-12
 
-13 For Adam was formed first, then Eve. ^1-timothy-02-13
+13. For Adam was formed first, then Eve. ^1-timothy-02-13
 
-14 Further, Adam was not deceived, but the woman was deceived and transgressed. ^1-timothy-02-14
+14. Further, Adam was not deceived, but the woman was deceived and transgressed. ^1-timothy-02-14
 
-15 But she will be saved through motherhood, provided women persevere in faith and love and holiness, with self-control. ^1-timothy-02-15
+15. But she will be saved through motherhood, provided women persevere in faith and love and holiness, with self-control. ^1-timothy-02-15
 
 \* (2:1] – [7) This marked insistence that the liturgical prayer of the community concern itself with the needs of all, whether Christian or not, and especially of those in authority, may imply that a disposition existed at Ephesus to refuse prayer for pagans. In actuality, such prayer aids the community to achieve peaceful relationships with non-Christians ([1 Tm 2:2]) and contributes to salvation, since it derives its value from the presence within the community of Christ, who is the one and only savior of all ([1 Tm 2:3] – [6]). The vital apostolic mission to the Gentiles ([1 Tm 2:7]) reflects Christ’s purpose of universal salvation. [1 Tm 2:5] contains what may well have been a very primitive creed. Some interpreters have called it a Christian version of the Jewish *shema*: “Hear, O Israel, the LORD is our God, the LORD alone…” ([Dt 6:4] – [5]). The assertion in [1 Tm 2:7], “I am speaking the truth, I am not lying,” reminds one of similar affirmations in [Rom 9:1]; [2 Cor 11:31]; and [Gal 1:20].
 

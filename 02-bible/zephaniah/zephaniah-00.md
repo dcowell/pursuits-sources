@@ -28,10 +28,10 @@ The title of the prophecy informs us that the ministry of Zephaniah took place d
 
 Following are the book’s four sections:
 
-1 The Day of the Lord: Judgment on Judah ([1:2] – [2:3]) ^zephaniah-00-1
-2 Judgment on the Nations ([2:4] – [15]) ^zephaniah-00-2
-3 Jerusalem Reproached ([3:1] – [7]) ^zephaniah-00-3
-4 The Nations Punished and Jerusalem Restored ([3:8] – [20]) ^zephaniah-00-4
+1. The Day of the Lord: Judgment on Judah ([1:2] – [2:3]) ^zephaniah-00-1
+2. Judgment on the Nations ([2:4] – [15]) ^zephaniah-00-2
+3. Jerusalem Reproached ([3:1] – [7]) ^zephaniah-00-3
+4. The Nations Punished and Jerusalem Restored ([3:8] – [20]) ^zephaniah-00-4
 
 ---
 

@@ -22,27 +22,27 @@ description: Psalms, Psalm 99
 
 ### I
 
-1 The LORD is king, the peoples tremble;<br>he is enthroned on the cherubim, the earth quakes. ^psalm-99-1
+1. The LORD is king, the peoples tremble;<br>he is enthroned on the cherubim, the earth quakes. ^psalm-99-1
 
-2 Great is the LORD in Zion,<br>exalted above all the peoples. ^psalm-99-2
+2. Great is the LORD in Zion,<br>exalted above all the peoples. ^psalm-99-2
 
-3 Let them praise your great and awesome name:<br>Holy is he! ^psalm-99-3
+3. Let them praise your great and awesome name:<br>Holy is he! ^psalm-99-3
 
 ### II
 
-4 O mighty king, lover of justice,<br>you have established fairness;<br>you have created just rule in Jacob. ^psalm-99-4
+4. O mighty king, lover of justice,<br>you have established fairness;<br>you have created just rule in Jacob. ^psalm-99-4
 
-5 Exalt the LORD, our God;<br>bow down before his footstool;<br>holy is he! ^psalm-99-5
+5. Exalt the LORD, our God;<br>bow down before his footstool;<br>holy is he! ^psalm-99-5
 
 ### III
 
-6 Moses and Aaron were among his priests,<br>Samuel among those who called on his name;<br>they called on the LORD, and he answered them. ^psalm-99-6
+6. Moses and Aaron were among his priests,<br>Samuel among those who called on his name;<br>they called on the LORD, and he answered them. ^psalm-99-6
 
-7 From the pillar of cloud he spoke to them;<br>they kept his decrees, the law he had given them. ^psalm-99-7
+7. From the pillar of cloud he spoke to them;<br>they kept his decrees, the law he had given them. ^psalm-99-7
 
-8 O LORD, our God, you answered them;<br>you were a forgiving God to them,<br>though you punished their offenses. ^psalm-99-8
+8. O LORD, our God, you answered them;<br>you were a forgiving God to them,<br>though you punished their offenses. ^psalm-99-8
 
-9 Exalt the LORD, our God;<br>bow down before his holy mountain;<br>holy is the LORD, our God. ^psalm-99-9
+9. Exalt the LORD, our God;<br>bow down before his holy mountain;<br>holy is the LORD, our God. ^psalm-99-9
 
 \* (Psalm 99) A hymn to God as the king whose grandeur is most clearly seen on Mount Zion ([Ps 99:2]) and in the laws given to Israel ([Ps 99:4]). Israel is special because of God’s word of justice, which was mediated by the revered speakers, Moses, Aaron, and Samuel ([Ps 99:6] – [8]). The poem is structured by the threefold statement that God is holy ([Ps 99:3], [5], [9]) and by the twice-repeated command to praise ([Ps 99:5], [9]).
 

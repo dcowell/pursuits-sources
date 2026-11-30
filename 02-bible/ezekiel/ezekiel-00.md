@@ -28,11 +28,11 @@ Ezekiel uses stereotypic oracles against the nations (chaps. [25] – [32]) to c
 
 The Book of Ezekiel has the following divisions:
 
-1 Call of the Prophet ([1:1] – [3:27]) ^ezekiel-00-1
-2 Before the Siege of Jerusalem ([4:1] – [24:27]) ^ezekiel-00-2
-3 Prophecies Against Foreign Nations ([25:1] – [32:32]) ^ezekiel-00-3
-4 Hope for the Future ([33:1] – [39:29]) ^ezekiel-00-4
-5 The New Israel ([40:1] – [48:35]) ^ezekiel-00-5
+1. Call of the Prophet ([1:1] – [3:27]) ^ezekiel-00-1
+2. Before the Siege of Jerusalem ([4:1] – [24:27]) ^ezekiel-00-2
+3. Prophecies Against Foreign Nations ([25:1] – [32:32]) ^ezekiel-00-3
+4. Hope for the Future ([33:1] – [39:29]) ^ezekiel-00-4
+5. The New Israel ([40:1] – [48:35]) ^ezekiel-00-5
 
 # Ezekiel – Chapter Index
 

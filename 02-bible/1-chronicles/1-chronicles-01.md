@@ -20,115 +20,115 @@ description: 1 Chronicles, Chapter 1
 
 **From Adam to [[abraham|Abraham]].**
 
-1 Adam, Seth, Enosh, ^1-chronicles-01-1
+1. Adam, Seth, Enosh, ^1-chronicles-01-1
 
-2 Kenan, Mahalalel, Jared, ^1-chronicles-01-2
+2. Kenan, Mahalalel, Jared, ^1-chronicles-01-2
 
-3 Enoch, Methuselah, Lamech, ^1-chronicles-01-3
+3. Enoch, Methuselah, Lamech, ^1-chronicles-01-3
 
-4 Noah, Shem, Ham, and Japheth. ^1-chronicles-01-4
+4. Noah, Shem, Ham, and Japheth. ^1-chronicles-01-4
 
-5 The sons of Japheth were Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras. ^1-chronicles-01-5
+5. The sons of Japheth were Gomer, Magog, Madai, Javan, Tubal, Meshech, and Tiras. ^1-chronicles-01-5
 
-6 The sons of Gomer were Ashkenaz, Riphath, and Togarmah. ^1-chronicles-01-6
+6. The sons of Gomer were Ashkenaz, Riphath, and Togarmah. ^1-chronicles-01-6
 
-7 The sons of Javan were Elishah, Tarshish, the Kittim, and the Rodanim. ^1-chronicles-01-7
+7. The sons of Javan were Elishah, Tarshish, the Kittim, and the Rodanim. ^1-chronicles-01-7
 
-8 The sons of Ham were Cush, Mizraim, Put, and Canaan. ^1-chronicles-01-8
+8. The sons of Ham were Cush, Mizraim, Put, and Canaan. ^1-chronicles-01-8
 
-9 The sons of Cush were Seba, Havilah, Sabta, Raama, and Sabteca. The sons of Raama were Sheba and Dedan. ^1-chronicles-01-9
+9. The sons of Cush were Seba, Havilah, Sabta, Raama, and Sabteca. The sons of Raama were Sheba and Dedan. ^1-chronicles-01-9
 
-10 Cush became the father of Nimrod, who was the first to be a warrior on the earth. ^1-chronicles-01-10
+10. Cush became the father of Nimrod, who was the first to be a warrior on the earth. ^1-chronicles-01-10
 
-11 Mizraim became the father of the Ludim, Anamim, Lehabim, Naphtuhim, ^1-chronicles-01-11
+11. Mizraim became the father of the Ludim, Anamim, Lehabim, Naphtuhim, ^1-chronicles-01-11
 
-12 Pathrusim, Casluhim, and Caphtorim, from whom the Philistines sprang. ^1-chronicles-01-12
+12. Pathrusim, Casluhim, and Caphtorim, from whom the Philistines sprang. ^1-chronicles-01-12
 
-13 Canaan became the father of Sidon, his firstborn, and Heth, ^1-chronicles-01-13
+13. Canaan became the father of Sidon, his firstborn, and Heth, ^1-chronicles-01-13
 
-14 and the Jebusites, the Amorites, the Girgashites, ^1-chronicles-01-14
+14. and the Jebusites, the Amorites, the Girgashites, ^1-chronicles-01-14
 
-15 the Hivites, the Arkites, the Sinites, ^1-chronicles-01-15
+15. the Hivites, the Arkites, the Sinites, ^1-chronicles-01-15
 
-16 the Arvadites, the Zemarites, and the Hamathites. ^1-chronicles-01-16
+16. the Arvadites, the Zemarites, and the Hamathites. ^1-chronicles-01-16
 
-17 The sons of Shem were Elam, Asshur, Arpachshad, Lud, and Aram. The sons of Aram were Uz, Hul, Gether, and Mash. ^1-chronicles-01-17
+17. The sons of Shem were Elam, Asshur, Arpachshad, Lud, and Aram. The sons of Aram were Uz, Hul, Gether, and Mash. ^1-chronicles-01-17
 
-18 Arpachshad became the father of Shelah, and Shelah became the father of Eber. ^1-chronicles-01-18
+18. Arpachshad became the father of Shelah, and Shelah became the father of Eber. ^1-chronicles-01-18
 
-19 Two sons were born to Eber; the first was named Peleg (for in his time the world was divided), and his brother was named Joktan. ^1-chronicles-01-19
+19. Two sons were born to Eber; the first was named Peleg (for in his time the world was divided), and his brother was named Joktan. ^1-chronicles-01-19
 
-20 Joktan became the father of Almodad, Sheleph, Hazarmaveth, Jerah, ^1-chronicles-01-20
+20. Joktan became the father of Almodad, Sheleph, Hazarmaveth, Jerah, ^1-chronicles-01-20
 
-21 Hadoram, Uzal, Diklah, ^1-chronicles-01-21
+21. Hadoram, Uzal, Diklah, ^1-chronicles-01-21
 
-22 Ebal, Abimael, Sheba, ^1-chronicles-01-22
+22. Ebal, Abimael, Sheba, ^1-chronicles-01-22
 
-23 Ophir, Havilah, and Jobab; all these were the sons of Joktan. ^1-chronicles-01-23
+23. Ophir, Havilah, and Jobab; all these were the sons of Joktan. ^1-chronicles-01-23
 
-24 Shem, Arpachshad, Shelah, ^1-chronicles-01-24
+24. Shem, Arpachshad, Shelah, ^1-chronicles-01-24
 
-25 Eber, Peleg, Reu, ^1-chronicles-01-25
+25. Eber, Peleg, Reu, ^1-chronicles-01-25
 
-26 Serug, Nahor, Terah, ^1-chronicles-01-26
+26. Serug, Nahor, Terah, ^1-chronicles-01-26
 
-27 Abram, that is, [[abraham|Abraham]]. ^1-chronicles-01-27
+27. Abram, that is, [[abraham|Abraham]]. ^1-chronicles-01-27
 
 **From [[abraham|Abraham]] to Jacob.**
 
-28 The sons of [[abraham|Abraham]] were Isaac and Ishmael. ^1-chronicles-01-28
+28. The sons of [[abraham|Abraham]] were Isaac and Ishmael. ^1-chronicles-01-28
 
-29 These were their generations: Nebaioth, the firstborn of Ishmael, then Kedar, Adbeel, Mibsam, ^1-chronicles-01-29
+29. These were their generations: Nebaioth, the firstborn of Ishmael, then Kedar, Adbeel, Mibsam, ^1-chronicles-01-29
 
-30 Mishma, Dumah, Massa, Hadad, Tema, ^1-chronicles-01-30
+30. Mishma, Dumah, Massa, Hadad, Tema, ^1-chronicles-01-30
 
-31 Jetur, Naphish, and Kedemah. These were the sons of Ishmael. ^1-chronicles-01-31
+31. Jetur, Naphish, and Kedemah. These were the sons of Ishmael. ^1-chronicles-01-31
 
-32 he sons of Keturah, [[abraham|Abraham]]’s concubine: she bore Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah. The sons of Jokshan were Sheba and Dedan. ^1-chronicles-01-32
+32. he sons of Keturah, [[abraham|Abraham]]’s concubine: she bore Zimran, Jokshan, Medan, Midian, Ishbak, and Shuah. The sons of Jokshan were Sheba and Dedan. ^1-chronicles-01-32
 
-33 The sons of Midian were Ephah, Epher, Hanoch, Abida, and Eldaah. All these were the sons of Keturah. ^1-chronicles-01-33
+33. The sons of Midian were Ephah, Epher, Hanoch, Abida, and Eldaah. All these were the sons of Keturah. ^1-chronicles-01-33
 
-34 [[abraham|Abraham]] begot Isaac. The sons of Isaac were Esau and Israel. ^1-chronicles-01-34
+34. [[abraham|Abraham]] begot Isaac. The sons of Isaac were Esau and Israel. ^1-chronicles-01-34
 
-35 The descendants of Esau were Eliphaz, Reuel, Jeush, Jalam, and Korah. ^1-chronicles-01-35
+35. The descendants of Esau were Eliphaz, Reuel, Jeush, Jalam, and Korah. ^1-chronicles-01-35
 
-36 The descendants of Eliphaz were Teman, Omar, Zephi, Gatam, Kenaz, Timna, and Amalek. ^1-chronicles-01-36
+36. The descendants of Eliphaz were Teman, Omar, Zephi, Gatam, Kenaz, Timna, and Amalek. ^1-chronicles-01-36
 
-37 The descendants of Reuel were Nahath, Zerah, Shammah, and Mizzah. ^1-chronicles-01-37
+37. The descendants of Reuel were Nahath, Zerah, Shammah, and Mizzah. ^1-chronicles-01-37
 
-38 The sons of Seir were Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, and Dishan. ^1-chronicles-01-38
+38. The sons of Seir were Lotan, Shobal, Zibeon, Anah, Dishon, Ezer, and Dishan. ^1-chronicles-01-38
 
-39 The sons of Lotan were Hori and Homam; Timna was the sister of Lotan. ^1-chronicles-01-39
+39. The sons of Lotan were Hori and Homam; Timna was the sister of Lotan. ^1-chronicles-01-39
 
-40 The sons of Shobal were Alian, Manahath, Ebal, Shephi, and Onam. The sons of Zibeon were Aiah and Anah. ^1-chronicles-01-40
+40. The sons of Shobal were Alian, Manahath, Ebal, Shephi, and Onam. The sons of Zibeon were Aiah and Anah. ^1-chronicles-01-40
 
-41 The sons of Anah: Dishon. The sons of Dishon were Hemdan, Eshban, Ithran, and Cheran. ^1-chronicles-01-41
+41. The sons of Anah: Dishon. The sons of Dishon were Hemdan, Eshban, Ithran, and Cheran. ^1-chronicles-01-41
 
-42 The sons of Ezer were Bilhan, Zaavan, and Jaakan. The sons of Dishan were Uz and Aran. ^1-chronicles-01-42
+42. The sons of Ezer were Bilhan, Zaavan, and Jaakan. The sons of Dishan were Uz and Aran. ^1-chronicles-01-42
 
-43 The kings who reigned in the land of Edom before the Israelites had kings were the following: Bela, son of Beor, the name of whose city was Dinhabah. ^1-chronicles-01-43
+43. The kings who reigned in the land of Edom before the Israelites had kings were the following: Bela, son of Beor, the name of whose city was Dinhabah. ^1-chronicles-01-43
 
-44 When Bela died, Jobab, son of Zerah, from Bozrah, succeeded him as king. ^1-chronicles-01-44
+44. When Bela died, Jobab, son of Zerah, from Bozrah, succeeded him as king. ^1-chronicles-01-44
 
-45 When Jobab died, Husham, from the land of the Temanites, succeeded him as king. ^1-chronicles-01-45
+45. When Jobab died, Husham, from the land of the Temanites, succeeded him as king. ^1-chronicles-01-45
 
-46 Husham died and Hadad, son of Bedad, succeeded him as king. He overthrew the Midianites on the Moabite plateau, and the name of his city was Avith. ^1-chronicles-01-46
+46. Husham died and Hadad, son of Bedad, succeeded him as king. He overthrew the Midianites on the Moabite plateau, and the name of his city was Avith. ^1-chronicles-01-46
 
-47 Hadad died and Samlah of Masrekah succeeded him as king. ^1-chronicles-01-47
+47. Hadad died and Samlah of Masrekah succeeded him as king. ^1-chronicles-01-47
 
-48 Samlah died and Shaul from Rehoboth on the Euphrates succeeded him as king. ^1-chronicles-01-48
+48. Samlah died and Shaul from Rehoboth on the Euphrates succeeded him as king. ^1-chronicles-01-48
 
-49 When Shaul died, Baalhanan, son of Achbor, succeeded him as king. ^1-chronicles-01-49
+49. When Shaul died, Baalhanan, son of Achbor, succeeded him as king. ^1-chronicles-01-49
 
-50 Baalhanan died and Hadad succeeded him as king. The name of his city was Pai, and his wife’s name was Mehetabel. She was the daughter of Matred, who was the daughter of Mezahab. ^1-chronicles-01-50
+50. Baalhanan died and Hadad succeeded him as king. The name of his city was Pai, and his wife’s name was Mehetabel. She was the daughter of Matred, who was the daughter of Mezahab. ^1-chronicles-01-50
 
-51 After Hadad died, there were chiefs in Edom: the chiefs of Timna, Aliah, Jetheth, ^1-chronicles-01-51
+51. After Hadad died, there were chiefs in Edom: the chiefs of Timna, Aliah, Jetheth, ^1-chronicles-01-51
 
-52 Oholibamah, Elah, Pinon, ^1-chronicles-01-52
+52. Oholibamah, Elah, Pinon, ^1-chronicles-01-52
 
-53 Kenaz, Teman, Mibzar, ^1-chronicles-01-53
+53. Kenaz, Teman, Mibzar, ^1-chronicles-01-53
 
-54 Magdiel, and Iram were the chiefs of Edom. ^1-chronicles-01-54
+54. Magdiel, and Iram were the chiefs of Edom. ^1-chronicles-01-54
 
 ---
 

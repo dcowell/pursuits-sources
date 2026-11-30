@@ -22,61 +22,61 @@ description: Matthew, Chapter 4
 
 **The Temptation of Jesus.**
 
-1 Then Jesus was led by the Spirit into the desert to be tempted by the devil. ^matthew-04-1
+1. Then Jesus was led by the Spirit into the desert to be tempted by the devil. ^matthew-04-1
 
-2 He fasted for forty days and forty nights, and afterwards he was hungry. ^matthew-04-2
+2. He fasted for forty days and forty nights, and afterwards he was hungry. ^matthew-04-2
 
-3 The tempter approached and said to him, “If you are the Son of God, command that these stones become loaves of bread.” ^matthew-04-3
+3. The tempter approached and said to him, “If you are the Son of God, command that these stones become loaves of bread.” ^matthew-04-3
 
-4 He said in reply, “It is written:<br>‘One does not live by bread alone,<br>but by every word that comes forth from the mouth of God.’” ^matthew-04-4
+4. He said in reply, “It is written:<br>‘One does not live by bread alone,<br>but by every word that comes forth from the mouth of God.’” ^matthew-04-4
 
-5 Then the devil took him to the holy city, and made him stand on the parapet of the temple, ^matthew-04-5
+5. Then the devil took him to the holy city, and made him stand on the parapet of the temple, ^matthew-04-5
 
-6 and said to him, “If you are the Son of God, throw yourself down. For it is written:<br>‘He will command his angels concerning you’<br>and ‘with their hands they will support you,<br>lest you dash your foot against a stone.’” ^matthew-04-6
+6. and said to him, “If you are the Son of God, throw yourself down. For it is written:<br>‘He will command his angels concerning you’<br>and ‘with their hands they will support you,<br>lest you dash your foot against a stone.’” ^matthew-04-6
 
-7 Jesus answered him, “Again it is written, ‘You shall not put the Lord, your God, to the test.’” ^matthew-04-7
+7. Jesus answered him, “Again it is written, ‘You shall not put the Lord, your God, to the test.’” ^matthew-04-7
 
-8 Then the devil took him up to a very high mountain, and showed him all the kingdoms of the world in their magnificence, ^matthew-04-8
+8. Then the devil took him up to a very high mountain, and showed him all the kingdoms of the world in their magnificence, ^matthew-04-8
 
-9 and he said to him, “All these I shall give to you, if you will prostrate yourself and worship me.” ^matthew-04-9
+9. and he said to him, “All these I shall give to you, if you will prostrate yourself and worship me.” ^matthew-04-9
 
-10 At this, Jesus said to him, “Get away, Satan! It is written:<br>‘The Lord, your God, shall you worship<br>and him alone shall you serve.’” ^matthew-04-10
+10. At this, Jesus said to him, “Get away, Satan! It is written:<br>‘The Lord, your God, shall you worship<br>and him alone shall you serve.’” ^matthew-04-10
 
-11 Then the devil left him and, behold, angels came and ministered to him. ^matthew-04-11
+11. Then the devil left him and, behold, angels came and ministered to him. ^matthew-04-11
 
 **The Beginning of the Galilean Ministry.**
 
-12 When he heard that John had been arrested, he withdrew to Galilee. ^matthew-04-12
+12. When he heard that John had been arrested, he withdrew to Galilee. ^matthew-04-12
 
-13 He left Nazareth and went to live in Capernaum by the sea, in the region of Zebulun and Naphtali, ^matthew-04-13
+13. He left Nazareth and went to live in Capernaum by the sea, in the region of Zebulun and Naphtali, ^matthew-04-13
 
-14 that what had been said through Isaiah the prophet might be fulfilled: ^matthew-04-14
+14. that what had been said through Isaiah the prophet might be fulfilled: ^matthew-04-14
 
-15 “Land of Zebulun and land of Naphtali,<br>the way to the sea, beyond the Jordan,<br>Galilee of the Gentiles, ^matthew-04-15
+15. “Land of Zebulun and land of Naphtali,<br>the way to the sea, beyond the Jordan,<br>Galilee of the Gentiles, ^matthew-04-15
 
-16 the people who sit in darkness<br>have seen a great light,<br>on those dwelling in a land overshadowed by death<br>light has arisen.” ^matthew-04-16
+16. the people who sit in darkness<br>have seen a great light,<br>on those dwelling in a land overshadowed by death<br>light has arisen.” ^matthew-04-16
 
-17 From that time on, Jesus began to preach and say, “Repent, for the kingdom of heaven is at hand.” ^matthew-04-17
+17. From that time on, Jesus began to preach and say, “Repent, for the kingdom of heaven is at hand.” ^matthew-04-17
 
 **The Call of the First Disciples.**
 
-18 As he was walking by the Sea of Galilee, he saw two brothers, Simon who is called Peter, and his brother Andrew, casting a net into the sea; they were fishermen. ^matthew-04-18
+18. As he was walking by the Sea of Galilee, he saw two brothers, Simon who is called Peter, and his brother Andrew, casting a net into the sea; they were fishermen. ^matthew-04-18
 
-19 He said to them, “Come after me, and I will make you fishers of men.” ^matthew-04-19
+19. He said to them, “Come after me, and I will make you fishers of men.” ^matthew-04-19
 
-20 At once they left their nets and followed him. ^matthew-04-20
+20. At once they left their nets and followed him. ^matthew-04-20
 
-21 He walked along from there and saw two other brothers, James, the son of Zebedee, and his brother John. They were in a boat, with their father Zebedee, mending their nets. He called them, ^matthew-04-21
+21. He walked along from there and saw two other brothers, James, the son of Zebedee, and his brother John. They were in a boat, with their father Zebedee, mending their nets. He called them, ^matthew-04-21
 
-22 and immediately they left their boat and their father and followed him. ^matthew-04-22
+22. and immediately they left their boat and their father and followed him. ^matthew-04-22
 
 **Ministering to a Great Multitude.**
 
-23 He went around all of Galilee, teaching in their synagogues, proclaiming the gospel of the kingdom, and curing every disease and illness among the people. ^matthew-04-23
+23. He went around all of Galilee, teaching in their synagogues, proclaiming the gospel of the kingdom, and curing every disease and illness among the people. ^matthew-04-23
 
-24 His fame spread to all of Syria, and they brought to him all who were sick with various diseases and racked with pain, those who were possessed, lunatics, and paralytics, and he cured them. ^matthew-04-24
+24. His fame spread to all of Syria, and they brought to him all who were sick with various diseases and racked with pain, those who were possessed, lunatics, and paralytics, and he cured them. ^matthew-04-24
 
-25 And great crowds from Galilee, the Decapolis, Jerusalem, and Judea, and from beyond the Jordan followed him. ^matthew-04-25
+25. And great crowds from Galilee, the Decapolis, Jerusalem, and Judea, and from beyond the Jordan followed him. ^matthew-04-25
 
 \* (4:1] – [11) Jesus, proclaimed Son of God at his baptism, is subjected to a triple temptation. Obedience to the Father is a characteristic of true sonship, and Jesus is tempted by the devil to rebel against God, overtly in the third case, more subtly in the first two. Each refusal of Jesus is expressed in language taken from the Book of Deuteronomy ([Dt 8:3]; [6:13], [16]). The testings of Jesus resemble those of Israel during the wandering in the desert and later in Canaan, and the victory of Jesus, the true Israel and the true Son, contrasts with the failure of the ancient and disobedient “son,” the old Israel. In the temptation account Matthew is almost identical with Luke; both seem to have drawn upon the same source.
 

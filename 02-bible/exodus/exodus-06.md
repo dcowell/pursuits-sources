@@ -20,69 +20,69 @@ description: Exodus, Chapter 6
 
 ## Chapter 6
 
-1 The LORD answered Moses: Now you will see what I will do to Pharaoh. For by a strong hand, he will let them go; by a strong hand, he will drive them from his land. ^exodus-06-1
+1. The LORD answered Moses: Now you will see what I will do to Pharaoh. For by a strong hand, he will let them go; by a strong hand, he will drive them from his land. ^exodus-06-1
 
 **Confirmation of the Promise to the Ancestors.**
 
-2 Then God spoke to Moses, and said to him: I am the LORD. ^exodus-06-2
+2. Then God spoke to Moses, and said to him: I am the LORD. ^exodus-06-2
 
-3 As God the Almighty I appeared to [[abraham|Abraham]], Isaac, and Jacob, but by my name, LORD, I did not make myself known to them. ^exodus-06-3
+3. As God the Almighty I appeared to [[abraham|Abraham]], Isaac, and Jacob, but by my name, LORD, I did not make myself known to them. ^exodus-06-3
 
-4 I also established my covenant with them, to give them the land of Canaan, the land in which they were residing as aliens. ^exodus-06-4
+4. I also established my covenant with them, to give them the land of Canaan, the land in which they were residing as aliens. ^exodus-06-4
 
-5 Now that I have heard the groaning of the Israelites, whom the Egyptians have reduced to slavery, I am mindful of my covenant. ^exodus-06-5
+5. Now that I have heard the groaning of the Israelites, whom the Egyptians have reduced to slavery, I am mindful of my covenant. ^exodus-06-5
 
-6 Therefore, say to the Israelites: I am the LORD. I will free you from the burdens of the Egyptians and will deliver you from their slavery. I will redeem you by my outstretched arm and with mighty acts of judgment. ^exodus-06-6
+6. Therefore, say to the Israelites: I am the LORD. I will free you from the burdens of the Egyptians and will deliver you from their slavery. I will redeem you by my outstretched arm and with mighty acts of judgment. ^exodus-06-6
 
-7 I will take you as my own people, and I will be your God; and you will know that I, the LORD, am your God who has freed you from the burdens of the Egyptians ^exodus-06-7
+7. I will take you as my own people, and I will be your God; and you will know that I, the LORD, am your God who has freed you from the burdens of the Egyptians ^exodus-06-7
 
-8 and I will bring you into the land which I swore to give to [[abraham|Abraham]], Isaac, and Jacob. I will give it to you as your own possession—I, the LORD! ^exodus-06-8
+8. and I will bring you into the land which I swore to give to [[abraham|Abraham]], Isaac, and Jacob. I will give it to you as your own possession—I, the LORD! ^exodus-06-8
 
-9 But when Moses told this to the Israelites, they would not listen to him because of their dejection and hard slavery. ^exodus-06-9
+9. But when Moses told this to the Israelites, they would not listen to him because of their dejection and hard slavery. ^exodus-06-9
 
-10 Then the LORD spoke to Moses: ^exodus-06-10
+10. Then the LORD spoke to Moses: ^exodus-06-10
 
-11 Go, tell Pharaoh, king of Egypt, to let the Israelites leave his land. ^exodus-06-11
+11. Go, tell Pharaoh, king of Egypt, to let the Israelites leave his land. ^exodus-06-11
 
-12 However, Moses protested to the LORD, “If the Israelites did not listen to me, how is it possible that Pharaoh will listen to me, poor speaker that I am!” ^exodus-06-12
+12. However, Moses protested to the LORD, “If the Israelites did not listen to me, how is it possible that Pharaoh will listen to me, poor speaker that I am!” ^exodus-06-12
 
-13 But the LORD spoke to Moses and Aaron regarding the Israelites and Pharaoh, king of Egypt, and charged them to bring the Israelites out of the land of Egypt. ^exodus-06-13
+13. But the LORD spoke to Moses and Aaron regarding the Israelites and Pharaoh, king of Egypt, and charged them to bring the Israelites out of the land of Egypt. ^exodus-06-13
 
 **Genealogy of Moses and Aaron.**
 
-14 These are the heads of their ancestral houses. The sons of Reuben, the firstborn of Israel: Hanoch, Pallu, Hezron and Carmi; these are the clans of Reuben. ^exodus-06-14
+14. These are the heads of their ancestral houses. The sons of Reuben, the firstborn of Israel: Hanoch, Pallu, Hezron and Carmi; these are the clans of Reuben. ^exodus-06-14
 
-15 The sons of Simeon: Jemuel, Jamin, Ohad, Jachin, Zohar and Shaul, the son of a Canaanite woman; these are the clans of Simeon. ^exodus-06-15
+15. The sons of Simeon: Jemuel, Jamin, Ohad, Jachin, Zohar and Shaul, the son of a Canaanite woman; these are the clans of Simeon. ^exodus-06-15
 
-16 These are the names of the sons of Levi, in their genealogicaLORDer: Gershon, Kohath and Merari. Levi lived one hundred and thirty-seven years. ^exodus-06-16
+16. These are the names of the sons of Levi, in their genealogicaLORDer: Gershon, Kohath and Merari. Levi lived one hundred and thirty-seven years. ^exodus-06-16
 
-17 The sons of Gershon, by their clans: Libni and Shimei. ^exodus-06-17
+17. The sons of Gershon, by their clans: Libni and Shimei. ^exodus-06-17
 
-18 The sons of Kohath: Amram, Izhar, Hebron and Uzziel. Kohath lived one hundred and thirty-three years. ^exodus-06-18
+18. The sons of Kohath: Amram, Izhar, Hebron and Uzziel. Kohath lived one hundred and thirty-three years. ^exodus-06-18
 
-19 The sons of Merari: Mahli and Mushi. These are the clans of Levi in their genealogicaLORDer. ^exodus-06-19
+19. The sons of Merari: Mahli and Mushi. These are the clans of Levi in their genealogicaLORDer. ^exodus-06-19
 
-20 Amram married his aunt Jochebed, who bore him Aaron, Moses, and Miriam. Amram lived one hundred and thirty-seven years. ^exodus-06-20
+20. Amram married his aunt Jochebed, who bore him Aaron, Moses, and Miriam. Amram lived one hundred and thirty-seven years. ^exodus-06-20
 
-21 The sons of Izhar: Korah, Nepheg and Zichri. ^exodus-06-21
+21. The sons of Izhar: Korah, Nepheg and Zichri. ^exodus-06-21
 
-22 The sons of Uzziel: Mishael, Elzaphan and Sithri. ^exodus-06-22
+22. The sons of Uzziel: Mishael, Elzaphan and Sithri. ^exodus-06-22
 
-23 Aaron married Elisheba, Amminadab’s daughter, the sister of Nahshon; she bore him Nadab, Abihu, Eleazar and Ithamar. ^exodus-06-23
+23. Aaron married Elisheba, Amminadab’s daughter, the sister of Nahshon; she bore him Nadab, Abihu, Eleazar and Ithamar. ^exodus-06-23
 
-24 The sons of Korah: Assir, Elkanah and Abiasaph. These are the clans of the Korahites. ^exodus-06-24
+24. The sons of Korah: Assir, Elkanah and Abiasaph. These are the clans of the Korahites. ^exodus-06-24
 
-25 Eleazar, Aaron’s son, married one of Putiel’s daughters, who bore him Phinehas. These are the heads of the ancestral houses of the Levites by their clans. ^exodus-06-25
+25. Eleazar, Aaron’s son, married one of Putiel’s daughters, who bore him Phinehas. These are the heads of the ancestral houses of the Levites by their clans. ^exodus-06-25
 
-26 These are the Aaron and the Moses to whom the LORD said, “Bring the Israelites out from the land of Egypt, company by company.” ^exodus-06-26
+26. These are the Aaron and the Moses to whom the LORD said, “Bring the Israelites out from the land of Egypt, company by company.” ^exodus-06-26
 
-27 They are the ones who spoke to Pharaoh, king of Egypt, to bring the Israelites out of Egypt—the same Moses and Aaron. ^exodus-06-27
+27. They are the ones who spoke to Pharaoh, king of Egypt, to bring the Israelites out of Egypt—the same Moses and Aaron. ^exodus-06-27
 
-28 When the LORD spoke to Moses in the land of Egypt ^exodus-06-28
+28. When the LORD spoke to Moses in the land of Egypt ^exodus-06-28
 
-29 the LORD said to Moses: I am the LORD. Say to Pharaoh, king of Egypt, all that I tell you. ^exodus-06-29
+29. the LORD said to Moses: I am the LORD. Say to Pharaoh, king of Egypt, all that I tell you. ^exodus-06-29
 
-30 But Moses protested to the LORD, “Since I am a poor speaker, how is it possible that Pharaoh will listen to me?” ^exodus-06-30
+30. But Moses protested to the LORD, “Since I am a poor speaker, how is it possible that Pharaoh will listen to me?” ^exodus-06-30
 
 \* (6:1) By a strong hand: by God’s hand or Pharaoh’s hand? The Hebrew is ambiguous; although it may be an allusion to God’s hand of [3:19] – [20], both interpretations are possible.
 

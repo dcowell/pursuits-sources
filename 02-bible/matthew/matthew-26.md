@@ -22,175 +22,175 @@ description: Matthew, Chapter 26
 
 **The Conspiracy Against Jesus.**
 
-1 When Jesus finished all these words, he said to his disciples, ^matthew-26-1
+1. When Jesus finished all these words, he said to his disciples, ^matthew-26-1
 
-2 “You know that in two days’ time it will be Passover, and the Son of Man will be handed over to be crucified.” ^matthew-26-2
+2. “You know that in two days’ time it will be Passover, and the Son of Man will be handed over to be crucified.” ^matthew-26-2
 
-3 Then the chief priests and the elders of the people assembled in the palace of the high priest, who was called Caiaphas, ^matthew-26-3
+3. Then the chief priests and the elders of the people assembled in the palace of the high priest, who was called Caiaphas, ^matthew-26-3
 
-4 and they consulted together to arrest Jesus by treachery and put him to death. ^matthew-26-4
+4. and they consulted together to arrest Jesus by treachery and put him to death. ^matthew-26-4
 
-5 But they said, “Not during the festival, that there may not be a riot among the people.” ^matthew-26-5
+5. But they said, “Not during the festival, that there may not be a riot among the people.” ^matthew-26-5
 
 **The Anointing at Bethany.**
 
-6 Now when Jesus was in Bethany in the house of Simon the leper, ^matthew-26-6
+6. Now when Jesus was in Bethany in the house of Simon the leper, ^matthew-26-6
 
-7 a woman came up to him with an alabaster jar of costly perfumed oil, and poured it on his head while he was reclining at table. ^matthew-26-7
+7. a woman came up to him with an alabaster jar of costly perfumed oil, and poured it on his head while he was reclining at table. ^matthew-26-7
 
-8 When the disciples saw this, they were indignant and said, “Why this waste? ^matthew-26-8
+8. When the disciples saw this, they were indignant and said, “Why this waste? ^matthew-26-8
 
-9 It could have been sold for much, and the money given to the poor.” ^matthew-26-9
+9. It could have been sold for much, and the money given to the poor.” ^matthew-26-9
 
-10 Since Jesus knew this, he said to them, “Why do you make trouble for the woman? She has done a good thing for me. ^matthew-26-10
+10. Since Jesus knew this, he said to them, “Why do you make trouble for the woman? She has done a good thing for me. ^matthew-26-10
 
-11 The poor you will always have with you; but you will not always have me. ^matthew-26-11
+11. The poor you will always have with you; but you will not always have me. ^matthew-26-11
 
-12 In pouring this perfumed oil upon my body, she did it to prepare me for burial. ^matthew-26-12
+12. In pouring this perfumed oil upon my body, she did it to prepare me for burial. ^matthew-26-12
 
-13 Amen, I say to you, wherever this gospel is proclaimed in the whole world, what she has done will be spoken of, in memory of her.” ^matthew-26-13
+13. Amen, I say to you, wherever this gospel is proclaimed in the whole world, what she has done will be spoken of, in memory of her.” ^matthew-26-13
 
 **The Betrayal by Judas.**
 
-14 Then one of the Twelve, who was called Judas Iscariot, went to the chief priests ^matthew-26-14
+14. Then one of the Twelve, who was called Judas Iscariot, went to the chief priests ^matthew-26-14
 
-15 and said, “What are you willing to give me if I hand him over to you?” They paid him thirty pieces of silver, ^matthew-26-15
+15. and said, “What are you willing to give me if I hand him over to you?” They paid him thirty pieces of silver, ^matthew-26-15
 
-16 and from that time on he looked for an opportunity to hand him over. ^matthew-26-16
+16. and from that time on he looked for an opportunity to hand him over. ^matthew-26-16
 
 **Preparations for the Passover.**
 
-17 On the first day of the Feast of Unleavened Bread, the disciples approached Jesus and said, “Where do you want us to prepare for you to eat the Passover?” ^matthew-26-17
+17. On the first day of the Feast of Unleavened Bread, the disciples approached Jesus and said, “Where do you want us to prepare for you to eat the Passover?” ^matthew-26-17
 
-18 He said, “Go into the city to a certain man and tell him, ‘The teacher says, “My appointed time draws near; in your house I shall celebrate the Passover with my disciples.”’” ^matthew-26-18
+18. He said, “Go into the city to a certain man and tell him, ‘The teacher says, “My appointed time draws near; in your house I shall celebrate the Passover with my disciples.”’” ^matthew-26-18
 
-19 The disciples then did as Jesus had ordered, and prepared the Passover. ^matthew-26-19
+19. The disciples then did as Jesus had ordered, and prepared the Passover. ^matthew-26-19
 
 **The Betrayer.**
 
-20 When it was evening, he reclined at table with the Twelve. ^matthew-26-20
+20. When it was evening, he reclined at table with the Twelve. ^matthew-26-20
 
-21 And while they were eating, he said, “Amen, I say to you, one of you will betray me.” ^matthew-26-21
+21. And while they were eating, he said, “Amen, I say to you, one of you will betray me.” ^matthew-26-21
 
-22 Deeply distressed at this, they began to say to him one after another, “Surely it is not I, Lord?” ^matthew-26-22
+22. Deeply distressed at this, they began to say to him one after another, “Surely it is not I, Lord?” ^matthew-26-22
 
-23 He said in reply, “He who has dipped his hand into the dish with me is the one who will betray me. ^matthew-26-23
+23. He said in reply, “He who has dipped his hand into the dish with me is the one who will betray me. ^matthew-26-23
 
-24 The Son of Man indeed goes, as it is written of him, but woe to that man by whom the Son of Man is betrayed. It would be better for that man if he had never been born.” ^matthew-26-24
+24. The Son of Man indeed goes, as it is written of him, but woe to that man by whom the Son of Man is betrayed. It would be better for that man if he had never been born.” ^matthew-26-24
 
-25 Then Judas, his betrayer, said in reply, “Surely it is not I, Rabbi?” He answered, “You have said so.” ^matthew-26-25
+25. Then Judas, his betrayer, said in reply, “Surely it is not I, Rabbi?” He answered, “You have said so.” ^matthew-26-25
 
 **The Lord’s Supper.**
 
-26 While they were eating, Jesus took bread, said the blessing, broke it, and giving it to his disciples said, “Take and eat; this is my body.” ^matthew-26-26
+26. While they were eating, Jesus took bread, said the blessing, broke it, and giving it to his disciples said, “Take and eat; this is my body.” ^matthew-26-26
 
-27 Then he took a cup, gave thanks, and gave it to them, saying, “Drink from it, all of you, ^matthew-26-27
+27. Then he took a cup, gave thanks, and gave it to them, saying, “Drink from it, all of you, ^matthew-26-27
 
-28 for this is my blood of the covenant, which will be shed on behalf of many for the forgiveness of sins. ^matthew-26-28
+28. for this is my blood of the covenant, which will be shed on behalf of many for the forgiveness of sins. ^matthew-26-28
 
-29 I tell you, from now on I shall not drink this fruit of the vine until the day when I drink it with you new in the kingdom of my Father.” ^matthew-26-29
+29. I tell you, from now on I shall not drink this fruit of the vine until the day when I drink it with you new in the kingdom of my Father.” ^matthew-26-29
 
-30 Then, after singing a hymn, they went out to the Mount of Olives. ^matthew-26-30
+30. Then, after singing a hymn, they went out to the Mount of Olives. ^matthew-26-30
 
 **Peter’s Denial Foretold.**
 
-31 Then Jesus said to them, “This night all of you will have your faith in me shaken, for it is written:<br>‘I will strike the shepherd,<br>and the sheep of the flock will be dispersed’; ^matthew-26-31
+31. Then Jesus said to them, “This night all of you will have your faith in me shaken, for it is written:<br>‘I will strike the shepherd,<br>and the sheep of the flock will be dispersed’; ^matthew-26-31
 
-32 but after I have been raised up, I shall go before you to Galilee.” ^matthew-26-32
+32. but after I have been raised up, I shall go before you to Galilee.” ^matthew-26-32
 
-33 Peter said to him in reply, “Though all may have their faith in you shaken, mine will never be.” ^matthew-26-33
+33. Peter said to him in reply, “Though all may have their faith in you shaken, mine will never be.” ^matthew-26-33
 
-34 Jesus said to him, “Amen, I say to you, this very night before the cock crows, you will deny me three times.” ^matthew-26-34
+34. Jesus said to him, “Amen, I say to you, this very night before the cock crows, you will deny me three times.” ^matthew-26-34
 
-35 Peter said to him, “Even though I should have to die with you, I will not deny you.” And all the disciples spoke likewise. ^matthew-26-35
+35. Peter said to him, “Even though I should have to die with you, I will not deny you.” And all the disciples spoke likewise. ^matthew-26-35
 
 **The Agony in the Garden.**
 
-36 Then Jesus came with them to a place called Gethsemane, and he said to his disciples, “Sit here while I go over there and pray.” ^matthew-26-36
+36. Then Jesus came with them to a place called Gethsemane, and he said to his disciples, “Sit here while I go over there and pray.” ^matthew-26-36
 
-37 He took along Peter and the two sons of Zebedee, and began to feel sorrow and distress. ^matthew-26-37
+37. He took along Peter and the two sons of Zebedee, and began to feel sorrow and distress. ^matthew-26-37
 
-38 Then he said to them, “My soul is sorrowful even to death. Remain here and keep watch with me.” ^matthew-26-38
+38. Then he said to them, “My soul is sorrowful even to death. Remain here and keep watch with me.” ^matthew-26-38
 
-39 He advanced a little and fell prostrate in prayer, saying, “My Father, if it is possible, let this cup pass from me; yet, not as I will, but as you will.” ^matthew-26-39
+39. He advanced a little and fell prostrate in prayer, saying, “My Father, if it is possible, let this cup pass from me; yet, not as I will, but as you will.” ^matthew-26-39
 
-40 When he returned to his disciples he found them asleep. He said to Peter, “So you could not keep watch with me for one hour? ^matthew-26-40
+40. When he returned to his disciples he found them asleep. He said to Peter, “So you could not keep watch with me for one hour? ^matthew-26-40
 
-41 Watch and pray that you may not undergo the test. The spirit is willing, but the flesh is weak.” ^matthew-26-41
+41. Watch and pray that you may not undergo the test. The spirit is willing, but the flesh is weak.” ^matthew-26-41
 
-42 Withdrawing a second time, he prayed again, “My Father, if it is not possible that this cup pass without my drinking it, your will be done!” ^matthew-26-42
+42. Withdrawing a second time, he prayed again, “My Father, if it is not possible that this cup pass without my drinking it, your will be done!” ^matthew-26-42
 
-43 Then he returned once more and found them asleep, for they could not keep their eyes open. ^matthew-26-43
+43. Then he returned once more and found them asleep, for they could not keep their eyes open. ^matthew-26-43
 
-44 He left them and withdrew again and prayed a third time, saying the same thing again. ^matthew-26-44
+44. He left them and withdrew again and prayed a third time, saying the same thing again. ^matthew-26-44
 
-45 Then he returned to his disciples and said to them, “Are you still sleeping and taking your rest? Behold, the hour is at hand when the Son of Man is to be handed over to sinners. ^matthew-26-45
+45. Then he returned to his disciples and said to them, “Are you still sleeping and taking your rest? Behold, the hour is at hand when the Son of Man is to be handed over to sinners. ^matthew-26-45
 
-46 Get up, let us go. Look, my betrayer is at hand.” ^matthew-26-46
+46. Get up, let us go. Look, my betrayer is at hand.” ^matthew-26-46
 
 **The Betrayal and Arrest of Jesus.**
 
-47 While he was still speaking, Judas, one of the Twelve, arrived, accompanied by a large crowd, with swords and clubs, who had come from the chief priests and the elders of the people. ^matthew-26-47
+47. While he was still speaking, Judas, one of the Twelve, arrived, accompanied by a large crowd, with swords and clubs, who had come from the chief priests and the elders of the people. ^matthew-26-47
 
-48 His betrayer had arranged a sign with them, saying, “The man I shall kiss is the one; arrest him.” ^matthew-26-48
+48. His betrayer had arranged a sign with them, saying, “The man I shall kiss is the one; arrest him.” ^matthew-26-48
 
-49 Immediately he went over to Jesus and said, “Hail, Rabbi!” and he kissed him. ^matthew-26-49
+49. Immediately he went over to Jesus and said, “Hail, Rabbi!” and he kissed him. ^matthew-26-49
 
-50 Jesus answered him, “Friend, do what you have come for.” Then stepping forward they laid hands on Jesus and arrested him. ^matthew-26-50
+50. Jesus answered him, “Friend, do what you have come for.” Then stepping forward they laid hands on Jesus and arrested him. ^matthew-26-50
 
-51 And behold, one of those who accompanied Jesus put his hand to his sword, drew it, and struck the high priest’s servant, cutting off his ear. ^matthew-26-51
+51. And behold, one of those who accompanied Jesus put his hand to his sword, drew it, and struck the high priest’s servant, cutting off his ear. ^matthew-26-51
 
-52 Then Jesus said to him, “Put your sword back into its sheath, for all who take the sword will perish by the sword. ^matthew-26-52
+52. Then Jesus said to him, “Put your sword back into its sheath, for all who take the sword will perish by the sword. ^matthew-26-52
 
-53 Do you think that I cannot call upon my Father and he will not provide me at this moment with more than twelve legions of angels? ^matthew-26-53
+53. Do you think that I cannot call upon my Father and he will not provide me at this moment with more than twelve legions of angels? ^matthew-26-53
 
-54 But then how would the scriptures be fulfilled which say that it must come to pass in this way?” ^matthew-26-54
+54. But then how would the scriptures be fulfilled which say that it must come to pass in this way?” ^matthew-26-54
 
-55 At that hour Jesus said to the crowds, “Have you come out as against a robber, with swords and clubs to seize me? Day after day I sat teaching in the temple area, yet you did not arrest me. ^matthew-26-55
+55. At that hour Jesus said to the crowds, “Have you come out as against a robber, with swords and clubs to seize me? Day after day I sat teaching in the temple area, yet you did not arrest me. ^matthew-26-55
 
-56 But all this has come to pass that the writings of the prophets may be fulfilled.” Then all the disciples left him and fled. ^matthew-26-56
+56. But all this has come to pass that the writings of the prophets may be fulfilled.” Then all the disciples left him and fled. ^matthew-26-56
 
 **Jesus Before the Sanhedrin.**
 
-57 Those who had arrested Jesus led him away to Caiaphas the high priest, where the scribes and the elders were assembled. ^matthew-26-57
+57. Those who had arrested Jesus led him away to Caiaphas the high priest, where the scribes and the elders were assembled. ^matthew-26-57
 
-58 Peter was following him at a distance as far as the high priest’s courtyard, and going inside he sat down with the servants to see the outcome. ^matthew-26-58
+58. Peter was following him at a distance as far as the high priest’s courtyard, and going inside he sat down with the servants to see the outcome. ^matthew-26-58
 
-59 The chief priests and the entire Sanhedrin kept trying to obtain false testimony against Jesus in order to put him to death, ^matthew-26-59
+59. The chief priests and the entire Sanhedrin kept trying to obtain false testimony against Jesus in order to put him to death, ^matthew-26-59
 
-60 but they found none, though many false witnesses came forward. Finally two came forward ^matthew-26-60
+60. but they found none, though many false witnesses came forward. Finally two came forward ^matthew-26-60
 
-61 who stated, “This man said, ‘I can destroy the temple of God and within three days rebuild it.’” ^matthew-26-61
+61. who stated, “This man said, ‘I can destroy the temple of God and within three days rebuild it.’” ^matthew-26-61
 
-62 The high priest rose and addressed him, “Have you no answer? What are these men testifying against you?” ^matthew-26-62
+62. The high priest rose and addressed him, “Have you no answer? What are these men testifying against you?” ^matthew-26-62
 
-63 But Jesus was silent. Then the high priest said to him, “I order you to tell us under oath before the living God whether you are the Messiah, the Son of God.” ^matthew-26-63
+63. But Jesus was silent. Then the high priest said to him, “I order you to tell us under oath before the living God whether you are the Messiah, the Son of God.” ^matthew-26-63
 
-64 Jesus said to him in reply, “You have said so. But I tell you:<br>From now on you will see ‘the Son of Man<br>seated at the right hand of the Power’<br>and ‘coming on the clouds of heaven.’” ^matthew-26-64
+64. Jesus said to him in reply, “You have said so. But I tell you:<br>From now on you will see ‘the Son of Man<br>seated at the right hand of the Power’<br>and ‘coming on the clouds of heaven.’” ^matthew-26-64
 
-65 Then the high priest tore his robes and said, “He has blasphemed! What further need have we of witnesses? You have now heard the blasphemy; ^matthew-26-65
+65. Then the high priest tore his robes and said, “He has blasphemed! What further need have we of witnesses? You have now heard the blasphemy; ^matthew-26-65
 
-66 what is your opinion?” They said in reply, “He deserves to die!” ^matthew-26-66
+66. what is your opinion?” They said in reply, “He deserves to die!” ^matthew-26-66
 
-67 Then they spat in his face and struck him, while some slapped him, ^matthew-26-67
+67. Then they spat in his face and struck him, while some slapped him, ^matthew-26-67
 
-68 saying, “Prophesy for us, Messiah: who is it that struck you?” ^matthew-26-68
+68. saying, “Prophesy for us, Messiah: who is it that struck you?” ^matthew-26-68
 
 **Peter’s Denial of Jesus.**
 
-69 Now Peter was sitting outside in the courtyard. One of the maids came over to him and said, “You too were with Jesus the Galilean.” ^matthew-26-69
+69. Now Peter was sitting outside in the courtyard. One of the maids came over to him and said, “You too were with Jesus the Galilean.” ^matthew-26-69
 
-70 But he denied it in front of everyone, saying, “I do not know what you are talking about!” ^matthew-26-70
+70. But he denied it in front of everyone, saying, “I do not know what you are talking about!” ^matthew-26-70
 
-71 As he went out to the gate, another girl saw him and said to those who were there, “This man was with Jesus the Nazorean.” ^matthew-26-71
+71. As he went out to the gate, another girl saw him and said to those who were there, “This man was with Jesus the Nazorean.” ^matthew-26-71
 
-72 Again he denied it with an oath, “I do not know the man!” ^matthew-26-72
+72. Again he denied it with an oath, “I do not know the man!” ^matthew-26-72
 
-73 A little later the bystanders came over and said to Peter, “Surely you too are one of them; even your speech gives you away.” ^matthew-26-73
+73. A little later the bystanders came over and said to Peter, “Surely you too are one of them; even your speech gives you away.” ^matthew-26-73
 
-74 At that he began to curse and to swear, “I do not know the man.” And immediately a cock crowed. ^matthew-26-74
+74. At that he began to curse and to swear, “I do not know the man.” And immediately a cock crowed. ^matthew-26-74
 
-75 Then Peter remembered the word that Jesus had spoken: “Before the cock crows you will deny me three times.” He went out and began to weep bitterly. ^matthew-26-75
+75. Then Peter remembered the word that Jesus had spoken: “Before the cock crows you will deny me three times.” He went out and began to weep bitterly. ^matthew-26-75
 
 \* (26:1] – [28:20) The five books with alternating narrative and discourse (([[matthew-03|Mt 3]]:1] – [25:46]) that give this gospel its distinctive structure lead up to the climactic events that are the center of Christian belief and the origin of the Christian church, the passion and resurrection of Jesus. In his passion narrative ([Mt 26] and [27]) Matthew follows his Marcan source closely but with omissions (e.g., ([[mark-14|Mk 14]]:51] – [52]) and additions (e.g., ([[matthew-27|Mt 27]]:3] – [10], [19]). Some of the additions indicate that he utilized traditions that he had received from elsewhere; others are due to his own theological insight (e.g., ([[matthew-26|Mt 26]]:28] “…for the forgiveness of sins”; ([[matthew-27|Mt 27]]:52]). In his editing Matthew also altered Mark in some minor details. But there is no need to suppose that he knew any passion narrative other than Mark’s.
 

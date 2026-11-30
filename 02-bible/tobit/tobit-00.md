@@ -36,15 +36,15 @@ Written most likely in Aramaic, the original of the book was lost for centuries.
 
 The divisions of the Book of Tobit are:
 
-1 Tobit’s Ordeals ([1:3] – [3:6]) ^tobit-00-1
-2 Sarah’s Plight ([3:7] – [17]) ^tobit-00-2
-3 Preparation for the Journey ([4:1] – [6:1]) ^tobit-00-3
-4 Tobiah’s Journey to Media ([6:2] – [18]) ^tobit-00-4
-5 Marriage and Healing of Sarah ([7:1] – [9:6]) ^tobit-00-5
-6 Tobiah’s Return Journey to Nineveh and the Healing of Tobit ([10:1] – [11:18]) ^tobit-00-6
-7 Raphael Reveals His Identity ([12:1] – [22]) ^tobit-00-7
-8 Tobit’s Song of Praise ([13:1] – [18]) ^tobit-00-8
-9 Epilogue ([14:1] – [15]) ^tobit-00-9
+1. Tobit’s Ordeals ([1:3] – [3:6]) ^tobit-00-1
+2. Sarah’s Plight ([3:7] – [17]) ^tobit-00-2
+3. Preparation for the Journey ([4:1] – [6:1]) ^tobit-00-3
+4. Tobiah’s Journey to Media ([6:2] – [18]) ^tobit-00-4
+5. Marriage and Healing of Sarah ([7:1] – [9:6]) ^tobit-00-5
+6. Tobiah’s Return Journey to Nineveh and the Healing of Tobit ([10:1] – [11:18]) ^tobit-00-6
+7. Raphael Reveals His Identity ([12:1] – [22]) ^tobit-00-7
+8. Tobit’s Song of Praise ([13:1] – [18]) ^tobit-00-8
+9. Epilogue ([14:1] – [15]) ^tobit-00-9
 
 ---
 

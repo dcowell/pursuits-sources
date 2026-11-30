@@ -20,59 +20,59 @@ description: Colossians, Chapter 2
 
 ## Chapter 2
 
-1 For I want you to know how great a struggle I am having for you and for those in Laodicea and all who have not seen me face to face, ^colossians-02-1
+1. For I want you to know how great a struggle I am having for you and for those in Laodicea and all who have not seen me face to face, ^colossians-02-1
 
-2 that their hearts may be encouraged as they are brought together in love, to have all the richness of fully assured understanding, for the knowledge of the mystery of God, Christ, ^colossians-02-2
+2. that their hearts may be encouraged as they are brought together in love, to have all the richness of fully assured understanding, for the knowledge of the mystery of God, Christ, ^colossians-02-2
 
-3 in whom are hidden all the treasures of wisdom and knowledge. ^colossians-02-3
+3. in whom are hidden all the treasures of wisdom and knowledge. ^colossians-02-3
 
 # III. Warnings Against False Teachers
 
 **A General Admonition.**
 
-4 I say this so that no one may deceive you by specious arguments. ^colossians-02-4
+4. I say this so that no one may deceive you by specious arguments. ^colossians-02-4
 
-5 For even if I am absent in the flesh, yet I am with you in spirit, rejoicing as I observe your good order and the firmness of your faith in Christ. ^colossians-02-5
+5. For even if I am absent in the flesh, yet I am with you in spirit, rejoicing as I observe your good order and the firmness of your faith in Christ. ^colossians-02-5
 
-6 So, as you received Christ Jesus the Lord, walk in him, ^colossians-02-6
+6. So, as you received Christ Jesus the Lord, walk in him, ^colossians-02-6
 
-7 rooted in him and built upon him and established in the faith as you were taught, abounding in thanksgiving. ^colossians-02-7
+7. rooted in him and built upon him and established in the faith as you were taught, abounding in thanksgiving. ^colossians-02-7
 
-8 See to it that no one captivate you with an empty, seductive philosophy according to human tradition, according to the elemental powers of the world and not according to Christ. ^colossians-02-8
+8. See to it that no one captivate you with an empty, seductive philosophy according to human tradition, according to the elemental powers of the world and not according to Christ. ^colossians-02-8
 
 **Sovereign Role of Christ.**
 
-9 For in him dwells the whole fullness of the deity bodily, ^colossians-02-9
+9. For in him dwells the whole fullness of the deity bodily, ^colossians-02-9
 
-10 and you share in this fullness in him, who is the head of every principality and power. ^colossians-02-10
+10. and you share in this fullness in him, who is the head of every principality and power. ^colossians-02-10
 
-11 In him you were also circumcised with a circumcision not administered by hand, by stripping off the carnal body, with the circumcision of Christ. ^colossians-02-11
+11. In him you were also circumcised with a circumcision not administered by hand, by stripping off the carnal body, with the circumcision of Christ. ^colossians-02-11
 
-12 You were buried with him in baptism, in which you were also raised with him through faith in the power of God, who raised him from the dead. ^colossians-02-12
+12. You were buried with him in baptism, in which you were also raised with him through faith in the power of God, who raised him from the dead. ^colossians-02-12
 
-13 And even when you were dead \[in\] transgressions and the uncircumcision of your flesh, he brought you to life along with him, having forgiven us all our transgressions; ^colossians-02-13
+13. And even when you were dead \[in\] transgressions and the uncircumcision of your flesh, he brought you to life along with him, having forgiven us all our transgressions; ^colossians-02-13
 
-14 obliterating the bond against us, with its legal claims, which was opposed to us, he also removed it from our midst, nailing it to the cross; ^colossians-02-14
+14. obliterating the bond against us, with its legal claims, which was opposed to us, he also removed it from our midst, nailing it to the cross; ^colossians-02-14
 
-15 despoiling the principalities and the powers, he made a public spectacle of them, leading them away in triumph by it. ^colossians-02-15
+15. despoiling the principalities and the powers, he made a public spectacle of them, leading them away in triumph by it. ^colossians-02-15
 
 **Practices Contrary to Faith.**
 
-16 Let no one, then, pass judgment on you in matters of food and drink or with regard to a festival or new moon or sabbath. ^colossians-02-16
+16. Let no one, then, pass judgment on you in matters of food and drink or with regard to a festival or new moon or sabbath. ^colossians-02-16
 
-17 These are shadows of things to come; the reality belongs to Christ. ^colossians-02-17
+17. These are shadows of things to come; the reality belongs to Christ. ^colossians-02-17
 
-18 Let no one disqualify you, delighting in self-abasement and worship of angels, taking his stand on visions, inflated without reason by his fleshly mind, ^colossians-02-18
+18. Let no one disqualify you, delighting in self-abasement and worship of angels, taking his stand on visions, inflated without reason by his fleshly mind, ^colossians-02-18
 
-19 and not holding closely to the head, from whom the whole body, supported and held together by its ligaments and bonds, achieves the growth that comes from God. ^colossians-02-19
+19. and not holding closely to the head, from whom the whole body, supported and held together by its ligaments and bonds, achieves the growth that comes from God. ^colossians-02-19
 
-20 If you died with Christ to the elemental powers of the world, why do you submit to regulations as if you were still living in the world? ^colossians-02-20
+20. If you died with Christ to the elemental powers of the world, why do you submit to regulations as if you were still living in the world? ^colossians-02-20
 
-21 “Do not handle! Do not taste! Do not touch!” ^colossians-02-21
+21. “Do not handle! Do not taste! Do not touch!” ^colossians-02-21
 
-22 These are all things destined to perish with use; they accord with human precepts and teachings. ^colossians-02-22
+22. These are all things destined to perish with use; they accord with human precepts and teachings. ^colossians-02-22
 
-23 While they have a semblance of wisdom in rigor of devotion and self-abasement \[and\] severity to the body, they are of no value against gratification of the flesh. ^colossians-02-23
+23. While they have a semblance of wisdom in rigor of devotion and self-abasement \[and\] severity to the body, they are of no value against gratification of the flesh. ^colossians-02-23
 
 \* (2:1) Laodicea: chief city in Phrygia, northwest of Colossae; cf. [Col 4:13], [16]; ([[revelation-03|Rv 3]]:14] – [22].
 

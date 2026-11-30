@@ -20,53 +20,53 @@ description: 1 Chronicles, Chapter 3
 
 ## Chapter 3
 
-1 These were the sons of David born to him in Hebron: the firstborn, Amnon, by Ahinoam of Jezreel; the second, Daniel, by Abigail of Carmel; ^1-chronicles-03-1
+1. These were the sons of David born to him in Hebron: the firstborn, Amnon, by Ahinoam of Jezreel; the second, Daniel, by Abigail of Carmel; ^1-chronicles-03-1
 
-2 the third, Absalom, son of Maacah, who was the daughter of Talmai, king of Geshur; the fourth, Adonijah, son of Haggith; ^1-chronicles-03-2
+2. the third, Absalom, son of Maacah, who was the daughter of Talmai, king of Geshur; the fourth, Adonijah, son of Haggith; ^1-chronicles-03-2
 
-3 the fifth, Shephatiah, by Abital; the sixth, Ithream, by his wife Eglah. ^1-chronicles-03-3
+3. the fifth, Shephatiah, by Abital; the sixth, Ithream, by his wife Eglah. ^1-chronicles-03-3
 
-4 Six in all were born to him in Hebron, where he reigned seven years and six months. Then he reigned thirty-three years in Jerusalem. ^1-chronicles-03-4
+4. Six in all were born to him in Hebron, where he reigned seven years and six months. Then he reigned thirty-three years in Jerusalem. ^1-chronicles-03-4
 
-5 In Jerusalem the following were born to him: Shimea, Shobab, Nathan, Solomon—four by Bathsheba, the daughter of Ammiel; ^1-chronicles-03-5
+5. In Jerusalem the following were born to him: Shimea, Shobab, Nathan, Solomon—four by Bathsheba, the daughter of Ammiel; ^1-chronicles-03-5
 
-6 Ibhar, Elishua, Eliphelet, ^1-chronicles-03-6
+6. Ibhar, Elishua, Eliphelet, ^1-chronicles-03-6
 
-7 Nogah, Nepheg, Japhia, ^1-chronicles-03-7
+7. Nogah, Nepheg, Japhia, ^1-chronicles-03-7
 
-8 Elishama, Eliada, and Eliphelet—nine. ^1-chronicles-03-8
+8. Elishama, Eliada, and Eliphelet—nine. ^1-chronicles-03-8
 
-9 All these were sons of David, in addition to other sons by concubines; and Tamar was their sister. ^1-chronicles-03-9
+9. All these were sons of David, in addition to other sons by concubines; and Tamar was their sister. ^1-chronicles-03-9
 
-10 The son of Solomon was Rehoboam, whose son was Abijah, whose son was Asa, whose son was Jehoshaphat, ^1-chronicles-03-10
+10. The son of Solomon was Rehoboam, whose son was Abijah, whose son was Asa, whose son was Jehoshaphat, ^1-chronicles-03-10
 
-11 whose son was Joram, whose son was Ahaziah, whose son was Joash, ^1-chronicles-03-11
+11. whose son was Joram, whose son was Ahaziah, whose son was Joash, ^1-chronicles-03-11
 
-12 whose son was Amaziah, whose son was Azariah, whose son was Jotham, ^1-chronicles-03-12
+12. whose son was Amaziah, whose son was Azariah, whose son was Jotham, ^1-chronicles-03-12
 
-13 whose son was Ahaz, whose son was Hezekiah, whose son was Manasseh, ^1-chronicles-03-13
+13. whose son was Ahaz, whose son was Hezekiah, whose son was Manasseh, ^1-chronicles-03-13
 
-14 whose son was Amon, whose son was Josiah. ^1-chronicles-03-14
+14. whose son was Amon, whose son was Josiah. ^1-chronicles-03-14
 
-15 The sons of Josiah were: the firstborn Johanan; the second, Jehoiakim; the third, Zedekiah; the fourth, Shallum. ^1-chronicles-03-15
+15. The sons of Josiah were: the firstborn Johanan; the second, Jehoiakim; the third, Zedekiah; the fourth, Shallum. ^1-chronicles-03-15
 
-16 The sons of Jehoiakim were: Jeconiah, his son; Zedekiah, his son. ^1-chronicles-03-16
+16. The sons of Jehoiakim were: Jeconiah, his son; Zedekiah, his son. ^1-chronicles-03-16
 
-17 The sons of Jeconiah the captive were: Shealtiel, ^1-chronicles-03-17
+17. The sons of Jeconiah the captive were: Shealtiel, ^1-chronicles-03-17
 
-18 Malchiram, Pedaiah, Shenazzar, Jekamiah, Hoshama, and Nedabiah. ^1-chronicles-03-18
+18. Malchiram, Pedaiah, Shenazzar, Jekamiah, Hoshama, and Nedabiah. ^1-chronicles-03-18
 
-19 The sons of Pedaiah were Zerubbabel and Shimei. The sons of Zerubbabel were Meshullam and Hananiah; Shelomith was their sister. ^1-chronicles-03-19
+19. The sons of Pedaiah were Zerubbabel and Shimei. The sons of Zerubbabel were Meshullam and Hananiah; Shelomith was their sister. ^1-chronicles-03-19
 
-20 The sons of Meshullam were Hashubah, Ohel, Berechiah, Hasadiah, Jushabhesed—five. ^1-chronicles-03-20
+20. The sons of Meshullam were Hashubah, Ohel, Berechiah, Hasadiah, Jushabhesed—five. ^1-chronicles-03-20
 
-21 The sons of Hananiah were Pelatiah, Jeshaiah, Rephaiah, Arnan, Obadiah, and Shecaniah. ^1-chronicles-03-21
+21. The sons of Hananiah were Pelatiah, Jeshaiah, Rephaiah, Arnan, Obadiah, and Shecaniah. ^1-chronicles-03-21
 
-22 The sons of Shecaniah were Shemaiah, Hattush, Igal, Bariah, Neariah, Shaphat—six. ^1-chronicles-03-22
+22. The sons of Shecaniah were Shemaiah, Hattush, Igal, Bariah, Neariah, Shaphat—six. ^1-chronicles-03-22
 
-23 The sons of Neariah were Elioenai, Hizkiah, and Azrikam—three. ^1-chronicles-03-23
+23. The sons of Neariah were Elioenai, Hizkiah, and Azrikam—three. ^1-chronicles-03-23
 
-24 The sons of Elioenai were Hodaviah, Eliashib, Pelaiah, Akkub, Johanan, Delaiah, and Anani—seven. ^1-chronicles-03-24
+24. The sons of Elioenai were Hodaviah, Eliashib, Pelaiah, Akkub, Johanan, Delaiah, and Anani—seven. ^1-chronicles-03-24
 
 \* \[[3:1] – [9]\] A list of David’s sons.
 

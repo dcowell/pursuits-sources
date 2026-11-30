@@ -22,93 +22,93 @@ description: Matthew, Chapter 9
 
 **The Healing of a Paralytic.**
 
-1 He entered a boat, made the crossing, and came into his own town. ^matthew-09-1
+1. He entered a boat, made the crossing, and came into his own town. ^matthew-09-1
 
-2 And there people brought to him a paralytic lying on a stretcher. When Jesus saw their faith, he said to the paralytic, “Courage, child, your sins are forgiven.” ^matthew-09-2
+2. And there people brought to him a paralytic lying on a stretcher. When Jesus saw their faith, he said to the paralytic, “Courage, child, your sins are forgiven.” ^matthew-09-2
 
-3 At that, some of the scribes said to themselves, “This man is blaspheming.” ^matthew-09-3
+3. At that, some of the scribes said to themselves, “This man is blaspheming.” ^matthew-09-3
 
-4 Jesus knew what they were thinking, and said, “Why do you harbor evil thoughts? ^matthew-09-4
+4. Jesus knew what they were thinking, and said, “Why do you harbor evil thoughts? ^matthew-09-4
 
-5 Which is easier, to say, ‘Your sins are forgiven,’ or to say, ‘Rise and walk’? ^matthew-09-5
+5. Which is easier, to say, ‘Your sins are forgiven,’ or to say, ‘Rise and walk’? ^matthew-09-5
 
-6 But that you may know that the Son of Man has authority on earth to forgive sins”—he then said to the paralytic, “Rise, pick up your stretcher, and go home.” ^matthew-09-6
+6. But that you may know that the Son of Man has authority on earth to forgive sins”—he then said to the paralytic, “Rise, pick up your stretcher, and go home.” ^matthew-09-6
 
-7 He rose and went home. ^matthew-09-7
+7. He rose and went home. ^matthew-09-7
 
-8 When the crowds saw this they were struck with awe and glorified God who had given such authority to human beings. ^matthew-09-8
+8. When the crowds saw this they were struck with awe and glorified God who had given such authority to human beings. ^matthew-09-8
 
 **The Call of Matthew.**
 
-9 As Jesus passed on from there, he saw a man named Matthew* sitting at the customs post. He said to him, “Follow me.” And he got up and followed him. ^matthew-09-9
+9. As Jesus passed on from there, he saw a man named Matthew* sitting at the customs post. He said to him, “Follow me.” And he got up and followed him. ^matthew-09-9
 
-10 While he was at table in his house, many tax collectors and sinners came and sat with Jesus and his disciples. ^matthew-09-10
+10. While he was at table in his house, many tax collectors and sinners came and sat with Jesus and his disciples. ^matthew-09-10
 
-11 The Pharisees saw this and said to his disciples, “Why does your teacher eat with tax collectors and sinners?” ^matthew-09-11
+11. The Pharisees saw this and said to his disciples, “Why does your teacher eat with tax collectors and sinners?” ^matthew-09-11
 
-12 He heard this and said, “Those who are well do not need a physician, but the sick do. ^matthew-09-12
+12. He heard this and said, “Those who are well do not need a physician, but the sick do. ^matthew-09-12
 
-13 Go and learn the meaning of the words, ‘I desire mercy, not sacrifice.’ I did not come to call the righteous but sinners.” ^matthew-09-13
+13. Go and learn the meaning of the words, ‘I desire mercy, not sacrifice.’ I did not come to call the righteous but sinners.” ^matthew-09-13
 
 **The Question About Fasting.**
 
-14 Then the disciples of John approached him and said, “Why do we and the Pharisees fast \[much\], but your disciples do not fast?” ^matthew-09-14
+14. Then the disciples of John approached him and said, “Why do we and the Pharisees fast \[much\], but your disciples do not fast?” ^matthew-09-14
 
-15 Jesus answered them, “Can the wedding guests mourn as long as the bridegroom is with them? The days will come when the bridegroom is taken away from them, and then they will fast. ^matthew-09-15
+15. Jesus answered them, “Can the wedding guests mourn as long as the bridegroom is with them? The days will come when the bridegroom is taken away from them, and then they will fast. ^matthew-09-15
 
-16 No one patches an old cloak with a piece of unshrunken cloth, for its fullness pulls away from the cloak and the tear gets worse. ^matthew-09-16
+16. No one patches an old cloak with a piece of unshrunken cloth, for its fullness pulls away from the cloak and the tear gets worse. ^matthew-09-16
 
-17 People do not put new wine into old wineskins. Otherwise the skins burst, the wine spills out, and the skins are ruined. Rather, they pour new wine into fresh wineskins, and both are preserved.” ^matthew-09-17
+17. People do not put new wine into old wineskins. Otherwise the skins burst, the wine spills out, and the skins are ruined. Rather, they pour new wine into fresh wineskins, and both are preserved.” ^matthew-09-17
 
 **The Official’s Daughter and the Woman with a Hemorrhage.**
 
-18 While he was saying these things to them, an official came forward, knelt down before him, and said, “My daughter has just died. But come, lay your hand on her, and she will live.” ^matthew-09-18
+18. While he was saying these things to them, an official came forward, knelt down before him, and said, “My daughter has just died. But come, lay your hand on her, and she will live.” ^matthew-09-18
 
-19 Jesus rose and followed him, and so did his disciples. ^matthew-09-19
+19. Jesus rose and followed him, and so did his disciples. ^matthew-09-19
 
-20 A woman suffering hemorrhages for twelve years came up behind him and touched the tassel on his cloak. ^matthew-09-20
+20. A woman suffering hemorrhages for twelve years came up behind him and touched the tassel on his cloak. ^matthew-09-20
 
-21 She said to herself, “If only I can touch his cloak, I shall be cured.” ^matthew-09-21
+21. She said to herself, “If only I can touch his cloak, I shall be cured.” ^matthew-09-21
 
-22 Jesus turned around and saw her, and said, “Courage, daughter! Your faith has saved you.” And from that hour the woman was cured. ^matthew-09-22
+22. Jesus turned around and saw her, and said, “Courage, daughter! Your faith has saved you.” And from that hour the woman was cured. ^matthew-09-22
 
-23 When Jesus arrived at the official’s house and saw the flute players and the crowd who were making a commotion, ^matthew-09-23
+23. When Jesus arrived at the official’s house and saw the flute players and the crowd who were making a commotion, ^matthew-09-23
 
-24 he said, “Go away! The girl is not dead but sleeping.” And they ridiculed him. ^matthew-09-24
+24. he said, “Go away! The girl is not dead but sleeping.” And they ridiculed him. ^matthew-09-24
 
-25 When the crowd was put out, he came and took her by the hand, and the little girl arose. ^matthew-09-25
+25. When the crowd was put out, he came and took her by the hand, and the little girl arose. ^matthew-09-25
 
-26 And news of this spread throughout all that land. ^matthew-09-26
+26. And news of this spread throughout all that land. ^matthew-09-26
 
 **The Healing of Two Blind Men.**
 
-27 And as Jesus passed on from there, two blind men followed \[him\], crying out, “Son of David, have pity on us!” ^matthew-09-27
+27. And as Jesus passed on from there, two blind men followed \[him\], crying out, “Son of David, have pity on us!” ^matthew-09-27
 
-28 When he entered the house, the blind men approached him and Jesus said to them, “Do you believe that I can do this?” “Yes, Lord,” they said to him. ^matthew-09-28
+28. When he entered the house, the blind men approached him and Jesus said to them, “Do you believe that I can do this?” “Yes, Lord,” they said to him. ^matthew-09-28
 
-29 Then he touched their eyes and said, “Let it be done for you according to your faith.” ^matthew-09-29
+29. Then he touched their eyes and said, “Let it be done for you according to your faith.” ^matthew-09-29
 
-30 And their eyes were opened. Jesus warned them sternly, “See that no one knows about this.” ^matthew-09-30
+30. And their eyes were opened. Jesus warned them sternly, “See that no one knows about this.” ^matthew-09-30
 
-31 But they went out and spread word of him through all that land. ^matthew-09-31
+31. But they went out and spread word of him through all that land. ^matthew-09-31
 
 **The Healing of a Mute Person.**
 
-32 As they were going out, a demoniac who could not speak was brought to him, ^matthew-09-32
+32. As they were going out, a demoniac who could not speak was brought to him, ^matthew-09-32
 
-33 and when the demon was driven out the mute person spoke. The crowds were amazed and said, “Nothing like this has ever been seen in Israel.” ^matthew-09-33
+33. and when the demon was driven out the mute person spoke. The crowds were amazed and said, “Nothing like this has ever been seen in Israel.” ^matthew-09-33
 
-34 But the Pharisees said, “He drives out demons by the prince of demons.” ^matthew-09-34
+34. But the Pharisees said, “He drives out demons by the prince of demons.” ^matthew-09-34
 
 **The Compassion of Jesus.**
 
-35 Jesus went around to all the towns and villages, teaching in their synagogues, proclaiming the gospel of the kingdom, and curing every disease and illness. ^matthew-09-35
+35. Jesus went around to all the towns and villages, teaching in their synagogues, proclaiming the gospel of the kingdom, and curing every disease and illness. ^matthew-09-35
 
-36 At the sight of the crowds, his heart was moved with pity for them because they were troubled and abandoned, like sheep without a shepherd. ^matthew-09-36
+36. At the sight of the crowds, his heart was moved with pity for them because they were troubled and abandoned, like sheep without a shepherd. ^matthew-09-36
 
-37 Then he said to his disciples, “The harvest is abundant but the laborers are few; ^matthew-09-37
+37. Then he said to his disciples, “The harvest is abundant but the laborers are few; ^matthew-09-37
 
-38 so ask the master of the harvest to send out laborers for his harvest.” ^matthew-09-38
+38. so ask the master of the harvest to send out laborers for his harvest.” ^matthew-09-38
 
 \* (9:1) His own town: Capernaum; see ([[matthew-04|Mt 4]]:13].
 

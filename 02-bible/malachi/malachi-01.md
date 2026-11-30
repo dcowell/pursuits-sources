@@ -20,37 +20,37 @@ description: Malachi, Chapter 1
 
 ## Chapter 1
 
-1 An oracle. The word of the LORD to Israel through Malachi. ^malachi-01-1
+1. An oracle. The word of the LORD to Israel through Malachi. ^malachi-01-1
 
 ### I. Israel Preferred to Edom
 
-2 I love you, says the LORD;<br>but you say, “How do you love us?” ^malachi-01-2
+2. I love you, says the LORD;<br>but you say, “How do you love us?” ^malachi-01-2
 
-3 Was not Esau Jacob’s brother?—oracle of the LORD.<br>I loved Jacob, but rejected Esau;<br>I made his mountains a waste,<br>his heritage a desert for jackals. ^malachi-01-3
+3. Was not Esau Jacob’s brother?—oracle of the LORD.<br>I loved Jacob, but rejected Esau;<br>I made his mountains a waste,<br>his heritage a desert for jackals. ^malachi-01-3
 
-4 If Edom says, “We have been crushed,<br>but we will rebuild the ruins,”<br>Thus says the LORD of hosts:<br>They indeed may build, but I will tear down,<br>And they shall be called “territory of wickedness,”<br>the people with whom the LORD is angry forever. ^malachi-01-4
+4. If Edom says, “We have been crushed,<br>but we will rebuild the ruins,”<br>Thus says the LORD of hosts:<br>They indeed may build, but I will tear down,<br>And they shall be called “territory of wickedness,”<br>the people with whom the LORD is angry forever. ^malachi-01-4
 
-5 Your own eyes will see it, and you will say,<br>“Great is the LORD, even beyond the territory of Israel.” ^malachi-01-5
+5. Your own eyes will see it, and you will say,<br>“Great is the LORD, even beyond the territory of Israel.” ^malachi-01-5
 
 ### Ii. Offense in Sacrifice and Priestly Duty
 
-6 A son honors his father,<br>and a servant fears his master;<br>If, then, I am a father,<br>where is the honor due to me?<br>And if I am a master,<br>where is the fear due to me?<br>So says the LORD of hosts to you, O priests,<br>who disdain my name.<br>But you ask, “How have we disdained your name?” ^malachi-01-6
+6. A son honors his father,<br>and a servant fears his master;<br>If, then, I am a father,<br>where is the honor due to me?<br>And if I am a master,<br>where is the fear due to me?<br>So says the LORD of hosts to you, O priests,<br>who disdain my name.<br>But you ask, “How have we disdained your name?” ^malachi-01-6
 
-7 By offering defiled food on my altar!<br>You ask, “How have we defiled it?”<br>By saying that the table of the LORD may be disdained! ^malachi-01-7
+7. By offering defiled food on my altar!<br>You ask, “How have we defiled it?”<br>By saying that the table of the LORD may be disdained! ^malachi-01-7
 
-8 When you offer a blind animal for sacrifice,<br>is there no wrong in that?<br>When you offer a lame or sick animal,<br>is there no wrong in that?<br>Present it to your governor!<br>Will he be pleased with you—or show you favor?<br>says the LORD of hosts. ^malachi-01-8
+8. When you offer a blind animal for sacrifice,<br>is there no wrong in that?<br>When you offer a lame or sick animal,<br>is there no wrong in that?<br>Present it to your governor!<br>Will he be pleased with you—or show you favor?<br>says the LORD of hosts. ^malachi-01-8
 
-9 So now implore God’s favor, that he may have mercy on us!<br>You are the ones who have done this;<br>Will he show favor to any of you?<br>says the LORD of hosts. ^malachi-01-9
+9. So now implore God’s favor, that he may have mercy on us!<br>You are the ones who have done this;<br>Will he show favor to any of you?<br>says the LORD of hosts. ^malachi-01-9
 
-10 Oh, that one of you would just shut the temple gates<br>to keep you from kindling fire on my altar in vain!<br>I take no pleasure in you, says the LORD of hosts;<br>and I will not accept any offering from your hands! ^malachi-01-10
+10. Oh, that one of you would just shut the temple gates<br>to keep you from kindling fire on my altar in vain!<br>I take no pleasure in you, says the LORD of hosts;<br>and I will not accept any offering from your hands! ^malachi-01-10
 
-11 From the rising of the sun to its setting,<br>my name is great among the nations;<br>Incense offerings are made to my name everywhere,<br>and a pure offering;<br>For my name is great among the nations,<br>says the LORD of hosts. ^malachi-01-11
+11. From the rising of the sun to its setting,<br>my name is great among the nations;<br>Incense offerings are made to my name everywhere,<br>and a pure offering;<br>For my name is great among the nations,<br>says the LORD of hosts. ^malachi-01-11
 
-12 But you profane it by saying<br>that the LORD’s table is defiled,<br>and its food may be disdained. ^malachi-01-12
+12. But you profane it by saying<br>that the LORD’s table is defiled,<br>and its food may be disdained. ^malachi-01-12
 
-13 You say, “See what a burden this is!”<br>and you exasperate me, says the LORD of hosts;<br>You bring in what is mutilated, or lame, or sick;<br>you bring it as an offering!<br>Will I accept it from your hands?<br>says the LORD. ^malachi-01-13
+13. You say, “See what a burden this is!”<br>and you exasperate me, says the LORD of hosts;<br>You bring in what is mutilated, or lame, or sick;<br>you bring it as an offering!<br>Will I accept it from your hands?<br>says the LORD. ^malachi-01-13
 
-14 Cursed is the cheat who has in his flock an intact male,<br>and vows it, but sacrifices to the LORD a defective one instead;<br>For a great king am I, says the LORD of hosts,<br>and my name is feared among the nations. ^malachi-01-14
+14. Cursed is the cheat who has in his flock an intact male,<br>and vows it, but sacrifices to the LORD a defective one instead;<br>For a great king am I, says the LORD of hosts,<br>and my name is feared among the nations. ^malachi-01-14
 
 \* (1:1) See note on [Zec 9:1].
 

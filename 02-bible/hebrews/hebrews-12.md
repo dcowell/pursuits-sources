@@ -22,65 +22,65 @@ description: Hebrews, Chapter 12
 
 **God our Father.**
 
-1 Therefore, since we are surrounded by so great a cloud of witnesses, let us rid ourselves of every burden and sin that clings to us and persevere in running the race that lies before us ^hebrews-12-1
+1. Therefore, since we are surrounded by so great a cloud of witnesses, let us rid ourselves of every burden and sin that clings to us and persevere in running the race that lies before us ^hebrews-12-1
 
-2 while keeping our eyes fixed on Jesus, the leader and perfecter of faith. For the sake of the joy that lay before him he endured the cross, despising its shame, and has taken his seat at the right of the throne of God. ^hebrews-12-2
+2. while keeping our eyes fixed on Jesus, the leader and perfecter of faith. For the sake of the joy that lay before him he endured the cross, despising its shame, and has taken his seat at the right of the throne of God. ^hebrews-12-2
 
-3 Consider how he endured such opposition from sinners, in order that you may not grow weary and lose heart. ^hebrews-12-3
+3. Consider how he endured such opposition from sinners, in order that you may not grow weary and lose heart. ^hebrews-12-3
 
-4 In your struggle against sin you have not yet resisted to the point of shedding blood. ^hebrews-12-4
+4. In your struggle against sin you have not yet resisted to the point of shedding blood. ^hebrews-12-4
 
-5 You have also forgotten the exhortation addressed to you as sons:<br>“My son, do not disdain the discipline of the Lord<br>or lose heart when reproved by him; ^hebrews-12-5
+5. You have also forgotten the exhortation addressed to you as sons:<br>“My son, do not disdain the discipline of the Lord<br>or lose heart when reproved by him; ^hebrews-12-5
 
-6 for whom the Lord loves, he disciplines;<br>he scourges every son he acknowledges.” ^hebrews-12-6
+6. for whom the Lord loves, he disciplines;<br>he scourges every son he acknowledges.” ^hebrews-12-6
 
-7 Endure your trials as “discipline”; God treats you as sons. For what “son” is there whom his father does not discipline? ^hebrews-12-7
+7. Endure your trials as “discipline”; God treats you as sons. For what “son” is there whom his father does not discipline? ^hebrews-12-7
 
-8 If you are without discipline, in which all have shared, you are not sons but bastards. ^hebrews-12-8
+8. If you are without discipline, in which all have shared, you are not sons but bastards. ^hebrews-12-8
 
-9 Besides this, we have had our earthly fathers to discipline us, and we respected them. Should we not \[then\] submit all the more to the Father of spirits and live? ^hebrews-12-9
+9. Besides this, we have had our earthly fathers to discipline us, and we respected them. Should we not \[then\] submit all the more to the Father of spirits and live? ^hebrews-12-9
 
-10 They disciplined us for a short time as seemed right to them, but he does so for our benefit, in order that we may share his holiness. ^hebrews-12-10
+10. They disciplined us for a short time as seemed right to them, but he does so for our benefit, in order that we may share his holiness. ^hebrews-12-10
 
-11 At the time, all discipline seems a cause not for joy but for pain, yet later it brings the peaceful fruit of righteousness to those who are trained by it. ^hebrews-12-11
+11. At the time, all discipline seems a cause not for joy but for pain, yet later it brings the peaceful fruit of righteousness to those who are trained by it. ^hebrews-12-11
 
-12 So strengthen your drooping hands and your weak knees. ^hebrews-12-12
+12. So strengthen your drooping hands and your weak knees. ^hebrews-12-12
 
-13 Make straight paths for your feet, that what is lame may not be dislocated but healed. ^hebrews-12-13
+13. Make straight paths for your feet, that what is lame may not be dislocated but healed. ^hebrews-12-13
 
 **Penalties of Disobedience.**
 
-14 Strive for peace with everyone, and for that holiness without which no one will see the Lord. ^hebrews-12-14
+14. Strive for peace with everyone, and for that holiness without which no one will see the Lord. ^hebrews-12-14
 
-15 See to it that no one be deprived of the grace of God, that no bitter root spring up and cause trouble, through which many may become defiled, ^hebrews-12-15
+15. See to it that no one be deprived of the grace of God, that no bitter root spring up and cause trouble, through which many may become defiled, ^hebrews-12-15
 
-16 that no one be an immoral or profane person like Esau, who sold his birthright for a single meal. ^hebrews-12-16
+16. that no one be an immoral or profane person like Esau, who sold his birthright for a single meal. ^hebrews-12-16
 
-17 For you know that later, when he wanted to inherit his father’s blessing, he was rejected because he found no opportunity to change his mind, even though he sought the blessing with tears. ^hebrews-12-17
+17. For you know that later, when he wanted to inherit his father’s blessing, he was rejected because he found no opportunity to change his mind, even though he sought the blessing with tears. ^hebrews-12-17
 
-18 You have not approached that which could be touched and a blazing fire and gloomy darkness and storm ^hebrews-12-18
+18. You have not approached that which could be touched and a blazing fire and gloomy darkness and storm ^hebrews-12-18
 
-19 and a trumpet blast and a voice speaking words such that those who heard begged that no message be further addressed to them, ^hebrews-12-19
+19. and a trumpet blast and a voice speaking words such that those who heard begged that no message be further addressed to them, ^hebrews-12-19
 
-20 for they could not bear to hear the command: “If even an animal touches the mountain, it shall be stoned.” ^hebrews-12-20
+20. for they could not bear to hear the command: “If even an animal touches the mountain, it shall be stoned.” ^hebrews-12-20
 
-21 Indeed, so fearful was the spectacle that Moses said, “I am terrified and trembling.” ^hebrews-12-21
+21. Indeed, so fearful was the spectacle that Moses said, “I am terrified and trembling.” ^hebrews-12-21
 
-22 No, you have approached Mount Zion and the city of the living God, the heavenly Jerusalem, and countless angels in festal gathering, ^hebrews-12-22
+22. No, you have approached Mount Zion and the city of the living God, the heavenly Jerusalem, and countless angels in festal gathering, ^hebrews-12-22
 
-23 and the assembly of the firstborn enrolled in heaven, and God the judge of all, and the spirits of the just made perfect, ^hebrews-12-23
+23. and the assembly of the firstborn enrolled in heaven, and God the judge of all, and the spirits of the just made perfect, ^hebrews-12-23
 
-24 and Jesus, the mediator of a new covenant, and the sprinkled blood that speaks more eloquently than that of Abel. ^hebrews-12-24
+24. and Jesus, the mediator of a new covenant, and the sprinkled blood that speaks more eloquently than that of Abel. ^hebrews-12-24
 
-25 See that you do not reject the one who speaks. For if they did not escape when they refused the one who warned them on earth, how much more in our case if we turn away from the one who warns from heaven. ^hebrews-12-25
+25. See that you do not reject the one who speaks. For if they did not escape when they refused the one who warned them on earth, how much more in our case if we turn away from the one who warns from heaven. ^hebrews-12-25
 
-26 His voice shook the earth at that time, but now he has promised, “I will once more shake not only earth but heaven.” ^hebrews-12-26
+26. His voice shook the earth at that time, but now he has promised, “I will once more shake not only earth but heaven.” ^hebrews-12-26
 
-27 That phrase, “once more,” points to \[the\] removal of shaken, created things, so that what is unshaken may remain. ^hebrews-12-27
+27. That phrase, “once more,” points to \[the\] removal of shaken, created things, so that what is unshaken may remain. ^hebrews-12-27
 
-28 Therefore, we who are receiving the unshakable kingdom should have gratitude, with which we should offer worship pleasing to God in reverence and awe. ^hebrews-12-28
+28. Therefore, we who are receiving the unshakable kingdom should have gratitude, with which we should offer worship pleasing to God in reverence and awe. ^hebrews-12-28
 
-29 For our God is a consuming fire. ^hebrews-12-29
+29. For our God is a consuming fire. ^hebrews-12-29
 
 \* (12:1] – [13) Christian life is to be inspired not only by the Old Testament men and women of faith ([Heb 12:1]) but above all by Jesus. As the architect of Christian faith, he had himself to endure the cross before receiving the glory of his triumph ([Heb 12:2]). Reflection on his sufferings should give his followers courage to continue the struggle, if necessary even to the shedding of blood ([Heb 12:3] – [4]). Christians should regard their own sufferings as the affectionate correction of the Lord, who loves them as a father loves his children.
 

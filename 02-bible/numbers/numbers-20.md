@@ -22,71 +22,71 @@ description: Numbers, Chapter 20
 
 **Death of Miriam.**
 
-1 The Israelites, the whole community, arrived in the wilderness of Zin in the first month, and the people stayed at Kadesh. It was here that Miriam died, and here that she was buried. ^numbers-20-1
+1. The Israelites, the whole community, arrived in the wilderness of Zin in the first month, and the people stayed at Kadesh. It was here that Miriam died, and here that she was buried. ^numbers-20-1
 
 **Need for Water at Kadesh.**
 
-2 Since the community had no water, they held an assembly against Moses and Aaron. ^numbers-20-2
+2. Since the community had no water, they held an assembly against Moses and Aaron. ^numbers-20-2
 
-3 The people quarreled with Moses, exclaiming, “Would that we had perished when our kindred perished before the LORD! ^numbers-20-3
+3. The people quarreled with Moses, exclaiming, “Would that we had perished when our kindred perished before the LORD! ^numbers-20-3
 
-4 Why have you brought the LORD’s assembly into this wilderness for us and our livestock to die here? ^numbers-20-4
+4. Why have you brought the LORD’s assembly into this wilderness for us and our livestock to die here? ^numbers-20-4
 
-5 Why have you brought us up out of Egypt, only to bring us to this wretched place? It is not a place for grain nor figs nor vines nor pomegranates! And there is no water to drink!” ^numbers-20-5
+5. Why have you brought us up out of Egypt, only to bring us to this wretched place? It is not a place for grain nor figs nor vines nor pomegranates! And there is no water to drink!” ^numbers-20-5
 
-6 But Moses and Aaron went away from the assembly to the entrance of the tent of meeting, where they fell prostrate. ^numbers-20-6
+6. But Moses and Aaron went away from the assembly to the entrance of the tent of meeting, where they fell prostrate. ^numbers-20-6
 
 **Sin of Moses and Aaron.**Then the glory of the LORD appeared to them,
 
-7 and the LORD said to Moses: ^numbers-20-7
+7. and the LORD said to Moses: ^numbers-20-7
 
-8 Take the staff and assemble the community, you and Aaron your brother, and in their presence command the rock to yield its waters. Thereby you will bring forth water from the rock for them, and supply the community and their livestock with water. ^numbers-20-8
+8. Take the staff and assemble the community, you and Aaron your brother, and in their presence command the rock to yield its waters. Thereby you will bring forth water from the rock for them, and supply the community and their livestock with water. ^numbers-20-8
 
-9 So Moses took the staff from its place before the LORD, as he was ordered. ^numbers-20-9
+9. So Moses took the staff from its place before the LORD, as he was ordered. ^numbers-20-9
 
-10 Then Moses and Aaron gathered the assembly in front of the rock, where he said to them, “Just listen, you rebels! Are we to produce water for you out of this rock?” ^numbers-20-10
+10. Then Moses and Aaron gathered the assembly in front of the rock, where he said to them, “Just listen, you rebels! Are we to produce water for you out of this rock?” ^numbers-20-10
 
-11 Then, raising his hand, Moses struck the rock twice with his staff, and water came out in abundance, and the community and their livestock drank. ^numbers-20-11
+11. Then, raising his hand, Moses struck the rock twice with his staff, and water came out in abundance, and the community and their livestock drank. ^numbers-20-11
 
-12 But the LORD said to Moses and Aaron: Because you did not have confidence in me, to acknowledge my holiness before the Israelites, therefore you shall not lead this assembly into the land I have given them. ^numbers-20-12
+12. But the LORD said to Moses and Aaron: Because you did not have confidence in me, to acknowledge my holiness before the Israelites, therefore you shall not lead this assembly into the land I have given them. ^numbers-20-12
 
-13 These are the waters of Meribah, where the Israelites quarreled with the LORD, and through which he displayed his holiness. ^numbers-20-13
+13. These are the waters of Meribah, where the Israelites quarreled with the LORD, and through which he displayed his holiness. ^numbers-20-13
 
 **Edom’s Refusal.**
 
-14 From Kadesh Moses sent messengers to the king of Edom: “Thus says your brother Israel: You know of all the hardships that have befallen us, ^numbers-20-14
+14. From Kadesh Moses sent messengers to the king of Edom: “Thus says your brother Israel: You know of all the hardships that have befallen us, ^numbers-20-14
 
-15 how our ancestors went down to Egypt, and we stayed in Egypt a long time, and the Egyptians treated us and our ancestors harshly. ^numbers-20-15
+15. how our ancestors went down to Egypt, and we stayed in Egypt a long time, and the Egyptians treated us and our ancestors harshly. ^numbers-20-15
 
-16 When we cried to the LORD, he heard our cry and sent an angel who led us out of Egypt. Now here we are at Kadesh, a town at the edge of your territory. ^numbers-20-16
+16. When we cried to the LORD, he heard our cry and sent an angel who led us out of Egypt. Now here we are at Kadesh, a town at the edge of your territory. ^numbers-20-16
 
-17 Please let us pass through your land. We will not cross any fields or vineyards, nor drink any well water, but we will go straight along the King’s Highway without turning to the right or to the left, until we have passed through your territory.” ^numbers-20-17
+17. Please let us pass through your land. We will not cross any fields or vineyards, nor drink any well water, but we will go straight along the King’s Highway without turning to the right or to the left, until we have passed through your territory.” ^numbers-20-17
 
-18 But Edom answered him, “You shall not pass through here; if you do, I will advance against you with the sword.” ^numbers-20-18
+18. But Edom answered him, “You shall not pass through here; if you do, I will advance against you with the sword.” ^numbers-20-18
 
-19 The Israelites said to him, “We will go up along the highway. If we or our livestock drink any of your water, we will pay for it. It is nothing—just let us pass through on foot.” ^numbers-20-19
+19. The Israelites said to him, “We will go up along the highway. If we or our livestock drink any of your water, we will pay for it. It is nothing—just let us pass through on foot.” ^numbers-20-19
 
-20 But Edom replied, “You shall not pass through,” and advanced against them with a large and heavily armed force. ^numbers-20-20
+20. But Edom replied, “You shall not pass through,” and advanced against them with a large and heavily armed force. ^numbers-20-20
 
-21 Therefore, since Edom refused to let Israel pass through their territory, Israel turned away from them. ^numbers-20-21
+21. Therefore, since Edom refused to let Israel pass through their territory, Israel turned away from them. ^numbers-20-21
 
 **Death of Aaron.**
 
-22 Setting out from Kadesh, the Israelites, the whole community, came to Mount Hor. ^numbers-20-22
+22. Setting out from Kadesh, the Israelites, the whole community, came to Mount Hor. ^numbers-20-22
 
-23 There at Mount Hor, on the border of the land of Edom, the LORD said to Moses and Aaron: ^numbers-20-23
+23. There at Mount Hor, on the border of the land of Edom, the LORD said to Moses and Aaron: ^numbers-20-23
 
-24 Let Aaron be gathered to his people, for he shall not enter the land I have given to the Israelites, because you both rebelled against my directions at the waters of Meribah. ^numbers-20-24
+24. Let Aaron be gathered to his people, for he shall not enter the land I have given to the Israelites, because you both rebelled against my directions at the waters of Meribah. ^numbers-20-24
 
-25 Take Aaron and Eleazar his son and bring them up on Mount Hor. ^numbers-20-25
+25. Take Aaron and Eleazar his son and bring them up on Mount Hor. ^numbers-20-25
 
-26 Then strip Aaron of his garments and put them on Eleazar, his son; but there Aaron shall be gathered up in death. ^numbers-20-26
+26. Then strip Aaron of his garments and put them on Eleazar, his son; but there Aaron shall be gathered up in death. ^numbers-20-26
 
-27 Moses did as the LORD commanded. When they had climbed Mount Hor in view of the whole community, ^numbers-20-27
+27. Moses did as the LORD commanded. When they had climbed Mount Hor in view of the whole community, ^numbers-20-27
 
-28 Moses stripped Aaron of his garments and put them on Eleazar his son. Then Aaron died there on top of the mountain. When Moses and Eleazar came down from the mountain, ^numbers-20-28
+28. Moses stripped Aaron of his garments and put them on Eleazar his son. Then Aaron died there on top of the mountain. When Moses and Eleazar came down from the mountain, ^numbers-20-28
 
-29 all the community understood that Aaron had breathed his last; and for thirty days the whole house of Israel mourned Aaron. ^numbers-20-29
+29. all the community understood that Aaron had breathed his last; and for thirty days the whole house of Israel mourned Aaron. ^numbers-20-29
 
 \* (20:1] – [29) In this chapter the deaths of the three wilderness leaders are either intimated or explicitly reported: Miriam, v. [1]; Moses, v. [12]; Aaron, vv. [12], [22] – [29].
 

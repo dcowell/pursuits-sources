@@ -20,57 +20,57 @@ description: Psalms, Psalm 77
 
 ## Confidence in God During National Distress
 
-1 For the leader; According to *Jeduthun*. A psalm of Asaph. ^psalm-77-1
+1. For the leader; According to *Jeduthun*. A psalm of Asaph. ^psalm-77-1
 
 ### I
 
-2 I cry aloud to God,<br>I cry to God to hear me. ^psalm-77-2
+2. I cry aloud to God,<br>I cry to God to hear me. ^psalm-77-2
 
-3 On the day of my distress I seek the Lord;<br>by night my hands are stretched out unceasingly;<br>I refuse to be consoled. ^psalm-77-3
+3. On the day of my distress I seek the Lord;<br>by night my hands are stretched out unceasingly;<br>I refuse to be consoled. ^psalm-77-3
 
-4 When I think of God, I groan;<br>as I meditate, my spirit grows faint. ^psalm-77-4
-
-*Selah*
-
-5 You have kept me from closing my eyes in sleep;<br>I am troubled and cannot speak. ^psalm-77-5
-
-6 I consider the days of old;<br>the years long past ^psalm-77-6
-
-7 I remember.<br>At night I ponder in my heart;<br>and as I meditate, my spirit probes: ^psalm-77-7
-
-8 “Will the Lord reject us forever,<br>never again show favor? ^psalm-77-8
-
-9 Has God’s mercy ceased forever?<br>The promise to go unfulfilled for future ages? ^psalm-77-9
-
-10 Has God forgotten how to show mercy,<br>in anger withheld his compassion?” ^psalm-77-10
+4. When I think of God, I groan;<br>as I meditate, my spirit grows faint. ^psalm-77-4
 
 *Selah*
 
-11 I conclude: “My sorrow is this,<br>the right hand of the Most High has abandoned us.” ^psalm-77-11
+5. You have kept me from closing my eyes in sleep;<br>I am troubled and cannot speak. ^psalm-77-5
+
+6. I consider the days of old;<br>the years long past ^psalm-77-6
+
+7. I remember.<br>At night I ponder in my heart;<br>and as I meditate, my spirit probes: ^psalm-77-7
+
+8. “Will the Lord reject us forever,<br>never again show favor? ^psalm-77-8
+
+9. Has God’s mercy ceased forever?<br>The promise to go unfulfilled for future ages? ^psalm-77-9
+
+10. Has God forgotten how to show mercy,<br>in anger withheld his compassion?” ^psalm-77-10
+
+*Selah*
+
+11. I conclude: “My sorrow is this,<br>the right hand of the Most High has abandoned us.” ^psalm-77-11
 
 ### II
 
-12 I will recall the deeds of the LORD;<br>yes, recall your wonders of old. ^psalm-77-12
+12. I will recall the deeds of the LORD;<br>yes, recall your wonders of old. ^psalm-77-12
 
-13 I will ponder all your works;<br>on your exploits I will meditate. ^psalm-77-13
+13. I will ponder all your works;<br>on your exploits I will meditate. ^psalm-77-13
 
-14 Your way, God, is holy;<br>what god is as great as our God? ^psalm-77-14
+14. Your way, God, is holy;<br>what god is as great as our God? ^psalm-77-14
 
-15 You are the God who does wonders;<br>among the peoples you have revealed your might. ^psalm-77-15
+15. You are the God who does wonders;<br>among the peoples you have revealed your might. ^psalm-77-15
 
-16 With your mighty arm you redeemed your people,<br>the children of Jacob and Joseph. ^psalm-77-16
+16. With your mighty arm you redeemed your people,<br>the children of Jacob and Joseph. ^psalm-77-16
 
 *Selah*
 
-17 The waters saw you, God;<br>the waters saw you and lashed about,<br>even the deeps of the sea trembled. ^psalm-77-17
+17. The waters saw you, God;<br>the waters saw you and lashed about,<br>even the deeps of the sea trembled. ^psalm-77-17
 
-18 The clouds poured down their rains;<br>the thunderheads rumbled;<br>your arrows flashed back and forth. ^psalm-77-18
+18. The clouds poured down their rains;<br>the thunderheads rumbled;<br>your arrows flashed back and forth. ^psalm-77-18
 
-19 The thunder of your chariot wheels resounded;<br>your lightning lit up the world;<br>the earth trembled and quaked. ^psalm-77-19
+19. The thunder of your chariot wheels resounded;<br>your lightning lit up the world;<br>the earth trembled and quaked. ^psalm-77-19
 
-20 Through the sea was your way;<br>your path, through the mighty waters,<br>though your footsteps were unseen. ^psalm-77-20
+20. Through the sea was your way;<br>your path, through the mighty waters,<br>though your footsteps were unseen. ^psalm-77-20
 
-21 You led your people like a flock<br>by the hand of Moses and Aaron. ^psalm-77-21
+21. You led your people like a flock<br>by the hand of Moses and Aaron. ^psalm-77-21
 
 \* (Psalm 77) A community lament in which the speaker (“I”) describes the anguish of Israel at God’s silence when its very existence is at stake ([Ps 77:2] – [11]). In response the speaker recites the story of how God brought the people into existence ([Ps 77:12] – [20]). The question is thus posed to God: Will you allow the people you created to be destroyed?
 

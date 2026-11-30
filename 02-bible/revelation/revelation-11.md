@@ -22,45 +22,45 @@ description: Revelation, Chapter 11
 
 **The Two Witnesses.**
 
-1 Then I was given a measuring rod like a staff and I was told, “Come and measure the temple of God and the altar, and count those who are worshiping in it. ^revelation-11-1
+1. Then I was given a measuring rod like a staff and I was told, “Come and measure the temple of God and the altar, and count those who are worshiping in it. ^revelation-11-1
 
-2 But exclude the outer court of the temple; do not measure it, for it has been handed over to the Gentiles, who will trample the holy city for forty-two months. ^revelation-11-2
+2. But exclude the outer court of the temple; do not measure it, for it has been handed over to the Gentiles, who will trample the holy city for forty-two months. ^revelation-11-2
 
-3 I will commission my two witnesses to prophesy for those twelve hundred and sixty days, wearing sackcloth.” ^revelation-11-3
+3. I will commission my two witnesses to prophesy for those twelve hundred and sixty days, wearing sackcloth.” ^revelation-11-3
 
-4 These are the two olive trees and the two lampstands that stand before the Lord of the earth. ^revelation-11-4
+4. These are the two olive trees and the two lampstands that stand before the Lord of the earth. ^revelation-11-4
 
-5 If anyone wants to harm them, fire comes out of their mouths and devours their enemies. In this way, anyone wanting to harm them is sure to be slain. ^revelation-11-5
+5. If anyone wants to harm them, fire comes out of their mouths and devours their enemies. In this way, anyone wanting to harm them is sure to be slain. ^revelation-11-5
 
-6 They have the power to close up the sky so that no rain can fall during the time of their prophesying. They also have power to turn water into blood and to afflict the earth with any plague as often as they wish. ^revelation-11-6
+6. They have the power to close up the sky so that no rain can fall during the time of their prophesying. They also have power to turn water into blood and to afflict the earth with any plague as often as they wish. ^revelation-11-6
 
-7 When they have finished their testimony, the beast that comes up from the abyss will wage war against them and conquer them and kill them. ^revelation-11-7
+7. When they have finished their testimony, the beast that comes up from the abyss will wage war against them and conquer them and kill them. ^revelation-11-7
 
-8 Their corpses will lie in the main street of the great city, which has the symbolic names “Sodom” and “Egypt,” where indeed their Lord was crucified. ^revelation-11-8
+8. Their corpses will lie in the main street of the great city, which has the symbolic names “Sodom” and “Egypt,” where indeed their Lord was crucified. ^revelation-11-8
 
-9 Those from every people, tribe, tongue, and nation will gaze on their corpses for three and a half days, and they will not allow their corpses to be buried. ^revelation-11-9
+9. Those from every people, tribe, tongue, and nation will gaze on their corpses for three and a half days, and they will not allow their corpses to be buried. ^revelation-11-9
 
-10 The inhabitants of the earth will gloat over them and be glad and exchange gifts because these two prophets tormented the inhabitants of the earth. ^revelation-11-10
+10. The inhabitants of the earth will gloat over them and be glad and exchange gifts because these two prophets tormented the inhabitants of the earth. ^revelation-11-10
 
-11 But after the three and a half days, a breath of life from God entered them. When they stood on their feet, great fear fell on those who saw them. ^revelation-11-11
+11. But after the three and a half days, a breath of life from God entered them. When they stood on their feet, great fear fell on those who saw them. ^revelation-11-11
 
-12 Then they heard a loud voice from heaven say to them, “Come up here.” So they went up to heaven in a cloud as their enemies looked on. ^revelation-11-12
+12. Then they heard a loud voice from heaven say to them, “Come up here.” So they went up to heaven in a cloud as their enemies looked on. ^revelation-11-12
 
-13 At that moment there was a great earthquake, and a tenth of the city fell in ruins. Seven thousand people were killed during the earthquake; the rest were terrified and gave glory to the God of heaven. ^revelation-11-13
+13. At that moment there was a great earthquake, and a tenth of the city fell in ruins. Seven thousand people were killed during the earthquake; the rest were terrified and gave glory to the God of heaven. ^revelation-11-13
 
-14 The second woe has passed, but the third is coming soon. ^revelation-11-14
+14. The second woe has passed, but the third is coming soon. ^revelation-11-14
 
 **The Seventh Trumpet.**
 
-15 Then the seventh angel blew his trumpet. There were loud voices in heaven, saying, “The kingdom of the world now belongs to our Lord and to his Anointed, and he will reign forever and ever.” ^revelation-11-15
+15. Then the seventh angel blew his trumpet. There were loud voices in heaven, saying, “The kingdom of the world now belongs to our Lord and to his Anointed, and he will reign forever and ever.” ^revelation-11-15
 
-16 The twenty-four elders who sat on their thrones before God prostrated themselves and worshiped God ^revelation-11-16
+16. The twenty-four elders who sat on their thrones before God prostrated themselves and worshiped God ^revelation-11-16
 
-17 and said:<br>“We give thanks to you, Lord God almighty,<br>who are and who were.<br>For you have assumed your great power<br>and have established your reign. ^revelation-11-17
+17. and said:<br>“We give thanks to you, Lord God almighty,<br>who are and who were.<br>For you have assumed your great power<br>and have established your reign. ^revelation-11-17
 
-18 The nations raged,<br>but your wrath has come,<br>and the time for the dead to be judged,<br>and to recompense your servants, the prophets,<br>and the holy ones and those who fear your name,<br>the small and the great alike,<br>and to destroy those who destroy the earth.” ^revelation-11-18
+18. The nations raged,<br>but your wrath has come,<br>and the time for the dead to be judged,<br>and to recompense your servants, the prophets,<br>and the holy ones and those who fear your name,<br>the small and the great alike,<br>and to destroy those who destroy the earth.” ^revelation-11-18
 
-19 Then God’s temple in heaven was opened, and the ark of his covenant could be seen in the temple. There were flashes of lightning, rumblings, and peals of thunder, an earthquake, and a violent hailstorm. ^revelation-11-19
+19. Then God’s temple in heaven was opened, and the ark of his covenant could be seen in the temple. There were flashes of lightning, rumblings, and peals of thunder, an earthquake, and a violent hailstorm. ^revelation-11-19
 
 \* (11:1) The temple and altar symbolize the new Israel; see note on ([[revelation-07|Rv 7]]:4] – [9]. The worshipers represent Christians. The measuring of the temple (cf. [Ez 40:3] – [42:20]; [47:1] – [12]; [Zec 2:5] – [6]) suggests that God will preserve the faithful remnant (cf. [Is 4:2] – [3]) who remain true to Christ ([Rv 14:1] – [5]).
 

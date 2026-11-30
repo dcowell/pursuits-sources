@@ -22,83 +22,83 @@ description: Mark, Chapter 7
 
 **The Tradition of the Elders.**
 
-1 Now when the Pharisees with some scribes who had come from Jerusalem gathered around him, ^mark-07-1
+1. Now when the Pharisees with some scribes who had come from Jerusalem gathered around him, ^mark-07-1
 
-2 they observed that some of his disciples ate their meals with unclean, that is, unwashed, hands. ^mark-07-2
+2. they observed that some of his disciples ate their meals with unclean, that is, unwashed, hands. ^mark-07-2
 
-3 (For the Pharisees and, in fact, all Jews, do not eat without carefully washing their hands, keeping the tradition of the elders. ^mark-07-3
+3. (For the Pharisees and, in fact, all Jews, do not eat without carefully washing their hands, keeping the tradition of the elders. ^mark-07-3
 
-4 And on coming from the marketplace they do not eat without purifying themselves. And there are many other things that they have traditionally observed, the purification of cups and jugs and kettles \[and beds\].) ^mark-07-4
+4. And on coming from the marketplace they do not eat without purifying themselves. And there are many other things that they have traditionally observed, the purification of cups and jugs and kettles \[and beds\].) ^mark-07-4
 
-5 So the Pharisees and scribes questioned him, “Why do your disciples not follow the tradition of the elders but instead eat a meal with unclean hands?” ^mark-07-5
+5. So the Pharisees and scribes questioned him, “Why do your disciples not follow the tradition of the elders but instead eat a meal with unclean hands?” ^mark-07-5
 
-6 He responded, “Well did Isaiah prophesy about you hypocrites, as it is written:<br>‘This people honors me with their lips,<br>but their hearts are far from me; ^mark-07-6
+6. He responded, “Well did Isaiah prophesy about you hypocrites, as it is written:<br>‘This people honors me with their lips,<br>but their hearts are far from me; ^mark-07-6
 
-7 In vain do they worship me,<br>teaching as doctrines human precepts.’ ^mark-07-7
+7. In vain do they worship me,<br>teaching as doctrines human precepts.’ ^mark-07-7
 
-8 You disregard God’s commandment but cling to human tradition.” ^mark-07-8
+8. You disregard God’s commandment but cling to human tradition.” ^mark-07-8
 
-9 He went on to say, “How well you have set aside the commandment of God in order to uphold your tradition! ^mark-07-9
+9. He went on to say, “How well you have set aside the commandment of God in order to uphold your tradition! ^mark-07-9
 
-10 For Moses said, ‘Honor your father and your mother,’ and ‘Whoever curses father or mother shall die.’ ^mark-07-10
+10. For Moses said, ‘Honor your father and your mother,’ and ‘Whoever curses father or mother shall die.’ ^mark-07-10
 
-11 Yet you say, ‘If a person says to father or mother, “Any support you might have had from me is *qorban*”’ (meaning, dedicated to God), ^mark-07-11
+11. Yet you say, ‘If a person says to father or mother, “Any support you might have had from me is *qorban*”’ (meaning, dedicated to God), ^mark-07-11
 
-12 you allow him to do nothing more for his father or mother. ^mark-07-12
+12. you allow him to do nothing more for his father or mother. ^mark-07-12
 
-13 You nullify the word of God in favor of your tradition that you have handed on. And you do many such things.” ^mark-07-13
+13. You nullify the word of God in favor of your tradition that you have handed on. And you do many such things.” ^mark-07-13
 
-14 He summoned the crowd again and said to them, “Hear me, all of you, and understand. ^mark-07-14
+14. He summoned the crowd again and said to them, “Hear me, all of you, and understand. ^mark-07-14
 
-15 Nothing that enters one from outside can defile that person; but the things that come out from within are what defile.” ^mark-07-15
+15. Nothing that enters one from outside can defile that person; but the things that come out from within are what defile.” ^mark-07-15
 
-16 * ^mark-07-16
+16. * ^mark-07-16
 
-17 When he got home away from the crowd his disciples questioned him about the parable. ^mark-07-17
+17. When he got home away from the crowd his disciples questioned him about the parable. ^mark-07-17
 
-18 He said to them, “Are even you likewise without understanding? Do you not realize that everything that goes into a person from outside cannot defile, ^mark-07-18
+18. He said to them, “Are even you likewise without understanding? Do you not realize that everything that goes into a person from outside cannot defile, ^mark-07-18
 
-19 since it enters not the heart but the stomach and passes out into the latrine?” (Thus he declared all foods clean.) ^mark-07-19
+19. since it enters not the heart but the stomach and passes out into the latrine?” (Thus he declared all foods clean.) ^mark-07-19
 
-20 “But what comes out of a person, that is what defiles. ^mark-07-20
+20. “But what comes out of a person, that is what defiles. ^mark-07-20
 
-21 From within people, from their hearts, come evil thoughts, unchastity, theft, murder, ^mark-07-21
+21. From within people, from their hearts, come evil thoughts, unchastity, theft, murder, ^mark-07-21
 
-22 [[adultery]], greed, malice, deceit, licentiousness, envy, blasphemy, arrogance, folly. ^mark-07-22
+22. [[adultery]], greed, malice, deceit, licentiousness, envy, blasphemy, arrogance, folly. ^mark-07-22
 
-23 All these evils come from within and they defile.” ^mark-07-23
+23. All these evils come from within and they defile.” ^mark-07-23
 
 **The Syrophoenician Woman’s Faith.**
 
-24 From that place he went off to the district of Tyre. He entered a house and wanted no one to know about it, but he could not escape notice. ^mark-07-24
+24. From that place he went off to the district of Tyre. He entered a house and wanted no one to know about it, but he could not escape notice. ^mark-07-24
 
-25 Soon a woman whose daughter had an unclean spirit heard about him. She came and fell at his feet. ^mark-07-25
+25. Soon a woman whose daughter had an unclean spirit heard about him. She came and fell at his feet. ^mark-07-25
 
-26 The woman was a Greek, a Syrophoenician by birth, and she begged him to drive the demon out of her daughter. ^mark-07-26
+26. The woman was a Greek, a Syrophoenician by birth, and she begged him to drive the demon out of her daughter. ^mark-07-26
 
-27 He said to her, “Let the children be fed first. For it is not right to take the food of the children and throw it to the dogs.” ^mark-07-27
+27. He said to her, “Let the children be fed first. For it is not right to take the food of the children and throw it to the dogs.” ^mark-07-27
 
-28 She replied and said to him, “Lord, even the dogs under the table eat the children’s scraps.” ^mark-07-28
+28. She replied and said to him, “Lord, even the dogs under the table eat the children’s scraps.” ^mark-07-28
 
-29 Then he said to her, “For saying this, you may go. The demon has gone out of your daughter.” ^mark-07-29
+29. Then he said to her, “For saying this, you may go. The demon has gone out of your daughter.” ^mark-07-29
 
-30 When the woman went home, she found the child lying in bed and the demon gone. ^mark-07-30
+30. When the woman went home, she found the child lying in bed and the demon gone. ^mark-07-30
 
 **The Healing of a Deaf Man.**
 
-31 Again he left the district of Tyre and went by way of Sidon to the Sea of Galilee, into the district of the Decapolis. ^mark-07-31
+31. Again he left the district of Tyre and went by way of Sidon to the Sea of Galilee, into the district of the Decapolis. ^mark-07-31
 
-32 And people brought to him a deaf man who had a speech impediment and begged him to lay his hand on him. ^mark-07-32
+32. And people brought to him a deaf man who had a speech impediment and begged him to lay his hand on him. ^mark-07-32
 
-33 He took him off by himself away from the crowd. He put his finger into the man’s ears and, spitting, touched his tongue; ^mark-07-33
+33. He took him off by himself away from the crowd. He put his finger into the man’s ears and, spitting, touched his tongue; ^mark-07-33
 
-34 then he looked up to heaven and groaned, and said to him, “*Ephphatha*!” (that is, “Be opened!”) ^mark-07-34
+34. then he looked up to heaven and groaned, and said to him, “*Ephphatha*!” (that is, “Be opened!”) ^mark-07-34
 
-35 And \[immediately\] the man’s ears were opened, his speech impediment was removed, and he spoke plainly. ^mark-07-35
+35. And \[immediately\] the man’s ears were opened, his speech impediment was removed, and he spoke plainly. ^mark-07-35
 
-36 He ordered them not to tell anyone. But the more he ordered them not to, the more they proclaimed it. ^mark-07-36
+36. He ordered them not to tell anyone. But the more he ordered them not to, the more they proclaimed it. ^mark-07-36
 
-37 They were exceedingly astonished and they said, “He has done all things well. He makes the deaf hear and \[the\] mute speak.” ^mark-07-37
+37. They were exceedingly astonished and they said, “He has done all things well. He makes the deaf hear and \[the\] mute speak.” ^mark-07-37
 
 \* (7:1] – [23) See note on ([[matthew-15|Mt 15]]:1] – [20]. Against the Pharisees’ narrow, legalistic, and external practices of piety in matters of purification (([[mark-07|Mk 7]]:2] – [5]), external worship (([[mark-07|Mk 7]]:6] – [7]), and observance of commandments, Jesus sets in opposition the true moral intent of the divine law (([[mark-07|Mk 7]]:8] – [13]). But he goes beyond contrasting the law and Pharisaic interpretation of it. The parable of ([[mark-07|Mk 7]]:14] – [15] in effect sets aside the law itself in respect to clean and unclean food. He thereby opens the way for unity between Jew and Gentile in the kingdom of God, intimated by Jesus’ departure for pagan territory beyond Galilee. For similar contrast see ([[mark-02|Mk 2]]:1] – [3:6]; [3:20] – [35]; [6:1] – [6].
 

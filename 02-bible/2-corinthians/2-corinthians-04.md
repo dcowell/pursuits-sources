@@ -22,43 +22,43 @@ description: 2 Corinthians, Chapter 4
 
 **Integrity in the Ministry.**
 
-1 Therefore, since we have this ministry through the mercy shown us, we are not discouraged. ^2-corinthians-04-1
+1. Therefore, since we have this ministry through the mercy shown us, we are not discouraged. ^2-corinthians-04-1
 
-2 Rather, we have renounced shameful, hidden things; not acting deceitfully or falsifying the word of God, but by the open declaration of the truth we commend ourselves to everyone’s conscience in the sight of God. ^2-corinthians-04-2
+2. Rather, we have renounced shameful, hidden things; not acting deceitfully or falsifying the word of God, but by the open declaration of the truth we commend ourselves to everyone’s conscience in the sight of God. ^2-corinthians-04-2
 
-3 And even though our gospel is veiled, it is veiled for those who are perishing, ^2-corinthians-04-3
+3. And even though our gospel is veiled, it is veiled for those who are perishing, ^2-corinthians-04-3
 
-4 in whose case the god of this age has blinded the minds of the unbelievers, so that they may not see the light of the gospel of the glory of Christ, who is the image of God. ^2-corinthians-04-4
+4. in whose case the god of this age has blinded the minds of the unbelievers, so that they may not see the light of the gospel of the glory of Christ, who is the image of God. ^2-corinthians-04-4
 
-5 For we do not preach ourselves but Jesus Christ as Lord, and ourselves as your slaves for the sake of Jesus. ^2-corinthians-04-5
+5. For we do not preach ourselves but Jesus Christ as Lord, and ourselves as your slaves for the sake of Jesus. ^2-corinthians-04-5
 
-6 For God who said, “Let light shine out of darkness,” has shone in our hearts to bring to light the knowledge of the glory of God on the face of \[Jesus\] Christ. ^2-corinthians-04-6
+6. For God who said, “Let light shine out of darkness,” has shone in our hearts to bring to light the knowledge of the glory of God on the face of \[Jesus\] Christ. ^2-corinthians-04-6
 
 **The Paradox of the Ministry.**
 
-7 But we hold this treasure in earthen vessels, that the surpassing power may be of God and not from us. ^2-corinthians-04-7
+7. But we hold this treasure in earthen vessels, that the surpassing power may be of God and not from us. ^2-corinthians-04-7
 
-8 We are afflicted in every way, but not constrained; perplexed, but not driven to despair; ^2-corinthians-04-8
+8. We are afflicted in every way, but not constrained; perplexed, but not driven to despair; ^2-corinthians-04-8
 
-9 persecuted, but not abandoned; struck down, but not destroyed; ^2-corinthians-04-9
+9. persecuted, but not abandoned; struck down, but not destroyed; ^2-corinthians-04-9
 
-10 always carrying about in the body the dying of Jesus, so that the life of Jesus may also be manifested in our body. ^2-corinthians-04-10
+10. always carrying about in the body the dying of Jesus, so that the life of Jesus may also be manifested in our body. ^2-corinthians-04-10
 
-11 For we who live are constantly being given up to death for the sake of Jesus, so that the life of Jesus may be manifested in our mortal flesh. ^2-corinthians-04-11
+11. For we who live are constantly being given up to death for the sake of Jesus, so that the life of Jesus may be manifested in our mortal flesh. ^2-corinthians-04-11
 
-12 So death is at work in us, but life in you. ^2-corinthians-04-12
+12. So death is at work in us, but life in you. ^2-corinthians-04-12
 
-13 Since, then, we have the same spirit of faith, according to what is written, “I believed, therefore I spoke,” we too believe and therefore speak, ^2-corinthians-04-13
+13. Since, then, we have the same spirit of faith, according to what is written, “I believed, therefore I spoke,” we too believe and therefore speak, ^2-corinthians-04-13
 
-14 knowing that the one who raised the Lord Jesus will raise us also with Jesus and place us with you in his presence. ^2-corinthians-04-14
+14. knowing that the one who raised the Lord Jesus will raise us also with Jesus and place us with you in his presence. ^2-corinthians-04-14
 
-15 Everything indeed is for you, so that the grace bestowed in abundance on more and more people may cause the thanksgiving to overflow for the glory of God. ^2-corinthians-04-15
+15. Everything indeed is for you, so that the grace bestowed in abundance on more and more people may cause the thanksgiving to overflow for the glory of God. ^2-corinthians-04-15
 
-16 Therefore, we are not discouraged; rather, although our outer self is wasting away, our inner self is being renewed day by day. ^2-corinthians-04-16
+16. Therefore, we are not discouraged; rather, although our outer self is wasting away, our inner self is being renewed day by day. ^2-corinthians-04-16
 
-17 For this momentary light affliction is producing for us an eternal weight of glory beyond all comparison, ^2-corinthians-04-17
+17. For this momentary light affliction is producing for us an eternal weight of glory beyond all comparison, ^2-corinthians-04-17
 
-18 as we look not to what is seen but to what is unseen; for what is seen is transitory, but what is unseen is eternal. ^2-corinthians-04-18
+18. as we look not to what is seen but to what is unseen; for what is seen is transitory, but what is unseen is eternal. ^2-corinthians-04-18
 
 \* (4:1] – [2) A ministry of this sort generates confidence and forthrightness; cf. ([[2-corinthians-01|2 Cor 1]]:12] – [14]; [2:17].
 

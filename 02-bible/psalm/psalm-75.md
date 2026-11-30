@@ -20,35 +20,35 @@ description: Psalms, Psalm 75
 
 ## God the Judge of the World
 
-1 For the leader. Do not destroy! A psalm of Asaph; a song. ^psalm-75-1
+1. For the leader. Do not destroy! A psalm of Asaph; a song. ^psalm-75-1
 
 ### I
 
-2 We thank you, God, we give thanks;<br>we call upon your name,<br>we declare your wonderful deeds. ^psalm-75-2
+2. We thank you, God, we give thanks;<br>we call upon your name,<br>we declare your wonderful deeds. ^psalm-75-2
 
 \[You said:\]
 
-3 “I will choose the time;<br>I will judge fairly. ^psalm-75-3
+3. “I will choose the time;<br>I will judge fairly. ^psalm-75-3
 
-4 Though the earth and all its inhabitants quake,<br>I make steady its pillars.” ^psalm-75-4
+4. Though the earth and all its inhabitants quake,<br>I make steady its pillars.” ^psalm-75-4
 
 *Selah*
 
 ### II
 
-5 So I say to the boastful: “Do not boast!”<br>to the wicked: “Do not raise your horns! ^psalm-75-5
+5. So I say to the boastful: “Do not boast!”<br>to the wicked: “Do not raise your horns! ^psalm-75-5
 
-6 Do not raise your horns against heaven!<br>Do not speak with a stiff neck!” ^psalm-75-6
+6. Do not raise your horns against heaven!<br>Do not speak with a stiff neck!” ^psalm-75-6
 
-7 For judgment comes not from east or from west,<br>not from the wilderness or the mountains, ^psalm-75-7
+7. For judgment comes not from east or from west,<br>not from the wilderness or the mountains, ^psalm-75-7
 
-8 But from God who decides,<br>who brings some low and raises others high. ^psalm-75-8
+8. But from God who decides,<br>who brings some low and raises others high. ^psalm-75-8
 
-9 Yes, a cup is in the LORD’s hand,<br>foaming wine, fully spiced.<br>When God pours it out,<br>they will drain it even to the dregs;<br>all the wicked of the earth will drink. ^psalm-75-9
+9. Yes, a cup is in the LORD’s hand,<br>foaming wine, fully spiced.<br>When God pours it out,<br>they will drain it even to the dregs;<br>all the wicked of the earth will drink. ^psalm-75-9
 
-10 But I will rejoice forever;<br>I will sing praise to the God of Jacob, ^psalm-75-10
+10. But I will rejoice forever;<br>I will sing praise to the God of Jacob, ^psalm-75-10
 
-11 \[Who has said:\]<br>“I will cut off all the horns of the wicked,<br>but the horns of the righteous will be exalted.” ^psalm-75-11
+11. \[Who has said:\]<br>“I will cut off all the horns of the wicked,<br>but the horns of the righteous will be exalted.” ^psalm-75-11
 
 \* (Psalm 75) The psalmist gives thanks and rejoices ([Ps 75:2], [10]) for the direct intervention of God, which is promised in two oracles ([Ps 75:3] – [4], [11]). Expecting that divine intervention, the psalmist warns evildoers to repent ([Ps 75:5] – [9]).
 

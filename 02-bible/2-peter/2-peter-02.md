@@ -22,53 +22,53 @@ description: 2 Peter, Chapter 2
 
 **False Teachers.**
 
-1 There were also false prophets among the people, just as there will be false teachers among you, who will introduce destructive heresies and even deny the Master who ransomed them, bringing swift destruction on themselves. ^2-peter-02-1
+1. There were also false prophets among the people, just as there will be false teachers among you, who will introduce destructive heresies and even deny the Master who ransomed them, bringing swift destruction on themselves. ^2-peter-02-1
 
-2 Many will follow their licentious ways, and because of them the way of truth will be reviled. ^2-peter-02-2
+2. Many will follow their licentious ways, and because of them the way of truth will be reviled. ^2-peter-02-2
 
-3 In their greed they will exploit you with fabrications, but from of old their condemnation has not been idle and their destruction does not sleep. ^2-peter-02-3
+3. In their greed they will exploit you with fabrications, but from of old their condemnation has not been idle and their destruction does not sleep. ^2-peter-02-3
 
 **Lessons from the Past.**
 
-4 For if God did not spare the angels when they sinned, but condemned them to the chains of Tartarus and handed them over to be kept for judgment; ^2-peter-02-4
+4. For if God did not spare the angels when they sinned, but condemned them to the chains of Tartarus and handed them over to be kept for judgment; ^2-peter-02-4
 
-5 and if he did not spare the ancient world, even though he preserved Noah, a herald of righteousness, together with seven others, when he brought a flood upon the godless world; ^2-peter-02-5
+5. and if he did not spare the ancient world, even though he preserved Noah, a herald of righteousness, together with seven others, when he brought a flood upon the godless world; ^2-peter-02-5
 
-6 and if he condemned the cities of Sodom and Gomorrah \[to destruction\], reducing them to ashes, making them an example for the godless \[people\] of what is coming; ^2-peter-02-6
+6. and if he condemned the cities of Sodom and Gomorrah \[to destruction\], reducing them to ashes, making them an example for the godless \[people\] of what is coming; ^2-peter-02-6
 
-7 and if he rescued Lot, a righteous man oppressed by the licentious conduct of unprincipled people ^2-peter-02-7
+7. and if he rescued Lot, a righteous man oppressed by the licentious conduct of unprincipled people ^2-peter-02-7
 
-8 (for day after day that righteous man living among them was tormented in his righteous soul at the lawless deeds that he saw and heard), ^2-peter-02-8
+8. (for day after day that righteous man living among them was tormented in his righteous soul at the lawless deeds that he saw and heard), ^2-peter-02-8
 
-9 then the Lord knows how to rescue the devout from trial and to keep the unrighteous under punishment for the day of judgment, ^2-peter-02-9
+9. then the Lord knows how to rescue the devout from trial and to keep the unrighteous under punishment for the day of judgment, ^2-peter-02-9
 
-10 and especially those who follow the flesh with its depraved desire and show contempt for lordship. ^2-peter-02-10
+10. and especially those who follow the flesh with its depraved desire and show contempt for lordship. ^2-peter-02-10
 
 **False Teachers Denounced.**Bold and arrogant, they are not afraid to revile glorious beings,
 
-11 whereas angels, despite their superior strength and power, do not bring a reviling judgment against them from the Lord. ^2-peter-02-11
+11. whereas angels, despite their superior strength and power, do not bring a reviling judgment against them from the Lord. ^2-peter-02-11
 
-12 But these people, like irrational animals born by nature for capture and destruction, revile things that they do not understand, and in their destruction they will also be destroyed, ^2-peter-02-12
+12. But these people, like irrational animals born by nature for capture and destruction, revile things that they do not understand, and in their destruction they will also be destroyed, ^2-peter-02-12
 
-13 suffering wrong as payment for wrongdoing. Thinking daytime revelry a delight, they are stains and defilements as they revel in their deceits while carousing with you. ^2-peter-02-13
+13. suffering wrong as payment for wrongdoing. Thinking daytime revelry a delight, they are stains and defilements as they revel in their deceits while carousing with you. ^2-peter-02-13
 
-14 Their eyes are full of [[adultery]] and insatiable for sin. They seduce unstable people, and their hearts are trained in greed. Accursed children! ^2-peter-02-14
+14. Their eyes are full of [[adultery]] and insatiable for sin. They seduce unstable people, and their hearts are trained in greed. Accursed children! ^2-peter-02-14
 
-15 Abandoning the straight road, they have gone astray, following the road of Balaam, the son of Bosor, who loved payment for wrongdoing, ^2-peter-02-15
+15. Abandoning the straight road, they have gone astray, following the road of Balaam, the son of Bosor, who loved payment for wrongdoing, ^2-peter-02-15
 
-16 but he received a rebuke for his own crime: a mute beast spoke with a human voice and restrained the prophet’s madness. ^2-peter-02-16
+16. but he received a rebuke for his own crime: a mute beast spoke with a human voice and restrained the prophet’s madness. ^2-peter-02-16
 
-17 These people are waterless springs and mists driven by a gale; for them the gloom of darkness has been reserved. ^2-peter-02-17
+17. These people are waterless springs and mists driven by a gale; for them the gloom of darkness has been reserved. ^2-peter-02-17
 
-18 For, talking empty bombast, they seduce with licentious desires of the flesh those who have barely escaped from people who live in error. ^2-peter-02-18
+18. For, talking empty bombast, they seduce with licentious desires of the flesh those who have barely escaped from people who live in error. ^2-peter-02-18
 
-19 They promise them freedom, though they themselves are slaves of corruption, for a person is a slave of whatever overcomes him. ^2-peter-02-19
+19. They promise them freedom, though they themselves are slaves of corruption, for a person is a slave of whatever overcomes him. ^2-peter-02-19
 
-20 For if they, having escaped the defilements of the world through the knowledge of \[our\] Lord and savior Jesus Christ, again become entangled and overcome by them, their last condition is worse than their first. ^2-peter-02-20
+20. For if they, having escaped the defilements of the world through the knowledge of \[our\] Lord and savior Jesus Christ, again become entangled and overcome by them, their last condition is worse than their first. ^2-peter-02-20
 
-21 For it would have been better for them not to have known the way of righteousness than after knowing it to turn back from the holy commandment handed down to them. ^2-peter-02-21
+21. For it would have been better for them not to have known the way of righteousness than after knowing it to turn back from the holy commandment handed down to them. ^2-peter-02-21
 
-22 What is expressed in the true proverb has happened to them, “The dog returns to its own vomit,” and “A bathed sow returns to wallowing in the mire.” ^2-peter-02-22
+22. What is expressed in the true proverb has happened to them, “The dog returns to its own vomit,” and “A bathed sow returns to wallowing in the mire.” ^2-peter-02-22
 
 \* (2:1] – [3) The pattern of false prophets among the Old Testament people of God will recur through false teachers in the church. Such destructive opinions of heretical sects bring loss of faith in Christ, contempt for the way of salvation (cf. [2 Pt 2:21]), and immorality.
 

@@ -22,41 +22,41 @@ description: Amos, Chapter 2
 
 ### Moab
 
-1 Thus says the LORD:<br>For three crimes of Moab, and now four—<br>I will not take it back—<br>Because he burned to ashes<br>the bones of Edom’s king, ^amos-02-1
+1. Thus says the LORD:<br>For three crimes of Moab, and now four—<br>I will not take it back—<br>Because he burned to ashes<br>the bones of Edom’s king, ^amos-02-1
 
-2 I will send fire upon Moab,<br>and it will devour the strongholds of Kerioth;<br>Moab shall meet death amid uproar,<br>battle cries and blasts of the ram’s horn. ^amos-02-2
+2. I will send fire upon Moab,<br>and it will devour the strongholds of Kerioth;<br>Moab shall meet death amid uproar,<br>battle cries and blasts of the ram’s horn. ^amos-02-2
 
-3 I will cut off the ruler from its midst,<br>and all the princes I will slay with him, says the LORD. ^amos-02-3
+3. I will cut off the ruler from its midst,<br>and all the princes I will slay with him, says the LORD. ^amos-02-3
 
 ### Judah
 
-4 Thus says the LORD:<br>For three crimes of Judah, and now four—<br>I will not take it back—<br>Because they spurned the instruction of the LORD,<br>and did not keep his statutes;<br>Because the lies which their ancestors followed<br>have led them astray, ^amos-02-4
+4. Thus says the LORD:<br>For three crimes of Judah, and now four—<br>I will not take it back—<br>Because they spurned the instruction of the LORD,<br>and did not keep his statutes;<br>Because the lies which their ancestors followed<br>have led them astray, ^amos-02-4
 
-5 I will send fire upon Judah,<br>and it will devour the strongholds of Jerusalem. ^amos-02-5
+5. I will send fire upon Judah,<br>and it will devour the strongholds of Jerusalem. ^amos-02-5
 
 ### Israel
 
-6 Thus says the LORD:<br>For three crimes of Israel, and now four—<br>I will not take it back—<br>Because they hand over the just for silver,<br>and the poor for a pair of sandals; ^amos-02-6
+6. Thus says the LORD:<br>For three crimes of Israel, and now four—<br>I will not take it back—<br>Because they hand over the just for silver,<br>and the poor for a pair of sandals; ^amos-02-6
 
-7 They trample the heads of the destitute<br>into the dust of the earth,<br>and force the lowly out of the way.<br>Son and father sleep with the same girl,<br>profaning my holy name. ^amos-02-7
+7. They trample the heads of the destitute<br>into the dust of the earth,<br>and force the lowly out of the way.<br>Son and father sleep with the same girl,<br>profaning my holy name. ^amos-02-7
 
-8 Upon garments taken in pledge<br>they recline beside any altar.<br>Wine at treasury expense<br>they drink in their temples. ^amos-02-8
+8. Upon garments taken in pledge<br>they recline beside any altar.<br>Wine at treasury expense<br>they drink in their temples. ^amos-02-8
 
-9 Yet it was I who destroyed the Amorites before them,<br>who were as tall as cedars,<br>and as strong as oak trees.<br>I destroyed their fruit above<br>and their roots beneath. ^amos-02-9
+9. Yet it was I who destroyed the Amorites before them,<br>who were as tall as cedars,<br>and as strong as oak trees.<br>I destroyed their fruit above<br>and their roots beneath. ^amos-02-9
 
-10 It was I who brought you up from the land of Egypt,<br>and who led you through the desert for forty years,<br>to occupy the land of the Amorites; ^amos-02-10
+10. It was I who brought you up from the land of Egypt,<br>and who led you through the desert for forty years,<br>to occupy the land of the Amorites; ^amos-02-10
 
-11 I who raised up prophets among your children,<br>and nazirites among your young men.<br>Is this not so, Israelites?—<br>oracle of the LORD. ^amos-02-11
+11. I who raised up prophets among your children,<br>and nazirites among your young men.<br>Is this not so, Israelites?—<br>oracle of the LORD. ^amos-02-11
 
-12 But you made the nazirites drink wine,<br>and commanded the prophets, “Do not prophesy!” ^amos-02-12
+12. But you made the nazirites drink wine,<br>and commanded the prophets, “Do not prophesy!” ^amos-02-12
 
-13 Look, I am groaning beneath you,<br>as a wagon groans when laden with sheaves. ^amos-02-13
+13. Look, I am groaning beneath you,<br>as a wagon groans when laden with sheaves. ^amos-02-13
 
-14 Flight shall elude the swift,<br>and the strong shall not retain strength;<br>The warrior shall not save his life, ^amos-02-14
+14. Flight shall elude the swift,<br>and the strong shall not retain strength;<br>The warrior shall not save his life, ^amos-02-14
 
-15 nor shall the archer stand his ground;<br>The swift of foot shall not escape,<br>nor shall the horseman save his life. ^amos-02-15
+15. nor shall the archer stand his ground;<br>The swift of foot shall not escape,<br>nor shall the horseman save his life. ^amos-02-15
 
-16 And the most stouthearted of warriors<br>shall flee naked on that day—<br>oracle of the LORD. ^amos-02-16
+16. And the most stouthearted of warriors<br>shall flee naked on that day—<br>oracle of the LORD. ^amos-02-16
 
 \* (2:1) He burned to ashes: to the peoples of the Near East, burning the bones of the dead was a particularly heinous crime, as it was believed to cause the spirits of these dead to wander without any hope of interment in their graves, where they could rest in peace.
 

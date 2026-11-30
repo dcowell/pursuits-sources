@@ -24,37 +24,37 @@ A psalm of Asaph.
 
 ### I
 
-1 O God, the nations have invaded your inheritance;<br>they have defiled your holy temple;<br>they have laid Jerusalem in ruins. ^psalm-79-1
+1. O God, the nations have invaded your inheritance;<br>they have defiled your holy temple;<br>they have laid Jerusalem in ruins. ^psalm-79-1
 
-2 They have left the corpses of your servants<br>as food for the birds of the sky,<br>the flesh of those devoted to you for the beasts of the earth. ^psalm-79-2
+2. They have left the corpses of your servants<br>as food for the birds of the sky,<br>the flesh of those devoted to you for the beasts of the earth. ^psalm-79-2
 
-3 They have poured out their blood like water<br>all around Jerusalem,<br>and no one is left to do the burying. ^psalm-79-3
+3. They have poured out their blood like water<br>all around Jerusalem,<br>and no one is left to do the burying. ^psalm-79-3
 
-4 We have become the reproach of our neighbors,<br>the scorn and derision of those around us. ^psalm-79-4
+4. We have become the reproach of our neighbors,<br>the scorn and derision of those around us. ^psalm-79-4
 
 ### II
 
-5 How long, LORD? Will you be angry forever?<br>Will your jealous anger keep burning like fire? ^psalm-79-5
+5. How long, LORD? Will you be angry forever?<br>Will your jealous anger keep burning like fire? ^psalm-79-5
 
-6 Pour out your wrath on nations that do not recognize you,<br>on kingdoms that do not call on your name, ^psalm-79-6
+6. Pour out your wrath on nations that do not recognize you,<br>on kingdoms that do not call on your name, ^psalm-79-6
 
-7 For they have devoured Jacob,<br>laid waste his dwelling place. ^psalm-79-7
+7. For they have devoured Jacob,<br>laid waste his dwelling place. ^psalm-79-7
 
-8 Do not remember against us the iniquities of our forefathers;<br>let your compassion move quickly ahead of us,<br>for we have been brought very low. ^psalm-79-8
+8. Do not remember against us the iniquities of our forefathers;<br>let your compassion move quickly ahead of us,<br>for we have been brought very low. ^psalm-79-8
 
 ### III
 
-9 Help us, God our savior,<br>on account of the glory of your name.<br>Deliver us, pardon our sins<br>for your name’s sake. ^psalm-79-9
+9. Help us, God our savior,<br>on account of the glory of your name.<br>Deliver us, pardon our sins<br>for your name’s sake. ^psalm-79-9
 
-10 Why should the nations say,<br>“Where is their God?”<br>Before our eyes make known to the nations<br>that you avenge the blood of your servants which has been poured out. ^psalm-79-10
+10. Why should the nations say,<br>“Where is their God?”<br>Before our eyes make known to the nations<br>that you avenge the blood of your servants which has been poured out. ^psalm-79-10
 
 ### IV
 
-11 Let the groaning of the imprisoned come in before you;<br>in accord with the greatness of your arm<br>preserve those doomed to die. ^psalm-79-11
+11. Let the groaning of the imprisoned come in before you;<br>in accord with the greatness of your arm<br>preserve those doomed to die. ^psalm-79-11
 
-12 Turn back sevenfold into the bosom of our neighbors<br>the insult with which they insulted you, Lord. ^psalm-79-12
+12. Turn back sevenfold into the bosom of our neighbors<br>the insult with which they insulted you, Lord. ^psalm-79-12
 
-13 Then we, your people, the sheep of your pasture,<br>will give thanks to you forever;<br>from generation to generation<br>we will recount your praise. ^psalm-79-13
+13. Then we, your people, the sheep of your pasture,<br>will give thanks to you forever;<br>from generation to generation<br>we will recount your praise. ^psalm-79-13
 
 ---
 

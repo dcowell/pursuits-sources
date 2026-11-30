@@ -22,73 +22,73 @@ description: Philippians, Chapter 1
 
 **Greeting.**
 
-1 Paul and Timothy, slaves of Christ Jesus, to all the holy ones in Christ Jesus who are in Philippi, with the overseers and ministers: ^philippians-01-1
+1. Paul and Timothy, slaves of Christ Jesus, to all the holy ones in Christ Jesus who are in Philippi, with the overseers and ministers: ^philippians-01-1
 
-2 grace to you and peace from God our Father and the Lord Jesus Christ. ^philippians-01-2
+2. grace to you and peace from God our Father and the Lord Jesus Christ. ^philippians-01-2
 
 **Thanksgiving.**
 
-3 I give thanks to my God at every remembrance of you, ^philippians-01-3
+3. I give thanks to my God at every remembrance of you, ^philippians-01-3
 
-4 praying always with joy in my every prayer for all of you, ^philippians-01-4
+4. praying always with joy in my every prayer for all of you, ^philippians-01-4
 
-5 because of your partnership for the gospel from the first day until now. ^philippians-01-5
+5. because of your partnership for the gospel from the first day until now. ^philippians-01-5
 
-6 I am confident of this, that the one who began a good work in you will continue to complete it until the day of Christ Jesus. ^philippians-01-6
+6. I am confident of this, that the one who began a good work in you will continue to complete it until the day of Christ Jesus. ^philippians-01-6
 
-7 It is right that I should think this way about all of you, because I hold you in my heart, you who are all partners with me in grace, both in my imprisonment and in the defense and confirmation of the gospel. ^philippians-01-7
+7. It is right that I should think this way about all of you, because I hold you in my heart, you who are all partners with me in grace, both in my imprisonment and in the defense and confirmation of the gospel. ^philippians-01-7
 
-8 For God is my witness, how I long for all of you with the affection of Christ Jesus. ^philippians-01-8
+8. For God is my witness, how I long for all of you with the affection of Christ Jesus. ^philippians-01-8
 
-9 And this is my prayer: that your love may increase ever more and more in knowledge and every kind of perception, ^philippians-01-9
+9. And this is my prayer: that your love may increase ever more and more in knowledge and every kind of perception, ^philippians-01-9
 
-10 to discern what is of value, so that you may be pure and blameless for the day of Christ, ^philippians-01-10
+10. to discern what is of value, so that you may be pure and blameless for the day of Christ, ^philippians-01-10
 
-11 filled with the fruit of righteousness that comes through Jesus Christ for the glory and praise of God. ^philippians-01-11
+11. filled with the fruit of righteousness that comes through Jesus Christ for the glory and praise of God. ^philippians-01-11
 
 # Ii. Progress of the Gospel
 
-12 I want you to know, brothers, that my situation has turned out rather to advance the gospel, ^philippians-01-12
+12. I want you to know, brothers, that my situation has turned out rather to advance the gospel, ^philippians-01-12
 
-13 so that my imprisonment has become well known in Christ throughout the whole praetorium and to all the rest, ^philippians-01-13
+13. so that my imprisonment has become well known in Christ throughout the whole praetorium and to all the rest, ^philippians-01-13
 
-14 and so that the majority of the brothers, having taken encouragement in the Lord from my imprisonment, dare more than ever to proclaim the word fearlessly. ^philippians-01-14
+14. and so that the majority of the brothers, having taken encouragement in the Lord from my imprisonment, dare more than ever to proclaim the word fearlessly. ^philippians-01-14
 
-15 Of course, some preach Christ from envy and rivalry, others from good will. ^philippians-01-15
+15. Of course, some preach Christ from envy and rivalry, others from good will. ^philippians-01-15
 
-16 The latter act out of love, aware that I am here for the defense of the gospel; ^philippians-01-16
+16. The latter act out of love, aware that I am here for the defense of the gospel; ^philippians-01-16
 
-17 the former proclaim Christ out of selfish ambition, not from pure motives, thinking that they will cause me trouble in my imprisonment. ^philippians-01-17
+17. the former proclaim Christ out of selfish ambition, not from pure motives, thinking that they will cause me trouble in my imprisonment. ^philippians-01-17
 
-18 What difference does it make, as long as in every way, whether in pretense or in truth, Christ is being proclaimed? And in that I rejoice.<br>Indeed I shall continue to rejoice, ^philippians-01-18
+18. What difference does it make, as long as in every way, whether in pretense or in truth, Christ is being proclaimed? And in that I rejoice.<br>Indeed I shall continue to rejoice, ^philippians-01-18
 
-19 for I know that this will result in deliverance for me through your prayers and support from the Spirit of Jesus Christ. ^philippians-01-19
+19. for I know that this will result in deliverance for me through your prayers and support from the Spirit of Jesus Christ. ^philippians-01-19
 
-20 My eager expectation and hope is that I shall not be put to shame in any way, but that with all boldness, now as always, Christ will be magnified in my body, whether by life or by death. ^philippians-01-20
+20. My eager expectation and hope is that I shall not be put to shame in any way, but that with all boldness, now as always, Christ will be magnified in my body, whether by life or by death. ^philippians-01-20
 
-21 For to me life is Christ, and death is gain. ^philippians-01-21
+21. For to me life is Christ, and death is gain. ^philippians-01-21
 
-22 If I go on living in the flesh, that means fruitful labor for me. And I do not know which I shall choose. ^philippians-01-22
+22. If I go on living in the flesh, that means fruitful labor for me. And I do not know which I shall choose. ^philippians-01-22
 
-23 I am caught between the two. I long to depart this life and be with Christ, \[for\] that is far better. ^philippians-01-23
+23. I am caught between the two. I long to depart this life and be with Christ, \[for\] that is far better. ^philippians-01-23
 
-24 Yet that I remain \[in\] the flesh is more necessary for your benefit. ^philippians-01-24
+24. Yet that I remain \[in\] the flesh is more necessary for your benefit. ^philippians-01-24
 
-25 And this I know with confidence, that I shall remain and continue in the service of all of you for your progress and joy in the faith, ^philippians-01-25
+25. And this I know with confidence, that I shall remain and continue in the service of all of you for your progress and joy in the faith, ^philippians-01-25
 
-26 so that your boasting in Christ Jesus may abound on account of me when I come to you again. ^philippians-01-26
+26. so that your boasting in Christ Jesus may abound on account of me when I come to you again. ^philippians-01-26
 
 # Iii. Instructions for the Community
 
 **Steadfastness in Faith.**
 
-27 Only, conduct yourselves in a way worthy of the gospel of Christ, so that, whether I come and see you or am absent, I may hear news of you, that you are standing firm in one spirit, with one mind struggling together for the faith of the gospel, ^philippians-01-27
+27. Only, conduct yourselves in a way worthy of the gospel of Christ, so that, whether I come and see you or am absent, I may hear news of you, that you are standing firm in one spirit, with one mind struggling together for the faith of the gospel, ^philippians-01-27
 
-28 not intimidated in any way by your opponents. This is proof to them of destruction, but of your salvation. And this is God’s doing. ^philippians-01-28
+28. not intimidated in any way by your opponents. This is proof to them of destruction, but of your salvation. And this is God’s doing. ^philippians-01-28
 
-29 For to you has been granted, for the sake of Christ, not only to believe in him but also to suffer for him. ^philippians-01-29
+29. For to you has been granted, for the sake of Christ, not only to believe in him but also to suffer for him. ^philippians-01-29
 
-30 Yours is the same struggle as you saw in me and now hear about me. ^philippians-01-30
+30. Yours is the same struggle as you saw in me and now hear about me. ^philippians-01-30
 
 \* (1:1] – [2) See note on ([[romans-01|Rom 1]]:1] – [7], concerning the greeting.
 

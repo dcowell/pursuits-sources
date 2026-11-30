@@ -22,89 +22,89 @@ description: Leviticus, Chapter 7
 
 **Reparation Offerings.**
 
-1 This is the ritual for the reparation offering. It is most holy. ^leviticus-07-1
+1. This is the ritual for the reparation offering. It is most holy. ^leviticus-07-1
 
-2 At the place where the burnt offering is slaughtered, the reparation offering shall also be slaughtered. Its blood shall be splashed on all the sides of the altar. ^leviticus-07-2
+2. At the place where the burnt offering is slaughtered, the reparation offering shall also be slaughtered. Its blood shall be splashed on all the sides of the altar. ^leviticus-07-2
 
-3 All of its fat shall be offered: the fatty tail, the fat that covers the inner organs, and all the fat that adheres to them, ^leviticus-07-3
+3. All of its fat shall be offered: the fatty tail, the fat that covers the inner organs, and all the fat that adheres to them, ^leviticus-07-3
 
-4 as well as the two kidneys with the fat on them near the loins, and the lobe of the liver, which is removed with the kidneys. ^leviticus-07-4
+4. as well as the two kidneys with the fat on them near the loins, and the lobe of the liver, which is removed with the kidneys. ^leviticus-07-4
 
-5 The priest shall burn these on the altar as an oblation to the LORD. It is a reparation offering. ^leviticus-07-5
+5. The priest shall burn these on the altar as an oblation to the LORD. It is a reparation offering. ^leviticus-07-5
 
-6 Every male of the priestly line may eat of it; but it must be eaten in a sacred place. It is most holy. ^leviticus-07-6
+6. Every male of the priestly line may eat of it; but it must be eaten in a sacred place. It is most holy. ^leviticus-07-6
 
-7 Because the purification offering and the reparation offering are alike, both have the same ritual. The reparation offering belongs to the priest who makes atonement with it. ^leviticus-07-7
+7. Because the purification offering and the reparation offering are alike, both have the same ritual. The reparation offering belongs to the priest who makes atonement with it. ^leviticus-07-7
 
-8 As for the priest who offers someone’s burnt offering, to him belongs the hide of the burnt offering that is offered. ^leviticus-07-8
+8. As for the priest who offers someone’s burnt offering, to him belongs the hide of the burnt offering that is offered. ^leviticus-07-8
 
-9 Also, every grain offering that is baked in an oven or made in a pan or on a griddle shall belong to the priest who offers it, ^leviticus-07-9
+9. Also, every grain offering that is baked in an oven or made in a pan or on a griddle shall belong to the priest who offers it, ^leviticus-07-9
 
-10 whereas all grain offerings that are mixed with oil or are dry shall belong to all of Aaron’s sons without distinction. ^leviticus-07-10
+10. whereas all grain offerings that are mixed with oil or are dry shall belong to all of Aaron’s sons without distinction. ^leviticus-07-10
 
 **Communion Sacrifices.**
 
-11 This is the ritual for the communion sacrifice that is offered to the LORD. ^leviticus-07-11
+11. This is the ritual for the communion sacrifice that is offered to the LORD. ^leviticus-07-11
 
-12 If someone offers it for thanksgiving, that person shall offer it with unleavened cakes mixed with oil, unleavened wafers spread with oil, and cakes made of bran flour mixed with oil and well kneaded. ^leviticus-07-12
+12. If someone offers it for thanksgiving, that person shall offer it with unleavened cakes mixed with oil, unleavened wafers spread with oil, and cakes made of bran flour mixed with oil and well kneaded. ^leviticus-07-12
 
-13 One shall present this offering together with loaves of leavened bread along with the thanksgiving communion sacrifice. ^leviticus-07-13
+13. One shall present this offering together with loaves of leavened bread along with the thanksgiving communion sacrifice. ^leviticus-07-13
 
-14 From this the individual shall offer one bread of each type of offering as a contribution to the LORD; this shall belong to the priest who splashes the blood of the communion offering. ^leviticus-07-14
+14. From this the individual shall offer one bread of each type of offering as a contribution to the LORD; this shall belong to the priest who splashes the blood of the communion offering. ^leviticus-07-14
 
-15 The meat of the thanksgiving communion sacrifice shall be eaten on the day it is offered; none of it may be kept till the next morning. ^leviticus-07-15
+15. The meat of the thanksgiving communion sacrifice shall be eaten on the day it is offered; none of it may be kept till the next morning. ^leviticus-07-15
 
-16 However, if the sacrifice offered is a votive or a voluntary offering, it shall be eaten on the day the sacrifice is offered, and on the next day what is left over may be eaten. ^leviticus-07-16
+16. However, if the sacrifice offered is a votive or a voluntary offering, it shall be eaten on the day the sacrifice is offered, and on the next day what is left over may be eaten. ^leviticus-07-16
 
-17 But what is left over of the meat of the sacrifice on the third day must be burned in the fire. ^leviticus-07-17
+17. But what is left over of the meat of the sacrifice on the third day must be burned in the fire. ^leviticus-07-17
 
-18 If indeed any of the flesh of the communion sacrifice is eaten on the third day, it shall not be accepted; it will not be reckoned to the credit of the one offering it. Rather it becomes a desecrated meat. Anyone who eats of it shall bear the penalty. ^leviticus-07-18
+18. If indeed any of the flesh of the communion sacrifice is eaten on the third day, it shall not be accepted; it will not be reckoned to the credit of the one offering it. Rather it becomes a desecrated meat. Anyone who eats of it shall bear the penalty. ^leviticus-07-18
 
-19 Should the meat touch anything unclean, it may not be eaten, but shall be burned in the fire. As for other meat, all who are clean may eat of it. ^leviticus-07-19
+19. Should the meat touch anything unclean, it may not be eaten, but shall be burned in the fire. As for other meat, all who are clean may eat of it. ^leviticus-07-19
 
-20 If, however, someone in a state of uncleanness eats the meat of a communion sacrifice belonging to the LORD, that person shall be cut off from the people. ^leviticus-07-20
+20. If, however, someone in a state of uncleanness eats the meat of a communion sacrifice belonging to the LORD, that person shall be cut off from the people. ^leviticus-07-20
 
-21 Likewise, if someone touches anything unclean, whether it be human uncleanness or an unclean animal or an unclean loathsome creature, and then eats the meat of the communion sacrifice belonging to the LORD, that person, too, shall be cut off from the people. ^leviticus-07-21
+21. Likewise, if someone touches anything unclean, whether it be human uncleanness or an unclean animal or an unclean loathsome creature, and then eats the meat of the communion sacrifice belonging to the LORD, that person, too, shall be cut off from the people. ^leviticus-07-21
 
 **Prohibition Against Blood and Fat.**
 
-22 The LORD said to Moses: ^leviticus-07-22
+22. The LORD said to Moses: ^leviticus-07-22
 
-23 Tell the Israelites: You shall not eat the fat of any ox or sheep or goat. ^leviticus-07-23
+23. Tell the Israelites: You shall not eat the fat of any ox or sheep or goat. ^leviticus-07-23
 
-24 Although the fat of an animal that has died a natural death or has been killed by wild beasts may be put to any other use, you may not eat it. ^leviticus-07-24
+24. Although the fat of an animal that has died a natural death or has been killed by wild beasts may be put to any other use, you may not eat it. ^leviticus-07-24
 
-25 If anyone eats the fat of an animal from which an oblation is made to the LORD, that person shall be cut off from the people. ^leviticus-07-25
+25. If anyone eats the fat of an animal from which an oblation is made to the LORD, that person shall be cut off from the people. ^leviticus-07-25
 
-26 Wherever you dwell, you shall not eat any blood, whether of bird or of animal. ^leviticus-07-26
+26. Wherever you dwell, you shall not eat any blood, whether of bird or of animal. ^leviticus-07-26
 
-27 Every person who eats any blood shall be cut off from the people. ^leviticus-07-27
+27. Every person who eats any blood shall be cut off from the people. ^leviticus-07-27
 
 **Portions from the Communion Sacrifice for Priests.**
 
-28 The LORD said to Moses: ^leviticus-07-28
+28. The LORD said to Moses: ^leviticus-07-28
 
-29 Tell the Israelites: The person who offers a communion sacrifice to the LORD shall be the one to bring from it the offering to the LORD. ^leviticus-07-29
+29. Tell the Israelites: The person who offers a communion sacrifice to the LORD shall be the one to bring from it the offering to the LORD. ^leviticus-07-29
 
-30 The offerer’s own hands shall carry the oblations for the LORD: the person shall bring the fat together with the brisket, which is to be raised as an elevated offering before the LORD. ^leviticus-07-30
+30. The offerer’s own hands shall carry the oblations for the LORD: the person shall bring the fat together with the brisket, which is to be raised as an elevated offering before the LORD. ^leviticus-07-30
 
-31 The priest shall burn the fat on the altar, but the brisket belongs to Aaron and his sons. ^leviticus-07-31
+31. The priest shall burn the fat on the altar, but the brisket belongs to Aaron and his sons. ^leviticus-07-31
 
-32 Moreover, from your communion sacrifices you shall give to the priest the right leg as a contribution. ^leviticus-07-32
+32. Moreover, from your communion sacrifices you shall give to the priest the right leg as a contribution. ^leviticus-07-32
 
-33 The one among Aaron’s sons who offers the blood and the fat of the communion offering shall have the right leg as his portion, ^leviticus-07-33
+33. The one among Aaron’s sons who offers the blood and the fat of the communion offering shall have the right leg as his portion, ^leviticus-07-33
 
-34 for from the communion sacrifices of the Israelites I have taken the brisket that is elevated and the leg that is a contribution, and I have given them to Aaron, the priest, and to his sons as their due from the Israelites forever. ^leviticus-07-34
+34. for from the communion sacrifices of the Israelites I have taken the brisket that is elevated and the leg that is a contribution, and I have given them to Aaron, the priest, and to his sons as their due from the Israelites forever. ^leviticus-07-34
 
-35 This is the priestly share from the oblations for the LORD, allotted to Aaron and his sons on the day they were brought forth to be the priests of the LORD, ^leviticus-07-35
+35. This is the priestly share from the oblations for the LORD, allotted to Aaron and his sons on the day they were brought forth to be the priests of the LORD, ^leviticus-07-35
 
-36 which the LORD ordered to be given them from the Israelites on the day they were anointed, as their due throughout their generations forever. ^leviticus-07-36
+36. which the LORD ordered to be given them from the Israelites on the day they were anointed, as their due throughout their generations forever. ^leviticus-07-36
 
 **Summary.**
 
-37 This is the ritual for the burnt offering, the grain offering, the purification offering, the reparation offering, the ordination offering, and the communion sacrifice, ^leviticus-07-37
+37. This is the ritual for the burnt offering, the grain offering, the purification offering, the reparation offering, the ordination offering, and the communion sacrifice, ^leviticus-07-37
 
-38 which the LORD enjoined on Moses at Mount Sinai at the time when he commanded the Israelites in the wilderness of Sinai to bring their offerings to the LORD. ^leviticus-07-38
+38. which the LORD enjoined on Moses at Mount Sinai at the time when he commanded the Israelites in the wilderness of Sinai to bring their offerings to the LORD. ^leviticus-07-38
 
 \* (7:1] – [6) These prescriptions may appear here rather than in [5:14] – [26] where this offering is first treated because the monetary equivalent of the offering might have been brought instead of an actual animal. See note on [5:15].
 

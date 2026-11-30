@@ -22,41 +22,41 @@ description: Revelation, Chapter 12
 
 **The Woman and the Dragon.**
 
-1 A great sign appeared in the sky, a woman clothed with the sun, with the moon under her feet, and on her head a crown of twelve stars. ^revelation-12-1
+1. A great sign appeared in the sky, a woman clothed with the sun, with the moon under her feet, and on her head a crown of twelve stars. ^revelation-12-1
 
-2 She was with child and wailed aloud in pain as she labored to give birth. ^revelation-12-2
+2. She was with child and wailed aloud in pain as she labored to give birth. ^revelation-12-2
 
-3 Then another sign appeared in the sky; it was a huge red dragon, with seven heads and ten horns, and on its heads were seven diadems. ^revelation-12-3
+3. Then another sign appeared in the sky; it was a huge red dragon, with seven heads and ten horns, and on its heads were seven diadems. ^revelation-12-3
 
-4 Its tail swept away a third of the stars in the sky and hurled them down to the earth. Then the dragon stood before the woman about to give birth, to devour her child when she gave birth. ^revelation-12-4
+4. Its tail swept away a third of the stars in the sky and hurled them down to the earth. Then the dragon stood before the woman about to give birth, to devour her child when she gave birth. ^revelation-12-4
 
-5 She gave birth to a son, a male child, destined to rule all the nations with an iron rod. Her child was caught up to God and his throne. ^revelation-12-5
+5. She gave birth to a son, a male child, destined to rule all the nations with an iron rod. Her child was caught up to God and his throne. ^revelation-12-5
 
-6 The woman herself fled into the desert where she had a place prepared by God, that there she might be taken care of for twelve hundred and sixty days. ^revelation-12-6
+6. The woman herself fled into the desert where she had a place prepared by God, that there she might be taken care of for twelve hundred and sixty days. ^revelation-12-6
 
-7 Then war broke out in heaven; Michael and his angels battled against the dragon. The dragon and its angels fought back, ^revelation-12-7
+7. Then war broke out in heaven; Michael and his angels battled against the dragon. The dragon and its angels fought back, ^revelation-12-7
 
-8 but they did not prevail and there was no longer any place for them in heaven. ^revelation-12-8
+8. but they did not prevail and there was no longer any place for them in heaven. ^revelation-12-8
 
-9 The huge dragon, the ancient serpent, who is called the Devil and Satan, who deceived the whole world, was thrown down to earth, and its angels were thrown down with it. ^revelation-12-9
+9. The huge dragon, the ancient serpent, who is called the Devil and Satan, who deceived the whole world, was thrown down to earth, and its angels were thrown down with it. ^revelation-12-9
 
-10 Then I heard a loud voice in heaven say:<br>“Now have salvation and power come,<br>and the kingdom of our God<br>and the authority of his Anointed.<br>For the accuser of our brothers is cast out,<br>who accuses them before our God day and night. ^revelation-12-10
+10. Then I heard a loud voice in heaven say:<br>“Now have salvation and power come,<br>and the kingdom of our God<br>and the authority of his Anointed.<br>For the accuser of our brothers is cast out,<br>who accuses them before our God day and night. ^revelation-12-10
 
-11 They conquered him by the blood of the Lamb<br>and by the word of their testimony;<br>love for life did not deter them from death. ^revelation-12-11
+11. They conquered him by the blood of the Lamb<br>and by the word of their testimony;<br>love for life did not deter them from death. ^revelation-12-11
 
-12 Therefore, rejoice, you heavens,<br>and you who dwell in them.<br>But woe to you, earth and sea,<br>for the Devil has come down to you in great fury,<br>for he knows he has but a short time.” ^revelation-12-12
+12. Therefore, rejoice, you heavens,<br>and you who dwell in them.<br>But woe to you, earth and sea,<br>for the Devil has come down to you in great fury,<br>for he knows he has but a short time.” ^revelation-12-12
 
-13 When the dragon saw that it had been thrown down to the earth, it pursued the woman who had given birth to the male child. ^revelation-12-13
+13. When the dragon saw that it had been thrown down to the earth, it pursued the woman who had given birth to the male child. ^revelation-12-13
 
-14 But the woman was given the two wings of the great eagle, so that she could fly to her place in the desert, where, far from the serpent, she was taken care of for a year, two years, and a half-year. ^revelation-12-14
+14. But the woman was given the two wings of the great eagle, so that she could fly to her place in the desert, where, far from the serpent, she was taken care of for a year, two years, and a half-year. ^revelation-12-14
 
-15 The serpent, however, spewed a torrent of water out of his mouth after the woman to sweep her away with the current. ^revelation-12-15
+15. The serpent, however, spewed a torrent of water out of his mouth after the woman to sweep her away with the current. ^revelation-12-15
 
-16 But the earth helped the woman and opened its mouth and swallowed the flood that the dragon spewed out of its mouth. ^revelation-12-16
+16. But the earth helped the woman and opened its mouth and swallowed the flood that the dragon spewed out of its mouth. ^revelation-12-16
 
-17 Then the dragon became angry with the woman and went off to wage war against the rest of her offspring, those who keep God’s commandments and bear witness to Jesus. ^revelation-12-17
+17. Then the dragon became angry with the woman and went off to wage war against the rest of her offspring, those who keep God’s commandments and bear witness to Jesus. ^revelation-12-17
 
-18 It took its position on the sand of the sea. ^revelation-12-18
+18. It took its position on the sand of the sea. ^revelation-12-18
 
 \* (12:1] – [14:20) This central section of Revelation portrays the power of evil, represented by a dragon, in opposition to God and his people. First, the dragon pursues the woman about to give birth, but her son is saved and “caught up to God and his throne” ([Rv 12:5]). Then Michael and his angels cast the dragon and his angels out of heaven ([Rv 12:7] – [9]). After this, the dragon tries to attack the boy indirectly by attacking members of his church ([Rv 12:13] – [17]). A beast, symbolizing the Roman empire, then becomes the dragon’s agent, mortally wounded but restored to life and worshiped by all the world ([Rv 13:1] – [10]). A second beast arises from the land, symbolizing the antichrist, which leads people astray by its prodigies to idolize the first beast ([Rv 13:11] – [18]). This is followed by a vision of the Lamb and his faithful ones, and the proclamation of imminent judgment upon the world in terms of the wine of God’s wrath ([Rv 14:1] – [20]).
 

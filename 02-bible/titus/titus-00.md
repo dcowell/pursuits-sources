@@ -32,9 +32,9 @@ The authorship and date of the Letter to Titus are discussed in the Introduction
 
 The principal divisions of the Letter to Titus are the following:
 
-1 Address ([1:1] – [4]) ^titus-00-1
-2 Pastoral Charge ([1:5] – [16]) ^titus-00-2
-3 Teaching the Christian Life ([2:1] – [3:15]) ^titus-00-3
+1. Address ([1:1] – [4]) ^titus-00-1
+2. Pastoral Charge ([1:5] – [16]) ^titus-00-2
+3. Teaching the Christian Life ([2:1] – [3:15]) ^titus-00-3
 
 ---
 

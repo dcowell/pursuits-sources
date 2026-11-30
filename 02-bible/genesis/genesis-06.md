@@ -27,53 +27,53 @@ bible_chapter: "06"
 
 **Origin of the Nephilim.**
 
-1 When human beings began to grow numerous on the earth and daughters were born to them, ^genesis-06-1
+1. When human beings began to grow numerous on the earth and daughters were born to them, ^genesis-06-1
 
-2 the sons of God saw how beautiful the daughters of human beings were, and so they took for their wives whomever they pleased. ^genesis-06-2
+2. the sons of God saw how beautiful the daughters of human beings were, and so they took for their wives whomever they pleased. ^genesis-06-2
 
-3 Then the LORD said: My spirit shall not remain in human beings forever, because they are only flesh. Their days shall comprise one hundred and twenty years. ^genesis-06-3
+3. Then the LORD said: My spirit shall not remain in human beings forever, because they are only flesh. Their days shall comprise one hundred and twenty years. ^genesis-06-3
 
-4 The Nephilim appeared on earth in those days, as well as later, after the sons of God had intercourse with the daughters of human beings, who bore them sons. They were the heroes of old, the men of renown. ^genesis-06-4
+4. The Nephilim appeared on earth in those days, as well as later, after the sons of God had intercourse with the daughters of human beings, who bore them sons. They were the heroes of old, the men of renown. ^genesis-06-4
 
 **Warning of the Flood.**
 
-5 When the LORD saw how great the wickedness of human beings was on earth, and how every desire that their heart conceived was always nothing but evil, ^genesis-06-5
+5. When the LORD saw how great the wickedness of human beings was on earth, and how every desire that their heart conceived was always nothing but evil, ^genesis-06-5
 
-6 the LORD regretted making human beings on the earth, and his heart was grieved. ^genesis-06-6
+6. the LORD regretted making human beings on the earth, and his heart was grieved. ^genesis-06-6
 
-7 So the LORD said: I will wipe out from the earth the human beings I have created, and not only the human beings, but also the animals and the crawling things and the birds of the air, for I regret that I made them. ^genesis-06-7
+7. So the LORD said: I will wipe out from the earth the human beings I have created, and not only the human beings, but also the animals and the crawling things and the birds of the air, for I regret that I made them. ^genesis-06-7
 
-8 But Noah found favor with the LORD. ^genesis-06-8
+8. But Noah found favor with the LORD. ^genesis-06-8
 
-9 These are the descendants of Noah. Noah was a righteous man and blameless in his generation; Noah walked with God. ^genesis-06-9
+9. These are the descendants of Noah. Noah was a righteous man and blameless in his generation; Noah walked with God. ^genesis-06-9
 
-10 Noah begot three sons: Shem, Ham, and Japheth. ^genesis-06-10
+10. Noah begot three sons: Shem, Ham, and Japheth. ^genesis-06-10
 
-11 But the earth was corrupt in the view of God and full of lawlessness. ^genesis-06-11
+11. But the earth was corrupt in the view of God and full of lawlessness. ^genesis-06-11
 
-12 When God saw how corrupt the earth had become, since all mortals had corrupted their ways on earth, ^genesis-06-12
+12. When God saw how corrupt the earth had become, since all mortals had corrupted their ways on earth, ^genesis-06-12
 
-13 God said to Noah: I see that the end of all mortals has come, for the earth is full of lawlessness because of them. So I am going to destroy them with the earth. ^genesis-06-13
+13. God said to Noah: I see that the end of all mortals has come, for the earth is full of lawlessness because of them. So I am going to destroy them with the earth. ^genesis-06-13
 
 **Preparation for the Flood.**
 
-14 Make yourself an ark of gopherwood, equip the ark with various compartments, and cover it inside and out with pitch. ^genesis-06-14
+14. Make yourself an ark of gopherwood, equip the ark with various compartments, and cover it inside and out with pitch. ^genesis-06-14
 
-15 This is how you shall build it: the length of the ark will be three hundred cubits, its width fifty cubits, and its height thirty cubits. ^genesis-06-15
+15. This is how you shall build it: the length of the ark will be three hundred cubits, its width fifty cubits, and its height thirty cubits. ^genesis-06-15
 
-16 Make an opening for daylight and finish the ark a cubit above it. Put the ark’s entrance on its side; you will make it with bottom, second and third decks. ^genesis-06-16
+16. Make an opening for daylight and finish the ark a cubit above it. Put the ark’s entrance on its side; you will make it with bottom, second and third decks. ^genesis-06-16
 
-17 I, on my part, am about to bring the flood waters on the earth, to destroy all creatures under the sky in which there is the breath of life; everything on earth shall perish. ^genesis-06-17
+17. I, on my part, am about to bring the flood waters on the earth, to destroy all creatures under the sky in which there is the breath of life; everything on earth shall perish. ^genesis-06-17
 
-18 I will establish my covenant with you. You shall go into the ark, you and your sons, your wife and your sons’ wives with you. ^genesis-06-18
+18. I will establish my covenant with you. You shall go into the ark, you and your sons, your wife and your sons’ wives with you. ^genesis-06-18
 
-19 Of all living creatures you shall bring two of every kind into the ark, one male and one female, to keep them alive along with you. ^genesis-06-19
+19. Of all living creatures you shall bring two of every kind into the ark, one male and one female, to keep them alive along with you. ^genesis-06-19
 
-20 Of every kind of bird, of every kind of animal, and of every kind of thing that crawls on the ground, two of each will come to you, that you may keep them alive. ^genesis-06-20
+20. Of every kind of bird, of every kind of animal, and of every kind of thing that crawls on the ground, two of each will come to you, that you may keep them alive. ^genesis-06-20
 
-21 Moreover, you are to provide yourself with all the food that is to be eaten, and store it away, that it may serve as provisions for you and for them. ^genesis-06-21
+21. Moreover, you are to provide yourself with all the food that is to be eaten, and store it away, that it may serve as provisions for you and for them. ^genesis-06-21
 
-22 Noah complied; he did just as God had commanded him. ^genesis-06-22
+22. Noah complied; he did just as God had commanded him. ^genesis-06-22
 
 \* (6:1] – [4) These enigmatic verses are a transition between the expansion of the human race illustrated in the genealogy of chap. [5] and the flood depicted in chaps. [6] – [9]. The text, apparently alluding to an old legend, shares a common ancient view that the heavenly world was populated by a multitude of beings, some of whom were wicked and rebellious. It is incorporated here, not only in order to account for the prehistoric giants, whom the Israelites called the Nephilim, but also to introduce the story of the flood with a moral orientation—the constantly increasing wickedness of humanity. This increasing wickedness leads God to reduce the human life span imposed on the first couple. As the ages in the preceding genealogy show, life spans had been exceptionally long in the early period, but God further reduces them to something near the ordinary life span.
 

@@ -27,75 +27,75 @@ bible_chapter: "11"
 
 **Tower of Babel.**
 
-1 The whole world had the same language and the same words. ^genesis-11-1
+1. The whole world had the same language and the same words. ^genesis-11-1
 
-2 When they were migrating from the east, they came to a valley in the land of Shinar and settled there. ^genesis-11-2
+2. When they were migrating from the east, they came to a valley in the land of Shinar and settled there. ^genesis-11-2
 
-3 They said to one another, “Come, let us mold bricks and harden them with fire.” They used bricks for stone, and bitumen for mortar. ^genesis-11-3
+3. They said to one another, “Come, let us mold bricks and harden them with fire.” They used bricks for stone, and bitumen for mortar. ^genesis-11-3
 
-4 Then they said, “Come, let us build ourselves a city and a tower with its top in the sky, and so make a name for ourselves; otherwise we shall be scattered all over the earth.” ^genesis-11-4
+4. Then they said, “Come, let us build ourselves a city and a tower with its top in the sky, and so make a name for ourselves; otherwise we shall be scattered all over the earth.” ^genesis-11-4
 
-5 The LORD came down to see the city and the tower that the people had built. ^genesis-11-5
+5. The LORD came down to see the city and the tower that the people had built. ^genesis-11-5
 
-6 Then the LORD said: If now, while they are one people and all have the same language, they have started to do this, nothing they presume to do will be out of their reach. ^genesis-11-6
+6. Then the LORD said: If now, while they are one people and all have the same language, they have started to do this, nothing they presume to do will be out of their reach. ^genesis-11-6
 
-7 Come, let us go down and there confuse their language, so that no one will understand the speech of another. ^genesis-11-7
+7. Come, let us go down and there confuse their language, so that no one will understand the speech of another. ^genesis-11-7
 
-8 So the LORD scattered them from there over all the earth, and they stopped building the city. ^genesis-11-8
+8. So the LORD scattered them from there over all the earth, and they stopped building the city. ^genesis-11-8
 
-9 That is why it was called Babel, because there the LORD confused the speech of all the world. From there the LORD scattered them over all the earth. ^genesis-11-9
+9. That is why it was called Babel, because there the LORD confused the speech of all the world. From there the LORD scattered them over all the earth. ^genesis-11-9
 
 **Descendants from Shem to [[abraham|Abraham]].**
 
-10 These are the descendants of Shem. When Shem was one hundred years old, he begot Arpachshad, two years after the flood. ^genesis-11-10
+10. These are the descendants of Shem. When Shem was one hundred years old, he begot Arpachshad, two years after the flood. ^genesis-11-10
 
-11 Shem lived five hundred years after he begot Arpachshad, and he had other sons and daughters. ^genesis-11-11
+11. Shem lived five hundred years after he begot Arpachshad, and he had other sons and daughters. ^genesis-11-11
 
-12 When Arpachshad was thirty-five years old, he begot Shelah. ^genesis-11-12
+12. When Arpachshad was thirty-five years old, he begot Shelah. ^genesis-11-12
 
-13 Arpachshad lived four hundred and three years after he begot Shelah, and he had other sons and daughters. ^genesis-11-13
+13. Arpachshad lived four hundred and three years after he begot Shelah, and he had other sons and daughters. ^genesis-11-13
 
-14 When Shelah was thirty years old, he begot Eber. ^genesis-11-14
+14. When Shelah was thirty years old, he begot Eber. ^genesis-11-14
 
-15 Shelah lived four hundred and three years after he begot Eber, and he had other sons and daughters. ^genesis-11-15
+15. Shelah lived four hundred and three years after he begot Eber, and he had other sons and daughters. ^genesis-11-15
 
-16 When Eber was thirty-four years old, he begot Peleg. ^genesis-11-16
+16. When Eber was thirty-four years old, he begot Peleg. ^genesis-11-16
 
-17 Eber lived four hundred and thirty years after he begot Peleg, and he had other sons and daughters. ^genesis-11-17
+17. Eber lived four hundred and thirty years after he begot Peleg, and he had other sons and daughters. ^genesis-11-17
 
-18 When Peleg was thirty years old, he begot Reu. ^genesis-11-18
+18. When Peleg was thirty years old, he begot Reu. ^genesis-11-18
 
-19 Peleg lived two hundred and nine years after he begot Reu, and he had other sons and daughters. ^genesis-11-19
+19. Peleg lived two hundred and nine years after he begot Reu, and he had other sons and daughters. ^genesis-11-19
 
-20 When Reu was thirty-two years old, he begot Serug. ^genesis-11-20
+20. When Reu was thirty-two years old, he begot Serug. ^genesis-11-20
 
-21 Reu lived two hundred and seven years after he begot Serug, and he had other sons and daughters. ^genesis-11-21
+21. Reu lived two hundred and seven years after he begot Serug, and he had other sons and daughters. ^genesis-11-21
 
-22 When Serug was thirty years old, he begot Nahor. ^genesis-11-22
+22. When Serug was thirty years old, he begot Nahor. ^genesis-11-22
 
-23 Serug lived two hundred years after he begot Nahor, and he had other sons and daughters. ^genesis-11-23
+23. Serug lived two hundred years after he begot Nahor, and he had other sons and daughters. ^genesis-11-23
 
-24 When Nahor was twenty-nine years old, he begot Terah. ^genesis-11-24
+24. When Nahor was twenty-nine years old, he begot Terah. ^genesis-11-24
 
-25 Nahor lived one hundred and nineteen years after he begot Terah, and he had other sons and daughters. ^genesis-11-25
+25. Nahor lived one hundred and nineteen years after he begot Terah, and he had other sons and daughters. ^genesis-11-25
 
-26 When Terah was seventy years old, he begot Abram, Nahor and Haran. ^genesis-11-26
+26. When Terah was seventy years old, he begot Abram, Nahor and Haran. ^genesis-11-26
 
 ## Ii. the Story of the Ancestors of Israel
 
 **Terah.**
 
-27 These are the descendants of Terah. Terah begot Abram, Nahor, and Haran, and Haran begot Lot. ^genesis-11-27
+27. These are the descendants of Terah. Terah begot Abram, Nahor, and Haran, and Haran begot Lot. ^genesis-11-27
 
-28 Haran died before Terah his father, in his native land, in Ur of the Chaldeans. ^genesis-11-28
+28. Haran died before Terah his father, in his native land, in Ur of the Chaldeans. ^genesis-11-28
 
-29 Abram and Nahor took wives; the name of Abram’s wife was Sarai, and the name of Nahor’s wife was Milcah, daughter of Haran, the father of Milcah and Iscah. ^genesis-11-29
+29. Abram and Nahor took wives; the name of Abram’s wife was Sarai, and the name of Nahor’s wife was Milcah, daughter of Haran, the father of Milcah and Iscah. ^genesis-11-29
 
-30 Sarai was barren; she had no child. ^genesis-11-30
+30. Sarai was barren; she had no child. ^genesis-11-30
 
-31 Terah took his son Abram, his grandson Lot, son of Haran, and his daughter-in-law Sarai, the wife of his son Abram, and brought them out of Ur of the Chaldeans, to go to the land of Canaan. But when they reached Haran, they settled there. ^genesis-11-31
+31. Terah took his son Abram, his grandson Lot, son of Haran, and his daughter-in-law Sarai, the wife of his son Abram, and brought them out of Ur of the Chaldeans, to go to the land of Canaan. But when they reached Haran, they settled there. ^genesis-11-31
 
-32 The lifetime of Terah was two hundred and five years; then Terah died in Haran. ^genesis-11-32
+32. The lifetime of Terah was two hundred and five years; then Terah died in Haran. ^genesis-11-32
 
 \* (11:1] – [9) This story illustrates increasing human wickedness, shown here in the sinful pride that human beings take in their own achievements apart from God. Secondarily, the story explains the diversity of languages among the peoples of the earth.
 

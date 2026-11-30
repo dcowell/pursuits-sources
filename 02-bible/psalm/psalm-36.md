@@ -20,35 +20,35 @@ description: Psalms, Psalm 36
 
 ## Human Wickedness and Divine Providence
 
-1 For the leader. Of David, the servant of the LORD. ^psalm-36-1
+1. For the leader. Of David, the servant of the LORD. ^psalm-36-1
 
 ### I
 
-2 Sin directs the heart of the wicked man;<br>his eyes are closed to the fear of God. ^psalm-36-2
+2. Sin directs the heart of the wicked man;<br>his eyes are closed to the fear of God. ^psalm-36-2
 
-3 For he lives with the delusion:<br>his guilt will not be known and hated. ^psalm-36-3
+3. For he lives with the delusion:<br>his guilt will not be known and hated. ^psalm-36-3
 
-4 Empty and false are the words of his mouth;<br>he has ceased to be wise and do good. ^psalm-36-4
+4. Empty and false are the words of his mouth;<br>he has ceased to be wise and do good. ^psalm-36-4
 
-5 On his bed he hatches plots;<br>he sets out on a wicked way;<br>he does not reject evil. ^psalm-36-5
+5. On his bed he hatches plots;<br>he sets out on a wicked way;<br>he does not reject evil. ^psalm-36-5
 
 ### II
 
-6 LORD, your mercy reaches to heaven;<br>your fidelity, to the clouds. ^psalm-36-6
+6. LORD, your mercy reaches to heaven;<br>your fidelity, to the clouds. ^psalm-36-6
 
-7 Your justice is like the highest mountains;<br>your judgments, like the mighty deep;<br>human being and beast you sustain, LORD. ^psalm-36-7
+7. Your justice is like the highest mountains;<br>your judgments, like the mighty deep;<br>human being and beast you sustain, LORD. ^psalm-36-7
 
-8 How precious is your mercy, O God!<br>The children of Adam take refuge in the shadow of your wings. ^psalm-36-8
+8. How precious is your mercy, O God!<br>The children of Adam take refuge in the shadow of your wings. ^psalm-36-8
 
-9 They feast on the rich food of your house;<br>from your delightful stream you give them drink. ^psalm-36-9
+9. They feast on the rich food of your house;<br>from your delightful stream you give them drink. ^psalm-36-9
 
-10 For with you is the fountain of life,<br>and in your light we see light. ^psalm-36-10
+10. For with you is the fountain of life,<br>and in your light we see light. ^psalm-36-10
 
-11 Show mercy on those who know you,<br>your just defense to the upright of heart. ^psalm-36-11
+11. Show mercy on those who know you,<br>your just defense to the upright of heart. ^psalm-36-11
 
-12 Do not let the foot of the proud overtake me,<br>nor the hand of the wicked disturb me. ^psalm-36-12
+12. Do not let the foot of the proud overtake me,<br>nor the hand of the wicked disturb me. ^psalm-36-12
 
-13 There make the evildoers fall;<br>thrust them down, unable to rise. ^psalm-36-13
+13. There make the evildoers fall;<br>thrust them down, unable to rise. ^psalm-36-13
 
 \* (Psalm 36) A Psalm with elements of wisdom ([Ps 36:2] – [5]), the hymn ([Ps 36:6] – [10]), and the lament ([Ps 36:11] – [13]). The rule of sin over the wicked ([Ps 36:2] – [5]) is contrasted with the rule of divine love and mercy over God’s friends ([Ps 36:6] – [10]). The Psalm ends with a prayer that God’s guidance never cease ([Ps 36:11] – [12]).
 

@@ -22,83 +22,83 @@ description: exodus-chapter 21
 
 **Laws Regarding Slaves.**
 
-1 These are the ordinances you shall lay before them. ^exodus-21-1
+1. These are the ordinances you shall lay before them. ^exodus-21-1
 
-2 When you purchase a Hebrew slave, he is to serve you for six years, but in the seventh year he shall leave as a free person without any payment. ^exodus-21-2
+2. When you purchase a Hebrew slave, he is to serve you for six years, but in the seventh year he shall leave as a free person without any payment. ^exodus-21-2
 
-3 If he comes into service alone, he shall leave alone; if he comes with a wife, his wife shall leave with him. ^exodus-21-3
+3. If he comes into service alone, he shall leave alone; if he comes with a wife, his wife shall leave with him. ^exodus-21-3
 
-4 But if his master gives him a wife and she bears him sons or daughters, the woman and her children belong to her master and the man shall leave alone. ^exodus-21-4
+4. But if his master gives him a wife and she bears him sons or daughters, the woman and her children belong to her master and the man shall leave alone. ^exodus-21-4
 
-5 If, however, the slave declares, ‘I love my master and my wife and children; I will not leave as a free person,’ ^exodus-21-5
+5. If, however, the slave declares, ‘I love my master and my wife and children; I will not leave as a free person,’ ^exodus-21-5
 
-6 his master shall bring him to God and there, at the door or doorpost, he shall pierce his ear with an awl, thus keeping him as his slave forever. ^exodus-21-6
+6. his master shall bring him to God and there, at the door or doorpost, he shall pierce his ear with an awl, thus keeping him as his slave forever. ^exodus-21-6
 
-7 When a man sells his daughter as a slave, she shall not go free as male slaves do. ^exodus-21-7
+7. When a man sells his daughter as a slave, she shall not go free as male slaves do. ^exodus-21-7
 
-8 But if she displeases her master, who had designated her for himself, he shall let her be redeemed. He has no right to sell her to a foreign people, since he has broken faith with her. ^exodus-21-8
+8. But if she displeases her master, who had designated her for himself, he shall let her be redeemed. He has no right to sell her to a foreign people, since he has broken faith with her. ^exodus-21-8
 
-9 If he designates her for his son, he shall treat her according to the ordinance for daughters. ^exodus-21-9
+9. If he designates her for his son, he shall treat her according to the ordinance for daughters. ^exodus-21-9
 
-10 If he takes another wife, he shall not withhold her food, her clothing, or her conjugal rights. ^exodus-21-10
+10. If he takes another wife, he shall not withhold her food, her clothing, or her conjugal rights. ^exodus-21-10
 
-11 If he does not do these three things for her, she may leave without cost, without any payment. ^exodus-21-11
+11. If he does not do these three things for her, she may leave without cost, without any payment. ^exodus-21-11
 
 **Personal Injury.**
 
-12 Whoever strikes someone a mortal blow must be put to death. ^exodus-21-12
+12. Whoever strikes someone a mortal blow must be put to death. ^exodus-21-12
 
-13 However, regarding the one who did not hunt another down, but God caused death to happen by his hand, I will set apart for you a place to which that one may flee. ^exodus-21-13
+13. However, regarding the one who did not hunt another down, but God caused death to happen by his hand, I will set apart for you a place to which that one may flee. ^exodus-21-13
 
-14 But when someone kills a neighbor after maliciously scheming to do so, you must take him even from my altar and put him to death. ^exodus-21-14
+14. But when someone kills a neighbor after maliciously scheming to do so, you must take him even from my altar and put him to death. ^exodus-21-14
 
-15 Whoever strikes father or mother shall be put to death. ^exodus-21-15
+15. Whoever strikes father or mother shall be put to death. ^exodus-21-15
 
-16 A kidnapper, whether he sells the person or the person is found in his possession, shall be put to death. ^exodus-21-16
+16. A kidnapper, whether he sells the person or the person is found in his possession, shall be put to death. ^exodus-21-16
 
-17 Whoever curses father or mother shall be put to death. ^exodus-21-17
+17. Whoever curses father or mother shall be put to death. ^exodus-21-17
 
-18 When men quarrel and one strikes the other with a stone or with his fist, not mortally, but enough to put him in bed, ^exodus-21-18
+18. When men quarrel and one strikes the other with a stone or with his fist, not mortally, but enough to put him in bed, ^exodus-21-18
 
-19 the one who struck the blow shall be acquitted, provided the other can get up and walk around with the help of his staff. Still, he must compensate him for his recovery time and make provision for his complete healing. ^exodus-21-19
+19. the one who struck the blow shall be acquitted, provided the other can get up and walk around with the help of his staff. Still, he must compensate him for his recovery time and make provision for his complete healing. ^exodus-21-19
 
-20 When someone strikes his male or female slave with a rod so that the slave dies under his hand, the act shall certainly be avenged. ^exodus-21-20
+20. When someone strikes his male or female slave with a rod so that the slave dies under his hand, the act shall certainly be avenged. ^exodus-21-20
 
-21 If, however, the slave survives for a day or two, he is not to be punished, since the slave is his own property. ^exodus-21-21
+21. If, however, the slave survives for a day or two, he is not to be punished, since the slave is his own property. ^exodus-21-21
 
-22 When men have a fight and hurt a pregnant woman, so that she suffers a miscarriage, but no further injury, the guilty one shall be fined as much as the woman’s husband demands of him, and he shall pay in the presence of the judges. ^exodus-21-22
+22. When men have a fight and hurt a pregnant woman, so that she suffers a miscarriage, but no further injury, the guilty one shall be fined as much as the woman’s husband demands of him, and he shall pay in the presence of the judges. ^exodus-21-22
 
-23 But if injury ensues, you shall give life for life, ^exodus-21-23
+23. But if injury ensues, you shall give life for life, ^exodus-21-23
 
-24 eye for eye, tooth for tooth, hand for hand, foot for foot, ^exodus-21-24
+24. eye for eye, tooth for tooth, hand for hand, foot for foot, ^exodus-21-24
 
-25 burn for burn, wound for wound, stripe for stripe. ^exodus-21-25
+25. burn for burn, wound for wound, stripe for stripe. ^exodus-21-25
 
-26 When someone strikes his male or female slave in the eye and destroys the use of the eye, he shall let the slave go free in compensation for the eye. ^exodus-21-26
+26. When someone strikes his male or female slave in the eye and destroys the use of the eye, he shall let the slave go free in compensation for the eye. ^exodus-21-26
 
-27 If he knocks out a tooth of his male or female slave, he shall let the slave go free in compensation for the tooth. ^exodus-21-27
+27. If he knocks out a tooth of his male or female slave, he shall let the slave go free in compensation for the tooth. ^exodus-21-27
 
-28 When an ox gores a man or a woman to death, the ox must be stoned; its meat may not be eaten. The owner of the ox, however, shall be free of blame. ^exodus-21-28
+28. When an ox gores a man or a woman to death, the ox must be stoned; its meat may not be eaten. The owner of the ox, however, shall be free of blame. ^exodus-21-28
 
-29 But if an ox was previously in the habit of goring people and its owner, though warned, would not watch it; should it then kill a man or a woman, not only must the ox be stoned, but its owner also must be put to death. ^exodus-21-29
+29. But if an ox was previously in the habit of goring people and its owner, though warned, would not watch it; should it then kill a man or a woman, not only must the ox be stoned, but its owner also must be put to death. ^exodus-21-29
 
-30 If, however, a fine is imposed on him, he must pay in ransom for his life whatever amount is imposed on him. ^exodus-21-30
+30. If, however, a fine is imposed on him, he must pay in ransom for his life whatever amount is imposed on him. ^exodus-21-30
 
-31 This ordinance applies if it is a boy or a girl that the ox gores. ^exodus-21-31
+31. This ordinance applies if it is a boy or a girl that the ox gores. ^exodus-21-31
 
-32 But if it is a male or a female slave that it gores, he must pay the owner of the slave thirty shekels of silver, and the ox must be stoned. ^exodus-21-32
+32. But if it is a male or a female slave that it gores, he must pay the owner of the slave thirty shekels of silver, and the ox must be stoned. ^exodus-21-32
 
 **Property Damage.**
 
-33 When someone uncovers or digs a cistern and does not cover it over again, should an ox or a donkey fall into it, ^exodus-21-33
+33. When someone uncovers or digs a cistern and does not cover it over again, should an ox or a donkey fall into it, ^exodus-21-33
 
-34 the owner of the cistern must make good by restoring the value of the animal to its owner, but the dead animal he may keep. ^exodus-21-34
+34. the owner of the cistern must make good by restoring the value of the animal to its owner, but the dead animal he may keep. ^exodus-21-34
 
-35 When one man’s ox hurts another’s ox and it dies, they shall sell the live ox and divide this money as well as the dead animal equally between them. ^exodus-21-35
+35. When one man’s ox hurts another’s ox and it dies, they shall sell the live ox and divide this money as well as the dead animal equally between them. ^exodus-21-35
 
-36 But if it was known that the ox was previously in the habit of goring and its owner would not watch it, he must make full restitution, an ox for an ox; but the dead animal he may keep. ^exodus-21-36
+36. But if it was known that the ox was previously in the habit of goring and its owner would not watch it, he must make full restitution, an ox for an ox; but the dead animal he may keep. ^exodus-21-36
 
-37 When someone steals an ox or a sheep and slaughters or sells it, he shall restore five oxen for the one ox, and four sheep for the one sheep. ^exodus-21-37
+37. When someone steals an ox or a sheep and slaughters or sells it, he shall restore five oxen for the one ox, and four sheep for the one sheep. ^exodus-21-37
 
 \* (21:1) Ordinances: judicial precedents to be used in settling questions of law and custom. More than half of the civil and religious laws in this collection ([20:22] – [23:33]), designated in [24:7] as “the book of the covenant,” have parallels in the cuneiform laws of the ancient Near East. It is clear that Israel participated in a common legal culture with its neighbors.
 

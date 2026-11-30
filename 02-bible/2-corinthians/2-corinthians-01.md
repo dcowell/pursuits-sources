@@ -22,29 +22,29 @@ description: 2 Corinthians, Chapter 1
 
 **Greeting.**
 
-1 Paul, an apostle of Christ Jesus by the will of God, and Timothy our brother, to the church of God that is in Corinth, with all the holy ones throughout Achaia: ^2-corinthians-01-1
+1. Paul, an apostle of Christ Jesus by the will of God, and Timothy our brother, to the church of God that is in Corinth, with all the holy ones throughout Achaia: ^2-corinthians-01-1
 
-2 grace to you and peace from God our Father and the Lord Jesus Christ. ^2-corinthians-01-2
+2. grace to you and peace from God our Father and the Lord Jesus Christ. ^2-corinthians-01-2
 
 **Thanksgiving.**
 
-3 Blessed be the God and Father of our Lord Jesus Christ, the Father of compassion and God of all encouragement, ^2-corinthians-01-3
+3. Blessed be the God and Father of our Lord Jesus Christ, the Father of compassion and God of all encouragement, ^2-corinthians-01-3
 
-4 who encourages us in our every affliction, so that we may be able to encourage those who are in any affliction with the encouragement with which we ourselves are encouraged by God. ^2-corinthians-01-4
+4. who encourages us in our every affliction, so that we may be able to encourage those who are in any affliction with the encouragement with which we ourselves are encouraged by God. ^2-corinthians-01-4
 
-5 For as Christ’s sufferings overflow to us, so through Christ does our encouragement also overflow. ^2-corinthians-01-5
+5. For as Christ’s sufferings overflow to us, so through Christ does our encouragement also overflow. ^2-corinthians-01-5
 
-6 If we are afflicted, it is for your encouragement and salvation; if we are encouraged, it is for your encouragement, which enables you to endure the same sufferings that we suffer. ^2-corinthians-01-6
+6. If we are afflicted, it is for your encouragement and salvation; if we are encouraged, it is for your encouragement, which enables you to endure the same sufferings that we suffer. ^2-corinthians-01-6
 
-7 Our hope for you is firm, for we know that as you share in the sufferings, you also share in the encouragement. ^2-corinthians-01-7
+7. Our hope for you is firm, for we know that as you share in the sufferings, you also share in the encouragement. ^2-corinthians-01-7
 
-8 We do not want you to be unaware, brothers, of the affliction that came to us in the province of Asia; we were utterly weighed down beyond our strength, so that we despaired even of life. ^2-corinthians-01-8
+8. We do not want you to be unaware, brothers, of the affliction that came to us in the province of Asia; we were utterly weighed down beyond our strength, so that we despaired even of life. ^2-corinthians-01-8
 
-9 Indeed, we had accepted within ourselves the sentence of death, that we might trust not in ourselves but in God who raises the dead. ^2-corinthians-01-9
+9. Indeed, we had accepted within ourselves the sentence of death, that we might trust not in ourselves but in God who raises the dead. ^2-corinthians-01-9
 
-10 He rescued us from such great danger of death, and he will continue to rescue us; in him we have put our hope \[that\] he will also rescue us again, ^2-corinthians-01-10
+10. He rescued us from such great danger of death, and he will continue to rescue us; in him we have put our hope \[that\] he will also rescue us again, ^2-corinthians-01-10
 
-11 as you help us with prayer, so that thanks may be given by many on our behalf for the gift granted us through the prayers of many. ^2-corinthians-01-11
+11. as you help us with prayer, so that thanks may be given by many on our behalf for the gift granted us through the prayers of many. ^2-corinthians-01-11
 
 # Ii. the Crisis Between Paul and the Corinthians
 
@@ -52,33 +52,33 @@ description: 2 Corinthians, Chapter 1
 
 **Paul’s Sincerity and Constancy.**
 
-12 For our boast is this, the testimony of our conscience that we have conducted ourselves in the world, and especially toward you, with the simplicity and sincerity of God, \[and\] not by human wisdom but by the grace of God. ^2-corinthians-01-12
+12. For our boast is this, the testimony of our conscience that we have conducted ourselves in the world, and especially toward you, with the simplicity and sincerity of God, \[and\] not by human wisdom but by the grace of God. ^2-corinthians-01-12
 
-13 For we write you nothing but what you can read and understand, and I hope that you will understand completely, ^2-corinthians-01-13
+13. For we write you nothing but what you can read and understand, and I hope that you will understand completely, ^2-corinthians-01-13
 
-14 as you have come to understand us partially, that we are your boast as you also are ours, on the day of \[our\] Lord Jesus. ^2-corinthians-01-14
+14. as you have come to understand us partially, that we are your boast as you also are ours, on the day of \[our\] Lord Jesus. ^2-corinthians-01-14
 
-15 With this confidence I formerly intended to come to you so that you might receive a double favor, ^2-corinthians-01-15
+15. With this confidence I formerly intended to come to you so that you might receive a double favor, ^2-corinthians-01-15
 
-16 namely, to go by way of you to Macedonia, and then to come to you again on my return from Macedonia, and have you send me on my way to Judea. ^2-corinthians-01-16
+16. namely, to go by way of you to Macedonia, and then to come to you again on my return from Macedonia, and have you send me on my way to Judea. ^2-corinthians-01-16
 
-17 So when I intended this, did I act lightly? Or do I make my plans according to human considerations, so that with me it is “yes, yes” and “no, no”? ^2-corinthians-01-17
+17. So when I intended this, did I act lightly? Or do I make my plans according to human considerations, so that with me it is “yes, yes” and “no, no”? ^2-corinthians-01-17
 
-18 As God is faithful, our word to you is not “yes” and “no.” ^2-corinthians-01-18
+18. As God is faithful, our word to you is not “yes” and “no.” ^2-corinthians-01-18
 
-19 For the Son of God, Jesus Christ, who was proclaimed to you by us, Silvanus and Timothy and me, was not “yes” and “no,” but “yes” has been in him. ^2-corinthians-01-19
+19. For the Son of God, Jesus Christ, who was proclaimed to you by us, Silvanus and Timothy and me, was not “yes” and “no,” but “yes” has been in him. ^2-corinthians-01-19
 
-20 For however many are the promises of God, their Yes is in him; therefore, the Amen from us also goes through him to God for glory. ^2-corinthians-01-20
+20. For however many are the promises of God, their Yes is in him; therefore, the Amen from us also goes through him to God for glory. ^2-corinthians-01-20
 
-21 But the one who gives us security with you in Christ and who anointed us is God; ^2-corinthians-01-21
+21. But the one who gives us security with you in Christ and who anointed us is God; ^2-corinthians-01-21
 
-22 he has also put his seal upon us and given the Spirit in our hearts as a first installment. ^2-corinthians-01-22
+22. he has also put his seal upon us and given the Spirit in our hearts as a first installment. ^2-corinthians-01-22
 
 **Paul’s Change of Plan.**
 
-23 But I call upon God as witness, on my life, that it is to spare you that I have not yet gone to Corinth. ^2-corinthians-01-23
+23. But I call upon God as witness, on my life, that it is to spare you that I have not yet gone to Corinth. ^2-corinthians-01-23
 
-24 Not that we lord it over your faith; rather, we work together for your joy, for you stand firm in the faith. ^2-corinthians-01-24
+24. Not that we lord it over your faith; rather, we work together for your joy, for you stand firm in the faith. ^2-corinthians-01-24
 
 \* (1:1] – [11) The opening follows the usual Pauline form, except that the thanksgiving takes the form of a doxology or glorification of God (([[2-corinthians-01|2 Cor 1]]:3]). This introduces a meditation on the experience of suffering and encouragement shared by Paul and the Corinthians (([[2-corinthians-01|2 Cor 1]]:4] – [7]), drawn, at least in part, from Paul’s reflections on a recent affliction (([[2-corinthians-01|2 Cor 1]]:8] – [10]). The section ends with a modified and delayed allusion to thanksgiving (([[2-corinthians-01|2 Cor 1]]:11]).
 

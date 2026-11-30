@@ -20,47 +20,47 @@ description: Ecclesiastes, Chapter 1
 
 ## Chapter 1
 
-1 The words of David’s son, Qoheleth, king in Jerusalem: ^ecclesiastes-01-1
+1. The words of David’s son, Qoheleth, king in Jerusalem: ^ecclesiastes-01-1
 
-2 Vanity of vanities, says Qoheleth,<br>vanity of vanities! All things are vanity! ^ecclesiastes-01-2
+2. Vanity of vanities, says Qoheleth,<br>vanity of vanities! All things are vanity! ^ecclesiastes-01-2
 
 ### Vanity of Human Toil
 
-3 What profit have we from all the toil<br>which we toil at under the sun? ^ecclesiastes-01-3
+3. What profit have we from all the toil<br>which we toil at under the sun? ^ecclesiastes-01-3
 
-4 One generation departs and another generation comes,<br>but the world forever stays. ^ecclesiastes-01-4
+4. One generation departs and another generation comes,<br>but the world forever stays. ^ecclesiastes-01-4
 
-5 The sun rises and the sun sets;<br>then it presses on to the place where it rises. ^ecclesiastes-01-5
+5. The sun rises and the sun sets;<br>then it presses on to the place where it rises. ^ecclesiastes-01-5
 
-6 Shifting south, then north,<br>back and forth shifts the wind, constantly shifting its course. ^ecclesiastes-01-6
+6. Shifting south, then north,<br>back and forth shifts the wind, constantly shifting its course. ^ecclesiastes-01-6
 
-7 All rivers flow to the sea,<br>yet never does the sea become full.<br>To the place where they flow,<br>the rivers continue to flow. ^ecclesiastes-01-7
+7. All rivers flow to the sea,<br>yet never does the sea become full.<br>To the place where they flow,<br>the rivers continue to flow. ^ecclesiastes-01-7
 
-8 All things are wearisome,<br>too wearisome for words.<br>The eye is not satisfied by seeing<br>nor has the ear enough of hearing. ^ecclesiastes-01-8
+8. All things are wearisome,<br>too wearisome for words.<br>The eye is not satisfied by seeing<br>nor has the ear enough of hearing. ^ecclesiastes-01-8
 
-9 What has been, that will be; what has been done, that will be done. Nothing is new under the sun! ^ecclesiastes-01-9
+9. What has been, that will be; what has been done, that will be done. Nothing is new under the sun! ^ecclesiastes-01-9
 
-10 Even the thing of which we say, “See, this is new!” has already existed in the ages that preceded us. ^ecclesiastes-01-10
+10. Even the thing of which we say, “See, this is new!” has already existed in the ages that preceded us. ^ecclesiastes-01-10
 
-11 There is no remembrance of past generations; nor will future generations be remembered by those who come after them. ^ecclesiastes-01-11
+11. There is no remembrance of past generations; nor will future generations be remembered by those who come after them. ^ecclesiastes-01-11
 
 # I. QOHELETH’S Investigation of Life
 
 **Twofold Introduction.**
 
-12 I, Qoheleth, was king over Israel in Jerusalem, ^ecclesiastes-01-12
+12. I, Qoheleth, was king over Israel in Jerusalem, ^ecclesiastes-01-12
 
-13 and I applied my mind to search and investigate in wisdom all things that are done under the sun.<br>A bad business God has given<br>to human beings to be busied with. ^ecclesiastes-01-13
+13. and I applied my mind to search and investigate in wisdom all things that are done under the sun.<br>A bad business God has given<br>to human beings to be busied with. ^ecclesiastes-01-13
 
-14 I have seen all things that are done under the sun, and behold, all is vanity and a chase after wind. ^ecclesiastes-01-14
+14. I have seen all things that are done under the sun, and behold, all is vanity and a chase after wind. ^ecclesiastes-01-14
 
-15 What is crooked cannot be made straight,<br>and you cannot count what is not there. ^ecclesiastes-01-15
+15. What is crooked cannot be made straight,<br>and you cannot count what is not there. ^ecclesiastes-01-15
 
-16 Though I said to myself, “See, I have greatly increased my wisdom beyond all who were before me in Jerusalem, and my mind has broad experience of wisdom and knowledge,” ^ecclesiastes-01-16
+16. Though I said to myself, “See, I have greatly increased my wisdom beyond all who were before me in Jerusalem, and my mind has broad experience of wisdom and knowledge,” ^ecclesiastes-01-16
 
-17 yet when I applied my mind to know wisdom and knowledge, madness and folly, I learned that this also is a chase after wind. ^ecclesiastes-01-17
+17. yet when I applied my mind to know wisdom and knowledge, madness and folly, I learned that this also is a chase after wind. ^ecclesiastes-01-17
 
-18 For in much wisdom there is much sorrow;<br>whoever increases knowledge increases grief. ^ecclesiastes-01-18
+18. For in much wisdom there is much sorrow;<br>whoever increases knowledge increases grief. ^ecclesiastes-01-18
 
 \* (1]\] David’s son…king in Jerusalem: the intent of the author is to identify himself with Solomon. This is a literary device, by which the author hopes to commend his work to the public under the name of Israel’s most famous sage (see [1 Kgs 5:9] – [14]).
 

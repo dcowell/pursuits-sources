@@ -22,89 +22,89 @@ description: Luke, Chapter 17
 
 **Temptations to Sin.**
 
-1 He said to his disciples, “Things that cause sin will inevitably occur, but woe to the person through whom they occur. ^luke-17-1
+1. He said to his disciples, “Things that cause sin will inevitably occur, but woe to the person through whom they occur. ^luke-17-1
 
-2 It would be better for him if a millstone were put around his neck and he be thrown into the sea than for him to cause one of these little ones to sin. ^luke-17-2
+2. It would be better for him if a millstone were put around his neck and he be thrown into the sea than for him to cause one of these little ones to sin. ^luke-17-2
 
-3 Be on your guard! If your brother sins, rebuke him; and if he repents, forgive him. ^luke-17-3
+3. Be on your guard! If your brother sins, rebuke him; and if he repents, forgive him. ^luke-17-3
 
-4 And if he wrongs you seven times in one day and returns to you seven times saying, ‘I am sorry,’ you should forgive him.” ^luke-17-4
+4. And if he wrongs you seven times in one day and returns to you seven times saying, ‘I am sorry,’ you should forgive him.” ^luke-17-4
 
 **Saying of Faith.**
 
-5 And the apostles said to the Lord, “Increase our faith.” ^luke-17-5
+5. And the apostles said to the Lord, “Increase our faith.” ^luke-17-5
 
-6 The Lord replied, “If you have faith the size of a mustard seed, you would say to \[this\] mulberry tree, ‘Be uprooted and planted in the sea,’ and it would obey you. ^luke-17-6
+6. The Lord replied, “If you have faith the size of a mustard seed, you would say to \[this\] mulberry tree, ‘Be uprooted and planted in the sea,’ and it would obey you. ^luke-17-6
 
 **Attitude of a Servant.**
 
-7 “Who among you would say to your servant who has just come in from plowing or tending sheep in the field, ‘Come here immediately and take your place at table’? ^luke-17-7
+7. “Who among you would say to your servant who has just come in from plowing or tending sheep in the field, ‘Come here immediately and take your place at table’? ^luke-17-7
 
-8 Would he not rather say to him, ‘Prepare something for me to eat. Put on your apron and wait on me while I eat and drink. You may eat and drink when I am finished’? ^luke-17-8
+8. Would he not rather say to him, ‘Prepare something for me to eat. Put on your apron and wait on me while I eat and drink. You may eat and drink when I am finished’? ^luke-17-8
 
-9 Is he grateful to that servant because he did what was commanded? ^luke-17-9
+9. Is he grateful to that servant because he did what was commanded? ^luke-17-9
 
-10 So should it be with you. When you have done all you have been commanded, say, ‘We are unprofitable servants; we have done what we were obliged to do.’” ^luke-17-10
+10. So should it be with you. When you have done all you have been commanded, say, ‘We are unprofitable servants; we have done what we were obliged to do.’” ^luke-17-10
 
 **The Cleansing of Ten Lepers.**
 
-11 As he continued his journey to Jerusalem, he traveled through Samaria and Galilee. ^luke-17-11
+11. As he continued his journey to Jerusalem, he traveled through Samaria and Galilee. ^luke-17-11
 
-12 As he was entering a village, ten lepers met \[him\]. They stood at a distance from him ^luke-17-12
+12. As he was entering a village, ten lepers met \[him\]. They stood at a distance from him ^luke-17-12
 
-13 and raised their voice, saying, “Jesus, Master! Have pity on us!” ^luke-17-13
+13. and raised their voice, saying, “Jesus, Master! Have pity on us!” ^luke-17-13
 
-14 And when he saw them, he said, “Go show yourselves to the priests.” As they were going they were cleansed. ^luke-17-14
+14. And when he saw them, he said, “Go show yourselves to the priests.” As they were going they were cleansed. ^luke-17-14
 
-15 And one of them, realizing he had been healed, returned, glorifying God in a loud voice; ^luke-17-15
+15. And one of them, realizing he had been healed, returned, glorifying God in a loud voice; ^luke-17-15
 
-16 and he fell at the feet of Jesus and thanked him. He was a Samaritan. ^luke-17-16
+16. and he fell at the feet of Jesus and thanked him. He was a Samaritan. ^luke-17-16
 
-17 Jesus said in reply, “Ten were cleansed, were they not? Where are the other nine? ^luke-17-17
+17. Jesus said in reply, “Ten were cleansed, were they not? Where are the other nine? ^luke-17-17
 
-18 Has none but this foreigner returned to give thanks to God?” ^luke-17-18
+18. Has none but this foreigner returned to give thanks to God?” ^luke-17-18
 
-19 Then he said to him, “Stand up and go; your faith has saved you.” ^luke-17-19
+19. Then he said to him, “Stand up and go; your faith has saved you.” ^luke-17-19
 
 **The Coming of the Kingdom of God.**
 
-20 Asked by the Pharisees when the kingdom of God would come, he said in reply, “The coming of the kingdom of God cannot be observed, ^luke-17-20
+20. Asked by the Pharisees when the kingdom of God would come, he said in reply, “The coming of the kingdom of God cannot be observed, ^luke-17-20
 
-21 and no one will announce, ‘Look, here it is,’ or, ‘There it is.’ For behold, the kingdom of God is among you.” ^luke-17-21
+21. and no one will announce, ‘Look, here it is,’ or, ‘There it is.’ For behold, the kingdom of God is among you.” ^luke-17-21
 
 **The Day of the Son of Man.**
 
-22 Then he said to his disciples, “The days will come when you will long to see one of the days of the Son of Man, but you will not see it. ^luke-17-22
+22. Then he said to his disciples, “The days will come when you will long to see one of the days of the Son of Man, but you will not see it. ^luke-17-22
 
-23 There will be those who will say to you, ‘Look, there he is,’ \[or\] ‘Look, here he is.’ Do not go off, do not run in pursuit. ^luke-17-23
+23. There will be those who will say to you, ‘Look, there he is,’ \[or\] ‘Look, here he is.’ Do not go off, do not run in pursuit. ^luke-17-23
 
-24 For just as lightning flashes and lights up the sky from one side to the other, so will the Son of Man be \[in his day\]. ^luke-17-24
+24. For just as lightning flashes and lights up the sky from one side to the other, so will the Son of Man be \[in his day\]. ^luke-17-24
 
-25 But first he must suffer greatly and be rejected by this generation. ^luke-17-25
+25. But first he must suffer greatly and be rejected by this generation. ^luke-17-25
 
-26 As it was in the days of Noah, so it will be in the days of the Son of Man; ^luke-17-26
+26. As it was in the days of Noah, so it will be in the days of the Son of Man; ^luke-17-26
 
-27 they were eating and drinking, marrying and giving in marriage up to the day that Noah entered the ark, and the flood came and destroyed them all. ^luke-17-27
+27. they were eating and drinking, marrying and giving in marriage up to the day that Noah entered the ark, and the flood came and destroyed them all. ^luke-17-27
 
-28 Similarly, as it was in the days of Lot: they were eating, drinking, buying, selling, planting, building; ^luke-17-28
+28. Similarly, as it was in the days of Lot: they were eating, drinking, buying, selling, planting, building; ^luke-17-28
 
-29 on the day when Lot left Sodom, fire and brimstone rained from the sky to destroy them all. ^luke-17-29
+29. on the day when Lot left Sodom, fire and brimstone rained from the sky to destroy them all. ^luke-17-29
 
-30 So it will be on the day the Son of Man is revealed. ^luke-17-30
+30. So it will be on the day the Son of Man is revealed. ^luke-17-30
 
-31 On that day, a person who is on the housetop and whose belongings are in the house must not go down to get them, and likewise a person in the field must not return to what was left behind. ^luke-17-31
+31. On that day, a person who is on the housetop and whose belongings are in the house must not go down to get them, and likewise a person in the field must not return to what was left behind. ^luke-17-31
 
-32 Remember the wife of Lot. ^luke-17-32
+32. Remember the wife of Lot. ^luke-17-32
 
-33 Whoever seeks to preserve his life will lose it, but whoever loses it will save it. ^luke-17-33
+33. Whoever seeks to preserve his life will lose it, but whoever loses it will save it. ^luke-17-33
 
-34 I tell you, on that night there will be two people in one bed; one will be taken, the other left. ^luke-17-34
+34. I tell you, on that night there will be two people in one bed; one will be taken, the other left. ^luke-17-34
 
-35 And there will be two women grinding meal together; one will be taken, the other left.” ^luke-17-35
+35. And there will be two women grinding meal together; one will be taken, the other left.” ^luke-17-35
 
-36 * ^luke-17-36
+36. * ^luke-17-36
 
-37 They said to him in reply, “Where, Lord?” He said to them, “Where the body is, there also the vultures will gather.” ^luke-17-37
+37. They said to him in reply, “Where, Lord?” He said to them, “Where the body is, there also the vultures will gather.” ^luke-17-37
 
 \* (17:3) Be on your guard: the translation takes ([[luke-17|Lk 17]]:3a] as the conclusion to the saying on scandal in ([[luke-17|Lk 17]]:1] – [2]. It is not impossible that it should be taken as the beginning of the saying on forgiveness in ([[luke-17|Lk 17]]:3b] – [4].
 

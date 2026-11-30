@@ -22,149 +22,149 @@ description: 1 Maccabees, Chapter 2
 
 **Mattathias and His Sons.**
 
-1 In those days Mattathias, son of John, son of Simeon, a priest of the family of Joarib, left Jerusalem and settled in Modein. ^1-maccabees-02-1
+1. In those days Mattathias, son of John, son of Simeon, a priest of the family of Joarib, left Jerusalem and settled in Modein. ^1-maccabees-02-1
 
-2 He had five sons: John, who was called Gaddi; ^1-maccabees-02-2
+2. He had five sons: John, who was called Gaddi; ^1-maccabees-02-2
 
-3 Simon, who was called Thassi; ^1-maccabees-02-3
+3. Simon, who was called Thassi; ^1-maccabees-02-3
 
-4 Judas, who was called Maccabeus; ^1-maccabees-02-4
+4. Judas, who was called Maccabeus; ^1-maccabees-02-4
 
-5 Eleazar, who was called Avaran; and Jonathan, who was called Apphus. ^1-maccabees-02-5
+5. Eleazar, who was called Avaran; and Jonathan, who was called Apphus. ^1-maccabees-02-5
 
-6 When he saw the sacrileges that were being committed in Judah and in Jerusalem, ^1-maccabees-02-6
+6. When he saw the sacrileges that were being committed in Judah and in Jerusalem, ^1-maccabees-02-6
 
-7 he said: “Woe is me! Why was I born to see the ruin of my people, the ruin of the holy city— To dwell there as it was given into the hands of enemies, the sanctuary into the hands of strangers? ^1-maccabees-02-7
+7. he said: “Woe is me! Why was I born to see the ruin of my people, the ruin of the holy city— To dwell there as it was given into the hands of enemies, the sanctuary into the hands of strangers? ^1-maccabees-02-7
 
-8 Her temple has become like a man disgraced, ^1-maccabees-02-8
+8. Her temple has become like a man disgraced, ^1-maccabees-02-8
 
-9 her glorious vessels carried off as spoils, Her infants murdered in her streets, her youths by the sword of the enemy. and laid its hand on her spoils? ^1-maccabees-02-9
+9. her glorious vessels carried off as spoils, Her infants murdered in her streets, her youths by the sword of the enemy. and laid its hand on her spoils? ^1-maccabees-02-9
 
-10 What nation has not taken its share of her realm, and laid its hand on her spoils? ^1-maccabees-02-10
+10. What nation has not taken its share of her realm, and laid its hand on her spoils? ^1-maccabees-02-10
 
-11 All her adornment has been taken away. Once free, she has become a slave. ^1-maccabees-02-11
+11. All her adornment has been taken away. Once free, she has become a slave. ^1-maccabees-02-11
 
-12 We see our sanctuary laid waste, our beauty, our glory. The Gentiles have defiled them! ^1-maccabees-02-12
+12. We see our sanctuary laid waste, our beauty, our glory. The Gentiles have defiled them! ^1-maccabees-02-12
 
-13 Why are we still alive?” ^1-maccabees-02-13
+13. Why are we still alive?” ^1-maccabees-02-13
 
-14 Then Mattathias and his sons tore their garments, put on sackcloth, and mourned bitterly. ^1-maccabees-02-14
+14. Then Mattathias and his sons tore their garments, put on sackcloth, and mourned bitterly. ^1-maccabees-02-14
 
 **Pagan Worship Refused and Resisted.**
 
-15 The officers of the king in charge of enforcing the [[apostasy]] came to the city of Modein to make them sacrifice. ^1-maccabees-02-15
+15. The officers of the king in charge of enforcing the [[apostasy]] came to the city of Modein to make them sacrifice. ^1-maccabees-02-15
 
-16 Many of Israel joined them, but Mattathias and his sons drew together. ^1-maccabees-02-16
+16. Many of Israel joined them, but Mattathias and his sons drew together. ^1-maccabees-02-16
 
-17 Then the officers of the king addressed Mattathias: “You are a leader, an honorable and great man in this city, supported by sons and kindred. ^1-maccabees-02-17
+17. Then the officers of the king addressed Mattathias: “You are a leader, an honorable and great man in this city, supported by sons and kindred. ^1-maccabees-02-17
 
-18 Come now, be the first to obey the king’s command, as all the Gentiles and Judeans and those who are left in Jerusalem have done. Then you and your sons shall be numbered among the King’s Friends, and you and your sons shall be honored with silver and gold and many gifts.” ^1-maccabees-02-18
+18. Come now, be the first to obey the king’s command, as all the Gentiles and Judeans and those who are left in Jerusalem have done. Then you and your sons shall be numbered among the King’s Friends, and you and your sons shall be honored with silver and gold and many gifts.” ^1-maccabees-02-18
 
-19 But Mattathias answered in a loud voice: “Although all the Gentiles in the king’s realm obey him, so that they forsake the religion of their ancestors and consent to the king’s orders, ^1-maccabees-02-19
+19. But Mattathias answered in a loud voice: “Although all the Gentiles in the king’s realm obey him, so that they forsake the religion of their ancestors and consent to the king’s orders, ^1-maccabees-02-19
 
-20 yet I and my sons and my kindred will keep to the covenant of our ancestors. ^1-maccabees-02-20
+20. yet I and my sons and my kindred will keep to the covenant of our ancestors. ^1-maccabees-02-20
 
-21 Heaven forbid that we should forsake the law and the commandments. ^1-maccabees-02-21
+21. Heaven forbid that we should forsake the law and the commandments. ^1-maccabees-02-21
 
-22 We will not obey the words of the king by departing from our religion in the slightest degree.” ^1-maccabees-02-22
+22. We will not obey the words of the king by departing from our religion in the slightest degree.” ^1-maccabees-02-22
 
-23 As he finished saying these words, a certain Jew came forward in the sight of all to offer sacrifice on the altar in Modein according to the king’s order. ^1-maccabees-02-23
+23. As he finished saying these words, a certain Jew came forward in the sight of all to offer sacrifice on the altar in Modein according to the king’s order. ^1-maccabees-02-23
 
-24 When Mattathias saw him, he was filled with zeal; his heart was moved and his just fury was aroused; he sprang forward and killed him upon the altar. ^1-maccabees-02-24
+24. When Mattathias saw him, he was filled with zeal; his heart was moved and his just fury was aroused; he sprang forward and killed him upon the altar. ^1-maccabees-02-24
 
-25 At the same time, he also killed the messenger of the king who was forcing them to sacrifice, and he tore down the altar. ^1-maccabees-02-25
+25. At the same time, he also killed the messenger of the king who was forcing them to sacrifice, and he tore down the altar. ^1-maccabees-02-25
 
-26 Thus he showed his zeal for the law, just as Phinehas did with Zimri, son of Salu. ^1-maccabees-02-26
+26. Thus he showed his zeal for the law, just as Phinehas did with Zimri, son of Salu. ^1-maccabees-02-26
 
-27 Then Mattathias cried out in the city, “Let everyone who is zealous for the law and who stands by the covenant follow me!” ^1-maccabees-02-27
+27. Then Mattathias cried out in the city, “Let everyone who is zealous for the law and who stands by the covenant follow me!” ^1-maccabees-02-27
 
-28 Then he and his sons fled to the mountains, leaving behind in the city all their possessions. ^1-maccabees-02-28
+28. Then he and his sons fled to the mountains, leaving behind in the city all their possessions. ^1-maccabees-02-28
 
-29 At that time many who sought righteousness and justice went out into the wilderness to settle there, ^1-maccabees-02-29
+29. At that time many who sought righteousness and justice went out into the wilderness to settle there, ^1-maccabees-02-29
 
-30 they and their children, their wives and their animals, because misfortunes pressed so hard on them. ^1-maccabees-02-30
+30. they and their children, their wives and their animals, because misfortunes pressed so hard on them. ^1-maccabees-02-30
 
-31 It was reported to the officers and soldiers of the king who were in the City of David, in Jerusalem, that those who had flouted the king’s order had gone out to secret refuges in the wilderness. ^1-maccabees-02-31
+31. It was reported to the officers and soldiers of the king who were in the City of David, in Jerusalem, that those who had flouted the king’s order had gone out to secret refuges in the wilderness. ^1-maccabees-02-31
 
-32 Many hurried out after them, and having caught up with them, camped opposite and prepared to attack them on the sabbath. ^1-maccabees-02-32
+32. Many hurried out after them, and having caught up with them, camped opposite and prepared to attack them on the sabbath. ^1-maccabees-02-32
 
-33 The pursuers said to them, “Enough of this! Come out and obey the king’s command, and you will live.” ^1-maccabees-02-33
+33. The pursuers said to them, “Enough of this! Come out and obey the king’s command, and you will live.” ^1-maccabees-02-33
 
-34 But they replied, “We will not come out, nor will we obey the king’s command to profane the sabbath.” ^1-maccabees-02-34
+34. But they replied, “We will not come out, nor will we obey the king’s command to profane the sabbath.” ^1-maccabees-02-34
 
-35 Then the enemy attacked them at once. ^1-maccabees-02-35
+35. Then the enemy attacked them at once. ^1-maccabees-02-35
 
-36 But they did not retaliate; they neither threw stones, nor blocked up their secret refuges. ^1-maccabees-02-36
+36. But they did not retaliate; they neither threw stones, nor blocked up their secret refuges. ^1-maccabees-02-36
 
-37 They said, “Let us all die in innocence; heaven and earth are our witnesses that you destroy us unjustly.” ^1-maccabees-02-37
+37. They said, “Let us all die in innocence; heaven and earth are our witnesses that you destroy us unjustly.” ^1-maccabees-02-37
 
-38 So the officers and soldiers attacked them on the sabbath, and they died with their wives, their children and their animals, to the number of a thousand persons. ^1-maccabees-02-38
+38. So the officers and soldiers attacked them on the sabbath, and they died with their wives, their children and their animals, to the number of a thousand persons. ^1-maccabees-02-38
 
-39 When Mattathias and his friends heard of it, they mourned deeply for them. ^1-maccabees-02-39
+39. When Mattathias and his friends heard of it, they mourned deeply for them. ^1-maccabees-02-39
 
-40 They said to one another, “If we all do as our kindred have done, and do not fight against the Gentiles for our lives and our laws, they will soon destroy us from the earth.” ^1-maccabees-02-40
+40. They said to one another, “If we all do as our kindred have done, and do not fight against the Gentiles for our lives and our laws, they will soon destroy us from the earth.” ^1-maccabees-02-40
 
-41 So on that day they came to this decision: “Let us fight against anyone who attacks us on the sabbath, so that we may not all die as our kindred died in their secret refuges.” ^1-maccabees-02-41
+41. So on that day they came to this decision: “Let us fight against anyone who attacks us on the sabbath, so that we may not all die as our kindred died in their secret refuges.” ^1-maccabees-02-41
 
-42 Then they were joined by a group of Hasideans, mighty warriors of Israel, all of them devoted to the law. ^1-maccabees-02-42
+42. Then they were joined by a group of Hasideans, mighty warriors of Israel, all of them devoted to the law. ^1-maccabees-02-42
 
-43 And all those who were fleeing from the persecutions joined them and supported them. ^1-maccabees-02-43
+43. And all those who were fleeing from the persecutions joined them and supported them. ^1-maccabees-02-43
 
-44 They gathered an army and struck down sinners in their wrath and the lawless in their anger, and the survivors fled to the Gentiles for safety. ^1-maccabees-02-44
+44. They gathered an army and struck down sinners in their wrath and the lawless in their anger, and the survivors fled to the Gentiles for safety. ^1-maccabees-02-44
 
-45 Mattathias and his friends went about and tore down the pagan altars; ^1-maccabees-02-45
+45. Mattathias and his friends went about and tore down the pagan altars; ^1-maccabees-02-45
 
-46 they also forcibly circumcised any uncircumcised boys whom they found in the territory of Israel. ^1-maccabees-02-46
+46. they also forcibly circumcised any uncircumcised boys whom they found in the territory of Israel. ^1-maccabees-02-46
 
-47 They put to flight the arrogant, and the work prospered in their hands. ^1-maccabees-02-47
+47. They put to flight the arrogant, and the work prospered in their hands. ^1-maccabees-02-47
 
-48 They saved the law from the hands of the Gentiles and of the kings and did not let the sinner triumph. ^1-maccabees-02-48
+48. They saved the law from the hands of the Gentiles and of the kings and did not let the sinner triumph. ^1-maccabees-02-48
 
 **Farewell of Mattathias.**
 
-49 When the time came for Mattathias to die, he said to his sons: “Arrogance and scorn have now grown strong; it is a time of disaster and violent wrath. ^1-maccabees-02-49
+49. When the time came for Mattathias to die, he said to his sons: “Arrogance and scorn have now grown strong; it is a time of disaster and violent wrath. ^1-maccabees-02-49
 
-50 Therefore, my children, be zealous for the law and give your lives for the covenant of our ancestors. ^1-maccabees-02-50
+50. Therefore, my children, be zealous for the law and give your lives for the covenant of our ancestors. ^1-maccabees-02-50
 
-51 “Remember the deeds that our ancestors did in their times,<br>and you shall win great honor and an everlasting name. ^1-maccabees-02-51
+51. “Remember the deeds that our ancestors did in their times,<br>and you shall win great honor and an everlasting name. ^1-maccabees-02-51
 
-52 Was not [[abraham|Abraham]] found faithful in trial,<br>and it was credited to him as righteousness? ^1-maccabees-02-52
+52. Was not [[abraham|Abraham]] found faithful in trial,<br>and it was credited to him as righteousness? ^1-maccabees-02-52
 
-53 Joseph, when in distress, kept the commandment,<br>and he became master of Egypt. ^1-maccabees-02-53
+53. Joseph, when in distress, kept the commandment,<br>and he became master of Egypt. ^1-maccabees-02-53
 
-54 Phinehas our ancestor, for his burning zeal,<br>received the covenant of an everlasting priesthood. ^1-maccabees-02-54
+54. Phinehas our ancestor, for his burning zeal,<br>received the covenant of an everlasting priesthood. ^1-maccabees-02-54
 
-55 Joshua, for executing his commission,<br>became a judge in Israel. ^1-maccabees-02-55
+55. Joshua, for executing his commission,<br>became a judge in Israel. ^1-maccabees-02-55
 
-56 Caleb, for bearing witness before the assembly,<br>received an inheritance in the land. ^1-maccabees-02-56
+56. Caleb, for bearing witness before the assembly,<br>received an inheritance in the land. ^1-maccabees-02-56
 
-57 David, for his loyalty,<br>received as a heritage a throne of eternal kingship. ^1-maccabees-02-57
+57. David, for his loyalty,<br>received as a heritage a throne of eternal kingship. ^1-maccabees-02-57
 
-58 Elijah, for his burning zeal for the law,<br>was taken up to heaven. ^1-maccabees-02-58
+58. Elijah, for his burning zeal for the law,<br>was taken up to heaven. ^1-maccabees-02-58
 
-59 Hananiah, Azariah and Mishael, for their faith,<br>were saved from the fire. ^1-maccabees-02-59
+59. Hananiah, Azariah and Mishael, for their faith,<br>were saved from the fire. ^1-maccabees-02-59
 
-60 Daniel, for his innocence,<br>was delivered from the mouths of lions. ^1-maccabees-02-60
+60. Daniel, for his innocence,<br>was delivered from the mouths of lions. ^1-maccabees-02-60
 
-61 And so, consider this from generation to generation,<br>that none who hope in Heaven shall fail in strength. ^1-maccabees-02-61
+61. And so, consider this from generation to generation,<br>that none who hope in Heaven shall fail in strength. ^1-maccabees-02-61
 
-62 Do not fear the words of sinners,<br>for their glory ends in corruption and worms. ^1-maccabees-02-62
+62. Do not fear the words of sinners,<br>for their glory ends in corruption and worms. ^1-maccabees-02-62
 
-63 Today exalted, tomorrow not to be found,<br>they have returned to dust,<br>their schemes have perished. ^1-maccabees-02-63
+63. Today exalted, tomorrow not to be found,<br>they have returned to dust,<br>their schemes have perished. ^1-maccabees-02-63
 
-64 Children! be courageous and strong in keeping the law,<br>for by it you shall be honored. ^1-maccabees-02-64
+64. Children! be courageous and strong in keeping the law,<br>for by it you shall be honored. ^1-maccabees-02-64
 
-65 “Here is your brother Simeon who I know is a wise counselor; listen to him always, and he will be a father to you. ^1-maccabees-02-65
+65. “Here is your brother Simeon who I know is a wise counselor; listen to him always, and he will be a father to you. ^1-maccabees-02-65
 
-66 And Judas Maccabeus, a mighty warrior from his youth, shall be the leader of your army and wage the war against the nations. ^1-maccabees-02-66
+66. And Judas Maccabeus, a mighty warrior from his youth, shall be the leader of your army and wage the war against the nations. ^1-maccabees-02-66
 
-67 Gather about you all who observe the law, and avenge your people. ^1-maccabees-02-67
+67. Gather about you all who observe the law, and avenge your people. ^1-maccabees-02-67
 
-68 Pay back the Gentiles what they deserve, and observe the precepts of the law.” ^1-maccabees-02-68
+68. Pay back the Gentiles what they deserve, and observe the precepts of the law.” ^1-maccabees-02-68
 
-69 Then he blessed them, and he was gathered to his ancestors. ^1-maccabees-02-69
+69. Then he blessed them, and he was gathered to his ancestors. ^1-maccabees-02-69
 
-70 He died in the year one hundred and forty-six, and was buried in the tombs of his ancestors in Modein, and all Israel mourned him greatly. ^1-maccabees-02-70
+70. He died in the year one hundred and forty-six, and was buried in the tombs of his ancestors in Modein, and all Israel mourned him greatly. ^1-maccabees-02-70
 
 ---
 

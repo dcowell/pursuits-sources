@@ -22,63 +22,63 @@ description: Ezekiel, Chapter 24
 
 **Allegory of the Pot.**
 
-1 On the tenth day of the tenth month, in the ninth year, the word of the LORD came to me: ^ezekiel-24-1
+1. On the tenth day of the tenth month, in the ninth year, the word of the LORD came to me: ^ezekiel-24-1
 
-2 Son of man, write down today’s date this very day, for on this very day the king of Babylon lays siege to Jerusalem. ^ezekiel-24-2
+2. Son of man, write down today’s date this very day, for on this very day the king of Babylon lays siege to Jerusalem. ^ezekiel-24-2
 
-3 Propose this parable to the rebellious house and say to them: Thus says the Lord G OD:<br>Put the pot on, put it on!<br>Pour in some water; ^ezekiel-24-3
+3. Propose this parable to the rebellious house and say to them: Thus says the Lord G OD:<br>Put the pot on, put it on!<br>Pour in some water; ^ezekiel-24-3
 
-4 Add to it pieces of meat,<br>all choice pieces;<br>With thigh and shoulder,<br>with choice cuts fill it. ^ezekiel-24-4
+4. Add to it pieces of meat,<br>all choice pieces;<br>With thigh and shoulder,<br>with choice cuts fill it. ^ezekiel-24-4
 
-5 Choose the pick of the flock,<br>then pile logs beneath it;<br>Bring it to a boil,<br>cook all the pieces in it. ^ezekiel-24-5
+5. Choose the pick of the flock,<br>then pile logs beneath it;<br>Bring it to a boil,<br>cook all the pieces in it. ^ezekiel-24-5
 
-6 Therefore thus says the Lord G OD:<br>Woe to the city full of blood!<br>A pot containing filth,<br>whose filth cannot be removed!<br>Take out its pieces one by one,<br>for no lot has fallen on their behalf. ^ezekiel-24-6
+6. Therefore thus says the Lord G OD:<br>Woe to the city full of blood!<br>A pot containing filth,<br>whose filth cannot be removed!<br>Take out its pieces one by one,<br>for no lot has fallen on their behalf. ^ezekiel-24-6
 
-7 For her blood is still in her midst;<br>on a bare rock she left it;<br>She did not pour it on the ground<br>to be covered with dirt. ^ezekiel-24-7
+7. For her blood is still in her midst;<br>on a bare rock she left it;<br>She did not pour it on the ground<br>to be covered with dirt. ^ezekiel-24-7
 
-8 To arouse wrath, to exact vengeance,<br>I have left her blood on bare rock<br>not to be covered. ^ezekiel-24-8
+8. To arouse wrath, to exact vengeance,<br>I have left her blood on bare rock<br>not to be covered. ^ezekiel-24-8
 
-9 Therefore, thus says the Lord G OD:<br>Woe to the city full of blood!<br>I will make the pyre great! ^ezekiel-24-9
+9. Therefore, thus says the Lord G OD:<br>Woe to the city full of blood!<br>I will make the pyre great! ^ezekiel-24-9
 
-10 Pile on the wood, kindle the fire.<br>Cook the meat, stir the spicy mixture,<br>char the bones! ^ezekiel-24-10
+10. Pile on the wood, kindle the fire.<br>Cook the meat, stir the spicy mixture,<br>char the bones! ^ezekiel-24-10
 
-11 Then set it empty on the coals,<br>to heat up until its copper glows,<br>So its impurities melt,<br>its filth disappears. ^ezekiel-24-11
+11. Then set it empty on the coals,<br>to heat up until its copper glows,<br>So its impurities melt,<br>its filth disappears. ^ezekiel-24-11
 
-12 The toil is exhausting,<br>but the great filth will not come out—<br>Filth, even with fire. ^ezekiel-24-12
+12. The toil is exhausting,<br>but the great filth will not come out—<br>Filth, even with fire. ^ezekiel-24-12
 
-13 Even in defiling yourself with depravity<br>I would still have cleansed you,<br>but you would not have your impurity cleansed.<br>You will not be cleansed now<br>until I wreak my fury on you. ^ezekiel-24-13
+13. Even in defiling yourself with depravity<br>I would still have cleansed you,<br>but you would not have your impurity cleansed.<br>You will not be cleansed now<br>until I wreak my fury on you. ^ezekiel-24-13
 
-14 I, the LORD, have spoken;<br>it will happen!<br>I will do it and not hold back!<br>I will not have pity or relent.<br>By your conduct and deeds you shall be judged—<br>oracle of the Lord G OD. ^ezekiel-24-14
+14. I, the LORD, have spoken;<br>it will happen!<br>I will do it and not hold back!<br>I will not have pity or relent.<br>By your conduct and deeds you shall be judged—<br>oracle of the Lord G OD. ^ezekiel-24-14
 
 **Ezekiel as a Sign for the Exiles.**
 
-15 The word of the LORD came to me: ^ezekiel-24-15
+15. The word of the LORD came to me: ^ezekiel-24-15
 
-16 Son of man, with a sudden blow I am taking away from you the delight of your eyes, but do not mourn or weep or shed any tears. ^ezekiel-24-16
+16. Son of man, with a sudden blow I am taking away from you the delight of your eyes, but do not mourn or weep or shed any tears. ^ezekiel-24-16
 
-17 Groan, moan for the dead, but make no public lament; bind on your turban, put your sandals on your feet, but do not cover your beard or eat the bread of mourners. ^ezekiel-24-17
+17. Groan, moan for the dead, but make no public lament; bind on your turban, put your sandals on your feet, but do not cover your beard or eat the bread of mourners. ^ezekiel-24-17
 
-18 I spoke to the people in the morning. In the evening my wife died. The next morning I did as I had been commanded. ^ezekiel-24-18
+18. I spoke to the people in the morning. In the evening my wife died. The next morning I did as I had been commanded. ^ezekiel-24-18
 
-19 Then the people asked me, “Will you not tell us what all these things you are doing mean for us?” ^ezekiel-24-19
+19. Then the people asked me, “Will you not tell us what all these things you are doing mean for us?” ^ezekiel-24-19
 
-20 I said to them, The word of the LORD came to me: ^ezekiel-24-20
+20. I said to them, The word of the LORD came to me: ^ezekiel-24-20
 
-21 Say to the house of Israel: Thus says the Lord G OD: I will now desecrate my sanctuary, the pride of your strength, the delight of your eyes, the concern of your soul. The sons and daughters you left behind shall fall by the sword. ^ezekiel-24-21
+21. Say to the house of Israel: Thus says the Lord G OD: I will now desecrate my sanctuary, the pride of your strength, the delight of your eyes, the concern of your soul. The sons and daughters you left behind shall fall by the sword. ^ezekiel-24-21
 
-22 Then you shall do as I have done, not covering your beards nor eating the bread of mourning. ^ezekiel-24-22
+22. Then you shall do as I have done, not covering your beards nor eating the bread of mourning. ^ezekiel-24-22
 
-23 Your turbans shall remain on your heads, your sandals on your feet. You shall not mourn or weep, but you shall waste away because of your sins and groan to one another. ^ezekiel-24-23
+23. Your turbans shall remain on your heads, your sandals on your feet. You shall not mourn or weep, but you shall waste away because of your sins and groan to one another. ^ezekiel-24-23
 
-24 Ezekiel shall be a sign for you: everything he did, you shall do. When it happens, you shall know that I am the Lord G OD. ^ezekiel-24-24
+24. Ezekiel shall be a sign for you: everything he did, you shall do. When it happens, you shall know that I am the Lord G OD. ^ezekiel-24-24
 
 **End of Ezekiel’s Muteness.**
 
-25 As for you, son of man, truly, on the very day I take away from them their strength, their glorious joy, the delight of their eyes, the desire of their soul, the pride of their hearts, their sons and daughters, ^ezekiel-24-25
+25. As for you, son of man, truly, on the very day I take away from them their strength, their glorious joy, the delight of their eyes, the desire of their soul, the pride of their hearts, their sons and daughters, ^ezekiel-24-25
 
-26 on that day a survivor will come to you so that you may hear it with your own ears. ^ezekiel-24-26
+26. on that day a survivor will come to you so that you may hear it with your own ears. ^ezekiel-24-26
 
-27 On that day, with the survivor, your mouth shall be opened; you shall speak and be mute no longer. You shall be a sign to them, and they shall know that I am the LORD. ^ezekiel-24-27
+27. On that day, with the survivor, your mouth shall be opened; you shall speak and be mute no longer. You shall be a sign to them, and they shall know that I am the LORD. ^ezekiel-24-27
 
 \* (24:1] – [14) As the Babylonian siege of Jerusalem begins (588 B.C.), Ezekiel uses allegory to depict Jerusalem and its over-confident inhabitants as a pot of meat set on the fire for boiling (vv. [3] – [5]; cf. [11:3]) and left there until only burnt bones remain (v. [10]). In vv. [6] – [8], the innocent blood shed by Jerusalem’s inhabitants is the rust that, despite efforts to remove it, coats the interior of the pot filled with meat. Once emptied (v. [8]), the rust-encrusted pot is set on hot coals (v. [11]), but the rust remains (v. [12]). Only the brunt of the Lord’s fury can cleanse Jerusalem of its guilt (vv. [13] – [14]).
 

@@ -18,19 +18,19 @@ description: Psalms, Psalm 120
 
 ## Prayer of a Returned Exile
 
-1 A song of ascents.<br>The LORD answered me<br>when I called in my distress: ^psalm-120-1
+1. A song of ascents.<br>The LORD answered me<br>when I called in my distress: ^psalm-120-1
 
-2 LORD, deliver my soul from lying lips,<br>from a treacherous tongue. ^psalm-120-2
+2. LORD, deliver my soul from lying lips,<br>from a treacherous tongue. ^psalm-120-2
 
-3 What will he inflict on you,<br>O treacherous tongue,<br>and what more besides? ^psalm-120-3
+3. What will he inflict on you,<br>O treacherous tongue,<br>and what more besides? ^psalm-120-3
 
-4 A warrior’s arrows<br>sharpened with coals of brush wood! ^psalm-120-4
+4. A warrior’s arrows<br>sharpened with coals of brush wood! ^psalm-120-4
 
-5 Alas, I am a foreigner in Meshech,<br>I live among the tents of Kedar! ^psalm-120-5
+5. Alas, I am a foreigner in Meshech,<br>I live among the tents of Kedar! ^psalm-120-5
 
-6 Too long do I live<br>among those who hate peace. ^psalm-120-6
+6. Too long do I live<br>among those who hate peace. ^psalm-120-6
 
-7 When I speak of peace,<br>they are for war. ^psalm-120-7
+7. When I speak of peace,<br>they are for war. ^psalm-120-7
 
 \* (Psalm 120) A thanksgiving, reporting divine rescue ([Ps 120:1]) yet with fervent prayer for further protection against lying attackers ([Ps 120:2] – [4]). The psalmist is acutely conscious of living away from God’s own land where divine peace prevails ([Ps 120:5] – [7]).
 

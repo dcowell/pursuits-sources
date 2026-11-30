@@ -20,49 +20,49 @@ description: Habakkuk, Chapter 2
 
 ## Chapter 2
 
-1 I will stand at my guard post,<br>and station myself upon the rampart;<br>I will keep watch to see what he will say to me,<br>and what answer he will give to my complaint. ^habakkuk-02-1
+1. I will stand at my guard post,<br>and station myself upon the rampart;<br>I will keep watch to see what he will say to me,<br>and what answer he will give to my complaint. ^habakkuk-02-1
 
 ### God’s Response
 
-2 Then the LORD answered me and said:<br>Write down the vision;<br>Make it plain upon tablets,<br>so that the one who reads it may run. ^habakkuk-02-2
+2. Then the LORD answered me and said:<br>Write down the vision;<br>Make it plain upon tablets,<br>so that the one who reads it may run. ^habakkuk-02-2
 
-3 For the vision is a witness for the appointed time,<br>a testimony to the end; it will not disappoint.<br>If it delays, wait for it,<br>it will surely come, it will not be late. ^habakkuk-02-3
+3. For the vision is a witness for the appointed time,<br>a testimony to the end; it will not disappoint.<br>If it delays, wait for it,<br>it will surely come, it will not be late. ^habakkuk-02-3
 
-4 See, the rash have no integrity;<br>but the just one who is righteous because of faith shall live. ^habakkuk-02-4
+4. See, the rash have no integrity;<br>but the just one who is righteous because of faith shall live. ^habakkuk-02-4
 
 ### Sayings Against Tyrants
 
-5 Indeed wealth is treacherous;<br>a proud man does not succeed.<br>He who opens wide his throat like Sheol,<br>and is insatiable as death,<br>Who gathers to himself all the nations,<br>and collects for himself all the peoples— ^habakkuk-02-5
+5. Indeed wealth is treacherous;<br>a proud man does not succeed.<br>He who opens wide his throat like Sheol,<br>and is insatiable as death,<br>Who gathers to himself all the nations,<br>and collects for himself all the peoples— ^habakkuk-02-5
 
-6 Shall not all these take up a taunt against him,<br>and make a riddle about him, saying:<br>Ah! you who store up what is not yours<br>—how long can it last!—<br>you who load yourself down with collateral. ^habakkuk-02-6
+6. Shall not all these take up a taunt against him,<br>and make a riddle about him, saying:<br>Ah! you who store up what is not yours<br>—how long can it last!—<br>you who load yourself down with collateral. ^habakkuk-02-6
 
-7 Will your debtors not rise suddenly?<br>Will they not awake, those who make you tremble?<br>You will become their spoil! ^habakkuk-02-7
+7. Will your debtors not rise suddenly?<br>Will they not awake, those who make you tremble?<br>You will become their spoil! ^habakkuk-02-7
 
-8 Because you plundered many nations,<br>the remaining peoples shall plunder you;<br>Because of the shedding of human blood,<br>and violence done to the land,<br>to the city and to all who live in it. ^habakkuk-02-8
+8. Because you plundered many nations,<br>the remaining peoples shall plunder you;<br>Because of the shedding of human blood,<br>and violence done to the land,<br>to the city and to all who live in it. ^habakkuk-02-8
 
-9 Ah! you who pursue evil gain for your household,<br>setting your nest on high<br>to escape the reach of misfortune! ^habakkuk-02-9
+9. Ah! you who pursue evil gain for your household,<br>setting your nest on high<br>to escape the reach of misfortune! ^habakkuk-02-9
 
-10 You have devised shame for your household,<br>cutting off many peoples, forfeiting your own life; ^habakkuk-02-10
+10. You have devised shame for your household,<br>cutting off many peoples, forfeiting your own life; ^habakkuk-02-10
 
-11 For the stone in the wall shall cry out,<br>and the beam in the frame shall answer it! ^habakkuk-02-11
+11. For the stone in the wall shall cry out,<br>and the beam in the frame shall answer it! ^habakkuk-02-11
 
-12 Ah! you who build a city by bloodshed,<br>and who establish a town with injustice! ^habakkuk-02-12
+12. Ah! you who build a city by bloodshed,<br>and who establish a town with injustice! ^habakkuk-02-12
 
-13 Is this not from the LORD of hosts:<br>peoples toil for what the flames consume,<br>and nations grow weary for nothing! ^habakkuk-02-13
+13. Is this not from the LORD of hosts:<br>peoples toil for what the flames consume,<br>and nations grow weary for nothing! ^habakkuk-02-13
 
-14 But the earth shall be filled<br>with the knowledge of the LORD’s glory,<br>just as the water covers the sea. ^habakkuk-02-14
+14. But the earth shall be filled<br>with the knowledge of the LORD’s glory,<br>just as the water covers the sea. ^habakkuk-02-14
 
-15 Ah! you who give your neighbors<br>the cup of your wrath to drink, and make them drunk,<br>until their nakedness is seen! ^habakkuk-02-15
+15. Ah! you who give your neighbors<br>the cup of your wrath to drink, and make them drunk,<br>until their nakedness is seen! ^habakkuk-02-15
 
-16 You are filled with shame instead of glory;<br>drink, you too, and stagger!<br>The cup from the LORD’s right hand shall come around to you,<br>and utter shame shall cover your glory. ^habakkuk-02-16
+16. You are filled with shame instead of glory;<br>drink, you too, and stagger!<br>The cup from the LORD’s right hand shall come around to you,<br>and utter shame shall cover your glory. ^habakkuk-02-16
 
-17 For the violence done to Lebanon shall cover you,<br>and the destruction of the animals shall terrify you;<br>Because of the shedding of human blood,<br>and violence done to the land,<br>to the city and to all who live in it. ^habakkuk-02-17
+17. For the violence done to Lebanon shall cover you,<br>and the destruction of the animals shall terrify you;<br>Because of the shedding of human blood,<br>and violence done to the land,<br>to the city and to all who live in it. ^habakkuk-02-17
 
-18 of what use is the carved image,<br>that its maker should carve it?<br>Or the molten image, the lying oracle,<br>that its very maker should trust in it,<br>and make mute idols? ^habakkuk-02-18
+18. of what use is the carved image,<br>that its maker should carve it?<br>Or the molten image, the lying oracle,<br>that its very maker should trust in it,<br>and make mute idols? ^habakkuk-02-18
 
-19 Ah! you who say to wood, “Awake!”<br>to silent stone, “Arise!”<br>Can any such thing give oracles?<br>It is only overlaid with gold and silver,<br>there is no breath in it at all. ^habakkuk-02-19
+19. Ah! you who say to wood, “Awake!”<br>to silent stone, “Arise!”<br>Can any such thing give oracles?<br>It is only overlaid with gold and silver,<br>there is no breath in it at all. ^habakkuk-02-19
 
-20 But the LORD is in his holy temple;<br>silence before him, all the earth! ^habakkuk-02-20
+20. But the LORD is in his holy temple;<br>silence before him, all the earth! ^habakkuk-02-20
 
 \* (2:2) Write down the vision: the vision is written down for two reasons: so that a herald may carry and proclaim its contents to the people, and so that the reception of the vision and its truth can be verified by its fulfillment (v. [3]).
 

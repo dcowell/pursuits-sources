@@ -22,97 +22,97 @@ description: Acts of the Apostles, Chapter 15
 
 **Council of Jerusalem.**
 
-1 Some who had come down from Judea were instructing the brothers, “Unless you are circumcised according to the Mosaic practice, you cannot be saved.” ^acts-of-the-apostles-15-1
+1. Some who had come down from Judea were instructing the brothers, “Unless you are circumcised according to the Mosaic practice, you cannot be saved.” ^acts-of-the-apostles-15-1
 
-2 Because there arose no little dissension and debate by Paul and Barnabas with them, it was decided that Paul, Barnabas, and some of the others should go up to Jerusalem to the apostles and presbyters about this question. ^acts-of-the-apostles-15-2
+2. Because there arose no little dissension and debate by Paul and Barnabas with them, it was decided that Paul, Barnabas, and some of the others should go up to Jerusalem to the apostles and presbyters about this question. ^acts-of-the-apostles-15-2
 
-3 They were sent on their journey by the church, and passed through Phoenicia and Samaria telling of the conversion of the Gentiles, and brought great joy to all the brothers. ^acts-of-the-apostles-15-3
+3. They were sent on their journey by the church, and passed through Phoenicia and Samaria telling of the conversion of the Gentiles, and brought great joy to all the brothers. ^acts-of-the-apostles-15-3
 
-4 When they arrived in Jerusalem, they were welcomed by the church, as well as by the apostles and the presbyters, and they reported what God had done with them. ^acts-of-the-apostles-15-4
+4. When they arrived in Jerusalem, they were welcomed by the church, as well as by the apostles and the presbyters, and they reported what God had done with them. ^acts-of-the-apostles-15-4
 
-5 But some from the party of the Pharisees who had become believers stood up and said, “It is necessary to circumcise them and direct them to observe the Mosaic law.” ^acts-of-the-apostles-15-5
+5. But some from the party of the Pharisees who had become believers stood up and said, “It is necessary to circumcise them and direct them to observe the Mosaic law.” ^acts-of-the-apostles-15-5
 
-6 The apostles and the presbyters met together to see about this matter. ^acts-of-the-apostles-15-6
+6. The apostles and the presbyters met together to see about this matter. ^acts-of-the-apostles-15-6
 
-7 After much debate had taken place, Peter got up and said to them, “My brothers, you are well aware that from early days God made his choice among you that through my mouth the Gentiles would hear the word of the gospel and believe. ^acts-of-the-apostles-15-7
+7. After much debate had taken place, Peter got up and said to them, “My brothers, you are well aware that from early days God made his choice among you that through my mouth the Gentiles would hear the word of the gospel and believe. ^acts-of-the-apostles-15-7
 
-8 And God, who knows the heart, bore witness by granting them the holy Spirit just as he did us. ^acts-of-the-apostles-15-8
+8. And God, who knows the heart, bore witness by granting them the holy Spirit just as he did us. ^acts-of-the-apostles-15-8
 
-9 He made no distinction between us and them, for by faith he purified their hearts. ^acts-of-the-apostles-15-9
+9. He made no distinction between us and them, for by faith he purified their hearts. ^acts-of-the-apostles-15-9
 
-10 Why, then, are you now putting God to the test by placing on the shoulders of the disciples a yoke that neither our ancestors nor we have been able to bear? ^acts-of-the-apostles-15-10
+10. Why, then, are you now putting God to the test by placing on the shoulders of the disciples a yoke that neither our ancestors nor we have been able to bear? ^acts-of-the-apostles-15-10
 
-11 On the contrary, we believe that we are saved through the grace of the Lord Jesus, in the same way as they.” ^acts-of-the-apostles-15-11
+11. On the contrary, we believe that we are saved through the grace of the Lord Jesus, in the same way as they.” ^acts-of-the-apostles-15-11
 
-12 The whole assembly fell silent, and they listened while Paul and Barnabas described the signs and wonders God had worked among the Gentiles through them. ^acts-of-the-apostles-15-12
+12. The whole assembly fell silent, and they listened while Paul and Barnabas described the signs and wonders God had worked among the Gentiles through them. ^acts-of-the-apostles-15-12
 
 **James on Dietary Law.**
 
-13 After they had fallen silent, James responded, “My brothers, listen to me. ^acts-of-the-apostles-15-13
+13. After they had fallen silent, James responded, “My brothers, listen to me. ^acts-of-the-apostles-15-13
 
-14 Symeon has described how God first concerned himself with acquiring from among the Gentiles a people for his name. ^acts-of-the-apostles-15-14
+14. Symeon has described how God first concerned himself with acquiring from among the Gentiles a people for his name. ^acts-of-the-apostles-15-14
 
-15 The words of the prophets agree with this, as is written: ^acts-of-the-apostles-15-15
+15. The words of the prophets agree with this, as is written: ^acts-of-the-apostles-15-15
 
-16 ‘After this I shall return and rebuild the fallen hut of David; from its ruins I shall rebuild it and raise it up again, ^acts-of-the-apostles-15-16
+16. ‘After this I shall return and rebuild the fallen hut of David; from its ruins I shall rebuild it and raise it up again, ^acts-of-the-apostles-15-16
 
-17 so that the rest of humanity may seek out the Lord, even all the Gentiles on whom my name is invoked. Thus says the Lord who accomplishes these things, ^acts-of-the-apostles-15-17
+17. so that the rest of humanity may seek out the Lord, even all the Gentiles on whom my name is invoked. Thus says the Lord who accomplishes these things, ^acts-of-the-apostles-15-17
 
-18 known from of old.’ ^acts-of-the-apostles-15-18
+18. known from of old.’ ^acts-of-the-apostles-15-18
 
-19 It is my judgment, therefore, that we ought to stop troubling the Gentiles who turn to God, ^acts-of-the-apostles-15-19
+19. It is my judgment, therefore, that we ought to stop troubling the Gentiles who turn to God, ^acts-of-the-apostles-15-19
 
-20 but tell them by letter to avoid pollution from idols, unlawful marriage, the meat of strangled animals, and blood. ^acts-of-the-apostles-15-20
+20. but tell them by letter to avoid pollution from idols, unlawful marriage, the meat of strangled animals, and blood. ^acts-of-the-apostles-15-20
 
-21 For Moses, for generations now, has had those who proclaim him in every town, as he has been read in the synagogues every sabbath.” ^acts-of-the-apostles-15-21
+21. For Moses, for generations now, has had those who proclaim him in every town, as he has been read in the synagogues every sabbath.” ^acts-of-the-apostles-15-21
 
 **Letter of the Apostles.**
 
-22 Then the apostles and presbyters, in agreement with the whole church, decided to choose representatives and to send them to Antioch with Paul and Barnabas. The ones chosen were Judas, who was called Barsabbas, and Silas, leaders among the brothers. ^acts-of-the-apostles-15-22
+22. Then the apostles and presbyters, in agreement with the whole church, decided to choose representatives and to send them to Antioch with Paul and Barnabas. The ones chosen were Judas, who was called Barsabbas, and Silas, leaders among the brothers. ^acts-of-the-apostles-15-22
 
-23 This is the letter delivered by them: “The apostles and the presbyters, your brothers, to the brothers in Antioch, Syria, and Cilicia of Gentile origin: greetings. ^acts-of-the-apostles-15-23
+23. This is the letter delivered by them: “The apostles and the presbyters, your brothers, to the brothers in Antioch, Syria, and Cilicia of Gentile origin: greetings. ^acts-of-the-apostles-15-23
 
-24 Since we have heard that some of our number \[who went out\] without any mandate from us have upset you with their teachings and disturbed your peace of mind, ^acts-of-the-apostles-15-24
+24. Since we have heard that some of our number \[who went out\] without any mandate from us have upset you with their teachings and disturbed your peace of mind, ^acts-of-the-apostles-15-24
 
-25 we have with one accord decided to choose representatives and to send them to you along with our beloved Barnabas and Paul, ^acts-of-the-apostles-15-25
+25. we have with one accord decided to choose representatives and to send them to you along with our beloved Barnabas and Paul, ^acts-of-the-apostles-15-25
 
-26 who have dedicated their lives to the name of our Lord Jesus Christ. ^acts-of-the-apostles-15-26
+26. who have dedicated their lives to the name of our Lord Jesus Christ. ^acts-of-the-apostles-15-26
 
-27 So we are sending Judas and Silas who will also convey this same message by word of mouth: ^acts-of-the-apostles-15-27
+27. So we are sending Judas and Silas who will also convey this same message by word of mouth: ^acts-of-the-apostles-15-27
 
-28 ‘It is the decision of the holy Spirit and of us not to place on you any burden beyond these necessities, ^acts-of-the-apostles-15-28
+28. ‘It is the decision of the holy Spirit and of us not to place on you any burden beyond these necessities, ^acts-of-the-apostles-15-28
 
-29 namely, to abstain from meat sacrificed to idols, from blood, from meats of strangled animals, and from unlawful marriage. If you keep free of these, you will be doing what is right. Farewell.’” ^acts-of-the-apostles-15-29
+29. namely, to abstain from meat sacrificed to idols, from blood, from meats of strangled animals, and from unlawful marriage. If you keep free of these, you will be doing what is right. Farewell.’” ^acts-of-the-apostles-15-29
 
 **Delegates at Antioch.**
 
-30 And so they were sent on their journey. Upon their arrival in Antioch they called the assembly together and delivered the letter. ^acts-of-the-apostles-15-30
+30. And so they were sent on their journey. Upon their arrival in Antioch they called the assembly together and delivered the letter. ^acts-of-the-apostles-15-30
 
-31 When the people read it, they were delighted with the exhortation. ^acts-of-the-apostles-15-31
+31. When the people read it, they were delighted with the exhortation. ^acts-of-the-apostles-15-31
 
-32 Judas and Silas, who were themselves prophets, exhorted and strengthened the brothers with many words. ^acts-of-the-apostles-15-32
+32. Judas and Silas, who were themselves prophets, exhorted and strengthened the brothers with many words. ^acts-of-the-apostles-15-32
 
-33 After they had spent some time there, they were sent off with greetings of peace from the brothers to those who had commissioned them. ^acts-of-the-apostles-15-33
+33. After they had spent some time there, they were sent off with greetings of peace from the brothers to those who had commissioned them. ^acts-of-the-apostles-15-33
 
-34 * ^acts-of-the-apostles-15-34
+34. * ^acts-of-the-apostles-15-34
 
-35 But Paul and Barnabas remained in Antioch, teaching and proclaiming with many others the word of the Lord. ^acts-of-the-apostles-15-35
+35. But Paul and Barnabas remained in Antioch, teaching and proclaiming with many others the word of the Lord. ^acts-of-the-apostles-15-35
 
 # V. the Mission of Paul to the Ends of the Earth
 
 **Paul and Barnabas Separate.**
 
-36 After some time, Paul said to Barnabas, “Come, let us make a return visit to see how the brothers are getting on in all the cities where we proclaimed the word of the Lord.” ^acts-of-the-apostles-15-36
+36. After some time, Paul said to Barnabas, “Come, let us make a return visit to see how the brothers are getting on in all the cities where we proclaimed the word of the Lord.” ^acts-of-the-apostles-15-36
 
-37 Barnabas wanted to take with them also John, who was called Mark, ^acts-of-the-apostles-15-37
+37. Barnabas wanted to take with them also John, who was called Mark, ^acts-of-the-apostles-15-37
 
-38 but Paul insisted that they should not take with them someone who had deserted them at Pamphylia and who had not continued with them in their work. ^acts-of-the-apostles-15-38
+38. but Paul insisted that they should not take with them someone who had deserted them at Pamphylia and who had not continued with them in their work. ^acts-of-the-apostles-15-38
 
-39 So sharp was their disagreement that they separated. Barnabas took Mark and sailed to Cyprus. ^acts-of-the-apostles-15-39
+39. So sharp was their disagreement that they separated. Barnabas took Mark and sailed to Cyprus. ^acts-of-the-apostles-15-39
 
-40 But Paul chose Silas and departed after being commended by the brothers to the grace of the Lord. ^acts-of-the-apostles-15-40
+40. But Paul chose Silas and departed after being commended by the brothers to the grace of the Lord. ^acts-of-the-apostles-15-40
 
-41 He traveled through Syria and Cilicia bringing strength to the churches. ^acts-of-the-apostles-15-41
+41. He traveled through Syria and Cilicia bringing strength to the churches. ^acts-of-the-apostles-15-41
 
 \* \[[15:1] – [35]\] The Jerusalem “Council” marks the official rejection of the rigid view that Gentile converts were obliged to observe the Mosaic law completely. From here to the end of Acts, Paul and the Gentile mission become the focus of Luke’s writing.
 

@@ -20,23 +20,23 @@ description: Baruch, Chapter 5
 
 ## Chapter 5
 
-1 Jerusalem, take off your robe of mourning and misery;<br>put on forever the splendor of glory from God: ^baruch-05-1
+1. Jerusalem, take off your robe of mourning and misery;<br>put on forever the splendor of glory from God: ^baruch-05-1
 
-2 Wrapped in the mantle of justice from God,<br>place on your head the diadem<br>of the glory of the Eternal One. ^baruch-05-2
+2. Wrapped in the mantle of justice from God,<br>place on your head the diadem<br>of the glory of the Eternal One. ^baruch-05-2
 
-3 For God will show your splendor to all under the heavens; ^baruch-05-3
+3. For God will show your splendor to all under the heavens; ^baruch-05-3
 
-4 you will be named by God forever:<br>the peace of justice, the glory of God’s worship. ^baruch-05-4
+4. you will be named by God forever:<br>the peace of justice, the glory of God’s worship. ^baruch-05-4
 
-5 Rise up, Jerusalem! stand upon the heights;<br>look to the east and see your children<br>Gathered from east to west<br>at the word of the Holy One,<br>rejoicing that they are remembered by God. ^baruch-05-5
+5. Rise up, Jerusalem! stand upon the heights;<br>look to the east and see your children<br>Gathered from east to west<br>at the word of the Holy One,<br>rejoicing that they are remembered by God. ^baruch-05-5
 
-6 Led away on foot by their enemies they left you:<br>but God will bring them back to you<br>carried high in glory as on royal thrones. ^baruch-05-6
+6. Led away on foot by their enemies they left you:<br>but God will bring them back to you<br>carried high in glory as on royal thrones. ^baruch-05-6
 
-7 For God has commanded<br>that every lofty mountain<br>and the age-old hills be made low,<br>That the valleys be filled to make level ground,<br>that Israel may advance securely in the glory of God. ^baruch-05-7
+7. For God has commanded<br>that every lofty mountain<br>and the age-old hills be made low,<br>That the valleys be filled to make level ground,<br>that Israel may advance securely in the glory of God. ^baruch-05-7
 
-8 The forests and every kind of fragrant tree<br>have overshadowed Israel at God’s command; ^baruch-05-8
+8. The forests and every kind of fragrant tree<br>have overshadowed Israel at God’s command; ^baruch-05-8
 
-9 For God is leading Israel in joy<br>by the light of his glory,<br>with the mercy and justice that are his. ^baruch-05-9
+9. For God is leading Israel in joy<br>by the light of his glory,<br>with the mercy and justice that are his. ^baruch-05-9
 
 a. \[[5:1]\] [Is 52:1].
 

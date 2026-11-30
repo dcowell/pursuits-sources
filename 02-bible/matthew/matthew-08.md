@@ -22,85 +22,85 @@ description: Matthew, Chapter 8
 
 **The Cleansing of a Leper.**
 
-1 When Jesus came down from the mountain, great crowds followed him. ^matthew-08-1
+1. When Jesus came down from the mountain, great crowds followed him. ^matthew-08-1
 
-2 And then a leper approached, did him homage, and said, “Lord, if you wish, you can make me clean.” ^matthew-08-2
+2. And then a leper approached, did him homage, and said, “Lord, if you wish, you can make me clean.” ^matthew-08-2
 
-3 He stretched out his hand, touched him, and said, “I will do it. Be made clean.” His leprosy was cleansed immediately. ^matthew-08-3
+3. He stretched out his hand, touched him, and said, “I will do it. Be made clean.” His leprosy was cleansed immediately. ^matthew-08-3
 
-4 Then Jesus said to him, “See that you tell no one, but go show yourself to the priest, and offer the gift that Moses prescribed; that will be proof for them.” ^matthew-08-4
+4. Then Jesus said to him, “See that you tell no one, but go show yourself to the priest, and offer the gift that Moses prescribed; that will be proof for them.” ^matthew-08-4
 
 **The Healing of a Centurion’s Servant.**
 
-5 When he entered Capernaum, a centurion approached him and appealed to him, ^matthew-08-5
+5. When he entered Capernaum, a centurion approached him and appealed to him, ^matthew-08-5
 
-6 saying, “Lord, my servant is lying at home paralyzed, suffering dreadfully.” ^matthew-08-6
+6. saying, “Lord, my servant is lying at home paralyzed, suffering dreadfully.” ^matthew-08-6
 
-7 He said to him, “I will come and cure him.” ^matthew-08-7
+7. He said to him, “I will come and cure him.” ^matthew-08-7
 
-8 The centurion said in reply, “Lord, I am not worthy to have you enter under my roof; only say the word and my servant will be healed. ^matthew-08-8
+8. The centurion said in reply, “Lord, I am not worthy to have you enter under my roof; only say the word and my servant will be healed. ^matthew-08-8
 
-9 For I too am a person subject to authority, with soldiers subject to me. And I say to one, ‘Go,’ and he goes; and to another, ‘Come here,’ and he comes; and to my slave, ‘Do this,’ and he does it.” ^matthew-08-9
+9. For I too am a person subject to authority, with soldiers subject to me. And I say to one, ‘Go,’ and he goes; and to another, ‘Come here,’ and he comes; and to my slave, ‘Do this,’ and he does it.” ^matthew-08-9
 
-10 When Jesus heard this, he was amazed and said to those following him, “Amen, I say to you, in no one in Israel have I found such faith. ^matthew-08-10
+10. When Jesus heard this, he was amazed and said to those following him, “Amen, I say to you, in no one in Israel have I found such faith. ^matthew-08-10
 
-11 I say to you, many will come from the east and the west, and will recline with [[abraham|Abraham]], Isaac, and Jacob at the banquet in the kingdom of heaven, ^matthew-08-11
+11. I say to you, many will come from the east and the west, and will recline with [[abraham|Abraham]], Isaac, and Jacob at the banquet in the kingdom of heaven, ^matthew-08-11
 
-12 but the children of the kingdom will be driven out into the outer darkness, where there will be wailing and grinding of teeth.” ^matthew-08-12
+12. but the children of the kingdom will be driven out into the outer darkness, where there will be wailing and grinding of teeth.” ^matthew-08-12
 
-13 And Jesus said to the centurion, “You may go; as you have believed, let it be done for you.” And at that very hour \[his\] servant was healed. ^matthew-08-13
+13. And Jesus said to the centurion, “You may go; as you have believed, let it be done for you.” And at that very hour \[his\] servant was healed. ^matthew-08-13
 
 **The Cure of Peter’s Mother-in-Law.**
 
-14 Jesus entered the house of Peter, and saw his mother-in-law lying in bed with a fever. ^matthew-08-14
+14. Jesus entered the house of Peter, and saw his mother-in-law lying in bed with a fever. ^matthew-08-14
 
-15 He touched her hand, the fever left her, and she rose and waited on him. ^matthew-08-15
+15. He touched her hand, the fever left her, and she rose and waited on him. ^matthew-08-15
 
 **Other Healings.**
 
-16 When it was evening, they brought him many who were possessed by demons, and he drove out the spirits by a word and cured all the sick, ^matthew-08-16
+16. When it was evening, they brought him many who were possessed by demons, and he drove out the spirits by a word and cured all the sick, ^matthew-08-16
 
-17 to fulfill what had been said by Isaiah the prophet:<br>“He took away our infirmities<br>and bore our diseases.” ^matthew-08-17
+17. to fulfill what had been said by Isaiah the prophet:<br>“He took away our infirmities<br>and bore our diseases.” ^matthew-08-17
 
 **The Would-be Followers of Jesus.**
 
-18 When Jesus saw a crowd around him, he gave orders to cross to the other side. ^matthew-08-18
+18. When Jesus saw a crowd around him, he gave orders to cross to the other side. ^matthew-08-18
 
-19 A scribe approached and said to him, “Teacher, I will follow you wherever you go.” ^matthew-08-19
+19. A scribe approached and said to him, “Teacher, I will follow you wherever you go.” ^matthew-08-19
 
-20 Jesus answered him, “Foxes have dens and birds of the sky have nests, but the Son of Man has nowhere to rest his head.” ^matthew-08-20
+20. Jesus answered him, “Foxes have dens and birds of the sky have nests, but the Son of Man has nowhere to rest his head.” ^matthew-08-20
 
-21 Another of \[his\] disciples said to him, “Lord, let me go first and bury my father.” ^matthew-08-21
+21. Another of \[his\] disciples said to him, “Lord, let me go first and bury my father.” ^matthew-08-21
 
-22 But Jesus answered him, “Follow me, and let the dead bury their dead.” ^matthew-08-22
+22. But Jesus answered him, “Follow me, and let the dead bury their dead.” ^matthew-08-22
 
 **The Calming of the Storm at Sea.**
 
-23 He got into a boat and his disciples followed him. ^matthew-08-23
+23. He got into a boat and his disciples followed him. ^matthew-08-23
 
-24 Suddenly a violent storm came up on the sea, so that the boat was being swamped by waves; but he was asleep. ^matthew-08-24
+24. Suddenly a violent storm came up on the sea, so that the boat was being swamped by waves; but he was asleep. ^matthew-08-24
 
-25 They came and woke him, saying, “Lord, save us! We are perishing!” ^matthew-08-25
+25. They came and woke him, saying, “Lord, save us! We are perishing!” ^matthew-08-25
 
-26 He said to them, “Why are you terrified, O you of little faith?” Then he got up, rebuked the winds and the sea, and there was great calm. ^matthew-08-26
+26. He said to them, “Why are you terrified, O you of little faith?” Then he got up, rebuked the winds and the sea, and there was great calm. ^matthew-08-26
 
-27 The men were amazed and said, “What sort of man is this, whom even the winds and the sea obey?” ^matthew-08-27
+27. The men were amazed and said, “What sort of man is this, whom even the winds and the sea obey?” ^matthew-08-27
 
 **The Healing of the Gadarene Demoniacs.**
 
-28 When he came to the other side, to the territory of the Gadarenes, two demoniacs who were coming from the tombs met him. They were so savage that no one could travel by that road. ^matthew-08-28
+28. When he came to the other side, to the territory of the Gadarenes, two demoniacs who were coming from the tombs met him. They were so savage that no one could travel by that road. ^matthew-08-28
 
-29 They cried out, “What have you to do with us, Son of God? Have you come here to torment us before the appointed time?” ^matthew-08-29
+29. They cried out, “What have you to do with us, Son of God? Have you come here to torment us before the appointed time?” ^matthew-08-29
 
-30 Some distance away a herd of many swine was feeding. ^matthew-08-30
+30. Some distance away a herd of many swine was feeding. ^matthew-08-30
 
-31 The demons pleaded with him, “If you drive us out, send us into the herd of swine.” ^matthew-08-31
+31. The demons pleaded with him, “If you drive us out, send us into the herd of swine.” ^matthew-08-31
 
-32 And he said to them, “Go then!” They came out and entered the swine, and the whole herd rushed down the steep bank into the sea where they drowned. ^matthew-08-32
+32. And he said to them, “Go then!” They came out and entered the swine, and the whole herd rushed down the steep bank into the sea where they drowned. ^matthew-08-32
 
-33 The swineherds ran away, and when they came to the town they reported everything, including what had happened to the demoniacs. ^matthew-08-33
+33. The swineherds ran away, and when they came to the town they reported everything, including what had happened to the demoniacs. ^matthew-08-33
 
-34 Thereupon the whole town came out to meet Jesus, and when they saw him they begged him to leave their district. ^matthew-08-34
+34. Thereupon the whole town came out to meet Jesus, and when they saw him they begged him to leave their district. ^matthew-08-34
 
 \* (8:1] – [9:38) This narrative section of the second book of the gospel is composed of nine miracle stories, most of which are found in Mark, although Matthew does not follow the Marcan order and abbreviates the stories radically. The stories are arranged in three groups of three, each group followed by a section composed principally of sayings of Jesus about discipleship. ([[matthew-09|Mt 9]]:35] is an almost verbatim repetition of ([[matthew-04|Mt 4]]:23]. Each speaks of Jesus’ teaching, preaching, and healing. The teaching and preaching form the content of [Mt 5] – [7]; the healing, that of [Mt 8] – [9]. Some scholars speak of a portrayal of Jesus as “Messiah of the Word” in [Mt 5] – [7] and “Messiah of the Deed” in [Mt 8] – [9]. That is accurate so far as it goes, but there is also a strong emphasis on discipleship in [Mt 8] – [9]; these chapters have not only christological but ecclesiological import.
 

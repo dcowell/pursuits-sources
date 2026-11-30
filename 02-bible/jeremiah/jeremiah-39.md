@@ -22,45 +22,45 @@ description: Jeremiah, Chapter 39
 
 **The Capture of Jerusalem.**When Jerusalem was taken,
 
-1 in the ninth year of Zedekiah, king of Judah, in the tenth month, Nebuchadnezzar, king of Babylon, and all his army marched against Jerusalem and placed it under siege. ^jeremiah-39-1
+1. in the ninth year of Zedekiah, king of Judah, in the tenth month, Nebuchadnezzar, king of Babylon, and all his army marched against Jerusalem and placed it under siege. ^jeremiah-39-1
 
-2 In the eleventh year of Zedekiah, on the ninth day of the fourth month, the city wall was breached. ^jeremiah-39-2
+2. In the eleventh year of Zedekiah, on the ninth day of the fourth month, the city wall was breached. ^jeremiah-39-2
 
-3 All the princes of the king of Babylon came and took their seats at the middle gate: Nergal-sharezer of Simmagir, a chief officer; Nebushazban, a high dignitary; and all the rest of the princes of the king of Babylon.* ^jeremiah-39-3
+3. All the princes of the king of Babylon came and took their seats at the middle gate: Nergal-sharezer of Simmagir, a chief officer; Nebushazban, a high dignitary; and all the rest of the princes of the king of Babylon.* ^jeremiah-39-3
 
-4 When Zedekiah, king of Judah, and all his warriors saw this, they fled, leaving the city at night by way of the king’s garden, through a gate between the two walls. He went in the direction of the Arabah, ^jeremiah-39-4
+4. When Zedekiah, king of Judah, and all his warriors saw this, they fled, leaving the city at night by way of the king’s garden, through a gate between the two walls. He went in the direction of the Arabah, ^jeremiah-39-4
 
-5 but the Chaldean army pursued them; they caught up with Zedekiah in the wilderness near Jericho and took him prisoner. They brought him to Nebuchadnezzar, king of Babylon, in Riblah, in the land of Hamath, and he pronounced sentence upon him. ^jeremiah-39-5
+5. but the Chaldean army pursued them; they caught up with Zedekiah in the wilderness near Jericho and took him prisoner. They brought him to Nebuchadnezzar, king of Babylon, in Riblah, in the land of Hamath, and he pronounced sentence upon him. ^jeremiah-39-5
 
-6 The king of Babylon executed the sons of Zedekiah at Riblah before his very eyes; the king of Babylon also executed all the nobles of Judah. ^jeremiah-39-6
+6. The king of Babylon executed the sons of Zedekiah at Riblah before his very eyes; the king of Babylon also executed all the nobles of Judah. ^jeremiah-39-6
 
-7 He then blinded Zedekiah and bound him in chains to bring him to Babylon. ^jeremiah-39-7
+7. He then blinded Zedekiah and bound him in chains to bring him to Babylon. ^jeremiah-39-7
 
-8 The Chaldeans set fire to the king’s house and the houses of the people and tore down the walls of Jerusalem. ^jeremiah-39-8
+8. The Chaldeans set fire to the king’s house and the houses of the people and tore down the walls of Jerusalem. ^jeremiah-39-8
 
-9 Nebuzaradan, captain of the bodyguard, deported to Babylon the rest of the people left in the city, those who had deserted to him, and the rest of the workers. ^jeremiah-39-9
+9. Nebuzaradan, captain of the bodyguard, deported to Babylon the rest of the people left in the city, those who had deserted to him, and the rest of the workers. ^jeremiah-39-9
 
-10 But Nebuzaradan, captain of the bodyguard, left in the land of Judah some of the poor who had nothing and at the same time gave them vineyards and farms. ^jeremiah-39-10
+10. But Nebuzaradan, captain of the bodyguard, left in the land of Judah some of the poor who had nothing and at the same time gave them vineyards and farms. ^jeremiah-39-10
 
 **Jeremiah Released to Gedaliah’s Custody.**
 
-11 Concerning Jeremiah, Nebuchadnezzar, king of Babylon, gave these orders through Nebuzaradan, captain of the bodyguard: ^jeremiah-39-11
+11. Concerning Jeremiah, Nebuchadnezzar, king of Babylon, gave these orders through Nebuzaradan, captain of the bodyguard: ^jeremiah-39-11
 
-12 “Take him and look after him; do not let anything happen to him. Whatever he may ask, you must do for him.” ^jeremiah-39-12
+12. “Take him and look after him; do not let anything happen to him. Whatever he may ask, you must do for him.” ^jeremiah-39-12
 
-13 Thereupon Nebuzaradan, captain of the bodyguard, and Nebushazban, a high dignitary, and Nergal-sharezer, a chief officer, and all the nobles of the king of Babylon, ^jeremiah-39-13
+13. Thereupon Nebuzaradan, captain of the bodyguard, and Nebushazban, a high dignitary, and Nergal-sharezer, a chief officer, and all the nobles of the king of Babylon, ^jeremiah-39-13
 
-14 had Jeremiah taken out of the courtyard of the guard and entrusted to Gedaliah, son of Ahikam, son of Shaphan, to bring him home. And so he remained among the people. ^jeremiah-39-14
+14. had Jeremiah taken out of the courtyard of the guard and entrusted to Gedaliah, son of Ahikam, son of Shaphan, to bring him home. And so he remained among the people. ^jeremiah-39-14
 
 **A Word of Comfort for Ebed-melech.**
 
-15 While Jeremiah was still imprisoned in the court of the guard, the word of the LORD came to him: ^jeremiah-39-15
+15. While Jeremiah was still imprisoned in the court of the guard, the word of the LORD came to him: ^jeremiah-39-15
 
-16 Go, tell this to Ebed-melech the Ethiopian: Thus says the LORD of hosts, the God of Israel: See, I am now carrying out my words against this city, for evil and not for good; this will happen in your presence on that day. ^jeremiah-39-16
+16. Go, tell this to Ebed-melech the Ethiopian: Thus says the LORD of hosts, the God of Israel: See, I am now carrying out my words against this city, for evil and not for good; this will happen in your presence on that day. ^jeremiah-39-16
 
-17 But on that day I will deliver you—oracle of the LORD; you shall not be handed over to the men you dread. ^jeremiah-39-17
+17. But on that day I will deliver you—oracle of the LORD; you shall not be handed over to the men you dread. ^jeremiah-39-17
 
-18 I will make certain that you escape and do not fall by the sword. Your life will be your spoils of war because you trusted in me—oracle of the LORD. ^jeremiah-39-18
+18. I will make certain that you escape and do not fall by the sword. Your life will be your spoils of war because you trusted in me—oracle of the LORD. ^jeremiah-39-18
 
 \* (39:1) In the ninth year…in the tenth month: the month Tebet (mid-December to mid-January) of the year 589/588 B.C., according to the Babylonian calendar, whose New Year began in March/April.
 

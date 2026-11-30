@@ -22,57 +22,57 @@ description: Isaiah, Chapter 8
 
 **A Son of Isaiah.**
 
-1 The LORD said to me: Take a large tablet, and inscribe on it with an ordinary stylus, “belonging to Maher-shalal-hash-baz,” ^isaiah-08-1
+1. The LORD said to me: Take a large tablet, and inscribe on it with an ordinary stylus, “belonging to Maher-shalal-hash-baz,” ^isaiah-08-1
 
-2 and call reliable witnesses for me, Uriah the priest, and Zechariah, son of Jeberechiah. ^isaiah-08-2
+2. and call reliable witnesses for me, Uriah the priest, and Zechariah, son of Jeberechiah. ^isaiah-08-2
 
-3 Then I went to the prophetess and she conceived and bore a son. The LORD said to me: Name him Maher-shalal-hash-baz, ^isaiah-08-3
+3. Then I went to the prophetess and she conceived and bore a son. The LORD said to me: Name him Maher-shalal-hash-baz, ^isaiah-08-3
 
-4 for before the child learns to say, “My father, my mother,” the wealth of Damascus and the spoils of Samaria shall be carried off by the king of Assyria. ^isaiah-08-4
+4. for before the child learns to say, “My father, my mother,” the wealth of Damascus and the spoils of Samaria shall be carried off by the king of Assyria. ^isaiah-08-4
 
 **The Choice: The Lord or Assyria.**
 
-5 Again the LORD spoke to me: ^isaiah-08-5
+5. Again the LORD spoke to me: ^isaiah-08-5
 
-6 Because this people has rejected<br>the waters of Shiloah that flow gently,<br>And melts with fear at the display of Rezin and Remaliah’s son, ^isaiah-08-6
+6. Because this people has rejected<br>the waters of Shiloah that flow gently,<br>And melts with fear at the display of Rezin and Remaliah’s son, ^isaiah-08-6
 
-7 Therefore the Lord is bringing up against them<br>the waters of the River, great and mighty,<br>the king of Assyria and all his glory.<br>It shall rise above all its channels,<br>and overflow all its banks. ^isaiah-08-7
+7. Therefore the Lord is bringing up against them<br>the waters of the River, great and mighty,<br>the king of Assyria and all his glory.<br>It shall rise above all its channels,<br>and overflow all its banks. ^isaiah-08-7
 
-8 It shall roll on into Judah,<br>it shall rage and pass on—<br>up to the neck it shall reach.<br>But his outspread wings will fill<br>the width of your land, Emmanuel! ^isaiah-08-8
+8. It shall roll on into Judah,<br>it shall rage and pass on—<br>up to the neck it shall reach.<br>But his outspread wings will fill<br>the width of your land, Emmanuel! ^isaiah-08-8
 
-9 Band together, O peoples, but be shattered!<br>Give ear, all you distant lands!<br>Arm yourselves, but be shattered! Arm yourselves, but be shattered! ^isaiah-08-9
+9. Band together, O peoples, but be shattered!<br>Give ear, all you distant lands!<br>Arm yourselves, but be shattered! Arm yourselves, but be shattered! ^isaiah-08-9
 
-10 Form a plan, it shall be thwarted;<br>make a resolve, it shall not be carried out,<br>for “With us is God!” ^isaiah-08-10
+10. Form a plan, it shall be thwarted;<br>make a resolve, it shall not be carried out,<br>for “With us is God!” ^isaiah-08-10
 
 **Disciples of Isaiah.**
 
-11 For thus said the LORD —his hand strong upon me—warning me not to walk in the way of this people: ^isaiah-08-11
+11. For thus said the LORD —his hand strong upon me—warning me not to walk in the way of this people: ^isaiah-08-11
 
-12 Do not call conspiracy what this people calls conspiracy,<br>nor fear what they fear, nor feel dread. ^isaiah-08-12
+12. Do not call conspiracy what this people calls conspiracy,<br>nor fear what they fear, nor feel dread. ^isaiah-08-12
 
-13 But conspire with the LORD of hosts;<br>he shall be your fear, he shall be your dread. ^isaiah-08-13
+13. But conspire with the LORD of hosts;<br>he shall be your fear, he shall be your dread. ^isaiah-08-13
 
-14 He shall be a snare,<br>a stone for injury,<br>A rock for stumbling<br>to both the houses of Israel,<br>A trap and a snare<br>to those who dwell in Jerusalem; ^isaiah-08-14
+14. He shall be a snare,<br>a stone for injury,<br>A rock for stumbling<br>to both the houses of Israel,<br>A trap and a snare<br>to those who dwell in Jerusalem; ^isaiah-08-14
 
-15 And many among them shall stumble;<br>fallen and broken;<br>snared and captured. ^isaiah-08-15
+15. And many among them shall stumble;<br>fallen and broken;<br>snared and captured. ^isaiah-08-15
 
-16 Bind up my testimony, seal the instruction with my disciples. ^isaiah-08-16
+16. Bind up my testimony, seal the instruction with my disciples. ^isaiah-08-16
 
-17 I will trust in the LORD, who is hiding his face from the house of Jacob; yes, I will wait for him. ^isaiah-08-17
+17. I will trust in the LORD, who is hiding his face from the house of Jacob; yes, I will wait for him. ^isaiah-08-17
 
-18 Here am I and the children whom the LORD has given me: we are signs and portents in Israel from the LORD of hosts, who dwells on Mount Zion. ^isaiah-08-18
+18. Here am I and the children whom the LORD has given me: we are signs and portents in Israel from the LORD of hosts, who dwells on Mount Zion. ^isaiah-08-18
 
-19 And when they say to you, “Inquire of ghosts and soothsayers who chirp and mutter; should not a people inquire of their gods, consulting the dead on behalf of the living, ^isaiah-08-19
+19. And when they say to you, “Inquire of ghosts and soothsayers who chirp and mutter; should not a people inquire of their gods, consulting the dead on behalf of the living, ^isaiah-08-19
 
-20 for instruction and testimony?” Surely, those who speak like this are the ones for whom there is no dawn. ^isaiah-08-20
+20. for instruction and testimony?” Surely, those who speak like this are the ones for whom there is no dawn. ^isaiah-08-20
 
-21 He will pass through it hard-pressed and hungry,<br>and when hungry, shall become enraged,<br>and curse king and gods.<br>He will look upward, ^isaiah-08-21
+21. He will pass through it hard-pressed and hungry,<br>and when hungry, shall become enraged,<br>and curse king and gods.<br>He will look upward, ^isaiah-08-21
 
-22 and will gaze at the earth,<br>But will see only distress and darkness,<br>oppressive gloom,<br>murky, without light. ^isaiah-08-22
+22. and will gaze at the earth,<br>But will see only distress and darkness,<br>oppressive gloom,<br>murky, without light. ^isaiah-08-22
 
 **The Promise of Salvation Under a New Davidic King.**
 
-23 There is no gloom where there had been distress. Where once he degraded the land of Zebulun and the land of Naphtali, now he has glorified the way of the Sea, the land across the Jordan, Galilee of the Nations. ^isaiah-08-23
+23. There is no gloom where there had been distress. Where once he degraded the land of Zebulun and the land of Naphtali, now he has glorified the way of the Sea, the land across the Jordan, Galilee of the Nations. ^isaiah-08-23
 
 \* (8:1) Ordinary stylus: lit., “stylus of men.” Maher-shalal-hash-baz: a symbolic name to be given to another son of Isaiah (v. [3]); it means “quick spoils; speedy plunder,” and describes what the Assyrians will do to Syria and Israel.
 

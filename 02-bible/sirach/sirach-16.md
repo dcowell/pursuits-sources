@@ -22,67 +22,67 @@ description: sirach-chapter 16
 
 ### God’s Punishment of Sinners
 
-1 Do not yearn for worthless children,<br>or rejoice in wicked offspring. ^sirach-16-1
+1. Do not yearn for worthless children,<br>or rejoice in wicked offspring. ^sirach-16-1
 
-2 Even if they be many, do not rejoice in them<br>if they do not have fear of the LORD. ^sirach-16-2
+2. Even if they be many, do not rejoice in them<br>if they do not have fear of the LORD. ^sirach-16-2
 
-3 Do not count on long life for them,<br>or have any hope for their future.<br>For one can be better than a thousand;<br>rather die childless than have impious children! ^sirach-16-3
+3. Do not count on long life for them,<br>or have any hope for their future.<br>For one can be better than a thousand;<br>rather die childless than have impious children! ^sirach-16-3
 
-4 Through one wise person a city can be peopled;<br>but through a clan of rebels it becomes desolate. ^sirach-16-4
+4. Through one wise person a city can be peopled;<br>but through a clan of rebels it becomes desolate. ^sirach-16-4
 
-5 Many such things my eye has seen,<br>and even more than these my ear has heard. ^sirach-16-5
+5. Many such things my eye has seen,<br>and even more than these my ear has heard. ^sirach-16-5
 
-6 Against a sinful band fire is kindled,<br>upon a godless people wrath blazes. ^sirach-16-6
+6. Against a sinful band fire is kindled,<br>upon a godless people wrath blazes. ^sirach-16-6
 
-7 He did not forgive the princes of old<br>who rebelled long ago in their might. ^sirach-16-7
+7. He did not forgive the princes of old<br>who rebelled long ago in their might. ^sirach-16-7
 
-8 He did not spare the neighbors of Lot,<br>abominable in their pride. ^sirach-16-8
+8. He did not spare the neighbors of Lot,<br>abominable in their pride. ^sirach-16-8
 
-9 He did not spare the doomed people,<br>dispossessed because of their sin; ^sirach-16-9
+9. He did not spare the doomed people,<br>dispossessed because of their sin; ^sirach-16-9
 
-10 Nor the six hundred thousand foot soldiers,<br>sent to their graves for the arrogance of their hearts. ^sirach-16-10
+10. Nor the six hundred thousand foot soldiers,<br>sent to their graves for the arrogance of their hearts. ^sirach-16-10
 
-11 Had there been but one stiff-necked person,<br>it would be a wonder had he gone unpunished.<br>For mercy and anger alike are with him;<br>he remits and forgives, but also pours out wrath. ^sirach-16-11
+11. Had there been but one stiff-necked person,<br>it would be a wonder had he gone unpunished.<br>For mercy and anger alike are with him;<br>he remits and forgives, but also pours out wrath. ^sirach-16-11
 
-12 Great as his mercy is his punishment;<br>he judges people, each according to their deeds. ^sirach-16-12
+12. Great as his mercy is his punishment;<br>he judges people, each according to their deeds. ^sirach-16-12
 
-13 Criminals do not escape with their plunder;<br>the hope of the righteous, God never leaves unfulfilled. ^sirach-16-13
+13. Criminals do not escape with their plunder;<br>the hope of the righteous, God never leaves unfulfilled. ^sirach-16-13
 
-14 Whoever does good has a reward;<br>each receives according to their deeds. ^sirach-16-14
+14. Whoever does good has a reward;<br>each receives according to their deeds. ^sirach-16-14
 
-15 * ^sirach-16-15
+15. * ^sirach-16-15
 
-16 * ^sirach-16-16
+16. * ^sirach-16-16
 
-17 Do not say: “I am hidden from God;<br>and on high who remembers me?<br>Among so many people I am unknown;<br>what am I in the world of spirits? ^sirach-16-17
+17. Do not say: “I am hidden from God;<br>and on high who remembers me?<br>Among so many people I am unknown;<br>what am I in the world of spirits? ^sirach-16-17
 
-18 Look, the heavens and the highest heavens,<br>the abyss and the earth tremble at his visitation. ^sirach-16-18
+18. Look, the heavens and the highest heavens,<br>the abyss and the earth tremble at his visitation. ^sirach-16-18
 
-19 The roots of the mountains and the earth’s foundations—<br>at his mere glance they quiver and quake. ^sirach-16-19
+19. The roots of the mountains and the earth’s foundations—<br>at his mere glance they quiver and quake. ^sirach-16-19
 
-20 Of me, therefore, he will take no notice;<br>with my ways who will be concerned? ^sirach-16-20
+20. Of me, therefore, he will take no notice;<br>with my ways who will be concerned? ^sirach-16-20
 
-21 If I sin, no eye will see me;<br>if all in secret I act deceitfully, who is to know? ^sirach-16-21
+21. If I sin, no eye will see me;<br>if all in secret I act deceitfully, who is to know? ^sirach-16-21
 
-22 Who tells him about just deeds?<br>What can I expect for doing my duty?” ^sirach-16-22
+22. Who tells him about just deeds?<br>What can I expect for doing my duty?” ^sirach-16-22
 
-23 Such the thoughts of the senseless;<br>only the foolish entertain them. ^sirach-16-23
+23. Such the thoughts of the senseless;<br>only the foolish entertain them. ^sirach-16-23
 
 ### Divine Wisdom Seen in Creation
 
-24 Listen to me, my son, and take my advice,<br>and apply your mind to my words, ^sirach-16-24
+24. Listen to me, my son, and take my advice,<br>and apply your mind to my words, ^sirach-16-24
 
-25 While I pour out my spirit by measure<br>and impart knowledge with care. ^sirach-16-25
+25. While I pour out my spirit by measure<br>and impart knowledge with care. ^sirach-16-25
 
-26 When at the first God created his works<br>and, as he made them, assigned their tasks, ^sirach-16-26
+26. When at the first God created his works<br>and, as he made them, assigned their tasks, ^sirach-16-26
 
-27 He arranged for all time what they were to do,<br>their domains from generation to generation.<br>They were not to go hungry or grow weary,<br>or ever cease from their tasks. ^sirach-16-27
+27. He arranged for all time what they were to do,<br>their domains from generation to generation.<br>They were not to go hungry or grow weary,<br>or ever cease from their tasks. ^sirach-16-27
 
-28 Never does a single one crowd its neighbor,<br>or do any ever disobey his word. ^sirach-16-28
+28. Never does a single one crowd its neighbor,<br>or do any ever disobey his word. ^sirach-16-28
 
-29 Then the Lord looked upon the earth,<br>and filled it with his blessings. ^sirach-16-29
+29. Then the Lord looked upon the earth,<br>and filled it with his blessings. ^sirach-16-29
 
-30 Its surface he covered with every kind of living creature<br>which must return into it again. ^sirach-16-30
+30. Its surface he covered with every kind of living creature<br>which must return into it again. ^sirach-16-30
 
 \* (16:1] – [23) One child who does God’s will is a greater blessing than many sinful offspring (vv. [1] – [4]), for history and experience show that God punishes sin (vv. [5] – [10]). God judges everyone according to their deeds (vv. [11] – [14]); no one can hide from God or escape retribution at his hand (vv. [17] – [23]).
 

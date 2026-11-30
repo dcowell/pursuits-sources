@@ -22,53 +22,53 @@ description: 2 Peter, Chapter 1
 
 **Greeting.**
 
-1 Symeon Peter, a slave and apostle of Jesus Christ, to those who have received a faith of equal value to ours through the righteousness of our God and savior Jesus Christ: ^2-peter-01-1
+1. Symeon Peter, a slave and apostle of Jesus Christ, to those who have received a faith of equal value to ours through the righteousness of our God and savior Jesus Christ: ^2-peter-01-1
 
-2 may grace and peace be yours in abundance through knowledge of God and of Jesus our Lord. ^2-peter-01-2
+2. may grace and peace be yours in abundance through knowledge of God and of Jesus our Lord. ^2-peter-01-2
 
 # Ii. Exhortation to Christian Virtue
 
 **The Power of God’s Promise.**
 
-3 His divine power has bestowed on us everything that makes for life and devotion, through the knowledge of him who called us by his own glory and power. ^2-peter-01-3
+3. His divine power has bestowed on us everything that makes for life and devotion, through the knowledge of him who called us by his own glory and power. ^2-peter-01-3
 
-4 Through these, he has bestowed on us the precious and very great promises, so that through them you may come to share in the divine nature, after escaping from the corruption that is in the world because of evil desire. ^2-peter-01-4
+4. Through these, he has bestowed on us the precious and very great promises, so that through them you may come to share in the divine nature, after escaping from the corruption that is in the world because of evil desire. ^2-peter-01-4
 
-5 For this very reason, make every effort to supplement your faith with virtue, virtue with knowledge, ^2-peter-01-5
+5. For this very reason, make every effort to supplement your faith with virtue, virtue with knowledge, ^2-peter-01-5
 
-6 knowledge with self-control, self-control with endurance, endurance with devotion, ^2-peter-01-6
+6. knowledge with self-control, self-control with endurance, endurance with devotion, ^2-peter-01-6
 
-7 devotion with mutual affection, mutual affection with love. ^2-peter-01-7
+7. devotion with mutual affection, mutual affection with love. ^2-peter-01-7
 
-8 If these are yours and increase in abundance, they will keep you from being idle or unfruitful in the knowledge of our Lord Jesus Christ. ^2-peter-01-8
+8. If these are yours and increase in abundance, they will keep you from being idle or unfruitful in the knowledge of our Lord Jesus Christ. ^2-peter-01-8
 
-9 Anyone who lacks them is blind and shortsighted, forgetful of the cleansing of his past sins. ^2-peter-01-9
+9. Anyone who lacks them is blind and shortsighted, forgetful of the cleansing of his past sins. ^2-peter-01-9
 
-10 Therefore, brothers, be all the more eager to make your call and election firm, for, in doing so, you will never stumble. ^2-peter-01-10
+10. Therefore, brothers, be all the more eager to make your call and election firm, for, in doing so, you will never stumble. ^2-peter-01-10
 
-11 For, in this way, entry into the eternal kingdom of our Lord and savior Jesus Christ will be richly provided for you. ^2-peter-01-11
+11. For, in this way, entry into the eternal kingdom of our Lord and savior Jesus Christ will be richly provided for you. ^2-peter-01-11
 
 **Apostolic Witness.**
 
-12 Therefore, I will always remind you of these things, even though you already know them and are established in the truth you have. ^2-peter-01-12
+12. Therefore, I will always remind you of these things, even though you already know them and are established in the truth you have. ^2-peter-01-12
 
-13 I think it right, as long as I am in this “tent,” to stir you up by a reminder, ^2-peter-01-13
+13. I think it right, as long as I am in this “tent,” to stir you up by a reminder, ^2-peter-01-13
 
-14 since I know that I will soon have to put it aside, as indeed our Lord Jesus Christ has shown me. ^2-peter-01-14
+14. since I know that I will soon have to put it aside, as indeed our Lord Jesus Christ has shown me. ^2-peter-01-14
 
-15 I shall also make every effort to enable you always to remember these things after my departure. ^2-peter-01-15
+15. I shall also make every effort to enable you always to remember these things after my departure. ^2-peter-01-15
 
-16 We did not follow cleverly devised myths when we made known to you the power and coming of our Lord Jesus Christ, but we had been eyewitnesses of his majesty. ^2-peter-01-16
+16. We did not follow cleverly devised myths when we made known to you the power and coming of our Lord Jesus Christ, but we had been eyewitnesses of his majesty. ^2-peter-01-16
 
-17 For he received honor and glory from God the Father when that unique declaration came to him from the majestic glory, “This is my Son, my beloved, with whom I am well pleased.” ^2-peter-01-17
+17. For he received honor and glory from God the Father when that unique declaration came to him from the majestic glory, “This is my Son, my beloved, with whom I am well pleased.” ^2-peter-01-17
 
-18 We ourselves heard this voice come from heaven while we were with him on the holy mountain. ^2-peter-01-18
+18. We ourselves heard this voice come from heaven while we were with him on the holy mountain. ^2-peter-01-18
 
-19 Moreover, we possess the prophetic message that is altogether reliable. You will do well to be attentive to it, as to a lamp shining in a dark place, until day dawns and the morning star rises in your hearts. ^2-peter-01-19
+19. Moreover, we possess the prophetic message that is altogether reliable. You will do well to be attentive to it, as to a lamp shining in a dark place, until day dawns and the morning star rises in your hearts. ^2-peter-01-19
 
-20 Know this first of all, that there is no prophecy of scripture that is a matter of personal interpretation, ^2-peter-01-20
+20. Know this first of all, that there is no prophecy of scripture that is a matter of personal interpretation, ^2-peter-01-20
 
-21 for no prophecy ever came through human will; but rather human beings moved by the holy Spirit spoke under the influence of God. ^2-peter-01-21
+21. for no prophecy ever came through human will; but rather human beings moved by the holy Spirit spoke under the influence of God. ^2-peter-01-21
 
 \* (1:1) Symeon Peter: on the authorship of 2 Peter, see Introduction; on the spelling here of the Hebrew name *Šim‘ôn*, cf. ([[acts-of-the-apostles-15|Acts 15]]:14]. The greeting is especially similar to those in 1 Peter and Jude. The words translated our God and savior Jesus Christ could also be rendered “our God and the savior Jesus Christ”; cf. [2 Pt 1:11]; [2:20]; [3:2], [18].
 

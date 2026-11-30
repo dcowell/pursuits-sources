@@ -22,105 +22,105 @@ description: Acts of the Apostles, Chapter 2
 
 **The Coming of the Spirit.**
 
-1 When the time for Pentecost was fulfilled, they were all in one place together. ^acts-of-the-apostles-02-1
+1. When the time for Pentecost was fulfilled, they were all in one place together. ^acts-of-the-apostles-02-1
 
-2 And suddenly there came from the sky a noise like a strong driving wind, and it filled the entire house in which they were. ^acts-of-the-apostles-02-2
+2. And suddenly there came from the sky a noise like a strong driving wind, and it filled the entire house in which they were. ^acts-of-the-apostles-02-2
 
-3 Then there appeared to them tongues as of fire, which parted and came to rest on each one of them. ^acts-of-the-apostles-02-3
+3. Then there appeared to them tongues as of fire, which parted and came to rest on each one of them. ^acts-of-the-apostles-02-3
 
-4 And they were all filled with the holy Spirit and began to speak in different tongues, as the Spirit enabled them to proclaim. ^acts-of-the-apostles-02-4
+4. And they were all filled with the holy Spirit and began to speak in different tongues, as the Spirit enabled them to proclaim. ^acts-of-the-apostles-02-4
 
-5 Now there were devout Jews from every nation under heaven staying in Jerusalem. ^acts-of-the-apostles-02-5
+5. Now there were devout Jews from every nation under heaven staying in Jerusalem. ^acts-of-the-apostles-02-5
 
-6 At this sound, they gathered in a large crowd, but they were confused because each one heard them speaking in his own language. ^acts-of-the-apostles-02-6
+6. At this sound, they gathered in a large crowd, but they were confused because each one heard them speaking in his own language. ^acts-of-the-apostles-02-6
 
-7 They were astounded, and in amazement they asked, “Are not all these people who are speaking Galileans? ^acts-of-the-apostles-02-7
+7. They were astounded, and in amazement they asked, “Are not all these people who are speaking Galileans? ^acts-of-the-apostles-02-7
 
-8 Then how does each of us hear them in his own native language? ^acts-of-the-apostles-02-8
+8. Then how does each of us hear them in his own native language? ^acts-of-the-apostles-02-8
 
-9 We are Parthians, Medes, and Elamites, inhabitants of Mesopotamia, Judea and Cappadocia, Pontus and Asia, ^acts-of-the-apostles-02-9
+9. We are Parthians, Medes, and Elamites, inhabitants of Mesopotamia, Judea and Cappadocia, Pontus and Asia, ^acts-of-the-apostles-02-9
 
-10 Phrygia and Pamphylia, Egypt and the districts of Libya near Cyrene, as well as travelers from Rome, ^acts-of-the-apostles-02-10
+10. Phrygia and Pamphylia, Egypt and the districts of Libya near Cyrene, as well as travelers from Rome, ^acts-of-the-apostles-02-10
 
-11 both Jews and converts to Judaism, Cretans and Arabs, yet we hear them speaking in our own tongues of the mighty acts of God.” ^acts-of-the-apostles-02-11
+11. both Jews and converts to Judaism, Cretans and Arabs, yet we hear them speaking in our own tongues of the mighty acts of God.” ^acts-of-the-apostles-02-11
 
-12 They were all astounded and bewildered, and said to one another, “What does this mean?” ^acts-of-the-apostles-02-12
+12. They were all astounded and bewildered, and said to one another, “What does this mean?” ^acts-of-the-apostles-02-12
 
-13 But others said, scoffing, “They have had too much new wine.” ^acts-of-the-apostles-02-13
+13. But others said, scoffing, “They have had too much new wine.” ^acts-of-the-apostles-02-13
 
 # Ii. the Mission in Jerusalem
 
 **Peter’s Speech at Pentecost.**
 
-14 Then Peter stood up with the Eleven, raised his voice, and proclaimed to them, “You who are Jews, indeed all of you staying in Jerusalem. Let this be known to you, and listen to my words. ^acts-of-the-apostles-02-14
+14. Then Peter stood up with the Eleven, raised his voice, and proclaimed to them, “You who are Jews, indeed all of you staying in Jerusalem. Let this be known to you, and listen to my words. ^acts-of-the-apostles-02-14
 
-15 These people are not drunk, as you suppose, for it is only nine o’clock in the morning. ^acts-of-the-apostles-02-15
+15. These people are not drunk, as you suppose, for it is only nine o’clock in the morning. ^acts-of-the-apostles-02-15
 
-16 No, this is what was spoken through the prophet Joel: ^acts-of-the-apostles-02-16
+16. No, this is what was spoken through the prophet Joel: ^acts-of-the-apostles-02-16
 
-17 ‘It will come to pass in the last days,’ God says,<br>‘that I will pour out a portion of my spirit upon all flesh.<br>Your sons and your daughters shall prophesy,<br>your young men shall see visions,<br>your old men shall dream dreams. ^acts-of-the-apostles-02-17
+17. ‘It will come to pass in the last days,’ God says,<br>‘that I will pour out a portion of my spirit upon all flesh.<br>Your sons and your daughters shall prophesy,<br>your young men shall see visions,<br>your old men shall dream dreams. ^acts-of-the-apostles-02-17
 
-18 Indeed, upon my servants and my handmaids<br>I will pour out a portion of my spirit in those days,<br>and they shall prophesy. ^acts-of-the-apostles-02-18
+18. Indeed, upon my servants and my handmaids<br>I will pour out a portion of my spirit in those days,<br>and they shall prophesy. ^acts-of-the-apostles-02-18
 
-19 And I will work wonders in the heavens above<br>and signs on the earth below:<br>blood, fire, and a cloud of smoke. ^acts-of-the-apostles-02-19
+19. And I will work wonders in the heavens above<br>and signs on the earth below:<br>blood, fire, and a cloud of smoke. ^acts-of-the-apostles-02-19
 
-20 The sun shall be turned to darkness,<br>and the moon to blood,<br>before the coming of the great and splendid day of the Lord, ^acts-of-the-apostles-02-20
+20. The sun shall be turned to darkness,<br>and the moon to blood,<br>before the coming of the great and splendid day of the Lord, ^acts-of-the-apostles-02-20
 
-21 and it shall be that everyone shall be saved who calls on<br>the name of the Lord.’ ^acts-of-the-apostles-02-21
+21. and it shall be that everyone shall be saved who calls on<br>the name of the Lord.’ ^acts-of-the-apostles-02-21
 
-22 You who are Israelites, hear these words. Jesus the Nazorean was a man commended to you by God with mighty deeds, wonders, and signs, which God worked through him in your midst, as you yourselves know. ^acts-of-the-apostles-02-22
+22. You who are Israelites, hear these words. Jesus the Nazorean was a man commended to you by God with mighty deeds, wonders, and signs, which God worked through him in your midst, as you yourselves know. ^acts-of-the-apostles-02-22
 
-23 This man, delivered up by the set plan and foreknowledge of God, you killed, using lawless men to crucify him. ^acts-of-the-apostles-02-23
+23. This man, delivered up by the set plan and foreknowledge of God, you killed, using lawless men to crucify him. ^acts-of-the-apostles-02-23
 
-24 But God raised him up, releasing him from the throes of death, because it was impossible for him to be held by it. ^acts-of-the-apostles-02-24
+24. But God raised him up, releasing him from the throes of death, because it was impossible for him to be held by it. ^acts-of-the-apostles-02-24
 
-25 For David says of him:<br>‘I saw the Lord ever before me,<br>with him at my right hand I shall not be disturbed. ^acts-of-the-apostles-02-25
+25. For David says of him:<br>‘I saw the Lord ever before me,<br>with him at my right hand I shall not be disturbed. ^acts-of-the-apostles-02-25
 
-26 Therefore my heart has been glad and my tongue has exulted;<br>my flesh, too, will dwell in hope, ^acts-of-the-apostles-02-26
+26. Therefore my heart has been glad and my tongue has exulted;<br>my flesh, too, will dwell in hope, ^acts-of-the-apostles-02-26
 
-27 because you will not abandon my soul to the netherworld,<br>nor will you suffer your holy one to see corruption. ^acts-of-the-apostles-02-27
+27. because you will not abandon my soul to the netherworld,<br>nor will you suffer your holy one to see corruption. ^acts-of-the-apostles-02-27
 
-28 You have made known to me the paths of life;<br>you will fill me with joy in your presence.’ ^acts-of-the-apostles-02-28
+28. You have made known to me the paths of life;<br>you will fill me with joy in your presence.’ ^acts-of-the-apostles-02-28
 
-29 My brothers, one can confidently say to you about the patriarch David that he died and was buried, and his tomb is in our midst to this day. ^acts-of-the-apostles-02-29
+29. My brothers, one can confidently say to you about the patriarch David that he died and was buried, and his tomb is in our midst to this day. ^acts-of-the-apostles-02-29
 
-30 But since he was a prophet and knew that God had sworn an oath to him that he would set one of his descendants upon his throne, ^acts-of-the-apostles-02-30
+30. But since he was a prophet and knew that God had sworn an oath to him that he would set one of his descendants upon his throne, ^acts-of-the-apostles-02-30
 
-31 he foresaw and spoke of the resurrection of the Messiah, that neither was he abandoned to the netherworld nor did his flesh see corruption. ^acts-of-the-apostles-02-31
+31. he foresaw and spoke of the resurrection of the Messiah, that neither was he abandoned to the netherworld nor did his flesh see corruption. ^acts-of-the-apostles-02-31
 
-32 God raised this Jesus; of this we are all witnesses. ^acts-of-the-apostles-02-32
+32. God raised this Jesus; of this we are all witnesses. ^acts-of-the-apostles-02-32
 
-33 Exalted at the right hand of God, he received the promise of the holy Spirit from the Father and poured it forth, as you (both) see and hear. ^acts-of-the-apostles-02-33
+33. Exalted at the right hand of God, he received the promise of the holy Spirit from the Father and poured it forth, as you (both) see and hear. ^acts-of-the-apostles-02-33
 
-34 For David did not go up into heaven, but he himself said:<br>‘The Lord said to my Lord, “Sit at my right hand ^acts-of-the-apostles-02-34
+34. For David did not go up into heaven, but he himself said:<br>‘The Lord said to my Lord, “Sit at my right hand ^acts-of-the-apostles-02-34
 
-35 until I make your enemies your footstool.”’ ^acts-of-the-apostles-02-35
+35. until I make your enemies your footstool.”’ ^acts-of-the-apostles-02-35
 
-36 Therefore let the whole house of Israel know for certain that God has made him both Lord and Messiah, this Jesus whom you crucified.” ^acts-of-the-apostles-02-36
+36. Therefore let the whole house of Israel know for certain that God has made him both Lord and Messiah, this Jesus whom you crucified.” ^acts-of-the-apostles-02-36
 
-37 Now when they heard this, they were cut to the heart, and they asked Peter and the other apostles, “What are we to do, my brothers?” ^acts-of-the-apostles-02-37
+37. Now when they heard this, they were cut to the heart, and they asked Peter and the other apostles, “What are we to do, my brothers?” ^acts-of-the-apostles-02-37
 
-38 Peter \[said\] to them, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of your sins; and you will receive the gift of the holy Spirit. ^acts-of-the-apostles-02-38
+38. Peter \[said\] to them, “Repent and be baptized, every one of you, in the name of Jesus Christ for the forgiveness of your sins; and you will receive the gift of the holy Spirit. ^acts-of-the-apostles-02-38
 
-39 For the promise is made to you and to your children and to all those far off, whomever the Lord our God will call.” ^acts-of-the-apostles-02-39
+39. For the promise is made to you and to your children and to all those far off, whomever the Lord our God will call.” ^acts-of-the-apostles-02-39
 
-40 He testified with many other arguments, and was exhorting them, “Save yourselves from this corrupt generation.” ^acts-of-the-apostles-02-40
+40. He testified with many other arguments, and was exhorting them, “Save yourselves from this corrupt generation.” ^acts-of-the-apostles-02-40
 
-41 Those who accepted his message were baptized, and about three thousand persons were added that day. ^acts-of-the-apostles-02-41
+41. Those who accepted his message were baptized, and about three thousand persons were added that day. ^acts-of-the-apostles-02-41
 
 **Communal Life.**
 
-42 They devoted themselves to the teaching of the apostles and to the communal life, to the breaking of the bread and to the prayers. ^acts-of-the-apostles-02-42
+42. They devoted themselves to the teaching of the apostles and to the communal life, to the breaking of the bread and to the prayers. ^acts-of-the-apostles-02-42
 
-43 Awe came upon everyone, and many wonders and signs were done through the apostles. ^acts-of-the-apostles-02-43
+43. Awe came upon everyone, and many wonders and signs were done through the apostles. ^acts-of-the-apostles-02-43
 
-44 All who believed were together and had all things in common; ^acts-of-the-apostles-02-44
+44. All who believed were together and had all things in common; ^acts-of-the-apostles-02-44
 
-45 they would sell their property and possessions and divide them among all according to each one’s need. ^acts-of-the-apostles-02-45
+45. they would sell their property and possessions and divide them among all according to each one’s need. ^acts-of-the-apostles-02-45
 
-46 Every day they devoted themselves to meeting together in the temple area and to breaking bread in their homes. They ate their meals with exultation and sincerity of heart, ^acts-of-the-apostles-02-46
+46. Every day they devoted themselves to meeting together in the temple area and to breaking bread in their homes. They ate their meals with exultation and sincerity of heart, ^acts-of-the-apostles-02-46
 
-47 praising God and enjoying favor with all the people. And every day the Lord added to their number those who were being saved. ^acts-of-the-apostles-02-47
+47. praising God and enjoying favor with all the people. And every day the Lord added to their number those who were being saved. ^acts-of-the-apostles-02-47
 
 \* (2:1] – [41]\] Luke’s pentecostal narrative consists of an introduction ([.[[acts-of-the-apostles-02|Acts 2]]:1] – [13]), a speech ascribed to Peter declaring the resurrection of Jesus and its messianic significance ([.[[acts-of-the-apostles-02|Acts 2]]:14] – [36]), and a favorable response from the audience ([.[[acts-of-the-apostles-02|Acts 2]]:37] – [41]). It is likely that the narrative telescopes events that took place over a period of time and on a less dramatic scale. The Twelve were not originally in a position to proclaim publicly the messianic office of Jesus without incurring immediate reprisal from those religious authorities in Jerusalem who had brought about Jesus’ death precisely to stem the rising tide in his favor.
 

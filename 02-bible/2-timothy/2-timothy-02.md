@@ -22,61 +22,61 @@ description: 2 Timothy, Chapter 2
 
 **Timothy’s Conduct.**
 
-1 So you, my child, be strong in the grace that is in Christ Jesus. ^2-timothy-02-1
+1. So you, my child, be strong in the grace that is in Christ Jesus. ^2-timothy-02-1
 
-2 And what you heard from me through many witnesses entrust to faithful people who will have the ability to teach others as well. ^2-timothy-02-2
+2. And what you heard from me through many witnesses entrust to faithful people who will have the ability to teach others as well. ^2-timothy-02-2
 
-3 Bear your share of hardship along with me like a good soldier of Christ Jesus. ^2-timothy-02-3
+3. Bear your share of hardship along with me like a good soldier of Christ Jesus. ^2-timothy-02-3
 
-4 To satisfy the one who recruited him, a soldier does not become entangled in the business affairs of life. ^2-timothy-02-4
+4. To satisfy the one who recruited him, a soldier does not become entangled in the business affairs of life. ^2-timothy-02-4
 
-5 Similarly, an athlete cannot receive the winner’s crown except by competing according to the rules. ^2-timothy-02-5
+5. Similarly, an athlete cannot receive the winner’s crown except by competing according to the rules. ^2-timothy-02-5
 
-6 The hardworking farmer ought to have the first share of the crop. ^2-timothy-02-6
+6. The hardworking farmer ought to have the first share of the crop. ^2-timothy-02-6
 
-7 Reflect on what I am saying, for the Lord will give you understanding in everything. ^2-timothy-02-7
+7. Reflect on what I am saying, for the Lord will give you understanding in everything. ^2-timothy-02-7
 
-8 Remember Jesus Christ, raised from the dead, a descendant of David: such is my gospel, ^2-timothy-02-8
+8. Remember Jesus Christ, raised from the dead, a descendant of David: such is my gospel, ^2-timothy-02-8
 
-9 for which I am suffering, even to the point of chains, like a criminal. But the word of God is not chained. ^2-timothy-02-9
+9. for which I am suffering, even to the point of chains, like a criminal. But the word of God is not chained. ^2-timothy-02-9
 
-10 Therefore, I bear with everything for the sake of those who are chosen, so that they too may obtain the salvation that is in Christ Jesus, together with eternal glory. ^2-timothy-02-10
+10. Therefore, I bear with everything for the sake of those who are chosen, so that they too may obtain the salvation that is in Christ Jesus, together with eternal glory. ^2-timothy-02-10
 
-11 This saying is trustworthy:<br>If we have died with him<br>we shall also live with him; ^2-timothy-02-11
+11. This saying is trustworthy:<br>If we have died with him<br>we shall also live with him; ^2-timothy-02-11
 
-12 if we persevere<br>we shall also reign with him.<br>But if we deny him<br>he will deny us. ^2-timothy-02-12
+12. if we persevere<br>we shall also reign with him.<br>But if we deny him<br>he will deny us. ^2-timothy-02-12
 
-13 If we are unfaithful<br>he remains faithful,<br>for he cannot deny himself. ^2-timothy-02-13
+13. If we are unfaithful<br>he remains faithful,<br>for he cannot deny himself. ^2-timothy-02-13
 
 # Iii. Instructions Concerning False Teaching
 
 **Warning against Useless Disputes.**
 
-14 Remind people of these things and charge them before God to stop disputing about words. This serves no useful purpose since it harms those who listen. ^2-timothy-02-14
+14. Remind people of these things and charge them before God to stop disputing about words. This serves no useful purpose since it harms those who listen. ^2-timothy-02-14
 
-15 Be eager to present yourself as acceptable to God, a workman who causes no disgrace, imparting the word of truth without deviation. ^2-timothy-02-15
+15. Be eager to present yourself as acceptable to God, a workman who causes no disgrace, imparting the word of truth without deviation. ^2-timothy-02-15
 
-16 Avoid profane, idle talk, for such people will become more and more godless, ^2-timothy-02-16
+16. Avoid profane, idle talk, for such people will become more and more godless, ^2-timothy-02-16
 
-17 and their teaching will spread like gangrene. Among them are Hymenaeus and Philetus, ^2-timothy-02-17
+17. and their teaching will spread like gangrene. Among them are Hymenaeus and Philetus, ^2-timothy-02-17
 
-18 who have deviated from the truth by saying that \[the\] resurrection has already taken place and are upsetting the faith of some. ^2-timothy-02-18
+18. who have deviated from the truth by saying that \[the\] resurrection has already taken place and are upsetting the faith of some. ^2-timothy-02-18
 
-19 Nevertheless, God’s solid foundation stands, bearing this inscription, “The Lord knows those who are his”; and, “Let everyone who calls upon the name of the Lord avoid evil.” ^2-timothy-02-19
+19. Nevertheless, God’s solid foundation stands, bearing this inscription, “The Lord knows those who are his”; and, “Let everyone who calls upon the name of the Lord avoid evil.” ^2-timothy-02-19
 
-20 In a large household there are vessels not only of gold and silver but also of wood and clay, some for lofty and others for humble use. ^2-timothy-02-20
+20. In a large household there are vessels not only of gold and silver but also of wood and clay, some for lofty and others for humble use. ^2-timothy-02-20
 
-21 If anyone cleanses himself of these things, he will be a vessel for lofty use, dedicated, beneficial to the master of the house, ready for every good work. ^2-timothy-02-21
+21. If anyone cleanses himself of these things, he will be a vessel for lofty use, dedicated, beneficial to the master of the house, ready for every good work. ^2-timothy-02-21
 
-22 So turn from youthful desires and pursue righteousness, faith, love, and peace, along with those who call on the Lord with purity of heart. ^2-timothy-02-22
+22. So turn from youthful desires and pursue righteousness, faith, love, and peace, along with those who call on the Lord with purity of heart. ^2-timothy-02-22
 
-23 Avoid foolish and ignorant debates, for you know that they breed quarrels. ^2-timothy-02-23
+23. Avoid foolish and ignorant debates, for you know that they breed quarrels. ^2-timothy-02-23
 
-24 A slave of the Lord should not quarrel, but should be gentle with everyone, able to teach, tolerant, ^2-timothy-02-24
+24. A slave of the Lord should not quarrel, but should be gentle with everyone, able to teach, tolerant, ^2-timothy-02-24
 
-25 correcting opponents with kindness. It may be that God will grant them repentance that leads to knowledge of the truth, ^2-timothy-02-25
+25. correcting opponents with kindness. It may be that God will grant them repentance that leads to knowledge of the truth, ^2-timothy-02-25
 
-26 and that they may return to their senses out of the devil’s snare, where they are entrapped by him, for his will. ^2-timothy-02-26
+26. and that they may return to their senses out of the devil’s snare, where they are entrapped by him, for his will. ^2-timothy-02-26
 
 \* (2:1] – [7) This passage manifests a characteristic deep concern for safeguarding the faith and faithfully transmitting it through trustworthy people ([2 Tm 2:1] – [2]; cf. [2 Tm 1:14]; [1 Tm 6:20]; [Ti 1:9]). Comparisons to the soldier’s detachment, the athlete’s sportsmanship, and the farmer’s arduous work as the price of recompense ([2 Tm 2:4] – [6]) emphasize the need of singleness of purpose in preaching the word, even at the cost of hardship, for the sake of Christ ([2 Tm 2:3]).
 

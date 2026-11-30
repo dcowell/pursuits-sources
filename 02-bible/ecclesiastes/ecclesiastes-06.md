@@ -22,31 +22,31 @@ description: Ecclesiastes, Chapter 6
 
 **Limited Worth of Enjoyment.**
 
-1 There is another evil I have seen under the sun, and it weighs heavily upon humankind: ^ecclesiastes-06-1
+1. There is another evil I have seen under the sun, and it weighs heavily upon humankind: ^ecclesiastes-06-1
 
-2 There is one to whom God gives riches and property and honor, and who lacks nothing the heart could desire; yet God does not grant the power to partake of them, but a stranger devours them. This is vanity and a dire plague. ^ecclesiastes-06-2
+2. There is one to whom God gives riches and property and honor, and who lacks nothing the heart could desire; yet God does not grant the power to partake of them, but a stranger devours them. This is vanity and a dire plague. ^ecclesiastes-06-2
 
-3 Should one have a hundred children and live many years, no matter to what great age, still if one has not the full benefit of those goods, I proclaim that the child born dead, even if left unburied, is more fortunate. ^ecclesiastes-06-3
+3. Should one have a hundred children and live many years, no matter to what great age, still if one has not the full benefit of those goods, I proclaim that the child born dead, even if left unburied, is more fortunate. ^ecclesiastes-06-3
 
-4 Though it came in vain and goes into darkness and its name is enveloped in darkness, ^ecclesiastes-06-4
+4. Though it came in vain and goes into darkness and its name is enveloped in darkness, ^ecclesiastes-06-4
 
-5 though it has not seen the sun or known anything, yet the dead child has more peace. ^ecclesiastes-06-5
+5. though it has not seen the sun or known anything, yet the dead child has more peace. ^ecclesiastes-06-5
 
-6 Should such a one live twice a thousand years and not enjoy those goods, do not both go to the same place? ^ecclesiastes-06-6
+6. Should such a one live twice a thousand years and not enjoy those goods, do not both go to the same place? ^ecclesiastes-06-6
 
-7 All human toil is for the mouth, yet the appetite is never satisfied. ^ecclesiastes-06-7
+7. All human toil is for the mouth, yet the appetite is never satisfied. ^ecclesiastes-06-7
 
-8 What profit have the wise compared to fools, or what profit have the lowly in knowing how to conduct themselves in life? ^ecclesiastes-06-8
+8. What profit have the wise compared to fools, or what profit have the lowly in knowing how to conduct themselves in life? ^ecclesiastes-06-8
 
-9 “What the eyes see is better than what the desires wander after.” This also is vanity and a chase after wind. ^ecclesiastes-06-9
+9. “What the eyes see is better than what the desires wander after.” This also is vanity and a chase after wind. ^ecclesiastes-06-9
 
 # Ii. QOHELETH’S Conclusions
 
-10 Whatever is, was long ago given its name, and human nature is known; mortals cannot contend in judgment with One who is stronger. ^ecclesiastes-06-10
+10. Whatever is, was long ago given its name, and human nature is known; mortals cannot contend in judgment with One who is stronger. ^ecclesiastes-06-10
 
-11 For the more words, the more vanity; what profit is there for anyone? ^ecclesiastes-06-11
+11. For the more words, the more vanity; what profit is there for anyone? ^ecclesiastes-06-11
 
-12 For who knows what is good for mortals in life, the limited days of their vain life, spent like a shadow? Because who can tell them what will come afterward under the sun? ^ecclesiastes-06-12
+12. For who knows what is good for mortals in life, the limited days of their vain life, spent like a shadow? Because who can tell them what will come afterward under the sun? ^ecclesiastes-06-12
 
 \* (3]\] Even a large family and exceptionally long life cannot compensate for the absence of good things and the joy which they bring.
 

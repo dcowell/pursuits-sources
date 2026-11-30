@@ -28,9 +28,9 @@ The primary purpose of the author was the edification of his co-religionists in 
 
 The principal divisions of the Book of Wisdom are:
 
-1 The Reward of Righteousness ([1:1] – [6:21]). ^wisdom-00-1
-2 Praise of Wisdom by Solomon ([6:22] – [11:1]). ^wisdom-00-2
-3 Special Providence of God During the Exodus ([11:2] – [16]; [12:23] – [27]; [15:18] – [19:22]) with digressions on God’s mercy ([11:17] – [12:22]) and on the folly and shame of idolatry ([13:1] – [15:17]). ^wisdom-00-3
+1. The Reward of Righteousness ([1:1] – [6:21]). ^wisdom-00-1
+2. Praise of Wisdom by Solomon ([6:22] – [11:1]). ^wisdom-00-2
+3. Special Providence of God During the Exodus ([11:2] – [16]; [12:23] – [27]; [15:18] – [19:22]) with digressions on God’s mercy ([11:17] – [12:22]) and on the folly and shame of idolatry ([13:1] – [15:17]). ^wisdom-00-3
 
 ---
 

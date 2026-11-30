@@ -22,93 +22,93 @@ description: Acts of the Apostles, Chapter 5
 
 **Ananias and Sapphira.**
 
-1 A man named Ananias, however, with his wife Sapphira, sold a piece of property. ^acts-of-the-apostles-05-1
+1. A man named Ananias, however, with his wife Sapphira, sold a piece of property. ^acts-of-the-apostles-05-1
 
-2 He retained for himself, with his wife’s knowledge, some of the purchase price, took the remainder, and put it at the feet of the apostles. ^acts-of-the-apostles-05-2
+2. He retained for himself, with his wife’s knowledge, some of the purchase price, took the remainder, and put it at the feet of the apostles. ^acts-of-the-apostles-05-2
 
-3 But Peter said, “Ananias, why has Satan filled your heart so that you lied to the holy Spirit and retained part of the price of the land? ^acts-of-the-apostles-05-3
+3. But Peter said, “Ananias, why has Satan filled your heart so that you lied to the holy Spirit and retained part of the price of the land? ^acts-of-the-apostles-05-3
 
-4 While it remained unsold, did it not remain yours? And when it was sold, was it not still under your control? Why did you contrive this deed? You have lied not to human beings, but to God.” ^acts-of-the-apostles-05-4
+4. While it remained unsold, did it not remain yours? And when it was sold, was it not still under your control? Why did you contrive this deed? You have lied not to human beings, but to God.” ^acts-of-the-apostles-05-4
 
-5 When Ananias heard these words, he fell down and breathed his last, and great fear came upon all who heard of it. ^acts-of-the-apostles-05-5
+5. When Ananias heard these words, he fell down and breathed his last, and great fear came upon all who heard of it. ^acts-of-the-apostles-05-5
 
-6 The young men came and wrapped him up, then carried him out and buried him. ^acts-of-the-apostles-05-6
+6. The young men came and wrapped him up, then carried him out and buried him. ^acts-of-the-apostles-05-6
 
-7 After an interval of about three hours, his wife came in, unaware of what had happened. ^acts-of-the-apostles-05-7
+7. After an interval of about three hours, his wife came in, unaware of what had happened. ^acts-of-the-apostles-05-7
 
-8 Peter said to her, “Tell me, did you sell the land for this amount?” She answered, “Yes, for that amount.” ^acts-of-the-apostles-05-8
+8. Peter said to her, “Tell me, did you sell the land for this amount?” She answered, “Yes, for that amount.” ^acts-of-the-apostles-05-8
 
-9 Then Peter said to her, “Why did you agree to test the Spirit of the Lord? Listen, the footsteps of those who have buried your husband are at the door, and they will carry you out.” ^acts-of-the-apostles-05-9
+9. Then Peter said to her, “Why did you agree to test the Spirit of the Lord? Listen, the footsteps of those who have buried your husband are at the door, and they will carry you out.” ^acts-of-the-apostles-05-9
 
-10 At once, she fell down at his feet and breathed her last. When the young men entered they found her dead, so they carried her out and buried her beside her husband. ^acts-of-the-apostles-05-10
+10. At once, she fell down at his feet and breathed her last. When the young men entered they found her dead, so they carried her out and buried her beside her husband. ^acts-of-the-apostles-05-10
 
-11 And great fear came upon the whole church and upon all who heard of these things. ^acts-of-the-apostles-05-11
+11. And great fear came upon the whole church and upon all who heard of these things. ^acts-of-the-apostles-05-11
 
 **Signs and Wonders of the Apostles.**
 
-12 Many signs and wonders were done among the people at the hands of the apostles. They were all together in Solomon’s portico. ^acts-of-the-apostles-05-12
+12. Many signs and wonders were done among the people at the hands of the apostles. They were all together in Solomon’s portico. ^acts-of-the-apostles-05-12
 
-13 None of the others dared to join them, but the people esteemed them. ^acts-of-the-apostles-05-13
+13. None of the others dared to join them, but the people esteemed them. ^acts-of-the-apostles-05-13
 
-14 Yet more than ever, believers in the Lord, great numbers of men and women, were added to them. ^acts-of-the-apostles-05-14
+14. Yet more than ever, believers in the Lord, great numbers of men and women, were added to them. ^acts-of-the-apostles-05-14
 
-15 Thus they even carried the sick out into the streets and laid them on cots and mats so that when Peter came by, at least his shadow might fall on one or another of them. ^acts-of-the-apostles-05-15
+15. Thus they even carried the sick out into the streets and laid them on cots and mats so that when Peter came by, at least his shadow might fall on one or another of them. ^acts-of-the-apostles-05-15
 
-16 A large number of people from the towns in the vicinity of Jerusalem also gathered, bringing the sick and those disturbed by unclean spirits, and they were all cured. ^acts-of-the-apostles-05-16
+16. A large number of people from the towns in the vicinity of Jerusalem also gathered, bringing the sick and those disturbed by unclean spirits, and they were all cured. ^acts-of-the-apostles-05-16
 
 **Trial before the Sanhedrin.**
 
-17 Then the high priest rose up and all his companions, that is, the party of the Sadducees, and, filled with jealousy, ^acts-of-the-apostles-05-17
+17. Then the high priest rose up and all his companions, that is, the party of the Sadducees, and, filled with jealousy, ^acts-of-the-apostles-05-17
 
-18 laid hands upon the apostles and put them in the public jail. ^acts-of-the-apostles-05-18
+18. laid hands upon the apostles and put them in the public jail. ^acts-of-the-apostles-05-18
 
-19 But during the night, the angel of the Lord opened the doors of the prison, led them out, and said, ^acts-of-the-apostles-05-19
+19. But during the night, the angel of the Lord opened the doors of the prison, led them out, and said, ^acts-of-the-apostles-05-19
 
-20 “Go and take your place in the temple area, and tell the people everything about this life.” ^acts-of-the-apostles-05-20
+20. “Go and take your place in the temple area, and tell the people everything about this life.” ^acts-of-the-apostles-05-20
 
-21 When they heard this, they went to the temple early in the morning and taught. When the high priest and his companions arrived, they convened the Sanhedrin, the full senate of the Israelites, and sent to the jail to have them brought in. ^acts-of-the-apostles-05-21
+21. When they heard this, they went to the temple early in the morning and taught. When the high priest and his companions arrived, they convened the Sanhedrin, the full senate of the Israelites, and sent to the jail to have them brought in. ^acts-of-the-apostles-05-21
 
-22 But the court officers who went did not find them in the prison, so they came back and reported, ^acts-of-the-apostles-05-22
+22. But the court officers who went did not find them in the prison, so they came back and reported, ^acts-of-the-apostles-05-22
 
-23 “We found the jail securely locked and the guards stationed outside the doors, but when we opened them, we found no one inside.” ^acts-of-the-apostles-05-23
+23. “We found the jail securely locked and the guards stationed outside the doors, but when we opened them, we found no one inside.” ^acts-of-the-apostles-05-23
 
-24 When they heard this report, the captain of the temple guard and the chief priests were at a loss about them, as to what this would come to. ^acts-of-the-apostles-05-24
+24. When they heard this report, the captain of the temple guard and the chief priests were at a loss about them, as to what this would come to. ^acts-of-the-apostles-05-24
 
-25 Then someone came in and reported to them, “The men whom you put in prison are in the temple area and are teaching the people.” ^acts-of-the-apostles-05-25
+25. Then someone came in and reported to them, “The men whom you put in prison are in the temple area and are teaching the people.” ^acts-of-the-apostles-05-25
 
-26 Then the captain and the court officers went and brought them in, but without force, because they were afraid of being stoned by the people. ^acts-of-the-apostles-05-26
+26. Then the captain and the court officers went and brought them in, but without force, because they were afraid of being stoned by the people. ^acts-of-the-apostles-05-26
 
-27 When they had brought them in and made them stand before the Sanhedrin, the high priest questioned them, ^acts-of-the-apostles-05-27
+27. When they had brought them in and made them stand before the Sanhedrin, the high priest questioned them, ^acts-of-the-apostles-05-27
 
-28 “We gave you strict orders \[did we not?\] to stop teaching in that name. Yet you have filled Jerusalem with your teaching and want to bring this man’s blood upon us.” ^acts-of-the-apostles-05-28
+28. “We gave you strict orders \[did we not?\] to stop teaching in that name. Yet you have filled Jerusalem with your teaching and want to bring this man’s blood upon us.” ^acts-of-the-apostles-05-28
 
-29 But Peter and the apostles said in reply, “We must obey God rather than men. ^acts-of-the-apostles-05-29
+29. But Peter and the apostles said in reply, “We must obey God rather than men. ^acts-of-the-apostles-05-29
 
-30 The God of our ancestors raised Jesus, though you had him killed by hanging him on a tree. ^acts-of-the-apostles-05-30
+30. The God of our ancestors raised Jesus, though you had him killed by hanging him on a tree. ^acts-of-the-apostles-05-30
 
-31 God exalted him at his right hand as leader and savior to grant Israel repentance and forgiveness of sins. ^acts-of-the-apostles-05-31
+31. God exalted him at his right hand as leader and savior to grant Israel repentance and forgiveness of sins. ^acts-of-the-apostles-05-31
 
-32 We are witnesses of these things, as is the holy Spirit that God has given to those who obey him.” ^acts-of-the-apostles-05-32
+32. We are witnesses of these things, as is the holy Spirit that God has given to those who obey him.” ^acts-of-the-apostles-05-32
 
-33 When they heard this, they became infuriated and wanted to put them to death. ^acts-of-the-apostles-05-33
+33. When they heard this, they became infuriated and wanted to put them to death. ^acts-of-the-apostles-05-33
 
-34 But a Pharisee in the Sanhedrin named Gamaliel, a teacher of the law, respected by all the people, stood up, ordered the men to be put outside for a short time, ^acts-of-the-apostles-05-34
+34. But a Pharisee in the Sanhedrin named Gamaliel, a teacher of the law, respected by all the people, stood up, ordered the men to be put outside for a short time, ^acts-of-the-apostles-05-34
 
-35 and said to them, “Fellow Israelites, be careful what you are about to do to these men. ^acts-of-the-apostles-05-35
+35. and said to them, “Fellow Israelites, be careful what you are about to do to these men. ^acts-of-the-apostles-05-35
 
-36 Some time ago, Theudas appeared, claiming to be someone important, and about four hundred men joined him, but he was killed, and all those who were loyal to him were disbanded and came to nothing. ^acts-of-the-apostles-05-36
+36. Some time ago, Theudas appeared, claiming to be someone important, and about four hundred men joined him, but he was killed, and all those who were loyal to him were disbanded and came to nothing. ^acts-of-the-apostles-05-36
 
-37 After him came Judas the Galilean at the time of the census. He also drew people after him, but he too perished and all who were loyal to him were scattered. ^acts-of-the-apostles-05-37
+37. After him came Judas the Galilean at the time of the census. He also drew people after him, but he too perished and all who were loyal to him were scattered. ^acts-of-the-apostles-05-37
 
-38 So now I tell you, have nothing to do with these men, and let them go. For if this endeavor or this activity is of human origin, it will destroy itself. ^acts-of-the-apostles-05-38
+38. So now I tell you, have nothing to do with these men, and let them go. For if this endeavor or this activity is of human origin, it will destroy itself. ^acts-of-the-apostles-05-38
 
-39 But if it comes from God, you will not be able to destroy them; you may even find yourselves fighting against God.” They were persuaded by him. ^acts-of-the-apostles-05-39
+39. But if it comes from God, you will not be able to destroy them; you may even find yourselves fighting against God.” They were persuaded by him. ^acts-of-the-apostles-05-39
 
-40 After recalling the apostles, they had them flogged, ordered them to stop speaking in the name of Jesus, and dismissed them. ^acts-of-the-apostles-05-40
+40. After recalling the apostles, they had them flogged, ordered them to stop speaking in the name of Jesus, and dismissed them. ^acts-of-the-apostles-05-40
 
-41 So they left the presence of the Sanhedrin, rejoicing that they had been found worthy to suffer dishonor for the sake of the name. ^acts-of-the-apostles-05-41
+41. So they left the presence of the Sanhedrin, rejoicing that they had been found worthy to suffer dishonor for the sake of the name. ^acts-of-the-apostles-05-41
 
-42 And all day long, both at the temple and in their homes, they did not stop teaching and proclaiming the Messiah, Jesus. ^acts-of-the-apostles-05-42
+42. And all day long, both at the temple and in their homes, they did not stop teaching and proclaiming the Messiah, Jesus. ^acts-of-the-apostles-05-42
 
 \* \[[5:1] – [11]\] The sin of Ananias and Sapphira did not consist in the withholding of part of the money but in their deception of the community. Their deaths are ascribed to a lie to the holy Spirit ([.[[acts-of-the-apostles-05|Acts 5]]:3], [9]), i.e., they accepted the honor accorded them by the community for their generosity, but in reality they were not deserving of it.
 

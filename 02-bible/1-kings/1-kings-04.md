@@ -22,45 +22,45 @@ description: 1 Kings, Chapter 4
 
 **Solomon’s Riches: Domestic Affairs.**
 
-1 Solomon was king over all Israel, ^1-kings-04-1
+1. Solomon was king over all Israel, ^1-kings-04-1
 
-2 and these were the officials he had in his service: Azariah, son of Zadok, the priest; ^1-kings-04-2
+2. and these were the officials he had in his service: Azariah, son of Zadok, the priest; ^1-kings-04-2
 
-3 Elihoreph and Ahijah, sons of Shisha, scribes; Jehoshaphat, son of Ahilud, the chancellor; ^1-kings-04-3
+3. Elihoreph and Ahijah, sons of Shisha, scribes; Jehoshaphat, son of Ahilud, the chancellor; ^1-kings-04-3
 
-4 Benaiah, son of Jehoiada, in charge of the army; Zadok and Abiathar, priests; ^1-kings-04-4
+4. Benaiah, son of Jehoiada, in charge of the army; Zadok and Abiathar, priests; ^1-kings-04-4
 
-5 Azariah, son of Nathan, in charge of the governors; Zabud, son of Nathan, priest and companion to the king; ^1-kings-04-5
+5. Azariah, son of Nathan, in charge of the governors; Zabud, son of Nathan, priest and companion to the king; ^1-kings-04-5
 
-6 Ahishar, master of the palace; and Adoniram, son of Abda, in charge of the forced labor. ^1-kings-04-6
+6. Ahishar, master of the palace; and Adoniram, son of Abda, in charge of the forced labor. ^1-kings-04-6
 
-7 Solomon had twelve governors over all Israel who supplied food for the king and his household, each having to provide for one month in the year. ^1-kings-04-7
+7. Solomon had twelve governors over all Israel who supplied food for the king and his household, each having to provide for one month in the year. ^1-kings-04-7
 
-8 Their names were: the son of Hur in the hill country of Ephraim; ^1-kings-04-8
+8. Their names were: the son of Hur in the hill country of Ephraim; ^1-kings-04-8
 
-9 the son of Deker in Makaz, Shaalbim, Beth-shemesh, and Elon Beth-hanan; ^1-kings-04-9
+9. the son of Deker in Makaz, Shaalbim, Beth-shemesh, and Elon Beth-hanan; ^1-kings-04-9
 
-10 the son of Hesed in Arubboth, as well as in Socoh and the whole region of Hepher; ^1-kings-04-10
+10. the son of Hesed in Arubboth, as well as in Socoh and the whole region of Hepher; ^1-kings-04-10
 
-11 the son of Abinadab, in all Naphath-dor; he was married to Taphath, Solomon’s daughter; ^1-kings-04-11
+11. the son of Abinadab, in all Naphath-dor; he was married to Taphath, Solomon’s daughter; ^1-kings-04-11
 
-12 Baana, son of Ahilud, in Taanach and Megiddo and all Beth-shean near Zarethan below Jezreel, from Beth-shean to Abel-meholah to beyond Jokmeam; ^1-kings-04-12
+12. Baana, son of Ahilud, in Taanach and Megiddo and all Beth-shean near Zarethan below Jezreel, from Beth-shean to Abel-meholah to beyond Jokmeam; ^1-kings-04-12
 
-13 the son of Geber in Ramoth-gilead, having charge of the villages of Jair, son of Manasseh, in Gilead; and of the district of Argob in Bashan—sixty large walled cities with gates barred with bronze; ^1-kings-04-13
+13. the son of Geber in Ramoth-gilead, having charge of the villages of Jair, son of Manasseh, in Gilead; and of the district of Argob in Bashan—sixty large walled cities with gates barred with bronze; ^1-kings-04-13
 
-14 Ahinadab, son of Iddo, in Mahanaim; ^1-kings-04-14
+14. Ahinadab, son of Iddo, in Mahanaim; ^1-kings-04-14
 
-15 Ahimaaz, in Naphtali; he was married to Basemath, another daughter of Solomon; ^1-kings-04-15
+15. Ahimaaz, in Naphtali; he was married to Basemath, another daughter of Solomon; ^1-kings-04-15
 
-16 Baana, son of Hushai, in Asher and Aloth; ^1-kings-04-16
+16. Baana, son of Hushai, in Asher and Aloth; ^1-kings-04-16
 
-17 Jehoshaphat, son of Paruah, in Issachar; ^1-kings-04-17
+17. Jehoshaphat, son of Paruah, in Issachar; ^1-kings-04-17
 
-18 Shimei, son of Ela, in Benjamin; ^1-kings-04-18
+18. Shimei, son of Ela, in Benjamin; ^1-kings-04-18
 
-19 Geber, son of Uri, in the land of Gilead, the land of Sihon, king of the Amorites, and of Og, king of Bashan.<br>There was one governor besides, in the land of Judah. ^1-kings-04-19
+19. Geber, son of Uri, in the land of Gilead, the land of Sihon, king of the Amorites, and of Og, king of Bashan.<br>There was one governor besides, in the land of Judah. ^1-kings-04-19
 
-20 Judah and Israel were as numerous as the sands by the sea; they ate and drank and rejoiced. ^1-kings-04-20
+20. Judah and Israel were as numerous as the sands by the sea; they ate and drank and rejoiced. ^1-kings-04-20
 
 \* (4:1] – [5:8]\] The sub-unit on Solomon’s riches is organized around domestic affairs ([4:1] – [20]) and international affairs ([5:1] – [5]), with a short appendix on Solomon’s horses and chariots ([5:6] – [8]). Compare [9:26] – [10:29], where comparable elements reappear.
 

@@ -22,27 +22,27 @@ description: Revelation, Chapter 4
 
 **Vision of Heavenly Worship.**
 
-1 After this I had a vision of an open door to heaven, and I heard the trumpetlike voice that had spoken to me before, saying, “Come up here and I will show you what must happen afterwards.” ^revelation-04-1
+1. After this I had a vision of an open door to heaven, and I heard the trumpetlike voice that had spoken to me before, saying, “Come up here and I will show you what must happen afterwards.” ^revelation-04-1
 
-2 At once I was caught up in spirit. A throne was there in heaven, and on the throne sat ^revelation-04-2
+2. At once I was caught up in spirit. A throne was there in heaven, and on the throne sat ^revelation-04-2
 
-3 one whose appearance sparkled like jasper and carnelian. Around the throne was a halo as brilliant as an emerald. ^revelation-04-3
+3. one whose appearance sparkled like jasper and carnelian. Around the throne was a halo as brilliant as an emerald. ^revelation-04-3
 
-4 Surrounding the throne I saw twenty-four other thrones on which twenty-four elders sat, dressed in white garments and with gold crowns on their heads. ^revelation-04-4
+4. Surrounding the throne I saw twenty-four other thrones on which twenty-four elders sat, dressed in white garments and with gold crowns on their heads. ^revelation-04-4
 
-5 From the throne came flashes of lightning, rumblings, and peals of thunder. Seven flaming torches burned in front of the throne, which are the seven spirits of God. ^revelation-04-5
+5. From the throne came flashes of lightning, rumblings, and peals of thunder. Seven flaming torches burned in front of the throne, which are the seven spirits of God. ^revelation-04-5
 
-6 In front of the throne was something that resembled a sea of glass like crystal.<br>In the center and around the throne, there were four living creatures covered with eyes in front and in back. ^revelation-04-6
+6. In front of the throne was something that resembled a sea of glass like crystal.<br>In the center and around the throne, there were four living creatures covered with eyes in front and in back. ^revelation-04-6
 
-7 The first creature resembled a lion, the second was like a calf, the third had a face like that of a human being, and the fourth looked like an eagle in flight. ^revelation-04-7
+7. The first creature resembled a lion, the second was like a calf, the third had a face like that of a human being, and the fourth looked like an eagle in flight. ^revelation-04-7
 
-8 The four living creatures, each of them with six wings, were covered with eyes inside and out. Day and night they do not stop exclaiming:<br>“Holy, holy, holy is the Lord God almighty,<br>who was, and who is, and who is to come.” ^revelation-04-8
+8. The four living creatures, each of them with six wings, were covered with eyes inside and out. Day and night they do not stop exclaiming:<br>“Holy, holy, holy is the Lord God almighty,<br>who was, and who is, and who is to come.” ^revelation-04-8
 
-9 Whenever the living creatures give glory and honor and thanks to the one who sits on the throne, who lives forever and ever, ^revelation-04-9
+9. Whenever the living creatures give glory and honor and thanks to the one who sits on the throne, who lives forever and ever, ^revelation-04-9
 
-10 the twenty-four elders fall down before the one who sits on the throne and worship him, who lives forever and ever. They throw down their crowns before the throne, exclaiming: ^revelation-04-10
+10. the twenty-four elders fall down before the one who sits on the throne and worship him, who lives forever and ever. They throw down their crowns before the throne, exclaiming: ^revelation-04-10
 
-11 “Worthy are you, Lord our God,<br>to receive glory and honor and power,<br>for you created all things;<br>because of your will they came to be and were created.” ^revelation-04-11
+11. “Worthy are you, Lord our God,<br>to receive glory and honor and power,<br>for you created all things;<br>because of your will they came to be and were created.” ^revelation-04-11
 
 \* (4:1] – [11) The seer now describes a vision of the heavenly court in worship of God enthroned. He reverently avoids naming or describing God but pictures twenty-four elders in priestly and regal attire (([[revelation-04|Rv 4]]:4]) and God’s throne and its surroundings made of precious gems and other symbols that traditionally express the majesty of God (([[revelation-04|Rv 4]]:5] – [6]). Universal creation is represented by the four living creatures (([[revelation-04|Rv 4]]:6] – [7]). Along with the twenty-four elders, they praise God unceasingly in humble [[adoration|Adoration]] (([[revelation-04|Rv 4]]:8] – [11]).
 

@@ -26,13 +26,13 @@ The prayer of the exiles ([2:11] – [3:8]) is a confession of sin and a request
 
 The book can be divided thus:
 
-1 Letter to Jerusalem ([1:1] – [3:8]) ^baruch-00-1
-1 Historical Setting ([1:1] – [9])<br>	2. Confession of Guilt ([1:10] – [2:10])<br>	3. Prayer for Deliverance ([2:11] – [3:8]) ^baruch-00-1
-3 Praise of Wisdom ([3:9] – [4:4]) ^baruch-00-3
-1 Importance of Wisdom ([3:9] – [23])<br>	2. Inaccessibility of Wisdom ([3:24] – [36])<br>	3. Wisdom Contained in the Law ([3:37] – [4:4]) ^baruch-00-1
-5 Baruch’s Poem of Consolation ([4:5] – [5:9]) ^baruch-00-5
-1 Baruch Addresses Diaspora ([4:5] – 9a)<br>	2. Jerusalem Addresses Neighbors (4:9b – [16])<br>	3. Jerusalem Addresses Diaspora ([4:17] – [29])<br>	4. Baruch Addresses Jerusalem ([4:30] – [5:9]) ^baruch-00-1
-7 Letter of Jeremiah ([6:1] – [72]) ^baruch-00-7
+1. Letter to Jerusalem ([1:1] – [3:8]) ^baruch-00-1
+1. Historical Setting ([1:1] – [9])<br>	2. Confession of Guilt ([1:10] – [2:10])<br>	3. Prayer for Deliverance ([2:11] – [3:8]) ^baruch-00-1
+3. Praise of Wisdom ([3:9] – [4:4]) ^baruch-00-3
+1. Importance of Wisdom ([3:9] – [23])<br>	2. Inaccessibility of Wisdom ([3:24] – [36])<br>	3. Wisdom Contained in the Law ([3:37] – [4:4]) ^baruch-00-1
+5. Baruch’s Poem of Consolation ([4:5] – [5:9]) ^baruch-00-5
+1. Baruch Addresses Diaspora ([4:5] – 9a)<br>	2. Jerusalem Addresses Neighbors (4:9b – [16])<br>	3. Jerusalem Addresses Diaspora ([4:17] – [29])<br>	4. Baruch Addresses Jerusalem ([4:30] – [5:9]) ^baruch-00-1
+7. Letter of Jeremiah ([6:1] – [72]) ^baruch-00-7
 
 # Baruch – Chapter Index
 

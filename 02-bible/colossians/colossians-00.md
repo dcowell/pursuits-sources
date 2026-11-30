@@ -32,11 +32,11 @@ Paul wrote the Letter to the Colossians while in prison, but his several impriso
 
 The principal divisions of the Letter to the Colossians are the following:
 
-1 Address ([1:1] – [14]) ^colossians-00-1
-2 The Preeminence of Christ ([1:15] – [2:3]) ^colossians-00-2
-3 Warnings against False Teachers ([2:4] – [23]) ^colossians-00-3
-4 The Ideal Christian Life in the World ([3:1] – [4:6]) ^colossians-00-4
-5 Conclusion ([4:7] – [18]) ^colossians-00-5
+1. Address ([1:1] – [14]) ^colossians-00-1
+2. The Preeminence of Christ ([1:15] – [2:3]) ^colossians-00-2
+3. Warnings against False Teachers ([2:4] – [23]) ^colossians-00-3
+4. The Ideal Christian Life in the World ([3:1] – [4:6]) ^colossians-00-4
+5. Conclusion ([4:7] – [18]) ^colossians-00-5
 
 # Colossians – Chapter Index
 

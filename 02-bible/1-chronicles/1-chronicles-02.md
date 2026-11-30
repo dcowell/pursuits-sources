@@ -20,117 +20,117 @@ description: 1 Chronicles, Chapter 2
 
 ## Chapter 2
 
-1 These were the sons of Israel: Reuben, Simeon, Levi, Judah, Issachar, Zebulun, ^1-chronicles-02-1
+1. These were the sons of Israel: Reuben, Simeon, Levi, Judah, Issachar, Zebulun, ^1-chronicles-02-1
 
-2 Dan, Joseph, Benjamin, Naphtali, Gad, and Asher. ^1-chronicles-02-2
+2. Dan, Joseph, Benjamin, Naphtali, Gad, and Asher. ^1-chronicles-02-2
 
 **Judah.**
 
-3 The sons of Judah were: Er, Onan, and Shelah; these three Bathshua, a Canaanite woman, bore to him. But Judah’s firstborn, Er, was wicked in the sight of the LORD, so he took his life. ^1-chronicles-02-3
+3. The sons of Judah were: Er, Onan, and Shelah; these three Bathshua, a Canaanite woman, bore to him. But Judah’s firstborn, Er, was wicked in the sight of the LORD, so he took his life. ^1-chronicles-02-3
 
-4 Judah’s daughter-in-law Tamar bore him Perez and Zerah, so that he had five sons in all. ^1-chronicles-02-4
+4. Judah’s daughter-in-law Tamar bore him Perez and Zerah, so that he had five sons in all. ^1-chronicles-02-4
 
-5 The sons of Perez were Hezron and Hamul. ^1-chronicles-02-5
+5. The sons of Perez were Hezron and Hamul. ^1-chronicles-02-5
 
-6 The sons of Zerah were Zimri, Ethan, Heman, Calcol, and Darda—five in all. ^1-chronicles-02-6
+6. The sons of Zerah were Zimri, Ethan, Heman, Calcol, and Darda—five in all. ^1-chronicles-02-6
 
-7 The sons of Zimri: Carmi. The sons of Carmi: Achar, who brought trouble upon Israel by violating the ban. ^1-chronicles-02-7
+7. The sons of Zimri: Carmi. The sons of Carmi: Achar, who brought trouble upon Israel by violating the ban. ^1-chronicles-02-7
 
-8 The sons of Ethan: Azariah. ^1-chronicles-02-8
+8. The sons of Ethan: Azariah. ^1-chronicles-02-8
 
-9 The sons born to Hezron were Jerahmeel, Ram, and Chelubai. ^1-chronicles-02-9
+9. The sons born to Hezron were Jerahmeel, Ram, and Chelubai. ^1-chronicles-02-9
 
-10 Ram became the father of Amminadab, and Amminadab became the father of Nahshon, a prince of the Judahites. ^1-chronicles-02-10
+10. Ram became the father of Amminadab, and Amminadab became the father of Nahshon, a prince of the Judahites. ^1-chronicles-02-10
 
-11 Nahshon became the father of Salmah. Salmah became the father of Boaz. ^1-chronicles-02-11
+11. Nahshon became the father of Salmah. Salmah became the father of Boaz. ^1-chronicles-02-11
 
-12 Boaz became the father of Obed. Obed became the father of Jesse. ^1-chronicles-02-12
+12. Boaz became the father of Obed. Obed became the father of Jesse. ^1-chronicles-02-12
 
-13 Jesse became the father of Eliab, his firstborn, of Abinadab, the second son, Shimea, the third, ^1-chronicles-02-13
+13. Jesse became the father of Eliab, his firstborn, of Abinadab, the second son, Shimea, the third, ^1-chronicles-02-13
 
-14 Nethanel, the fourth, Raddai, the fifth, ^1-chronicles-02-14
+14. Nethanel, the fourth, Raddai, the fifth, ^1-chronicles-02-14
 
-15 Ozem, the sixth, and David, the seventh. ^1-chronicles-02-15
+15. Ozem, the sixth, and David, the seventh. ^1-chronicles-02-15
 
-16 Their sisters were Zeruiah and Abigail. Zeruiah had three sons: Abishai, Joab, and Asahel. ^1-chronicles-02-16
+16. Their sisters were Zeruiah and Abigail. Zeruiah had three sons: Abishai, Joab, and Asahel. ^1-chronicles-02-16
 
-17 Abigail bore Amasa, whose father was Jether the Ishmaelite. ^1-chronicles-02-17
+17. Abigail bore Amasa, whose father was Jether the Ishmaelite. ^1-chronicles-02-17
 
-18 By his wife Azubah, Caleb, son of Hezron, became the father of a daughter, Jerioth. Her sons were Jesher, Shobab, and Ardon. ^1-chronicles-02-18
+18. By his wife Azubah, Caleb, son of Hezron, became the father of a daughter, Jerioth. Her sons were Jesher, Shobab, and Ardon. ^1-chronicles-02-18
 
-19 When Azubah died, Caleb married Ephrath, who bore him Hur. ^1-chronicles-02-19
+19. When Azubah died, Caleb married Ephrath, who bore him Hur. ^1-chronicles-02-19
 
-20 Hur became the father of Uri, and Uri became the father of Bezalel. ^1-chronicles-02-20
+20. Hur became the father of Uri, and Uri became the father of Bezalel. ^1-chronicles-02-20
 
-21 Then Hezron had relations with the daughter of Machir, the father of Gilead, whom he married when he was sixty years old. She bore him Segub. ^1-chronicles-02-21
+21. Then Hezron had relations with the daughter of Machir, the father of Gilead, whom he married when he was sixty years old. She bore him Segub. ^1-chronicles-02-21
 
-22 Segub became the father of Jair, who possessed twenty-three cities in the land of Gilead. ^1-chronicles-02-22
+22. Segub became the father of Jair, who possessed twenty-three cities in the land of Gilead. ^1-chronicles-02-22
 
-23 Geshur and Aram took from them the villages of Jair, that is, Kenath and its towns, sixty cities in all, which had belonged to the sons of Machir, the father of Gilead. ^1-chronicles-02-23
+23. Geshur and Aram took from them the villages of Jair, that is, Kenath and its towns, sixty cities in all, which had belonged to the sons of Machir, the father of Gilead. ^1-chronicles-02-23
 
-24 After the death of Hezron, Caleb had relations with Ephrathah, the widow of his father Hezron, and she bore him Ashhur, the father of Tekoa. ^1-chronicles-02-24
+24. After the death of Hezron, Caleb had relations with Ephrathah, the widow of his father Hezron, and she bore him Ashhur, the father of Tekoa. ^1-chronicles-02-24
 
-25 The sons of Jerahmeel, the firstborn of Hezron, were Ram, the firstborn, then Bunah, Oren, and Ozem, his brothers. ^1-chronicles-02-25
+25. The sons of Jerahmeel, the firstborn of Hezron, were Ram, the firstborn, then Bunah, Oren, and Ozem, his brothers. ^1-chronicles-02-25
 
-26 Jerahmeel also had another wife, named Atarah, who was the mother of Onam. ^1-chronicles-02-26
+26. Jerahmeel also had another wife, named Atarah, who was the mother of Onam. ^1-chronicles-02-26
 
-27 The sons of Ram, the firstborn of Jerahmeel, were Maaz, Jamin, and Eker. ^1-chronicles-02-27
+27. The sons of Ram, the firstborn of Jerahmeel, were Maaz, Jamin, and Eker. ^1-chronicles-02-27
 
-28 The sons of Onam were Shammai and Jada. The sons of Shammai were Nadab and Abishur. ^1-chronicles-02-28
+28. The sons of Onam were Shammai and Jada. The sons of Shammai were Nadab and Abishur. ^1-chronicles-02-28
 
-29 Abishur’s wife, who was named Abihail, bore him Ahban and Molid. ^1-chronicles-02-29
+29. Abishur’s wife, who was named Abihail, bore him Ahban and Molid. ^1-chronicles-02-29
 
-30 The sons of Nadab were Seled and Appaim. Seled died childless. ^1-chronicles-02-30
+30. The sons of Nadab were Seled and Appaim. Seled died childless. ^1-chronicles-02-30
 
-31 The sons of Appaim: Ishi. The sons of Ishi: Sheshan. The sons of Sheshan: Ahlai. ^1-chronicles-02-31
+31. The sons of Appaim: Ishi. The sons of Ishi: Sheshan. The sons of Sheshan: Ahlai. ^1-chronicles-02-31
 
-32 The sons of Jada, the brother of Shammai, were Jether and Jonathan. Jether died childless. ^1-chronicles-02-32
+32. The sons of Jada, the brother of Shammai, were Jether and Jonathan. Jether died childless. ^1-chronicles-02-32
 
-33 The sons of Jonathan were Peleth and Zaza. These were the sons of Jerahmeel. ^1-chronicles-02-33
+33. The sons of Jonathan were Peleth and Zaza. These were the sons of Jerahmeel. ^1-chronicles-02-33
 
-34 Sheshan had no sons, only daughters; he had an Egyptian slave named Jarha. ^1-chronicles-02-34
+34. Sheshan had no sons, only daughters; he had an Egyptian slave named Jarha. ^1-chronicles-02-34
 
-35 Sheshan gave his daughter in marriage to his slave Jarha, and she bore him Attai. ^1-chronicles-02-35
+35. Sheshan gave his daughter in marriage to his slave Jarha, and she bore him Attai. ^1-chronicles-02-35
 
-36 Attai became the father of Nathan. Nathan became the father of Zabad. ^1-chronicles-02-36
+36. Attai became the father of Nathan. Nathan became the father of Zabad. ^1-chronicles-02-36
 
-37 Zabad became the father of Ephlal. Ephlal became the father of Obed. ^1-chronicles-02-37
+37. Zabad became the father of Ephlal. Ephlal became the father of Obed. ^1-chronicles-02-37
 
-38 Obed became the father of Jehu. Jehu became the father of Azariah. ^1-chronicles-02-38
+38. Obed became the father of Jehu. Jehu became the father of Azariah. ^1-chronicles-02-38
 
-39 Azariah became the father of Helez. Helez became the father of Eleasah. ^1-chronicles-02-39
+39. Azariah became the father of Helez. Helez became the father of Eleasah. ^1-chronicles-02-39
 
-40 Eleasah became the father of Sismai. Sismai became the father of Shallum. ^1-chronicles-02-40
+40. Eleasah became the father of Sismai. Sismai became the father of Shallum. ^1-chronicles-02-40
 
-41 Shallum became the father of Jekamiah. Jekamiah became the father of Elishama. ^1-chronicles-02-41
+41. Shallum became the father of Jekamiah. Jekamiah became the father of Elishama. ^1-chronicles-02-41
 
-42 The sons of Caleb, the brother of Jerahmeel: Mesha his firstborn, who was the father of Ziph. Then the sons of Mareshah, who was the father of Hebron. ^1-chronicles-02-42
+42. The sons of Caleb, the brother of Jerahmeel: Mesha his firstborn, who was the father of Ziph. Then the sons of Mareshah, who was the father of Hebron. ^1-chronicles-02-42
 
-43 The sons of Hebron were Korah, Tappuah, Rekem, and Shema. ^1-chronicles-02-43
+43. The sons of Hebron were Korah, Tappuah, Rekem, and Shema. ^1-chronicles-02-43
 
-44 Shema became the father of Raham, who was the father of Jorkeam. Rekem became the father of Shammai. ^1-chronicles-02-44
+44. Shema became the father of Raham, who was the father of Jorkeam. Rekem became the father of Shammai. ^1-chronicles-02-44
 
-45 The son of Shammai: Maon, who was the father of Beth-zur. ^1-chronicles-02-45
+45. The son of Shammai: Maon, who was the father of Beth-zur. ^1-chronicles-02-45
 
-46 Ephah, Caleb’s concubine, bore Haran, Moza, and Gazez. Haran became the father of Gazez. ^1-chronicles-02-46
+46. Ephah, Caleb’s concubine, bore Haran, Moza, and Gazez. Haran became the father of Gazez. ^1-chronicles-02-46
 
-47 The sons of Jahdai were Regem, Jotham, Geshan, Pelet, Ephah, and Shaaph. ^1-chronicles-02-47
+47. The sons of Jahdai were Regem, Jotham, Geshan, Pelet, Ephah, and Shaaph. ^1-chronicles-02-47
 
-48 Maacah, Caleb’s concubine, bore Sheber and Tirhanah. ^1-chronicles-02-48
+48. Maacah, Caleb’s concubine, bore Sheber and Tirhanah. ^1-chronicles-02-48
 
-49 She also bore Shaaph, the father of Madmannah, Sheva, the father of Machbenah, and the father of Gibea. Achsah was Caleb’s daughter. ^1-chronicles-02-49
+49. She also bore Shaaph, the father of Madmannah, Sheva, the father of Machbenah, and the father of Gibea. Achsah was Caleb’s daughter. ^1-chronicles-02-49
 
-50 These were sons of Caleb, sons of Hur, the firstborn of Ephrathah: Shobal, the father of Kiriath-jearim, ^1-chronicles-02-50
+50. These were sons of Caleb, sons of Hur, the firstborn of Ephrathah: Shobal, the father of Kiriath-jearim, ^1-chronicles-02-50
 
-51 Salma, the father of Bethlehem, and Hareph, the father of Bethgader. ^1-chronicles-02-51
+51. Salma, the father of Bethlehem, and Hareph, the father of Bethgader. ^1-chronicles-02-51
 
-52 The sons of Shobal, the father of Kiriath-jearim, were Reaiah, half of the Manahathites, ^1-chronicles-02-52
+52. The sons of Shobal, the father of Kiriath-jearim, were Reaiah, half of the Manahathites, ^1-chronicles-02-52
 
-53 and the clans of Kiriath-jearim: the Ithrites, the Puthites, the Shumathites, and the Mishraites. From these the Zorahites and the Eshtaolites derived. ^1-chronicles-02-53
+53. and the clans of Kiriath-jearim: the Ithrites, the Puthites, the Shumathites, and the Mishraites. From these the Zorahites and the Eshtaolites derived. ^1-chronicles-02-53
 
-54 The sons of Salma were Bethlehem, the Netophathites, Atroth-beth-Joab, half of the Manahathites, and the Zorites. ^1-chronicles-02-54
+54. The sons of Salma were Bethlehem, the Netophathites, Atroth-beth-Joab, half of the Manahathites, and the Zorites. ^1-chronicles-02-54
 
-55 The clans of the Sopherim dwelling in Jabez were the Tirathites, the Shimeathites, and the Sucathites. They were the Kenites, who descended from Hammath, the ancestor of the Rechabites. ^1-chronicles-02-55
+55. The clans of the Sopherim dwelling in Jabez were the Tirathites, the Shimeathites, and the Sucathites. They were the Kenites, who descended from Hammath, the ancestor of the Rechabites. ^1-chronicles-02-55
 
 \* \[[2:3] – [4:23]\] The Chronicler had two reasons for placing his genealogy of the tribe of Judah before those of the other tribes, and for making it longer than all the others: his interest in David, who was of the tribe of Judah; and the prominence of descendants of that tribe among the Jews of the Chronicler’s time.
 

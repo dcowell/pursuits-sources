@@ -22,93 +22,93 @@ description: John, Chapter 18
 
 **Jesus Arrested.**
 
-1 When he had said this, Jesus went out with his disciples across the Kidron valley to where there was a garden, into which he and his disciples entered. ^john-18-1
+1. When he had said this, Jesus went out with his disciples across the Kidron valley to where there was a garden, into which he and his disciples entered. ^john-18-1
 
-2 Judas his betrayer also knew the place, because Jesus had often met there with his disciples. ^john-18-2
+2. Judas his betrayer also knew the place, because Jesus had often met there with his disciples. ^john-18-2
 
-3 So Judas got a band of soldiers and guards from the chief priests and the Pharisees and went there with lanterns, torches, and weapons. ^john-18-3
+3. So Judas got a band of soldiers and guards from the chief priests and the Pharisees and went there with lanterns, torches, and weapons. ^john-18-3
 
-4 Jesus, knowing everything that was going to happen to him, went out and said to them, “Whom are you looking for?” ^john-18-4
+4. Jesus, knowing everything that was going to happen to him, went out and said to them, “Whom are you looking for?” ^john-18-4
 
-5 They answered him, “Jesus the Nazorean.” He said to them, “I AM.” Judas his betrayer was also with them. ^john-18-5
+5. They answered him, “Jesus the Nazorean.” He said to them, “I AM.” Judas his betrayer was also with them. ^john-18-5
 
-6 When he said to them, “I AM,” they turned away and fell to the ground. ^john-18-6
+6. When he said to them, “I AM,” they turned away and fell to the ground. ^john-18-6
 
-7 So he again asked them, “Whom are you looking for?” They said, “Jesus the Nazorean.” ^john-18-7
+7. So he again asked them, “Whom are you looking for?” They said, “Jesus the Nazorean.” ^john-18-7
 
-8 Jesus answered, “I told you that I AM. So if you are looking for me, let these men go.” ^john-18-8
+8. Jesus answered, “I told you that I AM. So if you are looking for me, let these men go.” ^john-18-8
 
-9 This was to fulfill what he had said, “I have not lost any of those you gave me.” ^john-18-9
+9. This was to fulfill what he had said, “I have not lost any of those you gave me.” ^john-18-9
 
-10 Then Simon Peter, who had a sword, drew it, struck the high priest’s slave, and cut off his right ear. The slave’s name was Malchus. ^john-18-10
+10. Then Simon Peter, who had a sword, drew it, struck the high priest’s slave, and cut off his right ear. The slave’s name was Malchus. ^john-18-10
 
-11 Jesus said to Peter, “Put your sword into its scabbard. Shall I not drink the cup that the Father gave me?” ^john-18-11
+11. Jesus said to Peter, “Put your sword into its scabbard. Shall I not drink the cup that the Father gave me?” ^john-18-11
 
-12 So the band of soldiers, the tribune, and the Jewish guards seized Jesus, bound him, ^john-18-12
+12. So the band of soldiers, the tribune, and the Jewish guards seized Jesus, bound him, ^john-18-12
 
-13 and brought him to Annas first. He was the father-in-law of Caiaphas, who was high priest that year. ^john-18-13
+13. and brought him to Annas first. He was the father-in-law of Caiaphas, who was high priest that year. ^john-18-13
 
-14 It was Caiaphas who had counseled the Jews that it was better that one man should die rather than the people. ^john-18-14
+14. It was Caiaphas who had counseled the Jews that it was better that one man should die rather than the people. ^john-18-14
 
 **Peter’s First Denial.**
 
-15 Simon Peter and another disciple followed Jesus. Now the other disciple was known to the high priest, and he entered the courtyard of the high priest with Jesus. ^john-18-15
+15. Simon Peter and another disciple followed Jesus. Now the other disciple was known to the high priest, and he entered the courtyard of the high priest with Jesus. ^john-18-15
 
-16 But Peter stood at the gate outside. So the other disciple, the acquaintance of the high priest, went out and spoke to the gatekeeper and brought Peter in. ^john-18-16
+16. But Peter stood at the gate outside. So the other disciple, the acquaintance of the high priest, went out and spoke to the gatekeeper and brought Peter in. ^john-18-16
 
-17 Then the maid who was the gatekeeper said to Peter, “You are not one of this man’s disciples, are you?” He said, “I am not.” ^john-18-17
+17. Then the maid who was the gatekeeper said to Peter, “You are not one of this man’s disciples, are you?” He said, “I am not.” ^john-18-17
 
-18 Now the slaves and the guards were standing around a charcoal fire that they had made, because it was cold, and were warming themselves. Peter was also standing there keeping warm. ^john-18-18
+18. Now the slaves and the guards were standing around a charcoal fire that they had made, because it was cold, and were warming themselves. Peter was also standing there keeping warm. ^john-18-18
 
 **The Inquiry before Annas.**
 
-19 The high priest questioned Jesus about his disciples and about his doctrine. ^john-18-19
+19. The high priest questioned Jesus about his disciples and about his doctrine. ^john-18-19
 
-20 Jesus answered him, “I have spoken publicly to the world. I have always taught in a synagogue or in the temple area where all the Jews gather, and in secret I have said nothing. ^john-18-20
+20. Jesus answered him, “I have spoken publicly to the world. I have always taught in a synagogue or in the temple area where all the Jews gather, and in secret I have said nothing. ^john-18-20
 
-21 Why ask me? Ask those who heard me what I said to them. They know what I said.” ^john-18-21
+21. Why ask me? Ask those who heard me what I said to them. They know what I said.” ^john-18-21
 
-22 When he had said this, one of the temple guards standing there struck Jesus and said, “Is this the way you answer the high priest?” ^john-18-22
+22. When he had said this, one of the temple guards standing there struck Jesus and said, “Is this the way you answer the high priest?” ^john-18-22
 
-23 Jesus answered him, “If I have spoken wrongly, testify to the wrong; but if I have spoken rightly, why do you strike me?” ^john-18-23
+23. Jesus answered him, “If I have spoken wrongly, testify to the wrong; but if I have spoken rightly, why do you strike me?” ^john-18-23
 
-24 Then Annas sent him bound to Caiaphas the high priest. ^john-18-24
+24. Then Annas sent him bound to Caiaphas the high priest. ^john-18-24
 
 **Peter Denies Jesus Again.**
 
-25 Now Simon Peter was standing there keeping warm. And they said to him, “You are not one of his disciples, are you?” He denied it and said, “I am not.” ^john-18-25
+25. Now Simon Peter was standing there keeping warm. And they said to him, “You are not one of his disciples, are you?” He denied it and said, “I am not.” ^john-18-25
 
-26 One of the slaves of the high priest, a relative of the one whose ear Peter had cut off, said, “Didn’t I see you in the garden with him?” ^john-18-26
+26. One of the slaves of the high priest, a relative of the one whose ear Peter had cut off, said, “Didn’t I see you in the garden with him?” ^john-18-26
 
-27 Again Peter denied it. And immediately the cock crowed. ^john-18-27
+27. Again Peter denied it. And immediately the cock crowed. ^john-18-27
 
 **The Trial before Pilate.**
 
-28 Then they brought Jesus from Caiaphas to the praetorium. It was morning. And they themselves did not enter the praetorium, in order not to be defiled so that they could eat the Passover. ^john-18-28
+28. Then they brought Jesus from Caiaphas to the praetorium. It was morning. And they themselves did not enter the praetorium, in order not to be defiled so that they could eat the Passover. ^john-18-28
 
-29 So Pilate came out to them and said, “What charge do you bring \[against\] this man?” ^john-18-29
+29. So Pilate came out to them and said, “What charge do you bring \[against\] this man?” ^john-18-29
 
-30 They answered and said to him, “If he were not a criminal, we would not have handed him over to you.” ^john-18-30
+30. They answered and said to him, “If he were not a criminal, we would not have handed him over to you.” ^john-18-30
 
-31 At this, Pilate said to them, “Take him yourselves, and judge him according to your law.” The Jews answered him, “We do not have the right to execute anyone,” ^john-18-31
+31. At this, Pilate said to them, “Take him yourselves, and judge him according to your law.” The Jews answered him, “We do not have the right to execute anyone,” ^john-18-31
 
-32 in order that the word of Jesus might be fulfilled that he said indicating the kind of death he would die. ^john-18-32
+32. in order that the word of Jesus might be fulfilled that he said indicating the kind of death he would die. ^john-18-32
 
-33 So Pilate went back into the praetorium and summoned Jesus and said to him, “Are you the King of the Jews?” ^john-18-33
+33. So Pilate went back into the praetorium and summoned Jesus and said to him, “Are you the King of the Jews?” ^john-18-33
 
-34 Jesus answered, “Do you say this on your own or have others told you about me?” ^john-18-34
+34. Jesus answered, “Do you say this on your own or have others told you about me?” ^john-18-34
 
-35 Pilate answered, “I am not a Jew, am I? Your own nation and the chief priests handed you over to me. What have you done?” ^john-18-35
+35. Pilate answered, “I am not a Jew, am I? Your own nation and the chief priests handed you over to me. What have you done?” ^john-18-35
 
-36 Jesus answered, “My kingdom does not belong to this world. If my kingdom did belong to this world, my attendants \[would\] be fighting to keep me from being handed over to the Jews. But as it is, my kingdom is not here.” ^john-18-36
+36. Jesus answered, “My kingdom does not belong to this world. If my kingdom did belong to this world, my attendants \[would\] be fighting to keep me from being handed over to the Jews. But as it is, my kingdom is not here.” ^john-18-36
 
-37 So Pilate said to him, “Then you are a king?” Jesus answered, “You say I am a king. For this I was born and for this I came into the world, to testify to the truth. Everyone who belongs to the truth listens to my voice.” ^john-18-37
+37. So Pilate said to him, “Then you are a king?” Jesus answered, “You say I am a king. For this I was born and for this I came into the world, to testify to the truth. Everyone who belongs to the truth listens to my voice.” ^john-18-37
 
-38 Pilate said to him, “What is truth?”<br>When he had said this, he again went out to the Jews and said to them, “I find no guilt in him. ^john-18-38
+38. Pilate said to him, “What is truth?”<br>When he had said this, he again went out to the Jews and said to them, “I find no guilt in him. ^john-18-38
 
-39 But you have a custom that I release one prisoner to you at Passover. Do you want me to release to you the King of the Jews?” ^john-18-39
+39. But you have a custom that I release one prisoner to you at Passover. Do you want me to release to you the King of the Jews?” ^john-18-39
 
-40 They cried out again, “Not this one but Barabbas!” Now Barabbas was a revolutionary. ^john-18-40
+40. They cried out again, “Not this one but Barabbas!” Now Barabbas was a revolutionary. ^john-18-40
 
 \* (18:1] – [14) John does not mention the agony in the garden and the kiss of Judas, nor does he identify the place as Gethsemane or the Mount of Olives.
 

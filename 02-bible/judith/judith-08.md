@@ -22,79 +22,79 @@ description: Judith, Chapter 8
 
 **Description of Judith.**
 
-1 Now in those days Judith, daughter of Merari, son of Ox, son of Joseph, son of Oziel, son of Elkiah, son of Ananias, son of Gideon, son of Raphain, son of Ahitub, son of Elijah, son of Hilkiah, son of Eliab, son of Nathanael, son of Salamiel, son of Sarasadai, son of Simeon, son of Israel, heard of this. ^judith-08-1
+1. Now in those days Judith, daughter of Merari, son of Ox, son of Joseph, son of Oziel, son of Elkiah, son of Ananias, son of Gideon, son of Raphain, son of Ahitub, son of Elijah, son of Hilkiah, son of Eliab, son of Nathanael, son of Salamiel, son of Sarasadai, son of Simeon, son of Israel, heard of this. ^judith-08-1
 
-2 Her husband, Manasseh, of her own tribe and clan, had died at the time of the barley harvest. ^judith-08-2
+2. Her husband, Manasseh, of her own tribe and clan, had died at the time of the barley harvest. ^judith-08-2
 
-3 While he was supervising those who bound the sheaves in the field, he was overcome by the heat; and he collapsed on his bed and died in Bethulia, his native city. He was buried with his ancestors in the field between Dothan and Balamon. ^judith-08-3
+3. While he was supervising those who bound the sheaves in the field, he was overcome by the heat; and he collapsed on his bed and died in Bethulia, his native city. He was buried with his ancestors in the field between Dothan and Balamon. ^judith-08-3
 
-4 Judith was living as a widow in her home for three years and four months. ^judith-08-4
+4. Judith was living as a widow in her home for three years and four months. ^judith-08-4
 
-5 She set up a tent for herself on the roof of her house, put sackcloth about her waist, and wore widow’s clothing. ^judith-08-5
+5. She set up a tent for herself on the roof of her house, put sackcloth about her waist, and wore widow’s clothing. ^judith-08-5
 
-6 She fasted all the days of her widowhood, except sabbath eves and sabbaths, new moon eves and new moons, feastdays and holidays of the house of Israel. ^judith-08-6
+6. She fasted all the days of her widowhood, except sabbath eves and sabbaths, new moon eves and new moons, feastdays and holidays of the house of Israel. ^judith-08-6
 
-7 She was beautiful in appearance and very lovely to behold. Her husband, Manasseh, had left her gold and silver, male and female servants, livestock and fields, which she was maintaining. ^judith-08-7
+7. She was beautiful in appearance and very lovely to behold. Her husband, Manasseh, had left her gold and silver, male and female servants, livestock and fields, which she was maintaining. ^judith-08-7
 
-8 No one had a bad word to say about her, for she feared God greatly. ^judith-08-8
+8. No one had a bad word to say about her, for she feared God greatly. ^judith-08-8
 
 **Judith and the Elders.**
 
-9 So when Judith heard of the harsh words that the people, discouraged by their lack of water, had spoken against their ruler, and of all that Uzziah had said to them in reply, swearing that he would hand over the city to the Assyrians at the end of five days, ^judith-08-9
+9. So when Judith heard of the harsh words that the people, discouraged by their lack of water, had spoken against their ruler, and of all that Uzziah had said to them in reply, swearing that he would hand over the city to the Assyrians at the end of five days, ^judith-08-9
 
-10 she sent her maid who was in charge of all her things to summon Uzziah, Chabris, and Charmis, the elders of her city. ^judith-08-10
+10. she sent her maid who was in charge of all her things to summon Uzziah, Chabris, and Charmis, the elders of her city. ^judith-08-10
 
-11 When they came, she said to them: “Listen to me, you rulers of the people of Bethulia. What you said to the people today is not right. You pronounced this oath, made between God and yourselves, and promised to hand over the city to our enemies unless within a certain time the Lord comes to our aid. ^judith-08-11
+11. When they came, she said to them: “Listen to me, you rulers of the people of Bethulia. What you said to the people today is not right. You pronounced this oath, made between God and yourselves, and promised to hand over the city to our enemies unless within a certain time the Lord comes to our aid. ^judith-08-11
 
-12 Who are you to put God to the test today, setting yourselves in the place of God in human affairs? ^judith-08-12
+12. Who are you to put God to the test today, setting yourselves in the place of God in human affairs? ^judith-08-12
 
-13 And now it is the Lord Almighty you are putting to the test, but you will never understand anything! ^judith-08-13
+13. And now it is the Lord Almighty you are putting to the test, but you will never understand anything! ^judith-08-13
 
-14 You cannot plumb the depths of the human heart or grasp the workings of the human mind; how then can you fathom God, who has made all these things, or discern his mind, or understand his plan?<br>“No, my brothers, do not anger the Lord our God. ^judith-08-14
+14. You cannot plumb the depths of the human heart or grasp the workings of the human mind; how then can you fathom God, who has made all these things, or discern his mind, or understand his plan?<br>“No, my brothers, do not anger the Lord our God. ^judith-08-14
 
-15 For if he does not plan to come to our aid within the five days, he has it equally within his power to protect us at such time as he pleases, or to destroy us in the sight of our enemies. ^judith-08-15
+15. For if he does not plan to come to our aid within the five days, he has it equally within his power to protect us at such time as he pleases, or to destroy us in the sight of our enemies. ^judith-08-15
 
-16 Do not impose conditions on the plans of the Lord our God. God is not like a human being to be moved by threats, nor like a mortal to be cajoled. ^judith-08-16
+16. Do not impose conditions on the plans of the Lord our God. God is not like a human being to be moved by threats, nor like a mortal to be cajoled. ^judith-08-16
 
-17 “So while we wait for the salvation that comes from him, let us call upon him to help us, and he will hear our cry if it pleases him. ^judith-08-17
+17. “So while we wait for the salvation that comes from him, let us call upon him to help us, and he will hear our cry if it pleases him. ^judith-08-17
 
-18 For there has not risen among us in recent generations, nor does there exist today, any tribe, or clan, or district, or city of ours that worships gods made by hands, as happened in former days. ^judith-08-18
+18. For there has not risen among us in recent generations, nor does there exist today, any tribe, or clan, or district, or city of ours that worships gods made by hands, as happened in former days. ^judith-08-18
 
-19 It was for such conduct that our ancestors were handed over to the sword and to pillage, and fell with great destruction before our enemies. ^judith-08-19
+19. It was for such conduct that our ancestors were handed over to the sword and to pillage, and fell with great destruction before our enemies. ^judith-08-19
 
-20 But since we acknowledge no other god but the Lord, we hope that he will not disdain us or any of our people. ^judith-08-20
+20. But since we acknowledge no other god but the Lord, we hope that he will not disdain us or any of our people. ^judith-08-20
 
-21 If we are taken, then all Judea will fall, our sanctuary will be plundered, and God will demand an account from us for their profanation. ^judith-08-21
+21. If we are taken, then all Judea will fall, our sanctuary will be plundered, and God will demand an account from us for their profanation. ^judith-08-21
 
-22 For the slaughter of our kindred, for the taking of exiles from the land, and for the devastation of our inheritance, he will hold us responsible among the nations. Wherever we are enslaved, we will be a scandal and a reproach in the eyes of our masters. ^judith-08-22
+22. For the slaughter of our kindred, for the taking of exiles from the land, and for the devastation of our inheritance, he will hold us responsible among the nations. Wherever we are enslaved, we will be a scandal and a reproach in the eyes of our masters. ^judith-08-22
 
-23 Our servitude will not work to our advantage, but the Lord our God will turn it to disgrace. ^judith-08-23
+23. Our servitude will not work to our advantage, but the Lord our God will turn it to disgrace. ^judith-08-23
 
-24 “Therefore, my brothers, let us set an example for our kindred. Their lives depend on us, and the defense of the sanctuary, the temple, and the altar rests with us. ^judith-08-24
+24. “Therefore, my brothers, let us set an example for our kindred. Their lives depend on us, and the defense of the sanctuary, the temple, and the altar rests with us. ^judith-08-24
 
-25 Besides all this, let us give thanks to the Lord our God for putting us to the test as he did our ancestors. ^judith-08-25
+25. Besides all this, let us give thanks to the Lord our God for putting us to the test as he did our ancestors. ^judith-08-25
 
-26 Recall how he dealt with [[abraham|Abraham]], and how he tested Isaac, and all that happened to Jacob in Syrian Mesopotamia while he was tending the flocks of Laban, his mother’s brother. ^judith-08-26
+26. Recall how he dealt with [[abraham|Abraham]], and how he tested Isaac, and all that happened to Jacob in Syrian Mesopotamia while he was tending the flocks of Laban, his mother’s brother. ^judith-08-26
 
-27 He has not tested us with fire, as he did them, to try their hearts, nor is he taking vengeance on us. But the Lord chastises those who are close to him in order to admonish them.” ^judith-08-27
+27. He has not tested us with fire, as he did them, to try their hearts, nor is he taking vengeance on us. But the Lord chastises those who are close to him in order to admonish them.” ^judith-08-27
 
-28 Then Uzziah said to her: “All that you have said you have spoken truthfully, and no one can deny your words. ^judith-08-28
+28. Then Uzziah said to her: “All that you have said you have spoken truthfully, and no one can deny your words. ^judith-08-28
 
-29 For today is not the first time your wisdom has been evident, but from your earliest days all the people have recognized your understanding, for your heart’s disposition is right. ^judith-08-29
+29. For today is not the first time your wisdom has been evident, but from your earliest days all the people have recognized your understanding, for your heart’s disposition is right. ^judith-08-29
 
-30 The people, however, were so thirsty that they forced us to do for them as we have promised, and to bind ourselves by an oath that we cannot break. ^judith-08-30
+30. The people, however, were so thirsty that they forced us to do for them as we have promised, and to bind ourselves by an oath that we cannot break. ^judith-08-30
 
-31 But now, since you are a devout woman, pray for us that the Lord may send rain to fill up our cisterns. Then we will no longer be fainting from thirst.” ^judith-08-31
+31. But now, since you are a devout woman, pray for us that the Lord may send rain to fill up our cisterns. Then we will no longer be fainting from thirst.” ^judith-08-31
 
-32 Then Judith said to them: “Listen to me! I will perform a deed that will go down from generation to generation among our descendants. ^judith-08-32
+32. Then Judith said to them: “Listen to me! I will perform a deed that will go down from generation to generation among our descendants. ^judith-08-32
 
-33 Stand at the city gate tonight to let me pass through with my maid; and within the days you have specified before you will surrender the city to our enemies, the Lord will deliver Israel by my hand. ^judith-08-33
+33. Stand at the city gate tonight to let me pass through with my maid; and within the days you have specified before you will surrender the city to our enemies, the Lord will deliver Israel by my hand. ^judith-08-33
 
-34 You must not inquire into the affair, for I will not tell you what I am doing until it has been accomplished.” ^judith-08-34
+34. You must not inquire into the affair, for I will not tell you what I am doing until it has been accomplished.” ^judith-08-34
 
-35 Uzziah and the rulers said to her, “Go in peace, and may the Lord God go before you to take vengeance upon our enemies!” ^judith-08-35
+35. Uzziah and the rulers said to her, “Go in peace, and may the Lord God go before you to take vengeance upon our enemies!” ^judith-08-35
 
-36 Then they withdrew from the tent and returned to their posts. ^judith-08-36
+36. Then they withdrew from the tent and returned to their posts. ^judith-08-36
 
 \* (8:1] – [10:10) In this section the hero is introduced ([8:1] – [8]) and prepares to deliver Israel ([8:9] – [10:10]).
 

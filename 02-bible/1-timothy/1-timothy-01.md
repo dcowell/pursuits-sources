@@ -20,53 +20,53 @@ description: 1 Timothy, Chapter 1
 
 **Greeting.**
 
-1 Paul, an apostle of Christ Jesus by command of God our savior and of Christ Jesus our hope, ^1-timothy-01-1
+1. Paul, an apostle of Christ Jesus by command of God our savior and of Christ Jesus our hope, ^1-timothy-01-1
 
-2 to Timothy, my true child in faith: grace, mercy, and peace from God the Father and Christ Jesus our Lord. ^1-timothy-01-2
+2. to Timothy, my true child in faith: grace, mercy, and peace from God the Father and Christ Jesus our Lord. ^1-timothy-01-2
 
 **II. Sound Teaching**
 
 **Warning against False Doctrine.**
 
-3 I repeat the request I made of you when I was on my way to Macedonia, that you stay in Ephesus to instruct certain people not to teach false doctrines ^1-timothy-01-3
+3. I repeat the request I made of you when I was on my way to Macedonia, that you stay in Ephesus to instruct certain people not to teach false doctrines ^1-timothy-01-3
 
-4 or to concern themselves with myths and endless genealogies, which promote speculations rather than the plan of God that is to be received by faith. ^1-timothy-01-4
+4. or to concern themselves with myths and endless genealogies, which promote speculations rather than the plan of God that is to be received by faith. ^1-timothy-01-4
 
-5 The aim of this instruction is love from a pure heart, a good conscience, and a sincere faith. ^1-timothy-01-5
+5. The aim of this instruction is love from a pure heart, a good conscience, and a sincere faith. ^1-timothy-01-5
 
-6 Some people have deviated from these and turned to meaningless talk, ^1-timothy-01-6
+6. Some people have deviated from these and turned to meaningless talk, ^1-timothy-01-6
 
-7 wanting to be teachers of the law, but without understanding either what they are saying or what they assert with such assurance. ^1-timothy-01-7
+7. wanting to be teachers of the law, but without understanding either what they are saying or what they assert with such assurance. ^1-timothy-01-7
 
-8 We know that the law is good, provided that one uses it as law, ^1-timothy-01-8
+8. We know that the law is good, provided that one uses it as law, ^1-timothy-01-8
 
-9 with the understanding that law is meant not for a righteous person but for the lawless and unruly, the godless and sinful, the unholy and profane, those who kill their fathers or mothers, murderers, ^1-timothy-01-9
+9. with the understanding that law is meant not for a righteous person but for the lawless and unruly, the godless and sinful, the unholy and profane, those who kill their fathers or mothers, murderers, ^1-timothy-01-9
 
-10 the unchaste, sodomites,* kidnapers, liars, perjurers, and whatever else is opposed to sound teaching, ^1-timothy-01-10
+10. the unchaste, sodomites,* kidnapers, liars, perjurers, and whatever else is opposed to sound teaching, ^1-timothy-01-10
 
-11 according to the glorious gospel of the blessed God, with which I have been entrusted. ^1-timothy-01-11
+11. according to the glorious gospel of the blessed God, with which I have been entrusted. ^1-timothy-01-11
 
 **Gratitude for God’s Mercy.**
 
-12 I am grateful to him who has strengthened me, Christ Jesus our Lord, because he considered me trustworthy in appointing me to the ministry. ^1-timothy-01-12
+12. I am grateful to him who has strengthened me, Christ Jesus our Lord, because he considered me trustworthy in appointing me to the ministry. ^1-timothy-01-12
 
-13 I was once a blasphemer and a persecutor and an arrogant man, but I have been mercifully treated because I acted out of ignorance in my unbelief. ^1-timothy-01-13
+13. I was once a blasphemer and a persecutor and an arrogant man, but I have been mercifully treated because I acted out of ignorance in my unbelief. ^1-timothy-01-13
 
-14 Indeed, the grace of our Lord has been abundant, along with the faith and love that are in Christ Jesus. ^1-timothy-01-14
+14. Indeed, the grace of our Lord has been abundant, along with the faith and love that are in Christ Jesus. ^1-timothy-01-14
 
-15 This saying is trustworthy* and deserves full acceptance: Christ Jesus came into the world to save sinners. Of these I am the foremost. ^1-timothy-01-15
+15. This saying is trustworthy* and deserves full acceptance: Christ Jesus came into the world to save sinners. Of these I am the foremost. ^1-timothy-01-15
 
-16 But for that reason I was mercifully treated, so that in me, as the foremost, Christ Jesus might display all his patience as an example for those who would come to believe in him for everlasting life. ^1-timothy-01-16
+16. But for that reason I was mercifully treated, so that in me, as the foremost, Christ Jesus might display all his patience as an example for those who would come to believe in him for everlasting life. ^1-timothy-01-16
 
-17 To the king of ages,* incorruptible, invisible, the only God, honor and glory forever and ever. Amen. ^1-timothy-01-17
+17. To the king of ages,* incorruptible, invisible, the only God, honor and glory forever and ever. Amen. ^1-timothy-01-17
 
 **Responsibility of Timothy.**
 
-18 I entrust this charge to you, Timothy, my child, in accordance with the prophetic words once spoken about you.* Through them may you fight a good fight ^1-timothy-01-18
+18. I entrust this charge to you, Timothy, my child, in accordance with the prophetic words once spoken about you.* Through them may you fight a good fight ^1-timothy-01-18
 
-19 by having faith and a good conscience. Some, by rejecting conscience, have made a shipwreck of their faith, ^1-timothy-01-19
+19. by having faith and a good conscience. Some, by rejecting conscience, have made a shipwreck of their faith, ^1-timothy-01-19
 
-20 among them Hymenaeus* and Alexander, whom I have handed over to Satan to be taught not to blaspheme. ^1-timothy-01-20
+20. among them Hymenaeus* and Alexander, whom I have handed over to Satan to be taught not to blaspheme. ^1-timothy-01-20
 
 * [1:1–2] For the Pauline use of the conventional epistolary form, see note on Rom 1:1–7.
 

@@ -22,23 +22,23 @@ description: Isaiah, Chapter 31
 
 ### Against the Egyptian Alliance
 
-1 Ah! Those who go down to Egypt for help,<br>who rely on horses;<br>Who put their trust in chariots because of their number,<br>and in horsemen because of their combined power,<br>But look not to the Holy One of Israel<br>nor seek the LORD! ^isaiah-31-1
+1. Ah! Those who go down to Egypt for help,<br>who rely on horses;<br>Who put their trust in chariots because of their number,<br>and in horsemen because of their combined power,<br>But look not to the Holy One of Israel<br>nor seek the LORD! ^isaiah-31-1
 
-2 Yet he too is wise and will bring disaster;<br>he will not turn from his threats.<br>He will rise up against the house of the wicked<br>and against those who help evildoers. ^isaiah-31-2
+2. Yet he too is wise and will bring disaster;<br>he will not turn from his threats.<br>He will rise up against the house of the wicked<br>and against those who help evildoers. ^isaiah-31-2
 
-3 The Egyptians are human beings, not God,<br>their horses flesh, not spirit;<br>When the LORD stretches forth his hand,<br>the helper shall stumble, the one helped shall fall,<br>and both of them shall perish together. ^isaiah-31-3
+3. The Egyptians are human beings, not God,<br>their horses flesh, not spirit;<br>When the LORD stretches forth his hand,<br>the helper shall stumble, the one helped shall fall,<br>and both of them shall perish together. ^isaiah-31-3
 
-4 For thus says the LORD to me:<br>As a lion or its young<br>growling over the prey,<br>With a band of shepherds<br>assembled against it,<br>Is neither dismayed by their shouts<br>nor cowed by their noise,<br>So shall the LORD of hosts come down<br>to wage war upon Mount Zion, upon its height. ^isaiah-31-4
+4. For thus says the LORD to me:<br>As a lion or its young<br>growling over the prey,<br>With a band of shepherds<br>assembled against it,<br>Is neither dismayed by their shouts<br>nor cowed by their noise,<br>So shall the LORD of hosts come down<br>to wage war upon Mount Zion, upon its height. ^isaiah-31-4
 
-5 Like hovering birds, so the LORD of hosts<br>shall shield Jerusalem,<br>To shield and deliver,<br>to spare and rescue. ^isaiah-31-5
+5. Like hovering birds, so the LORD of hosts<br>shall shield Jerusalem,<br>To shield and deliver,<br>to spare and rescue. ^isaiah-31-5
 
-6 Return, O Israelites, to him whom you have utterly deserted. ^isaiah-31-6
+6. Return, O Israelites, to him whom you have utterly deserted. ^isaiah-31-6
 
-7 On that day each one of you shall reject his idols of silver and gold, which your hands have made. ^isaiah-31-7
+7. On that day each one of you shall reject his idols of silver and gold, which your hands have made. ^isaiah-31-7
 
-8 Assyria shall fall by a sword, not wielded by human being,<br>no mortal sword shall devour him;<br>He shall flee before the sword,<br>and his young men shall be impressed as laborers. ^isaiah-31-8
+8. Assyria shall fall by a sword, not wielded by human being,<br>no mortal sword shall devour him;<br>He shall flee before the sword,<br>and his young men shall be impressed as laborers. ^isaiah-31-8
 
-9 He shall rush past his crag in panic,<br>and his princes desert the standard in terror,<br>Says the LORD who has a fire in Zion<br>and a furnace in Jerusalem. ^isaiah-31-9
+9. He shall rush past his crag in panic,<br>and his princes desert the standard in terror,<br>Says the LORD who has a fire in Zion<br>and a furnace in Jerusalem. ^isaiah-31-9
 
 \* (31:1) Seek the LORD: a technical expression for seeking a prophetic or priestly oracle, similar to the expression “asking my counsel” in [30:2]. The prophet complains that Judah has decided on its policy of alliance with Egypt without first consulting the Lord.
 

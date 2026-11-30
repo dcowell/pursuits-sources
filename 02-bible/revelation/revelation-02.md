@@ -22,69 +22,69 @@ description: Revelation, Chapter 2
 
 **To Ephesus.**
 
-1 “To the angel of the church in Ephesus, write this:<br>“‘The one who holds the seven stars in his right hand and walks in the midst of the seven gold lampstands says this: ^revelation-02-1
+1. “To the angel of the church in Ephesus, write this:<br>“‘The one who holds the seven stars in his right hand and walks in the midst of the seven gold lampstands says this: ^revelation-02-1
 
-2 “I know your works, your labor, and your endurance, and that you cannot tolerate the wicked; you have tested those who call themselves apostles but are not, and discovered that they are impostors. ^revelation-02-2
+2. “I know your works, your labor, and your endurance, and that you cannot tolerate the wicked; you have tested those who call themselves apostles but are not, and discovered that they are impostors. ^revelation-02-2
 
-3 Moreover, you have endurance and have suffered for my name, and you have not grown weary. ^revelation-02-3
+3. Moreover, you have endurance and have suffered for my name, and you have not grown weary. ^revelation-02-3
 
-4 Yet I hold this against you: you have lost the love you had at first. ^revelation-02-4
+4. Yet I hold this against you: you have lost the love you had at first. ^revelation-02-4
 
-5 Realize how far you have fallen. Repent, and do the works you did at first. Otherwise, I will come to you and remove your lampstand from its place, unless you repent. ^revelation-02-5
+5. Realize how far you have fallen. Repent, and do the works you did at first. Otherwise, I will come to you and remove your lampstand from its place, unless you repent. ^revelation-02-5
 
-6 But you have this in your favor: you hate the works of the Nicolaitans, which I also hate. ^revelation-02-6
+6. But you have this in your favor: you hate the works of the Nicolaitans, which I also hate. ^revelation-02-6
 
-7 “‘“Whoever has ears ought to hear what the Spirit says to the churches. To the victor I will give the right to eat from the tree of life that is in the garden of God.”’ ^revelation-02-7
+7. “‘“Whoever has ears ought to hear what the Spirit says to the churches. To the victor I will give the right to eat from the tree of life that is in the garden of God.”’ ^revelation-02-7
 
 **To Smyrna.**
 
-8 “To the angel of the church in Smyrna, write this:<br>“‘The first and the last, who once died but came to life, says this: ^revelation-02-8
+8. “To the angel of the church in Smyrna, write this:<br>“‘The first and the last, who once died but came to life, says this: ^revelation-02-8
 
-9 “I know your tribulation and poverty, but you are rich. I know the slander of those who claim to be Jews and are not, but rather are members of the assembly of Satan. ^revelation-02-9
+9. “I know your tribulation and poverty, but you are rich. I know the slander of those who claim to be Jews and are not, but rather are members of the assembly of Satan. ^revelation-02-9
 
-10 Do not be afraid of anything that you are going to suffer. Indeed, the devil will throw some of you into prison, that you may be tested, and you will face an ordeal for ten days. Remain faithful until death, and I will give you the crown of life. ^revelation-02-10
+10. Do not be afraid of anything that you are going to suffer. Indeed, the devil will throw some of you into prison, that you may be tested, and you will face an ordeal for ten days. Remain faithful until death, and I will give you the crown of life. ^revelation-02-10
 
-11 “‘“Whoever has ears ought to hear what the Spirit says to the churches. The victor shall not be harmed by the second death.”’ ^revelation-02-11
+11. “‘“Whoever has ears ought to hear what the Spirit says to the churches. The victor shall not be harmed by the second death.”’ ^revelation-02-11
 
 **To Pergamum.**
 
-12 “To the angel of the church in Pergamum, write this:<br>“‘The one with the sharp two-edged sword says this: ^revelation-02-12
+12. “To the angel of the church in Pergamum, write this:<br>“‘The one with the sharp two-edged sword says this: ^revelation-02-12
 
-13 “I know that you live where Satan’s throne is, and yet you hold fast to my name and have not denied your faith in me, not even in the days of Antipas, my faithful witness, who was martyred among you, where Satan lives. ^revelation-02-13
+13. “I know that you live where Satan’s throne is, and yet you hold fast to my name and have not denied your faith in me, not even in the days of Antipas, my faithful witness, who was martyred among you, where Satan lives. ^revelation-02-13
 
-14 Yet I have a few things against you. You have some people there who hold to the teaching of Balaam, who instructed Balak to put a stumbling block before the Israelites: to eat food sacrificed to idols and to play the harlot. ^revelation-02-14
+14. Yet I have a few things against you. You have some people there who hold to the teaching of Balaam, who instructed Balak to put a stumbling block before the Israelites: to eat food sacrificed to idols and to play the harlot. ^revelation-02-14
 
-15 Likewise, you also have some people who hold to the teaching of \[the\] Nicolaitans. ^revelation-02-15
+15. Likewise, you also have some people who hold to the teaching of \[the\] Nicolaitans. ^revelation-02-15
 
-16 Therefore, repent. Otherwise, I will come to you quickly and wage war against them with the sword of my mouth. ^revelation-02-16
+16. Therefore, repent. Otherwise, I will come to you quickly and wage war against them with the sword of my mouth. ^revelation-02-16
 
-17 “‘“Whoever has ears ought to hear what the Spirit says to the churches. To the victor I shall give some of the hidden manna; I shall also give a white amulet upon which is inscribed a new name, which no one knows except the one who receives it.”’ ^revelation-02-17
+17. “‘“Whoever has ears ought to hear what the Spirit says to the churches. To the victor I shall give some of the hidden manna; I shall also give a white amulet upon which is inscribed a new name, which no one knows except the one who receives it.”’ ^revelation-02-17
 
 **To Thyatira.**
 
-18 “To the angel of the church in Thyatira, write this:<br>“‘The Son of God, whose eyes are like a fiery flame and whose feet are like polished brass, says this: ^revelation-02-18
+18. “To the angel of the church in Thyatira, write this:<br>“‘The Son of God, whose eyes are like a fiery flame and whose feet are like polished brass, says this: ^revelation-02-18
 
-19 “I know your works, your love, faith, service, and endurance, and that your last works are greater than the first. ^revelation-02-19
+19. “I know your works, your love, faith, service, and endurance, and that your last works are greater than the first. ^revelation-02-19
 
-20 Yet I hold this against you, that you tolerate the woman Jezebel, who calls herself a prophetess, who teaches and misleads my servants to play the harlot and to eat food sacrificed to idols. ^revelation-02-20
+20. Yet I hold this against you, that you tolerate the woman Jezebel, who calls herself a prophetess, who teaches and misleads my servants to play the harlot and to eat food sacrificed to idols. ^revelation-02-20
 
-21 I have given her time to repent, but she refuses to repent of her harlotry. ^revelation-02-21
+21. I have given her time to repent, but she refuses to repent of her harlotry. ^revelation-02-21
 
-22 So I will cast her on a sickbed and plunge those who commit [[adultery]] with her into intense suffering unless they repent of her works. ^revelation-02-22
+22. So I will cast her on a sickbed and plunge those who commit [[adultery]] with her into intense suffering unless they repent of her works. ^revelation-02-22
 
-23 I will also put her children to death. Thus shall all the churches come to know that I am the searcher of hearts and minds and that I will give each of you what your works deserve. ^revelation-02-23
+23. I will also put her children to death. Thus shall all the churches come to know that I am the searcher of hearts and minds and that I will give each of you what your works deserve. ^revelation-02-23
 
-24 But I say to the rest of you in Thyatira, who do not uphold this teaching and know nothing of the so-called deep secrets of Satan: on you I will place no further burden, ^revelation-02-24
+24. But I say to the rest of you in Thyatira, who do not uphold this teaching and know nothing of the so-called deep secrets of Satan: on you I will place no further burden, ^revelation-02-24
 
-25 except that you must hold fast to what you have until I come. ^revelation-02-25
+25. except that you must hold fast to what you have until I come. ^revelation-02-25
 
-26 “‘“To the victor, who keeps to my ways until the end,<br>I will give authority over the nations. ^revelation-02-26
+26. “‘“To the victor, who keeps to my ways until the end,<br>I will give authority over the nations. ^revelation-02-26
 
-27 He will rule them with an iron rod.<br>Like clay vessels will they be smashed, ^revelation-02-27
+27. He will rule them with an iron rod.<br>Like clay vessels will they be smashed, ^revelation-02-27
 
-28 just as I received authority from my Father. And to him I will give the morning star. ^revelation-02-28
+28. just as I received authority from my Father. And to him I will give the morning star. ^revelation-02-28
 
-29 “‘“Whoever has ears ought to hear what the Spirit says to the churches.”’ ^revelation-02-29
+29. “‘“Whoever has ears ought to hear what the Spirit says to the churches.”’ ^revelation-02-29
 
 \* (2:1] – [3:22) Each of the seven letters follows the same pattern: address; description of the exalted Christ; blame and/or praise for the church addressed; threat and/or admonition; final exhortation and promise to all Christians.
 

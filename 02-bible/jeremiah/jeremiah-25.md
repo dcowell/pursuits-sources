@@ -22,83 +22,83 @@ description: Jeremiah, Chapter 25
 
 **Seventy Years of Exile.**
 
-1 The word that came to Jeremiah concerning all the people of Judah, in the fourth year of Jehoiakim, son of Josiah, king of Judah (the first year of Nebuchadnezzar, king of Babylon). ^jeremiah-25-1
+1. The word that came to Jeremiah concerning all the people of Judah, in the fourth year of Jehoiakim, son of Josiah, king of Judah (the first year of Nebuchadnezzar, king of Babylon). ^jeremiah-25-1
 
-2 This word the prophet Jeremiah spoke to all the people of Judah and all the inhabitants of Jerusalem: ^jeremiah-25-2
+2. This word the prophet Jeremiah spoke to all the people of Judah and all the inhabitants of Jerusalem: ^jeremiah-25-2
 
-3 Since the thirteenth year of Josiah, son of Amon, king of Judah, to this day—that is, twenty-three years—the word of the LORD has come to me and I spoke to you untiringly, but you would not listen. ^jeremiah-25-3
+3. Since the thirteenth year of Josiah, son of Amon, king of Judah, to this day—that is, twenty-three years—the word of the LORD has come to me and I spoke to you untiringly, but you would not listen. ^jeremiah-25-3
 
-4 The LORD kept sending you all his servants the prophets, but you refused to listen or pay attention ^jeremiah-25-4
+4. The LORD kept sending you all his servants the prophets, but you refused to listen or pay attention ^jeremiah-25-4
 
-5 to this message: Turn back, each of you, from your evil way and from your evil deeds; then you shall remain in the land which the LORD gave you and your ancestors, from of old and forever. ^jeremiah-25-5
+5. to this message: Turn back, each of you, from your evil way and from your evil deeds; then you shall remain in the land which the LORD gave you and your ancestors, from of old and forever. ^jeremiah-25-5
 
-6 Do not follow other gods to serve and bow down to them; do not provoke me with the works of your hands, or I will bring evil upon you. ^jeremiah-25-6
+6. Do not follow other gods to serve and bow down to them; do not provoke me with the works of your hands, or I will bring evil upon you. ^jeremiah-25-6
 
-7 But you would not listen to me—oracle of the LORD —and so you provoked me with the works of your hands to your own harm. ^jeremiah-25-7
+7. But you would not listen to me—oracle of the LORD —and so you provoked me with the works of your hands to your own harm. ^jeremiah-25-7
 
-8 Hence, thus says the LORD of hosts: Since you would not listen to my words, ^jeremiah-25-8
+8. Hence, thus says the LORD of hosts: Since you would not listen to my words, ^jeremiah-25-8
 
-9 I am about to send for and fetch all the tribes from the north—oracle of the LORD —and I will send for Nebuchadnezzar, king of Babylon, my servant; I will bring them against this land, its inhabitants, and all these neighboring nations. I will doom them, making them an object of horror, of hissing, of everlasting reproach. ^jeremiah-25-9
+9. I am about to send for and fetch all the tribes from the north—oracle of the LORD —and I will send for Nebuchadnezzar, king of Babylon, my servant; I will bring them against this land, its inhabitants, and all these neighboring nations. I will doom them, making them an object of horror, of hissing, of everlasting reproach. ^jeremiah-25-9
 
-10 Among them I will put to an end the song of joy and the song of gladness, the voice of the bridegroom and the voice of the bride, the sound of the millstone and the light of the lamp. ^jeremiah-25-10
+10. Among them I will put to an end the song of joy and the song of gladness, the voice of the bridegroom and the voice of the bride, the sound of the millstone and the light of the lamp. ^jeremiah-25-10
 
-11 This whole land shall be a ruin and a waste. Seventy years these nations shall serve the king of Babylon; ^jeremiah-25-11
+11. This whole land shall be a ruin and a waste. Seventy years these nations shall serve the king of Babylon; ^jeremiah-25-11
 
-12 but when the seventy years have elapsed, I will punish the king of Babylon and that nation and the land of the Chaldeans for their guilt—oracle of the LORD. Their land I will turn into everlasting waste. ^jeremiah-25-12
+12. but when the seventy years have elapsed, I will punish the king of Babylon and that nation and the land of the Chaldeans for their guilt—oracle of the LORD. Their land I will turn into everlasting waste. ^jeremiah-25-12
 
-13 Against that land I will fulfill all the words I have spoken against it, all that is written in this book, which Jeremiah prophesied against all the nations. ^jeremiah-25-13
+13. Against that land I will fulfill all the words I have spoken against it, all that is written in this book, which Jeremiah prophesied against all the nations. ^jeremiah-25-13
 
-14 They also shall serve many nations and great kings, and thus I will repay them according to their own deeds and according to the works of their hands. ^jeremiah-25-14
+14. They also shall serve many nations and great kings, and thus I will repay them according to their own deeds and according to the works of their hands. ^jeremiah-25-14
 
 **The Cup of Judgment on the Nations.**
 
-15 For thus said the LORD, the God of Israel, to me: Take this cup of the wine of wrath from my hand and have all the nations to whom I will send you drink it. ^jeremiah-25-15
+15. For thus said the LORD, the God of Israel, to me: Take this cup of the wine of wrath from my hand and have all the nations to whom I will send you drink it. ^jeremiah-25-15
 
-16 They shall drink, and retch, and go mad, because of the sword I will send among them. ^jeremiah-25-16
+16. They shall drink, and retch, and go mad, because of the sword I will send among them. ^jeremiah-25-16
 
-17 I took the cup from the hand of the LORD and gave it as drink to all the nations to whom the LORD sent me: ^jeremiah-25-17
+17. I took the cup from the hand of the LORD and gave it as drink to all the nations to whom the LORD sent me: ^jeremiah-25-17
 
-18 to Jerusalem, the cities of Judah, its kings and princes, to make them a ruin and a waste, an object of hissing and cursing, as they are today; ^jeremiah-25-18
+18. to Jerusalem, the cities of Judah, its kings and princes, to make them a ruin and a waste, an object of hissing and cursing, as they are today; ^jeremiah-25-18
 
-19 to Pharaoh, king of Egypt, and his servants, princes, all his people ^jeremiah-25-19
+19. to Pharaoh, king of Egypt, and his servants, princes, all his people ^jeremiah-25-19
 
-20 and those of mixed ancestry; all the kings of the land of Uz; all the kings of the land of the Philistines: Ashkelon, Gaza, Ekron, and the remnant of Ashdod; ^jeremiah-25-20
+20. and those of mixed ancestry; all the kings of the land of Uz; all the kings of the land of the Philistines: Ashkelon, Gaza, Ekron, and the remnant of Ashdod; ^jeremiah-25-20
 
-21 Edom, Moab, and the Ammonites; ^jeremiah-25-21
+21. Edom, Moab, and the Ammonites; ^jeremiah-25-21
 
-22 all the kings of Tyre, of Sidon, and of the shores beyond the sea; ^jeremiah-25-22
+22. all the kings of Tyre, of Sidon, and of the shores beyond the sea; ^jeremiah-25-22
 
-23 Dedan and Tema and Buz, all the desert dwellers who shave their temples; ^jeremiah-25-23
+23. Dedan and Tema and Buz, all the desert dwellers who shave their temples; ^jeremiah-25-23
 
-24 all the kings of Arabia; ^jeremiah-25-24
+24. all the kings of Arabia; ^jeremiah-25-24
 
-25 all the kings of Zimri, of Elam, of the Medes; ^jeremiah-25-25
+25. all the kings of Zimri, of Elam, of the Medes; ^jeremiah-25-25
 
-26 all the kings of the north, near and far, one after the other; all the kingdoms upon the face of the earth and after them the king of Sheshach shall drink. ^jeremiah-25-26
+26. all the kings of the north, near and far, one after the other; all the kingdoms upon the face of the earth and after them the king of Sheshach shall drink. ^jeremiah-25-26
 
-27 Tell them: Thus says the LORD of hosts, the God of Israel: Drink! Get drunk and vomit! Fall, never to rise, before the sword that I will send among you! ^jeremiah-25-27
+27. Tell them: Thus says the LORD of hosts, the God of Israel: Drink! Get drunk and vomit! Fall, never to rise, before the sword that I will send among you! ^jeremiah-25-27
 
-28 If they refuse to take the cup from your hand and drink, say to them: Thus says the LORD of hosts: You must drink! ^jeremiah-25-28
+28. If they refuse to take the cup from your hand and drink, say to them: Thus says the LORD of hosts: You must drink! ^jeremiah-25-28
 
-29 Now that I am inflicting evil on this city, called by my name, how can you possibly escape? You shall not escape! I am calling down the sword upon all the inhabitants of the earth—oracle of the LORD of hosts. ^jeremiah-25-29
+29. Now that I am inflicting evil on this city, called by my name, how can you possibly escape? You shall not escape! I am calling down the sword upon all the inhabitants of the earth—oracle of the LORD of hosts. ^jeremiah-25-29
 
-30 As for you, prophesy against them all these words and say to them:<br>The LORD roars from on high,<br>from his holy dwelling he raises his voice;<br>Mightily he roars over his sheepfold,<br>a shout like that of vintagers echoes<br>over all the inhabitants of the earth. ^jeremiah-25-30
+30. As for you, prophesy against them all these words and say to them:<br>The LORD roars from on high,<br>from his holy dwelling he raises his voice;<br>Mightily he roars over his sheepfold,<br>a shout like that of vintagers echoes<br>over all the inhabitants of the earth. ^jeremiah-25-30
 
-31 The uproar spreads<br>to the end of the earth;<br>For the LORD has an indictment against the nations,<br>he enters into judgment against all flesh:<br>The wicked shall be given to the sword—<br>oracle of the LORD. ^jeremiah-25-31
+31. The uproar spreads<br>to the end of the earth;<br>For the LORD has an indictment against the nations,<br>he enters into judgment against all flesh:<br>The wicked shall be given to the sword—<br>oracle of the LORD. ^jeremiah-25-31
 
-32 Thus says the LORD of hosts:<br>Look! disaster stalks<br>nation after nation;<br>A violent storm surges<br>from the recesses of the earth. ^jeremiah-25-32
+32. Thus says the LORD of hosts:<br>Look! disaster stalks<br>nation after nation;<br>A violent storm surges<br>from the recesses of the earth. ^jeremiah-25-32
 
-33 On that day, those whom the LORD has slain will be strewn from one end of the earth to the other. They will not be mourned, they will not be gathered, they will not be buried; they shall lie like dung upon the ground. ^jeremiah-25-33
+33. On that day, those whom the LORD has slain will be strewn from one end of the earth to the other. They will not be mourned, they will not be gathered, they will not be buried; they shall lie like dung upon the ground. ^jeremiah-25-33
 
-34 Howl, you shepherds, and wail!<br>roll on the ground, leaders of the flock!<br>The time for your slaughter has come;<br>like choice rams you shall fall. ^jeremiah-25-34
+34. Howl, you shepherds, and wail!<br>roll on the ground, leaders of the flock!<br>The time for your slaughter has come;<br>like choice rams you shall fall. ^jeremiah-25-34
 
-35 There is no flight for the shepherds,<br>no escape for the leaders of the flock. ^jeremiah-25-35
+35. There is no flight for the shepherds,<br>no escape for the leaders of the flock. ^jeremiah-25-35
 
-36 Listen! Wailing from the shepherds,<br>howling from the leaders of the flock!<br>For the LORD lays waste their grazing place; ^jeremiah-25-36
+36. Listen! Wailing from the shepherds,<br>howling from the leaders of the flock!<br>For the LORD lays waste their grazing place; ^jeremiah-25-36
 
-37 desolate are the peaceful pastures,<br>from the burning wrath of the LORD. ^jeremiah-25-37
+37. desolate are the peaceful pastures,<br>from the burning wrath of the LORD. ^jeremiah-25-37
 
-38 Like a lion he leaves his lair,<br>and their land is made desolate<br>By the sweeping sword,<br>and the burning wrath of the LORD. ^jeremiah-25-38
+38. Like a lion he leaves his lair,<br>and their land is made desolate<br>By the sweeping sword,<br>and the burning wrath of the LORD. ^jeremiah-25-38
 
 \* (25:1] – [14) The fourth year of Jehoiakim: 605 B.C. Officially, the first year of Nebuchadnezzar began the following year; but as early as his victory over Egypt at Carchemish in 605, Nebuchadnezzar wielded dominant power in the Near East. Jeremiah saw in him the fulfillment of his prophecy of the enemy to come from the north (cf. [1:13]; [6:22] – [24]). In vv. [11] – [12] the prophecy of the seventy years’ exile occurs for the first time; cf. [29:10]. This number signifies that the present generation must die out; cf. forty in the exodus tradition ([Nm 14:20] – [23]).
 

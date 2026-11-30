@@ -22,95 +22,95 @@ description: Mark, Chapter 8
 
 **The Feeding of the Four Thousand.**
 
-1 In those days when there again was a great crowd without anything to eat, he summoned the disciples and said, ^mark-08-1
+1. In those days when there again was a great crowd without anything to eat, he summoned the disciples and said, ^mark-08-1
 
-2 “My heart is moved with pity for the crowd, because they have been with me now for three days and have nothing to eat. ^mark-08-2
+2. “My heart is moved with pity for the crowd, because they have been with me now for three days and have nothing to eat. ^mark-08-2
 
-3 If I send them away hungry to their homes, they will collapse on the way, and some of them have come a great distance.” ^mark-08-3
+3. If I send them away hungry to their homes, they will collapse on the way, and some of them have come a great distance.” ^mark-08-3
 
-4 His disciples answered him, “Where can anyone get enough bread to satisfy them here in this deserted place?” ^mark-08-4
+4. His disciples answered him, “Where can anyone get enough bread to satisfy them here in this deserted place?” ^mark-08-4
 
-5 Still he asked them, “How many loaves do you have?” “Seven,” they replied. ^mark-08-5
+5. Still he asked them, “How many loaves do you have?” “Seven,” they replied. ^mark-08-5
 
-6 He ordered the crowd to sit down on the ground. Then, taking the seven loaves he gave thanks, broke them, and gave them to his disciples to distribute, and they distributed them to the crowd. ^mark-08-6
+6. He ordered the crowd to sit down on the ground. Then, taking the seven loaves he gave thanks, broke them, and gave them to his disciples to distribute, and they distributed them to the crowd. ^mark-08-6
 
-7 They also had a few fish. He said the blessing over them and ordered them distributed also. ^mark-08-7
+7. They also had a few fish. He said the blessing over them and ordered them distributed also. ^mark-08-7
 
-8 They ate and were satisfied. They picked up the fragments left over—seven baskets. ^mark-08-8
+8. They ate and were satisfied. They picked up the fragments left over—seven baskets. ^mark-08-8
 
-9 There were about four thousand people.<br>He dismissed them ^mark-08-9
+9. There were about four thousand people.<br>He dismissed them ^mark-08-9
 
-10 and got into the boat with his disciples and came to the region of Dalmanutha. ^mark-08-10
+10. and got into the boat with his disciples and came to the region of Dalmanutha. ^mark-08-10
 
 **The Demand for a Sign.**
 
-11 The Pharisees came forward and began to argue with him, seeking from him a sign from heaven to test him. ^mark-08-11
+11. The Pharisees came forward and began to argue with him, seeking from him a sign from heaven to test him. ^mark-08-11
 
-12 He sighed from the depth of his spirit and said, “Why does this generation seek a sign? Amen, I say to you, no sign will be given to this generation.” ^mark-08-12
+12. He sighed from the depth of his spirit and said, “Why does this generation seek a sign? Amen, I say to you, no sign will be given to this generation.” ^mark-08-12
 
-13 Then he left them, got into the boat again, and went off to the other shore. ^mark-08-13
+13. Then he left them, got into the boat again, and went off to the other shore. ^mark-08-13
 
 **The Leaven of the Pharisees.**
 
-14 They had forgotten to bring bread, and they had only one loaf with them in the boat. ^mark-08-14
+14. They had forgotten to bring bread, and they had only one loaf with them in the boat. ^mark-08-14
 
-15 He enjoined them, “Watch out, guard against the leaven of the Pharisees and the leaven of Herod.” ^mark-08-15
+15. He enjoined them, “Watch out, guard against the leaven of the Pharisees and the leaven of Herod.” ^mark-08-15
 
-16 They concluded among themselves that it was because they had no bread. ^mark-08-16
+16. They concluded among themselves that it was because they had no bread. ^mark-08-16
 
-17 When he became aware of this he said to them, “Why do you conclude that it is because you have no bread? Do you not yet understand or comprehend? Are your hearts hardened? ^mark-08-17
+17. When he became aware of this he said to them, “Why do you conclude that it is because you have no bread? Do you not yet understand or comprehend? Are your hearts hardened? ^mark-08-17
 
-18 Do you have eyes and not see, ears and not hear? And do you not remember, ^mark-08-18
+18. Do you have eyes and not see, ears and not hear? And do you not remember, ^mark-08-18
 
-19 when I broke the five loaves for the five thousand, how many wicker baskets full of fragments you picked up?” They answered him, “Twelve.” ^mark-08-19
+19. when I broke the five loaves for the five thousand, how many wicker baskets full of fragments you picked up?” They answered him, “Twelve.” ^mark-08-19
 
-20 “When I broke the seven loaves for the four thousand, how many full baskets of fragments did you pick up?” They answered \[him\], “Seven.” ^mark-08-20
+20. “When I broke the seven loaves for the four thousand, how many full baskets of fragments did you pick up?” They answered \[him\], “Seven.” ^mark-08-20
 
-21 He said to them, “Do you still not understand?” ^mark-08-21
+21. He said to them, “Do you still not understand?” ^mark-08-21
 
 **The Blind Man of Bethsaida.**
 
-22 When they arrived at Bethsaida, they brought to him a blind man and begged him to touch him. ^mark-08-22
+22. When they arrived at Bethsaida, they brought to him a blind man and begged him to touch him. ^mark-08-22
 
-23 He took the blind man by the hand and led him outside the village. Putting spittle on his eyes he laid his hands on him and asked, “Do you see anything?” ^mark-08-23
+23. He took the blind man by the hand and led him outside the village. Putting spittle on his eyes he laid his hands on him and asked, “Do you see anything?” ^mark-08-23
 
-24 Looking up he replied, “I see people looking like trees and walking.” ^mark-08-24
+24. Looking up he replied, “I see people looking like trees and walking.” ^mark-08-24
 
-25 Then he laid hands on his eyes a second time and he saw clearly; his sight was restored and he could see everything distinctly. ^mark-08-25
+25. Then he laid hands on his eyes a second time and he saw clearly; his sight was restored and he could see everything distinctly. ^mark-08-25
 
-26 Then he sent him home and said, “Do not even go into the village.” ^mark-08-26
+26. Then he sent him home and said, “Do not even go into the village.” ^mark-08-26
 
 # Iii. the Mystery Begins to Be Revealed
 
 **Peter’s Confession About Jesus.**
 
-27 Now Jesus and his disciples set out for the villages of Caesarea Philippi. Along the way he asked his disciples, “Who do people say that I am?” ^mark-08-27
+27. Now Jesus and his disciples set out for the villages of Caesarea Philippi. Along the way he asked his disciples, “Who do people say that I am?” ^mark-08-27
 
-28 They said in reply, “John the Baptist, others Elijah, still others one of the prophets.” ^mark-08-28
+28. They said in reply, “John the Baptist, others Elijah, still others one of the prophets.” ^mark-08-28
 
-29 And he asked them, “But who do you say that I am?” Peter said to him in reply, “You are the Messiah.” ^mark-08-29
+29. And he asked them, “But who do you say that I am?” Peter said to him in reply, “You are the Messiah.” ^mark-08-29
 
-30 Then he warned them not to tell anyone about him. ^mark-08-30
+30. Then he warned them not to tell anyone about him. ^mark-08-30
 
 **The First Prediction of the Passion.**
 
-31 He began to teach them that the Son of Man must suffer greatly and be rejected by the elders, the chief priests, and the scribes, and be killed, and rise after three days. ^mark-08-31
+31. He began to teach them that the Son of Man must suffer greatly and be rejected by the elders, the chief priests, and the scribes, and be killed, and rise after three days. ^mark-08-31
 
-32 He spoke this openly. Then Peter took him aside and began to rebuke him. ^mark-08-32
+32. He spoke this openly. Then Peter took him aside and began to rebuke him. ^mark-08-32
 
-33 At this he turned around and, looking at his disciples, rebuked Peter and said, “Get behind me, Satan. You are thinking not as God does, but as human beings do.” ^mark-08-33
+33. At this he turned around and, looking at his disciples, rebuked Peter and said, “Get behind me, Satan. You are thinking not as God does, but as human beings do.” ^mark-08-33
 
 **The Conditions of Discipleship.**
 
-34 He summoned the crowd with his disciples and said* to them, “Whoever wishes to come after me must deny himself, take up his cross, and follow me. ^mark-08-34
+34. He summoned the crowd with his disciples and said* to them, “Whoever wishes to come after me must deny himself, take up his cross, and follow me. ^mark-08-34
 
-35 For whoever wishes to save his life will lose it, but whoever loses his life for my sake and that of the gospel will save it. ^mark-08-35
+35. For whoever wishes to save his life will lose it, but whoever loses his life for my sake and that of the gospel will save it. ^mark-08-35
 
-36 What profit is there for one to gain the whole world and forfeit his life? ^mark-08-36
+36. What profit is there for one to gain the whole world and forfeit his life? ^mark-08-36
 
-37 What could one give in exchange for his life? ^mark-08-37
+37. What could one give in exchange for his life? ^mark-08-37
 
-38 Whoever is ashamed of me and of my words in this faithless and sinful generation, the Son of Man will be ashamed of when he comes in his Father’s glory with the holy angels.” ^mark-08-38
+38. Whoever is ashamed of me and of my words in this faithless and sinful generation, the Son of Man will be ashamed of when he comes in his Father’s glory with the holy angels.” ^mark-08-38
 
 \* (8:1] – [10) The two accounts of the multiplication of loaves and fishes (([[mark-08|Mk 8]]:1] – [10]; [6:31] – [44]) have eucharistic significance. Their similarity of structure and themes but dissimilarity of detail are considered by many to refer to a single event that, however, developed in two distinct traditions, one Jewish Christian and the other Gentile Christian, since Jesus in Mark’s presentation (([[mark-07|Mk 7]]:24] – [37]) has extended his saving mission to the Gentiles.
 

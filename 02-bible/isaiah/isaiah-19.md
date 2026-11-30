@@ -22,55 +22,55 @@ description: Isaiah, Chapter 19
 
 ### Egypt
 
-1 Oracle on Egypt:<br>See, the LORD is riding on a swift cloud<br>on his way to Egypt;<br>The idols of Egypt tremble before him,<br>the hearts of the Egyptians melt within them. ^isaiah-19-1
+1. Oracle on Egypt:<br>See, the LORD is riding on a swift cloud<br>on his way to Egypt;<br>The idols of Egypt tremble before him,<br>the hearts of the Egyptians melt within them. ^isaiah-19-1
 
-2 I will stir up Egypt against Egypt:<br>brother will war against brother,<br>Neighbor against neighbor,<br>city against city, kingdom against kingdom. ^isaiah-19-2
+2. I will stir up Egypt against Egypt:<br>brother will war against brother,<br>Neighbor against neighbor,<br>city against city, kingdom against kingdom. ^isaiah-19-2
 
-3 The courage of the Egyptians shall ebb away within them,<br>and I will bring their counsel to nought;<br>They shall consult idols and charmers, ghosts and clairvoyants. ^isaiah-19-3
+3. The courage of the Egyptians shall ebb away within them,<br>and I will bring their counsel to nought;<br>They shall consult idols and charmers, ghosts and clairvoyants. ^isaiah-19-3
 
-4 I will deliver Egypt<br>into the power of a cruel master,<br>A harsh king who shall rule over them—<br>oracle of the Lord, the LORD of hosts. ^isaiah-19-4
+4. I will deliver Egypt<br>into the power of a cruel master,<br>A harsh king who shall rule over them—<br>oracle of the Lord, the LORD of hosts. ^isaiah-19-4
 
-5 The waters shall be drained from the sea,<br>the river shall parch and dry up; ^isaiah-19-5
+5. The waters shall be drained from the sea,<br>the river shall parch and dry up; ^isaiah-19-5
 
-6 Its streams shall become foul,<br>and the canals of Egypt shall dwindle and parch.<br>Reeds and rushes shall wither away, ^isaiah-19-6
+6. Its streams shall become foul,<br>and the canals of Egypt shall dwindle and parch.<br>Reeds and rushes shall wither away, ^isaiah-19-6
 
-7 and bulrushes on the bank of the Nile;<br>All the sown land along the Nile<br>shall dry up and blow away, and be no more. ^isaiah-19-7
+7. and bulrushes on the bank of the Nile;<br>All the sown land along the Nile<br>shall dry up and blow away, and be no more. ^isaiah-19-7
 
-8 The fishermen shall mourn and lament,<br>all who cast hook in the Nile;<br>Those who spread their nets in the water<br>shall pine away. ^isaiah-19-8
+8. The fishermen shall mourn and lament,<br>all who cast hook in the Nile;<br>Those who spread their nets in the water<br>shall pine away. ^isaiah-19-8
 
-9 The linen-workers shall be disappointed,<br>the combers and weavers shall turn pale; ^isaiah-19-9
+9. The linen-workers shall be disappointed,<br>the combers and weavers shall turn pale; ^isaiah-19-9
 
-10 The spinners shall be crushed,<br>all the hired laborers shall be despondent. ^isaiah-19-10
+10. The spinners shall be crushed,<br>all the hired laborers shall be despondent. ^isaiah-19-10
 
-11 Utter fools are the princes of Zoan!<br>the wisest of Pharaoh’s advisers give stupid counsel.<br>How can you say to Pharaoh,<br>“I am a descendant of wise men, of ancient kings”? ^isaiah-19-11
+11. Utter fools are the princes of Zoan!<br>the wisest of Pharaoh’s advisers give stupid counsel.<br>How can you say to Pharaoh,<br>“I am a descendant of wise men, of ancient kings”? ^isaiah-19-11
 
-12 Where then are your wise men?<br>Let them tell you and make known<br>What the LORD of hosts has planned<br>against Egypt. ^isaiah-19-12
+12. Where then are your wise men?<br>Let them tell you and make known<br>What the LORD of hosts has planned<br>against Egypt. ^isaiah-19-12
 
-13 The princes of Zoan have become fools,<br>the princes of Memphis have been deceived.<br>The chiefs of its tribes<br>have led Egypt astray. ^isaiah-19-13
+13. The princes of Zoan have become fools,<br>the princes of Memphis have been deceived.<br>The chiefs of its tribes<br>have led Egypt astray. ^isaiah-19-13
 
-14 The LORD has prepared among them<br>a spirit of dizziness,<br>And they have made Egypt stagger in whatever she does,<br>as a drunkard staggers in his vomit. ^isaiah-19-14
+14. The LORD has prepared among them<br>a spirit of dizziness,<br>And they have made Egypt stagger in whatever she does,<br>as a drunkard staggers in his vomit. ^isaiah-19-14
 
-15 Egypt shall accomplish nothing—<br>neither head nor tail, palm branch nor reed, shall accomplish anything. ^isaiah-19-15
+15. Egypt shall accomplish nothing—<br>neither head nor tail, palm branch nor reed, shall accomplish anything. ^isaiah-19-15
 
-16 On that day the Egyptians shall be like women, trembling with fear, because of the LORD of hosts shaking his fist at them. ^isaiah-19-16
+16. On that day the Egyptians shall be like women, trembling with fear, because of the LORD of hosts shaking his fist at them. ^isaiah-19-16
 
-17 And the land of Judah shall be a terror to the Egyptians. Every time they think of Judah, they shall stand in dread because of the plan the LORD of hosts has in mind for them. ^isaiah-19-17
+17. And the land of Judah shall be a terror to the Egyptians. Every time they think of Judah, they shall stand in dread because of the plan the LORD of hosts has in mind for them. ^isaiah-19-17
 
-18 On that day there shall be five cities in the land of Egypt that speak the language of Canaan and swear by the LORD of hosts; one shall be called “City of the Sun.” ^isaiah-19-18
+18. On that day there shall be five cities in the land of Egypt that speak the language of Canaan and swear by the LORD of hosts; one shall be called “City of the Sun.” ^isaiah-19-18
 
-19 On that day there shall be an altar to the LORD at the center of Egypt, and a sacred pillar to the LORD near its boundary. ^isaiah-19-19
+19. On that day there shall be an altar to the LORD at the center of Egypt, and a sacred pillar to the LORD near its boundary. ^isaiah-19-19
 
-20 This will be a sign and witness to the LORD of hosts in the land of Egypt, so that when they cry out to the LORD because of their oppressors, he will send them a savior to defend and deliver them. ^isaiah-19-20
+20. This will be a sign and witness to the LORD of hosts in the land of Egypt, so that when they cry out to the LORD because of their oppressors, he will send them a savior to defend and deliver them. ^isaiah-19-20
 
-21 The LORD shall make himself known to Egypt, and the Egyptians shall know the LORD in that day; they shall offer sacrifices and oblations, make vows to the LORD and fulfill them. ^isaiah-19-21
+21. The LORD shall make himself known to Egypt, and the Egyptians shall know the LORD in that day; they shall offer sacrifices and oblations, make vows to the LORD and fulfill them. ^isaiah-19-21
 
-22 Although the LORD shall smite Egypt severely, he shall heal them; they shall turn to the LORD and he shall be moved by their entreaty and heal them. ^isaiah-19-22
+22. Although the LORD shall smite Egypt severely, he shall heal them; they shall turn to the LORD and he shall be moved by their entreaty and heal them. ^isaiah-19-22
 
-23 On that day there shall be a highway from Egypt to Assyria; the Assyrians shall enter Egypt, and the Egyptians enter Assyria, and the Egyptians shall worship with the Assyrians. ^isaiah-19-23
+23. On that day there shall be a highway from Egypt to Assyria; the Assyrians shall enter Egypt, and the Egyptians enter Assyria, and the Egyptians shall worship with the Assyrians. ^isaiah-19-23
 
-24 On that day Israel shall be a third party with Egypt and Assyria, a blessing in the midst of the earth, ^isaiah-19-24
+24. On that day Israel shall be a third party with Egypt and Assyria, a blessing in the midst of the earth, ^isaiah-19-24
 
-25 when the LORD of hosts gives this blessing: “Blessed be my people Egypt, and the work of my hands Assyria, and my heritage, Israel.” ^isaiah-19-25
+25. when the LORD of hosts gives this blessing: “Blessed be my people Egypt, and the work of my hands Assyria, and my heritage, Israel.” ^isaiah-19-25
 
 \* (19:4) Cruel master…harsh king: possibly the Nubian (Ethiopian) Shabaka who gained control of all of Egypt around 712 B.C.
 

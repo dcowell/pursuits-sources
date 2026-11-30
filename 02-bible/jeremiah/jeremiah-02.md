@@ -22,79 +22,79 @@ description: Jeremiah, Chapter 2
 
 **Infidelity of Israel.**
 
-1 The word of the LORD came to me: ^jeremiah-02-1
+1. The word of the LORD came to me: ^jeremiah-02-1
 
-2 Go, cry out this message for Jerusalem to hear!<br>I remember the devotion of your youth,<br>how you loved me as a bride,<br>Following me in the wilderness,<br>in a land unsown. ^jeremiah-02-2
+2. Go, cry out this message for Jerusalem to hear!<br>I remember the devotion of your youth,<br>how you loved me as a bride,<br>Following me in the wilderness,<br>in a land unsown. ^jeremiah-02-2
 
-3 Israel was dedicated to the LORD,<br>the first fruits of his harvest;<br>All who ate of it were held guilty,<br>evil befell them—oracle of the LORD. ^jeremiah-02-3
+3. Israel was dedicated to the LORD,<br>the first fruits of his harvest;<br>All who ate of it were held guilty,<br>evil befell them—oracle of the LORD. ^jeremiah-02-3
 
-4 Listen to the word of the LORD, house of Jacob!<br>All you clans of the house of Israel, ^jeremiah-02-4
+4. Listen to the word of the LORD, house of Jacob!<br>All you clans of the house of Israel, ^jeremiah-02-4
 
-5 thus says the LORD:<br>What fault did your ancestors find in me<br>that they withdrew from me,<br>Went after emptiness,<br>and became empty themselves? ^jeremiah-02-5
+5. thus says the LORD:<br>What fault did your ancestors find in me<br>that they withdrew from me,<br>Went after emptiness,<br>and became empty themselves? ^jeremiah-02-5
 
-6 They did not ask, “Where is the LORD<br>who brought us up from the land of Egypt,<br>Who led us through the wilderness,<br>through a land of wastes and ravines,<br>A land of drought and darkness,<br>a land which no one crosses,<br>where no one dwells?” ^jeremiah-02-6
+6. They did not ask, “Where is the LORD<br>who brought us up from the land of Egypt,<br>Who led us through the wilderness,<br>through a land of wastes and ravines,<br>A land of drought and darkness,<br>a land which no one crosses,<br>where no one dwells?” ^jeremiah-02-6
 
-7 I brought you into the garden land<br>to eat its fine fruits,<br>But you entered and defiled my land,<br>you turned my heritage into an abomination. ^jeremiah-02-7
+7. I brought you into the garden land<br>to eat its fine fruits,<br>But you entered and defiled my land,<br>you turned my heritage into an abomination. ^jeremiah-02-7
 
-8 The priests did not ask,<br>“Where is the LORD?”<br>The experts in the law did not know me:<br>the shepherds rebelled against me.<br>The prophets prophesied by Baal,<br>and went after useless idols. ^jeremiah-02-8
+8. The priests did not ask,<br>“Where is the LORD?”<br>The experts in the law did not know me:<br>the shepherds rebelled against me.<br>The prophets prophesied by Baal,<br>and went after useless idols. ^jeremiah-02-8
 
-9 Therefore I will again accuse you—oracle of the LORD —<br>even your children’s children I will accuse. ^jeremiah-02-9
+9. Therefore I will again accuse you—oracle of the LORD —<br>even your children’s children I will accuse. ^jeremiah-02-9
 
-10 Cross to the coast of Cyprus and see,<br>send to Kedar and carefully inquire:<br>Where has anything like this been done? ^jeremiah-02-10
+10. Cross to the coast of Cyprus and see,<br>send to Kedar and carefully inquire:<br>Where has anything like this been done? ^jeremiah-02-10
 
-11 Does any other nation change its gods?—<br>even though they are not gods at all!<br>But my people have changed their glory<br>for useless things. ^jeremiah-02-11
+11. Does any other nation change its gods?—<br>even though they are not gods at all!<br>But my people have changed their glory<br>for useless things. ^jeremiah-02-11
 
-12 Be horrified at this, heavens;<br>shudder, be appalled—oracle of the LORD. ^jeremiah-02-12
+12. Be horrified at this, heavens;<br>shudder, be appalled—oracle of the LORD. ^jeremiah-02-12
 
-13 Two evils my people have done:<br>they have forsaken me, the source of living waters;<br>They have dug themselves cisterns,<br>broken cisterns that cannot hold water. ^jeremiah-02-13
+13. Two evils my people have done:<br>they have forsaken me, the source of living waters;<br>They have dug themselves cisterns,<br>broken cisterns that cannot hold water. ^jeremiah-02-13
 
-14 Is Israel a slave, a house-born servant?<br>Why then has he become plunder? ^jeremiah-02-14
+14. Is Israel a slave, a house-born servant?<br>Why then has he become plunder? ^jeremiah-02-14
 
-15 Against him lions roar,<br>they raise their voices.<br>They have turned his land into a waste;<br>his cities are charred ruins, without an inhabitant. ^jeremiah-02-15
+15. Against him lions roar,<br>they raise their voices.<br>They have turned his land into a waste;<br>his cities are charred ruins, without an inhabitant. ^jeremiah-02-15
 
-16 Yes, the people of Memphis and Tahpanhes<br>shave the crown of your head. ^jeremiah-02-16
+16. Yes, the people of Memphis and Tahpanhes<br>shave the crown of your head. ^jeremiah-02-16
 
-17 Has not forsaking the LORD, your God,<br>done this to you? ^jeremiah-02-17
+17. Has not forsaking the LORD, your God,<br>done this to you? ^jeremiah-02-17
 
-18 And now, why go to Egypt,<br>to drink the waters of the Nile?<br>Why go to Assyria,<br>to drink the waters of the River? ^jeremiah-02-18
+18. And now, why go to Egypt,<br>to drink the waters of the Nile?<br>Why go to Assyria,<br>to drink the waters of the River? ^jeremiah-02-18
 
-19 Your own wickedness chastises you,<br>your own infidelities punish you.<br>Know then, and see, how evil and bitter<br>is your forsaking the LORD, your God,<br>And your showing no fear of me,<br>oracle of the Lord, the G OD of hosts. ^jeremiah-02-19
+19. Your own wickedness chastises you,<br>your own infidelities punish you.<br>Know then, and see, how evil and bitter<br>is your forsaking the LORD, your God,<br>And your showing no fear of me,<br>oracle of the Lord, the G OD of hosts. ^jeremiah-02-19
 
-20 Long ago you broke your yoke,<br>you tore off your bonds.<br>You said, “I will not serve.”<br>On every high hill, under every green tree,<br>you sprawled and served as a prostitute. ^jeremiah-02-20
+20. Long ago you broke your yoke,<br>you tore off your bonds.<br>You said, “I will not serve.”<br>On every high hill, under every green tree,<br>you sprawled and served as a prostitute. ^jeremiah-02-20
 
-21 But I had planted you as a choice vine,<br>all pedigreed stock;<br>How could you turn out so obnoxious to me,<br>a spurious vine? ^jeremiah-02-21
+21. But I had planted you as a choice vine,<br>all pedigreed stock;<br>How could you turn out so obnoxious to me,<br>a spurious vine? ^jeremiah-02-21
 
-22 Even if you scour it with lye,<br>and use much soap,<br>The stain of your guilt is still before me,<br>oracle of the Lord G OD. ^jeremiah-02-22
+22. Even if you scour it with lye,<br>and use much soap,<br>The stain of your guilt is still before me,<br>oracle of the Lord G OD. ^jeremiah-02-22
 
-23 How can you say, “I am not defiled,<br>I have not pursued the Baals”?<br>Consider your conduct in the Valley,<br>recall what you have done:<br>A skittish young camel,<br>running back and forth, ^jeremiah-02-23
+23. How can you say, “I am not defiled,<br>I have not pursued the Baals”?<br>Consider your conduct in the Valley,<br>recall what you have done:<br>A skittish young camel,<br>running back and forth, ^jeremiah-02-23
 
-24 a wild donkey bred in the wilderness,<br>Sniffing the wind in her desire—<br>who can restrain her lust?<br>None seeking her need tire themselves;<br>in her time they will find her. ^jeremiah-02-24
+24. a wild donkey bred in the wilderness,<br>Sniffing the wind in her desire—<br>who can restrain her lust?<br>None seeking her need tire themselves;<br>in her time they will find her. ^jeremiah-02-24
 
-25 Stop wearing out your feet<br>and parching your throat!<br>But you say, “No use! No!<br>How I love these strangers,<br>after them I must go.” ^jeremiah-02-25
+25. Stop wearing out your feet<br>and parching your throat!<br>But you say, “No use! No!<br>How I love these strangers,<br>after them I must go.” ^jeremiah-02-25
 
-26 As the thief is shamed when caught,<br>so shall the house of Israel be shamed:<br>They, their kings, their princes,<br>their priests and their prophets; ^jeremiah-02-26
+26. As the thief is shamed when caught,<br>so shall the house of Israel be shamed:<br>They, their kings, their princes,<br>their priests and their prophets; ^jeremiah-02-26
 
-27 They say to a piece of wood, “You are my father,”<br>and to a stone, “You gave me birth.”<br>They turn their backs to me, not their faces;<br>yet in their time of trouble they cry out,<br>“Rise up and save us!” ^jeremiah-02-27
+27. They say to a piece of wood, “You are my father,”<br>and to a stone, “You gave me birth.”<br>They turn their backs to me, not their faces;<br>yet in their time of trouble they cry out,<br>“Rise up and save us!” ^jeremiah-02-27
 
-28 Where are the gods you made for yourselves?<br>Let them rise up!<br>Will they save you in your time of trouble?<br>For as numerous as your cities<br>are your gods, O Judah!<br>And as many as the streets of Jerusalem<br>are the altars you have set up for Baal. ^jeremiah-02-28
+28. Where are the gods you made for yourselves?<br>Let them rise up!<br>Will they save you in your time of trouble?<br>For as numerous as your cities<br>are your gods, O Judah!<br>And as many as the streets of Jerusalem<br>are the altars you have set up for Baal. ^jeremiah-02-28
 
-29 Why are you arguing with me?<br>You have all rebelled against me—oracle of the LORD. ^jeremiah-02-29
+29. Why are you arguing with me?<br>You have all rebelled against me—oracle of the LORD. ^jeremiah-02-29
 
-30 In vain I struck your children;<br>correction they did not take.<br>Your sword devoured your prophets<br>like a ravening lion. ^jeremiah-02-30
+30. In vain I struck your children;<br>correction they did not take.<br>Your sword devoured your prophets<br>like a ravening lion. ^jeremiah-02-30
 
-31 You people of this generation,<br>consider the word of the Lord:<br>Have I become a wilderness to Israel,<br>a land of gloom?<br>Why then do my people say, “We have moved on,<br>we will not come to you any more”? ^jeremiah-02-31
+31. You people of this generation,<br>consider the word of the Lord:<br>Have I become a wilderness to Israel,<br>a land of gloom?<br>Why then do my people say, “We have moved on,<br>we will not come to you any more”? ^jeremiah-02-31
 
-32 Does a young woman forget her jewelry,<br>a bride her sash?<br>Yet my people have forgotten me<br>days without number. ^jeremiah-02-32
+32. Does a young woman forget her jewelry,<br>a bride her sash?<br>Yet my people have forgotten me<br>days without number. ^jeremiah-02-32
 
-33 How well you pick your way<br>when seeking love!<br>In your wickedness,<br>you have gone by ways unclean! ^jeremiah-02-33
+33. How well you pick your way<br>when seeking love!<br>In your wickedness,<br>you have gone by ways unclean! ^jeremiah-02-33
 
-34 On your clothing is<br>the life-blood of the innocent,<br>you did not find them committing burglary; ^jeremiah-02-34
+34. On your clothing is<br>the life-blood of the innocent,<br>you did not find them committing burglary; ^jeremiah-02-34
 
-35 Nonetheless you say, “I am innocent;<br>at least, his anger is turned away from me.”<br>Listen! I will judge you<br>on that word of yours, “I have not sinned.” ^jeremiah-02-35
+35. Nonetheless you say, “I am innocent;<br>at least, his anger is turned away from me.”<br>Listen! I will judge you<br>on that word of yours, “I have not sinned.” ^jeremiah-02-35
 
-36 How frivolous you have become<br>in changing your course!<br>By Egypt you will be shamed,<br>just as you were shamed by Assyria. ^jeremiah-02-36
+36. How frivolous you have become<br>in changing your course!<br>By Egypt you will be shamed,<br>just as you were shamed by Assyria. ^jeremiah-02-36
 
-37 From there too you will go out,<br>your hands upon your head;<br>For the LORD has rejected those in whom you trust,<br>with them you will have no success. ^jeremiah-02-37
+37. From there too you will go out,<br>your hands upon your head;<br>For the LORD has rejected those in whom you trust,<br>with them you will have no success. ^jeremiah-02-37
 
 \* (2:1] – [3:5) These chapters may contain some of Jeremiah’s early preaching. He portrays Israel as the wife of the Lord, faithful only in the beginning, when she walked behind him ([2:2] – [3], [5]; [3:1]). Consistent with the marriage metaphor, he describes her present unfaithfulness as [[adultery]] ([2:20]; [3:2] – [3]); now she walks behind the Baals.
 

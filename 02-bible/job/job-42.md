@@ -20,43 +20,43 @@ description: Job, Chapter 42
 
 ## Chapter 42
 
-1 Then Job answered the LORD and said: ^job-42-1
+1. Then Job answered the LORD and said: ^job-42-1
 
-2 I know that you can do all things,<br>and that no purpose of yours can be hindered. ^job-42-2
+2. I know that you can do all things,<br>and that no purpose of yours can be hindered. ^job-42-2
 
-3 “Who is this who obscures counsel with ignorance?”<br>I have spoken but did not understand;<br>things too marvelous for me, which I did not know. ^job-42-3
+3. “Who is this who obscures counsel with ignorance?”<br>I have spoken but did not understand;<br>things too marvelous for me, which I did not know. ^job-42-3
 
-4 “Listen, and I will speak;<br>I will question you, and you tell me the answers.” ^job-42-4
+4. “Listen, and I will speak;<br>I will question you, and you tell me the answers.” ^job-42-4
 
-5 By hearsay I had heard of you,<br>but now my eye has seen you. ^job-42-5
+5. By hearsay I had heard of you,<br>but now my eye has seen you. ^job-42-5
 
-6 Therefore I disown what I have said,<br>and repent in dust and ashes. ^job-42-6
+6. Therefore I disown what I have said,<br>and repent in dust and ashes. ^job-42-6
 
 # Ix. Epilogue
 
 **Job’s Restoration.**
 
-7 And after the LORD had spoken these words to Job, the LORD said to Eliphaz the Temanite, “My anger blazes against you and your two friends! You have not spoken rightly concerning me, as has my servant Job. ^job-42-7
+7. And after the LORD had spoken these words to Job, the LORD said to Eliphaz the Temanite, “My anger blazes against you and your two friends! You have not spoken rightly concerning me, as has my servant Job. ^job-42-7
 
-8 So now take seven bulls and seven rams, and go to my servant Job, and sacrifice a burnt offering for yourselves, and let my servant Job pray for you. To him I will show favor, and not punish your folly, for you have not spoken rightly concerning me, as has my servant Job.” ^job-42-8
+8. So now take seven bulls and seven rams, and go to my servant Job, and sacrifice a burnt offering for yourselves, and let my servant Job pray for you. To him I will show favor, and not punish your folly, for you have not spoken rightly concerning me, as has my servant Job.” ^job-42-8
 
-9 Then Eliphaz the Temanite, and Bildad the Shuhite, and Zophar the Naamathite, went and did as the LORD had commanded them. The LORD showed favor to Job. ^job-42-9
+9. Then Eliphaz the Temanite, and Bildad the Shuhite, and Zophar the Naamathite, went and did as the LORD had commanded them. The LORD showed favor to Job. ^job-42-9
 
-10 The LORD also restored the prosperity of Job, after he had prayed for his friends; the LORD even gave to Job twice as much as he had before. ^job-42-10
+10. The LORD also restored the prosperity of Job, after he had prayed for his friends; the LORD even gave to Job twice as much as he had before. ^job-42-10
 
-11 Then all his brothers and sisters came to him, and all his former acquaintances, and they dined with him in his house. They consoled and comforted him for all the evil the LORD had brought upon him, and each one gave him a piece of money and a gold ring. ^job-42-11
+11. Then all his brothers and sisters came to him, and all his former acquaintances, and they dined with him in his house. They consoled and comforted him for all the evil the LORD had brought upon him, and each one gave him a piece of money and a gold ring. ^job-42-11
 
-12 Thus the LORD blessed the later days of Job more than his earlier ones. Now he had fourteen thousand sheep, six thousand camels, a thousand yoke of oxen, and a thousand she-donkeys. ^job-42-12
+12. Thus the LORD blessed the later days of Job more than his earlier ones. Now he had fourteen thousand sheep, six thousand camels, a thousand yoke of oxen, and a thousand she-donkeys. ^job-42-12
 
-13 He also had seven sons and three daughters: ^job-42-13
+13. He also had seven sons and three daughters: ^job-42-13
 
-14 the first daughter he called Jemimah, the second Keziah, and the third Keren-happuch. ^job-42-14
+14. the first daughter he called Jemimah, the second Keziah, and the third Keren-happuch. ^job-42-14
 
-15 In all the land no other women were as beautiful as the daughters of Job; and their father gave them an inheritance among their brothers. ^job-42-15
+15. In all the land no other women were as beautiful as the daughters of Job; and their father gave them an inheritance among their brothers. ^job-42-15
 
-16 After this, Job lived a hundred and forty years; and he saw his children, his grandchildren, and even his great-grandchildren. ^job-42-16
+16. After this, Job lived a hundred and forty years; and he saw his children, his grandchildren, and even his great-grandchildren. ^job-42-16
 
-17 Then Job died, old and full of years. ^job-42-17
+17. Then Job died, old and full of years. ^job-42-17
 
 \* (42:2] – [4) In his final speech, Job quotes God’s own words (see [38:2] – [3]; [40:7]).
 
