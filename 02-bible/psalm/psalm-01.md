@@ -1,4 +1,4 @@
-﻿---
+---
 type: bible
 title: Psalm 1
 url: https://bible.usccb.org/bible/psalms/1

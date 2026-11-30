@@ -46,27 +46,15 @@ description: Psalms, Psalm 10
 
 ## III
 
+12. Rise up, LORD! God, lift up your hand!<br>Do not forget the poor! ^psalm-10-12
 
-14 But you do see; ^psalm-10-14
+13. Why should the wicked scorn God,<br>say in their hearts, “God does not care”? ^psalm-10-13
 
-you take note of misery and sorrow;
+14. But you do see;<br>you take note of misery and sorrow;<br>you take the matter in hand.<br>To you the helpless can entrust their cause;<br>you are the defender of orphans. ^psalm-10-14
 
-you take the matter in hand.
-
-To you the helpless can entrust their cause;
-
-you are the defender of orphans.
-
-15 Break the arm of the wicked and depraved; ^psalm-10-15
-
-make them account for their crimes;
-
-let none of them survive.
+15. Break the arm of the wicked and depraved;<br>make them account for their crimes;<br>let none of them survive. ^psalm-10-15
 
 ## IV
-
-16 The LORD is king forever; ^psalm-10-16
-the nations have vanished from his land.
 
 16. The LORD is king forever;<br>the nations have vanished from his land. ^psalm-10-16
 
