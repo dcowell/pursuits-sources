@@ -40,11 +40,7 @@ description: Revelation, Chapter 13
 
 9 Whoever has ears ought to hear these words. ^revelation-13-9
 
-10 Anyone destined for captivity goes into captivity. ^revelation-13-10
-
-Anyone destined to be slain by the sword shall be slain by the sword.
-
-Such is the faithful endurance of the holy ones.
+10 Anyone destined for captivity goes into captivity.<br>Anyone destined to be slain by the sword shall be slain by the sword.<br>Such is the faithful endurance of the holy ones. ^revelation-13-10
 
 **The Second Beast.**
 

@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 11
 url: https://bible.usccb.org/bible/psalms/11
 aliases:
- - Psalm 11
- - psalm-11
+  - Psalm 11
+  - psalm-11
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -24,21 +24,21 @@ For the leader. Of David.
 
 ### I
 
-1. In the LORD I take refuge;<br>how can you say to me,<br>“Flee like a bird to the mountains! ^psalm-11-1
+1 In the LORD I take refuge;<br>how can you say to me,<br>“Flee like a bird to the mountains! ^psalm-11-1
 
-2. See how the wicked string their bows,<br>fit their arrows to the string<br>to shoot from the shadows at the upright of heart. ^psalm-11-2
+2 See how the wicked string their bows,<br>fit their arrows to the string<br>to shoot from the shadows at the upright of heart. ^psalm-11-2
 
-3. If foundations are destroyed,<br>what can the just one do?” ^psalm-11-3
+3 If foundations are destroyed,<br>what can the just one do?” ^psalm-11-3
 
 ### II
 
-4. The LORD is in his holy temple;<br>the LORD’s throne is in heaven.<br>God’s eyes keep careful watch;<br>they test the children of Adam. ^psalm-11-4
+4 The LORD is in his holy temple;<br>the LORD’s throne is in heaven.<br>God’s eyes keep careful watch;<br>they test the children of Adam. ^psalm-11-4
 
-5. The LORD tests the righteous and the wicked,<br>hates those who love violence, ^psalm-11-5
+5 The LORD tests the righteous and the wicked,<br>hates those who love violence, ^psalm-11-5
 
-6. And rains upon the wicked<br>fiery coals and brimstone,<br>a scorching wind their allotted cup. ^psalm-11-6
+6 And rains upon the wicked<br>fiery coals and brimstone,<br>a scorching wind their allotted cup. ^psalm-11-6
 
-7. The LORD is just and loves just deeds;<br>the upright will see his face. ^psalm-11-7
+7 The LORD is just and loves just deeds;<br>the upright will see his face. ^psalm-11-7
 
 \* (Psalm 11) A song of trust. Though friends counsel flight to the mountain country (a traditional hideout) to escape trouble (([[psalm-11|Ps 11]]:1] – [3]), the innocent psalmist reaffirms confidence in God, who protects those who seek asylum in the Temple (([[psalm-11|Ps 11]]:4] – [7]).
 

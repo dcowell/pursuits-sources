@@ -24,229 +24,105 @@ description: 2 Samuel, Chapter 22
 
 1 David proclaimed the words of this song to the LORD when the LORD had rescued him from the grasp of all his enemies and from the grasp of Saul. ^2-samuel-22-1
 
-2 He said: ^2-samuel-22-2
+2 He said:<br>O LORD, my rock, my fortress, my deliverer, ^2-samuel-22-2
 
-O LORD, my rock, my fortress, my deliverer,
+3 my God, my rock of refuge!<br>My shield, my saving horn,<br>my stronghold, my refuge,<br>my savior, from violence you keep me safe. ^2-samuel-22-3
 
-3 my God, my rock of refuge! ^2-samuel-22-3
+4 Praised be the LORD, I exclaim!<br>I have been delivered from my enemies. ^2-samuel-22-4
 
-My shield, my saving horn,
+5 The breakers of death surged round about me,<br>the menacing floods terrified me; ^2-samuel-22-5
 
-my stronghold, my refuge,
+6 The cords of Sheol tightened;<br>the snares of death lay in wait for me. ^2-samuel-22-6
 
-my savior, from violence you keep me safe.
+7 In my distress I called out: LORD!<br>I cried out to my God;<br>From his temple he heard my voice,<br>my cry reached his ears. ^2-samuel-22-7
 
-4 Praised be the LORD, I exclaim! ^2-samuel-22-4
+8 The earth rocked and shook;<br>the foundations of the heavens trembled;<br>they shook as his wrath flared up. ^2-samuel-22-8
 
-I have been delivered from my enemies.
+9 Smoke rose in his nostrils,<br>a devouring fire from his mouth;<br>it kindled coals into flame. ^2-samuel-22-9
 
-5 The breakers of death surged round about me, ^2-samuel-22-5
+10 He parted the heavens and came down,<br>a dark cloud under his feet. ^2-samuel-22-10
 
-the menacing floods terrified me;
+11 Mounted on a cherub he flew,<br>borne along on the wings of the wind. ^2-samuel-22-11
 
-6 The cords of Sheol tightened; ^2-samuel-22-6
+12 He made darkness the cover about him,<br>a mass of water, heavy thunderheads. ^2-samuel-22-12
 
-the snares of death lay in wait for me.
+13 From the brightness of his presence<br>coals were kindled to flame. ^2-samuel-22-13
 
-7 In my distress I called out: LORD! ^2-samuel-22-7
+14 The LORD thundered from heaven;<br>the Most High made his voice resound. ^2-samuel-22-14
 
-I cried out to my God;
+15 He let fly arrows and scattered them;<br>lightning, and dispersed them. ^2-samuel-22-15
 
-From his temple he heard my voice,
+16 Then the bed of the sea appeared;<br>the world’s foundations lay bare,<br>At the roar of the LORD,<br>at the storming breath of his nostrils. ^2-samuel-22-16
 
-my cry reached his ears.
+17 He reached down from on high and seized me,<br>drew me out of the deep waters. ^2-samuel-22-17
 
-8 The earth rocked and shook; ^2-samuel-22-8
+18 He rescued me from my mighty enemy,<br>from foes too powerful for me. ^2-samuel-22-18
 
-the foundations of the heavens trembled;
+19 They attacked me on a day of distress,<br>but the LORD came to my support. ^2-samuel-22-19
 
-they shook as his wrath flared up.
+20 He set me free in the open;<br>he rescued me because he loves me. ^2-samuel-22-20
 
-9 Smoke rose in his nostrils, ^2-samuel-22-9
+21 The LORD acknowledged my righteousness;<br>rewarded my clean hands. ^2-samuel-22-21
 
-a devouring fire from his mouth;
+22 For I kept the ways of the LORD;<br>I was not disloyal to my God. ^2-samuel-22-22
 
-it kindled coals into flame.
+23 His laws were all before me,<br>his decrees I did not cast aside. ^2-samuel-22-23
 
-10 He parted the heavens and came down, ^2-samuel-22-10
+24 I was honest toward him;<br>I was on guard against sin. ^2-samuel-22-24
 
-a dark cloud under his feet.
+25 So the LORD rewarded my righteousness,<br>the cleanness of my hands in his sight. ^2-samuel-22-25
 
-11 Mounted on a cherub he flew, ^2-samuel-22-11
+26 Toward the faithful you are faithful;<br>to the honest you are honest; ^2-samuel-22-26
 
-borne along on the wings of the wind.
+27 Toward the sincere you are sincere;<br>but to the perverse you are devious. ^2-samuel-22-27
 
-12 He made darkness the cover about him, ^2-samuel-22-12
+28 Humble people you save,<br>though on the haughty your eyes look down. ^2-samuel-22-28
 
-a mass of water, heavy thunderheads.
+29 You are my lamp, O LORD!<br>My God brightens the darkness about me. ^2-samuel-22-29
 
-13 From the brightness of his presence ^2-samuel-22-13
+30 With you I can rush an armed band,<br>with my God to help I can leap a wall. ^2-samuel-22-30
 
-coals were kindled to flame.
+31 God’s way is unerring;<br>the LORD’s promise is tried and true;<br>he is a shield for all who trust in him. ^2-samuel-22-31
 
-14 The LORD thundered from heaven; ^2-samuel-22-14
+32 Truly, who is God except the LORD?<br>Who but our God is the rock? ^2-samuel-22-32
 
-the Most High made his voice resound.
+33 This God who girded me with might,<br>kept my way unerring, ^2-samuel-22-33
 
-15 He let fly arrows and scattered them; ^2-samuel-22-15
+34 Who made my feet swift as a deer’s,<br>set me safe on the heights, ^2-samuel-22-34
 
-lightning, and dispersed them.
+35 Who trained my hands for war,<br>my arms to bend even a bow of bronze. ^2-samuel-22-35
 
-16 Then the bed of the sea appeared; ^2-samuel-22-16
+36 You have given me your protecting shield,<br>and your help has made me great. ^2-samuel-22-36
 
-the world’s foundations lay bare,
+37 You gave me room to stride;<br>my feet never stumbled. ^2-samuel-22-37
 
-At the roar of the LORD,
+38 I pursued my enemies and overtook them;<br>I did not turn back till I destroyed them. ^2-samuel-22-38
 
-at the storming breath of his nostrils.
+39 I struck them down, and they did not rise;<br>they fell dead at my feet. ^2-samuel-22-39
 
-17 He reached down from on high and seized me, ^2-samuel-22-17
+40 You girded me with strength for war;<br>subdued adversaries at my feet. ^2-samuel-22-40
 
-drew me out of the deep waters.
+41 My foes you put to flight before me;<br>those who hated me I destroyed. ^2-samuel-22-41
 
-18 He rescued me from my mighty enemy, ^2-samuel-22-18
+42 They cried for help, but no one saved them,<br>cried to the LORD but got no answer. ^2-samuel-22-42
 
-from foes too powerful for me.
+43 I ground them fine as the dust of the earth;<br>like mud in the streets I trod them down. ^2-samuel-22-43
 
-19 They attacked me on a day of distress, ^2-samuel-22-19
+44 You rescued me from the strife of my people;<br>you made me head over nations.<br>A people I had not known became my slaves; ^2-samuel-22-44
 
-but the LORD came to my support.
+45 Foreigners cringed before me;<br>as soon as they heard of me they obeyed. ^2-samuel-22-45
 
-20 He set me free in the open; ^2-samuel-22-20
+46 Their courage failed;<br>they came trembling from their fortresses. ^2-samuel-22-46
 
-he rescued me because he loves me.
+47 The LORD lives! Blessed be my rock!<br>Exalted be God, the rock of my salvation. ^2-samuel-22-47
 
-21 The LORD acknowledged my righteousness; ^2-samuel-22-21
+48 O God who granted me vindication,<br>subdued peoples under me, ^2-samuel-22-48
 
-rewarded my clean hands.
+49 and helped me escape from my enemies,<br>Truly you have exalted me above my adversaries,<br>from the violent you have rescued me. ^2-samuel-22-49
 
-22 For I kept the ways of the LORD; ^2-samuel-22-22
+50 Thus I will proclaim you, LORD, among the nations;<br>I will sing the praises of your name. ^2-samuel-22-50
 
-I was not disloyal to my God.
-
-23 His laws were all before me, ^2-samuel-22-23
-
-his decrees I did not cast aside.
-
-24 I was honest toward him; ^2-samuel-22-24
-
-I was on guard against sin.
-
-25 So the LORD rewarded my righteousness, ^2-samuel-22-25
-
-the cleanness of my hands in his sight.
-
-26 Toward the faithful you are faithful; ^2-samuel-22-26
-
-to the honest you are honest;
-
-27 Toward the sincere you are sincere; ^2-samuel-22-27
-
-but to the perverse you are devious.
-
-28 Humble people you save, ^2-samuel-22-28
-
-though on the haughty your eyes look down.
-
-29 You are my lamp, O LORD! ^2-samuel-22-29
-
-My God brightens the darkness about me.
-
-30 With you I can rush an armed band, ^2-samuel-22-30
-
-with my God to help I can leap a wall.
-
-31 God’s way is unerring; ^2-samuel-22-31
-
-the LORD’s promise is tried and true;
-
-he is a shield for all who trust in him.
-
-32 Truly, who is God except the LORD? ^2-samuel-22-32
-
-Who but our God is the rock?
-
-33 This God who girded me with might, ^2-samuel-22-33
-
-kept my way unerring,
-
-34 Who made my feet swift as a deer’s, ^2-samuel-22-34
-
-set me safe on the heights,
-
-35 Who trained my hands for war, ^2-samuel-22-35
-
-my arms to bend even a bow of bronze.
-
-36 You have given me your protecting shield, ^2-samuel-22-36
-
-and your help has made me great.
-
-37 You gave me room to stride; ^2-samuel-22-37
-
-my feet never stumbled.
-
-38 I pursued my enemies and overtook them; ^2-samuel-22-38
-
-I did not turn back till I destroyed them.
-
-39 I struck them down, and they did not rise; ^2-samuel-22-39
-
-they fell dead at my feet.
-
-40 You girded me with strength for war; ^2-samuel-22-40
-
-subdued adversaries at my feet.
-
-41 My foes you put to flight before me; ^2-samuel-22-41
-
-those who hated me I destroyed.
-
-42 They cried for help, but no one saved them, ^2-samuel-22-42
-
-cried to the LORD but got no answer.
-
-43 I ground them fine as the dust of the earth; ^2-samuel-22-43
-
-like mud in the streets I trod them down.
-
-44 You rescued me from the strife of my people; ^2-samuel-22-44
-
-you made me head over nations.
-
-A people I had not known became my slaves;
-
-45 Foreigners cringed before me; ^2-samuel-22-45
-
-as soon as they heard of me they obeyed.
-
-46 Their courage failed; ^2-samuel-22-46
-
-they came trembling from their fortresses.
-
-47 The LORD lives! Blessed be my rock! ^2-samuel-22-47
-
-Exalted be God, the rock of my salvation.
-
-48 O God who granted me vindication, ^2-samuel-22-48
-
-subdued peoples under me,
-
-49 and helped me escape from my enemies, ^2-samuel-22-49
-
-Truly you have exalted me above my adversaries,
-
-from the violent you have rescued me.
-
-50 Thus I will proclaim you, LORD, among the nations; ^2-samuel-22-50
-
-I will sing the praises of your name.
-
-51 You have given great victories to your king, ^2-samuel-22-51
-
-and shown kindness to your anointed,
-
-to David and his posterity forever.
+51 You have given great victories to your king,<br>and shown kindness to your anointed,<br>to David and his posterity forever. ^2-samuel-22-51
 
 \* (22:1] – [51) This psalm of thanksgiving also appears in the Psalter, with a few small variants, as [Ps 18]. In both places it is attributed to David. Two main sections can be distinguished. In the first part, after an introductory stanza of praise to God (vv. [2] – [4]), the writer describes the peril he was in (vv. [5] – [7]), and then poetically depicts, under the form of a theophany, God’s intervention in his behalf (vv. [8] – [20]), concluding with an acknowledgment of God’s justice (vv. [21] – [31]). In the second part, God is praised for having prepared the psalmist for war (vv. [32] – [35]), given him victory over his enemies (vv. [36] – [39]), whom he put to flight (vv. [40] – [43]), and bestowed on him dominion over many peoples (vv. [44] – [46]). The entire song ends with an expression of grateful praise (vv. [47] – [51]).
 

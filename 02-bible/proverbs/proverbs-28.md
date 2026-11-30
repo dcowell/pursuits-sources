@@ -20,119 +20,61 @@ description: Proverbs, Chapter 28
 
 ## Chapter 28
 
-1 The wicked flee though none pursue; ^proverbs-28-1
+1 The wicked flee though none pursue;<br>but the just, like a lion, are confident. ^proverbs-28-1
 
-but the just, like a lion, are confident.
+2 If a land is rebellious, its princes will be many;<br>but with an intelligent and wise ruler there is stability. ^proverbs-28-2
 
-2 If a land is rebellious, its princes will be many; ^proverbs-28-2
+3 One who is poor and extorts from the lowly<br>is a devastating rain that leaves no food. ^proverbs-28-3
 
-but with an intelligent and wise ruler there is stability.
+4 Those who abandon instruction praise the wicked,<br>but those who keep instruction oppose them. ^proverbs-28-4
 
-3 One who is poor and extorts from the lowly ^proverbs-28-3
+5 The evil understand nothing of justice,<br>but those who seek the LORD understand everything. ^proverbs-28-5
 
-is a devastating rain that leaves no food.
+6 Better to be poor and walk in integrity<br>than rich and crooked in one’s ways. ^proverbs-28-6
 
-4 Those who abandon instruction praise the wicked, ^proverbs-28-4
+7 Whoever heeds instruction is a wise son,<br>but whoever joins with wastrels disgraces his father. ^proverbs-28-7
 
-but those who keep instruction oppose them.
+8 Whoever amasses wealth by interest and overcharge<br>gathers it for the one who is kind to the poor. ^proverbs-28-8
 
-5 The evil understand nothing of justice, ^proverbs-28-5
+9 Those who turn their ears from hearing instruction,<br>even their prayer is an abomination. ^proverbs-28-9
 
-but those who seek the LORD understand everything.
+10 Those who mislead the upright into an evil way<br>will themselves fall into their own pit,<br>but the blameless will attain prosperity. ^proverbs-28-10
 
-6 Better to be poor and walk in integrity ^proverbs-28-6
+11 The rich are wise in their own eyes,<br>but the poor who are intelligent see through them. ^proverbs-28-11
 
-than rich and crooked in one’s ways.
+12 When the just triumph, there is great glory;<br>but when the wicked prevail, people hide. ^proverbs-28-12
 
-7 Whoever heeds instruction is a wise son, ^proverbs-28-7
+13 Those who conceal their sins do not prosper,<br>but those who confess and forsake them obtain mercy. ^proverbs-28-13
 
-but whoever joins with wastrels disgraces his father.
+14 Happy those who always fear;<br>but those who harden their hearts fall into evil. ^proverbs-28-14
 
-8 Whoever amasses wealth by interest and overcharge ^proverbs-28-8
+15 A roaring lion or a ravenous bear<br>is a wicked ruler over a poor people. ^proverbs-28-15
 
-gathers it for the one who is kind to the poor.
+16 The less prudent the rulers, the more oppressive their deeds.<br>Those who hate ill-gotten gain prolong their days. ^proverbs-28-16
 
-9 Those who turn their ears from hearing instruction, ^proverbs-28-9
+17 Though a person burdened with blood guilt is in flight even to the grave,<br>let no one offer support. ^proverbs-28-17
 
-even their prayer is an abomination.
+18 Whoever walks blamelessly is safe,<br>but one whose ways are crooked falls into a pit. ^proverbs-28-18
 
-10 Those who mislead the upright into an evil way ^proverbs-28-10
+19 Those who cultivate their land will have plenty of food,<br>but those who engage in idle pursuits will have plenty of want. ^proverbs-28-19
 
-will themselves fall into their own pit,
+20 The trustworthy will be richly blessed;<br>but whoever hastens to be rich will not go unpunished. ^proverbs-28-20
 
-but the blameless will attain prosperity.
+21 To show partiality is never good:<br>for even a morsel of bread one may do wrong. ^proverbs-28-21
 
-11 The rich are wise in their own eyes, ^proverbs-28-11
+22 Misers hurry toward wealth,<br>not knowing that want is coming toward them. ^proverbs-28-22
 
-but the poor who are intelligent see through them.
+23 Whoever rebukes another wins more favor<br>than one who flatters with the tongue. ^proverbs-28-23
 
-12 When the just triumph, there is great glory; ^proverbs-28-12
+24 Whoever defrauds father or mother and says, “It is no sin,”<br>is a partner to a brigand. ^proverbs-28-24
 
-but when the wicked prevail, people hide.
+25 The greedy person stirs up strife,<br>but the one who trusts in the LORD will prosper. ^proverbs-28-25
 
-13 Those who conceal their sins do not prosper, ^proverbs-28-13
+26 Those who trust in themselves are fools,<br>but those who walk in wisdom are safe. ^proverbs-28-26
 
-but those who confess and forsake them obtain mercy.
+27 Those who give to the poor have no lack,<br>but those who avert their eyes, many curses. ^proverbs-28-27
 
-14 Happy those who always fear; ^proverbs-28-14
-
-but those who harden their hearts fall into evil.
-
-15 A roaring lion or a ravenous bear ^proverbs-28-15
-
-is a wicked ruler over a poor people.
-
-16 The less prudent the rulers, the more oppressive their deeds. ^proverbs-28-16
-
-Those who hate ill-gotten gain prolong their days.
-
-17 Though a person burdened with blood guilt is in flight even to the grave, ^proverbs-28-17
-
-let no one offer support.
-
-18 Whoever walks blamelessly is safe, ^proverbs-28-18
-
-but one whose ways are crooked falls into a pit.
-
-19 Those who cultivate their land will have plenty of food, ^proverbs-28-19
-
-but those who engage in idle pursuits will have plenty of want.
-
-20 The trustworthy will be richly blessed; ^proverbs-28-20
-
-but whoever hastens to be rich will not go unpunished.
-
-21 To show partiality is never good: ^proverbs-28-21
-
-for even a morsel of bread one may do wrong.
-
-22 Misers hurry toward wealth, ^proverbs-28-22
-
-not knowing that want is coming toward them.
-
-23 Whoever rebukes another wins more favor ^proverbs-28-23
-
-than one who flatters with the tongue.
-
-24 Whoever defrauds father or mother and says, “It is no sin,” ^proverbs-28-24
-
-is a partner to a brigand.
-
-25 The greedy person stirs up strife, ^proverbs-28-25
-
-but the one who trusts in the LORD will prosper.
-
-26 Those who trust in themselves are fools, ^proverbs-28-26
-
-but those who walk in wisdom are safe.
-
-27 Those who give to the poor have no lack, ^proverbs-28-27
-
-but those who avert their eyes, many curses.
-
-28 When the wicked prevail, people hide; ^proverbs-28-28
-
-but at their fall the just abound.
+28 When the wicked prevail, people hide;<br>but at their fall the just abound. ^proverbs-28-28
 
 \* (28:2) The first line expresses the paradox that rebellion, far from doing away with rulers, actually multiplies them. The second line is corrupt.
 

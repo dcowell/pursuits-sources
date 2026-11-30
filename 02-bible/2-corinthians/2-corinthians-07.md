@@ -48,9 +48,7 @@ description: 2 Corinthians, Chapter 7
 
 12 So then even though I wrote to you, it was not on account of the one who did the wrong, or on account of the one who suffered the wrong, but in order that your concern for us might be made plain to you in the sight of God. ^2-corinthians-07-12
 
-13 For this reason we are encouraged. ^2-corinthians-07-13
-
-And besides our encouragement, we rejoice even more because of the joy of Titus, since his spirit has been refreshed by all of you.
+13 For this reason we are encouraged.<br>And besides our encouragement, we rejoice even more because of the joy of Titus, since his spirit has been refreshed by all of you. ^2-corinthians-07-13
 
 14 For if I have boasted to him about you, I was not put to shame. No, just as everything we said to you was true, so our boasting before Titus proved to be the truth. ^2-corinthians-07-14
 

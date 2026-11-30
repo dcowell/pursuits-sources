@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 103
 url: https://bible.usccb.org/bible/psalms/103
 aliases:
- - Psalm 103
- - psalm-103
+  - Psalm 103
+  - psalm-103
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -24,55 +24,55 @@ Of David.
 
 ### I
 
-1. Bless the LORD, my soul;<br>all my being, bless his holy name! ^psalm-103-1
+1 Bless the LORD, my soul;<br>all my being, bless his holy name! ^psalm-103-1
 
-2. Bless the LORD, my soul;<br>and do not forget all his gifts, ^psalm-103-2
+2 Bless the LORD, my soul;<br>and do not forget all his gifts, ^psalm-103-2
 
-3. Who pardons all your sins,<br>and heals all your ills, ^psalm-103-3
+3 Who pardons all your sins,<br>and heals all your ills, ^psalm-103-3
 
-4. Who redeems your life from the pit,<br>and crowns you with mercy and compassion, ^psalm-103-4
+4 Who redeems your life from the pit,<br>and crowns you with mercy and compassion, ^psalm-103-4
 
-5. Who fills your days with good things,<br>so your youth is renewed like the eagle’s. ^psalm-103-5
+5 Who fills your days with good things,<br>so your youth is renewed like the eagle’s. ^psalm-103-5
 
 ### II
 
-6. The LORD does righteous deeds,<br>brings justice to all the oppressed. ^psalm-103-6
+6 The LORD does righteous deeds,<br>brings justice to all the oppressed. ^psalm-103-6
 
-7. He made known his ways to Moses,<br>to the Israelites his deeds. ^psalm-103-7
+7 He made known his ways to Moses,<br>to the Israelites his deeds. ^psalm-103-7
 
-8. Merciful and gracious is the LORD,<br>slow to anger, abounding in mercy. ^psalm-103-8
+8 Merciful and gracious is the LORD,<br>slow to anger, abounding in mercy. ^psalm-103-8
 
-9. He will not always accuse,<br>and nurses no lasting anger; ^psalm-103-9
+9 He will not always accuse,<br>and nurses no lasting anger; ^psalm-103-9
 
-10. He has not dealt with us as our sins merit,<br>nor requited us as our wrongs deserve. ^psalm-103-10
+10 He has not dealt with us as our sins merit,<br>nor requited us as our wrongs deserve. ^psalm-103-10
 
 ### III
 
-11. For as the heavens tower over the earth,<br>so his mercy towers over those who fear him. ^psalm-103-11
+11 For as the heavens tower over the earth,<br>so his mercy towers over those who fear him. ^psalm-103-11
 
-12. As far as the east is from the west,<br>so far has he removed our sins from us. ^psalm-103-12
+12 As far as the east is from the west,<br>so far has he removed our sins from us. ^psalm-103-12
 
-13. As a father has compassion on his children,<br>so the LORD has compassion on those who fear him. ^psalm-103-13
+13 As a father has compassion on his children,<br>so the LORD has compassion on those who fear him. ^psalm-103-13
 
-14. For he knows how we are formed,<br>remembers that we are dust. ^psalm-103-14
+14 For he knows how we are formed,<br>remembers that we are dust. ^psalm-103-14
 
-15. As for man, his days are like the grass;<br>he blossoms like a flower in the field. ^psalm-103-15
+15 As for man, his days are like the grass;<br>he blossoms like a flower in the field. ^psalm-103-15
 
-16. A wind sweeps over it and it is gone;<br>its place knows it no more. ^psalm-103-16
+16 A wind sweeps over it and it is gone;<br>its place knows it no more. ^psalm-103-16
 
-17. But the LORD’s mercy is from age to age,<br>toward those who fear him.<br>His salvation is for the children’s children ^psalm-103-17
+17 But the LORD’s mercy is from age to age,<br>toward those who fear him.<br>His salvation is for the children’s children ^psalm-103-17
 
-18. of those who keep his covenant,<br>and remember to carry out his precepts. ^psalm-103-18
+18 of those who keep his covenant,<br>and remember to carry out his precepts. ^psalm-103-18
 
 ### IV
 
-19. The LORD has set his throne in heaven;<br>his dominion extends over all. ^psalm-103-19
+19 The LORD has set his throne in heaven;<br>his dominion extends over all. ^psalm-103-19
 
-20. Bless the LORD, all you his angels,<br>mighty in strength, acting at his behest,<br>obedient to his command. ^psalm-103-20
+20 Bless the LORD, all you his angels,<br>mighty in strength, acting at his behest,<br>obedient to his command. ^psalm-103-20
 
-21. Bless the LORD, all you his hosts,<br>his ministers who carry out his will. ^psalm-103-21
+21 Bless the LORD, all you his hosts,<br>his ministers who carry out his will. ^psalm-103-21
 
-22. Bless the LORD, all his creatures,<br>everywhere in his domain.<br>Bless the LORD, my soul! ^psalm-103-22
+22 Bless the LORD, all his creatures,<br>everywhere in his domain.<br>Bless the LORD, my soul! ^psalm-103-22
 
 \* (Psalm 103) The speaker in this hymn begins by praising God for personal benefits ([Ps 103:1] – [5]), then moves on to God’s mercy toward all the people ([Ps 103:6] – [18]). Even sin cannot destroy that mercy ([Ps 103:11] – [13]), for the eternal God is well aware of the people’s human fragility ([Ps 103:14] – [18]). The psalmist invites the heavenly beings to join in praise ([Ps 103:19] – [22]).
 

@@ -89,9 +89,7 @@ description: 1 Maccabees, Chapter 1
 
 **Attack and Occupation.**
 
-29 Two years later, the king sent the Mysian commander to the cities of Judah, and he came to Jerusalem with a strong force. ^1-maccabees-01-29
-
-30  ^1-maccabees-01-30
+29 Two years later, the king sent the Mysian commander to the cities of Judah, and he came to Jerusalem with a strong force.<br>30 ^1-maccabees-01-29
 
 31 He plundered the city and set fire to it, demolished its houses and its surrounding walls. ^1-maccabees-01-31
 
@@ -103,9 +101,7 @@ description: 1 Maccabees, Chapter 1
 
 35 They stored up weapons and provisions, depositing there the plunder they had collected from Jerusalem, and they became a great snare. ^1-maccabees-01-35
 
-36 The citadel became an ambush against the sanctuary, ^1-maccabees-01-36
-
-and a wicked adversary to Israel at all times.
+36 The citadel became an ambush against the sanctuary,<br>and a wicked adversary to Israel at all times. ^1-maccabees-01-36
 
 37 They shed innocent blood around the sanctuary; they defiled the sanctuary. ^1-maccabees-01-37
 

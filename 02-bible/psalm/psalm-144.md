@@ -1,13 +1,13 @@
-﻿---
+---
 type: bible
 title: Psalm 144
 url: https://bible.usccb.org/bible/psalms/144
 aliases:
- - Psalm 144
- - psalm-144
+  - Psalm 144
+  - psalm-144
 tags:
- - bible/psalms
- - graph/bible-ccc
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -22,39 +22,39 @@ Of David.
 
 ### I
 
-1. Blessed be the LORD, my rock,<br>who trains my hands for battle,<br>my fingers for war; ^psalm-144-1
+1 Blessed be the LORD, my rock,<br>who trains my hands for battle,<br>my fingers for war; ^psalm-144-1
 
-2. My safeguard and my fortress,<br>my stronghold, my deliverer,<br>My shield, in whom I take refuge,<br>who subdues peoples under me. ^psalm-144-2
+2 My safeguard and my fortress,<br>my stronghold, my deliverer,<br>My shield, in whom I take refuge,<br>who subdues peoples under me. ^psalm-144-2
 
 ### II
 
-3. LORD, what is man that you take notice of him;<br>the son of man, that you think of him? ^psalm-144-3
+3 LORD, what is man that you take notice of him;<br>the son of man, that you think of him? ^psalm-144-3
 
-4. Man is but a breath,<br>his days are like a passing shadow. ^psalm-144-4
+4 Man is but a breath,<br>his days are like a passing shadow. ^psalm-144-4
 
-5. LORD, incline your heavens and come down;<br>touch the mountains and make them smoke. ^psalm-144-5
+5 LORD, incline your heavens and come down;<br>touch the mountains and make them smoke. ^psalm-144-5
 
-6. Flash forth lightning and scatter my foes;<br>shoot your arrows and rout them. ^psalm-144-6
+6 Flash forth lightning and scatter my foes;<br>shoot your arrows and rout them. ^psalm-144-6
 
-7. Reach out your hand from on high;<br>deliver me from the many waters;<br>rescue me from the hands of foreign foes. ^psalm-144-7
+7 Reach out your hand from on high;<br>deliver me from the many waters;<br>rescue me from the hands of foreign foes. ^psalm-144-7
 
-8. Their mouths speak untruth;<br>their right hands are raised in lying oaths. ^psalm-144-8
+8 Their mouths speak untruth;<br>their right hands are raised in lying oaths. ^psalm-144-8
 
-9. O God, a new song I will sing to you;<br>on a ten-stringed lyre I will play for you. ^psalm-144-9
+9 O God, a new song I will sing to you;<br>on a ten-stringed lyre I will play for you. ^psalm-144-9
 
-10. You give victory to kings;<br>you delivered David your servant.<br>From the menacing sword ^psalm-144-10
+10 You give victory to kings;<br>you delivered David your servant.<br>From the menacing sword ^psalm-144-10
 
-11. deliver me;<br>rescue me from the hands of foreign foes.<br>Their mouths speak untruth;<br>their right hands are raised in lying oaths. ^psalm-144-11
+11 deliver me;<br>rescue me from the hands of foreign foes.<br>Their mouths speak untruth;<br>their right hands are raised in lying oaths. ^psalm-144-11
 
 ### III
 
-12. May our sons be like plants<br>well nurtured from their youth,<br>Our daughters, like carved columns,<br>shapely as those of the temple. ^psalm-144-12
+12 May our sons be like plants<br>well nurtured from their youth,<br>Our daughters, like carved columns,<br>shapely as those of the temple. ^psalm-144-12
 
-13. May our barns be full<br>with every kind of store.<br>May our sheep increase by thousands,<br>by tens of thousands in our fields;<br>may our oxen be well fattened. ^psalm-144-13
+13 May our barns be full<br>with every kind of store.<br>May our sheep increase by thousands,<br>by tens of thousands in our fields;<br>may our oxen be well fattened. ^psalm-144-13
 
-14. May there be no breach in the walls,<br>no exile, no outcry in our streets. ^psalm-144-14
+14 May there be no breach in the walls,<br>no exile, no outcry in our streets. ^psalm-144-14
 
-15. Blessed the people so fortunate;<br>blessed the people whose God is the LORD. ^psalm-144-15
+15 Blessed the people so fortunate;<br>blessed the people whose God is the LORD. ^psalm-144-15
 
 \* (Psalm 144) The Psalm may reflect a ceremony in which the king, as leader of the army, asked God’s help ([Ps 144:1] – [8]). In [Ps 144:9] the poem shifts abruptly from pleading to thanksgiving, and (except for [Ps 144:11]) shifts again to prayer for the people. The first section ([Ps 144:1] – [2]) is a prayer of thanks for victory; the second ([Ps 144:3] – [7a]), a humble acknowledgment of human nothingness and a supplication that God show forth saving power; the third ([Ps 144:9] – [11]), a promise of future thanksgiving; the fourth ([Ps 144:12] – [15]), a wish for prosperity and peace. A prayer for deliverance from treacherous foes serves as a refrain after the second and third sections ([Ps 144:7b] – [8], [11]). Except for its final section, the Psalm is made up almost entirely of verses from other Psalms.
 

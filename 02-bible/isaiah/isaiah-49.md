@@ -22,231 +22,59 @@ description: Isaiah, Chapter 49
 
 ### The Servant of the Lord
 
-1 Hear me, coastlands, ^isaiah-49-1
+1 Hear me, coastlands,<br>listen, distant peoples.<br>Before birth the LORD called me,<br>from my mother’s womb he gave me my name. ^isaiah-49-1
 
-listen, distant peoples.
+2 He made my mouth like a sharp-edged sword,<br>concealed me, shielded by his hand.<br>He made me a sharpened arrow,<br>in his quiver he hid me. ^isaiah-49-2
 
-Before birth the LORD called me,
+3 He said to me, You are my servant,<br>in you, Israel, I show my glory. ^isaiah-49-3
 
-from my mother’s womb he gave me my name.
+4 Though I thought I had toiled in vain,<br>for nothing and for naught spent my strength,<br>Yet my right is with the LORD,<br>my recompense is with my God. ^isaiah-49-4
 
-2 He made my mouth like a sharp-edged sword, ^isaiah-49-2
+5 For now the LORD has spoken<br>who formed me as his servant from the womb,<br>That Jacob may be brought back to him<br>and Israel gathered to him;<br>I am honored in the sight of the LORD,<br>and my God is now my strength! ^isaiah-49-5
 
-concealed me, shielded by his hand.
+6 It is too little, he says, for you to be my servant,<br>to raise up the tribes of Jacob,<br>and restore the survivors of Israel;<br>I will make you a light to the nations,<br>that my salvation may reach to the ends of the earth. ^isaiah-49-6
 
-He made me a sharpened arrow,
-
-in his quiver he hid me.
-
-3 He said to me, You are my servant, ^isaiah-49-3
-
-in you, Israel, I show my glory.
-
-4 Though I thought I had toiled in vain, ^isaiah-49-4
-
-for nothing and for naught spent my strength,
-
-Yet my right is with the LORD,
-
-my recompense is with my God.
-
-5 For now the LORD has spoken ^isaiah-49-5
-
-who formed me as his servant from the womb,
-
-That Jacob may be brought back to him
-
-and Israel gathered to him;
-
-I am honored in the sight of the LORD,
-
-and my God is now my strength!
-
-6 It is too little, he says, for you to be my servant, ^isaiah-49-6
-
-to raise up the tribes of Jacob,
-
-and restore the survivors of Israel;
-
-I will make you a light to the nations,
-
-that my salvation may reach to the ends of the earth.
-
-7 Thus says the LORD, ^isaiah-49-7
-
-the redeemer, the Holy One of Israel,
-
-To the one despised, abhorred by the nations,
-
-the slave of rulers:
-
-When kings see you, they shall stand up,
-
-and princes shall bow down
-
-Because of the LORD who is faithful,
-
-the Holy One of Israel who has chosen you.
+7 Thus says the LORD,<br>the redeemer, the Holy One of Israel,<br>To the one despised, abhorred by the nations,<br>the slave of rulers:<br>When kings see you, they shall stand up,<br>and princes shall bow down<br>Because of the LORD who is faithful,<br>the Holy One of Israel who has chosen you. ^isaiah-49-7
 
 ### The Liberation and Restoration of Zion
 
-8 Thus says the LORD: ^isaiah-49-8
+8 Thus says the LORD:<br>In a time of favor I answer you,<br>on the day of salvation I help you;<br>I form you and set you<br>as a covenant for the people,<br>To restore the land<br>and allot the devastated heritages, ^isaiah-49-8
 
-In a time of favor I answer you,
+9 To say to the prisoners: Come out!<br>To those in darkness: Show yourselves!<br>Along the roadways they shall find pasture,<br>on every barren height shall their pastures be. ^isaiah-49-9
 
-on the day of salvation I help you;
+10 They shall not hunger or thirst;<br>nor shall scorching wind or sun strike them;<br>For he who pities them leads them<br>and guides them beside springs of water. ^isaiah-49-10
 
-I form you and set you
+11 I will turn all my mountains into roadway,<br>and make my highways level. ^isaiah-49-11
 
-as a covenant for the people,
+12 See, these shall come from afar:<br>some from the north and the west,<br>others from the land of Syene. ^isaiah-49-12
 
-To restore the land
+13 Sing out, heavens, and rejoice, earth,<br>break forth into song, you mountains,<br>For the LORD comforts his people<br>and shows mercy to his afflicted. ^isaiah-49-13
 
-and allot the devastated heritages,
+14 But Zion said, “The LORD has forsaken me;<br>my Lord has forgotten me.” ^isaiah-49-14
 
-9 To say to the prisoners: Come out! ^isaiah-49-9
+15 Can a mother forget her infant,<br>be without tenderness for the child of her womb?<br>Even should she forget,<br>I will never forget you. ^isaiah-49-15
 
-To those in darkness: Show yourselves!
+16 See, upon the palms of my hands I have engraved you;<br>your walls are ever before me. ^isaiah-49-16
 
-Along the roadways they shall find pasture,
+17 Your children hasten—<br>your levelers, your destroyers<br>go forth from you; ^isaiah-49-17
 
-on every barren height shall their pastures be.
+18 Look about and see,<br>they are all gathering and coming to you.<br>As I live—oracle of the LORD —<br>you shall don them as jewels,<br>bedeck yourself like a bride. ^isaiah-49-18
 
-10 They shall not hunger or thirst; ^isaiah-49-10
+19 Though you were waste and desolate,<br>a land of ruins,<br>Now you shall be too narrow for your inhabitants,<br>while those who swallowed you up will be far away. ^isaiah-49-19
 
-nor shall scorching wind or sun strike them;
+20 The children of whom you were bereft<br>shall yet say in your hearing,<br>“This place is too narrow for me,<br>make room for me to live in.” ^isaiah-49-20
 
-For he who pities them leads them
+21 You shall ask yourself:<br>“Who has borne me these,<br>when I was bereft and barren?<br>Exiled and repudiated,<br>who has reared them?<br>I was left all alone;<br>where then do these come from?” ^isaiah-49-21
 
-and guides them beside springs of water.
+22 Thus says the Lord G OD:<br>See, I will lift up my hand to the nations,<br>and to the peoples raise my signal;<br>They shall bring your sons in their arms,<br>your daughters shall be carried on their shoulders. ^isaiah-49-22
 
-11 I will turn all my mountains into roadway, ^isaiah-49-11
+23 Kings shall be your guardians,<br>their princesses your nursemaids;<br>Face to the ground, they shall bow down before you<br>and lick the dust at your feet.<br>Then you shall know that I am the LORD,<br>none who hope in me shall be ashamed. ^isaiah-49-23
 
-and make my highways level.
+24 Can plunder be taken from a warrior,<br>or captives rescued from a tyrant? ^isaiah-49-24
 
-12 See, these shall come from afar: ^isaiah-49-12
+25 Thus says the LORD:<br>Yes, captives can be taken from a warrior,<br>and plunder rescued from a tyrant;<br>Those who oppose you I will oppose,<br>and your sons I will save. ^isaiah-49-25
 
-some from the north and the west,
-
-others from the land of Syene.
-
-13 Sing out, heavens, and rejoice, earth, ^isaiah-49-13
-
-break forth into song, you mountains,
-
-For the LORD comforts his people
-
-and shows mercy to his afflicted.
-
-14 But Zion said, “The LORD has forsaken me; ^isaiah-49-14
-
-my Lord has forgotten me.”
-
-15 Can a mother forget her infant, ^isaiah-49-15
-
-be without tenderness for the child of her womb?
-
-Even should she forget,
-
-I will never forget you.
-
-16 See, upon the palms of my hands I have engraved you; ^isaiah-49-16
-
-your walls are ever before me.
-
-17 Your children hasten— ^isaiah-49-17
-
-your levelers, your destroyers
-
-go forth from you;
-
-18 Look about and see, ^isaiah-49-18
-
-they are all gathering and coming to you.
-
-As I live—oracle of the LORD —
-
-you shall don them as jewels,
-
-bedeck yourself like a bride.
-
-19 Though you were waste and desolate, ^isaiah-49-19
-
-a land of ruins,
-
-Now you shall be too narrow for your inhabitants,
-
-while those who swallowed you up will be far away.
-
-20 The children of whom you were bereft ^isaiah-49-20
-
-shall yet say in your hearing,
-
-“This place is too narrow for me,
-
-make room for me to live in.”
-
-21 You shall ask yourself: ^isaiah-49-21
-
-“Who has borne me these,
-
-when I was bereft and barren?
-
-Exiled and repudiated,
-
-who has reared them?
-
-I was left all alone;
-
-where then do these come from?”
-
-22 Thus says the Lord G OD: ^isaiah-49-22
-
-See, I will lift up my hand to the nations,
-
-and to the peoples raise my signal;
-
-They shall bring your sons in their arms,
-
-your daughters shall be carried on their shoulders.
-
-23 Kings shall be your guardians, ^isaiah-49-23
-
-their princesses your nursemaids;
-
-Face to the ground, they shall bow down before you
-
-and lick the dust at your feet.
-
-Then you shall know that I am the LORD,
-
-none who hope in me shall be ashamed.
-
-24 Can plunder be taken from a warrior, ^isaiah-49-24
-
-or captives rescued from a tyrant?
-
-25 Thus says the LORD: ^isaiah-49-25
-
-Yes, captives can be taken from a warrior,
-
-and plunder rescued from a tyrant;
-
-Those who oppose you I will oppose,
-
-and your sons I will save.
-
-26 I will make your oppressors eat their own flesh, ^isaiah-49-26
-
-and they shall be drunk with their own blood
-
-as though with new wine.
-
-All flesh shall know
-
-that I, the LORD, am your savior,
-
-your redeemer, the Mighty One of Jacob.
+26 I will make your oppressors eat their own flesh,<br>and they shall be drunk with their own blood<br>as though with new wine.<br>All flesh shall know<br>that I, the LORD, am your savior,<br>your redeemer, the Mighty One of Jacob. ^isaiah-49-26
 
 \* (49:1] – [7) The second of the four “servant of the Lord” oracles (cf. note on [42:1] – [4]).
 

@@ -24,67 +24,15 @@ description: Tobit, Chapter 3
 
 ### Tobit’s Prayer for Death
 
-2 “You are righteous, Lord, ^tobit-03-2
+2 “You are righteous, Lord,<br>and all your deeds are just;<br>All your ways are mercy and fidelity;<br>you are judge of the world. ^tobit-03-2
 
-and all your deeds are just;
+3 And now, Lord, be mindful of me<br>and look with favor upon me.<br>Do not punish me for my sins,<br>or for my inadvertent offenses,<br>or for those of my ancestors.<br>“They sinned against you, ^tobit-03-3
 
-All your ways are mercy and fidelity;
+4 and disobeyed your commandments.<br>So you handed us over to plunder, captivity, and death,<br>to become an object lesson, a byword, and a reproach<br>in all the nations among whom you scattered us. ^tobit-03-4
 
-you are judge of the world.
+5 “Yes, your many judgments are right<br>in dealing with me as my sins,<br>and those of my ancestors, deserve.<br>For we have neither kept your commandments,<br>nor walked in fidelity before you. ^tobit-03-5
 
-3 And now, Lord, be mindful of me ^tobit-03-3
-
-and look with favor upon me.
-
-Do not punish me for my sins,
-
-or for my inadvertent offenses,
-
-or for those of my ancestors.
-
-“They sinned against you,
-
-4 and disobeyed your commandments. ^tobit-03-4
-
-So you handed us over to plunder, captivity, and death,
-
-to become an object lesson, a byword, and a reproach
-
-in all the nations among whom you scattered us.
-
-5 “Yes, your many judgments are right ^tobit-03-5
-
-in dealing with me as my sins,
-
-and those of my ancestors, deserve.
-
-For we have neither kept your commandments,
-
-nor walked in fidelity before you.
-
-6 “So now, deal with me as you please; ^tobit-03-6
-
-command my life breath to be taken from me,
-
-that I may depart from the face of the earth and become dust.
-
-It is better for me to die than to live,
-
-because I have listened to undeserved reproaches,
-
-and great is the grief within me.
-
-“Lord, command that I be released from such anguish;
-
-let me go to my everlasting abode;
-
-Do not turn your face away from me, Lord.
-
-For it is better for me to die
-
-than to endure so much misery in life,
-
-and to listen to such reproaches!”
+6 “So now, deal with me as you please;<br>command my life breath to be taken from me,<br>that I may depart from the face of the earth and become dust.<br>It is better for me to die than to live,<br>because I have listened to undeserved reproaches,<br>and great is the grief within me.<br>“Lord, command that I be released from such anguish;<br>let me go to my everlasting abode;<br>Do not turn your face away from me, Lord.<br>For it is better for me to die<br>than to endure so much misery in life,<br>and to listen to such reproaches!” ^tobit-03-6
 
 # Ii. SARAH’S Plight
 
@@ -108,47 +56,19 @@ Blessed be your holy and honorable name forever!
 
 May all your works forever bless you.
 
-12 Now to you, Lord, I have turned my face ^tobit-03-12
+12 Now to you, Lord, I have turned my face<br>and have lifted up my eyes. ^tobit-03-12
 
-and have lifted up my eyes.
+13 Bid me to depart from the earth,<br>never again to listen to such reproaches. ^tobit-03-13
 
-13 Bid me to depart from the earth, ^tobit-03-13
+14 “You know, Master, that I am clean<br>of any defilement with a man. ^tobit-03-14
 
-never again to listen to such reproaches.
-
-14 “You know, Master, that I am clean ^tobit-03-14
-
-of any defilement with a man.
-
-15 I have never sullied my own name ^tobit-03-15
-
-or my father’s name in the land of my captivity.
-
-“I am my father’s only daughter,
-
-and he has no other child to be his heir,
-
-Nor does he have a kinsman or close relative
-
-whose wife I should wait to become.
-
-Seven husbands of mine have already died.
-
-Why then should I live any longer?
-
-But if it does not please you, Lord, to take my life,
-
-look favorably upon me and have pity on me,
-
-that I may never again listen to such reproaches!”
+15 I have never sullied my own name<br>or my father’s name in the land of my captivity.<br>“I am my father’s only daughter,<br>and he has no other child to be his heir,<br>Nor does he have a kinsman or close relative<br>whose wife I should wait to become.<br>Seven husbands of mine have already died.<br>Why then should I live any longer?<br>But if it does not please you, Lord, to take my life,<br>look favorably upon me and have pity on me,<br>that I may never again listen to such reproaches!” ^tobit-03-15
 
 **An Answer to Prayer.**
 
 16 At that very time, the prayer of both of them was heard in the glorious presence of God. ^tobit-03-16
 
-17 So Raphael was sent to heal them both: to remove the white scales from Tobit’s eyes, so that he might again see with his own eyes God’s light; and to give Sarah, the daughter of Raguel, as a wife to Tobiah, the son of Tobit, and to rid her of the wicked demon Asmodeus. For it fell to Tobiah’s lot to claim her before any others who might wish to marry her. ^tobit-03-17
-
-At that very moment Tobit turned from the courtyard to his house, and Raguel’s daughter Sarah came down from the upstairs room.
+17 So Raphael was sent to heal them both: to remove the white scales from Tobit’s eyes, so that he might again see with his own eyes God’s light; and to give Sarah, the daughter of Raguel, as a wife to Tobiah, the son of Tobit, and to rid her of the wicked demon Asmodeus. For it fell to Tobiah’s lot to claim her before any others who might wish to marry her.<br>At that very moment Tobit turned from the courtyard to his house, and Raguel’s daughter Sarah came down from the upstairs room. ^tobit-03-17
 
 \* (3:1) Pray: prayer is a significant theme, occurring at six major turning points in the story ([3:2] – [6], [11] – [15]; [8:5] – [8], [15] – [17]; [11:14] – [15]; [13:1] – [18]).
 

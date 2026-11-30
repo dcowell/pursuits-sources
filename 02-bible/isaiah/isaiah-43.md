@@ -22,197 +22,61 @@ description: Isaiah, Chapter 43
 
 ### Promises of Redemption and Restoration
 
-1 But now, thus says the LORD, ^isaiah-43-1
+1 But now, thus says the LORD,<br>who created you, Jacob, and formed you, Israel:<br>Do not fear, for I have redeemed you;<br>I have called you by name: you are mine. ^isaiah-43-1
 
-who created you, Jacob, and formed you, Israel:
+2 When you pass through waters, I will be with you;<br>through rivers, you shall not be swept away.<br>When you walk through fire, you shall not be burned,<br>nor will flames consume you. ^isaiah-43-2
 
-Do not fear, for I have redeemed you;
+3 For I, the LORD, am your God,<br>the Holy One of Israel, your savior.<br>I give Egypt as ransom for you,<br>Ethiopia and Seba in exchange for you. ^isaiah-43-3
 
-I have called you by name: you are mine.
+4 Because you are precious in my eyes<br>and honored, and I love you,<br>I give people in return for you<br>and nations in exchange for your life. ^isaiah-43-4
 
-2 When you pass through waters, I will be with you; ^isaiah-43-2
+5 Fear not, for I am with you;<br>from the east I will bring back your offspring,<br>from the west I will gather you. ^isaiah-43-5
 
-through rivers, you shall not be swept away.
+6 I will say to the north: Give them up!<br>and to the south: Do not hold them!<br>Bring back my sons from afar,<br>and my daughters from the ends of the earth: ^isaiah-43-6
 
-When you walk through fire, you shall not be burned,
+7 All who are called by my name<br>I created for my glory;<br>I formed them, made them. ^isaiah-43-7
 
-nor will flames consume you.
+8 Lead out the people, blind though they have eyes,<br>deaf though they have ears. ^isaiah-43-8
 
-3 For I, the LORD, am your God, ^isaiah-43-3
+9 Let all the nations gather together,<br>let the peoples assemble!<br>Who among them could have declared this,<br>or announced to us the earlier things?<br>Let them produce witnesses to prove themselves right,<br>that one may hear and say, “It is true!” ^isaiah-43-9
 
-the Holy One of Israel, your savior.
+10 You are my witnesses—oracle of the LORD —<br>my servant whom I have chosen<br>To know and believe in me<br>and understand that I am he.<br>Before me no god was formed,<br>and after me there shall be none. ^isaiah-43-10
 
-I give Egypt as ransom for you,
+11 I, I am the LORD;<br>there is no savior but me. ^isaiah-43-11
 
-Ethiopia and Seba in exchange for you.
+12 It is I who declared, who saved,<br>who announced, not some strange god among you;<br>You are my witnesses—oracle of the LORD.<br>I am God, ^isaiah-43-12
 
-4 Because you are precious in my eyes ^isaiah-43-4
+13 yes, from eternity I am he;<br>There is none who can deliver from my hand:<br>I act and who can cancel it? ^isaiah-43-13
 
-and honored, and I love you,
+14 Thus says the LORD, your redeemer,<br>the Holy One of Israel:<br>For your sake I send to Babylon;<br>I will bring down all her defenses,<br>and the Chaldeans shall cry out in lamentation. ^isaiah-43-14
 
-I give people in return for you
+15 I am the LORD, your Holy One,<br>the creator of Israel, your King. ^isaiah-43-15
 
-and nations in exchange for your life.
+16 Thus says the LORD,<br>who opens a way in the sea,<br>a path in the mighty waters, ^isaiah-43-16
 
-5 Fear not, for I am with you; ^isaiah-43-5
+17 Who leads out chariots and horsemen,<br>a powerful army,<br>Till they lie prostrate together, never to rise,<br>snuffed out, quenched like a wick. ^isaiah-43-17
 
-from the east I will bring back your offspring,
+18 Remember not the events of the past,<br>the things of long ago consider not; ^isaiah-43-18
 
-from the west I will gather you.
+19 See, I am doing something new!<br>Now it springs forth, do you not perceive it?<br>In the wilderness I make a way,<br>in the wasteland, rivers. ^isaiah-43-19
 
-6 I will say to the north: Give them up! ^isaiah-43-6
+20 Wild beasts honor me,<br>jackals and ostriches,<br>For I put water in the wilderness<br>and rivers in the wasteland<br>for my chosen people to drink, ^isaiah-43-20
 
-and to the south: Do not hold them!
+21 The people whom I formed for myself,<br>that they might recount my praise. ^isaiah-43-21
 
-Bring back my sons from afar,
+22 Yet you did not call upon me, Jacob,<br>for you grew weary of me, Israel. ^isaiah-43-22
 
-and my daughters from the ends of the earth:
+23 You did not bring me sheep for your burnt offerings,<br>nor honor me with your sacrifices.<br>I did not exact from you the service of offerings,<br>nor weary you for frankincense. ^isaiah-43-23
 
-7 All who are called by my name ^isaiah-43-7
+24 You did not buy me sweet cane,<br>nor did you fill me with the fat of your sacrifices;<br>Instead, you burdened me with your sins,<br>wearied me with your crimes. ^isaiah-43-24
 
-I created for my glory;
+25 It is I, I, who wipe out,<br>for my own sake, your offenses;<br>your sins I remember no more. ^isaiah-43-25
 
-I formed them, made them.
+26 Would you have me remember, have us come to trial?<br>Speak up, prove your innocence! ^isaiah-43-26
 
-8 Lead out the people, blind though they have eyes, ^isaiah-43-8
+27 Your first father sinned;<br>your spokesmen rebelled against me ^isaiah-43-27
 
-deaf though they have ears.
-
-9 Let all the nations gather together, ^isaiah-43-9
-
-let the peoples assemble!
-
-Who among them could have declared this,
-
-or announced to us the earlier things?
-
-Let them produce witnesses to prove themselves right,
-
-that one may hear and say, “It is true!”
-
-10 You are my witnesses—oracle of the LORD — ^isaiah-43-10
-
-my servant whom I have chosen
-
-To know and believe in me
-
-and understand that I am he.
-
-Before me no god was formed,
-
-and after me there shall be none.
-
-11 I, I am the LORD; ^isaiah-43-11
-
-there is no savior but me.
-
-12 It is I who declared, who saved, ^isaiah-43-12
-
-who announced, not some strange god among you;
-
-You are my witnesses—oracle of the LORD.
-
-I am God,
-
-13 yes, from eternity I am he; ^isaiah-43-13
-
-There is none who can deliver from my hand:
-
-I act and who can cancel it?
-
-14 Thus says the LORD, your redeemer, ^isaiah-43-14
-
-the Holy One of Israel:
-
-For your sake I send to Babylon;
-
-I will bring down all her defenses,
-
-and the Chaldeans shall cry out in lamentation.
-
-15 I am the LORD, your Holy One, ^isaiah-43-15
-
-the creator of Israel, your King.
-
-16 Thus says the LORD, ^isaiah-43-16
-
-who opens a way in the sea,
-
-a path in the mighty waters,
-
-17 Who leads out chariots and horsemen, ^isaiah-43-17
-
-a powerful army,
-
-Till they lie prostrate together, never to rise,
-
-snuffed out, quenched like a wick.
-
-18 Remember not the events of the past, ^isaiah-43-18
-
-the things of long ago consider not;
-
-19 See, I am doing something new! ^isaiah-43-19
-
-Now it springs forth, do you not perceive it?
-
-In the wilderness I make a way,
-
-in the wasteland, rivers.
-
-20 Wild beasts honor me, ^isaiah-43-20
-
-jackals and ostriches,
-
-For I put water in the wilderness
-
-and rivers in the wasteland
-
-for my chosen people to drink,
-
-21 The people whom I formed for myself, ^isaiah-43-21
-
-that they might recount my praise.
-
-22 Yet you did not call upon me, Jacob, ^isaiah-43-22
-
-for you grew weary of me, Israel.
-
-23 You did not bring me sheep for your burnt offerings, ^isaiah-43-23
-
-nor honor me with your sacrifices.
-
-I did not exact from you the service of offerings,
-
-nor weary you for frankincense.
-
-24 You did not buy me sweet cane, ^isaiah-43-24
-
-nor did you fill me with the fat of your sacrifices;
-
-Instead, you burdened me with your sins,
-
-wearied me with your crimes.
-
-25 It is I, I, who wipe out, ^isaiah-43-25
-
-for my own sake, your offenses;
-
-your sins I remember no more.
-
-26 Would you have me remember, have us come to trial? ^isaiah-43-26
-
-Speak up, prove your innocence!
-
-27 Your first father sinned; ^isaiah-43-27
-
-your spokesmen rebelled against me
-
-28 Till I repudiated the holy princes, ^isaiah-43-28
-
-put Jacob under the ban,
-
-exposed Israel to scorn.
+28 Till I repudiated the holy princes,<br>put Jacob under the ban,<br>exposed Israel to scorn. ^isaiah-43-28
 
 \* (43:3] – [4) Egypt…Ethiopia and Seba: countries which God permitted the Persians to conquer in return for having given Israel its freedom.
 

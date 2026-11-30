@@ -22,149 +22,65 @@ description: sirach-chapter 40
 
 ### Joys and Miseries of Life
 
-1 A great anxiety has God allotted, ^sirach-40-1
+1 A great anxiety has God allotted,<br>and a heavy yoke, to the children of Adam,<br>From the day they leave their mother’s womb<br>until the day they return to the mother of all the living. ^sirach-40-1
 
-and a heavy yoke, to the children of Adam,
+2 Troubled thoughts and fear of heart are theirs<br>and anxious foreboding until death. ^sirach-40-2
 
-From the day they leave their mother’s womb
+3 Whether one sits on a lofty throne<br>or grovels in dust and ashes, ^sirach-40-3
 
-until the day they return to the mother of all the living.
+4 Whether one wears a splendid crown<br>or is clothed in the coarsest of garments— ^sirach-40-4
 
-2 Troubled thoughts and fear of heart are theirs ^sirach-40-2
+5 There is wrath and envy, trouble and dread,<br>terror of death, fury and strife.<br>Even when one lies on his bed to rest,<br>his cares disturb his sleep at night. ^sirach-40-5
 
-and anxious foreboding until death.
+6 So short is his rest it seems like none,<br>till in his dreams he struggles as he did by day,<br>Troubled by the visions of his mind,<br>like a fugitive fleeing from the pursuer. ^sirach-40-6
 
-3 Whether one sits on a lofty throne ^sirach-40-3
+7 As he reaches safety, he wakes up,<br>astonished that there was nothing to fear. ^sirach-40-7
 
-or grovels in dust and ashes,
+8 To all flesh, human being and beast,<br>but for sinners seven times more, ^sirach-40-8
 
-4 Whether one wears a splendid crown ^sirach-40-4
+9 Come plague and bloodshed, fiery heat and drought,<br>plunder and ruin, famine and death. ^sirach-40-9
 
-or is clothed in the coarsest of garments—
+10 For the wicked evil was created,<br>and because of them destruction hastens. ^sirach-40-10
 
-5 There is wrath and envy, trouble and dread, ^sirach-40-5
+11 All that is of earth returns to earth,<br>and what is from above returns above. ^sirach-40-11
 
-terror of death, fury and strife.
+12 All that comes from bribes or injustice will be wiped out,<br>but loyalty remains forever. ^sirach-40-12
 
-Even when one lies on his bed to rest,
+13 Wealth from injustice is like a flooding wadi,<br>like a mighty stream with lightning and thunder, ^sirach-40-13
 
-his cares disturb his sleep at night.
+14 Which, in its rising, rolls along the stones,<br>but suddenly, once and for all, comes to an end. ^sirach-40-14
 
-6 So short is his rest it seems like none, ^sirach-40-6
+15 The offshoot of violence will not flourish,<br>for the root of the godless is on sheer rock. ^sirach-40-15
 
-till in his dreams he struggles as he did by day,
+16 They are like reeds on riverbanks,<br>withered before all other plants; ^sirach-40-16
 
-Troubled by the visions of his mind,
+17 But goodness, like eternity, will never be cut off,<br>and righteousness endures forever. ^sirach-40-17
 
-like a fugitive fleeing from the pursuer.
+18 Wealth or wages can make life sweet,<br>but better than either, finding a treasure. ^sirach-40-18
 
-7 As he reaches safety, he wakes up, ^sirach-40-7
+19 A child or a city will preserve one’s name,<br>but better than either, finding wisdom.<br>Cattle and orchards make a person flourish;<br>but better than either, a devoted wife. ^sirach-40-19
 
-astonished that there was nothing to fear.
+20 Wine and strong drink delight the soul,<br>but better than either, love of friends. ^sirach-40-20
 
-8 To all flesh, human being and beast, ^sirach-40-8
+21 Flute and harp offer sweet melody,<br>but better than either, a pure tongue. ^sirach-40-21
 
-but for sinners seven times more,
+22 Grace and beauty delight the eye,<br>but better than either, the produce of the field. ^sirach-40-22
 
-9 Come plague and bloodshed, fiery heat and drought, ^sirach-40-9
+23 A friend and a neighbor are timely guides,<br>but better than either, a sensible wife. ^sirach-40-23
 
-plunder and ruin, famine and death.
+24 Relatives and helpers for times of stress;<br>but better than either, charity that rescues. ^sirach-40-24
 
-10 For the wicked evil was created, ^sirach-40-10
+25 Gold and silver make one’s way secure,<br>but better than either, sound judgment. ^sirach-40-25
 
-and because of them destruction hastens.
+26 Wealth and vigor make the heart exult,<br>but better than either, fear of God.<br>In the fear of the Lord there is no want;<br>whoever has it need seek no other support. ^sirach-40-26
 
-11 All that is of earth returns to earth, ^sirach-40-11
+27 The fear of God is a paradise of blessings;<br>its canopy is over all that is glorious. ^sirach-40-27
 
-and what is from above returns above.
+28 My son, do not live the life of a beggar;<br>better to die than to beg. ^sirach-40-28
 
-12 All that comes from bribes or injustice will be wiped out, ^sirach-40-12
+29 When one has to look to a stranger’s table,<br>life is not worth living.<br>The delicacies offered bring revulsion of spirit,<br>and to the intelligent, inward torture. ^sirach-40-29
 
-but loyalty remains forever.
-
-13 Wealth from injustice is like a flooding wadi, ^sirach-40-13
-
-like a mighty stream with lightning and thunder,
-
-14 Which, in its rising, rolls along the stones, ^sirach-40-14
-
-but suddenly, once and for all, comes to an end.
-
-15 The offshoot of violence will not flourish, ^sirach-40-15
-
-for the root of the godless is on sheer rock.
-
-16 They are like reeds on riverbanks, ^sirach-40-16
-
-withered before all other plants;
-
-17 But goodness, like eternity, will never be cut off, ^sirach-40-17
-
-and righteousness endures forever.
-
-18 Wealth or wages can make life sweet, ^sirach-40-18
-
-but better than either, finding a treasure.
-
-19 A child or a city will preserve one’s name, ^sirach-40-19
-
-but better than either, finding wisdom.
-
-Cattle and orchards make a person flourish;
-
-but better than either, a devoted wife.
-
-20 Wine and strong drink delight the soul, ^sirach-40-20
-
-but better than either, love of friends.
-
-21 Flute and harp offer sweet melody, ^sirach-40-21
-
-but better than either, a pure tongue.
-
-22 Grace and beauty delight the eye, ^sirach-40-22
-
-but better than either, the produce of the field.
-
-23 A friend and a neighbor are timely guides, ^sirach-40-23
-
-but better than either, a sensible wife.
-
-24 Relatives and helpers for times of stress; ^sirach-40-24
-
-but better than either, charity that rescues.
-
-25 Gold and silver make one’s way secure, ^sirach-40-25
-
-but better than either, sound judgment.
-
-26 Wealth and vigor make the heart exult, ^sirach-40-26
-
-but better than either, fear of God.
-
-In the fear of the Lord there is no want;
-
-whoever has it need seek no other support.
-
-27 The fear of God is a paradise of blessings; ^sirach-40-27
-
-its canopy is over all that is glorious.
-
-28 My son, do not live the life of a beggar; ^sirach-40-28
-
-better to die than to beg.
-
-29 When one has to look to a stranger’s table, ^sirach-40-29
-
-life is not worth living.
-
-The delicacies offered bring revulsion of spirit,
-
-and to the intelligent, inward torture.
-
-30 In the mouth of the shameless begging is sweet, ^sirach-40-30
-
-but within him it burns like fire.
+30 In the mouth of the shameless begging is sweet,<br>but within him it burns like fire. ^sirach-40-30
 
 \* (40:1] – [17) The former idyllic description of the universe is contrasted with the picture of the evils afflicting humanity. Every person, high or low, is burdened from birth to death with fears, anxieties, and troubles, by day and often by night, the time appointed for rest (vv. [1] – [7]). For sinners, the suffering is much greater (vv. [8] – [10]). What they gained by violence and injustice is quickly destroyed; but righteousness will prevail (vv. [14] – [17]).
 

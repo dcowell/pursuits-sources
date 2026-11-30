@@ -22,129 +22,59 @@ description: sirach-chapter 25
 
 ### Those Who Are Worthy of Praise
 
-1 With three things I am delighted, ^sirach-25-1
+1 With three things I am delighted,<br>for they are pleasing to the Lord and to human beings:<br>Harmony among relatives, friendship among neighbors,<br>and a wife and a husband living happily together. ^sirach-25-1
 
-for they are pleasing to the Lord and to human beings:
+2 Three kinds of people I hate,<br>and I loathe their manner of life:<br>A proud pauper, a rich liar,<br>and a lecherous old fool. ^sirach-25-2
 
-Harmony among relatives, friendship among neighbors,
+3 In your youth you did not gather.<br>How will you find anything in your old age? ^sirach-25-3
 
-and a wife and a husband living happily together.
+4 How appropriate is sound judgment in the gray-haired,<br>and good counsel in the elderly! ^sirach-25-4
 
-2 Three kinds of people I hate, ^sirach-25-2
+5 How appropriate is wisdom in the aged,<br>understanding and counsel in the venerable! ^sirach-25-5
 
-and I loathe their manner of life:
+6 The crown of the elderly, wide experience;<br>their glory, the fear of the Lord. ^sirach-25-6
 
-A proud pauper, a rich liar,
+7 There are nine who come to mind as blessed,<br>a tenth whom my tongue proclaims:<br>The man who finds joy in his children,<br>and the one who lives to see the downfall of his enemies. ^sirach-25-7
 
-and a lecherous old fool.
+8 Happy the man who lives with a sensible woman,<br>and the one who does not plow with an ox and a donkey combined.<br>Happy the one who does not sin with the tongue,<br>who does not serve an inferior. ^sirach-25-8
 
-3 In your youth you did not gather. ^sirach-25-3
+9 Happy the one who finds a friend,<br>who speaks to attentive ears. ^sirach-25-9
 
-How will you find anything in your old age?
+10 How great is the one who finds wisdom,<br>but none is greater than the one who fears the Lord. ^sirach-25-10
 
-4 How appropriate is sound judgment in the gray-haired, ^sirach-25-4
-
-and good counsel in the elderly!
-
-5 How appropriate is wisdom in the aged, ^sirach-25-5
-
-understanding and counsel in the venerable!
-
-6 The crown of the elderly, wide experience; ^sirach-25-6
-
-their glory, the fear of the Lord.
-
-7 There are nine who come to mind as blessed, ^sirach-25-7
-
-a tenth whom my tongue proclaims:
-
-The man who finds joy in his children,
-
-and the one who lives to see the downfall of his enemies.
-
-8 Happy the man who lives with a sensible woman, ^sirach-25-8
-
-and the one who does not plow with an ox and a donkey combined.
-
-Happy the one who does not sin with the tongue,
-
-who does not serve an inferior.
-
-9 Happy the one who finds a friend, ^sirach-25-9
-
-who speaks to attentive ears.
-
-10 How great is the one who finds wisdom, ^sirach-25-10
-
-but none is greater than the one who fears the Lord.
-
-11 Fear of the Lord surpasses all else. ^sirach-25-11
-
-To whom can we compare the one who has it?
+11 Fear of the Lord surpasses all else.<br>To whom can we compare the one who has it? ^sirach-25-11
 
 12 * ^sirach-25-12
 
 ### Wicked and Virtuous Women
 
-13 Any wound, but not a wound of the heart! ^sirach-25-13
+13 Any wound, but not a wound of the heart!<br>Any wickedness, but not the wickedness of a woman! ^sirach-25-13
 
-Any wickedness, but not the wickedness of a woman!
+14 Any suffering, but not suffering from one’s foes!<br>Any vengeance, but not the vengeance of one’s enemies! ^sirach-25-14
 
-14 Any suffering, but not suffering from one’s foes! ^sirach-25-14
+15 There is no poison worse than that of a serpent,<br>no venom greater than that of a woman. ^sirach-25-15
 
-Any vengeance, but not the vengeance of one’s enemies!
+16 I would rather live with a dragon or a lion<br>than live with a wicked woman. ^sirach-25-16
 
-15 There is no poison worse than that of a serpent, ^sirach-25-15
+17 A woman’s wicked disposition changes her appearance,<br>and makes her face as dark as a bear. ^sirach-25-17
 
-no venom greater than that of a woman.
+18 When her husband sits among his neighbors,<br>a bitter sigh escapes him unawares. ^sirach-25-18
 
-16 I would rather live with a dragon or a lion ^sirach-25-16
+19 There is hardly an evil like that in a woman;<br>may she fall to the lot of the sinner! ^sirach-25-19
 
-than live with a wicked woman.
+20 Like a sandy hill to aged feet<br>is a garrulous wife to a quiet husband. ^sirach-25-20
 
-17 A woman’s wicked disposition changes her appearance, ^sirach-25-17
+21 Do not be enticed by a woman’s beauty,<br>or be greedy for her wealth. ^sirach-25-21
 
-and makes her face as dark as a bear.
+22 Harsh is the slavery and great the shame<br>when a wife supports her husband. ^sirach-25-22
 
-18 When her husband sits among his neighbors, ^sirach-25-18
+23 Depressed mind, gloomy face,<br>and a wounded heart—a wicked woman.<br>Drooping hands and quaking knees,<br>any wife who does not make her husband happy. ^sirach-25-23
 
-a bitter sigh escapes him unawares.
+24 With a woman sin had a beginning,<br>and because of her we all die. ^sirach-25-24
 
-19 There is hardly an evil like that in a woman; ^sirach-25-19
+25 Allow water no outlet,<br>and no boldness of speech to a wicked woman. ^sirach-25-25
 
-may she fall to the lot of the sinner!
-
-20 Like a sandy hill to aged feet ^sirach-25-20
-
-is a garrulous wife to a quiet husband.
-
-21 Do not be enticed by a woman’s beauty, ^sirach-25-21
-
-or be greedy for her wealth.
-
-22 Harsh is the slavery and great the shame ^sirach-25-22
-
-when a wife supports her husband.
-
-23 Depressed mind, gloomy face, ^sirach-25-23
-
-and a wounded heart—a wicked woman.
-
-Drooping hands and quaking knees,
-
-any wife who does not make her husband happy.
-
-24 With a woman sin had a beginning, ^sirach-25-24
-
-and because of her we all die.
-
-25 Allow water no outlet, ^sirach-25-25
-
-and no boldness of speech to a wicked woman.
-
-26 If she does not go along as you direct, ^sirach-25-26
-
-cut her away from you.
+26 If she does not go along as you direct,<br>cut her away from you. ^sirach-25-26
 
 \* (25:1] – [2) A numerical saying in threes.
 

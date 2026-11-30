@@ -56,13 +56,9 @@ description: Ecclesiastes, Chapter 9
 
 16 Though I had said, “Wisdom is better than force,” yet the wisdom of the poor man is despised and his words go unheeded. ^ecclesiastes-09-16
 
-17 The quiet words of the wise are better heeded ^ecclesiastes-09-17
+17 The quiet words of the wise are better heeded<br>than the shout of a ruler of fools. ^ecclesiastes-09-17
 
-than the shout of a ruler of fools.
-
-18 Wisdom is better than weapons of war, ^ecclesiastes-09-18
-
-but one bungler destroys much good.
+18 Wisdom is better than weapons of war,<br>but one bungler destroys much good. ^ecclesiastes-09-18
 
 \* (1] – [3]\] Love from hatred…everything is the same: God seems to bestow divine favor or disfavor (love or hatred) indiscriminately on the just and wicked alike. More ominously, the arbitrariness and inevitability of death and adversity confront every human being, whether good or bad.
 

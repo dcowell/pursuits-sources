@@ -22,155 +22,53 @@ description: Isaiah, Chapter 33
 
 ### Overthrow of Assyria
 
-1 Ah! You destroyer never destroyed, ^isaiah-33-1
+1 Ah! You destroyer never destroyed,<br>betrayer never betrayed!<br>When you have finished destroying, you will be destroyed;<br>when you have stopped betraying, you will be betrayed. ^isaiah-33-1
 
-betrayer never betrayed!
+2 LORD, be gracious to us; for you we wait.<br>Be our strength every morning,<br>our salvation in time of trouble! ^isaiah-33-2
 
-When you have finished destroying, you will be destroyed;
+3 At the roaring sound, peoples flee;<br>when you rise in your majesty, nations are scattered. ^isaiah-33-3
 
-when you have stopped betraying, you will be betrayed.
+4 Spoil is gathered up as caterpillars gather,<br>an onrush like the rush of locusts. ^isaiah-33-4
 
-2 LORD, be gracious to us; for you we wait. ^isaiah-33-2
+5 The LORD is exalted, enthroned on high;<br>he fills Zion with right and justice. ^isaiah-33-5
 
-Be our strength every morning,
+6 That which makes her seasons certain,<br>her wealth, salvation, wisdom, and knowledge,<br>is the fear of the LORD, her treasure. ^isaiah-33-6
 
-our salvation in time of trouble!
+7 See, the men of Ariel cry out in the streets,<br>the messengers of Shalem weep bitterly. ^isaiah-33-7
 
-3 At the roaring sound, peoples flee; ^isaiah-33-3
+8 The highways are desolate,<br>travelers have quit the paths,<br>Covenants are broken, witnesses spurned;<br>yet no one gives it a thought. ^isaiah-33-8
 
-when you rise in your majesty, nations are scattered.
+9 The country languishes in mourning,<br>Lebanon withers with shame;<br>Sharon is like the Arabah,<br>Bashan and Carmel are stripped bare. ^isaiah-33-9
 
-4 Spoil is gathered up as caterpillars gather, ^isaiah-33-4
+10 Now I will rise up, says the LORD,<br>now exalt myself,<br>now lift myself up. ^isaiah-33-10
 
-an onrush like the rush of locusts.
+11 You conceive dry grass, bring forth stubble;<br>my spirit shall consume you like fire. ^isaiah-33-11
 
-5 The LORD is exalted, enthroned on high; ^isaiah-33-5
+12 The peoples shall be burned to lime,<br>thorns cut down to burn in fire. ^isaiah-33-12
 
-he fills Zion with right and justice.
+13 Hear, you who are far off, what I have done;<br>you who are near, acknowledge my might. ^isaiah-33-13
 
-6 That which makes her seasons certain, ^isaiah-33-6
+14 In Zion sinners are in dread,<br>trembling grips the impious:<br>“Who of us can live with consuming fire?<br>who of us can live with everlasting flames?” ^isaiah-33-14
 
-her wealth, salvation, wisdom, and knowledge,
+15 Whoever walks righteously and speaks honestly,<br>who spurns what is gained by oppression,<br>Who waves off contact with a bribe,<br>who stops his ears so as not to hear of bloodshed,<br>who closes his eyes so as not to look on evil— ^isaiah-33-15
 
-is the fear of the LORD, her treasure.
+16 That one shall dwell on the heights,<br>with fortresses of rock for stronghold,<br>food and drink in steady supply. ^isaiah-33-16
 
-7 See, the men of Ariel cry out in the streets, ^isaiah-33-7
+17 Your eyes will see a king in his splendor,<br>they will look upon a vast land. ^isaiah-33-17
 
-the messengers of Shalem weep bitterly.
+18 Your mind will dwell on the terror:<br>“Where is the one who counted, where the one who weighed?<br>Where the one who counted the towers?” ^isaiah-33-18
 
-8 The highways are desolate, ^isaiah-33-8
+19 You shall no longer see a defiant people,<br>a people of speech too obscure to comprehend,<br>stammering in a tongue not understood. ^isaiah-33-19
 
-travelers have quit the paths,
+20 Look to Zion, the city of our festivals;<br>your eyes shall see Jerusalem<br>as a quiet abode, a tent not to be struck,<br>Whose pegs will never be pulled up,<br>nor any of its ropes severed. ^isaiah-33-20
 
-Covenants are broken, witnesses spurned;
+21 Indeed the LORD in majesty will be there for us<br>a place of rivers and wide streams<br>on which no galley may go,<br>where no majestic ship may pass. ^isaiah-33-21
 
-yet no one gives it a thought.
+22 For the LORD is our judge,<br>the LORD is our lawgiver,<br>the LORD is our king;<br>he it is who will save us. ^isaiah-33-22
 
-9 The country languishes in mourning, ^isaiah-33-9
+23 The rigging hangs slack;<br>it cannot hold the mast in place,<br>nor keep the sail spread out.<br>Then the blind will divide great spoils<br>and the lame will carry off the loot. ^isaiah-33-23
 
-Lebanon withers with shame;
-
-Sharon is like the Arabah,
-
-Bashan and Carmel are stripped bare.
-
-10 Now I will rise up, says the LORD, ^isaiah-33-10
-
-now exalt myself,
-
-now lift myself up.
-
-11 You conceive dry grass, bring forth stubble; ^isaiah-33-11
-
-my spirit shall consume you like fire.
-
-12 The peoples shall be burned to lime, ^isaiah-33-12
-
-thorns cut down to burn in fire.
-
-13 Hear, you who are far off, what I have done; ^isaiah-33-13
-
-you who are near, acknowledge my might.
-
-14 In Zion sinners are in dread, ^isaiah-33-14
-
-trembling grips the impious:
-
-“Who of us can live with consuming fire?
-
-who of us can live with everlasting flames?”
-
-15 Whoever walks righteously and speaks honestly, ^isaiah-33-15
-
-who spurns what is gained by oppression,
-
-Who waves off contact with a bribe,
-
-who stops his ears so as not to hear of bloodshed,
-
-who closes his eyes so as not to look on evil—
-
-16 That one shall dwell on the heights, ^isaiah-33-16
-
-with fortresses of rock for stronghold,
-
-food and drink in steady supply.
-
-17 Your eyes will see a king in his splendor, ^isaiah-33-17
-
-they will look upon a vast land.
-
-18 Your mind will dwell on the terror: ^isaiah-33-18
-
-“Where is the one who counted, where the one who weighed?
-
-Where the one who counted the towers?”
-
-19 You shall no longer see a defiant people, ^isaiah-33-19
-
-a people of speech too obscure to comprehend,
-
-stammering in a tongue not understood.
-
-20 Look to Zion, the city of our festivals; ^isaiah-33-20
-
-your eyes shall see Jerusalem
-
-as a quiet abode, a tent not to be struck,
-
-Whose pegs will never be pulled up,
-
-nor any of its ropes severed.
-
-21 Indeed the LORD in majesty will be there for us ^isaiah-33-21
-
-a place of rivers and wide streams
-
-on which no galley may go,
-
-where no majestic ship may pass.
-
-22 For the LORD is our judge, ^isaiah-33-22
-
-the LORD is our lawgiver,
-
-the LORD is our king;
-
-he it is who will save us.
-
-23 The rigging hangs slack; ^isaiah-33-23
-
-it cannot hold the mast in place,
-
-nor keep the sail spread out.
-
-Then the blind will divide great spoils
-
-and the lame will carry off the loot.
-
-24 No one who dwells there will say, “I am sick”; ^isaiah-33-24
-
-the people who live there will be forgiven their guilt.
+24 No one who dwells there will say, “I am sick”;<br>the people who live there will be forgiven their guilt. ^isaiah-33-24
 
 \* (33:1] – [24) After an introductory address to Assyria (v. [1]), there follows a prayer on behalf of Jerusalem which recalls what God had done in the past (vv. [2] – [6]) and a description of the present situation (vv. [7] – [9]). In response, the Lord announces a judgment on Assyria (vv. [10] – [12]) that will lead to the purification of Jerusalem’s inhabitants (vv. [13] – [16]). The text ends with an idealized portrait of the redeemed Jerusalem of the future (vv. [17] – [24]).
 

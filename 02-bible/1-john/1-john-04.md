@@ -56,9 +56,7 @@ description: 1 John, Chapter 4
 
 15 Whoever acknowledges that Jesus is the Son of God, God remains in him and he in God. ^1-john-04-15
 
-16 We have come to know and to believe in the love God has for us. ^1-john-04-16
-
-God is love, and whoever remains in love remains in God and God in him.
+16 We have come to know and to believe in the love God has for us.<br>God is love, and whoever remains in love remains in God and God in him. ^1-john-04-16
 
 17 In this is love brought to perfection among us, that we have confidence on the day of judgment because as he is, so are we in this world. ^1-john-04-17
 

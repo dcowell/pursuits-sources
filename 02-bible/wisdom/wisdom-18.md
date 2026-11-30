@@ -20,143 +20,57 @@ description: Wisdom, Chapter 18
 
 ## Chapter 18
 
-1 But your holy ones had very great light; ^wisdom-18-1
+1 But your holy ones had very great light;<br>And those others, who heard their voices but did not see their forms,<br>counted them blest for not having suffered; ^wisdom-18-1
 
-And those others, who heard their voices but did not see their forms,
+2 And because they who formerly had been wronged did not harm them, they thanked them,<br>and because of the difference between them, pleaded with them. ^wisdom-18-2
 
-counted them blest for not having suffered;
+3 Instead of this, you furnished the flaming pillar,<br>a guide on the unknown way,<br>and the mild sun for an honorable migration. ^wisdom-18-3
 
-2 And because they who formerly had been wronged did not harm them, they thanked them, ^wisdom-18-2
-
-and because of the difference between them, pleaded with them.
-
-3 Instead of this, you furnished the flaming pillar, ^wisdom-18-3
-
-a guide on the unknown way,
-
-and the mild sun for an honorable migration.
-
-4 For they deserved to be deprived of light and imprisoned by darkness, ^wisdom-18-4
-
-they had kept your children confined,
-
-through whom the imperishable light of the law was to be given to the world.
+4 For they deserved to be deprived of light and imprisoned by darkness,<br>they had kept your children confined,<br>through whom the imperishable light of the law was to be given to the world. ^wisdom-18-4
 
 ### Fifth Example: Death of the Egyptian Firstborn; the Israelites Are Spared
 
-5 When they determined to put to death the infants of the holy ones, ^wisdom-18-5
+5 When they determined to put to death the infants of the holy ones,<br>and when a single boy had been cast forth and then saved,<br>As a reproof you carried off a multitude of their children<br>and made them perish all at once in the mighty water. ^wisdom-18-5
 
-and when a single boy had been cast forth and then saved,
+6 That night was known beforehand to our ancestors,<br>so that, with sure knowledge of the oaths in which they put their faith, they might have courage. ^wisdom-18-6
 
-As a reproof you carried off a multitude of their children
+7 The expectation of your people<br>was the salvation of the righteous and the destruction of their foes. ^wisdom-18-7
 
-and made them perish all at once in the mighty water.
+8 For by the same means with which you punished our adversaries,<br>you glorified us whom you had summoned. ^wisdom-18-8
 
-6 That night was known beforehand to our ancestors, ^wisdom-18-6
+9 For in secret the holy children of the good were offering sacrifice<br>and carried out with one mind the divine institution,<br>So that your holy ones should share alike the same blessings and dangers,<br>once they had sung the ancestral hymns of praise. ^wisdom-18-9
 
-so that, with sure knowledge of the oaths in which they put their faith, they might have courage.
+10 But the discordant cry of their enemies echoed back,<br>and the piteous wail of mourning for children was borne to them. ^wisdom-18-10
 
-7 The expectation of your people ^wisdom-18-7
+11 And the slave was smitten with the same retribution as the master;<br>even the commoner suffered the same as the king. ^wisdom-18-11
 
-was the salvation of the righteous and the destruction of their foes.
+12 And all alike by one common form of death<br>had countless dead;<br>For the living were not even sufficient for the burial,<br>since at a single instant their most valued offspring had been destroyed. ^wisdom-18-12
 
-8 For by the same means with which you punished our adversaries, ^wisdom-18-8
+13 For though they disbelieved at every turn on account of sorceries,<br>at the destruction of the firstborn they acknowledged that this people was God’s son. ^wisdom-18-13
 
-you glorified us whom you had summoned.
+14 For when peaceful stillness encompassed everything<br>and the night in its swift course was half spent, ^wisdom-18-14
 
-9 For in secret the holy children of the good were offering sacrifice ^wisdom-18-9
+15 Your all-powerful word from heaven’s royal throne<br>leapt into the doomed land, ^wisdom-18-15
 
-and carried out with one mind the divine institution,
+16 a fierce warrior bearing the sharp sword of your inexorable decree,<br>And alighted, and filled every place with death,<br>and touched heaven, while standing upon the earth. ^wisdom-18-16
 
-So that your holy ones should share alike the same blessings and dangers,
+17 Then, at once, visions in horrible dreams perturbed them<br>and unexpected fears assailed them; ^wisdom-18-17
 
-once they had sung the ancestral hymns of praise.
+18 And cast half-dead, one here, another there,<br>they revealed why they were dying. ^wisdom-18-18
 
-10 But the discordant cry of their enemies echoed back, ^wisdom-18-10
+19 For the dreams that disturbed them had proclaimed this beforehand,<br>lest they perish unaware of why they endured such evil. ^wisdom-18-19
 
-and the piteous wail of mourning for children was borne to them.
+20 The trial of death touched even the righteous,<br>and in the desert a plague struck the multitude;<br>Yet not for long did the anger last. ^wisdom-18-20
 
-11 And the slave was smitten with the same retribution as the master; ^wisdom-18-11
+21 For the blameless man hastened to be their champion,<br>bearing the weapon of his special office,<br>prayer and the propitiation of incense;<br>He withstood the wrath and put a stop to the calamity,<br>showing that he was your servant. ^wisdom-18-21
 
-even the commoner suffered the same as the king.
+22 He overcame the bitterness<br>not by bodily strength, not by force of arms;<br>But by word he overcame the smiter,<br>recalling the sworn covenants with their ancestors. ^wisdom-18-22
 
-12 And all alike by one common form of death ^wisdom-18-12
+23 For when corpses had already fallen one on another in heaps,<br>he stood in the midst and checked the anger,<br>and cut off its way to the living. ^wisdom-18-23
 
-had countless dead;
+24 For on his full-length robe was the whole world,<br>and ancestral glories were carved on the four rows of stones,<br>and your grandeur was on the crown upon his head. ^wisdom-18-24
 
-For the living were not even sufficient for the burial,
-
-since at a single instant their most valued offspring had been destroyed.
-
-13 For though they disbelieved at every turn on account of sorceries, ^wisdom-18-13
-
-at the destruction of the firstborn they acknowledged that this people was God’s son.
-
-14 For when peaceful stillness encompassed everything ^wisdom-18-14
-
-and the night in its swift course was half spent,
-
-15 Your all-powerful word from heaven’s royal throne ^wisdom-18-15
-
-leapt into the doomed land,
-
-16 a fierce warrior bearing the sharp sword of your inexorable decree, ^wisdom-18-16
-
-And alighted, and filled every place with death,
-
-and touched heaven, while standing upon the earth.
-
-17 Then, at once, visions in horrible dreams perturbed them ^wisdom-18-17
-
-and unexpected fears assailed them;
-
-18 And cast half-dead, one here, another there, ^wisdom-18-18
-
-they revealed why they were dying.
-
-19 For the dreams that disturbed them had proclaimed this beforehand, ^wisdom-18-19
-
-lest they perish unaware of why they endured such evil.
-
-20 The trial of death touched even the righteous, ^wisdom-18-20
-
-and in the desert a plague struck the multitude;
-
-Yet not for long did the anger last.
-
-21 For the blameless man hastened to be their champion, ^wisdom-18-21
-
-bearing the weapon of his special office,
-
-prayer and the propitiation of incense;
-
-He withstood the wrath and put a stop to the calamity,
-
-showing that he was your servant.
-
-22 He overcame the bitterness ^wisdom-18-22
-
-not by bodily strength, not by force of arms;
-
-But by word he overcame the smiter,
-
-recalling the sworn covenants with their ancestors.
-
-23 For when corpses had already fallen one on another in heaps, ^wisdom-18-23
-
-he stood in the midst and checked the anger,
-
-and cut off its way to the living.
-
-24 For on his full-length robe was the whole world, ^wisdom-18-24
-
-and ancestral glories were carved on the four rows of stones,
-
-and your grandeur was on the crown upon his head.
-
-25 To these the destroyer yielded, these he feared; ^wisdom-18-25
-
-for this sole trial of anger sufficed.
+25 To these the destroyer yielded, these he feared;<br>for this sole trial of anger sufficed. ^wisdom-18-25
 
 \* (18:2) The difference between them: God’s distinctive manner of treating the Israelites and the Egyptians according to their respective deeds. Pleaded: perhaps, for their departure.
 

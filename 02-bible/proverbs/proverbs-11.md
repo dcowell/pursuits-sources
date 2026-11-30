@@ -20,129 +20,67 @@ description: Proverbs, Chapter 11
 
 ## Chapter 11
 
-1 False scales are an abomination to the LORD, ^proverbs-11-1
+1 False scales are an abomination to the LORD,<br>but an honest weight, his delight. ^proverbs-11-1
 
-but an honest weight, his delight.
+2 When pride comes, disgrace comes;<br>but with the humble is wisdom. ^proverbs-11-2
 
-2 When pride comes, disgrace comes; ^proverbs-11-2
+3 The honesty of the upright guides them;<br>the faithless are ruined by their duplicity. ^proverbs-11-3
 
-but with the humble is wisdom.
+4 Wealth is useless on a day of wrath,<br>but justice saves from death. ^proverbs-11-4
 
-3 The honesty of the upright guides them; ^proverbs-11-3
+5 The justice of the honest makes their way straight,<br>but by their wickedness the wicked fall. ^proverbs-11-5
 
-the faithless are ruined by their duplicity.
+6 The justice of the upright saves them,<br>but the faithless are caught in their own intrigue. ^proverbs-11-6
 
-4 Wealth is useless on a day of wrath, ^proverbs-11-4
+7 When a person dies, hope is destroyed;<br>expectation pinned on wealth is destroyed. ^proverbs-11-7
 
-but justice saves from death.
+8 The just are rescued from a tight spot,<br>but the wicked fall into it instead. ^proverbs-11-8
 
-5 The justice of the honest makes their way straight, ^proverbs-11-5
+9 By a word the impious ruin their neighbors,<br>but through their knowledge the just are rescued. ^proverbs-11-9
 
-but by their wickedness the wicked fall.
+10 When the just prosper, the city rejoices;<br>when the wicked perish, there is jubilation. ^proverbs-11-10
 
-6 The justice of the upright saves them, ^proverbs-11-6
+11 Through the blessing of the upright the city is exalted,<br>but through the mouth of the wicked it is overthrown. ^proverbs-11-11
 
-but the faithless are caught in their own intrigue.
+12 Whoever reviles a neighbor lacks sense,<br>but the intelligent keep silent. ^proverbs-11-12
 
-7 When a person dies, hope is destroyed; ^proverbs-11-7
+13 One who slanders reveals secrets,<br>but a trustworthy person keeps a confidence. ^proverbs-11-13
 
-expectation pinned on wealth is destroyed.
+14 For lack of guidance a people falls;<br>security lies in many counselors. ^proverbs-11-14
 
-8 The just are rescued from a tight spot, ^proverbs-11-8
+15 Harm will come to anyone going surety for another,<br>but whoever hates giving pledges is secure. ^proverbs-11-15
 
-but the wicked fall into it instead.
+16 A gracious woman gains esteem,<br>and ruthless men gain wealth. ^proverbs-11-16
 
-9 By a word the impious ruin their neighbors, ^proverbs-11-9
+17 Kindly people benefit themselves,<br>but the merciless harm themselves. ^proverbs-11-17
 
-but through their knowledge the just are rescued.
+18 The wicked make empty profits,<br>but those who sow justice have a sure reward. ^proverbs-11-18
 
-10 When the just prosper, the city rejoices; ^proverbs-11-10
+19 Justice leads toward life,<br>but pursuit of evil, toward death. ^proverbs-11-19
 
-when the wicked perish, there is jubilation.
+20 The crooked in heart are an abomination to the LORD,<br>but those who walk blamelessly are his delight. ^proverbs-11-20
 
-11 Through the blessing of the upright the city is exalted, ^proverbs-11-11
+21 Be assured, the wicked shall not go unpunished,<br>but the offspring of the just shall escape. ^proverbs-11-21
 
-but through the mouth of the wicked it is overthrown.
+22 Like a golden ring in a swine’s snout<br>is a beautiful woman without judgment. ^proverbs-11-22
 
-12 Whoever reviles a neighbor lacks sense, ^proverbs-11-12
+23 The desire of the just ends only in good;<br>the expectation of the wicked is wrath. ^proverbs-11-23
 
-but the intelligent keep silent.
+24 One person is lavish yet grows still richer;<br>another is too sparing, yet is the poorer. ^proverbs-11-24
 
-13 One who slanders reveals secrets, ^proverbs-11-13
+25 Whoever confers benefits will be amply enriched,<br>and whoever refreshes others will be refreshed. ^proverbs-11-25
 
-but a trustworthy person keeps a confidence.
+26 Whoever hoards grain, the people curse,<br>but blessings are on the head of one who distributes it! ^proverbs-11-26
 
-14 For lack of guidance a people falls; ^proverbs-11-14
+27 Those who seek the good seek favor,<br>but those who pursue evil will have evil come upon them. ^proverbs-11-27
 
-security lies in many counselors.
+28 Those who trust in their riches will fall,<br>but like green leaves the just will flourish. ^proverbs-11-28
 
-15 Harm will come to anyone going surety for another, ^proverbs-11-15
+29 Those who trouble their household inherit the wind,<br>and fools become slaves to the wise of heart. ^proverbs-11-29
 
-but whoever hates giving pledges is secure.
+30 The fruit of justice is a tree of life,<br>and one who takes lives is a sage. ^proverbs-11-30
 
-16 A gracious woman gains esteem, ^proverbs-11-16
-
-and ruthless men gain wealth.
-
-17 Kindly people benefit themselves, ^proverbs-11-17
-
-but the merciless harm themselves.
-
-18 The wicked make empty profits, ^proverbs-11-18
-
-but those who sow justice have a sure reward.
-
-19 Justice leads toward life, ^proverbs-11-19
-
-but pursuit of evil, toward death.
-
-20 The crooked in heart are an abomination to the LORD, ^proverbs-11-20
-
-but those who walk blamelessly are his delight.
-
-21 Be assured, the wicked shall not go unpunished, ^proverbs-11-21
-
-but the offspring of the just shall escape.
-
-22 Like a golden ring in a swine’s snout ^proverbs-11-22
-
-is a beautiful woman without judgment.
-
-23 The desire of the just ends only in good; ^proverbs-11-23
-
-the expectation of the wicked is wrath.
-
-24 One person is lavish yet grows still richer; ^proverbs-11-24
-
-another is too sparing, yet is the poorer.
-
-25 Whoever confers benefits will be amply enriched, ^proverbs-11-25
-
-and whoever refreshes others will be refreshed.
-
-26 Whoever hoards grain, the people curse, ^proverbs-11-26
-
-but blessings are on the head of one who distributes it!
-
-27 Those who seek the good seek favor, ^proverbs-11-27
-
-but those who pursue evil will have evil come upon them.
-
-28 Those who trust in their riches will fall, ^proverbs-11-28
-
-but like green leaves the just will flourish.
-
-29 Those who trouble their household inherit the wind, ^proverbs-11-29
-
-and fools become slaves to the wise of heart.
-
-30 The fruit of justice is a tree of life, ^proverbs-11-30
-
-and one who takes lives is a sage.
-
-31 If the just are recompensed on the earth, ^proverbs-11-31
-
-how much more the wicked and the sinner!
+31 If the just are recompensed on the earth,<br>how much more the wicked and the sinner! ^proverbs-11-31
 
 \* (11:1) The word pair “abomination” and “delight” (= acceptable) to God is common in Proverbs. Originally the language of ritual, the words came to be applied to whatever pleases or displeases God (cf. also [11:20]). False weights were a constant problem even though weights were standardized. Cf. [20:23]; [[hosea-12|Hos 12]]:8; [Am 8:5].
 

@@ -102,9 +102,7 @@ description: John, Chapter 7
 
 37 On the last and greatest day of the feast, Jesus stood up and exclaimed, “Let anyone who thirsts come to me and drink. ^john-07-37
 
-38 Whoever believes in me, as scripture says: ^john-07-38
-
-‘Rivers of living water will flow from within him.’”
+38 Whoever believes in me, as scripture says:<br>‘Rivers of living water will flow from within him.’” ^john-07-38
 
 39 He said this in reference to the Spirit that those who came to believe in him were to receive. There was, of course, no Spirit yet, because Jesus had not yet been glorified. ^john-07-39
 

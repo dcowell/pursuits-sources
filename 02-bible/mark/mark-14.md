@@ -86,11 +86,7 @@ description: Mark, Chapter 14
 
 **Peter’s Denial Foretold.**
 
-27 Then Jesus said to them, “All of you will have your faith shaken, for it is written: ^mark-14-27
-
-‘I will strike the shepherd,
-
-and the sheep will be dispersed.’
+27 Then Jesus said to them, “All of you will have your faith shaken, for it is written:<br>‘I will strike the shepherd,<br>and the sheep will be dispersed.’ ^mark-14-27
 
 28 But after I have been raised up, I shall go before you to Galilee.” ^mark-14-28
 
@@ -166,13 +162,7 @@ and the sheep will be dispersed.’
 
 61 But he was silent and answered nothing. Again the high priest asked him and said to him, “Are you the Messiah, the son of the Blessed One?” ^mark-14-61
 
-62 Then Jesus answered, “I am; ^mark-14-62
-
-and ‘you will see the Son of Man
-
-seated at the right hand of the Power
-
-and coming with the clouds of heaven.’”
+62 Then Jesus answered, “I am;<br>and ‘you will see the Son of Man<br>seated at the right hand of the Power<br>and coming with the clouds of heaven.’” ^mark-14-62
 
 63 At that the high priest tore his garments and said, “What further need have we of witnesses? ^mark-14-63
 

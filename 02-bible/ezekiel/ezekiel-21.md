@@ -52,81 +52,23 @@ description: Ezekiel, Chapter 21
 
 13 The word of the LORD came to me: ^ezekiel-21-13
 
-14 Son of man, prophesy! say: Thus says the LORD: ^ezekiel-21-14
+14 Son of man, prophesy! say: Thus says the LORD:<br>A sword, a sword has been sharpened,<br>a sword, a sword has been burnished: ^ezekiel-21-14
 
-A sword, a sword has been sharpened,
+15 Sharpened to make a slaughter,<br>burnished to flash lightning!<br>Why should I stop now?<br>You have rejected the rod and every judgment! ^ezekiel-21-15
 
-a sword, a sword has been burnished:
+16 I have given it over to the burnisher<br>that he might hold it in his hand,<br>A sword sharpened and burnished<br>to be put in the hands of an executioner. ^ezekiel-21-16
 
-15 Sharpened to make a slaughter, ^ezekiel-21-15
+17 Cry out and howl, son of man,<br>for it is destined for my people,<br>For all the princes of Israel,<br>victims of the sword with my people.<br>Therefore, slap your thigh, ^ezekiel-21-17
 
-burnished to flash lightning!
+18 for it is tested, and why not?<br>Since you rejected my staff,<br>should it not happen?—<br>oracle of the Lord G OD. ^ezekiel-21-18
 
-Why should I stop now?
+19 As for you, son of man, prophesy,<br>and clap your hands!<br>Let the sword strike twice, a third time.<br>It is a sword of slaughter,<br>A sword for slaughtering,<br>whirling around them all, ^ezekiel-21-19
 
-You have rejected the rod and every judgment!
+20 That every heart may tremble;<br>for many will be made to stumble.<br>At all their gates<br>I have stationed the sword for slaughter,<br>Made it flash lightning,<br>drawn for slaughter. ^ezekiel-21-20
 
-16 I have given it over to the burnisher ^ezekiel-21-16
+21 Slash to the right!<br>turn to the left,<br>Wherever your edge is directed! ^ezekiel-21-21
 
-that he might hold it in his hand,
-
-A sword sharpened and burnished
-
-to be put in the hands of an executioner.
-
-17 Cry out and howl, son of man, ^ezekiel-21-17
-
-for it is destined for my people,
-
-For all the princes of Israel,
-
-victims of the sword with my people.
-
-Therefore, slap your thigh,
-
-18 for it is tested, and why not? ^ezekiel-21-18
-
-Since you rejected my staff,
-
-should it not happen?—
-
-oracle of the Lord G OD.
-
-19 As for you, son of man, prophesy, ^ezekiel-21-19
-
-and clap your hands!
-
-Let the sword strike twice, a third time.
-
-It is a sword of slaughter,
-
-A sword for slaughtering,
-
-whirling around them all,
-
-20 That every heart may tremble; ^ezekiel-21-20
-
-for many will be made to stumble.
-
-At all their gates
-
-I have stationed the sword for slaughter,
-
-Made it flash lightning,
-
-drawn for slaughter.
-
-21 Slash to the right! ^ezekiel-21-21
-
-turn to the left,
-
-Wherever your edge is directed!
-
-22 Then I, too, shall clap my hands, ^ezekiel-21-22
-
-and spend my fury.
-
-I, the LORD, have spoken.
+22 Then I, too, shall clap my hands,<br>and spend my fury.<br>I, the LORD, have spoken. ^ezekiel-21-22
 
 **Nebuchadnezzar at the Crossroads.**
 
@@ -152,43 +94,15 @@ I, the LORD, have spoken.
 
 **To the Ammonites.**
 
-33 As for you, son of man, prophesy: Thus says the Lord G OD to the Ammonites and their insults: ^ezekiel-21-33
+33 As for you, son of man, prophesy: Thus says the Lord G OD to the Ammonites and their insults:<br>O sword, sword drawn for slaughter,<br>burnished to consume, to flash lightning! ^ezekiel-21-33
 
-O sword, sword drawn for slaughter,
+34 Your false visions and lying omens,<br>Set you over the necks of the slain,<br>the wicked whose day had come—<br>an end to their life of crime. ^ezekiel-21-34
 
-burnished to consume, to flash lightning!
+35 Return to your scabbard!<br>In the place you were created,<br>In the land of your origin,<br>I will judge you. ^ezekiel-21-35
 
-34 Your false visions and lying omens, ^ezekiel-21-34
+36 I will pour out my anger upon you,<br>breathing my fiery wrath against you;<br>I will hand you over to ravagers,<br>artisans of destruction! ^ezekiel-21-36
 
-Set you over the necks of the slain,
-
-the wicked whose day had come—
-
-an end to their life of crime.
-
-35 Return to your scabbard! ^ezekiel-21-35
-
-In the place you were created,
-
-In the land of your origin,
-
-I will judge you.
-
-36 I will pour out my anger upon you, ^ezekiel-21-36
-
-breathing my fiery wrath against you;
-
-I will hand you over to ravagers,
-
-artisans of destruction!
-
-37 You shall be fuel for the fire, ^ezekiel-21-37
-
-your blood shall flow throughout the land;
-
-You shall not be remembered,
-
-for I, the LORD, have spoken.
+37 You shall be fuel for the fire,<br>your blood shall flow throughout the land;<br>You shall not be remembered,<br>for I, the LORD, have spoken. ^ezekiel-21-37
 
 \* (21:2] – [4) In Babylon Ezekiel looks toward Judah, pictured as a forest about to be destroyed by fire.
 

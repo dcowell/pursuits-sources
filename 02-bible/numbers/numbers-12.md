@@ -32,25 +32,11 @@ description: Numbers, Chapter 12
 
 5 Then the LORD came down in a column of cloud, and standing at the entrance of the tent, called, “Aaron and Miriam.” When both came forward, ^numbers-12-5
 
-6 the LORD said: Now listen to my words: ^numbers-12-6
+6 the LORD said: Now listen to my words:<br>If there are prophets among you,<br>in visions I reveal myself to them,<br>in dreams I speak to them; ^numbers-12-6
 
-If there are prophets among you,
+7 Not so with my servant Moses!<br>Throughout my house he is worthy of trust: ^numbers-12-7
 
-in visions I reveal myself to them,
-
-in dreams I speak to them;
-
-7 Not so with my servant Moses! ^numbers-12-7
-
-Throughout my house he is worthy of trust:
-
-8 face to face I speak to him, ^numbers-12-8
-
-plainly and not in riddles.
-
-The likeness of the LORD he beholds.
-
-Why, then, do you not fear to speak against my servant Moses?
+8 face to face I speak to him,<br>plainly and not in riddles.<br>The likeness of the LORD he beholds.<br>Why, then, do you not fear to speak against my servant Moses? ^numbers-12-8
 
 9 And so the LORD’s wrath flared against them, and he departed. ^numbers-12-9
 

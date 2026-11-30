@@ -80,9 +80,7 @@ description: 2 Chronicles, Chapter 34
 
 27 because you were heartsick and have humbled yourself before God when you heard his words concerning this place and its inhabitants; because you humbled yourself before me, tore your garments, and wept before me, I in turn have heard—oracle of the LORD. ^2-chronicles-34-27
 
-28 I will gather you to your ancestors and you shall go to your grave in peace, and your eyes shall not see all the evil I am about to bring upon this place and upon its inhabitants.” ^2-chronicles-34-28
-
-This they reported to the king.
+28 I will gather you to your ancestors and you shall go to your grave in peace, and your eyes shall not see all the evil I am about to bring upon this place and upon its inhabitants.”<br>This they reported to the king. ^2-chronicles-34-28
 
 **Covenant Renewal.**
 

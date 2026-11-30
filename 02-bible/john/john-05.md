@@ -38,9 +38,7 @@ description: John, Chapter 5
 
 8 Jesus said to him, “Rise, take up your mat, and walk.” ^john-05-8
 
-9 Immediately the man became well, took up his mat, and walked. ^john-05-9
-
-Now that day was a sabbath.
+9 Immediately the man became well, took up his mat, and walked.<br>Now that day was a sabbath. ^john-05-9
 
 10 So the Jews said to the man who was cured, “It is the sabbath, and it is not lawful for you to carry your mat.” ^john-05-10
 

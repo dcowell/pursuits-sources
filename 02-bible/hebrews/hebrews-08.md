@@ -38,43 +38,15 @@ description: Hebrews, Chapter 8
 
 7 For if that first covenant had been faultless, no place would have been sought for a second one. ^hebrews-08-7
 
-8 But he finds fault with them and says: ^hebrews-08-8
+8 But he finds fault with them and says:<br>“Behold, the days are coming, says the Lord,<br>when I will conclude a new covenant with the house of Israel and the house of Judah. ^hebrews-08-8
 
-“Behold, the days are coming, says the Lord,
+9 It will not be like the covenant I made with their fathers<br>the day I took them by the hand to lead them forth from the land of Egypt;<br>for they did not stand by my covenant<br>and I ignored them, says the Lord. ^hebrews-08-9
 
-when I will conclude a new covenant with the house of Israel and the house of Judah.
+10 But this is the covenant I will establish with the house of Israel<br>after those days, says the Lord:<br>I will put my laws in their minds<br>and I will write them upon their hearts.<br>I will be their God,<br>and they shall be my people. ^hebrews-08-10
 
-9 It will not be like the covenant I made with their fathers ^hebrews-08-9
+11 And they shall not teach, each one his fellow citizen<br>and kinsman, saying, ‘Know the Lord,’<br>for all shall know me,<br>from least to greatest. ^hebrews-08-11
 
-the day I took them by the hand to lead them forth from the land of Egypt;
-
-for they did not stand by my covenant
-
-and I ignored them, says the Lord.
-
-10 But this is the covenant I will establish with the house of Israel ^hebrews-08-10
-
-after those days, says the Lord:
-
-I will put my laws in their minds
-
-and I will write them upon their hearts.
-
-I will be their God,
-
-and they shall be my people.
-
-11 And they shall not teach, each one his fellow citizen ^hebrews-08-11
-
-and kinsman, saying, ‘Know the Lord,’
-
-for all shall know me,
-
-from least to greatest.
-
-12 For I will forgive their evildoing ^hebrews-08-12
-
-and remember their sins no more.”
+12 For I will forgive their evildoing<br>and remember their sins no more.” ^hebrews-08-12
 
 13 When he speaks of a “new” covenant, he declares the first one obsolete. And what has become obsolete and has grown old is close to disappearing. ^hebrews-08-13
 

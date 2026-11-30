@@ -40,13 +40,13 @@ The author of the book calls himself John (([[revelation-01|Rv 1]]:1], [4], [9];
 
 The principal divisions of the Book of Revelation are the following:
 
-1. Prologue ([1:1] – [3])
-2. Letters to the Churches of Asia ([1:4] – [3:22])
-3. God and the Lamb in Heaven ([4:1] – [5:14])
-4. The Seven Seals, Trumpets, and Plagues, with Interludes ([6:1] – [16:21])
-5. The Punishment of Babylon and the Destruction of Pagan Nations ([17:1] – [20:15])
-6. The New Creation ([21:1] – [22:5])
-7. Epilogue ([22:6] – [21])
+1 Prologue ([1:1] – [3]) ^revelation-00-1
+2 Letters to the Churches of Asia ([1:4] – [3:22]) ^revelation-00-2
+3 God and the Lamb in Heaven ([4:1] – [5:14]) ^revelation-00-3
+4 The Seven Seals, Trumpets, and Plagues, with Interludes ([6:1] – [16:21]) ^revelation-00-4
+5 The Punishment of Babylon and the Destruction of Pagan Nations ([17:1] – [20:15]) ^revelation-00-5
+6 The New Creation ([21:1] – [22:5]) ^revelation-00-6
+7 Epilogue ([22:6] – [21]) ^revelation-00-7
 
 ---
 

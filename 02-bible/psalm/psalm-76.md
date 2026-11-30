@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 76
 url: https://bible.usccb.org/bible/psalms/76
 aliases:
- - Psalm 76
- - psalm-76
+  - Psalm 76
+  - psalm-76
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,41 +20,41 @@ description: Psalms, Psalm 76
 
 ## God Defends Zion
 
-1. For the leader; a psalm with stringed instruments. A song of Asaph. ^psalm-76-1
+1 For the leader; a psalm with stringed instruments. A song of Asaph. ^psalm-76-1
 
 ### I
 
-2. Renowned in Judah is God,<br>whose name is great in Israel. ^psalm-76-2
+2 Renowned in Judah is God,<br>whose name is great in Israel. ^psalm-76-2
 
-3. On Salem is God’s tent, his shelter on Zion. ^psalm-76-3
+3 On Salem is God’s tent, his shelter on Zion. ^psalm-76-3
 
-4. There the flashing arrows were shattered,<br>shield, sword, and weapons of war. ^psalm-76-4
+4 There the flashing arrows were shattered,<br>shield, sword, and weapons of war. ^psalm-76-4
 
 *Selah*
 
 ### II
 
-5. Terrible and awesome are you,<br>stronger than the ancient mountains. ^psalm-76-5
+5 Terrible and awesome are you,<br>stronger than the ancient mountains. ^psalm-76-5
 
-6. Despoiled are the stouthearted;<br>they sank into sleep;<br>the hands of all the men of valor have failed. ^psalm-76-6
+6 Despoiled are the stouthearted;<br>they sank into sleep;<br>the hands of all the men of valor have failed. ^psalm-76-6
 
-7. At your roar, O God of Jacob,<br>chariot and steed lay still. ^psalm-76-7
+7 At your roar, O God of Jacob,<br>chariot and steed lay still. ^psalm-76-7
 
-8. You, terrible are you;<br>who can stand before you and your great anger? ^psalm-76-8
+8 You, terrible are you;<br>who can stand before you and your great anger? ^psalm-76-8
 
-9. From the heavens you pronounced sentence;<br>the earth was terrified and reduced to silence, ^psalm-76-9
+9 From the heavens you pronounced sentence;<br>the earth was terrified and reduced to silence, ^psalm-76-9
 
-10. When you arose, O God, for judgment<br>to save the afflicted of the land. ^psalm-76-10
+10 When you arose, O God, for judgment<br>to save the afflicted of the land. ^psalm-76-10
 
 *Selah*
 
-11. Surely the wrath of man will give you thanks;<br>the remnant of your furor will keep your feast. ^psalm-76-11
+11 Surely the wrath of man will give you thanks;<br>the remnant of your furor will keep your feast. ^psalm-76-11
 
 ### III
 
-12. Make and keep vows to the LORD your God.<br>May all around him bring gifts to the one to be feared, ^psalm-76-12
+12 Make and keep vows to the LORD your God.<br>May all around him bring gifts to the one to be feared, ^psalm-76-12
 
-13. Who checks the spirit of princes,<br>who is fearful to the kings of earth. ^psalm-76-13
+13 Who checks the spirit of princes,<br>who is fearful to the kings of earth. ^psalm-76-13
 
 \* (Psalm 76) A song glorifying Zion, the mountain of Jerusalem where God destroyed Israel’s enemies. Zion is thus the appropriate site to celebrate the victory ([Ps 76:3] – [4]), a victory described in parallel scenes ([Ps 76:5] – [7], [8] – [11]). Israel is invited to worship its powerful patron deity ([Ps 76:12]).
 

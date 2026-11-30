@@ -24,205 +24,45 @@ description: Ezekiel, Chapter 26
 
 1 On the first day of the eleventh month of the eleventh year, the word of the LORD came to me: ^ezekiel-26-1
 
-2 Son of man, because Tyre said of Jerusalem: ^ezekiel-26-2
+2 Son of man, because Tyre said of Jerusalem:<br>“Aha! The gateway of the peoples is smashed!<br>It has been turned over to me;<br>I will be enriched by its ruin!” ^ezekiel-26-2
 
-“Aha! The gateway of the peoples is smashed!
+3 therefore thus says the Lord G OD:<br>See! I am coming against you, Tyre;<br>I will churn up against you many nations,<br>just as the sea churns up its waves. ^ezekiel-26-3
 
-It has been turned over to me;
+4 They will destroy the walls of Tyre<br>and tear down its towers;<br>I will scrape off its debris<br>and leave it a bare rock. ^ezekiel-26-4
 
-I will be enriched by its ruin!”
+5 It will become a place for drying nets<br>in the midst of the sea.<br>For I have spoken—oracle of the Lord G OD:<br>she will become plunder for the nations. ^ezekiel-26-5
 
-3 therefore thus says the Lord G OD: ^ezekiel-26-3
+6 Her daughter cities on the mainland<br>will be slaughtered by the sword;<br>then they shall know that I am the LORD. ^ezekiel-26-6
 
-See! I am coming against you, Tyre;
+7 Indeed thus says the Lord G OD:<br>I am bringing up against Tyre<br>from the north, Nebuchadnezzar,<br>King of Babylon, king of kings,<br>with horses and chariots, with cavalry,<br>and a mighty horde of troops. ^ezekiel-26-7
 
-I will churn up against you many nations,
+8 Your daughter cities on the mainland<br>he shall slay with the sword.<br>He shall build a siege wall around you,<br>throw up a ramp against you,<br>and raise his shields about you. ^ezekiel-26-8
 
-just as the sea churns up its waves.
+9 He shall pound your walls with battering-rams<br>and break down your towers with his axes. ^ezekiel-26-9
 
-4 They will destroy the walls of Tyre ^ezekiel-26-4
+10 From the surging of his horses<br>he will cover you with dust;<br>from the noise of warhorses,<br>wheels and chariots.<br>Your walls will shake<br>when he enters your gates,<br>even as one enters a city that is breached. ^ezekiel-26-10
 
-and tear down its towers;
+11 With the hooves of his horses<br>he will trample all your streets;<br>Your people he will slay by the sword;<br>your mighty pillars will collapse. ^ezekiel-26-11
 
-I will scrape off its debris
+12 They shall plunder your wealth<br>and pillage your goods;<br>They will tear down your walls<br>and demolish your splendid houses.<br>Your stones, timbers, and debris<br>they will cast into the sea. ^ezekiel-26-12
 
-and leave it a bare rock.
+13 I will bring an end to the noise of your songs;<br>the music of your lyres will be heard no more. ^ezekiel-26-13
 
-5 It will become a place for drying nets ^ezekiel-26-5
+14 I will turn you into bare rock,<br>you will become a place for drying nets.<br>You shall never be rebuilt,<br>for I the LORD have spoken—<br>oracle of the Lord G OD. ^ezekiel-26-14
 
-in the midst of the sea.
+15 Thus says the Lord G OD to Tyre:<br>At the sound of your downfall,<br>at the groaning of the wounded,<br>When victims are slain within you,<br>will the islands not quake? ^ezekiel-26-15
 
-For I have spoken—oracle of the Lord G OD:
+16 All the princes of the sea<br>will step down from their thrones,<br>Lay aside their robes,<br>and strip off their embroidered garments.<br>Clothed in mourning,<br>they will sit on the ground<br>And tremble, horror-struck<br>and appalled at you. ^ezekiel-26-16
 
-she will become plunder for the nations.
+17 They will raise lament over you<br>and say to you:<br>How you have perished,<br>gone from the seas,<br>Renowned City!<br>Once she was mighty on the sea,<br>she and her inhabitants,<br>Those who spread their terror<br>to all who dwelt nearby. ^ezekiel-26-17
 
-6 Her daughter cities on the mainland ^ezekiel-26-6
+18 On this, the day of your fall,<br>the islands quake!<br>The islands in the sea<br>are terrified at your passing. ^ezekiel-26-18
 
-will be slaughtered by the sword;
+19 Indeed thus says the Lord G OD:<br>When I make you a ruined city<br>like cities no longer inhabited,<br>When I churn up the deep<br>and its mighty waters cover you, ^ezekiel-26-19
 
-then they shall know that I am the LORD.
+20 Then I will thrust you down<br>with those who go down to the pit,<br>to those of the bygone age;<br>I will make you dwell in the netherworld,<br>in the everlasting ruins,<br>with those who have gone down to the pit,<br>So you will never return<br>or have a place in the land of the living. ^ezekiel-26-20
 
-7 Indeed thus says the Lord G OD: ^ezekiel-26-7
-
-I am bringing up against Tyre
-
-from the north, Nebuchadnezzar,
-
-King of Babylon, king of kings,
-
-with horses and chariots, with cavalry,
-
-and a mighty horde of troops.
-
-8 Your daughter cities on the mainland ^ezekiel-26-8
-
-he shall slay with the sword.
-
-He shall build a siege wall around you,
-
-throw up a ramp against you,
-
-and raise his shields about you.
-
-9 He shall pound your walls with battering-rams ^ezekiel-26-9
-
-and break down your towers with his axes.
-
-10 From the surging of his horses ^ezekiel-26-10
-
-he will cover you with dust;
-
-from the noise of warhorses,
-
-wheels and chariots.
-
-Your walls will shake
-
-when he enters your gates,
-
-even as one enters a city that is breached.
-
-11 With the hooves of his horses ^ezekiel-26-11
-
-he will trample all your streets;
-
-Your people he will slay by the sword;
-
-your mighty pillars will collapse.
-
-12 They shall plunder your wealth ^ezekiel-26-12
-
-and pillage your goods;
-
-They will tear down your walls
-
-and demolish your splendid houses.
-
-Your stones, timbers, and debris
-
-they will cast into the sea.
-
-13 I will bring an end to the noise of your songs; ^ezekiel-26-13
-
-the music of your lyres will be heard no more.
-
-14 I will turn you into bare rock, ^ezekiel-26-14
-
-you will become a place for drying nets.
-
-You shall never be rebuilt,
-
-for I the LORD have spoken—
-
-oracle of the Lord G OD.
-
-15 Thus says the Lord G OD to Tyre: ^ezekiel-26-15
-
-At the sound of your downfall,
-
-at the groaning of the wounded,
-
-When victims are slain within you,
-
-will the islands not quake?
-
-16 All the princes of the sea ^ezekiel-26-16
-
-will step down from their thrones,
-
-Lay aside their robes,
-
-and strip off their embroidered garments.
-
-Clothed in mourning,
-
-they will sit on the ground
-
-And tremble, horror-struck
-
-and appalled at you.
-
-17 They will raise lament over you ^ezekiel-26-17
-
-and say to you:
-
-How you have perished,
-
-gone from the seas,
-
-Renowned City!
-
-Once she was mighty on the sea,
-
-she and her inhabitants,
-
-Those who spread their terror
-
-to all who dwelt nearby.
-
-18 On this, the day of your fall, ^ezekiel-26-18
-
-the islands quake!
-
-The islands in the sea
-
-are terrified at your passing.
-
-19 Indeed thus says the Lord G OD: ^ezekiel-26-19
-
-When I make you a ruined city
-
-like cities no longer inhabited,
-
-When I churn up the deep
-
-and its mighty waters cover you,
-
-20 Then I will thrust you down ^ezekiel-26-20
-
-with those who go down to the pit,
-
-to those of the bygone age;
-
-I will make you dwell in the netherworld,
-
-in the everlasting ruins,
-
-with those who have gone down to the pit,
-
-So you will never return
-
-or have a place in the land of the living.
-
-21 I will make you a horror, ^ezekiel-26-21
-
-and you shall be no more;
-
-You shall be sought for,
-
-but never found again—
-
-oracle of the Lord G OD.
+21 I will make you a horror,<br>and you shall be no more;<br>You shall be sought for,<br>but never found again—<br>oracle of the Lord G OD. ^ezekiel-26-21
 
 \* (26:1) The Hebrew text does not give a number with the month. This translation assumes a scribal error, the omission of the second occurrence of the number eleven.
 

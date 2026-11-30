@@ -24,89 +24,45 @@ description: Job, Chapter 4
 
 1 Then Eliphaz the Temanite answered and said: ^job-04-1
 
-2 If someone attempts a word with you, would you mind? ^job-04-2
+2 If someone attempts a word with you, would you mind?<br>How can anyone refrain from speaking? ^job-04-2
 
-How can anyone refrain from speaking?
+3 Look, you have instructed many,<br>and made firm their feeble hands. ^job-04-3
 
-3 Look, you have instructed many, ^job-04-3
+4 Your words have upheld the stumbler;<br>you have strengthened faltering knees. ^job-04-4
 
-and made firm their feeble hands.
+5 But now that it comes to you, you are impatient;<br>when it touches you, you are dismayed. ^job-04-5
 
-4 Your words have upheld the stumbler; ^job-04-4
+6 Is not your piety a source of confidence,<br>and your integrity of life your hope? ^job-04-6
 
-you have strengthened faltering knees.
+7 Reflect now, what innocent person perishes?<br>Where are the upright destroyed? ^job-04-7
 
-5 But now that it comes to you, you are impatient; ^job-04-5
+8 As I see it, those who plow mischief<br>and sow trouble will reap them. ^job-04-8
 
-when it touches you, you are dismayed.
+9 By the breath of God they perish,<br>and by the blast of his wrath they are consumed. ^job-04-9
 
-6 Is not your piety a source of confidence, ^job-04-6
+10 Though the lion roars, though the king of beasts cries out,<br>yet the teeth of the young lions are broken; ^job-04-10
 
-and your integrity of life your hope?
+11 The old lion perishes for lack of prey,<br>and the cubs of the lioness are scattered. ^job-04-11
 
-7 Reflect now, what innocent person perishes? ^job-04-7
+12 A word was stealthily brought to me,<br>my ear caught a whisper of it. ^job-04-12
 
-Where are the upright destroyed?
+13 In my thoughts during visions of the night,<br>when deep sleep falls on mortals, ^job-04-13
 
-8 As I see it, those who plow mischief ^job-04-8
+14 Fear came upon me, and shuddering,<br>that terrified me to the bone. ^job-04-14
 
-and sow trouble will reap them.
+15 Then a spirit passed before me,<br>and the hair of my body stood on end. ^job-04-15
 
-9 By the breath of God they perish, ^job-04-9
+16 It paused, but its likeness I could not recognize;<br>a figure was before my eyes,<br>in silence I heard a voice: ^job-04-16
 
-and by the blast of his wrath they are consumed.
+17 “Can anyone be more in the right than God?<br>Can mortals be more blameless than their Maker? ^job-04-17
 
-10 Though the lion roars, though the king of beasts cries out, ^job-04-10
+18 Look, he puts no trust in his servants,<br>and even with his messengers he finds fault. ^job-04-18
 
-yet the teeth of the young lions are broken;
+19 How much more with those who dwell in houses of clay,<br>whose foundation is in the dust,<br>who are crushed more easily than a moth! ^job-04-19
 
-11 The old lion perishes for lack of prey, ^job-04-11
+20 Morning or evening they may be shattered;<br>unnoticed, they perish forever. ^job-04-20
 
-and the cubs of the lioness are scattered.
-
-12 A word was stealthily brought to me, ^job-04-12
-
-my ear caught a whisper of it.
-
-13 In my thoughts during visions of the night, ^job-04-13
-
-when deep sleep falls on mortals,
-
-14 Fear came upon me, and shuddering, ^job-04-14
-
-that terrified me to the bone.
-
-15 Then a spirit passed before me, ^job-04-15
-
-and the hair of my body stood on end.
-
-16 It paused, but its likeness I could not recognize; ^job-04-16
-
-a figure was before my eyes,
-
-in silence I heard a voice:
-
-17 “Can anyone be more in the right than God? ^job-04-17
-
-Can mortals be more blameless than their Maker?
-
-18 Look, he puts no trust in his servants, ^job-04-18
-
-and even with his messengers he finds fault.
-
-19 How much more with those who dwell in houses of clay, ^job-04-19
-
-whose foundation is in the dust,
-
-who are crushed more easily than a moth!
-
-20 Morning or evening they may be shattered; ^job-04-20
-
-unnoticed, they perish forever.
-
-21 The pegs of their tent are plucked up; ^job-04-21
-
-they die without knowing wisdom.”
+21 The pegs of their tent are plucked up;<br>they die without knowing wisdom.” ^job-04-21
 
 \* (4:10) The lion: used figuratively here for the violent, rapacious sinner who cannot prevail against God.
 

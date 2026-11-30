@@ -24,93 +24,43 @@ description: Wisdom, Chapter 3
 
 #### A. on Suffering
 
-1 The souls of the righteous are in the hand of God, ^wisdom-03-1
+1 The souls of the righteous are in the hand of God,<br>and no torment shall touch them. ^wisdom-03-1
 
-and no torment shall touch them.
+2 They seemed, in the view of the foolish, to be dead;<br>and their passing away was thought an affliction ^wisdom-03-2
 
-2 They seemed, in the view of the foolish, to be dead; ^wisdom-03-2
+3 and their going forth from us, utter destruction.<br>But they are in peace. ^wisdom-03-3
 
-and their passing away was thought an affliction
+4 For if to others, indeed, they seem punished,<br>yet is their hope full of immortality; ^wisdom-03-4
 
-3 and their going forth from us, utter destruction. ^wisdom-03-3
+5 Chastised a little, they shall be greatly blessed,<br>because God tried them<br>and found them worthy of himself. ^wisdom-03-5
 
-But they are in peace.
+6 As gold in the furnace, he proved them,<br>and as sacrificial offerings he took them to himself. ^wisdom-03-6
 
-4 For if to others, indeed, they seem punished, ^wisdom-03-4
+7 In the time of their judgment they shall shine<br>and dart about as sparks through stubble; ^wisdom-03-7
 
-yet is their hope full of immortality;
+8 They shall judge nations and rule over peoples,<br>and the LORD shall be their King forever. ^wisdom-03-8
 
-5 Chastised a little, they shall be greatly blessed, ^wisdom-03-5
+9 Those who trust in him shall understand truth,<br>and the faithful shall abide with him in love:<br>Because grace and mercy are with his holy ones,<br>and his care is with the elect. ^wisdom-03-9
 
-because God tried them
+10 But the wicked shall receive a punishment to match their thoughts,<br>since they neglected righteousness and forsook the LORD. ^wisdom-03-10
 
-and found them worthy of himself.
+11 For those who despise wisdom and instruction are doomed.<br>Vain is their hope, fruitless their labors,<br>and worthless their works. ^wisdom-03-11
 
-6 As gold in the furnace, he proved them, ^wisdom-03-6
-
-and as sacrificial offerings he took them to himself.
-
-7 In the time of their judgment they shall shine ^wisdom-03-7
-
-and dart about as sparks through stubble;
-
-8 They shall judge nations and rule over peoples, ^wisdom-03-8
-
-and the LORD shall be their King forever.
-
-9 Those who trust in him shall understand truth, ^wisdom-03-9
-
-and the faithful shall abide with him in love:
-
-Because grace and mercy are with his holy ones,
-
-and his care is with the elect.
-
-10 But the wicked shall receive a punishment to match their thoughts, ^wisdom-03-10
-
-since they neglected righteousness and forsook the LORD.
-
-11 For those who despise wisdom and instruction are doomed. ^wisdom-03-11
-
-Vain is their hope, fruitless their labors,
-
-and worthless their works.
-
-12 Their wives are foolish and their children wicked, ^wisdom-03-12
-
-accursed their brood.
+12 Their wives are foolish and their children wicked,<br>accursed their brood. ^wisdom-03-12
 
 #### B. on Childlessness
 
-13 Yes, blessed is she who, childless and undefiled, ^wisdom-03-13
+13 Yes, blessed is she who, childless and undefiled,<br>never knew transgression of the marriage bed;<br>for she shall bear fruit at the judgment of souls. ^wisdom-03-13
 
-never knew transgression of the marriage bed;
+14 So also the eunuch whose hand wrought no misdeed,<br>who held no wicked thoughts against the LORD —<br>For he shall be given fidelity’s choice reward<br>and a more gratifying heritage in the LORD’s temple. ^wisdom-03-14
 
-for she shall bear fruit at the judgment of souls.
+15 For the fruit of noble struggles is a glorious one;<br>and unfailing is the root of understanding. ^wisdom-03-15
 
-14 So also the eunuch whose hand wrought no misdeed, ^wisdom-03-14
+16 But the children of adulterers will remain without issue,<br>and the progeny of an unlawful bed will disappear. ^wisdom-03-16
 
-who held no wicked thoughts against the LORD —
+17 For should they attain long life, they will be held in no esteem,<br>and dishonored will their old age be in the end; ^wisdom-03-17
 
-For he shall be given fidelity’s choice reward
-
-and a more gratifying heritage in the LORD’s temple.
-
-15 For the fruit of noble struggles is a glorious one; ^wisdom-03-15
-
-and unfailing is the root of understanding.
-
-16 But the children of adulterers will remain without issue, ^wisdom-03-16
-
-and the progeny of an unlawful bed will disappear.
-
-17 For should they attain long life, they will be held in no esteem, ^wisdom-03-17
-
-and dishonored will their old age be in the end;
-
-18 Should they die abruptly, they will have no hope ^wisdom-03-18
-
-nor comfort in the day of scrutiny;
+18 Should they die abruptly, they will have no hope<br>nor comfort in the day of scrutiny; ^wisdom-03-18
 
 19 for dire is the end of the wicked generation. ^wisdom-03-19
 

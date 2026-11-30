@@ -30,17 +30,11 @@ description: Hebrews, Chapter 10
 
 4 for it is impossible that the blood of bulls and goats take away sins. ^hebrews-10-4
 
-5 For this reason, when he came into the world, he said: ^hebrews-10-5
-
-“Sacrifice and offering you did not desire,
-
-but a body you prepared for me;
+5 For this reason, when he came into the world, he said:<br>“Sacrifice and offering you did not desire,<br>but a body you prepared for me; ^hebrews-10-5
 
 6 holocausts and sin offerings you took no delight in. ^hebrews-10-6
 
-7 Then I said, ‘As is written of me in the scroll, ^hebrews-10-7
-
-Behold, I come to do your will, O God.’”
+7 Then I said, ‘As is written of me in the scroll,<br>Behold, I come to do your will, O God.’” ^hebrews-10-7
 
 8 First he says, “Sacrifices and offerings, holocausts and sin offerings, you neither desired nor delighted in.” These are offered according to the law. ^hebrews-10-8
 
@@ -58,17 +52,9 @@ Behold, I come to do your will, O God.’”
 
 15 The holy Spirit also testifies to us, for after saying: ^hebrews-10-15
 
-16 “This is the covenant I will establish with them after those days, says the Lord: ^hebrews-10-16
+16 “This is the covenant I will establish with them after those days, says the Lord:<br>‘I will put my laws in their hearts,<br>and I will write them upon their minds,’” ^hebrews-10-16
 
-‘I will put my laws in their hearts,
-
-and I will write them upon their minds,’”
-
-17 he also says: ^hebrews-10-17
-
-“Their sins and their evildoing
-
-I will remember no more.”
+17 he also says:<br>“Their sins and their evildoing<br>I will remember no more.” ^hebrews-10-17
 
 18 Where there is forgiveness of these, there is no longer offering for sin. ^hebrews-10-18
 
@@ -96,13 +82,7 @@ I will remember no more.”
 
 29 Do you not think that a much worse punishment is due the one who has contempt for the Son of God, considers unclean the covenant-blood by which he was consecrated, and insults the spirit of grace? ^hebrews-10-29
 
-30 We know the one who said: ^hebrews-10-30
-
-“Vengeance is mine; I will repay,”
-
-and again:
-
-“The Lord will judge his people.”
+30 We know the one who said:<br>“Vengeance is mine; I will repay,”<br>and again:<br>“The Lord will judge his people.” ^hebrews-10-30
 
 31 It is a fearful thing to fall into the hands of the living God. ^hebrews-10-31
 
@@ -116,15 +96,9 @@ and again:
 
 36 You need endurance to do the will of God and receive what he has promised. ^hebrews-10-36
 
-37 “For, after just a brief moment, ^hebrews-10-37
+37 “For, after just a brief moment,<br>he who is to come shall come;<br>he shall not delay. ^hebrews-10-37
 
-he who is to come shall come;
-
-he shall not delay.
-
-38 But my just one shall live by faith, ^hebrews-10-38
-
-and if he draws back I take no pleasure in him.”
+38 But my just one shall live by faith,<br>and if he draws back I take no pleasure in him.” ^hebrews-10-38
 
 39 We are not among those who draw back and perish, but among those who have faith and will possess life. ^hebrews-10-39
 

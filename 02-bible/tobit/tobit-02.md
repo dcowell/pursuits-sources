@@ -30,11 +30,7 @@ description: Tobit, Chapter 2
 
 5 I returned and washed and in sorrow ate my food. ^tobit-02-5
 
-6 I remembered the oracle pronounced by the prophet Amos against Bethel: ^tobit-02-6
-
-“I will turn your feasts into mourning,
-
-and all your songs into dirges.”
+6 I remembered the oracle pronounced by the prophet Amos against Bethel:<br>“I will turn your feasts into mourning,<br>and all your songs into dirges.” ^tobit-02-6
 
 7 Then I wept. At sunset I went out, dug a grave, and buried him. ^tobit-02-7
 

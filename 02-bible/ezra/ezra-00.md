@@ -30,12 +30,7 @@ Ezra is sometimes accused of having been a legalist who gave excessive attention
 
 The Book of Ezra is divided as follows:
 
-1. The Return from Exile ([1:1] – [6:22])
-2. The Work of Ezra ([7:1] – [10:44])
-
-The following list of the kings of Persia, with the dates of their reigns, will be useful for dating the events mentioned in Ezra-Nehemiah:
-
-| Cyrus | 539–530 B.C. |
+1 The Return from Exile ([1:1] – [6:22]) ^ezra-00-1
 | --- | --- |
 | Cambyses | 530–522 B.C. |
 | Darius I | 522–486 B.C. |

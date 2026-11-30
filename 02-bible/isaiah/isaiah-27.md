@@ -22,105 +22,31 @@ description: Isaiah, Chapter 27
 
 ### The Judgment and Deliverance of Israel
 
-1 On that day, ^isaiah-27-1
+1 On that day,<br>The LORD will punish with his sword<br>that is cruel, great, and strong,<br>Leviathan the fleeing serpent,<br>Leviathan the coiled serpent;<br>he will slay the dragon in the sea. ^isaiah-27-1
 
-The LORD will punish with his sword
+2 On that day—<br>The pleasant vineyard, sing about it! ^isaiah-27-2
 
-that is cruel, great, and strong,
+3 I, the LORD, am its keeper,<br>I water it every moment;<br>Lest anyone harm it,<br>night and day I guard it. ^isaiah-27-3
 
-Leviathan the fleeing serpent,
+4 I am not angry.<br>But if I were to find briers and thorns,<br>In battle I would march against it;<br>I would burn it all. ^isaiah-27-4
 
-Leviathan the coiled serpent;
+5 But if it holds fast to my refuge,<br>it shall have peace with me;<br>it shall have peace with me. ^isaiah-27-5
 
-he will slay the dragon in the sea.
+6 In days to come Jacob shall take root,<br>Israel shall sprout and blossom,<br>covering all the world with fruit. ^isaiah-27-6
 
-2 On that day— ^isaiah-27-2
+7 Was he smitten as his smiter was smitten?<br>Was he slain as his slayer was slain? ^isaiah-27-7
 
-The pleasant vineyard, sing about it!
+8 Driving out and expelling, he struggled against it,<br>carrying it off with his cruel wind on a day of storm. ^isaiah-27-8
 
-3 I, the LORD, am its keeper, ^isaiah-27-3
+9 This, then, shall be the expiation of Jacob’s guilt,<br>this the result of removing his sin:<br>He shall pulverize all the stones of the altars<br>like pieces of chalk;<br>no asherahs or incense altars shall stand. ^isaiah-27-9
 
-I water it every moment;
+10 For the fortified city shall be desolate,<br>an abandoned pasture, a forsaken wilderness;<br>There calves shall graze, there they shall lie down,<br>and consume its branches. ^isaiah-27-10
 
-Lest anyone harm it,
+11 When its boughs wither, they shall be broken off;<br>and women shall come to kindle fires with them.<br>For this is not an understanding people;<br>therefore their maker shall not spare them;<br>their creator shall not be gracious to them. ^isaiah-27-11
 
-night and day I guard it.
+12 On that day,<br>The LORD shall beat out grain<br>from the channel of the Euphrates to the Wadi of Egypt,<br>and you shall be gleaned one by one, children of Israel. ^isaiah-27-12
 
-4 I am not angry. ^isaiah-27-4
-
-But if I were to find briers and thorns,
-
-In battle I would march against it;
-
-I would burn it all.
-
-5 But if it holds fast to my refuge, ^isaiah-27-5
-
-it shall have peace with me;
-
-it shall have peace with me.
-
-6 In days to come Jacob shall take root, ^isaiah-27-6
-
-Israel shall sprout and blossom,
-
-covering all the world with fruit.
-
-7 Was he smitten as his smiter was smitten? ^isaiah-27-7
-
-Was he slain as his slayer was slain?
-
-8 Driving out and expelling, he struggled against it, ^isaiah-27-8
-
-carrying it off with his cruel wind on a day of storm.
-
-9 This, then, shall be the expiation of Jacob’s guilt, ^isaiah-27-9
-
-this the result of removing his sin:
-
-He shall pulverize all the stones of the altars
-
-like pieces of chalk;
-
-no asherahs or incense altars shall stand.
-
-10 For the fortified city shall be desolate, ^isaiah-27-10
-
-an abandoned pasture, a forsaken wilderness;
-
-There calves shall graze, there they shall lie down,
-
-and consume its branches.
-
-11 When its boughs wither, they shall be broken off; ^isaiah-27-11
-
-and women shall come to kindle fires with them.
-
-For this is not an understanding people;
-
-therefore their maker shall not spare them;
-
-their creator shall not be gracious to them.
-
-12 On that day, ^isaiah-27-12
-
-The LORD shall beat out grain
-
-from the channel of the Euphrates to the Wadi of Egypt,
-
-and you shall be gleaned one by one, children of Israel.
-
-13 On that day, ^isaiah-27-13
-
-A great trumpet shall blow,
-
-and the lost in the land of Assyria
-
-and the outcasts in the land of Egypt
-
-Shall come and worship the LORD
-
-on the holy mountain, in Jerusalem.
+13 On that day,<br>A great trumpet shall blow,<br>and the lost in the land of Assyria<br>and the outcasts in the land of Egypt<br>Shall come and worship the LORD<br>on the holy mountain, in Jerusalem. ^isaiah-27-13
 
 \* (27:1) Leviathan…dragon: the description of Leviathan is almost identical to a passage from a much earlier Ugaritic text. The sea dragon became a symbol of the forces of evil which God vanquishes even as he overcame primeval chaos; cf. notes on [30:7]; [51:9] – [10]; [Jb 3:8]; [7:12]; no power can challenge God. Leviathan is even spoken of playfully in [Ps 104:26].
 

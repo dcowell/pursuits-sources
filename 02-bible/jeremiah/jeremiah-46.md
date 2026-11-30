@@ -26,199 +26,57 @@ description: Jeremiah, Chapter 46
 
 2 Concerning Egypt. Against the army of Pharaoh Neco, king of Egypt, defeated at Carchemish on the Euphrates by Nebuchadrezzar, king of Babylon, in the fourth year of Jehoiakim, son of Josiah, king of Judah: ^jeremiah-46-2
 
-3 Prepare buckler and shield! ^jeremiah-46-3
+3 Prepare buckler and shield!<br>move forward to battle! ^jeremiah-46-3
 
-move forward to battle!
+4 Harness the horses,<br>charioteers, mount up!<br>Fall in, with helmets on;<br>polish your spears, put on your armor. ^jeremiah-46-4
 
-4 Harness the horses, ^jeremiah-46-4
+5 What do I see?<br>Are they panicking, falling apart?<br>Their warriors are hammered back,<br>They flee headlong<br>never making a stand.<br>Terror on every side—<br>oracle of the LORD! ^jeremiah-46-5
 
-charioteers, mount up!
+6 The swift cannot flee,<br>nor the warrior escape:<br>There up north, on the banks of the Euphrates<br>they stumble and fall. ^jeremiah-46-6
 
-Fall in, with helmets on;
+7 Who is this? Like the Nile, it rears up;<br>like rivers, its waters surge. ^jeremiah-46-7
 
-polish your spears, put on your armor.
+8 Egypt rears up like the Nile,<br>like rivers, its waters surge.<br>“I will rear up,” it says, “and cover the earth,<br>destroying the city and its people. ^jeremiah-46-8
 
-5 What do I see? ^jeremiah-46-5
+9 Forward, horses!<br>charge, chariots!<br>March forth, warriors,<br>Cush and Put, bearing shields,<br>Archers of Lud, stretching bows!” ^jeremiah-46-9
 
-Are they panicking, falling apart?
+10 Today belongs to the Lord G OD of hosts,<br>a day of vengeance, vengeance on his foes!<br>The sword devours and is sated, drunk with their blood:<br>for the Lord G OD of hosts holds a sacrifice<br>in the land of the north, on the River Euphrates. ^jeremiah-46-10
 
-Their warriors are hammered back,
+11 Go up to Gilead, procure balm,<br>Virgin daughter Egypt!<br>No use to multiply remedies;<br>for you there is no healing. ^jeremiah-46-11
 
-They flee headlong
-
-never making a stand.
-
-Terror on every side—
-
-oracle of the LORD!
-
-6 The swift cannot flee, ^jeremiah-46-6
-
-nor the warrior escape:
-
-There up north, on the banks of the Euphrates
-
-they stumble and fall.
-
-7 Who is this? Like the Nile, it rears up; ^jeremiah-46-7
-
-like rivers, its waters surge.
-
-8 Egypt rears up like the Nile, ^jeremiah-46-8
-
-like rivers, its waters surge.
-
-“I will rear up,” it says, “and cover the earth,
-
-destroying the city and its people.
-
-9 Forward, horses! ^jeremiah-46-9
-
-charge, chariots!
-
-March forth, warriors,
-
-Cush and Put, bearing shields,
-
-Archers of Lud, stretching bows!”
-
-10 Today belongs to the Lord G OD of hosts, ^jeremiah-46-10
-
-a day of vengeance, vengeance on his foes!
-
-The sword devours and is sated, drunk with their blood:
-
-for the Lord G OD of hosts holds a sacrifice
-
-in the land of the north, on the River Euphrates.
-
-11 Go up to Gilead, procure balm, ^jeremiah-46-11
-
-Virgin daughter Egypt!
-
-No use to multiply remedies;
-
-for you there is no healing.
-
-12 The nations hear your cries, ^jeremiah-46-12
-
-your screaming fills the earth.
-
-Warrior stumbles against warrior,
-
-both collapse together.
+12 The nations hear your cries,<br>your screaming fills the earth.<br>Warrior stumbles against warrior,<br>both collapse together. ^jeremiah-46-12
 
 13 The word that the LORD spoke to Jeremiah the prophet when Nebuchadrezzar, king of Babylon, came to attack the land of Egypt: ^jeremiah-46-13
 
-14 Proclaim in Egypt, announce in Migdol, ^jeremiah-46-14
+14 Proclaim in Egypt, announce in Migdol,<br>announce in Memphis and Tahpanhes!<br>Say: Fall in, get ready,<br>the sword has devoured your neighbors. ^jeremiah-46-14
 
-announce in Memphis and Tahpanhes!
+15 Why has Apis fled?<br>Your champion did not stand,<br>Because the LORD thrust him down; ^jeremiah-46-15
 
-Say: Fall in, get ready,
+16 he stumbled repeatedly then collapsed.<br>They said to each other,<br>“Get up! We must return to our own people,<br>To the land of our birth,<br>away from the destroying sword.” ^jeremiah-46-16
 
-the sword has devoured your neighbors.
+17 Give Pharaoh, king of Egypt, the name<br>“Braggart-missed-his-chance.” ^jeremiah-46-17
 
-15 Why has Apis fled? ^jeremiah-46-15
+18 As I live, says the King<br>whose name is LORD of hosts,<br>Like Tabor above mountains,<br>like Carmel above the sea, he comes. ^jeremiah-46-18
 
-Your champion did not stand,
+19 Pack your bags for exile,<br>enthroned daughter Egypt;<br>Memphis shall become a wasteland,<br>an empty ruin. ^jeremiah-46-19
 
-Because the LORD thrust him down;
+20 Egypt is a beautiful heifer,<br>a horsefly from the north keeps coming. ^jeremiah-46-20
 
-16 he stumbled repeatedly then collapsed. ^jeremiah-46-16
+21 Even the mercenaries in her ranks<br>are like fattened calves;<br>They too turn and flee together—<br>they do not stand their ground,<br>For their day of ruin comes upon them,<br>their time of punishment. ^jeremiah-46-21
 
-They said to each other,
+22 Her voice is like a snake!<br>Yes, they come in force;<br>They attack her with axes,<br>like those who fell trees. ^jeremiah-46-22
 
-“Get up! We must return to our own people,
+23 They cut down her forest—oracle of the LORD —<br>impenetrable though it be;<br>More numerous than locusts,<br>they cannot be counted. ^jeremiah-46-23
 
-To the land of our birth,
-
-away from the destroying sword.”
-
-17 Give Pharaoh, king of Egypt, the name ^jeremiah-46-17
-
-“Braggart-missed-his-chance.”
-
-18 As I live, says the King ^jeremiah-46-18
-
-whose name is LORD of hosts,
-
-Like Tabor above mountains,
-
-like Carmel above the sea, he comes.
-
-19 Pack your bags for exile, ^jeremiah-46-19
-
-enthroned daughter Egypt;
-
-Memphis shall become a wasteland,
-
-an empty ruin.
-
-20 Egypt is a beautiful heifer, ^jeremiah-46-20
-
-a horsefly from the north keeps coming.
-
-21 Even the mercenaries in her ranks ^jeremiah-46-21
-
-are like fattened calves;
-
-They too turn and flee together—
-
-they do not stand their ground,
-
-For their day of ruin comes upon them,
-
-their time of punishment.
-
-22 Her voice is like a snake! ^jeremiah-46-22
-
-Yes, they come in force;
-
-They attack her with axes,
-
-like those who fell trees.
-
-23 They cut down her forest—oracle of the LORD — ^jeremiah-46-23
-
-impenetrable though it be;
-
-More numerous than locusts,
-
-they cannot be counted.
-
-24 Shamed is daughter Egypt, ^jeremiah-46-24
-
-handed over to a people from the north.
+24 Shamed is daughter Egypt,<br>handed over to a people from the north. ^jeremiah-46-24
 
 25 The LORD of hosts, the God of Israel, has said: See! I will punish Amon of Thebes and Egypt, gods, kings, Pharaoh, and those who trust in him. ^jeremiah-46-25
 
 26 I will hand them over to those who seek their lives, to Nebuchadrezzar, king of Babylon, and to his officers. But later, Egypt shall be inhabited again, as in days of old—oracle of the LORD. ^jeremiah-46-26
 
-27 But you, my servant Jacob, do not fear; ^jeremiah-46-27
+27 But you, my servant Jacob, do not fear;<br>do not be dismayed, Israel!<br>Listen! I will deliver you from far-off lands;<br>your offspring, from the land of their exile.<br>Jacob shall again find rest,<br>secure, with none to frighten him. ^jeremiah-46-27
 
-do not be dismayed, Israel!
-
-Listen! I will deliver you from far-off lands;
-
-your offspring, from the land of their exile.
-
-Jacob shall again find rest,
-
-secure, with none to frighten him.
-
-28 You, Jacob my servant, must not fear—oracle of the LORD — ^jeremiah-46-28
-
-for I am with you;
-
-I will make an end of all the nations
-
-to which I have driven you,
-
-But of you I will not make an end:
-
-I will chastise you as you deserve,
-
-I cannot let you go unpunished.
+28 You, Jacob my servant, must not fear—oracle of the LORD —<br>for I am with you;<br>I will make an end of all the nations<br>to which I have driven you,<br>But of you I will not make an end:<br>I will chastise you as you deserve,<br>I cannot let you go unpunished. ^jeremiah-46-28
 
 \* (46:1] – [51:64) A collection of oracles against foreign nations constitutes the final section of the Hebrew text of Jeremiah; in the Greek text they follow [25:13]. The oracles here appear to be arranged in loose chronologicaLORDer: [46:2] mentions the fourth year of Jehoiakim; the oracles in [50:1] – [51:64] are evidently from the end of Jeremiah’s life.
 

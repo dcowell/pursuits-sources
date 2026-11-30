@@ -44,39 +44,13 @@ description: Jeremiah, Chapter 21
 
 ### Oracles Regarding the Kings
 
-11 To the royal house of Judah: ^jeremiah-21-11
+11 To the royal house of Judah:<br>Hear the word of the LORD, ^jeremiah-21-11
 
-Hear the word of the LORD,
+12 house of David!<br>Thus says the LORD:<br>Each morning dispense justice,<br>rescue the oppressed from the hand of the oppressor,<br>Or my fury will break out like fire<br>and burn with no one to quench it<br>because of your evil deeds. ^jeremiah-21-12
 
-12 house of David! ^jeremiah-21-12
+13 Beware! I am against you, Ruler of the Valley,<br>Rock of the Plain—oracle of the LORD.<br>You say, “Who will attack us,<br>who can storm our defenses?” ^jeremiah-21-13
 
-Thus says the LORD:
-
-Each morning dispense justice,
-
-rescue the oppressed from the hand of the oppressor,
-
-Or my fury will break out like fire
-
-and burn with no one to quench it
-
-because of your evil deeds.
-
-13 Beware! I am against you, Ruler of the Valley, ^jeremiah-21-13
-
-Rock of the Plain—oracle of the LORD.
-
-You say, “Who will attack us,
-
-who can storm our defenses?”
-
-14 I will punish you—oracle of the LORD — ^jeremiah-21-14
-
-as your deeds deserve!
-
-I will kindle a fire in its forest
-
-that shall devour all its surroundings.
+14 I will punish you—oracle of the LORD —<br>as your deeds deserve!<br>I will kindle a fire in its forest<br>that shall devour all its surroundings. ^jeremiah-21-14
 
 \* (21:1) Zedekiah: brother of Jehoiakim, appointed king by Nebuchadnezzar after he had carried Jehoiachin away to captivity ([[2-kings-24|2 Kgs 24]]:17). Pashhur: different from the one in [20:1] – [3] but also one of Jeremiah’s enemies; cf. [38:1], [4].
 

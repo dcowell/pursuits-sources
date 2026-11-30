@@ -36,13 +36,9 @@ description: Matthew, Chapter 15
 
 7 Hypocrites, well did Isaiah prophesy about you when he said: ^matthew-15-7
 
-8 ‘This people honors me with their lips, ^matthew-15-8
+8 ‘This people honors me with their lips,<br>but their hearts are far from me; ^matthew-15-8
 
-but their hearts are far from me;
-
-9 in vain do they worship me, ^matthew-15-9
-
-teaching as doctrines human precepts.’”
+9 in vain do they worship me,<br>teaching as doctrines human precepts.’” ^matthew-15-9
 
 10 He summoned the crowd and said to them, “Hear and understand. ^matthew-15-10
 

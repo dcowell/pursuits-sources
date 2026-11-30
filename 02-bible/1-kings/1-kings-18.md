@@ -24,9 +24,7 @@ description: 1 Kings, Chapter 18
 
 1 Long afterward, in the third year, the word of the LORD came to Elijah: Go, present yourself to Ahab, that I may send rain upon the earth. ^1-kings-18-1
 
-2 So Elijah went to present himself to Ahab. ^1-kings-18-2
-
-Now the famine in Samaria was severe,
+2 So Elijah went to present himself to Ahab.<br>Now the famine in Samaria was severe, ^1-kings-18-2
 
 3 and Ahab had summoned Obadiah, master of his palace, who greatly revered the LORD. ^1-kings-18-3
 

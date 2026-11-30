@@ -22,219 +22,63 @@ description: Isaiah, Chapter 41
 
 ### The Liberator of Israel
 
-1 Keep silence before me, O coastlands; ^isaiah-41-1
+1 Keep silence before me, O coastlands;<br>let the nations renew their strength.<br>Let them draw near and speak;<br>let us come together for judgment. ^isaiah-41-1
 
-let the nations renew their strength.
+2 Who has stirred up from the East the champion of justice,<br>and summoned him to be his attendant?<br>To him he delivers nations<br>and subdues kings;<br>With his sword he reduces them to dust,<br>with his bow, to driven straw. ^isaiah-41-2
 
-Let them draw near and speak;
+3 He pursues them, passing on without loss,<br>by a path his feet scarcely touch. ^isaiah-41-3
 
-let us come together for judgment.
+4 Who has performed these deeds?<br>Who has called forth the generations from the beginning?<br>I, the LORD, am the first,<br>and at the last I am he. ^isaiah-41-4
 
-2 Who has stirred up from the East the champion of justice, ^isaiah-41-2
+5 The coastlands see, and fear;<br>the ends of the earth tremble:<br>they approach, they come on. ^isaiah-41-5
 
-and summoned him to be his attendant?
+6 Each one helps his neighbor,<br>one says to the other, “Courage!” ^isaiah-41-6
 
-To him he delivers nations
+7 The woodworker encourages the goldsmith,<br>the one who beats with the hammer, him who strikes on the anvil,<br>Saying of the soldering, “It is good!”<br>then fastening it with nails so it will not totter. ^isaiah-41-7
 
-and subdues kings;
+8 But you, Israel, my servant,<br>Jacob, whom I have chosen,<br>offspring of [[abraham|Abraham]] my friend— ^isaiah-41-8
 
-With his sword he reduces them to dust,
+9 You whom I have taken from the ends of the earth<br>and summoned from its far-off places,<br>To whom I have said, You are my servant;<br>I chose you, I have not rejected you— ^isaiah-41-9
 
-with his bow, to driven straw.
+10 Do not fear: I am with you;<br>do not be anxious: I am your God.<br>I will strengthen you, I will help you,<br>I will uphold you with my victorious right hand. ^isaiah-41-10
 
-3 He pursues them, passing on without loss, ^isaiah-41-3
+11 Yes, all shall be put to shame and disgrace<br>who vent their anger against you;<br>Those shall be as nothing and perish<br>who offer resistance. ^isaiah-41-11
 
-by a path his feet scarcely touch.
+12 You shall seek but not find<br>those who strive against you;<br>They shall be as nothing at all<br>who do battle with you. ^isaiah-41-12
 
-4 Who has performed these deeds? ^isaiah-41-4
+13 For I am the LORD, your God,<br>who grasp your right hand;<br>It is I who say to you, Do not fear,<br>I will help you. ^isaiah-41-13
 
-Who has called forth the generations from the beginning?
+14 Do not fear, you worm Jacob,<br>you maggot Israel;<br>I will help you—oracle of the LORD;<br>the Holy One of Israel is your redeemer. ^isaiah-41-14
 
-I, the LORD, am the first,
+15 I will make of you a threshing sledge,<br>sharp, new, full of teeth,<br>To thresh the mountains and crush them,<br>to make the hills like chaff. ^isaiah-41-15
 
-and at the last I am he.
+16 When you winnow them, the wind shall carry them off,<br>the storm shall scatter them.<br>But you shall rejoice in the LORD;<br>in the Holy One of Israel you shall glory. ^isaiah-41-16
 
-5 The coastlands see, and fear; ^isaiah-41-5
+17 The afflicted and the needy seek water in vain,<br>their tongues are parched with thirst.<br>I, the LORD, will answer them;<br>I, the God of Israel, will not forsake them. ^isaiah-41-17
 
-the ends of the earth tremble:
+18 I will open up rivers on the bare heights,<br>and fountains in the broad valleys;<br>I will turn the wilderness into a marshland,<br>and the dry ground into springs of water. ^isaiah-41-18
 
-they approach, they come on.
+19 In the wilderness I will plant the cedar,<br>acacia, myrtle, and olive;<br>In the wasteland I will set the cypress,<br>together with the plane tree and the pine, ^isaiah-41-19
 
-6 Each one helps his neighbor, ^isaiah-41-6
+20 That all may see and know,<br>observe and understand,<br>That the hand of the LORD has done this,<br>the Holy One of Israel has created it. ^isaiah-41-20
 
-one says to the other, “Courage!”
+21 Present your case, says the LORD;<br>bring forward your arguments, says the King of Jacob. ^isaiah-41-21
 
-7 The woodworker encourages the goldsmith, ^isaiah-41-7
+22 Let them draw near and foretell to us<br>what it is that shall happen!<br>What are the things of long ago?<br>Tell us, that we may reflect on them<br>and know their outcome;<br>Or declare to us the things to come, ^isaiah-41-22
 
-the one who beats with the hammer, him who strikes on the anvil,
+23 tell what is to be in the future,<br>that we may know that you are gods!<br>Do something, good or evil,<br>that will put us in awe and in fear. ^isaiah-41-23
 
-Saying of the soldering, “It is good!”
+24 Why, you are nothing<br>and your work is nought;<br>to choose you is an abomination! ^isaiah-41-24
 
-then fastening it with nails so it will not totter.
+25 I have stirred up one from the north, and he comes;<br>from the east I summon him by name;<br>He shall trample the rulers down like mud,<br>like a potter treading clay. ^isaiah-41-25
 
-8 But you, Israel, my servant, ^isaiah-41-8
+26 Who announced this from the beginning, that we might know;<br>beforehand, that we might say, “True”?<br>Not one of you foretold it, not one spoke;<br>not one heard you say, ^isaiah-41-26
 
-Jacob, whom I have chosen,
+27 “The first news for Zion: here they come,”<br>or, “I will give Jerusalem a herald of good news.” ^isaiah-41-27
 
-offspring of [[abraham|Abraham]] my friend—
+28 When I look, there is not one,<br>not one of them to give counsel,<br>to make an answer when I question them. ^isaiah-41-28
 
-9 You whom I have taken from the ends of the earth ^isaiah-41-9
-
-and summoned from its far-off places,
-
-To whom I have said, You are my servant;
-
-I chose you, I have not rejected you—
-
-10 Do not fear: I am with you; ^isaiah-41-10
-
-do not be anxious: I am your God.
-
-I will strengthen you, I will help you,
-
-I will uphold you with my victorious right hand.
-
-11 Yes, all shall be put to shame and disgrace ^isaiah-41-11
-
-who vent their anger against you;
-
-Those shall be as nothing and perish
-
-who offer resistance.
-
-12 You shall seek but not find ^isaiah-41-12
-
-those who strive against you;
-
-They shall be as nothing at all
-
-who do battle with you.
-
-13 For I am the LORD, your God, ^isaiah-41-13
-
-who grasp your right hand;
-
-It is I who say to you, Do not fear,
-
-I will help you.
-
-14 Do not fear, you worm Jacob, ^isaiah-41-14
-
-you maggot Israel;
-
-I will help you—oracle of the LORD;
-
-the Holy One of Israel is your redeemer.
-
-15 I will make of you a threshing sledge, ^isaiah-41-15
-
-sharp, new, full of teeth,
-
-To thresh the mountains and crush them,
-
-to make the hills like chaff.
-
-16 When you winnow them, the wind shall carry them off, ^isaiah-41-16
-
-the storm shall scatter them.
-
-But you shall rejoice in the LORD;
-
-in the Holy One of Israel you shall glory.
-
-17 The afflicted and the needy seek water in vain, ^isaiah-41-17
-
-their tongues are parched with thirst.
-
-I, the LORD, will answer them;
-
-I, the God of Israel, will not forsake them.
-
-18 I will open up rivers on the bare heights, ^isaiah-41-18
-
-and fountains in the broad valleys;
-
-I will turn the wilderness into a marshland,
-
-and the dry ground into springs of water.
-
-19 In the wilderness I will plant the cedar, ^isaiah-41-19
-
-acacia, myrtle, and olive;
-
-In the wasteland I will set the cypress,
-
-together with the plane tree and the pine,
-
-20 That all may see and know, ^isaiah-41-20
-
-observe and understand,
-
-That the hand of the LORD has done this,
-
-the Holy One of Israel has created it.
-
-21 Present your case, says the LORD; ^isaiah-41-21
-
-bring forward your arguments, says the King of Jacob.
-
-22 Let them draw near and foretell to us ^isaiah-41-22
-
-what it is that shall happen!
-
-What are the things of long ago?
-
-Tell us, that we may reflect on them
-
-and know their outcome;
-
-Or declare to us the things to come,
-
-23 tell what is to be in the future, ^isaiah-41-23
-
-that we may know that you are gods!
-
-Do something, good or evil,
-
-that will put us in awe and in fear.
-
-24 Why, you are nothing ^isaiah-41-24
-
-and your work is nought;
-
-to choose you is an abomination!
-
-25 I have stirred up one from the north, and he comes; ^isaiah-41-25
-
-from the east I summon him by name;
-
-He shall trample the rulers down like mud,
-
-like a potter treading clay.
-
-26 Who announced this from the beginning, that we might know; ^isaiah-41-26
-
-beforehand, that we might say, “True”?
-
-Not one of you foretold it, not one spoke;
-
-not one heard you say,
-
-27 “The first news for Zion: here they come,” ^isaiah-41-27
-
-or, “I will give Jerusalem a herald of good news.”
-
-28 When I look, there is not one, ^isaiah-41-28
-
-not one of them to give counsel,
-
-to make an answer when I question them.
-
-29 Ah, all of them are nothing, ^isaiah-41-29
-
-their works are nought,
-
-their idols, empty wind!
+29 Ah, all of them are nothing,<br>their works are nought,<br>their idols, empty wind! ^isaiah-41-29
 
 \* (41:1] – [4) Earlier prophets had spoken of the Assyrians and Babylonians as the Lord’s instruments for the punishment of Israel’s sins; here the Lord is described as raising up and giving victory to a foreign ruler in order to deliver Israel from the Babylonian exile. The ruler is Cyrus ([44:28]; [45:1]), king of Anshan in Persia, a vassal of the Babylonians. He rebelled against the Babylonian overlords in 556 B.C., and after a series of victories, entered Babylon as victor in 539; the following year he issued a decree which allowed the Jewish captives to return to their homeland ([2 Chr 36:22] – [23]; ([[ezra-01|Ezr 1]]:1] – [4]). For Second Isaiah, the meteoric success of Cyrus was the work of the Lord to accomplish the deliverance promised by earlier prophets.
 

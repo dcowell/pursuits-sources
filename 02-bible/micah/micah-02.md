@@ -20,115 +20,31 @@ description: Micah, Chapter 2
 
 ## Chapter 2
 
-1 Ah! you plotters of iniquity, ^micah-02-1
+1 Ah! you plotters of iniquity,<br>who work out evil on your beds!<br>In the morning light you carry it out<br>for it lies within your power. ^micah-02-1
 
-who work out evil on your beds!
+2 You covet fields, and seize them;<br>houses, and take them;<br>You cheat owners of their houses,<br>people of their inheritance. ^micah-02-2
 
-In the morning light you carry it out
+3 Therefore thus says the LORD:<br>Look, I am planning against this family an evil<br>from which you cannot free your necks;<br>Nor shall you walk with head held high,<br>for it will be an evil time. ^micah-02-3
 
-for it lies within your power.
+4 On that day you shall be mocked,<br>and there will be bitter lament:<br>“Our ruin is complete,<br>our fields are divided among our captors,<br>The fields of my people are measured out,<br>and no one can get them back!” ^micah-02-4
 
-2 You covet fields, and seize them; ^micah-02-2
+5 Thus you shall have no one<br>in the assembly of the LORD<br>to allot to you a share of land. ^micah-02-5
 
-houses, and take them;
+6 “Do not preach,” they preach,<br>“no one should preach of these things!<br>Shame will not overtake us.” ^micah-02-6
 
-You cheat owners of their houses,
+7 How can it be said, house of Jacob,<br>“Is the LORD short of patience;<br>are these the Lord’s deeds?”<br>Do not my words promise good<br>to the one who walks in justice? ^micah-02-7
 
-people of their inheritance.
+8 But you rise up against my people as an enemy:<br>you have stripped off the garment from the peaceful,<br>From those who go their way in confidence,<br>as though it were spoils of war. ^micah-02-8
 
-3 Therefore thus says the LORD: ^micah-02-3
+9 The women of my people you drive out<br>from their pleasant houses;<br>From their children you take away<br>forever the honor I gave them. ^micah-02-9
 
-Look, I am planning against this family an evil
+10 “Get up! Leave,<br>this is no place to rest”;<br>Because of uncleanness that destroys<br>with terrible destruction. ^micah-02-10
 
-from which you cannot free your necks;
+11 If one possessed of a lying spirit<br>speaks deceitfully, saying,<br>“I will preach to you wine and strong drink,”<br>that one would be the preacher for this people. ^micah-02-11
 
-Nor shall you walk with head held high,
+12 I will gather you, Jacob, each and every one,<br>I will assemble all the remnant of Israel;<br>I will group them like a flock in the fold,<br>like a herd in its pasture;<br>the noise of the people will resound. ^micah-02-12
 
-for it will be an evil time.
-
-4 On that day you shall be mocked, ^micah-02-4
-
-and there will be bitter lament:
-
-“Our ruin is complete,
-
-our fields are divided among our captors,
-
-The fields of my people are measured out,
-
-and no one can get them back!”
-
-5 Thus you shall have no one ^micah-02-5
-
-in the assembly of the LORD
-
-to allot to you a share of land.
-
-6 “Do not preach,” they preach, ^micah-02-6
-
-“no one should preach of these things!
-
-Shame will not overtake us.”
-
-7 How can it be said, house of Jacob, ^micah-02-7
-
-“Is the LORD short of patience;
-
-are these the Lord’s deeds?”
-
-Do not my words promise good
-
-to the one who walks in justice?
-
-8 But you rise up against my people as an enemy: ^micah-02-8
-
-you have stripped off the garment from the peaceful,
-
-From those who go their way in confidence,
-
-as though it were spoils of war.
-
-9 The women of my people you drive out ^micah-02-9
-
-from their pleasant houses;
-
-From their children you take away
-
-forever the honor I gave them.
-
-10 “Get up! Leave, ^micah-02-10
-
-this is no place to rest”;
-
-Because of uncleanness that destroys
-
-with terrible destruction.
-
-11 If one possessed of a lying spirit ^micah-02-11
-
-speaks deceitfully, saying,
-
-“I will preach to you wine and strong drink,”
-
-that one would be the preacher for this people.
-
-12 I will gather you, Jacob, each and every one, ^micah-02-12
-
-I will assemble all the remnant of Israel;
-
-I will group them like a flock in the fold,
-
-like a herd in its pasture;
-
-the noise of the people will resound.
-
-13 The one who makes a breach goes up before them; ^micah-02-13
-
-they make a breach and pass through the gate;
-
-Their king shall go through before them,
-
-the LORD at their head.
+13 The one who makes a breach goes up before them;<br>they make a breach and pass through the gate;<br>Their king shall go through before them,<br>the LORD at their head. ^micah-02-13
 
 \* (2:1] – [5) The cry “Ah” (*hoy*) begins a typical prophetic speech that is usually continued, as here (vv. [1] – [2]), by a description of the addressees in terms of their unrighteous activities. This description is an indictment which gives the reasons for punishment announced to a particular group of people (vv. [3] – [5]). The prophet spells out the crimes; the Lord announces the punishment, which corresponds to the crime: those who take the land of others will have their own land taken.
 

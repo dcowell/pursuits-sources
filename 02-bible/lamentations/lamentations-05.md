@@ -22,93 +22,49 @@ description: Lamentations, Chapter 5
 
 ### The Community’s Lament to the Lord
 
-1 Remember, LORD, what has happened to us, ^lamentations-05-1
+1 Remember, LORD, what has happened to us,<br>pay attention, and see our disgrace: ^lamentations-05-1
 
-pay attention, and see our disgrace:
+2 Our heritage is turned over to strangers,<br>our homes, to foreigners. ^lamentations-05-2
 
-2 Our heritage is turned over to strangers, ^lamentations-05-2
+3 We have become orphans, without fathers;<br>our mothers are like widows. ^lamentations-05-3
 
-our homes, to foreigners.
+4 We pay money to drink our own water,<br>our own wood comes at a price. ^lamentations-05-4
 
-3 We have become orphans, without fathers; ^lamentations-05-3
+5 With a yoke on our necks, we are driven;<br>we are worn out, but allowed no rest. ^lamentations-05-5
 
-our mothers are like widows.
+6 We extended a hand to Egypt and Assyria,<br>to satisfy our need of bread. ^lamentations-05-6
 
-4 We pay money to drink our own water, ^lamentations-05-4
+7 Our ancestors, who sinned, are no more;<br>but now we bear their guilt. ^lamentations-05-7
 
-our own wood comes at a price.
+8 Servants rule over us,<br>with no one to tear us from their hands. ^lamentations-05-8
 
-5 With a yoke on our necks, we are driven; ^lamentations-05-5
+9 We risk our lives just to get bread,<br>exposed to the desert heat; ^lamentations-05-9
 
-we are worn out, but allowed no rest.
+10 Our skin heats up like an oven,<br>from the searing blasts of famine. ^lamentations-05-10
 
-6 We extended a hand to Egypt and Assyria, ^lamentations-05-6
+11 Women are raped in Zion,<br>young women in the cities of Judah; ^lamentations-05-11
 
-to satisfy our need of bread.
+12 Princes have been hanged by them,<br>elders shown no respect. ^lamentations-05-12
 
-7 Our ancestors, who sinned, are no more; ^lamentations-05-7
+13 Young men carry millstones,<br>boys stagger under loads of wood; ^lamentations-05-13
 
-but now we bear their guilt.
+14 The elders have abandoned the gate,<br>the young men their music. ^lamentations-05-14
 
-8 Servants rule over us, ^lamentations-05-8
+15 The joy of our hearts has ceased,<br>dancing has turned into mourning; ^lamentations-05-15
 
-with no one to tear us from their hands.
+16 The crown has fallen from our head:<br>woe to us that we sinned! ^lamentations-05-16
 
-9 We risk our lives just to get bread, ^lamentations-05-9
+17 Because of this our hearts grow sick,<br>at this our eyes grow dim: ^lamentations-05-17
 
-exposed to the desert heat;
+18 Because of Mount Zion, lying desolate,<br>and the jackals roaming there! ^lamentations-05-18
 
-10 Our skin heats up like an oven, ^lamentations-05-10
+19 But you, LORD, are enthroned forever;<br>your throne stands from age to age. ^lamentations-05-19
 
-from the searing blasts of famine.
+20 Why have you utterly forgotten us,<br>forsaken us for so long? ^lamentations-05-20
 
-11 Women are raped in Zion, ^lamentations-05-11
+21 Bring us back to you, LORD, that we may return:<br>renew our days as of old. ^lamentations-05-21
 
-young women in the cities of Judah;
-
-12 Princes have been hanged by them, ^lamentations-05-12
-
-elders shown no respect.
-
-13 Young men carry millstones, ^lamentations-05-13
-
-boys stagger under loads of wood;
-
-14 The elders have abandoned the gate, ^lamentations-05-14
-
-the young men their music.
-
-15 The joy of our hearts has ceased, ^lamentations-05-15
-
-dancing has turned into mourning;
-
-16 The crown has fallen from our head: ^lamentations-05-16
-
-woe to us that we sinned!
-
-17 Because of this our hearts grow sick, ^lamentations-05-17
-
-at this our eyes grow dim:
-
-18 Because of Mount Zion, lying desolate, ^lamentations-05-18
-
-and the jackals roaming there!
-
-19 But you, LORD, are enthroned forever; ^lamentations-05-19
-
-your throne stands from age to age.
-
-20 Why have you utterly forgotten us, ^lamentations-05-20
-
-forsaken us for so long?
-
-21 Bring us back to you, LORD, that we may return: ^lamentations-05-21
-
-renew our days as of old.
-
-22 For now you have indeed rejected us ^lamentations-05-22
-
-and utterly turned your wrath against us.
+22 For now you have indeed rejected us<br>and utterly turned your wrath against us. ^lamentations-05-22
 
 \* (5:6) Extended a hand: that is, made an alliance. In its state of abjection, Judah was forced to depend on the major powers to the west and the east for subsistence.
 

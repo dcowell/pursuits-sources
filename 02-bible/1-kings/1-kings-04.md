@@ -34,8 +34,6 @@ description: 1 Kings, Chapter 4
 
 6 Ahishar, master of the palace; and Adoniram, son of Abda, in charge of the forced labor. ^1-kings-04-6
 
-<br>
-
 7 Solomon had twelve governors over all Israel who supplied food for the king and his household, each having to provide for one month in the year. ^1-kings-04-7
 
 8 Their names were: the son of Hur in the hill country of Ephraim; ^1-kings-04-8
@@ -60,9 +58,7 @@ description: 1 Kings, Chapter 4
 
 18 Shimei, son of Ela, in Benjamin; ^1-kings-04-18
 
-19 Geber, son of Uri, in the land of Gilead, the land of Sihon, king of the Amorites, and of Og, king of Bashan. ^1-kings-04-19
-
-There was one governor besides, in the land of Judah.
+19 Geber, son of Uri, in the land of Gilead, the land of Sihon, king of the Amorites, and of Og, king of Bashan.<br>There was one governor besides, in the land of Judah. ^1-kings-04-19
 
 20 Judah and Israel were as numerous as the sands by the sea; they ate and drank and rejoiced. ^1-kings-04-20
 

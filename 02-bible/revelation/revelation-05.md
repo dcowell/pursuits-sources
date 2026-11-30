@@ -38,37 +38,15 @@ description: Revelation, Chapter 5
 
 8 When he took it, the four living creatures and the twenty-four elders fell down before the Lamb. Each of the elders held a harp and gold bowls filled with incense, which are the prayers of the holy ones. ^revelation-05-8
 
-9 They sang a new hymn: ^revelation-05-9
+9 They sang a new hymn:<br>“Worthy are you to receive the scroll<br>and to break open its seals,<br>for you were slain and with your blood you purchased for God<br>those from every tribe and tongue, people and nation. ^revelation-05-9
 
-“Worthy are you to receive the scroll
-
-and to break open its seals,
-
-for you were slain and with your blood you purchased for God
-
-those from every tribe and tongue, people and nation.
-
-10 You made them a kingdom and priests for our God, ^revelation-05-10
-
-and they will reign on earth.”
+10 You made them a kingdom and priests for our God,<br>and they will reign on earth.” ^revelation-05-10
 
 11 I looked again and heard the voices of many angels who surrounded the throne and the living creatures and the elders. They were countless in number, ^revelation-05-11
 
-12 and they cried out in a loud voice: ^revelation-05-12
+12 and they cried out in a loud voice:<br>“Worthy is the Lamb that was slain<br>to receive power and riches, wisdom and strength,<br>honor and glory and blessing.” ^revelation-05-12
 
-“Worthy is the Lamb that was slain
-
-to receive power and riches, wisdom and strength,
-
-honor and glory and blessing.”
-
-13 Then I heard every creature in heaven and on earth and under the earth and in the sea, everything in the universe, cry out: ^revelation-05-13
-
-“To the one who sits on the throne and to the Lamb
-
-be blessing and honor, glory and might,
-
-forever and ever.”
+13 Then I heard every creature in heaven and on earth and under the earth and in the sea, everything in the universe, cry out:<br>“To the one who sits on the throne and to the Lamb<br>be blessing and honor, glory and might,<br>forever and ever.” ^revelation-05-13
 
 14 The four living creatures answered, “Amen,” and the elders fell down and worshiped. ^revelation-05-14
 

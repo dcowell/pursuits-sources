@@ -20,243 +20,65 @@ description: Isaiah, Chapter 44
 
 ## Chapter 44
 
-1 Hear then, Jacob, my servant, ^isaiah-44-1
+1 Hear then, Jacob, my servant,<br>Israel, whom I have chosen. ^isaiah-44-1
 
-Israel, whom I have chosen.
+2 Thus says the LORD who made you,<br>your help, who formed you from the womb:<br>Do not fear, Jacob, my servant,<br>Jeshurun, whom I have chosen. ^isaiah-44-2
 
-2 Thus says the LORD who made you, ^isaiah-44-2
+3 I will pour out water upon the thirsty ground,<br>streams upon the dry land;<br>I will pour out my spirit upon your offspring,<br>my blessing upon your descendants. ^isaiah-44-3
 
-your help, who formed you from the womb:
+4 They shall spring forth amid grass<br>like poplars beside flowing waters. ^isaiah-44-4
 
-Do not fear, Jacob, my servant,
-
-Jeshurun, whom I have chosen.
-
-3 I will pour out water upon the thirsty ground, ^isaiah-44-3
-
-streams upon the dry land;
-
-I will pour out my spirit upon your offspring,
-
-my blessing upon your descendants.
-
-4 They shall spring forth amid grass ^isaiah-44-4
-
-like poplars beside flowing waters.
-
-5 One shall say, “I am the LORD’s,” ^isaiah-44-5
-
-another shall be named after Jacob,
-
-And this one shall write on his hand, “The LORD’s,”
-
-and receive the name Israel.
+5 One shall say, “I am the LORD’s,”<br>another shall be named after Jacob,<br>And this one shall write on his hand, “The LORD’s,”<br>and receive the name Israel. ^isaiah-44-5
 
 ### The True God and False Gods
 
-6 Thus says the LORD, Israel’s king, ^isaiah-44-6
+6 Thus says the LORD, Israel’s king,<br>its redeemer, the LORD of hosts:<br>I am the first, I am the last;<br>there is no God but me. ^isaiah-44-6
 
-its redeemer, the LORD of hosts:
+7 Who is like me? Let him stand up and declare,<br>make it evident, and confront me with it.<br>Who of old announced future events?<br>Let them foretell to us the things to come. ^isaiah-44-7
 
-I am the first, I am the last;
+8 Do not fear or be troubled.<br>Did I not announce it to you long ago?<br>I declared it, and you are my witnesses.<br>Is there any God but me?<br>There is no other Rock, I know of none! ^isaiah-44-8
 
-there is no God but me.
+9 Those who fashion idols are all nothing;<br>their precious works are of no avail.<br>They are their witnesses:<br>they see nothing, know nothing,<br>and so they are put to shame. ^isaiah-44-9
 
-7 Who is like me? Let him stand up and declare, ^isaiah-44-7
+10 Who would fashion a god or cast an idol,<br>that is of no use? ^isaiah-44-10
 
-make it evident, and confront me with it.
+11 Look, all its company will be shamed;<br>they are artisans, mere human beings!<br>They all assemble and stand there,<br>only to cower in shame. ^isaiah-44-11
 
-Who of old announced future events?
+12 The ironsmith fashions a likeness,<br>he works it over the coals,<br>Shaping it with hammers,<br>working it with his strong arm.<br>With hunger his strength wanes,<br>without water, he grows faint. ^isaiah-44-12
 
-Let them foretell to us the things to come.
+13 The woodworker stretches a line,<br>and marks out a shape with a stylus.<br>He shapes it with scraping tools,<br>with a compass measures it off,<br>Making it the copy of a man,<br>human display, enthroned in a shrine. ^isaiah-44-13
 
-8 Do not fear or be troubled. ^isaiah-44-8
+14 He goes out to cut down cedars,<br>takes a holm tree or an oak.<br>He picks out for himself trees of the forest,<br>plants a fir, and the rain makes it grow. ^isaiah-44-14
 
-Did I not announce it to you long ago?
+15 It is used for fuel:<br>with some of the wood he warms himself,<br>makes a fire and bakes bread.<br>Yet he makes a god and worships it,<br>turns it into an idol and adores it! ^isaiah-44-15
 
-I declared it, and you are my witnesses.
+16 Half of it he burns in the fire,<br>on its embers he roasts meat;<br>he eats the roast and is full.<br>He warms himself and says, “Ah!<br>I am warm! I see the flames!” ^isaiah-44-16
 
-Is there any God but me?
+17 The rest of it he makes into a god,<br>an image to worship and adore.<br>He prays to it and says,<br>“Help me! You are my god!” ^isaiah-44-17
 
-There is no other Rock, I know of none!
+18 They do not know, do not understand;<br>their eyes are too clouded to see,<br>their minds, to perceive. ^isaiah-44-18
 
-9 Those who fashion idols are all nothing; ^isaiah-44-9
+19 He does not think clearly;<br>he lacks the wit and knowledge to say,<br>“Half the wood I burned in the fire,<br>on its embers I baked bread,<br>I roasted meat and ate.<br>Shall I turn the rest into an abomination?<br>Shall I worship a block of wood?” ^isaiah-44-19
 
-their precious works are of no avail.
+20 He is chasing ashes!<br>A deluded mind has led him astray;<br>He cannot save himself,<br>does not say, “This thing in my right hand—is it not a fraud?” ^isaiah-44-20
 
-They are their witnesses:
+21 Remember these things, Jacob,<br>Israel, for you are my servant!<br>I formed you, a servant to me;<br>Israel, you shall never be forgotten by me: ^isaiah-44-21
 
-they see nothing, know nothing,
+22 I have brushed away your offenses like a cloud,<br>your sins like a mist;<br>return to me, for I have redeemed you. ^isaiah-44-22
 
-and so they are put to shame.
-
-10 Who would fashion a god or cast an idol, ^isaiah-44-10
-
-that is of no use?
-
-11 Look, all its company will be shamed; ^isaiah-44-11
-
-they are artisans, mere human beings!
-
-They all assemble and stand there,
-
-only to cower in shame.
-
-12 The ironsmith fashions a likeness, ^isaiah-44-12
-
-he works it over the coals,
-
-Shaping it with hammers,
-
-working it with his strong arm.
-
-With hunger his strength wanes,
-
-without water, he grows faint.
-
-13 The woodworker stretches a line, ^isaiah-44-13
-
-and marks out a shape with a stylus.
-
-He shapes it with scraping tools,
-
-with a compass measures it off,
-
-Making it the copy of a man,
-
-human display, enthroned in a shrine.
-
-14 He goes out to cut down cedars, ^isaiah-44-14
-
-takes a holm tree or an oak.
-
-He picks out for himself trees of the forest,
-
-plants a fir, and the rain makes it grow.
-
-15 It is used for fuel: ^isaiah-44-15
-
-with some of the wood he warms himself,
-
-makes a fire and bakes bread.
-
-Yet he makes a god and worships it,
-
-turns it into an idol and adores it!
-
-16 Half of it he burns in the fire, ^isaiah-44-16
-
-on its embers he roasts meat;
-
-he eats the roast and is full.
-
-He warms himself and says, “Ah!
-
-I am warm! I see the flames!”
-
-17 The rest of it he makes into a god, ^isaiah-44-17
-
-an image to worship and adore.
-
-He prays to it and says,
-
-“Help me! You are my god!”
-
-18 They do not know, do not understand; ^isaiah-44-18
-
-their eyes are too clouded to see,
-
-their minds, to perceive.
-
-19 He does not think clearly; ^isaiah-44-19
-
-he lacks the wit and knowledge to say,
-
-“Half the wood I burned in the fire,
-
-on its embers I baked bread,
-
-I roasted meat and ate.
-
-Shall I turn the rest into an abomination?
-
-Shall I worship a block of wood?”
-
-20 He is chasing ashes! ^isaiah-44-20
-
-A deluded mind has led him astray;
-
-He cannot save himself,
-
-does not say, “This thing in my right hand—is it not a fraud?”
-
-21 Remember these things, Jacob, ^isaiah-44-21
-
-Israel, for you are my servant!
-
-I formed you, a servant to me;
-
-Israel, you shall never be forgotten by me:
-
-22 I have brushed away your offenses like a cloud, ^isaiah-44-22
-
-your sins like a mist;
-
-return to me, for I have redeemed you.
-
-23 Raise a glad cry, you heavens—the LORD has acted! ^isaiah-44-23
-
-Shout, you depths of the earth.
-
-Break forth, mountains, into song,
-
-forest, with all your trees.
-
-For the LORD has redeemed Jacob,
-
-shows his glory through Israel.
+23 Raise a glad cry, you heavens—the LORD has acted!<br>Shout, you depths of the earth.<br>Break forth, mountains, into song,<br>forest, with all your trees.<br>For the LORD has redeemed Jacob,<br>shows his glory through Israel. ^isaiah-44-23
 
 ### Cyrus, Anointed of the Lord, Agent of Israel’s Liberation
 
-24 Thus says the LORD, your redeemer, ^isaiah-44-24
+24 Thus says the LORD, your redeemer,<br>who formed you from the womb:<br>I am the LORD, who made all things,<br>who alone stretched out the heavens,<br>I spread out the earth by myself. ^isaiah-44-24
 
-who formed you from the womb:
+25 I bring to nought the omens of babblers,<br>make fools of diviners,<br>Turn back the wise<br>and make their knowledge foolish. ^isaiah-44-25
 
-I am the LORD, who made all things,
+26 I confirm the words of my servant,<br>carry out the plan my messengers announce.<br>I say to Jerusalem, Be inhabited!<br>To the cities of Judah, Be rebuilt!<br>I will raise up their ruins. ^isaiah-44-26
 
-who alone stretched out the heavens,
+27 I say to the deep, Be dry!<br>I will dry up your rivers. ^isaiah-44-27
 
-I spread out the earth by myself.
-
-25 I bring to nought the omens of babblers, ^isaiah-44-25
-
-make fools of diviners,
-
-Turn back the wise
-
-and make their knowledge foolish.
-
-26 I confirm the words of my servant, ^isaiah-44-26
-
-carry out the plan my messengers announce.
-
-I say to Jerusalem, Be inhabited!
-
-To the cities of Judah, Be rebuilt!
-
-I will raise up their ruins.
-
-27 I say to the deep, Be dry! ^isaiah-44-27
-
-I will dry up your rivers.
-
-28 I say of Cyrus, My shepherd! ^isaiah-44-28
-
-He carries out my every wish,
-
-Saying of Jerusalem, “Let it be rebuilt,”
-
-and of the temple, “Lay its foundations.”
+28 I say of Cyrus, My shepherd!<br>He carries out my every wish,<br>Saying of Jerusalem, “Let it be rebuilt,”<br>and of the temple, “Lay its foundations.” ^isaiah-44-28
 
 \* (44:2) Jeshurun: see note on [Dt 32:15]; cf. also [Dt 33:5], [26].
 

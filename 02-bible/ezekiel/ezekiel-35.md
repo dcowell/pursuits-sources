@@ -38,19 +38,13 @@ description: Ezekiel, Chapter 35
 
 8 I will fill its mountains with the slain; those slain by the sword shall fall on your hills, into your valleys and all your ravines. ^ezekiel-35-8
 
-9 I will make you a desolation forever, ^ezekiel-35-9
-
-your cities will not be inhabited,
-
-and you shall know that I am the LORD.
+9 I will make you a desolation forever,<br>your cities will not be inhabited,<br>and you shall know that I am the LORD. ^ezekiel-35-9
 
 10 Because you said: The two nations and the two lands belong to me; let us take possession of them—although the LORD was there— ^ezekiel-35-10
 
 11 therefore, as I live—oracle of the Lord G OD —I will deal with you according to the anger and envy you dealt out to them in your hatred, and I will make myself known to them when I execute judgment on you, ^ezekiel-35-11
 
-12 then you shall know that I am the LORD. ^ezekiel-35-12
-
-I have heard all the insults you spoke against the mountains of Israel, saying: They are desolate; they have been given to us to devour.
+12 then you shall know that I am the LORD.<br>I have heard all the insults you spoke against the mountains of Israel, saying: They are desolate; they have been given to us to devour. ^ezekiel-35-12
 
 13 You boasted against me with your mouths and used insolent words against me. I heard everything! ^ezekiel-35-13
 

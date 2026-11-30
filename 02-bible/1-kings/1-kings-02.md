@@ -114,9 +114,7 @@ description: 1 Kings, Chapter 2
 
 45 But King Solomon shall be blessed, and David’s throne shall be established before the LORD forever.” ^1-kings-02-45
 
-46 The king then gave the order to Benaiah, son of Jehoiada, who went out and struck him dead. ^1-kings-02-46
-
-And the royal power was established in Solomon’s hand.
+46 The king then gave the order to Benaiah, son of Jehoiada, who went out and struck him dead.<br>And the royal power was established in Solomon’s hand. ^1-kings-02-46
 
 \* (2:5] – [9]\] David urges Solomon to purge Joab and Shimei and supplies him with justification for doing so. Joab had killed Abner ([2 Sm 3:22] – [30]) and Amasa ([2 Sm 20:4] – [12]), thereby bringing blood guilt upon himself and perhaps upon his master David. Shimei had cursed David ([2 Sm 16:5] – [8]), though David pledged that Shimei would not be killed for it ([2 Sm 19:16] – [24]). David’s motives, however, may have been more personal. Joab also killed David’s son Absalom and chided David for his untimely public display of grief ([2 Sm 18:9] – [19:8]), and David may have felt himself free of the promise he made to Shimei because that promise was coerced by the presence of Shimei’s thousand partisans backing him at the time.
 

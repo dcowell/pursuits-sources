@@ -22,219 +22,53 @@ description: Isaiah, Chapter 51
 
 ### Exhortation to Trust in the Lord
 
-1 Listen to me, you who pursue justice, ^isaiah-51-1
+1 Listen to me, you who pursue justice,<br>who seek the LORD;<br>Look to the rock from which you were hewn,<br>to the quarry from which you were taken; ^isaiah-51-1
 
-who seek the LORD;
+2 Look to [[abraham|Abraham]], your father,<br>and to Sarah, who gave you birth;<br>Though he was but one when I called him,<br>I blessed him and made him many. ^isaiah-51-2
 
-Look to the rock from which you were hewn,
+3 Yes, the LORD shall comfort Zion,<br>shall comfort all her ruins;<br>Her wilderness he shall make like Eden,<br>her wasteland like the garden of the LORD;<br>Joy and gladness shall be found in her,<br>thanksgiving and the sound of song. ^isaiah-51-3
 
-to the quarry from which you were taken;
+4 Be attentive to me, my people;<br>my nation, give ear to me.<br>For teaching shall go forth from me,<br>and my judgment, as light to the peoples. ^isaiah-51-4
 
-2 Look to [[abraham|Abraham]], your father, ^isaiah-51-2
+5 I will make my victory come swiftly;<br>my salvation shall go forth<br>and my arm shall judge the nations;<br>In me the coastlands shall hope,<br>and my arm they shall await. ^isaiah-51-5
 
-and to Sarah, who gave you birth;
+6 Raise your eyes to the heavens,<br>look at the earth below;<br>Though the heavens vanish like smoke,<br>the earth wear out like a garment<br>and its inhabitants die like flies,<br>My salvation shall remain forever<br>and my victory shall always be firm. ^isaiah-51-6
 
-Though he was but one when I called him,
+7 Hear me, you who know justice,<br>you people who have my teaching at heart:<br>Do not fear the reproach of others;<br>remain firm at their revilings. ^isaiah-51-7
 
-I blessed him and made him many.
+8 They shall be like a garment eaten by moths,<br>like wool consumed by grubs;<br>But my victory shall remain forever,<br>my salvation, for all generations. ^isaiah-51-8
 
-3 Yes, the LORD shall comfort Zion, ^isaiah-51-3
+9 Awake, awake, put on strength,<br>arm of the LORD!<br>Awake as in the days of old,<br>in ages long ago!<br>Was it not you who crushed Rahab,<br>you who pierced the dragon? ^isaiah-51-9
 
-shall comfort all her ruins;
+10 Was it not you who dried up the sea,<br>the waters of the great deep,<br>You who made the depths of the sea into a way<br>for the redeemed to pass through? ^isaiah-51-10
 
-Her wilderness he shall make like Eden,
+11 Those whom the LORD has ransomed will return<br>and enter Zion singing,<br>crowned with everlasting joy;<br>They will meet with joy and gladness,<br>sorrow and mourning will flee. ^isaiah-51-11
 
-her wasteland like the garden of the LORD;
+12 I, it is I who comfort you.<br>Can you then fear mortals who die,<br>human beings who are just grass, ^isaiah-51-12
 
-Joy and gladness shall be found in her,
+13 And forget the LORD, your maker,<br>who stretched out the heavens<br>and laid the foundations of earth?<br>All the day you are in constant dread<br>of the fury of the oppressor<br>When he prepares himself to destroy;<br>but where is the oppressor’s fury? ^isaiah-51-13
 
-thanksgiving and the sound of song.
+14 The captives shall soon be released;<br>they shall not die and go down into the pit,<br>nor shall they want for bread. ^isaiah-51-14
 
-4 Be attentive to me, my people; ^isaiah-51-4
+15 For I am the LORD, your God,<br>who stirs up the sea so that its waves roar;<br>the LORD of hosts by name. ^isaiah-51-15
 
-my nation, give ear to me.
-
-For teaching shall go forth from me,
-
-and my judgment, as light to the peoples.
-
-5 I will make my victory come swiftly; ^isaiah-51-5
-
-my salvation shall go forth
-
-and my arm shall judge the nations;
-
-In me the coastlands shall hope,
-
-and my arm they shall await.
-
-6 Raise your eyes to the heavens, ^isaiah-51-6
-
-look at the earth below;
-
-Though the heavens vanish like smoke,
-
-the earth wear out like a garment
-
-and its inhabitants die like flies,
-
-My salvation shall remain forever
-
-and my victory shall always be firm.
-
-7 Hear me, you who know justice, ^isaiah-51-7
-
-you people who have my teaching at heart:
-
-Do not fear the reproach of others;
-
-remain firm at their revilings.
-
-8 They shall be like a garment eaten by moths, ^isaiah-51-8
-
-like wool consumed by grubs;
-
-But my victory shall remain forever,
-
-my salvation, for all generations.
-
-9 Awake, awake, put on strength, ^isaiah-51-9
-
-arm of the LORD!
-
-Awake as in the days of old,
-
-in ages long ago!
-
-Was it not you who crushed Rahab,
-
-you who pierced the dragon?
-
-10 Was it not you who dried up the sea, ^isaiah-51-10
-
-the waters of the great deep,
-
-You who made the depths of the sea into a way
-
-for the redeemed to pass through?
-
-11 Those whom the LORD has ransomed will return ^isaiah-51-11
-
-and enter Zion singing,
-
-crowned with everlasting joy;
-
-They will meet with joy and gladness,
-
-sorrow and mourning will flee.
-
-12 I, it is I who comfort you. ^isaiah-51-12
-
-Can you then fear mortals who die,
-
-human beings who are just grass,
-
-13 And forget the LORD, your maker, ^isaiah-51-13
-
-who stretched out the heavens
-
-and laid the foundations of earth?
-
-All the day you are in constant dread
-
-of the fury of the oppressor
-
-When he prepares himself to destroy;
-
-but where is the oppressor’s fury?
-
-14 The captives shall soon be released; ^isaiah-51-14
-
-they shall not die and go down into the pit,
-
-nor shall they want for bread.
-
-15 For I am the LORD, your God, ^isaiah-51-15
-
-who stirs up the sea so that its waves roar;
-
-the LORD of hosts by name.
-
-16 I have put my words into your mouth, ^isaiah-51-16
-
-I covered you, shielded by my hand,
-
-Stretching out the heavens,
-
-laying the foundations of the earth,
-
-saying to Zion: You are my people.
+16 I have put my words into your mouth,<br>I covered you, shielded by my hand,<br>Stretching out the heavens,<br>laying the foundations of the earth,<br>saying to Zion: You are my people. ^isaiah-51-16
 
 ### The Cup of the Lord
 
-17 Wake up, wake up! ^isaiah-51-17
+17 Wake up, wake up!<br>Arise, Jerusalem,<br>You who drank at the LORD’s hand<br>the cup of his wrath;<br>Who drained to the dregs<br>the bowl of staggering! ^isaiah-51-17
 
-Arise, Jerusalem,
+18 She has no one to guide her<br>of all the children she bore;<br>She has no one to take her by the hand,<br>of all the children she reared!— ^isaiah-51-18
 
-You who drank at the LORD’s hand
+19 Your misfortunes are double;<br>who is there to grieve with you?<br>Desolation and destruction, famine and sword!<br>Who is there to comfort you? ^isaiah-51-19
 
-the cup of his wrath;
+20 Your children lie helpless<br>at every street corner<br>like antelopes in a net.<br>They are filled with the wrath of the LORD,<br>the rebuke of your God. ^isaiah-51-20
 
-Who drained to the dregs
+21 But now, hear this, afflicted one,<br>drunk, but not with wine, ^isaiah-51-21
 
-the bowl of staggering!
+22 Thus says the LORD, your Master,<br>your God, who defends his people:<br>See, I am taking from your hand<br>the cup of staggering;<br>The bowl of my wrath<br>you shall no longer drink. ^isaiah-51-22
 
-18 She has no one to guide her ^isaiah-51-18
-
-of all the children she bore;
-
-She has no one to take her by the hand,
-
-of all the children she reared!—
-
-19 Your misfortunes are double; ^isaiah-51-19
-
-who is there to grieve with you?
-
-Desolation and destruction, famine and sword!
-
-Who is there to comfort you?
-
-20 Your children lie helpless ^isaiah-51-20
-
-at every street corner
-
-like antelopes in a net.
-
-They are filled with the wrath of the LORD,
-
-the rebuke of your God.
-
-21 But now, hear this, afflicted one, ^isaiah-51-21
-
-drunk, but not with wine,
-
-22 Thus says the LORD, your Master, ^isaiah-51-22
-
-your God, who defends his people:
-
-See, I am taking from your hand
-
-the cup of staggering;
-
-The bowl of my wrath
-
-you shall no longer drink.
-
-23 I will put it into the hands of your tormentors, ^isaiah-51-23
-
-those who said to you,
-
-“Bow down, that we may walk over you.”
-
-So you offered your back like the ground,
-
-like the street for them to walk on.
+23 I will put it into the hands of your tormentors,<br>those who said to you,<br>“Bow down, that we may walk over you.”<br>So you offered your back like the ground,<br>like the street for them to walk on. ^isaiah-51-23
 
 \* (51:1) Rock…quarry: your glorious ancestry.
 

@@ -20,65 +20,21 @@ description: Ecclesiastes, Chapter 12
 
 ## Chapter 12
 
-1 Remember your Creator in the days of your youth, ^ecclesiastes-12-1
+1 Remember your Creator in the days of your youth,<br>before the evil days come<br>And the years approach of which you will say,<br>“I have no pleasure in them”; ^ecclesiastes-12-1
 
-before the evil days come
+2 Before the sun is darkened<br>and the light and the moon and the stars<br>and the clouds return after the rain; ^ecclesiastes-12-2
 
-And the years approach of which you will say,
+3 When the guardians of the house tremble,<br>and the strong men are bent;<br>When the women who grind are idle because they are few,<br>and those who look through the windows grow blind; ^ecclesiastes-12-3
 
-“I have no pleasure in them”;
+4 When the doors to the street are shut,<br>and the sound of the mill is low;<br>When one rises at the call of a bird,<br>and all the daughters of song are quiet; ^ecclesiastes-12-4
 
-2 Before the sun is darkened ^ecclesiastes-12-2
+5 When one is afraid of heights,<br>and perils in the street;<br>When the almond tree blooms,<br>and the locust grows sluggish<br>and the caper berry is without effect,<br>Because mortals go to their lasting home,<br>and mourners go about the streets; ^ecclesiastes-12-5
 
-and the light and the moon and the stars
+6 Before the silver cord is snapped<br>and the golden bowl is broken,<br>And the pitcher is shattered at the spring,<br>and the pulley is broken at the well, ^ecclesiastes-12-6
 
-and the clouds return after the rain;
+7 And the dust returns to the earth as it once was,<br>and the life breath returns to God who gave it. ^ecclesiastes-12-7
 
-3 When the guardians of the house tremble, ^ecclesiastes-12-3
-
-and the strong men are bent;
-
-When the women who grind are idle because they are few,
-
-and those who look through the windows grow blind;
-
-4 When the doors to the street are shut, ^ecclesiastes-12-4
-
-and the sound of the mill is low;
-
-When one rises at the call of a bird,
-
-and all the daughters of song are quiet;
-
-5 When one is afraid of heights, ^ecclesiastes-12-5
-
-and perils in the street;
-
-When the almond tree blooms,
-
-and the locust grows sluggish
-
-and the caper berry is without effect,
-
-Because mortals go to their lasting home,
-
-and mourners go about the streets;
-
-6 Before the silver cord is snapped ^ecclesiastes-12-6
-
-and the golden bowl is broken,
-
-And the pitcher is shattered at the spring,
-
-and the pulley is broken at the well,
-
-7 And the dust returns to the earth as it once was, ^ecclesiastes-12-7
-
-and the life breath returns to God who gave it.
-
-8 Vanity of vanities, says Qoheleth, ^ecclesiastes-12-8
-
-all things are vanity!
+8 Vanity of vanities, says Qoheleth,<br>all things are vanity! ^ecclesiastes-12-8
 
 **Epilogue.**
 

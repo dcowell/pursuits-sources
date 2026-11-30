@@ -28,11 +28,7 @@ description: romans-chapter 3
 
 3 What if some were unfaithful? Will their infidelity nullify the fidelity of God? ^romans-03-3
 
-4 Of course not! God must be true, though every human being is a liar, as it is written: ^romans-03-4
-
-“That you may be justified in your words,
-
-and conquer when you are judged.”
+4 Of course not! God must be true, though every human being is a liar, as it is written:<br>“That you may be justified in your words,<br>and conquer when you are judged.” ^romans-03-4
 
 5 But if our wickedness provides proof of God’s righteousness, what can we say? Is God unjust, humanly speaking, to inflict his wrath? ^romans-03-5
 
@@ -46,25 +42,15 @@ and conquer when you are judged.”
 
 9 Well, then, are we better off? Not entirely, for we have already brought the charge against Jews and Greeks alike that they are all under the domination of sin, ^romans-03-9
 
-10 as it is written: ^romans-03-10
+10 as it is written:<br>“There is no one just, not one, ^romans-03-10
 
-“There is no one just, not one,
+11 there is no one who understands,<br>there is no one who seeks God. ^romans-03-11
 
-11 there is no one who understands, ^romans-03-11
-
-there is no one who seeks God.
-
-12 All have gone astray; all alike are worthless; ^romans-03-12
-
-there is not one who does good,
+12 All have gone astray; all alike are worthless;<br>there is not one who does good, ^romans-03-12
 
 \[there is not\] even one.
 
-13 Their throats are open graves; ^romans-03-13
-
-they deceive with their tongues;
-
-the venom of asps is on their lips;
+13 Their throats are open graves;<br>they deceive with their tongues;<br>the venom of asps is on their lips; ^romans-03-13
 
 14 their mouths are full of bitter cursing. ^romans-03-14
 

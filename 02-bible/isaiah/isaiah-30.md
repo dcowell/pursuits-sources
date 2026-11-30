@@ -22,279 +22,75 @@ description: Isaiah, Chapter 30
 
 ### Oracle on the Futility of an Alliance with Egypt
 
-1 Ah! Rebellious children, ^isaiah-30-1
+1 Ah! Rebellious children,<br>oracle of the LORD,<br>Who carry out a plan that is not mine,<br>who make an alliance I did not inspire,<br>thus adding sin upon sin; ^isaiah-30-1
 
-oracle of the LORD,
+2 They go down to Egypt,<br>without asking my counsel,<br>To seek strength in Pharaoh’s protection<br>and take refuge in Egypt’s shadow. ^isaiah-30-2
 
-Who carry out a plan that is not mine,
+3 Pharaoh’s protection shall become your shame,<br>refuge in Egypt’s shadow your disgrace. ^isaiah-30-3
 
-who make an alliance I did not inspire,
+4 When his princes are at Zoan<br>and his messengers reach Hanes, ^isaiah-30-4
 
-thus adding sin upon sin;
+5 All shall be ashamed<br>of a people that gain them nothing,<br>Neither help nor benefit,<br>but only shame and reproach. ^isaiah-30-5
 
-2 They go down to Egypt, ^isaiah-30-2
+6 Oracle on the Beasts of the Negeb.<br>Through the distressed and troubled land<br>of the lioness and roaring lion,<br>of the viper and flying saraph,<br>They carry their riches on the backs of donkeys<br>and their treasures on the humps of camels<br>To a people good for nothing, ^isaiah-30-6
 
-without asking my counsel,
+7 to Egypt whose help is futile and vain.<br>Therefore I call her<br>“Rahab Sit-still.” ^isaiah-30-7
 
-To seek strength in Pharaoh’s protection
+8 Now come, write it on a tablet they can keep,<br>inscribe it on a scroll;<br>That in time to come it may be<br>an eternal witness. ^isaiah-30-8
 
-and take refuge in Egypt’s shadow.
+9 For this is a rebellious people,<br>deceitful children,<br>Children who refuse<br>to listen to the instruction of the LORD; ^isaiah-30-9
 
-3 Pharaoh’s protection shall become your shame, ^isaiah-30-3
+10 Who say to the seers, “Do not see”;<br>to the prophets, “Do not prophesy truth for us;<br>speak smooth things to us, see visions that deceive! ^isaiah-30-10
 
-refuge in Egypt’s shadow your disgrace.
+11 Turn aside from the way! Get out of the path!<br>Let us hear no more<br>of the Holy One of Israel!” ^isaiah-30-11
 
-4 When his princes are at Zoan ^isaiah-30-4
+12 Therefore, thus says the Holy One of Israel:<br>Because you reject this word,<br>And put your trust in oppression and deceit,<br>and depend on them, ^isaiah-30-12
 
-and his messengers reach Hanes,
+13 This iniquity of yours shall be<br>like a descending rift<br>Bulging out in a high wall<br>whose crash comes suddenly, in an instant, ^isaiah-30-13
 
-5 All shall be ashamed ^isaiah-30-5
+14 Crashing like a potter’s jar<br>smashed beyond rescue,<br>And among its fragments cannot be found<br>a sherd to scoop fire from the hearth<br>or dip water from the cistern. ^isaiah-30-14
 
-of a people that gain them nothing,
+15 For thus said the Lord G OD,<br>the Holy One of Israel:<br>By waiting and by calm you shall be saved,<br>in quiet and in trust shall be your strength.<br>But this you did not will. ^isaiah-30-15
 
-Neither help nor benefit,
+16 “No,” you said,<br>“Upon horses we will flee.”<br>Very well, you shall flee!<br>“Upon swift steeds we will ride.”<br>Very well, swift shall be your pursuers! ^isaiah-30-16
 
-but only shame and reproach.
-
-6 Oracle on the Beasts of the Negeb. ^isaiah-30-6
-
-Through the distressed and troubled land
-
-of the lioness and roaring lion,
-
-of the viper and flying saraph,
-
-They carry their riches on the backs of donkeys
-
-and their treasures on the humps of camels
-
-To a people good for nothing,
-
-7 to Egypt whose help is futile and vain. ^isaiah-30-7
-
-Therefore I call her
-
-“Rahab Sit-still.”
-
-8 Now come, write it on a tablet they can keep, ^isaiah-30-8
-
-inscribe it on a scroll;
-
-That in time to come it may be
-
-an eternal witness.
-
-9 For this is a rebellious people, ^isaiah-30-9
-
-deceitful children,
-
-Children who refuse
-
-to listen to the instruction of the LORD;
-
-10 Who say to the seers, “Do not see”; ^isaiah-30-10
-
-to the prophets, “Do not prophesy truth for us;
-
-speak smooth things to us, see visions that deceive!
-
-11 Turn aside from the way! Get out of the path! ^isaiah-30-11
-
-Let us hear no more
-
-of the Holy One of Israel!”
-
-12 Therefore, thus says the Holy One of Israel: ^isaiah-30-12
-
-Because you reject this word,
-
-And put your trust in oppression and deceit,
-
-and depend on them,
-
-13 This iniquity of yours shall be ^isaiah-30-13
-
-like a descending rift
-
-Bulging out in a high wall
-
-whose crash comes suddenly, in an instant,
-
-14 Crashing like a potter’s jar ^isaiah-30-14
-
-smashed beyond rescue,
-
-And among its fragments cannot be found
-
-a sherd to scoop fire from the hearth
-
-or dip water from the cistern.
-
-15 For thus said the Lord G OD, ^isaiah-30-15
-
-the Holy One of Israel:
-
-By waiting and by calm you shall be saved,
-
-in quiet and in trust shall be your strength.
-
-But this you did not will.
-
-16 “No,” you said, ^isaiah-30-16
-
-“Upon horses we will flee.”
-
-Very well, you shall flee!
-
-“Upon swift steeds we will ride.”
-
-Very well, swift shall be your pursuers!
-
-17 A thousand shall tremble at the threat of one— ^isaiah-30-17
-
-if five threaten, you shall flee.
-
-You will then be left like a flagstaff on a mountaintop,
-
-like a flag on a hill.
+17 A thousand shall tremble at the threat of one—<br>if five threaten, you shall flee.<br>You will then be left like a flagstaff on a mountaintop,<br>like a flag on a hill. ^isaiah-30-17
 
 ### Zion’s Future Deliverance
 
-18 Truly, the LORD is waiting to be gracious to you, ^isaiah-30-18
+18 Truly, the LORD is waiting to be gracious to you,<br>truly, he shall rise to show you mercy;<br>For the LORD is a God of justice:<br>happy are all who wait for him! ^isaiah-30-18
 
-truly, he shall rise to show you mercy;
+19 Yes, people of Zion, dwelling in Jerusalem,<br>you shall no longer weep;<br>He will be most gracious to you when you cry out;<br>as soon as he hears he will answer you. ^isaiah-30-19
 
-For the LORD is a God of justice:
+20 The Lord will give you bread in adversity<br>and water in affliction.<br>No longer will your Teacher hide himself,<br>but with your own eyes you shall see your Teacher, ^isaiah-30-20
 
-happy are all who wait for him!
+21 And your ears shall hear a word behind you:<br>“This is the way; walk in it,”<br>when you would turn to the right or the left. ^isaiah-30-21
 
-19 Yes, people of Zion, dwelling in Jerusalem, ^isaiah-30-19
+22 You shall defile your silver-plated idols<br>and your gold-covered images;<br>You shall throw them away like filthy rags,<br>you shall say, “Get out!” ^isaiah-30-22
 
-you shall no longer weep;
+23 He will give rain for the seed<br>you sow in the ground,<br>And the bread that the soil produces<br>will be rich and abundant.<br>On that day your cattle will graze<br>in broad meadows; ^isaiah-30-23
 
-He will be most gracious to you when you cry out;
+24 The oxen and the donkeys that till the ground<br>will eat silage tossed to them<br>with shovel and pitchfork. ^isaiah-30-24
 
-as soon as he hears he will answer you.
+25 Upon every high mountain and lofty hill<br>there will be streams of running water.<br>On the day of the great slaughter,<br>when the towers fall, ^isaiah-30-25
 
-20 The Lord will give you bread in adversity ^isaiah-30-20
-
-and water in affliction.
-
-No longer will your Teacher hide himself,
-
-but with your own eyes you shall see your Teacher,
-
-21 And your ears shall hear a word behind you: ^isaiah-30-21
-
-“This is the way; walk in it,”
-
-when you would turn to the right or the left.
-
-22 You shall defile your silver-plated idols ^isaiah-30-22
-
-and your gold-covered images;
-
-You shall throw them away like filthy rags,
-
-you shall say, “Get out!”
-
-23 He will give rain for the seed ^isaiah-30-23
-
-you sow in the ground,
-
-And the bread that the soil produces
-
-will be rich and abundant.
-
-On that day your cattle will graze
-
-in broad meadows;
-
-24 The oxen and the donkeys that till the ground ^isaiah-30-24
-
-will eat silage tossed to them
-
-with shovel and pitchfork.
-
-25 Upon every high mountain and lofty hill ^isaiah-30-25
-
-there will be streams of running water.
-
-On the day of the great slaughter,
-
-when the towers fall,
-
-26 The light of the moon will be like the light of the sun, ^isaiah-30-26
-
-and the light of the sun will be seven times greater,
-
-like the light of seven days,
-
-On the day the LORD binds up the wounds of his people
-
-and heals the bruises left by his blows.
+26 The light of the moon will be like the light of the sun,<br>and the light of the sun will be seven times greater,<br>like the light of seven days,<br>On the day the LORD binds up the wounds of his people<br>and heals the bruises left by his blows. ^isaiah-30-26
 
 ### Divine Judgment on Assyria
 
-27 See, the name of the LORD is coming from afar, ^isaiah-30-27
+27 See, the name of the LORD is coming from afar,<br>burning with anger, heavy with threat,<br>His lips filled with fury,<br>tongue like a consuming fire, ^isaiah-30-27
 
-burning with anger, heavy with threat,
+28 Breath like an overflowing torrent<br>that reaches up to the neck!<br>He will winnow the nations with a destructive winnowing<br>and bridle the jaws of the peoples to send them astray. ^isaiah-30-28
 
-His lips filled with fury,
+29 For you, there will be singing<br>as on a night when a feast is observed,<br>And joy of heart<br>as when one marches along with a flute<br>Going to the mountain of the LORD,<br>to the Rock of Israel. ^isaiah-30-29
 
-tongue like a consuming fire,
+30 The LORD will make his glorious voice heard,<br>and reveal his arm coming down<br>In raging fury and flame of consuming fire,<br>in tempest, and rainstorm, and hail. ^isaiah-30-30
 
-28 Breath like an overflowing torrent ^isaiah-30-28
+31 For at the voice of the LORD, Assyria will be shattered,<br>as he strikes with the rod; ^isaiah-30-31
 
-that reaches up to the neck!
+32 And every sweep of the rod of his punishment,<br>which the LORD will bring down on him,<br>Will be accompanied by timbrels and lyres,<br>while he wages war against him. ^isaiah-30-32
 
-He will winnow the nations with a destructive winnowing
-
-and bridle the jaws of the peoples to send them astray.
-
-29 For you, there will be singing ^isaiah-30-29
-
-as on a night when a feast is observed,
-
-And joy of heart
-
-as when one marches along with a flute
-
-Going to the mountain of the LORD,
-
-to the Rock of Israel.
-
-30 The LORD will make his glorious voice heard, ^isaiah-30-30
-
-and reveal his arm coming down
-
-In raging fury and flame of consuming fire,
-
-in tempest, and rainstorm, and hail.
-
-31 For at the voice of the LORD, Assyria will be shattered, ^isaiah-30-31
-
-as he strikes with the rod;
-
-32 And every sweep of the rod of his punishment, ^isaiah-30-32
-
-which the LORD will bring down on him,
-
-Will be accompanied by timbrels and lyres,
-
-while he wages war against him.
-
-33 For his tophet has long been ready, ^isaiah-30-33
-
-truly it is prepared for the king;
-
-His firepit made both deep and wide,
-
-with fire and firewood in abundance,
-
-And the breath of the LORD, like a stream of sulfur,
-
-setting it afire.
+33 For his tophet has long been ready,<br>truly it is prepared for the king;<br>His firepit made both deep and wide,<br>with fire and firewood in abundance,<br>And the breath of the LORD, like a stream of sulfur,<br>setting it afire. ^isaiah-30-33
 
 \* (30:1] – [17) Several independent oracles against making an alliance with Egypt have been strung together in this chapter: vv. [1] – [5], vv. [6] – [7], and vv. [8] – [17]. That these were originally separate oracles is indicated by the fact that the oracle in vv. [6] – [7] is still introduced by its own heading: Oracle on the Beasts of the Negeb.
 

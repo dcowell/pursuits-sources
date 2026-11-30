@@ -44,9 +44,7 @@ description: tobit-chapter 7
 
 10 Raguel overheard the words; so he said to the young man: “Eat and drink and be merry tonight, for no man has a greater right to marry my daughter Sarah than you, brother. Besides, not even I have the right to give her to anyone but you, because you are my closest relative. However, son, I must frankly tell you the truth. ^tobit-07-10
 
-11 I have given her in marriage to seven husbands who were kinsmen of ours, and all died on the very night they approached her. But now, son, eat and drink. The Lord will look after you both.” Tobiah answered, “I will neither eat nor drink anything here until you settle what concerns me.” ^tobit-07-11
-
-Raguel said to him: “I will do it. She is yours as decreed by the Book of Moses. It has been decided in heaven that she be given to you! Take your kinswoman; from now on you are her brother, and she is your sister. She is given to you today and here ever after. May the Lord of heaven prosper you both tonight, son, and grant you mercy and peace.”
+11 I have given her in marriage to seven husbands who were kinsmen of ours, and all died on the very night they approached her. But now, son, eat and drink. The Lord will look after you both.” Tobiah answered, “I will neither eat nor drink anything here until you settle what concerns me.”<br>Raguel said to him: “I will do it. She is yours as decreed by the Book of Moses. It has been decided in heaven that she be given to you! Take your kinswoman; from now on you are her brother, and she is your sister. She is given to you today and here ever after. May the Lord of heaven prosper you both tonight, son, and grant you mercy and peace.” ^tobit-07-11
 
 12 Then Raguel called his daughter Sarah, and she came to him. He took her by the hand and gave her to Tobiah with these words: “Take her according to the law. According to the decree written in the Book of Moses I give her to be your wife. Take her and bring her safely to your father. And may the God of heaven grant both of you a safe journey in peace!” ^tobit-07-12
 

@@ -60,9 +60,7 @@ description: Philippians, Chapter 1
 
 17 the former proclaim Christ out of selfish ambition, not from pure motives, thinking that they will cause me trouble in my imprisonment. ^philippians-01-17
 
-18 What difference does it make, as long as in every way, whether in pretense or in truth, Christ is being proclaimed? And in that I rejoice. ^philippians-01-18
-
-Indeed I shall continue to rejoice,
+18 What difference does it make, as long as in every way, whether in pretense or in truth, Christ is being proclaimed? And in that I rejoice.<br>Indeed I shall continue to rejoice, ^philippians-01-18
 
 19 for I know that this will result in deliverance for me through your prayers and support from the Spirit of Jesus Christ. ^philippians-01-19
 

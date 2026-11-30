@@ -48,11 +48,7 @@ description: 1 Samuel, Chapter 21
 
 11 That same day David fled from Saul, going to Achish, king of Gath. ^1-samuel-21-11
 
-12 But the servants of Achish said to him, “Is this not David, the king of the land? Is it not for him that during their dances they sing out, ^1-samuel-21-12
-
-‘Saul has slain his thousands,
-
-David his tens of thousands’?”
+12 But the servants of Achish said to him, “Is this not David, the king of the land? Is it not for him that during their dances they sing out,<br>‘Saul has slain his thousands,<br>David his tens of thousands’?” ^1-samuel-21-12
 
 13 David took note of these remarks and became very much afraid of Achish, king of Gath. ^1-samuel-21-13
 

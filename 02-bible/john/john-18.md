@@ -104,9 +104,7 @@ description: John, Chapter 18
 
 37 So Pilate said to him, “Then you are a king?” Jesus answered, “You say I am a king. For this I was born and for this I came into the world, to testify to the truth. Everyone who belongs to the truth listens to my voice.” ^john-18-37
 
-38 Pilate said to him, “What is truth?” ^john-18-38
-
-When he had said this, he again went out to the Jews and said to them, “I find no guilt in him.
+38 Pilate said to him, “What is truth?”<br>When he had said this, he again went out to the Jews and said to them, “I find no guilt in him. ^john-18-38
 
 39 But you have a custom that I release one prisoner to you at Passover. Do you want me to release to you the King of the Jews?” ^john-18-39
 

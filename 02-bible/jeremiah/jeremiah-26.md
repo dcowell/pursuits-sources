@@ -56,15 +56,7 @@ description: Jeremiah, Chapter 26
 
 17 At this, some of the elders of the land arose and said to the whole assembly of the people, ^jeremiah-26-17
 
-18 “Micah of Moresheth used to prophesy in the days of Hezekiah, king of Judah, and he said to all the people of Judah: Thus says the LORD of hosts: ^jeremiah-26-18
-
-Zion shall be plowed as a field,
-
-Jerusalem, a heap of ruins,
-
-and the temple mount,
-
-a forest ridge.
+18 “Micah of Moresheth used to prophesy in the days of Hezekiah, king of Judah, and he said to all the people of Judah: Thus says the LORD of hosts:<br>Zion shall be plowed as a field,<br>Jerusalem, a heap of ruins,<br>and the temple mount,<br>a forest ridge. ^jeremiah-26-18
 
 19 Did Hezekiah, king of Judah, and all Judah condemn him to death? Did he not fear the LORD and entreat the favor of the LORD, so that the LORD had a change of heart regarding the evil he had spoken against them? We, however, are about to do great evil against ourselves.” ^jeremiah-26-19
 

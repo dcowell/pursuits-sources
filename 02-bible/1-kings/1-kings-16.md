@@ -26,13 +26,7 @@ description: 1 kings-chapter 16
 
 3 I will burn up what is left of Baasha and his house; I will make your house like that of Jeroboam, son of Nebat: ^1-kings-16-3
 
-4 One of Baasha’s line who dies in the city, ^1-kings-16-4
-
-dogs will devour;
-
-One who dies in the field,
-
-the birds of the sky will devour.
+4 One of Baasha’s line who dies in the city,<br>dogs will devour;<br>One who dies in the field,<br>the birds of the sky will devour. ^1-kings-16-4
 
 5 The rest of the acts of Baasha, what he did and his valor, are recorded in the book of the chronicles of the kings of Israel. ^1-kings-16-5
 
@@ -58,9 +52,7 @@ the birds of the sky will devour.
 
 **Reign of Zimri.**
 
-15 In the twenty-seventh year of Asa, king of Judah, Zimri became king for seven days in Tirzah. ^1-kings-16-15
-
-The army was encamped at Gibbethon of the Philistines
+15 In the twenty-seventh year of Asa, king of Judah, Zimri became king for seven days in Tirzah.<br>The army was encamped at Gibbethon of the Philistines ^1-kings-16-15
 
 16 when they heard, “Zimri has formed a conspiracy and has killed the king.” So that day in the camp all Israel made Omri, commander of the army, king of Israel. ^1-kings-16-16
 

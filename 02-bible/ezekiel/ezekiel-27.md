@@ -26,247 +26,73 @@ description: Ezekiel, Chapter 27
 
 2 You, son of man, raise a lament over Tyre, ^ezekiel-27-2
 
-3 and say to Tyre, who sits at the entrance to the sea, trader to peoples on many coastlands, Thus says the Lord G OD: ^ezekiel-27-3
+3 and say to Tyre, who sits at the entrance to the sea, trader to peoples on many coastlands, Thus says the Lord G OD:<br>Tyre, you said, “I am a ship,<br>perfect in beauty”; ^ezekiel-27-3
 
-Tyre, you said, “I am a ship,
+4 In the heart of the sea was your territory;<br>your builders perfected your beauty. ^ezekiel-27-4
 
-perfect in beauty”;
+5 With juniper wood from Senir<br>they built all your decks;<br>A cedar from Lebanon they took<br>to make you a mast. ^ezekiel-27-5
 
-4 In the heart of the sea was your territory; ^ezekiel-27-4
+6 With oaks of Bashan<br>they fashioned your oars,<br>Your bridge, of ivory-inlaid cypress wood<br>from the coasts of Kittim. ^ezekiel-27-6
 
-your builders perfected your beauty.
+7 Fine embroidered linen from Egypt<br>became your sail;<br>Your awnings were made of purple and scarlet<br>from the coasts of Elishah. ^ezekiel-27-7
 
-5 With juniper wood from Senir ^ezekiel-27-5
+8 Inhabitants of Sidon and Arvad<br>were your oarsmen;<br>Your own sages, Tyre, were on board,<br>serving as your sailors. ^ezekiel-27-8
 
-they built all your decks;
+9 The elders and sages of Gebal<br>were with you to caulk your seams.<br>Every ship and sailor on the sea<br>came to you to carry on trade. ^ezekiel-27-9
 
-A cedar from Lebanon they took
+10 Persia and Lud and Put<br>were warriors in your army;<br>Shield and helmet they hung on you<br>to enhance your splendor. ^ezekiel-27-10
 
-to make you a mast.
+11 The men of Arvad and Helech<br>were on your walls all around<br>And Gamadites on your towers;<br>they hung their shields around your walls,<br>they made your beauty perfect. ^ezekiel-27-11
 
-6 With oaks of Bashan ^ezekiel-27-6
+12 Tarshish traded with you,<br>so great was your wealth,<br>Exchanging for your wares<br>silver, iron, tin, and lead. ^ezekiel-27-12
 
-they fashioned your oars,
+13 Javan, Tubal, and Meshech<br>also traded with you,<br>Exchanging slaves and bronze vessels<br>for your merchandise. ^ezekiel-27-13
 
-Your bridge, of ivory-inlaid cypress wood
+14 Horses, steeds, and mules from Beth-togarmah<br>were exchanged for your wares. ^ezekiel-27-14
 
-from the coasts of Kittim.
+15 Men of Rhodes trafficked with you;<br>many coastlands were your agents;<br>Ivory tusks and ebony wood<br>they brought back as your payment. ^ezekiel-27-15
 
-7 Fine embroidered linen from Egypt ^ezekiel-27-7
+16 Edom traded with you for your many wares:<br>garnets, purple dye, embroidered cloth,<br>Fine linen, coral, and rubies<br>they gave you as merchandise. ^ezekiel-27-16
 
-became your sail;
+17 Judah and the land of Israel<br>trafficked with you:<br>Minnith wheat, grain, honey, oil, and balm<br>they gave you as merchandise. ^ezekiel-27-17
 
-Your awnings were made of purple and scarlet
+18 Damascus traded with you for your many wares,<br>so great was your wealth,<br>exchanging Helbon wine and Zahar wool. ^ezekiel-27-18
 
-from the coasts of Elishah.
-
-8 Inhabitants of Sidon and Arvad ^ezekiel-27-8
-
-were your oarsmen;
-
-Your own sages, Tyre, were on board,
-
-serving as your sailors.
-
-9 The elders and sages of Gebal ^ezekiel-27-9
-
-were with you to caulk your seams.
-
-Every ship and sailor on the sea
-
-came to you to carry on trade.
-
-10 Persia and Lud and Put ^ezekiel-27-10
-
-were warriors in your army;
-
-Shield and helmet they hung on you
-
-to enhance your splendor.
-
-11 The men of Arvad and Helech ^ezekiel-27-11
-
-were on your walls all around
-
-And Gamadites on your towers;
-
-they hung their shields around your walls,
-
-they made your beauty perfect.
-
-12 Tarshish traded with you, ^ezekiel-27-12
-
-so great was your wealth,
-
-Exchanging for your wares
-
-silver, iron, tin, and lead.
-
-13 Javan, Tubal, and Meshech ^ezekiel-27-13
-
-also traded with you,
-
-Exchanging slaves and bronze vessels
-
-for your merchandise.
-
-14 Horses, steeds, and mules from Beth-togarmah ^ezekiel-27-14
-
-were exchanged for your wares.
-
-15 Men of Rhodes trafficked with you; ^ezekiel-27-15
-
-many coastlands were your agents;
-
-Ivory tusks and ebony wood
-
-they brought back as your payment.
-
-16 Edom traded with you for your many wares: ^ezekiel-27-16
-
-garnets, purple dye, embroidered cloth,
-
-Fine linen, coral, and rubies
-
-they gave you as merchandise.
-
-17 Judah and the land of Israel ^ezekiel-27-17
-
-trafficked with you:
-
-Minnith wheat, grain, honey, oil, and balm
-
-they gave you as merchandise.
-
-18 Damascus traded with you for your many wares, ^ezekiel-27-18
-
-so great was your wealth,
-
-exchanging Helbon wine and Zahar wool.
-
-19 Javan exchanged wrought iron, cassia, and aromatic cane ^ezekiel-27-19
-
-from Uzal for your wares.
+19 Javan exchanged wrought iron, cassia, and aromatic cane<br>from Uzal for your wares. ^ezekiel-27-19
 
 20 Dedan traded with you for riding gear. ^ezekiel-27-20
 
-21 Arabia and the sheikhs of Kedar were your agents, ^ezekiel-27-21
+21 Arabia and the sheikhs of Kedar were your agents,<br>dealing in lambs, rams, and goats. ^ezekiel-27-21
 
-dealing in lambs, rams, and goats.
+22 The merchants of Sheba and Raamah also traded with you,<br>exchanging for your wares the very best spices,<br>all kinds of precious stones, and gold. ^ezekiel-27-22
 
-22 The merchants of Sheba and Raamah also traded with you, ^ezekiel-27-22
+23 Haran, Canneh, and Eden,<br>the merchants of Sheba, Asshur, and Chilmad, ^ezekiel-27-23
 
-exchanging for your wares the very best spices,
+24 Traded with you, marketing rich garments,<br>purple cloth, embroidered fabric,<br>varicolored carpets, and braided cords. ^ezekiel-27-24
 
-all kinds of precious stones, and gold.
+25 The ships of Tarshish sailed for you with your goods;<br>You were full and heavily laden<br>in the heart of the sea. ^ezekiel-27-25
 
-23 Haran, Canneh, and Eden, ^ezekiel-27-23
+26 Out into deep waters<br>your oarsmen brought you;<br>The east wind shattered you<br>in the heart of the sea. ^ezekiel-27-26
 
-the merchants of Sheba, Asshur, and Chilmad,
+27 Your wealth, your goods, your wares,<br>your sailors, your crew,<br>The caulkers of your seams,<br>those who traded for your goods,<br>All the warriors with you,<br>the whole crowd with you<br>Sank into the heart of the sea<br>on the day of your downfall. ^ezekiel-27-27
 
-24 Traded with you, marketing rich garments, ^ezekiel-27-24
+28 At the sound of your sailors’ shouts<br>the waves shudder, ^ezekiel-27-28
 
-purple cloth, embroidered fabric,
+29 Down from their ships<br>come all who ply the oars;<br>Sailors, all the seafaring crew,<br>stand on the shore. ^ezekiel-27-29
 
-varicolored carpets, and braided cords.
+30 They raise their voices over you<br>and shout their bitter cries;<br>They pour dust on their heads<br>and cover themselves with ashes. ^ezekiel-27-30
 
-25 The ships of Tarshish sailed for you with your goods; ^ezekiel-27-25
+31 For you they shave their heads bald<br>and put on sackcloth;<br>For you they weep bitterly,<br>in anguished lament. ^ezekiel-27-31
 
-You were full and heavily laden
+32 They raise a lament for you;<br>they wail over you:<br>“Who was ever destroyed like Tyre<br>in the midst of the sea?” ^ezekiel-27-32
 
-in the heart of the sea.
+33 By exporting your goods by sea<br>you satisfied many peoples,<br>With your great wealth and merchandise<br>you enriched the kings of the earth. ^ezekiel-27-33
 
-26 Out into deep waters ^ezekiel-27-26
+34 Now you are wrecked in the sea,<br>in the watery depths;<br>Your wares and all your crew<br>have fallen down with you. ^ezekiel-27-34
 
-your oarsmen brought you;
+35 All who dwell on the coastlands<br>are aghast over you;<br>Their kings are terrified,<br>their faces distorted. ^ezekiel-27-35
 
-The east wind shattered you
-
-in the heart of the sea.
-
-27 Your wealth, your goods, your wares, ^ezekiel-27-27
-
-your sailors, your crew,
-
-The caulkers of your seams,
-
-those who traded for your goods,
-
-All the warriors with you,
-
-the whole crowd with you
-
-Sank into the heart of the sea
-
-on the day of your downfall.
-
-28 At the sound of your sailors’ shouts ^ezekiel-27-28
-
-the waves shudder,
-
-29 Down from their ships ^ezekiel-27-29
-
-come all who ply the oars;
-
-Sailors, all the seafaring crew,
-
-stand on the shore.
-
-30 They raise their voices over you ^ezekiel-27-30
-
-and shout their bitter cries;
-
-They pour dust on their heads
-
-and cover themselves with ashes.
-
-31 For you they shave their heads bald ^ezekiel-27-31
-
-and put on sackcloth;
-
-For you they weep bitterly,
-
-in anguished lament.
-
-32 They raise a lament for you; ^ezekiel-27-32
-
-they wail over you:
-
-“Who was ever destroyed like Tyre
-
-in the midst of the sea?”
-
-33 By exporting your goods by sea ^ezekiel-27-33
-
-you satisfied many peoples,
-
-With your great wealth and merchandise
-
-you enriched the kings of the earth.
-
-34 Now you are wrecked in the sea, ^ezekiel-27-34
-
-in the watery depths;
-
-Your wares and all your crew
-
-have fallen down with you.
-
-35 All who dwell on the coastlands ^ezekiel-27-35
-
-are aghast over you;
-
-Their kings are terrified,
-
-their faces distorted.
-
-36 The traders among the peoples ^ezekiel-27-36
-
-now hiss at you;
-
-You have become a horror,
-
-you shall be no more.
+36 The traders among the peoples<br>now hiss at you;<br>You have become a horror,<br>you shall be no more. ^ezekiel-27-36
 
 \* (27:5) Senir: another name for Mount Hermon; cf. [Dt 3:9].
 

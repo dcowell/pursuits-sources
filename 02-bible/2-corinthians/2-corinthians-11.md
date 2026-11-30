@@ -66,9 +66,7 @@ description: 2 Corinthians, Chapter 11
 
 20 For you put up with it if someone enslaves you, or devours you, or gets the better of you, or puts on airs, or slaps you in the face. ^2-corinthians-11-20
 
-21 To my shame I say that we were too weak! ^2-corinthians-11-21
-
-But what anyone dares to boast of (I am speaking in foolishness) I also dare.
+21 To my shame I say that we were too weak!<br>But what anyone dares to boast of (I am speaking in foolishness) I also dare. ^2-corinthians-11-21
 
 22 Are they Hebrews? So am I. Are they Israelites? So am I. Are they descendants of [[abraham|Abraham]]? So am I. ^2-corinthians-11-22
 

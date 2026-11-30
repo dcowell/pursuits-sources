@@ -22,151 +22,79 @@ description: Proverbs, Chapter 3
 
 ### Confidence in God Leads to Prosperity
 
-1 My son, do not forget my teaching, ^proverbs-03-1
+1 My son, do not forget my teaching,<br>take to heart my commands; ^proverbs-03-1
 
-take to heart my commands;
+2 For many days, and years of life,<br>and peace, will they bring you. ^proverbs-03-2
 
-2 For many days, and years of life, ^proverbs-03-2
+3 Do not let love and fidelity forsake you;<br>bind them around your neck;<br>write them on the tablet of your heart. ^proverbs-03-3
 
-and peace, will they bring you.
+4 Then will you win favor and esteem<br>before God and human beings. ^proverbs-03-4
 
-3 Do not let love and fidelity forsake you; ^proverbs-03-3
+5 Trust in the LORD with all your heart,<br>on your own intelligence do not rely; ^proverbs-03-5
 
-bind them around your neck;
+6 In all your ways be mindful of him,<br>and he will make straight your paths. ^proverbs-03-6
 
-write them on the tablet of your heart.
+7 Do not be wise in your own eyes,<br>fear the LORD and turn away from evil; ^proverbs-03-7
 
-4 Then will you win favor and esteem ^proverbs-03-4
+8 This will mean health for your flesh<br>and vigor for your bones. ^proverbs-03-8
 
-before God and human beings.
+9 Honor the LORD with your wealth,<br>with first fruits of all your produce; ^proverbs-03-9
 
-5 Trust in the LORD with all your heart, ^proverbs-03-5
+10 Then will your barns be filled with plenty,<br>with new wine your vats will overflow. ^proverbs-03-10
 
-on your own intelligence do not rely;
+11 The discipline of the LORD, my son, do not spurn;<br>do not disdain his reproof; ^proverbs-03-11
 
-6 In all your ways be mindful of him, ^proverbs-03-6
-
-and he will make straight your paths.
-
-7 Do not be wise in your own eyes, ^proverbs-03-7
-
-fear the LORD and turn away from evil;
-
-8 This will mean health for your flesh ^proverbs-03-8
-
-and vigor for your bones.
-
-9 Honor the LORD with your wealth, ^proverbs-03-9
-
-with first fruits of all your produce;
-
-10 Then will your barns be filled with plenty, ^proverbs-03-10
-
-with new wine your vats will overflow.
-
-11 The discipline of the LORD, my son, do not spurn; ^proverbs-03-11
-
-do not disdain his reproof;
-
-12 For whom the LORD loves he reproves, ^proverbs-03-12
-
-as a father, the son he favors.
+12 For whom the LORD loves he reproves,<br>as a father, the son he favors. ^proverbs-03-12
 
 ### The Benefits of Finding Wisdom
 
-13 Happy the one who finds wisdom, ^proverbs-03-13
+13 Happy the one who finds wisdom,<br>the one who gains understanding! ^proverbs-03-13
 
-the one who gains understanding!
+14 Her profit is better than profit in silver,<br>and better than gold is her revenue; ^proverbs-03-14
 
-14 Her profit is better than profit in silver, ^proverbs-03-14
+15 She is more precious than corals,<br>and no treasure of yours can compare with her. ^proverbs-03-15
 
-and better than gold is her revenue;
+16 Long life is in her right hand,<br>in her left are riches and honor; ^proverbs-03-16
 
-15 She is more precious than corals, ^proverbs-03-15
+17 Her ways are pleasant ways,<br>and all her paths are peace; ^proverbs-03-17
 
-and no treasure of yours can compare with her.
+18 She is a tree of life to those who grasp her,<br>and those who hold her fast are happy. ^proverbs-03-18
 
-16 Long life is in her right hand, ^proverbs-03-16
+19 The LORD by wisdom founded the earth,<br>established the heavens by understanding; ^proverbs-03-19
 
-in her left are riches and honor;
-
-17 Her ways are pleasant ways, ^proverbs-03-17
-
-and all her paths are peace;
-
-18 She is a tree of life to those who grasp her, ^proverbs-03-18
-
-and those who hold her fast are happy.
-
-19 The LORD by wisdom founded the earth, ^proverbs-03-19
-
-established the heavens by understanding;
-
-20 By his knowledge the depths are split, ^proverbs-03-20
-
-and the clouds drop down dew.
+20 By his knowledge the depths are split,<br>and the clouds drop down dew. ^proverbs-03-20
 
 ### Justice Toward One’s Neighbor Brings Blessing
 
-21 My son, do not let these slip from your sight: ^proverbs-03-21
+21 My son, do not let these slip from your sight:<br>hold to deliberation and planning; ^proverbs-03-21
 
-hold to deliberation and planning;
+22 So will they be life to your soul,<br>and an adornment for your neck. ^proverbs-03-22
 
-22 So will they be life to your soul, ^proverbs-03-22
+23 Then you may go your way securely;<br>your foot will never stumble; ^proverbs-03-23
 
-and an adornment for your neck.
+24 When you lie down, you will not be afraid,<br>when you rest, your sleep will be sweet. ^proverbs-03-24
 
-23 Then you may go your way securely; ^proverbs-03-23
+25 Do not be afraid of sudden terror,<br>of the ruin of the wicked when it comes; ^proverbs-03-25
 
-your foot will never stumble;
+26 For the LORD will be your confidence,<br>and will keep your foot from the snare. ^proverbs-03-26
 
-24 When you lie down, you will not be afraid, ^proverbs-03-24
+27 Do not withhold any goods from the owner<br>when it is in your power to act. ^proverbs-03-27
 
-when you rest, your sleep will be sweet.
+28 Say not to your neighbor, “Go, come back tomorrow,<br>and I will give it to you,” when all the while you have it. ^proverbs-03-28
 
-25 Do not be afraid of sudden terror, ^proverbs-03-25
+29 Do not plot evil against your neighbors,<br>when they live at peace with you. ^proverbs-03-29
 
-of the ruin of the wicked when it comes;
+30 Do not contend with someone without cause,<br>with one who has done you no harm. ^proverbs-03-30
 
-26 For the LORD will be your confidence, ^proverbs-03-26
+31 Do not envy the violent<br>and choose none of their ways: ^proverbs-03-31
 
-and will keep your foot from the snare.
+32 To the LORD the devious are an abomination,<br>but the upright are close to him. ^proverbs-03-32
 
-27 Do not withhold any goods from the owner ^proverbs-03-27
+33 The curse of the LORD is on the house of the wicked,<br>but the dwelling of the just he blesses; ^proverbs-03-33
 
-when it is in your power to act.
+34 Those who scoff, he scoffs at,<br>but the lowly he favors. ^proverbs-03-34
 
-28 Say not to your neighbor, “Go, come back tomorrow, ^proverbs-03-28
-
-and I will give it to you,” when all the while you have it.
-
-29 Do not plot evil against your neighbors, ^proverbs-03-29
-
-when they live at peace with you.
-
-30 Do not contend with someone without cause, ^proverbs-03-30
-
-with one who has done you no harm.
-
-31 Do not envy the violent ^proverbs-03-31
-
-and choose none of their ways:
-
-32 To the LORD the devious are an abomination, ^proverbs-03-32
-
-but the upright are close to him.
-
-33 The curse of the LORD is on the house of the wicked, ^proverbs-03-33
-
-but the dwelling of the just he blesses;
-
-34 Those who scoff, he scoffs at, ^proverbs-03-34
-
-but the lowly he favors.
-
-35 The wise will possess glory, ^proverbs-03-35
-
-but fools will bear shame.
+35 The wise will possess glory,<br>but fools will bear shame. ^proverbs-03-35
 
 \* (3:1] – [12) The instruction consists of a series of six four-line exhortations in which the second line of each exhortation mentions a reward or benefit. In the first five exhortations, the teacher promises a reward: long life, a good name, divine protection, health, abundant crops. The last exhortation, vv. [11] – [12], departs from the command-reward scheme, implying that being a disciple of the Lord does not guarantee unalloyed bliss: one must allow God freedom to “reprove” or educate. The process of education is like that described in chap. [2]: the father first invites his son (or disciple) to memorize his teaching (v. [1]), then to enter upon a relationship of trust with him (v. [3]), and finally to place his trust in God, who takes up the parental task of education (v. [5]). Education begun by the parent is brought to full completion by God.
 

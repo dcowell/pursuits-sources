@@ -22,161 +22,51 @@ description: Isaiah, Chapter 24
 
 ### Judgment upon the World and the Lord’s Enthronement on Mount Zion
 
-1 See! The LORD is about to empty the earth and lay it waste; ^isaiah-24-1
+1 See! The LORD is about to empty the earth and lay it waste;<br>he will twist its surface,<br>and scatter its inhabitants: ^isaiah-24-1
 
-he will twist its surface,
+2 People and priest shall fare alike:<br>servant and master,<br>Maid and mistress,<br>buyer and seller,<br>Lender and borrower,<br>creditor and debtor. ^isaiah-24-2
 
-and scatter its inhabitants:
+3 The earth shall be utterly laid waste, utterly stripped,<br>for the LORD has decreed this word. ^isaiah-24-3
 
-2 People and priest shall fare alike: ^isaiah-24-2
+4 The earth mourns and fades,<br>the world languishes and fades;<br>both heaven and earth languish. ^isaiah-24-4
 
-servant and master,
+5 The earth is polluted because of its inhabitants,<br>for they have transgressed laws, violated statutes,<br>broken the ancient covenant. ^isaiah-24-5
 
-Maid and mistress,
+6 Therefore a curse devours the earth,<br>and its inhabitants pay for their guilt;<br>Therefore they who dwell on earth have dwindled,<br>and only a few are left. ^isaiah-24-6
 
-buyer and seller,
+7 The new wine mourns, the vine languishes,<br>all the merry-hearted groan. ^isaiah-24-7
 
-Lender and borrower,
+8 Stilled are the cheerful timbrels,<br>ended the shouts of the jubilant,<br>stilled the cheerful harp. ^isaiah-24-8
 
-creditor and debtor.
+9 They no longer drink wine and sing;<br>strong brew is bitter to those who drink it. ^isaiah-24-9
 
-3 The earth shall be utterly laid waste, utterly stripped, ^isaiah-24-3
+10 Broken down is the city of chaos,<br>every house is shut against entry. ^isaiah-24-10
 
-for the LORD has decreed this word.
+11 In the streets they cry out for lack of wine;<br>all joy has grown dim,<br>cheer is exiled from the land. ^isaiah-24-11
 
-4 The earth mourns and fades, ^isaiah-24-4
+12 In the city nothing remains but desolation,<br>gates battered into ruins. ^isaiah-24-12
 
-the world languishes and fades;
+13 For thus it shall be in the midst of the earth,<br>among the peoples,<br>As when an olive tree has been beaten,<br>as with a gleaning when the vintage is done. ^isaiah-24-13
 
-both heaven and earth languish.
+14 These shall lift up their voice,<br>they shall sing for joy in the majesty of the LORD,<br>they shall shout from the western sea: ^isaiah-24-14
 
-5 The earth is polluted because of its inhabitants, ^isaiah-24-5
+15 “Therefore, in the east<br>give glory to the LORD!<br>In the coastlands of the sea,<br>to the name of the LORD, the God of Israel!” ^isaiah-24-15
 
-for they have transgressed laws, violated statutes,
+16 From the end of the earth we hear songs:<br>“Splendor to the Just One!”<br>But I said, “I am wasted, wasted away.<br>Woe is me! The traitors betray;<br>with treachery have the traitors betrayed! ^isaiah-24-16
 
-broken the ancient covenant.
+17 Terror, pit, and trap<br>for you, inhabitant of the earth! ^isaiah-24-17
 
-6 Therefore a curse devours the earth, ^isaiah-24-6
+18 One who flees at the sound of terror<br>will fall into the pit;<br>One who climbs out of the pit<br>will be caught in the trap.<br>For the windows on high are open<br>and the foundations of the earth shake. ^isaiah-24-18
 
-and its inhabitants pay for their guilt;
+19 The earth will burst asunder,<br>the earth will be shaken apart,<br>the earth will be convulsed. ^isaiah-24-19
 
-Therefore they who dwell on earth have dwindled,
+20 The earth will reel like a drunkard,<br>sway like a hut;<br>Its rebellion will weigh it down;<br>it will fall, never to rise again.” ^isaiah-24-20
 
-and only a few are left.
+21 On that day the LORD will punish<br>the host of the heavens in the heavens,<br>and the kings of the earth on the earth. ^isaiah-24-21
 
-7 The new wine mourns, the vine languishes, ^isaiah-24-7
+22 They will be gathered together<br>like prisoners into a pit;<br>They will be shut up in a dungeon,<br>and after many days they will be punished. ^isaiah-24-22
 
-all the merry-hearted groan.
-
-8 Stilled are the cheerful timbrels, ^isaiah-24-8
-
-ended the shouts of the jubilant,
-
-stilled the cheerful harp.
-
-9 They no longer drink wine and sing; ^isaiah-24-9
-
-strong brew is bitter to those who drink it.
-
-10 Broken down is the city of chaos, ^isaiah-24-10
-
-every house is shut against entry.
-
-11 In the streets they cry out for lack of wine; ^isaiah-24-11
-
-all joy has grown dim,
-
-cheer is exiled from the land.
-
-12 In the city nothing remains but desolation, ^isaiah-24-12
-
-gates battered into ruins.
-
-13 For thus it shall be in the midst of the earth, ^isaiah-24-13
-
-among the peoples,
-
-As when an olive tree has been beaten,
-
-as with a gleaning when the vintage is done.
-
-14 These shall lift up their voice, ^isaiah-24-14
-
-they shall sing for joy in the majesty of the LORD,
-
-they shall shout from the western sea:
-
-15 “Therefore, in the east ^isaiah-24-15
-
-give glory to the LORD!
-
-In the coastlands of the sea,
-
-to the name of the LORD, the God of Israel!”
-
-16 From the end of the earth we hear songs: ^isaiah-24-16
-
-“Splendor to the Just One!”
-
-But I said, “I am wasted, wasted away.
-
-Woe is me! The traitors betray;
-
-with treachery have the traitors betrayed!
-
-17 Terror, pit, and trap ^isaiah-24-17
-
-for you, inhabitant of the earth!
-
-18 One who flees at the sound of terror ^isaiah-24-18
-
-will fall into the pit;
-
-One who climbs out of the pit
-
-will be caught in the trap.
-
-For the windows on high are open
-
-and the foundations of the earth shake.
-
-19 The earth will burst asunder, ^isaiah-24-19
-
-the earth will be shaken apart,
-
-the earth will be convulsed.
-
-20 The earth will reel like a drunkard, ^isaiah-24-20
-
-sway like a hut;
-
-Its rebellion will weigh it down;
-
-it will fall, never to rise again.”
-
-21 On that day the LORD will punish ^isaiah-24-21
-
-the host of the heavens in the heavens,
-
-and the kings of the earth on the earth.
-
-22 They will be gathered together ^isaiah-24-22
-
-like prisoners into a pit;
-
-They will be shut up in a dungeon,
-
-and after many days they will be punished.
-
-23 Then the moon will blush ^isaiah-24-23
-
-and the sun be ashamed,
-
-For the LORD of hosts will reign
-
-on Mount Zion and in Jerusalem,
-
-glorious in the sight of the elders.
+23 Then the moon will blush<br>and the sun be ashamed,<br>For the LORD of hosts will reign<br>on Mount Zion and in Jerusalem,<br>glorious in the sight of the elders. ^isaiah-24-23
 
 \* (24:1] – [27:13) Although it has become traditional to call these chapters “Apocalypse of Isaiah,” and although they do contain some apocalyptic traits, many others are lacking, so that the title is imprecise as a designation. These chapters are not a unified composition and their growth into their present form was a long, complicated process. They echo many themes from chaps. [13] – [23], “Oracles Against the Foreign Nations,” as well as from earlier parts of Isaiah (e.g., the reversal of the “vineyard song,” [5:1] – [7], in [27:2] – [5]). Of particular interest is an unnamed city ([24:10] – [13]; [25:2]; [26:5] – [6]; [27:10] – [11]), a wicked city, doomed to destruction; to the extent that it is identifiable, it may be Babylon, but more generally it symbolizes all forces hostile to God. And it stands in contrast to another city, also unnamed but no doubt to be identified with Jerusalem ([26:1] – [2]).
 

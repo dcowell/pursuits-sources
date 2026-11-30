@@ -20,53 +20,27 @@ description: Revelation, Chapter 19
 
 ## Chapter 19
 
-1 After this I heard what sounded like the loud voice of a great multitude in heaven, saying: ^revelation-19-1
+1 After this I heard what sounded like the loud voice of a great multitude in heaven, saying:<br>“Alleluia!<br>Salvation, glory, and might belong to our God, ^revelation-19-1
 
-“Alleluia!
+2 for true and just are his judgments.<br>He has condemned the great harlot<br>who corrupted the earth with her harlotry.<br>He has avenged on her the blood of his servants.” ^revelation-19-2
 
-Salvation, glory, and might belong to our God,
-
-2 for true and just are his judgments. ^revelation-19-2
-
-He has condemned the great harlot
-
-who corrupted the earth with her harlotry.
-
-He has avenged on her the blood of his servants.”
-
-3 They said a second time: ^revelation-19-3
-
-“Alleluia! Smoke will rise from her forever and ever.”
+3 They said a second time:<br>“Alleluia! Smoke will rise from her forever and ever.” ^revelation-19-3
 
 4 The twenty-four elders and the four living creatures fell down and worshiped God who sat on the throne, saying, “Amen. Alleluia.” ^revelation-19-4
 
 **The Victory Song.**
 
-5 A voice coming from the throne said: ^revelation-19-5
-
-“Praise our God, all you his servants,
+5 A voice coming from the throne said:<br>“Praise our God, all you his servants, ^revelation-19-5
 
 \[and\] you who revere him, small and great.”
 
-6 Then I heard something like the sound of a great multitude or the sound of rushing water or mighty peals of thunder, as they said: ^revelation-19-6
-
-“Alleluia!
-
-The Lord has established his reign,
+6 Then I heard something like the sound of a great multitude or the sound of rushing water or mighty peals of thunder, as they said:<br>“Alleluia!<br>The Lord has established his reign, ^revelation-19-6
 
 \[our\] God, the almighty.
 
-7 Let us rejoice and be glad ^revelation-19-7
+7 Let us rejoice and be glad<br>and give him glory.<br>For the wedding day of the Lamb has come,<br>his bride has made herself ready. ^revelation-19-7
 
-and give him glory.
-
-For the wedding day of the Lamb has come,
-
-his bride has made herself ready.
-
-8 She was allowed to wear ^revelation-19-8
-
-a bright, clean linen garment.”
+8 She was allowed to wear<br>a bright, clean linen garment.” ^revelation-19-8
 
 (The linen represents the righteous deeds of the holy ones.)
 

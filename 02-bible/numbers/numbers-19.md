@@ -64,9 +64,7 @@ description: Numbers, Chapter 19
 
 20 Those who become unclean and fail to purify themselves—those people will be cut off from the assembly, because they defile the sanctuary of the LORD. The purification water has not been splashed over them; they remain unclean. ^numbers-19-20
 
-21 This will be a permanent statute for you. ^numbers-19-21
-
-Those who sprinkle the purification water will wash their garments, and those who come in contact with the purification water will be unclean until evening.
+21 This will be a permanent statute for you.<br>Those who sprinkle the purification water will wash their garments, and those who come in contact with the purification water will be unclean until evening. ^numbers-19-21
 
 22 Moreover, anything that the unclean person touches becomes unclean itself, and the one who touches such a person becomes unclean until evening. ^numbers-19-22
 

@@ -34,10 +34,10 @@ The first and second Books of Maccabees, though regarded by Jews and Protestants
 
 First Maccabees can be divided as follows:
 
-1. Crisis and Response (1:1– 2:70)
-2. Leadership of Judas Maccabeus (3:1 – 9:22)
-3. Leadership of Jonathan (9:23– 12:53)
-4. Leadership of Simon (13:1– 16:24)
+1 Crisis and Response (1:1– 2:70) ^1-maccabees-00-1
+2 Leadership of Judas Maccabeus (3:1 – 9:22) ^1-maccabees-00-2
+3 Leadership of Jonathan (9:23– 12:53) ^1-maccabees-00-3
+4 Leadership of Simon (13:1– 16:24) ^1-maccabees-00-4
 
 ---
 

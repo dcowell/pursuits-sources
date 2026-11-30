@@ -68,9 +68,7 @@ description: Acts of the Apostles, Chapter 10
 
 22 They answered, “Cornelius, a centurion, an upright and God-fearing man, respected by the whole Jewish nation, was directed by a holy angel to summon you to his house and to hear what you have to say.” ^acts-of-the-apostles-10-22
 
-23 So he invited them in and showed them hospitality. ^acts-of-the-apostles-10-23
-
-The next day he got up and went with them, and some of the brothers from Joppa went with him.
+23 So he invited them in and showed them hospitality.<br>The next day he got up and went with them, and some of the brothers from Joppa went with him. ^acts-of-the-apostles-10-23
 
 24 On the following day he entered Caesarea. Cornelius was expecting them and had called together his relatives and close friends. ^acts-of-the-apostles-10-24
 

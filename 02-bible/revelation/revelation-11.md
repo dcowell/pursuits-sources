@@ -56,29 +56,9 @@ description: Revelation, Chapter 11
 
 16 The twenty-four elders who sat on their thrones before God prostrated themselves and worshiped God ^revelation-11-16
 
-17 and said: ^revelation-11-17
+17 and said:<br>“We give thanks to you, Lord God almighty,<br>who are and who were.<br>For you have assumed your great power<br>and have established your reign. ^revelation-11-17
 
-“We give thanks to you, Lord God almighty,
-
-who are and who were.
-
-For you have assumed your great power
-
-and have established your reign.
-
-18 The nations raged, ^revelation-11-18
-
-but your wrath has come,
-
-and the time for the dead to be judged,
-
-and to recompense your servants, the prophets,
-
-and the holy ones and those who fear your name,
-
-the small and the great alike,
-
-and to destroy those who destroy the earth.”
+18 The nations raged,<br>but your wrath has come,<br>and the time for the dead to be judged,<br>and to recompense your servants, the prophets,<br>and the holy ones and those who fear your name,<br>the small and the great alike,<br>and to destroy those who destroy the earth.” ^revelation-11-18
 
 19 Then God’s temple in heaven was opened, and the ark of his covenant could be seen in the temple. There were flashes of lightning, rumblings, and peals of thunder, an earthquake, and a violent hailstorm. ^revelation-11-19
 

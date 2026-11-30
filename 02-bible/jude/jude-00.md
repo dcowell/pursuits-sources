@@ -4,7 +4,7 @@ title: Jude, The Letter of Jude - Introduction
 url: https://bible.usccb.org/bible/jude/0
 aliases:
   - jude-00
-  - Jude, the Letter of Jude - Introduction
+  - Jude, the Letter of Jude  - Introduction
 tags:
   - bible/book
   - bible/jude

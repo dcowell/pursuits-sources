@@ -47,11 +47,7 @@ bible_chapter: "07"
 
 10 When the seven days were over, the waters of the flood came upon the earth. ^genesis-07-10
 
-11 In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month: on that day ^genesis-07-11
-
-All the fountains of the great abyss burst forth,
-
-and the floodgates of the sky were opened.
+11 In the six hundredth year of Noah’s life, in the second month, on the seventeenth day of the month: on that day<br>All the fountains of the great abyss burst forth,<br>and the floodgates of the sky were opened. ^genesis-07-11
 
 12 For forty days and forty nights heavy rain poured down on the earth. ^genesis-07-12
 

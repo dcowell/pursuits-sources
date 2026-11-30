@@ -30,10 +30,9 @@ The book’s honest and blunt appraisal of the human condition provides a health
 
 The Book of Ecclesiastes is divided as follows:
 
-1. Qoheleth’s Investigation of Life ([1:12] – [6:9])
-2. Qoheleth’s Conclusions ([6:10] – [12:14])
-1. No One Can Find Out the Best Way of Acting ([7:1] – [8:17])
-	2. No One Knows the Future ([9:1] – [12:14])
+1 Qoheleth’s Investigation of Life ([1:12] – [6:9]) ^ecclesiastes-00-1
+2 Qoheleth’s Conclusions ([6:10] – [12:14]) ^ecclesiastes-00-2
+1 No One Can Find Out the Best Way of Acting ([7:1] – [8:17])<br>	2. No One Knows the Future ([9:1] – [12:14]) ^ecclesiastes-00-1
 
 # Ecclesiastes – Chapter Index
 

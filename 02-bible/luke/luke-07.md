@@ -80,11 +80,7 @@ description: Luke, Chapter 7
 
 26 Then what did you go out to see? A prophet? Yes, I tell you, and more than a prophet. ^luke-07-26
 
-27 This is the one about whom scripture says: ^luke-07-27
-
-‘Behold, I am sending my messenger ahead of you,
-
-he will prepare your way before you.’
+27 This is the one about whom scripture says:<br>‘Behold, I am sending my messenger ahead of you,<br>he will prepare your way before you.’ ^luke-07-27
 
 28 I tell you, among those born of women, no one is greater than John; yet the least in the kingdom of God is greater than he.” ^luke-07-28
 
@@ -94,11 +90,7 @@ he will prepare your way before you.’
 
 31 “Then to what shall I compare the people of this generation? What are they like? ^luke-07-31
 
-32 They are like children who sit in the marketplace and call to one another, ^luke-07-32
-
-‘We played the flute for you, but you did not dance.
-
-We sang a dirge, but you did not weep.’
+32 They are like children who sit in the marketplace and call to one another,<br>‘We played the flute for you, but you did not dance.<br>We sang a dirge, but you did not weep.’ ^luke-07-32
 
 33 For John the Baptist came neither eating food nor drinking wine, and you said, ‘He is possessed by a demon.’ ^luke-07-33
 

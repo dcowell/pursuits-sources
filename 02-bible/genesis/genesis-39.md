@@ -37,9 +37,7 @@ bible_chapter: "39"
 
 5 From the moment that he put him in charge of his household and all his possessions, the LORD blessed the Egyptian’s house for Joseph’s sake; the LORD’s blessing was on everything he owned, both inside the house and out. ^genesis-39-5
 
-6 Having left everything he owned in Joseph’s charge, he gave no thought, with Joseph there, to anything but the food he ate. ^genesis-39-6
-
-Now Joseph was well-built and handsome.
+6 Having left everything he owned in Joseph’s charge, he gave no thought, with Joseph there, to anything but the food he ate.<br>Now Joseph was well-built and handsome. ^genesis-39-6
 
 7 After a time, his master’s wife looked at him with longing and said, “Lie with me.” ^genesis-39-7
 

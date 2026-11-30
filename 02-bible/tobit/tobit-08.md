@@ -30,39 +30,15 @@ description: Tobit, Chapter 8
 
 4 When Sarah’s parents left the bedroom and closed the door behind them, Tobiah rose from bed and said to his wife, “My sister, come, let us pray and beg our Lord to grant us mercy and protection.” ^tobit-08-4
 
-5 She got up, and they started to pray and beg that they might be protected. He began with these words: ^tobit-08-5
+5 She got up, and they started to pray and beg that they might be protected. He began with these words:<br>“Blessed are you, O God of our ancestors;<br>blessed be your name forever and ever!<br>Let the heavens and all your creation bless you forever. ^tobit-08-5
 
-“Blessed are you, O God of our ancestors;
+6 You made Adam, and you made his wife Eve<br>to be his helper and support;<br>and from these two the human race has come.<br>You said, ‘It is not good for the man to be alone;<br>let us make him a helper like himself.’ ^tobit-08-6
 
-blessed be your name forever and ever!
-
-Let the heavens and all your creation bless you forever.
-
-6 You made Adam, and you made his wife Eve ^tobit-08-6
-
-to be his helper and support;
-
-and from these two the human race has come.
-
-You said, ‘It is not good for the man to be alone;
-
-let us make him a helper like himself.’
-
-7 Now, not with lust, ^tobit-08-7
-
-but with fidelity I take this kinswoman as my wife.
-
-Send down your mercy on me and on her,
-
-and grant that we may grow old together.
-
-Bless us with children.”
+7 Now, not with lust,<br>but with fidelity I take this kinswoman as my wife.<br>Send down your mercy on me and on her,<br>and grant that we may grow old together.<br>Bless us with children.” ^tobit-08-7
 
 8 They said together, “Amen, amen!” ^tobit-08-8
 
-9 Then they went to bed for the night. ^tobit-08-9
-
-But Raguel got up and summoned his servants. They went out with him and dug a grave,
+9 Then they went to bed for the night.<br>But Raguel got up and summoned his servants. They went out with him and dug a grave, ^tobit-08-9
 
 10 for he said, “Perhaps Tobiah will die; then we would be a laughingstock and an object of mockery.” ^tobit-08-10
 
@@ -74,29 +50,11 @@ But Raguel got up and summoned his servants. They went out with him and dug a gr
 
 14 The maid came out and told them that Tobiah was alive, and that nothing was wrong. ^tobit-08-14
 
-15 Then they praised the God of heaven in these words: ^tobit-08-15
+15 Then they praised the God of heaven in these words:<br>“Blessed are you, God, with every pure blessing!<br>Let all your chosen ones bless you forever! ^tobit-08-15
 
-“Blessed are you, God, with every pure blessing!
+16 Blessed are you, for you have made me happy;<br>what I feared did not happen.<br>Rather you have dealt with us<br>according to your abundant mercy. ^tobit-08-16
 
-Let all your chosen ones bless you forever!
-
-16 Blessed are you, for you have made me happy; ^tobit-08-16
-
-what I feared did not happen.
-
-Rather you have dealt with us
-
-according to your abundant mercy.
-
-17 Blessed are you, for you have shown mercy ^tobit-08-17
-
-toward two only children.
-
-Grant them, Master, mercy and protection,
-
-and bring their lives to fulfillment
-
-with happiness and mercy.”
+17 Blessed are you, for you have shown mercy<br>toward two only children.<br>Grant them, Master, mercy and protection,<br>and bring their lives to fulfillment<br>with happiness and mercy.” ^tobit-08-17
 
 18 Then Raguel told his servants to fill in the grave before dawn. ^tobit-08-18
 

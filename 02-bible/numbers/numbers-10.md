@@ -98,15 +98,9 @@ description: Numbers, Chapter 10
 
 34 And the cloud of the LORD was over them by day when they set out from camp. ^numbers-10-34
 
-35 Whenever the ark set out, Moses would say, ^numbers-10-35
+35 Whenever the ark set out, Moses would say,<br>“Arise, O LORD, may your enemies be scattered,<br>and may those who hate you flee before you.” ^numbers-10-35
 
-“Arise, O LORD, may your enemies be scattered,
-
-and may those who hate you flee before you.”
-
-36 And when it came to rest, he would say, ^numbers-10-36
-
-“Bring back, O LORD, the myriads of Israel’s troops!”
+36 And when it came to rest, he would say,<br>“Bring back, O LORD, the myriads of Israel’s troops!” ^numbers-10-36
 
 \* (10:10) When you rejoice: cf. [Dt 16:14]. Festivals: the great annual feasts of the Passover, Pentecost and Booths described in [Lv 23]; [Nm 28] – [29].
 

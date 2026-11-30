@@ -48,13 +48,7 @@ description: Judges, Chapter 14
 
 13 But if you cannot answer it for me, you must give me thirty tunics and thirty sets of garments.” “Propose your riddle,” they responded, “and we will listen to it.” ^judges-14-13
 
-14 So he said to them, ^judges-14-14
-
-“Out of the eater came food,
-
-out of the strong came sweetness.”
-
-For three days they were unable to answer the riddle,
+14 So he said to them,<br>“Out of the eater came food,<br>out of the strong came sweetness.”<br>For three days they were unable to answer the riddle, ^judges-14-14
 
 15 and on the fourth day they said to Samson’s wife, “Trick your husband into solving the riddle for us, or we will burn you and your family. Did you invite us here to reduce us to poverty?” ^judges-14-15
 
@@ -62,17 +56,7 @@ For three days they were unable to answer the riddle,
 
 17 But she wept beside him during the seven days the feast lasted, and on the seventh day, he told her the answer, because she pressed him, and she explained the riddle to her people. ^judges-14-17
 
-18 On the seventh day, before the sun set, the men of the city said to him, ^judges-14-18
-
-“What is sweeter than honey,
-
-what is stronger than a lion?”
-
-He replied to them,
-
-“If you had not plowed with my heifer,
-
-you would not have solved my riddle.”
+18 On the seventh day, before the sun set, the men of the city said to him,<br>“What is sweeter than honey,<br>what is stronger than a lion?”<br>He replied to them,<br>“If you had not plowed with my heifer,<br>you would not have solved my riddle.” ^judges-14-18
 
 19 The spirit of the LORD rushed upon him, and he went down to Ashkelon, where he killed thirty of their men and stripped them; he gave their garments to those who had answered the riddle. Then he went off to his own family in anger, ^judges-14-19
 

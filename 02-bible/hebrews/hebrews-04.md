@@ -26,13 +26,7 @@ description: Hebrews, Chapter 4
 
 2 For in fact we have received the good news just as they did. But the word that they heard did not profit them, for they were not united in faith with those who listened. ^hebrews-04-2
 
-3 For we who believed enter into \[that\] rest, just as he has said: ^hebrews-04-3
-
-“As I swore in my wrath,
-
-‘They shall not enter into my rest,’”
-
-and yet his works were accomplished at the foundation of the world.
+3 For we who believed enter into \[that\] rest, just as he has said:<br>“As I swore in my wrath,<br>‘They shall not enter into my rest,’”<br>and yet his works were accomplished at the foundation of the world. ^hebrews-04-3
 
 4 For he has spoken somewhere about the seventh day in this manner, “And God rested on the seventh day from all his works”; ^hebrews-04-4
 
@@ -40,11 +34,7 @@ and yet his works were accomplished at the foundation of the world.
 
 6 Therefore, since it remains that some will enter into it, and those who formerly received the good news did not enter because of disobedience, ^hebrews-04-6
 
-7 he once more set a day, “today,” when long afterwards he spoke through David, as already quoted: ^hebrews-04-7
-
-“Oh, that today you would hear his voice:
-
-‘Harden not your hearts.’”
+7 he once more set a day, “today,” when long afterwards he spoke through David, as already quoted:<br>“Oh, that today you would hear his voice:<br>‘Harden not your hearts.’” ^hebrews-04-7
 
 8 Now if Joshua had given them rest, he would not have spoken afterwards of another day. ^hebrews-04-8
 

@@ -28,17 +28,9 @@ description: Hebrews, Chapter 5
 
 4 No one takes this honor upon himself but only when called by God, just as Aaron was. ^hebrews-05-4
 
-5 In the same way, it was not Christ who glorified himself in becoming high priest, but rather the one who said to him: ^hebrews-05-5
+5 In the same way, it was not Christ who glorified himself in becoming high priest, but rather the one who said to him:<br>“You are my son;<br>this day I have begotten you”; ^hebrews-05-5
 
-“You are my son;
-
-this day I have begotten you”;
-
-6 just as he says in another place: ^hebrews-05-6
-
-“You are a priest forever
-
-according to the order of Melchizedek.”
+6 just as he says in another place:<br>“You are a priest forever<br>according to the order of Melchizedek.” ^hebrews-05-6
 
 7 In the days when he was in the flesh, he offered prayers and supplications with loud cries and tears to the one who was able to save him from death, and he was heard because of his reverence. ^hebrews-05-7
 

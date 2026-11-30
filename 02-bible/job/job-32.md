@@ -32,81 +32,39 @@ description: Job, Chapter 32
 
 5 When, however, Elihu saw that there was no reply in the mouths of the three men, his wrath was inflamed. ^job-32-5
 
-6 So Elihu, son of Barachel the Buzite, answered and said: ^job-32-6
+6 So Elihu, son of Barachel the Buzite, answered and said:<br>I am young and you are very old;<br>therefore I held back and was afraid<br>to declare to you my knowledge. ^job-32-6
 
-I am young and you are very old;
+7 I thought, days should speak,<br>and many years teach wisdom! ^job-32-7
 
-therefore I held back and was afraid
+8 But there is a spirit in human beings,<br>the breath of the Almighty, that gives them understanding. ^job-32-8
 
-to declare to you my knowledge.
+9 It is not those of many days who are wise,<br>nor the aged who understand the right. ^job-32-9
 
-7 I thought, days should speak, ^job-32-7
+10 Therefore I say, listen to me;<br>I also will declare my knowledge! ^job-32-10
 
-and many years teach wisdom!
+11 Behold, I have waited for your words,<br>have given ear to your arguments,<br>as you searched out what to say. ^job-32-11
 
-8 But there is a spirit in human beings, ^job-32-8
+12 Yes, I followed you attentively:<br>And look, none of you has convicted Job,<br>not one could refute his statements. ^job-32-12
 
-the breath of the Almighty, that gives them understanding.
+13 So do not say, “We have met wisdom;<br>God can vanquish him but no mortal!” ^job-32-13
 
-9 It is not those of many days who are wise, ^job-32-9
+14 For had he addressed his words to me,<br>I would not then have answered him with your words. ^job-32-14
 
-nor the aged who understand the right.
+15 They are dismayed, they make no more reply;<br>words fail them. ^job-32-15
 
-10 Therefore I say, listen to me; ^job-32-10
+16 Must I wait? Now that they speak no more,<br>and have ceased to make reply, ^job-32-16
 
-I also will declare my knowledge!
+17 I too will speak my part;<br>I also will declare my knowledge! ^job-32-17
 
-11 Behold, I have waited for your words, ^job-32-11
+18 For I am full of words;<br>the spirit within me compels me. ^job-32-18
 
-have given ear to your arguments,
+19 My belly is like unopened wine,<br>like wineskins ready to burst. ^job-32-19
 
-as you searched out what to say.
+20 Let me speak and obtain relief;<br>let me open my lips, and reply. ^job-32-20
 
-12 Yes, I followed you attentively: ^job-32-12
+21 I would not be partial to anyone,<br>nor give flattering titles to any. ^job-32-21
 
-And look, none of you has convicted Job,
-
-not one could refute his statements.
-
-13 So do not say, “We have met wisdom; ^job-32-13
-
-God can vanquish him but no mortal!”
-
-14 For had he addressed his words to me, ^job-32-14
-
-I would not then have answered him with your words.
-
-15 They are dismayed, they make no more reply; ^job-32-15
-
-words fail them.
-
-16 Must I wait? Now that they speak no more, ^job-32-16
-
-and have ceased to make reply,
-
-17 I too will speak my part; ^job-32-17
-
-I also will declare my knowledge!
-
-18 For I am full of words; ^job-32-18
-
-the spirit within me compels me.
-
-19 My belly is like unopened wine, ^job-32-19
-
-like wineskins ready to burst.
-
-20 Let me speak and obtain relief; ^job-32-20
-
-let me open my lips, and reply.
-
-21 I would not be partial to anyone, ^job-32-21
-
-nor give flattering titles to any.
-
-22 For I know nothing of flattery; ^job-32-22
-
-if I did, my Maker would soon take me away.
+22 For I know nothing of flattery;<br>if I did, my Maker would soon take me away. ^job-32-22
 
 \* (32:2) Elihu means “My God is he.” This speaker was from Buz, which, according to [Jer 25:23], was near Tema and Dedan. A young man, he impetuously and impatiently upbraids Job for his boldness toward God, and the three friends for not successfully answering Job. He undertakes to defend God’s absolute justice and to explain more clearly why there is suffering. While fundamentally his position is the same as that of the three friends, he locates the place of suffering in the divine plan. Because Elihu’s four speeches ([32:6] – [33:33]; [34:2] – [37]; [35:2] – [16]; [36:2] – [37:24]) repeat the substance of the earlier arguments of the three friends and also anticipate the content of the divine speeches (chaps. [39] – [41]), many scholars consider them a later addition to the book.
 

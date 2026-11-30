@@ -24,73 +24,25 @@ description: Revelation, Chapter 18
 
 1 After this I saw another angel coming down from heaven, having great authority, and the earth became illumined by his splendor. ^revelation-18-1
 
-2 He cried out in a mighty voice: ^revelation-18-2
-
-“Fallen, fallen is Babylon the great.
-
-She has become a haunt for demons.
-
-She is a cage for every unclean spirit,
-
-a cage for every unclean bird,
+2 He cried out in a mighty voice:<br>“Fallen, fallen is Babylon the great.<br>She has become a haunt for demons.<br>She is a cage for every unclean spirit,<br>a cage for every unclean bird, ^revelation-18-2
 
 \[a cage for every unclean\] and disgusting \[beast\].
 
-3 For all the nations have drunk ^revelation-18-3
+3 For all the nations have drunk<br>the wine of her licentious passion.<br>The kings of the earth had intercourse with her,<br>and the merchants of the earth grew rich from her drive for luxury.” ^revelation-18-3
 
-the wine of her licentious passion.
+4 Then I heard another voice from heaven say:<br>“Depart from her, my people,<br>so as not to take part in her sins<br>and receive a share in her plagues, ^revelation-18-4
 
-The kings of the earth had intercourse with her,
+5 for her sins are piled up to the sky,<br>and God remembers her crimes. ^revelation-18-5
 
-and the merchants of the earth grew rich from her drive for luxury.”
+6 Pay her back as she has paid others.<br>Pay her back double for her deeds.<br>Into her cup pour double what she poured. ^revelation-18-6
 
-4 Then I heard another voice from heaven say: ^revelation-18-4
+7 To the measure of her boasting and wantonness<br>repay her in torment and grief;<br>for she said to herself,<br>‘I sit enthroned as queen;<br>I am no widow,<br>and I will never know grief.’ ^revelation-18-7
 
-“Depart from her, my people,
-
-so as not to take part in her sins
-
-and receive a share in her plagues,
-
-5 for her sins are piled up to the sky, ^revelation-18-5
-
-and God remembers her crimes.
-
-6 Pay her back as she has paid others. ^revelation-18-6
-
-Pay her back double for her deeds.
-
-Into her cup pour double what she poured.
-
-7 To the measure of her boasting and wantonness ^revelation-18-7
-
-repay her in torment and grief;
-
-for she said to herself,
-
-‘I sit enthroned as queen;
-
-I am no widow,
-
-and I will never know grief.’
-
-8 Therefore, her plagues will come in one day, ^revelation-18-8
-
-pestilence, grief, and famine;
-
-she will be consumed by fire.
-
-For mighty is the Lord God who judges her.”
+8 Therefore, her plagues will come in one day,<br>pestilence, grief, and famine;<br>she will be consumed by fire.<br>For mighty is the Lord God who judges her.” ^revelation-18-8
 
 9 The kings of the earth who had intercourse with her in their wantonness will weep and mourn over her when they see the smoke of her pyre. ^revelation-18-9
 
-10 They will keep their distance for fear of the torment inflicted on her, and they will say: ^revelation-18-10
-
-“Alas, alas, great city,
-
-Babylon, mighty city.
-
-In one hour your judgment has come.”
+10 They will keep their distance for fear of the torment inflicted on her, and they will say:<br>“Alas, alas, great city,<br>Babylon, mighty city.<br>In one hour your judgment has come.” ^revelation-18-10
 
 11 The merchants of the earth will weep and mourn for her, because there will be no more markets for their cargo: ^revelation-18-11
 
@@ -98,81 +50,27 @@ In one hour your judgment has come.”
 
 13 cinnamon, spice, incense, myrrh, and frankincense; wine, olive oil, fine flour, and wheat; cattle and sheep, horses and chariots, and slaves, that is, human beings. ^revelation-18-13
 
-14 “The fruit you craved ^revelation-18-14
-
-has left you.
-
-All your luxury and splendor are gone,
-
-never again will one find them.”
+14 “The fruit you craved<br>has left you.<br>All your luxury and splendor are gone,<br>never again will one find them.” ^revelation-18-14
 
 15 The merchants who deal in these goods, who grew rich from her, will keep their distance for fear of the torment inflicted on her. Weeping and mourning, ^revelation-18-15
 
-16 they cry out: ^revelation-18-16
+16 they cry out:<br>“Alas, alas, great city,<br>wearing fine linen, purple and scarlet,<br>adorned \[in\] gold, precious stones, and pearls. ^revelation-18-16
 
-“Alas, alas, great city,
-
-wearing fine linen, purple and scarlet,
-
-adorned \[in\] gold, precious stones, and pearls.
-
-17 In one hour this great wealth has been ruined.” ^revelation-18-17
-
-Every captain of a ship, every traveler at sea, sailors, and seafaring merchants stood at a distance
+17 In one hour this great wealth has been ruined.”<br>Every captain of a ship, every traveler at sea, sailors, and seafaring merchants stood at a distance ^revelation-18-17
 
 18 and cried out when they saw the smoke of her pyre, “What city could compare with the great city?” ^revelation-18-18
 
-19 They threw dust on their heads and cried out, weeping and mourning: ^revelation-18-19
+19 They threw dust on their heads and cried out, weeping and mourning:<br>“Alas, alas, great city,<br>in which all who had ships at sea<br>grew rich from her wealth.<br>In one hour she has been ruined. ^revelation-18-19
 
-“Alas, alas, great city,
+20 Rejoice over her, heaven,<br>you holy ones, apostles, and prophets.<br>For God has judged your case against her.” ^revelation-18-20
 
-in which all who had ships at sea
+21 A mighty angel picked up a stone like a huge millstone and threw it into the sea and said:<br>“With such force will Babylon the great city be thrown down,<br>and will never be found again. ^revelation-18-21
 
-grew rich from her wealth.
+22 No melodies of harpists and musicians,<br>flutists and trumpeters,<br>will ever be heard in you again.<br>No craftsmen in any trade<br>will ever be found in you again.<br>No sound of the millstone<br>will ever be heard in you again. ^revelation-18-22
 
-In one hour she has been ruined.
+23 No light from a lamp<br>will ever be seen in you again.<br>No voices of bride and groom<br>will ever be heard in you again.<br>Because your merchants were the great ones of the world,<br>all nations were led astray by your magic potion. ^revelation-18-23
 
-20 Rejoice over her, heaven, ^revelation-18-20
-
-you holy ones, apostles, and prophets.
-
-For God has judged your case against her.”
-
-21 A mighty angel picked up a stone like a huge millstone and threw it into the sea and said: ^revelation-18-21
-
-“With such force will Babylon the great city be thrown down,
-
-and will never be found again.
-
-22 No melodies of harpists and musicians, ^revelation-18-22
-
-flutists and trumpeters,
-
-will ever be heard in you again.
-
-No craftsmen in any trade
-
-will ever be found in you again.
-
-No sound of the millstone
-
-will ever be heard in you again.
-
-23 No light from a lamp ^revelation-18-23
-
-will ever be seen in you again.
-
-No voices of bride and groom
-
-will ever be heard in you again.
-
-Because your merchants were the great ones of the world,
-
-all nations were led astray by your magic potion.
-
-24 In her was found the blood of prophets and holy ones ^revelation-18-24
-
-and all who have been slain on the earth.”
+24 In her was found the blood of prophets and holy ones<br>and all who have been slain on the earth.” ^revelation-18-24
 
 \* (18:1] – [19:4) A stirring dirge over the fall of Babylon-Rome. The perspective is prophetic, as if the fall of Rome had already taken place. The imagery here, as elsewhere in this book, is not to be taken literally. The vindictiveness of some of the language, borrowed from the scathing Old Testament prophecies against Babylon, Tyre, and Nineveh ([Is 23]; [24]; [27]; [Jer 50] – [51]; [Ez 26] – [27]), is meant to portray symbolically the inexorable demands of God’s holiness and justice; cf. Introduction. The section concludes with a joyous canticle on the future glory of heaven.
 

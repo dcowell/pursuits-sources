@@ -24,151 +24,41 @@ description: Ezekiel, Chapter 30
 
 1 The word of the LORD came to me: ^ezekiel-30-1
 
-2 Son of man, prophesy and say: Thus says the Lord G OD: ^ezekiel-30-2
+2 Son of man, prophesy and say: Thus says the Lord G OD:<br>Wail: “Alas the day!” ^ezekiel-30-2
 
-Wail: “Alas the day!”
+3 Yes, a day approaches,<br>a day of the Lord approaches:<br>A day of dark cloud,<br>a time appointed for the nations. ^ezekiel-30-3
 
-3 Yes, a day approaches, ^ezekiel-30-3
+4 A sword will come against Egypt,<br>there will be anguish in Ethiopia,<br>When the slain fall in Egypt<br>when its hordes are seized,<br>its foundations razed. ^ezekiel-30-4
 
-a day of the Lord approaches:
+5 Ethiopia, Put, and Lud,<br>all the mixed rabble and Kub,<br>and the people of allied lands<br>shall fall by the sword with them. ^ezekiel-30-5
 
-A day of dark cloud,
+6 Thus says the LORD:<br>The pillars of Egypt shall fall,<br>and its proud strength sink;<br>From Migdol to Syene,<br>its people will fall by the sword—<br>oracle of the Lord G OD. ^ezekiel-30-6
 
-a time appointed for the nations.
+7 It shall be the most desolate<br>among desolate lands,<br>Its cities the most ruined<br>among ruined cities. ^ezekiel-30-7
 
-4 A sword will come against Egypt, ^ezekiel-30-4
+8 They shall know that I am the LORD,<br>when I set fire to Egypt,<br>and all its allies are shattered. ^ezekiel-30-8
 
-there will be anguish in Ethiopia,
+9 On that day, messengers from me<br>will go forth in ships<br>to terrorize confident Ethiopia.<br>Anguish will be among them<br>on Egypt’s day—it is certainly coming! ^ezekiel-30-9
 
-When the slain fall in Egypt
+10 Thus says the Lord G OD:<br>I will put an end to Egypt’s hordes<br>by the hand of Nebuchadnezzar, king of Babylon: ^ezekiel-30-10
 
-when its hordes are seized,
+11 He and his army with him,<br>the most ruthless of nations,<br>will be brought in to devastate the land.<br>They will draw their swords against Egypt<br>and fill the land with the slain. ^ezekiel-30-11
 
-its foundations razed.
+12 Then I will dry up the streams of the Nile,<br>and sell the land into evil hands;<br>By the hand of foreigners I will devastate<br>the land and everything in it.<br>I, the LORD, have spoken. ^ezekiel-30-12
 
-5 Ethiopia, Put, and Lud, ^ezekiel-30-5
+13 Thus says the Lord G OD:<br>I will destroy idols,<br>and put an end to images in Memphis.<br>There will never again be a prince<br>over the land of Egypt.<br>Instead, I will spread fear<br>throughout the land of Egypt. ^ezekiel-30-13
 
-all the mixed rabble and Kub,
+14 I will devastate Pathros,<br>set fire to Zoan,<br>and execute judgment against Thebes. ^ezekiel-30-14
 
-and the people of allied lands
+15 I will pour out my wrath on Pelusium,<br>the fortress of Egypt,<br>and cut off the troops of Thebes. ^ezekiel-30-15
 
-shall fall by the sword with them.
+16 I will set fire to Egypt;<br>Pelusium will writhe in anguish,<br>Thebes will be breached,<br>and Memphis besieged in daylight. ^ezekiel-30-16
 
-6 Thus says the LORD: ^ezekiel-30-6
+17 The warriors of On and Pi-beseth<br>will fall by the sword,<br>the cities taken captive. ^ezekiel-30-17
 
-The pillars of Egypt shall fall,
+18 In Tahpanhes, the day will turn dark<br>when I break the scepter of Egypt there<br>and put an end to its proud strength.<br>Dark clouds will cover it,<br>and its women will go into captivity. ^ezekiel-30-18
 
-and its proud strength sink;
-
-From Migdol to Syene,
-
-its people will fall by the sword—
-
-oracle of the Lord G OD.
-
-7 It shall be the most desolate ^ezekiel-30-7
-
-among desolate lands,
-
-Its cities the most ruined
-
-among ruined cities.
-
-8 They shall know that I am the LORD, ^ezekiel-30-8
-
-when I set fire to Egypt,
-
-and all its allies are shattered.
-
-9 On that day, messengers from me ^ezekiel-30-9
-
-will go forth in ships
-
-to terrorize confident Ethiopia.
-
-Anguish will be among them
-
-on Egypt’s day—it is certainly coming!
-
-10 Thus says the Lord G OD: ^ezekiel-30-10
-
-I will put an end to Egypt’s hordes
-
-by the hand of Nebuchadnezzar, king of Babylon:
-
-11 He and his army with him, ^ezekiel-30-11
-
-the most ruthless of nations,
-
-will be brought in to devastate the land.
-
-They will draw their swords against Egypt
-
-and fill the land with the slain.
-
-12 Then I will dry up the streams of the Nile, ^ezekiel-30-12
-
-and sell the land into evil hands;
-
-By the hand of foreigners I will devastate
-
-the land and everything in it.
-
-I, the LORD, have spoken.
-
-13 Thus says the Lord G OD: ^ezekiel-30-13
-
-I will destroy idols,
-
-and put an end to images in Memphis.
-
-There will never again be a prince
-
-over the land of Egypt.
-
-Instead, I will spread fear
-
-throughout the land of Egypt.
-
-14 I will devastate Pathros, ^ezekiel-30-14
-
-set fire to Zoan,
-
-and execute judgment against Thebes.
-
-15 I will pour out my wrath on Pelusium, ^ezekiel-30-15
-
-the fortress of Egypt,
-
-and cut off the troops of Thebes.
-
-16 I will set fire to Egypt; ^ezekiel-30-16
-
-Pelusium will writhe in anguish,
-
-Thebes will be breached,
-
-and Memphis besieged in daylight.
-
-17 The warriors of On and Pi-beseth ^ezekiel-30-17
-
-will fall by the sword,
-
-the cities taken captive.
-
-18 In Tahpanhes, the day will turn dark ^ezekiel-30-18
-
-when I break the scepter of Egypt there
-
-and put an end to its proud strength.
-
-Dark clouds will cover it,
-
-and its women will go into captivity.
-
-19 I will execute judgment against Egypt ^ezekiel-30-19
-
-that they may know that I am the LORD.
+19 I will execute judgment against Egypt<br>that they may know that I am the LORD. ^ezekiel-30-19
 
 **Pharaoh’s Broken Arm.**
 

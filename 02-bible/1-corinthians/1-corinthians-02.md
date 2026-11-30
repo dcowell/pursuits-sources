@@ -38,14 +38,9 @@ description: 1 Corinthians, Chapter 2
 
 8 and which none of the rulers of this age knew; for if they had known it, they would not have crucified the Lord of glory. ^1-corinthians-02-8
 
-9 But as it is written: ^1-corinthians-02-9
-“What eye has not seen, and ear has not heard,
-and what has not entered the human heart,
-what God has prepared for those who love him,”
+9 But as it is written:<br>“What eye has not seen, and ear has not heard,<br>and what has not entered the human heart,<br>what God has prepared for those who love him,” ^1-corinthians-02-9
 
-10 this God has revealed to us through the Spirit. ^1-corinthians-02-10
-
-For the Spirit scrutinizes everything, even the depths of God.
+10 this God has revealed to us through the Spirit.<br>For the Spirit scrutinizes everything, even the depths of God. ^1-corinthians-02-10
 
 11 Among human beings, who knows what pertains to a person except the spirit of the person that is within? Similarly, no one knows what pertains to God except the Spirit of God. ^1-corinthians-02-11
 

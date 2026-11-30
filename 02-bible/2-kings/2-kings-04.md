@@ -58,9 +58,7 @@ description: 2 Kings, Chapter 4
 
 17 Yet the woman conceived, and by the same time the following year she had given birth to a son, as Elisha had promised; ^2-kings-04-17
 
-18 and the child grew up healthy. ^2-kings-04-18
-
-One day the boy went out to his father among the reapers.
+18 and the child grew up healthy.<br>One day the boy went out to his father among the reapers. ^2-kings-04-18
 
 19 He said to his father, “My head! My head!” And his father said to the servant, “Carry him to his mother.” ^2-kings-04-19
 

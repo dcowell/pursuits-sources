@@ -40,15 +40,9 @@ description: Mark, Chapter 12
 
 9 What \[then\] will the owner of the vineyard do? He will come, put the tenants to death, and give the vineyard to others. ^mark-12-9
 
-10 Have you not read this scripture passage: ^mark-12-10
+10 Have you not read this scripture passage:<br>‘The stone that the builders rejected<br>has become the cornerstone; ^mark-12-10
 
-‘The stone that the builders rejected
-
-has become the cornerstone;
-
-11 by the Lord has this been done, ^mark-12-11
-
-and it is wonderful in our eyes’?”
+11 by the Lord has this been done,<br>and it is wonderful in our eyes’?” ^mark-12-11
 
 12 They were seeking to arrest him, but they feared the crowd, for they realized that he had addressed the parable to them. So they left him and went away. ^mark-12-12
 
@@ -106,13 +100,7 @@ and it is wonderful in our eyes’?”
 
 35 As Jesus was teaching in the temple area he said, “How do the scribes claim that the Messiah is the son of David? ^mark-12-35
 
-36 David himself, inspired by the holy Spirit, said: ^mark-12-36
-
-‘The Lord said to my lord,
-
-“Sit at my right hand
-
-until I place your enemies under your feet.”’
+36 David himself, inspired by the holy Spirit, said:<br>‘The Lord said to my lord,<br>“Sit at my right hand<br>until I place your enemies under your feet.”’ ^mark-12-36
 
 37 David himself calls him ‘lord’; so how is he his son?” \[The\] great crowd heard this with delight. ^mark-12-37
 

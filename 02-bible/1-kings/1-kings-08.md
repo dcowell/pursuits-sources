@@ -44,13 +44,9 @@ description: 1 Kings, Chapter 8
 
 11 so that the priests could no longer minister because of the cloud, since the glory of the LORD had filled the house of the LORD. ^1-kings-08-11
 
-12 Then Solomon said, ^1-kings-08-12
+12 Then Solomon said,<br>“The LORD intends to dwell in the dark cloud; ^1-kings-08-12
 
-“The LORD intends to dwell in the dark cloud;
-
-13 I have indeed built you a princely house, ^1-kings-08-13
-
-the base for your enthronement forever.”
+13 I have indeed built you a princely house,<br>the base for your enthronement forever.” ^1-kings-08-13
 
 14 The king turned and blessed the whole assembly of Israel, while the whole assembly of Israel stood. ^1-kings-08-14
 

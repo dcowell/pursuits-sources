@@ -46,8 +46,7 @@ description: 1 Chronicles, Chapter 11
 
 10 These were David’s chief warriors who, together with all Israel, supported him in his reign in order to make him king, according to the LORD’s word concerning Israel. ^1-chronicles-11-10
 
-11 Here is the list of David’s warriors: ^1-chronicles-11-11
-Ishbaal, the son of Hachamoni, chief of the Three. He brandished his spear over three hundred, whom he had slain in a single encounter.
+11 Here is the list of David’s warriors:<br>Ishbaal, the son of Hachamoni, chief of the Three. He brandished his spear over three hundred, whom he had slain in a single encounter. ^1-chronicles-11-11
 
 12 Next to him was Eleazar, the son of Dodo the Ahohite, one of the Three warriors. ^1-chronicles-11-12
 
@@ -98,7 +97,7 @@ Ishbaal, the son of Hachamoni, chief of the Three. He brandished his spear over 
 
 34 Jashen the Gunite; Jonathan, son of Shagee the Hararite; ^1-chronicles-11-34
 
-35 Ahiam, son of Sachar the Hararite; Elipheleth, son of  ^1-chronicles-11-35
+35 Ahiam, son of Sachar the Hararite; Elipheleth, son of ^1-chronicles-11-35
 
 36 Ahasbai, from Beth-maacah; Ahijah, from Gilo; ^1-chronicles-11-36
 

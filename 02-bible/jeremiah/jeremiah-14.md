@@ -24,79 +24,23 @@ description: Jeremiah, Chapter 14
 
 1 The word of the LORD that came to Jeremiah concerning the drought: ^jeremiah-14-1
 
-2 Judah mourns, ^jeremiah-14-2
+2 Judah mourns,<br>her gates are lifeless;<br>They are bowed to the ground,<br>and the outcry of Jerusalem goes up. ^jeremiah-14-2
 
-her gates are lifeless;
+3 The nobles send their servants for water,<br>but when they come to the cisterns<br>They find no water<br>and return with empty jars.<br>Confounded, despairing, they cover their heads ^jeremiah-14-3
 
-They are bowed to the ground,
+4 because of the ruined soil;<br>Because there is no rain in the land<br>the farmers are confounded, they cover their heads. ^jeremiah-14-4
 
-and the outcry of Jerusalem goes up.
+5 Even the doe in the field deserts her young<br>because there is no grass. ^jeremiah-14-5
 
-3 The nobles send their servants for water, ^jeremiah-14-3
+6 The wild donkeys stand on the bare heights,<br>gasping for breath like jackals;<br>Their eyes grow dim;<br>there is no grass. ^jeremiah-14-6
 
-but when they come to the cisterns
+7 Even though our crimes bear witness against us,<br>act, LORD, for your name’s sake—<br>Even though our rebellions are many,<br>and we have sinned against you. ^jeremiah-14-7
 
-They find no water
+8 Hope of Israel, LORD,<br>our savior in time of need!<br>Why should you be a stranger in the land,<br>like a traveler stopping only for a night? ^jeremiah-14-8
 
-and return with empty jars.
+9 Why are you like someone bewildered,<br>a champion who cannot save?<br>You are in our midst, LORD,<br>your name we bear:<br>do not forsake us! ^jeremiah-14-9
 
-Confounded, despairing, they cover their heads
-
-4 because of the ruined soil; ^jeremiah-14-4
-
-Because there is no rain in the land
-
-the farmers are confounded, they cover their heads.
-
-5 Even the doe in the field deserts her young ^jeremiah-14-5
-
-because there is no grass.
-
-6 The wild donkeys stand on the bare heights, ^jeremiah-14-6
-
-gasping for breath like jackals;
-
-Their eyes grow dim;
-
-there is no grass.
-
-7 Even though our crimes bear witness against us, ^jeremiah-14-7
-
-act, LORD, for your name’s sake—
-
-Even though our rebellions are many,
-
-and we have sinned against you.
-
-8 Hope of Israel, LORD, ^jeremiah-14-8
-
-our savior in time of need!
-
-Why should you be a stranger in the land,
-
-like a traveler stopping only for a night?
-
-9 Why are you like someone bewildered, ^jeremiah-14-9
-
-a champion who cannot save?
-
-You are in our midst, LORD,
-
-your name we bear:
-
-do not forsake us!
-
-10 Thus says the LORD about this people: ^jeremiah-14-10
-
-They so love to wander
-
-that they cannot restrain their feet.
-
-The LORD takes no pleasure in them;
-
-now he remembers their guilt,
-
-and will punish their sins.
+10 Thus says the LORD about this people:<br>They so love to wander<br>that they cannot restrain their feet.<br>The LORD takes no pleasure in them;<br>now he remembers their guilt,<br>and will punish their sins. ^jeremiah-14-10
 
 11 Then the LORD said to me: Do not intercede for the well-being of this people. ^jeremiah-14-11
 
@@ -110,63 +54,17 @@ and will punish their sins.
 
 16 The people to whom they prophesy shall be thrown out into the streets of Jerusalem because of famine and the sword. No one shall bury them, their wives, their sons, or their daughters, for I will pour out upon them their own wickedness. ^jeremiah-14-16
 
-17 Speak to them this word: ^jeremiah-14-17
+17 Speak to them this word:<br>Let my eyes stream with tears<br>night and day, without rest,<br>Over the great destruction which overwhelms<br>the virgin daughter of my people,<br>over her incurable wound. ^jeremiah-14-17
 
-Let my eyes stream with tears
+18 If I walk out into the field,<br>look! those slain by the sword;<br>If I enter the city,<br>look! victims of famine.<br>Both prophet and priest ply their trade<br>in a land they do not know. ^jeremiah-14-18
 
-night and day, without rest,
+19 Have you really cast Judah off?<br>Is Zion loathsome to you?<br>Why have you struck us a blow<br>that cannot be healed?<br>We wait for peace, to no avail;<br>for a time of healing, but terror comes instead. ^jeremiah-14-19
 
-Over the great destruction which overwhelms
+20 We recognize our wickedness, LORD,<br>the guilt of our ancestors:<br>we have sinned against you. ^jeremiah-14-20
 
-the virgin daughter of my people,
+21 Do not reject us, for your name’s sake,<br>do not disgrace your glorious throne.<br>Remember! Do not break your covenant with us. ^jeremiah-14-21
 
-over her incurable wound.
-
-18 If I walk out into the field, ^jeremiah-14-18
-
-look! those slain by the sword;
-
-If I enter the city,
-
-look! victims of famine.
-
-Both prophet and priest ply their trade
-
-in a land they do not know.
-
-19 Have you really cast Judah off? ^jeremiah-14-19
-
-Is Zion loathsome to you?
-
-Why have you struck us a blow
-
-that cannot be healed?
-
-We wait for peace, to no avail;
-
-for a time of healing, but terror comes instead.
-
-20 We recognize our wickedness, LORD, ^jeremiah-14-20
-
-the guilt of our ancestors:
-
-we have sinned against you.
-
-21 Do not reject us, for your name’s sake, ^jeremiah-14-21
-
-do not disgrace your glorious throne.
-
-Remember! Do not break your covenant with us.
-
-22 Among the idols of the nations are there any that give rain? ^jeremiah-14-22
-
-Or can the mere heavens send showers?
-
-Is it not you, LORD,
-
-our God, to whom we look?
-
-You alone do all these things.
+22 Among the idols of the nations are there any that give rain?<br>Or can the mere heavens send showers?<br>Is it not you, LORD,<br>our God, to whom we look?<br>You alone do all these things. ^jeremiah-14-22
 
 a. (14:1) [Lv 26:19] – [20].
 

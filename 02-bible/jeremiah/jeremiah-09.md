@@ -22,97 +22,29 @@ description: Jeremiah, Chapter 9
 
 ### The Corruption of the People
 
-1 Oh, that I had in the wilderness ^jeremiah-09-1
+1 Oh, that I had in the wilderness<br>a travelers’ lodging!<br>That I might leave my people<br>and depart from them.<br>They are all adulterers,<br>a band of traitors. ^jeremiah-09-1
 
-a travelers’ lodging!
+2 They ready their tongues like a drawn bow;<br>with lying, and not with truth,<br>they are powerful in the land.<br>They go from evil to evil,<br>and me they do not know—oracle of the LORD. ^jeremiah-09-2
 
-That I might leave my people
+3 Be on your guard, everyone against his neighbor;<br>put no trust in any brother.<br>Every brother imitates Jacob, the supplanter,<br>every neighbor is guilty of slander. ^jeremiah-09-3
 
-and depart from them.
+4 Each one deceives the other,<br>no one speaks the truth.<br>They have accustomed their tongues to lying,<br>they are perverse and cannot repent. ^jeremiah-09-4
 
-They are all adulterers,
+5 Violence upon violence,<br>deceit upon deceit:<br>They refuse to know me—<br>oracle of the LORD. ^jeremiah-09-5
 
-a band of traitors.
+6 Therefore, thus says the LORD of hosts:<br>I will refine them and test them;<br>how else should I deal with the daughter of my people? ^jeremiah-09-6
 
-2 They ready their tongues like a drawn bow; ^jeremiah-09-2
+7 A murderous arrow is their tongue,<br>their mouths utter deceit;<br>They speak peaceably with their neighbors,<br>but in their hearts they lay an ambush! ^jeremiah-09-7
 
-with lying, and not with truth,
-
-they are powerful in the land.
-
-They go from evil to evil,
-
-and me they do not know—oracle of the LORD.
-
-3 Be on your guard, everyone against his neighbor; ^jeremiah-09-3
-
-put no trust in any brother.
-
-Every brother imitates Jacob, the supplanter,
-
-every neighbor is guilty of slander.
-
-4 Each one deceives the other, ^jeremiah-09-4
-
-no one speaks the truth.
-
-They have accustomed their tongues to lying,
-
-they are perverse and cannot repent.
-
-5 Violence upon violence, ^jeremiah-09-5
-
-deceit upon deceit:
-
-They refuse to know me—
-
-oracle of the LORD.
-
-6 Therefore, thus says the LORD of hosts: ^jeremiah-09-6
-
-I will refine them and test them;
-
-how else should I deal with the daughter of my people?
-
-7 A murderous arrow is their tongue, ^jeremiah-09-7
-
-their mouths utter deceit;
-
-They speak peaceably with their neighbors,
-
-but in their hearts they lay an ambush!
-
-8 Should I not punish them for these deeds—oracle of the LORD; ^jeremiah-09-8
-
-on a nation such as this should I not take vengeance?
+8 Should I not punish them for these deeds—oracle of the LORD;<br>on a nation such as this should I not take vengeance? ^jeremiah-09-8
 
 ### Dirge over the Ravaged Land
 
-9 Over the mountains I shall break out in cries of lamentation, ^jeremiah-09-9
+9 Over the mountains I shall break out in cries of lamentation,<br>over the pastures in the wilderness, in a dirge:<br>They are scorched, and no one crosses them,<br>no sound of lowing cattle;<br>Birds of the air as well as beasts,<br>all have fled and are gone. ^jeremiah-09-9
 
-over the pastures in the wilderness, in a dirge:
+10 I will turn Jerusalem into a heap of ruins,<br>a haunt of jackals;<br>The cities of Judah I will make a waste,<br>where no one dwells. ^jeremiah-09-10
 
-They are scorched, and no one crosses them,
-
-no sound of lowing cattle;
-
-Birds of the air as well as beasts,
-
-all have fled and are gone.
-
-10 I will turn Jerusalem into a heap of ruins, ^jeremiah-09-10
-
-a haunt of jackals;
-
-The cities of Judah I will make a waste,
-
-where no one dwells.
-
-11 Who is wise enough to understand this? To whom has the mouth of the LORD spoken? Let him declare it! ^jeremiah-09-11
-
-Why is the land ravaged,
-
-scorched like a wilderness no one crosses?
+11 Who is wise enough to understand this? To whom has the mouth of the LORD spoken? Let him declare it!<br>Why is the land ravaged,<br>scorched like a wilderness no one crosses? ^jeremiah-09-11
 
 12 The LORD said: Because they have abandoned my law, which I set before them, and did not listen to me or follow it, ^jeremiah-09-12
 
@@ -122,71 +54,23 @@ scorched like a wilderness no one crosses?
 
 15 I will scatter them among nations whom neither they nor their ancestors have known; I will send the sword to pursue them until I have completely destroyed them. ^jeremiah-09-15
 
-16 Thus says the LORD of hosts: ^jeremiah-09-16
+16 Thus says the LORD of hosts:<br>Inquire, and call the wailing women to come;<br>summon the most skilled of them. ^jeremiah-09-16
 
-Inquire, and call the wailing women to come;
+17 Let them come quickly<br>and raise for us a dirge,<br>That our eyes may run with tears,<br>our pupils flow with water. ^jeremiah-09-17
 
-summon the most skilled of them.
+18 The sound of the dirge is heard from Zion:<br>We are ruined and greatly ashamed;<br>We have left the land,<br>given up our dwellings! ^jeremiah-09-18
 
-17 Let them come quickly ^jeremiah-09-17
+19 Hear, you women, the word of the LORD,<br>let your ears receive the word of his mouth.<br>Teach your daughters a dirge,<br>and each other a lament: ^jeremiah-09-19
 
-and raise for us a dirge,
+20 Death has come up through our windows,<br>has entered our citadels,<br>To cut down children in the street,<br>young people in the squares. ^jeremiah-09-20
 
-That our eyes may run with tears,
-
-our pupils flow with water.
-
-18 The sound of the dirge is heard from Zion: ^jeremiah-09-18
-
-We are ruined and greatly ashamed;
-
-We have left the land,
-
-given up our dwellings!
-
-19 Hear, you women, the word of the LORD, ^jeremiah-09-19
-
-let your ears receive the word of his mouth.
-
-Teach your daughters a dirge,
-
-and each other a lament:
-
-20 Death has come up through our windows, ^jeremiah-09-20
-
-has entered our citadels,
-
-To cut down children in the street,
-
-young people in the squares.
-
-21 Corpses shall fall ^jeremiah-09-21
-
-like dung in the open field,
-
-Like sheaves behind the harvester,
-
-with no one to gather them.
+21 Corpses shall fall<br>like dung in the open field,<br>Like sheaves behind the harvester,<br>with no one to gather them. ^jeremiah-09-21
 
 ### True Glory
 
-22 Thus says the LORD: ^jeremiah-09-22
+22 Thus says the LORD:<br>Let not the wise boast of his wisdom,<br>nor the strong boast of his strength,<br>nor the rich man boast of his riches; ^jeremiah-09-22
 
-Let not the wise boast of his wisdom,
-
-nor the strong boast of his strength,
-
-nor the rich man boast of his riches;
-
-23 But rather, let those who boast, boast of this, ^jeremiah-09-23
-
-that in their prudence they know me,
-
-Know that I, the LORD, act with fidelity,
-
-justice, and integrity on earth.
-
-How I take delight in these—oracle of the LORD.
+23 But rather, let those who boast, boast of this,<br>that in their prudence they know me,<br>Know that I, the LORD, act with fidelity,<br>justice, and integrity on earth.<br>How I take delight in these—oracle of the LORD. ^jeremiah-09-23
 
 **False Circumcision.**
 

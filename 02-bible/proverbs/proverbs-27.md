@@ -20,115 +20,59 @@ description: Proverbs, Chapter 27
 
 ## Chapter 27
 
-1 Do not boast about tomorrow, ^proverbs-27-1
+1 Do not boast about tomorrow,<br>for you do not know what any day may bring forth. ^proverbs-27-1
 
-for you do not know what any day may bring forth.
+2 Let another praise you, not your own mouth;<br>a stranger, not your own lips. ^proverbs-27-2
 
-2 Let another praise you, not your own mouth; ^proverbs-27-2
+3 Stone is heavy, and sand a burden,<br>but a fool’s provocation is heavier than both. ^proverbs-27-3
 
-a stranger, not your own lips.
+4 Anger is cruel, and wrath overwhelming,<br>but before jealousy who can stand? ^proverbs-27-4
 
-3 Stone is heavy, and sand a burden, ^proverbs-27-3
+5 Better is an open rebuke<br>than a love that remains hidden. ^proverbs-27-5
 
-but a fool’s provocation is heavier than both.
+6 Trustworthy are the blows of a friend,<br>dangerous, the kisses of an enemy. ^proverbs-27-6
 
-4 Anger is cruel, and wrath overwhelming, ^proverbs-27-4
+7 One who is full spurns honey;<br>but to the hungry, any bitter thing is sweet. ^proverbs-27-7
 
-but before jealousy who can stand?
+8 Like a bird far from the nest<br>so is anyone far from home. ^proverbs-27-8
 
-5 Better is an open rebuke ^proverbs-27-5
+9 Perfume and incense bring joy to the heart,<br>but by grief the soul is torn asunder. ^proverbs-27-9
 
-than a love that remains hidden.
+10 Do not give up your own friend and your father’s friend;<br>do not resort to the house of your kindred when trouble strikes.<br>Better a neighbor near than kin far away. ^proverbs-27-10
 
-6 Trustworthy are the blows of a friend, ^proverbs-27-6
+11 Be wise, my son, and bring joy to my heart,<br>so that I can answer whoever taunts me. ^proverbs-27-11
 
-dangerous, the kisses of an enemy.
+12 The astute see an evil and hide;<br>the naive continue on and pay the penalty. ^proverbs-27-12
 
-7 One who is full spurns honey; ^proverbs-27-7
+13 Take the garment of the one who became surety for a stranger;<br>if for a foreign woman, exact the pledge! ^proverbs-27-13
 
-but to the hungry, any bitter thing is sweet.
+14 Those who greet their neighbor with a loud voice in the early morning,<br>a curse can be laid to their charge. ^proverbs-27-14
 
-8 Like a bird far from the nest ^proverbs-27-8
+15 For a persistent leak on a rainy day<br>the match is a quarrelsome wife; ^proverbs-27-15
 
-so is anyone far from home.
+16 Whoever would hide her hides a stormwind<br>and cannot tell north from south. ^proverbs-27-16
 
-9 Perfume and incense bring joy to the heart, ^proverbs-27-9
+17 Iron is sharpened by iron;<br>one person sharpens another. ^proverbs-27-17
 
-but by grief the soul is torn asunder.
+18 Those who tend a fig tree eat its fruit;<br>so those attentive to their master will be honored. ^proverbs-27-18
 
-10 Do not give up your own friend and your father’s friend; ^proverbs-27-10
+19 As face mirrors face in water,<br>so the heart reflects the person. ^proverbs-27-19
 
-do not resort to the house of your kindred when trouble strikes.
+20 Sheol and Abaddon can never be satisfied;<br>so the eyes of mortals can never be satisfied. ^proverbs-27-20
 
-Better a neighbor near than kin far away.
+21 The crucible for silver, the furnace for gold,<br>so you must assay the praise you receive. ^proverbs-27-21
 
-11 Be wise, my son, and bring joy to my heart, ^proverbs-27-11
+22 Though you pound fools with a pestle,<br>their folly never leaves them. ^proverbs-27-22
 
-so that I can answer whoever taunts me.
+23 Take good care of your flocks,<br>give careful attention to your herds; ^proverbs-27-23
 
-12 The astute see an evil and hide; ^proverbs-27-12
+24 For wealth does not last forever,<br>nor even a crown from age to age. ^proverbs-27-24
 
-the naive continue on and pay the penalty.
+25 When the grass comes up and the new growth appears,<br>and the mountain greens are gathered in, ^proverbs-27-25
 
-13 Take the garment of the one who became surety for a stranger; ^proverbs-27-13
+26 The lambs will provide you with clothing,<br>and the goats, the price of a field, ^proverbs-27-26
 
-if for a foreign woman, exact the pledge!
-
-14 Those who greet their neighbor with a loud voice in the early morning, ^proverbs-27-14
-
-a curse can be laid to their charge.
-
-15 For a persistent leak on a rainy day ^proverbs-27-15
-
-the match is a quarrelsome wife;
-
-16 Whoever would hide her hides a stormwind ^proverbs-27-16
-
-and cannot tell north from south.
-
-17 Iron is sharpened by iron; ^proverbs-27-17
-
-one person sharpens another.
-
-18 Those who tend a fig tree eat its fruit; ^proverbs-27-18
-
-so those attentive to their master will be honored.
-
-19 As face mirrors face in water, ^proverbs-27-19
-
-so the heart reflects the person.
-
-20 Sheol and Abaddon can never be satisfied; ^proverbs-27-20
-
-so the eyes of mortals can never be satisfied.
-
-21 The crucible for silver, the furnace for gold, ^proverbs-27-21
-
-so you must assay the praise you receive.
-
-22 Though you pound fools with a pestle, ^proverbs-27-22
-
-their folly never leaves them.
-
-23 Take good care of your flocks, ^proverbs-27-23
-
-give careful attention to your herds;
-
-24 For wealth does not last forever, ^proverbs-27-24
-
-nor even a crown from age to age.
-
-25 When the grass comes up and the new growth appears, ^proverbs-27-25
-
-and the mountain greens are gathered in,
-
-26 The lambs will provide you with clothing, ^proverbs-27-26
-
-and the goats, the price of a field,
-
-27 And there will be ample goat’s milk for your food, ^proverbs-27-27
-
-food for your house, sustenance for your maidens.
+27 And there will be ample goat’s milk for your food,<br>food for your house, sustenance for your maidens. ^proverbs-27-27
 
 \* (27:4) Anger generally subsides with time but jealousy coolly calculates and plots revenge.
 

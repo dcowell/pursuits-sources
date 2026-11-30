@@ -30,13 +30,7 @@ description: Matthew, Chapter 21
 
 4 This happened so that what had been spoken through the prophet might be fulfilled: ^matthew-21-4
 
-5 “Say to daughter Zion, ^matthew-21-5
-
-‘Behold, your king comes to you,
-
-meek and riding on an ass,
-
-and on a colt, the foal of a beast of burden.’”
+5 “Say to daughter Zion,<br>‘Behold, your king comes to you,<br>meek and riding on an ass,<br>and on a colt, the foal of a beast of burden.’” ^matthew-21-5
 
 6 The disciples went and did as Jesus had ordered them. ^matthew-21-6
 
@@ -44,13 +38,7 @@ and on a colt, the foal of a beast of burden.’”
 
 8 The very large crowd spread their cloaks on the road, while others cut branches from the trees and strewed them on the road. ^matthew-21-8
 
-9 The crowds preceding him and those following kept crying out and saying: ^matthew-21-9
-
-“Hosanna to the Son of David;
-
-blessed is he who comes in the name of the Lord;
-
-hosanna in the highest.”
+9 The crowds preceding him and those following kept crying out and saying:<br>“Hosanna to the Son of David;<br>blessed is he who comes in the name of the Lord;<br>hosanna in the highest.” ^matthew-21-9
 
 10 And when he entered Jerusalem the whole city was shaken and asked, “Who is this?” ^matthew-21-10
 
@@ -60,11 +48,7 @@ hosanna in the highest.”
 
 12 Jesus entered the temple area and drove out all those engaged in selling and buying there. He overturned the tables of the money changers and the seats of those who were selling doves. ^matthew-21-12
 
-13 And he said to them, “It is written: ^matthew-21-13
-
-‘My house shall be a house of prayer,’
-
-but you are making it a den of thieves.”
+13 And he said to them, “It is written:<br>‘My house shall be a house of prayer,’<br>but you are making it a den of thieves.” ^matthew-21-13
 
 14 The blind and the lame approached him in the temple area, and he cured them. ^matthew-21-14
 
@@ -130,15 +114,7 @@ but you are making it a den of thieves.”
 
 41 They answered him, “He will put those wretched men to a wretched death and lease his vineyard to other tenants who will give him the produce at the proper times.” ^matthew-21-41
 
-42 Jesus said to them, “Did you never read in the scriptures: ^matthew-21-42
-
-‘The stone that the builders rejected
-
-has become the cornerstone;
-
-by the Lord has this been done,
-
-and it is wonderful in our eyes’?
+42 Jesus said to them, “Did you never read in the scriptures:<br>‘The stone that the builders rejected<br>has become the cornerstone;<br>by the Lord has this been done,<br>and it is wonderful in our eyes’? ^matthew-21-42
 
 43 Therefore, I say to you, the kingdom of God will be taken away from you and given to a people that will produce its fruit. ^matthew-21-43
 

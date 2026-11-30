@@ -68,11 +68,7 @@ description: 1 Corinthians, Chapter 1
 
 18 The message of the cross is foolishness to those who are perishing, but to us who are being saved it is the power of God. ^1-corinthians-01-18
 
-19 For it is written: ^1-corinthians-01-19
-
-“I will destroy the wisdom of the wise,
-
-and the learning of the learned I will set aside.”
+19 For it is written:<br>“I will destroy the wisdom of the wise,<br>and the learning of the learned I will set aside.” ^1-corinthians-01-19
 
 20 Where is the wise one? Where is the scribe? Where is the debater of this age? Has not God made the wisdom of the world foolish? ^1-corinthians-01-20
 

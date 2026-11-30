@@ -38,13 +38,7 @@ description: Revelation, Chapter 14
 
 7 He said in a loud voice, “Fear God and give him glory, for his time has come to sit in judgment. Worship him who made heaven and earth and sea and springs of water.” ^revelation-14-7
 
-8 A second angel followed, saying: ^revelation-14-8
-
-“Fallen, fallen is Babylon the great,
-
-that made all the nations drink
-
-the wine of her licentious passion.”
+8 A second angel followed, saying:<br>“Fallen, fallen is Babylon the great,<br>that made all the nations drink<br>the wine of her licentious passion.” ^revelation-14-8
 
 9 A third angel followed them and said in a loud voice, “Anyone who worships the beast or its image, or accepts its mark on forehead or hand, ^revelation-14-9
 

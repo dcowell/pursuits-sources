@@ -22,13 +22,7 @@ description: Ecclesiastes, Chapter 8
 
 ### Critique of Advice to Heed Authority
 
-1 Who is like the wise person, ^ecclesiastes-08-1
-
-and who knows the explanation of things?
-
-Wisdom illumines the face
-
-and transforms a grim countenance.
+1 Who is like the wise person,<br>and who knows the explanation of things?<br>Wisdom illumines the face<br>and transforms a grim countenance. ^ecclesiastes-08-1
 
 2 Observe the command of the king, in view of your oath to God. ^ecclesiastes-08-2
 

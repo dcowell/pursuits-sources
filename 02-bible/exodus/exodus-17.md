@@ -22,9 +22,7 @@ description: exodus-chapter 17
 
 **Water from the Rock.**
 
-1 From the wilderness of Sin the whole Israelite community journeyed by stages, as the LORD directed, and encamped at Rephidim. ^exodus-17-1
-
-But there was no water for the people to drink,
+1 From the wilderness of Sin the whole Israelite community journeyed by stages, as the LORD directed, and encamped at Rephidim.<br>But there was no water for the people to drink, ^exodus-17-1
 
 2 and so they quarreled with Moses and said, “Give us water to drink.” Moses replied to them, “Why do you quarrel with me? Why do you put the LORD to a test?” ^exodus-17-2
 

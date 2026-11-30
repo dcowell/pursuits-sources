@@ -22,9 +22,7 @@ description: Ecclesiastes, Chapter 5
 
 1 Be not hasty in your utterance and let not your heart be quick to utter a promise in God’s presence. God is in heaven and you are on earth; therefore let your words be few. ^ecclesiastes-05-1
 
-2 As dreams come along with many cares, ^ecclesiastes-05-2
-
-so a fool’s voice along with a multitude of words.
+2 As dreams come along with many cares,<br>so a fool’s voice along with a multitude of words. ^ecclesiastes-05-2
 
 3 When you make a vow to God, delay not its fulfillment. For God has no pleasure in fools; fulfill what you have vowed. ^ecclesiastes-05-3
 

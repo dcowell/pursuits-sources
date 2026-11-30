@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 132
 url: https://bible.usccb.org/bible/psalms/132
 aliases:
- - Psalm 132
- - psalm-132
+  - Psalm 132
+  - psalm-132
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -24,43 +24,43 @@ A song of ascents.
 
 ### I
 
-1. Remember, O LORD, for David<br>all his hardships; ^psalm-132-1
+1 Remember, O LORD, for David<br>all his hardships; ^psalm-132-1
 
-2. How he swore an oath to the LORD,<br>vowed to the Mighty One of Jacob: ^psalm-132-2
+2 How he swore an oath to the LORD,<br>vowed to the Mighty One of Jacob: ^psalm-132-2
 
-3. “I will not enter the house where I live,<br>nor lie on the couch where I sleep; ^psalm-132-3
+3 “I will not enter the house where I live,<br>nor lie on the couch where I sleep; ^psalm-132-3
 
-4. I will give my eyes no sleep,<br>my eyelids no rest, ^psalm-132-4
+4 I will give my eyes no sleep,<br>my eyelids no rest, ^psalm-132-4
 
-5. Till I find a place for the LORD,<br>a dwelling for the Mighty One of Jacob.” ^psalm-132-5
+5 Till I find a place for the LORD,<br>a dwelling for the Mighty One of Jacob.” ^psalm-132-5
 
-6. “We have heard of it in Ephrathah;<br>we have found it in the fields of Jaar. ^psalm-132-6
+6 “We have heard of it in Ephrathah;<br>we have found it in the fields of Jaar. ^psalm-132-6
 
-7. Let us enter his dwelling;<br>let us worship at his footstool.” ^psalm-132-7
+7 Let us enter his dwelling;<br>let us worship at his footstool.” ^psalm-132-7
 
-8. “Arise, LORD, come to your resting place,<br>you and your mighty ark. ^psalm-132-8
+8 “Arise, LORD, come to your resting place,<br>you and your mighty ark. ^psalm-132-8
 
-9. Your priests will be clothed with justice;<br>your devout will shout for joy.” ^psalm-132-9
+9 Your priests will be clothed with justice;<br>your devout will shout for joy.” ^psalm-132-9
 
-10. For the sake of David your servant,<br>do not reject your anointed. ^psalm-132-10
+10 For the sake of David your servant,<br>do not reject your anointed. ^psalm-132-10
 
 ### II
 
-11. The LORD swore an oath to David in truth,<br>he will never turn back from it:<br>“Your own offspring I will set upon your throne. ^psalm-132-11
+11 The LORD swore an oath to David in truth,<br>he will never turn back from it:<br>“Your own offspring I will set upon your throne. ^psalm-132-11
 
-12. If your sons observe my covenant,<br>and my decrees I shall teach them,<br>Their sons, in turn,<br>shall sit forever on your throne.” ^psalm-132-12
+12 If your sons observe my covenant,<br>and my decrees I shall teach them,<br>Their sons, in turn,<br>shall sit forever on your throne.” ^psalm-132-12
 
-13. Yes, the LORD has chosen Zion,<br>desired it for a dwelling: ^psalm-132-13
+13 Yes, the LORD has chosen Zion,<br>desired it for a dwelling: ^psalm-132-13
 
-14. “This is my resting place forever;<br>here I will dwell, for I desire it. ^psalm-132-14
+14 “This is my resting place forever;<br>here I will dwell, for I desire it. ^psalm-132-14
 
-15. I will bless Zion with provisions;<br>its poor I will fill with bread. ^psalm-132-15
+15 I will bless Zion with provisions;<br>its poor I will fill with bread. ^psalm-132-15
 
-16. I will clothe its priests with salvation;<br>its devout shall shout for joy. ^psalm-132-16
+16 I will clothe its priests with salvation;<br>its devout shall shout for joy. ^psalm-132-16
 
-17. There I will make a horn sprout for David;<br>I will set a lamp for my anointed. ^psalm-132-17
+17 There I will make a horn sprout for David;<br>I will set a lamp for my anointed. ^psalm-132-17
 
-18. His foes I will clothe with shame,<br>but on him his crown shall shine.” ^psalm-132-18
+18 His foes I will clothe with shame,<br>but on him his crown shall shine.” ^psalm-132-18
 
 \* (Psalm 132) A song for a liturgical ceremony in which the ark, the throne of Israel’s God, was carried in procession to the Temple. The singer asks that David’s care for the proper housing of the ark be regarded with favor ([Ps 132:1] – [5]), and tells how it was brought to Jerusalem ([Ps 132:6] – [10]). There follows God’s promise of favor to the Davidic dynasty ([Ps 132:11] – [12]) and to Zion ([Ps 132:13] – [17]). The transfer of the ark to the tent in Jerusalem is described in [2 Sm 6].
 

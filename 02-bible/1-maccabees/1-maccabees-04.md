@@ -82,9 +82,7 @@ description: 1 Maccabees, Chapter 4
 
 29 They came into Idumea and camped at Beth-zur, and Judas met them with ten thousand men. ^1-maccabees-04-29
 
-30 Seeing that the army was strong, he prayed thus: ^1-maccabees-04-30
-
-“Blessed are you, Savior of Israel, who crushed the attack of the mighty one by the hand of your servant David and delivered the foreign camp into the hand of Jonathan, the son of Saul, and his armor-bearer.
+30 Seeing that the army was strong, he prayed thus:<br>“Blessed are you, Savior of Israel, who crushed the attack of the mighty one by the hand of your servant David and delivered the foreign camp into the hand of Jonathan, the son of Saul, and his armor-bearer. ^1-maccabees-04-30
 
 31 Give this army into the hands of your people Israel; make them ashamed of their troops and their cavalry. ^1-maccabees-04-31
 

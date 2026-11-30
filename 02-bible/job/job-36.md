@@ -22,139 +22,69 @@ description: Job, Chapter 36
 
 1 Elihu continued and said: ^job-36-1
 
-2 Wait a little and I will instruct you, ^job-36-2
+2 Wait a little and I will instruct you,<br>for there are still words to be said for God. ^job-36-2
 
-for there are still words to be said for God.
+3 I will assemble arguments from afar,<br>and for my maker I will establish what is right. ^job-36-3
 
-3 I will assemble arguments from afar, ^job-36-3
+4 For indeed, my words are not a lie;<br>one perfect in knowledge is before you. ^job-36-4
 
-and for my maker I will establish what is right.
+5 Look, God is great, not disdainful;<br>his strength of purpose is great.<br>He does not preserve the life of the wicked. ^job-36-5
 
-4 For indeed, my words are not a lie; ^job-36-4
+6 He establishes the right of the poor;<br>he does not divert his eyes from the just ^job-36-6
 
-one perfect in knowledge is before you.
+7 But he seats them upon thrones<br>with kings, exalted forever. ^job-36-7
 
-5 Look, God is great, not disdainful; ^job-36-5
+8 If they are bound with fetters,<br>held fast by bonds of affliction, ^job-36-8
 
-his strength of purpose is great.
+9 He lets them know what they have done,<br>and how arrogant are their sins. ^job-36-9
 
-He does not preserve the life of the wicked.
+10 He opens their ears to correction<br>and tells them to turn back from evil. ^job-36-10
 
-6 He establishes the right of the poor; ^job-36-6
+11 If they listen and serve him,<br>they spend their days in prosperity,<br>their years in happiness. ^job-36-11
 
-he does not divert his eyes from the just
+12 But if they do not listen, they pass to the grave,<br>they perish for lack of knowledge. ^job-36-12
 
-7 But he seats them upon thrones ^job-36-7
+13 The impious in heart lay up anger;<br>they do not cry for help when he binds them; ^job-36-13
 
-with kings, exalted forever.
+14 They will die young—<br>their life among the reprobate. ^job-36-14
 
-8 If they are bound with fetters, ^job-36-8
+15 But he saves the afflicted through their affliction,<br>and opens their ears through oppression. ^job-36-15
 
-held fast by bonds of affliction,
+16 He entices you from distress,<br>to a broad place without constraint;<br>what rests on your table is rich food. ^job-36-16
 
-9 He lets them know what they have done, ^job-36-9
+17 Though you are full of the judgment of the wicked,<br>judgment and justice will be maintained. ^job-36-17
 
-and how arrogant are their sins.
+18 Let not anger at abundance entice you,<br>nor great bribery lead you astray. ^job-36-18
 
-10 He opens their ears to correction ^job-36-10
+19 Will your wealth equip you against distress,<br>or all your exertions of strength? ^job-36-19
 
-and tells them to turn back from evil.
+20 Do not long for the night,<br>when peoples vanish in their place. ^job-36-20
 
-11 If they listen and serve him, ^job-36-11
+21 Be careful; do not turn to evil;<br>for this you have preferred to affliction. ^job-36-21
 
-they spend their days in prosperity,
+22 Look, God is exalted in his power.<br>What teacher is there like him? ^job-36-22
 
-their years in happiness.
+23 Who prescribes for him his way?<br>Who says, “You have done wrong”? ^job-36-23
 
-12 But if they do not listen, they pass to the grave, ^job-36-12
+24 Remember, you should extol his work,<br>which people have praised in song. ^job-36-24
 
-they perish for lack of knowledge.
+25 All humankind beholds it;<br>everyone views it from afar. ^job-36-25
 
-13 The impious in heart lay up anger; ^job-36-13
+26 See, God is great beyond our knowledge,<br>the number of his years past searching out. ^job-36-26
 
-they do not cry for help when he binds them;
+27 He holds in check the waterdrops<br>that filter in rain from his flood, ^job-36-27
 
-14 They will die young— ^job-36-14
+28 Till the clouds flow with them<br>and they rain down on all humankind. ^job-36-28
 
-their life among the reprobate.
+29 Can anyone understand the spreading clouds,<br>the thunderings from his tent? ^job-36-29
 
-15 But he saves the afflicted through their affliction, ^job-36-15
+30 Look, he spreads his light over it,<br>it covers the roots of the sea. ^job-36-30
 
-and opens their ears through oppression.
+31 For by these he judges the nations,<br>and gives food in abundance. ^job-36-31
 
-16 He entices you from distress, ^job-36-16
+32 In his hands he holds the lightning,<br>and he commands it to strike the mark. ^job-36-32
 
-to a broad place without constraint;
-
-what rests on your table is rich food.
-
-17 Though you are full of the judgment of the wicked, ^job-36-17
-
-judgment and justice will be maintained.
-
-18 Let not anger at abundance entice you, ^job-36-18
-
-nor great bribery lead you astray.
-
-19 Will your wealth equip you against distress, ^job-36-19
-
-or all your exertions of strength?
-
-20 Do not long for the night, ^job-36-20
-
-when peoples vanish in their place.
-
-21 Be careful; do not turn to evil; ^job-36-21
-
-for this you have preferred to affliction.
-
-22 Look, God is exalted in his power. ^job-36-22
-
-What teacher is there like him?
-
-23 Who prescribes for him his way? ^job-36-23
-
-Who says, “You have done wrong”?
-
-24 Remember, you should extol his work, ^job-36-24
-
-which people have praised in song.
-
-25 All humankind beholds it; ^job-36-25
-
-everyone views it from afar.
-
-26 See, God is great beyond our knowledge, ^job-36-26
-
-the number of his years past searching out.
-
-27 He holds in check the waterdrops ^job-36-27
-
-that filter in rain from his flood,
-
-28 Till the clouds flow with them ^job-36-28
-
-and they rain down on all humankind.
-
-29 Can anyone understand the spreading clouds, ^job-36-29
-
-the thunderings from his tent?
-
-30 Look, he spreads his light over it, ^job-36-30
-
-it covers the roots of the sea.
-
-31 For by these he judges the nations, ^job-36-31
-
-and gives food in abundance.
-
-32 In his hands he holds the lightning, ^job-36-32
-
-and he commands it to strike the mark.
-
-33 His thunder announces him ^job-36-33
-
-and incites the fury of the storm.
+33 His thunder announces him<br>and incites the fury of the storm. ^job-36-33
 
 \* (36:14) Life: a miserable life before death or a shadowy existence in Sheol. Reprobate: cf. [Dt 23:18] – [19].
 

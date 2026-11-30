@@ -22,251 +22,65 @@ description: Jeremiah, Chapter 6
 
 ### The Enemy at the Gates
 
-1 Seek refuge, Benjaminites, ^jeremiah-06-1
+1 Seek refuge, Benjaminites,<br>from the midst of Jerusalem!<br>Blow the trumpet in Tekoa,<br>raise a signal over Beth-haccherem;<br>For disaster threatens from the north,<br>and mighty destruction. ^jeremiah-06-1
 
-from the midst of Jerusalem!
+2 Lovely and delicate<br>daughter Zion, you are ruined! ^jeremiah-06-2
 
-Blow the trumpet in Tekoa,
+3 Against her, shepherds come with their flocks;<br>all around, they pitch their tents against her;<br>each one grazes his portion. ^jeremiah-06-3
 
-raise a signal over Beth-haccherem;
+4 “Prepare for war against her,<br>Up! let us rush upon her at midday!”<br>“Woe to us! the day is waning,<br>evening shadows lengthen!” ^jeremiah-06-4
 
-For disaster threatens from the north,
+5 “Up! let us rush upon her by night,<br>destroy her palaces!” ^jeremiah-06-5
 
-and mighty destruction.
+6 For thus says the LORD of hosts:<br>Hew down her trees,<br>throw up a siege mound against Jerusalem.<br>Woe to the city marked for punishment;<br>there is nothing but oppression within her! ^jeremiah-06-6
 
-2 Lovely and delicate ^jeremiah-06-2
+7 As a well keeps its waters fresh,<br>so she keeps fresh her wickedness.<br>Violence and destruction resound in her;<br>ever before me are wounds and blows. ^jeremiah-06-7
 
-daughter Zion, you are ruined!
+8 Be warned, Jerusalem,<br>or I will be estranged from you,<br>And I will turn you into a wilderness,<br>a land where no one dwells. ^jeremiah-06-8
 
-3 Against her, shepherds come with their flocks; ^jeremiah-06-3
+9 Thus says the LORD of hosts:<br>Glean, glean like a vine<br>the remnant of Israel;<br>Pass your hand, like a vintager,<br>repeatedly over the tendrils. ^jeremiah-06-9
 
-all around, they pitch their tents against her;
+10 To whom shall I speak?<br>whom shall I warn, and be heard?<br>See! their ears are uncircumcised,<br>they cannot pay attention;<br>See, the word of the LORD has become for them<br>an object of scorn, for which they have no taste. ^jeremiah-06-10
 
-each one grazes his portion.
+11 But the wrath of the LORD brims up within me,<br>I am weary of holding it in.<br>I will pour it out upon the child in the street,<br>upon the young men gathered together.<br>Yes, husband and wife will be taken,<br>elder with ancient. ^jeremiah-06-11
 
-4 “Prepare for war against her, ^jeremiah-06-4
+12 Their houses will fall to others,<br>their fields and their wives as well;<br>For I will stretch forth my hand<br>against those who dwell in the land—oracle of the LORD. ^jeremiah-06-12
 
-Up! let us rush upon her at midday!”
+13 Small and great alike, all are greedy for gain;<br>prophet and priest, all practice fraud. ^jeremiah-06-13
 
-“Woe to us! the day is waning,
+14 They have treated lightly<br>the injury to my people:<br>“Peace, peace!” they say,<br>though there is no peace. ^jeremiah-06-14
 
-evening shadows lengthen!”
+15 They have acted shamefully, committing abominations,<br>yet they are not at all ashamed,<br>they do not know how to blush.<br>Therefore they will fall among the fallen;<br>in the time of their punishment they shall stumble,<br>says the LORD. ^jeremiah-06-15
 
-5 “Up! let us rush upon her by night, ^jeremiah-06-5
+16 Thus says the LORD:<br>Stand by the earliest roads,<br>ask the pathways of old,<br>“Which is the way to good?” and walk it;<br>thus you will find rest for yourselves.<br>But they said, “We will not walk it.” ^jeremiah-06-16
 
-destroy her palaces!”
+17 I raised up watchmen for them:<br>“Pay attention to the sound of the trumpet!”<br>But they said, “We will not pay attention!” ^jeremiah-06-17
 
-6 For thus says the LORD of hosts: ^jeremiah-06-6
+18 Therefore hear, O nations,<br>and know, O earth,<br>what I will do with them: ^jeremiah-06-18
 
-Hew down her trees,
+19 See, I bring evil upon this people,<br>the fruit of their own schemes,<br>Because they did not pay attention to my words,<br>because they rejected my law. ^jeremiah-06-19
 
-throw up a siege mound against Jerusalem.
+20 Of what use to me is incense that comes from Sheba,<br>or sweet cane from far-off lands?<br>Your burnt offerings find no favor with me,<br>your sacrifices do not please me. ^jeremiah-06-20
 
-Woe to the city marked for punishment;
+21 Therefore, thus says the LORD:<br>See, I will place before this people<br>obstacles to trip them up;<br>Parents and children alike,<br>neighbors and friends shall perish. ^jeremiah-06-21
 
-there is nothing but oppression within her!
+22 Thus says the LORD:<br>See, a people comes from the land of the north,<br>a great nation, rising from the very ends of the earth. ^jeremiah-06-22
 
-7 As a well keeps its waters fresh, ^jeremiah-06-7
+23 Bow and javelin they wield;<br>cruel and pitiless are they.<br>They sound like the roaring sea<br>as they ride forth on horses,<br>Each in his place for battle<br>against you, daughter Zion. ^jeremiah-06-23
 
-so she keeps fresh her wickedness.
+24 We hear news of them;<br>our hands hang helpless,<br>Anguish takes hold of us,<br>pangs like a woman in childbirth. ^jeremiah-06-24
 
-Violence and destruction resound in her;
+25 Do not go out into the field,<br>do not step into the street,<br>For the enemy has a sword;<br>terror on every side! ^jeremiah-06-25
 
-ever before me are wounds and blows.
+26 Daughter of my people, dress in sackcloth,<br>roll in the ashes.<br>Mourn as for an only child<br>with bitter wailing:<br>“How suddenly the destroyer<br>comes upon us!” ^jeremiah-06-26
 
-8 Be warned, Jerusalem, ^jeremiah-06-8
+27 A tester for my people I have appointed you,<br>to search and test their way. ^jeremiah-06-27
 
-or I will be estranged from you,
+28 Arch-rebels are they all,<br>dealers in slander,<br>bronze and iron, all of them,<br>destroyers they are. ^jeremiah-06-28
 
-And I will turn you into a wilderness,
+29 The bellows are scorched,<br>the lead is consumed by the fire;<br>In vain has the refiner refined,<br>the wicked are not drawn off. ^jeremiah-06-29
 
-a land where no one dwells.
-
-9 Thus says the LORD of hosts: ^jeremiah-06-9
-
-Glean, glean like a vine
-
-the remnant of Israel;
-
-Pass your hand, like a vintager,
-
-repeatedly over the tendrils.
-
-10 To whom shall I speak? ^jeremiah-06-10
-
-whom shall I warn, and be heard?
-
-See! their ears are uncircumcised,
-
-they cannot pay attention;
-
-See, the word of the LORD has become for them
-
-an object of scorn, for which they have no taste.
-
-11 But the wrath of the LORD brims up within me, ^jeremiah-06-11
-
-I am weary of holding it in.
-
-I will pour it out upon the child in the street,
-
-upon the young men gathered together.
-
-Yes, husband and wife will be taken,
-
-elder with ancient.
-
-12 Their houses will fall to others, ^jeremiah-06-12
-
-their fields and their wives as well;
-
-For I will stretch forth my hand
-
-against those who dwell in the land—oracle of the LORD.
-
-13 Small and great alike, all are greedy for gain; ^jeremiah-06-13
-
-prophet and priest, all practice fraud.
-
-14 They have treated lightly ^jeremiah-06-14
-
-the injury to my people:
-
-“Peace, peace!” they say,
-
-though there is no peace.
-
-15 They have acted shamefully, committing abominations, ^jeremiah-06-15
-
-yet they are not at all ashamed,
-
-they do not know how to blush.
-
-Therefore they will fall among the fallen;
-
-in the time of their punishment they shall stumble,
-
-says the LORD.
-
-16 Thus says the LORD: ^jeremiah-06-16
-
-Stand by the earliest roads,
-
-ask the pathways of old,
-
-“Which is the way to good?” and walk it;
-
-thus you will find rest for yourselves.
-
-But they said, “We will not walk it.”
-
-17 I raised up watchmen for them: ^jeremiah-06-17
-
-“Pay attention to the sound of the trumpet!”
-
-But they said, “We will not pay attention!”
-
-18 Therefore hear, O nations, ^jeremiah-06-18
-
-and know, O earth,
-
-what I will do with them:
-
-19 See, I bring evil upon this people, ^jeremiah-06-19
-
-the fruit of their own schemes,
-
-Because they did not pay attention to my words,
-
-because they rejected my law.
-
-20 Of what use to me is incense that comes from Sheba, ^jeremiah-06-20
-
-or sweet cane from far-off lands?
-
-Your burnt offerings find no favor with me,
-
-your sacrifices do not please me.
-
-21 Therefore, thus says the LORD: ^jeremiah-06-21
-
-See, I will place before this people
-
-obstacles to trip them up;
-
-Parents and children alike,
-
-neighbors and friends shall perish.
-
-22 Thus says the LORD: ^jeremiah-06-22
-
-See, a people comes from the land of the north,
-
-a great nation, rising from the very ends of the earth.
-
-23 Bow and javelin they wield; ^jeremiah-06-23
-
-cruel and pitiless are they.
-
-They sound like the roaring sea
-
-as they ride forth on horses,
-
-Each in his place for battle
-
-against you, daughter Zion.
-
-24 We hear news of them; ^jeremiah-06-24
-
-our hands hang helpless,
-
-Anguish takes hold of us,
-
-pangs like a woman in childbirth.
-
-25 Do not go out into the field, ^jeremiah-06-25
-
-do not step into the street,
-
-For the enemy has a sword;
-
-terror on every side!
-
-26 Daughter of my people, dress in sackcloth, ^jeremiah-06-26
-
-roll in the ashes.
-
-Mourn as for an only child
-
-with bitter wailing:
-
-“How suddenly the destroyer
-
-comes upon us!”
-
-27 A tester for my people I have appointed you, ^jeremiah-06-27
-
-to search and test their way.
-
-28 Arch-rebels are they all, ^jeremiah-06-28
-
-dealers in slander,
-
-bronze and iron, all of them,
-
-destroyers they are.
-
-29 The bellows are scorched, ^jeremiah-06-29
-
-the lead is consumed by the fire;
-
-In vain has the refiner refined,
-
-the wicked are not drawn off.
-
-30 “Silver rejected” they shall be called, ^jeremiah-06-30
-
-for the LORD has rejected them.
+30 “Silver rejected” they shall be called,<br>for the LORD has rejected them. ^jeremiah-06-30
 
 \* (6:3) Shepherds come with their flocks: foreign invaders with their armies.
 

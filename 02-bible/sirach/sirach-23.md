@@ -20,177 +20,63 @@ description: sirach-chapter 23
 
 ## Chapter 23
 
-1 Lord, Father and Master of my life, ^sirach-23-1
+1 Lord, Father and Master of my life,<br>do not abandon me to their designs,<br>do not let me fall because of them! ^sirach-23-1
 
-do not abandon me to their designs,
+2 Who will apply the lash to my thoughts,<br>and to my mind the rod of discipline,<br>That my failings may not be spared<br>or the sins of my heart overlooked? ^sirach-23-2
 
-do not let me fall because of them!
+3 Otherwise my failings may increase,<br>and my sins be multiplied;<br>And I fall before my adversaries,<br>and my enemy rejoice over me? ^sirach-23-3
 
-2 Who will apply the lash to my thoughts, ^sirach-23-2
-
-and to my mind the rod of discipline,
-
-That my failings may not be spared
-
-or the sins of my heart overlooked?
-
-3 Otherwise my failings may increase, ^sirach-23-3
-
-and my sins be multiplied;
-
-And I fall before my adversaries,
-
-and my enemy rejoice over me?
-
-4 Lord, Father and God of my life, ^sirach-23-4
-
-do not give me haughty eyes;
+4 Lord, Father and God of my life,<br>do not give me haughty eyes; ^sirach-23-4
 
 5 remove evil desire from my heart. ^sirach-23-5
 
-6 Let neither gluttony nor lust overcome me; ^sirach-23-6
-
-do not give me up to shameless desires.
+6 Let neither gluttony nor lust overcome me;<br>do not give me up to shameless desires. ^sirach-23-6
 
 ### Proper Use of the Tongue
 
-7 Listen, my children, to instruction concerning the mouth, ^sirach-23-7
+7 Listen, my children, to instruction concerning the mouth,<br>for whoever keeps it will not be ensnared. ^sirach-23-7
 
-for whoever keeps it will not be ensnared.
+8 Through the lips the sinner is caught;<br>by them the reviler and the arrogant are tripped up. ^sirach-23-8
 
-8 Through the lips the sinner is caught; ^sirach-23-8
+9 Do not accustom your mouth to oaths,<br>or habitually utter the Holy Name. ^sirach-23-9
 
-by them the reviler and the arrogant are tripped up.
+10 Just as a servant constantly under scrutiny<br>will not be without bruises,<br>So one who swears continually by the Holy Name<br>will never remain free from sin. ^sirach-23-10
 
-9 Do not accustom your mouth to oaths, ^sirach-23-9
+11 Those who swear many oaths heap up offenses;<br>and the scourge will never be far from their houses.<br>If they swear in error, guilt is incurred;<br>if they neglect their obligation, the sin is doubly great.<br>If they swear without reason they cannot be declared innocent,<br>for their households will be filled with calamities. ^sirach-23-11
 
-or habitually utter the Holy Name.
+12 There are words comparable to death;<br>may they never be heard in the inheritance of Jacob.<br>To the devout all such words are foreign;<br>they do not wallow in sin. ^sirach-23-12
 
-10 Just as a servant constantly under scrutiny ^sirach-23-10
+13 Do not accustom your mouth to coarse talk,<br>for it involves sinful speech. ^sirach-23-13
 
-will not be without bruises,
+14 Keep your father and mother in mind<br>when you sit among the mighty,<br>Lest you forget yourself in their presence<br>and disgrace your upbringing.<br>Then you will wish you had never been born<br>and will curse the day of your birth. ^sirach-23-14
 
-So one who swears continually by the Holy Name
-
-will never remain free from sin.
-
-11 Those who swear many oaths heap up offenses; ^sirach-23-11
-
-and the scourge will never be far from their houses.
-
-If they swear in error, guilt is incurred;
-
-if they neglect their obligation, the sin is doubly great.
-
-If they swear without reason they cannot be declared innocent,
-
-for their households will be filled with calamities.
-
-12 There are words comparable to death; ^sirach-23-12
-
-may they never be heard in the inheritance of Jacob.
-
-To the devout all such words are foreign;
-
-they do not wallow in sin.
-
-13 Do not accustom your mouth to coarse talk, ^sirach-23-13
-
-for it involves sinful speech.
-
-14 Keep your father and mother in mind ^sirach-23-14
-
-when you sit among the mighty,
-
-Lest you forget yourself in their presence
-
-and disgrace your upbringing.
-
-Then you will wish you had never been born
-
-and will curse the day of your birth.
-
-15 Those accustomed to using abusive language ^sirach-23-15
-
-will never acquire discipline as long as they live.
+15 Those accustomed to using abusive language<br>will never acquire discipline as long as they live. ^sirach-23-15
 
 ### Sins of the Flesh
 
-16 Two types of people multiply sins, ^sirach-23-16
+16 Two types of people multiply sins,<br>and a third draws down wrath:<br>Burning passion is like a blazing fire,<br>not to be quenched till it burns itself out;<br>One unchaste with his kindred<br>never stops until fire breaks forth. ^sirach-23-16
 
-and a third draws down wrath:
+17 To the unchaste all bread is sweet;<br>he is never through till he dies. ^sirach-23-17
 
-Burning passion is like a blazing fire,
+18 The man who dishonors his marriage bed<br>says to himself, “Who can see me?<br>Darkness surrounds me, walls hide me,<br>no one sees me. Who can stop me from sinning?”<br>He is not mindful of the Most High, ^sirach-23-18
 
-not to be quenched till it burns itself out;
+19 fearing only human eyes.<br>He does not realize that the eyes of the Lord,<br>ten thousand times brighter than the sun,<br>Observe every step taken<br>and peer into hidden corners. ^sirach-23-19
 
-One unchaste with his kindred
+20 The one who knows all things before they exist<br>still knows them all after they are made. ^sirach-23-20
 
-never stops until fire breaks forth.
+21 Such a man will be denounced in the streets of the city;<br>and where he least suspects it, he will be apprehended. ^sirach-23-21
 
-17 To the unchaste all bread is sweet; ^sirach-23-17
+22 So it is with the woman unfaithful to her husband,<br>who offers him an heir by another man. ^sirach-23-22
 
-he is never through till he dies.
+23 First of all, she has disobeyed the law of the Most High;<br>second, she has wronged her husband;<br>Third, through her wanton [[adultery]]<br>she has brought forth children by another man. ^sirach-23-23
 
-18 The man who dishonors his marriage bed ^sirach-23-18
+24 Such a woman will be dragged before the assembly,<br>and her punishment will extend to her children. ^sirach-23-24
 
-says to himself, “Who can see me?
+25 Her children will not take root;<br>her branches will not bring forth fruit. ^sirach-23-25
 
-Darkness surrounds me, walls hide me,
+26 She will leave behind an accursed memory;<br>her disgrace will never be blotted out. ^sirach-23-26
 
-no one sees me. Who can stop me from sinning?”
-
-He is not mindful of the Most High,
-
-19 fearing only human eyes. ^sirach-23-19
-
-He does not realize that the eyes of the Lord,
-
-ten thousand times brighter than the sun,
-
-Observe every step taken
-
-and peer into hidden corners.
-
-20 The one who knows all things before they exist ^sirach-23-20
-
-still knows them all after they are made.
-
-21 Such a man will be denounced in the streets of the city; ^sirach-23-21
-
-and where he least suspects it, he will be apprehended.
-
-22 So it is with the woman unfaithful to her husband, ^sirach-23-22
-
-who offers him an heir by another man.
-
-23 First of all, she has disobeyed the law of the Most High; ^sirach-23-23
-
-second, she has wronged her husband;
-
-Third, through her wanton [[adultery]]
-
-she has brought forth children by another man.
-
-24 Such a woman will be dragged before the assembly, ^sirach-23-24
-
-and her punishment will extend to her children.
-
-25 Her children will not take root; ^sirach-23-25
-
-her branches will not bring forth fruit.
-
-26 She will leave behind an accursed memory; ^sirach-23-26
-
-her disgrace will never be blotted out.
-
-27 Thus all who dwell on the earth shall know, ^sirach-23-27
-
-all who remain in the world shall understand,
-
-That nothing is better than the fear of the Lord,
-
-nothing sweeter than obeying the commandments of the Lord.
+27 Thus all who dwell on the earth shall know,<br>all who remain in the world shall understand,<br>That nothing is better than the fear of the Lord,<br>nothing sweeter than obeying the commandments of the Lord. ^sirach-23-27
 
 \* (23:1] – [6) Lord, Father and Master of my life: these words express the tender personal relationship Ben Sira experiences with God, and introduce his prayer for divine assistance and providence in avoiding sins of pride and lust.
 

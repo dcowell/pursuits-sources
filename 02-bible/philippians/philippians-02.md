@@ -32,39 +32,17 @@ description: Philippians, Chapter 2
 
 5 Have among yourselves the same attitude that is also yours in Christ Jesus, ^philippians-02-5
 
-6 Who, though he was in the form of God, ^philippians-02-6
+6 Who, though he was in the form of God,<br>did not regard equality with God something to be grasped. ^philippians-02-6
 
-did not regard equality with God something to be grasped.
+7 Rather, he emptied himself,<br>taking the form of a slave,<br>coming in human likeness;<br>and found human in appearance, ^philippians-02-7
 
-7 Rather, he emptied himself, ^philippians-02-7
+8 he humbled himself,<br>becoming obedient to death, even death on a cross. ^philippians-02-8
 
-taking the form of a slave,
+9 Because of this, God greatly exalted him<br>and bestowed on him the name<br>that is above every name, ^philippians-02-9
 
-coming in human likeness;
+10 that at the name of Jesus<br>every knee should bend,<br>of those in heaven and on earth and under the earth, ^philippians-02-10
 
-and found human in appearance,
-
-8 he humbled himself, ^philippians-02-8
-
-becoming obedient to death, even death on a cross.
-
-9 Because of this, God greatly exalted him ^philippians-02-9
-
-and bestowed on him the name
-
-that is above every name,
-
-10 that at the name of Jesus ^philippians-02-10
-
-every knee should bend,
-
-of those in heaven and on earth and under the earth,
-
-11 and every tongue confess that ^philippians-02-11
-
-Jesus Christ is Lord,
-
-to the glory of God the Father.
+11 and every tongue confess that<br>Jesus Christ is Lord,<br>to the glory of God the Father. ^philippians-02-11
 
 **Obedience and Service in the World.**
 

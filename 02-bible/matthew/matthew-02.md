@@ -32,13 +32,7 @@ description: Matthew, Chapter 2
 
 5 They said to him, “In Bethlehem of Judea, for thus it has been written through the prophet: ^matthew-02-5
 
-6 ‘And you, Bethlehem, land of Judah, ^matthew-02-6
-
-are by no means least among the rulers of Judah;
-
-since from you shall come a ruler,
-
-who is to shepherd my people Israel.’”
+6 ‘And you, Bethlehem, land of Judah,<br>are by no means least among the rulers of Judah;<br>since from you shall come a ruler,<br>who is to shepherd my people Israel.’” ^matthew-02-6
 
 7 Then Herod called the magi secretly and ascertained from them the time of the star’s appearance. ^matthew-02-7
 
@@ -66,15 +60,7 @@ who is to shepherd my people Israel.’”
 
 17 Then was fulfilled what had been said through Jeremiah the prophet: ^matthew-02-17
 
-18 “A voice was heard in Ramah, ^matthew-02-18
-
-sobbing and loud lamentation;
-
-Rachel weeping for her children,
-
-and she would not be consoled,
-
-since they were no more.”
+18 “A voice was heard in Ramah,<br>sobbing and loud lamentation;<br>Rachel weeping for her children,<br>and she would not be consoled,<br>since they were no more.” ^matthew-02-18
 
 **The Return from Egypt.**
 

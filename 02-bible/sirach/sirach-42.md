@@ -20,157 +20,59 @@ description: sirach-chapter 42
 
 ## Chapter 42
 
-1 Of repeating what you hear, ^sirach-42-1
+1 Of repeating what you hear,<br>of betraying any secret.<br>Be ashamed of the right things,<br>and you will find favor in the sight of all.<br>But of these things do not be ashamed,<br>lest you sin to save face: ^sirach-42-1
 
-of betraying any secret.
+2 Of the Law of the Most High and his precepts,<br>or of justice that acquits the ungodly; ^sirach-42-2
 
-Be ashamed of the right things,
+3 Of sharing the expenses of a business or a journey,<br>of dividing an inheritance or property; ^sirach-42-3
 
-and you will find favor in the sight of all.
+4 Of accuracy of scales and balances,<br>of tested measures and weights;<br>Of acquiring much or little, ^sirach-42-4
 
-But of these things do not be ashamed,
+5 of bargaining in dealing with a merchant;<br>Of constant training of children,<br>of beating the sides of a wicked servant; ^sirach-42-5
 
-lest you sin to save face:
+6 Of a seal to keep a foolish wife at home,<br>of a key where there are many hands; ^sirach-42-6
 
-2 Of the Law of the Most High and his precepts, ^sirach-42-2
+7 Of numbering every deposit,<br>of recording all that is taken in and given out; ^sirach-42-7
 
-or of justice that acquits the ungodly;
-
-3 Of sharing the expenses of a business or a journey, ^sirach-42-3
-
-of dividing an inheritance or property;
-
-4 Of accuracy of scales and balances, ^sirach-42-4
-
-of tested measures and weights;
-
-Of acquiring much or little,
-
-5 of bargaining in dealing with a merchant; ^sirach-42-5
-
-Of constant training of children,
-
-of beating the sides of a wicked servant;
-
-6 Of a seal to keep a foolish wife at home, ^sirach-42-6
-
-of a key where there are many hands;
-
-7 Of numbering every deposit, ^sirach-42-7
-
-of recording all that is taken in and given out;
-
-8 Of chastisement for the silly and the foolish, ^sirach-42-8
-
-for the aged and infirm answering for wanton conduct.
-
-Thus you will be truly refined
-
-and recognized by all as discreet.
+8 Of chastisement for the silly and the foolish,<br>for the aged and infirm answering for wanton conduct.<br>Thus you will be truly refined<br>and recognized by all as discreet. ^sirach-42-8
 
 ### A Father’s Care for His Daughter
 
-9 A daughter is a treasure that keeps her father wakeful, ^sirach-42-9
+9 A daughter is a treasure that keeps her father wakeful,<br>and worry over her drives away sleep:<br>Lest in her youth she remain unmarried,<br>or when she is married, lest she be childless; ^sirach-42-9
 
-and worry over her drives away sleep:
+10 While unmarried, lest she be defiled,<br>or in her husband’s house, lest she prove unfaithful;<br>Lest she become pregnant in her father’s house,<br>or be sterile in that of her husband. ^sirach-42-10
 
-Lest in her youth she remain unmarried,
+11 My son, keep a close watch on your daughter,<br>lest she make you a laughingstock for your enemies,<br>A byword in the city and the assembly of the people,<br>an object of derision in public gatherings.<br>See that there is no lattice in her room,<br>or spot that overlooks the approaches to the house. ^sirach-42-11
 
-or when she is married, lest she be childless;
+12 Do not let her reveal her beauty to any male,<br>or spend her time with married women; ^sirach-42-12
 
-10 While unmarried, lest she be defiled, ^sirach-42-10
+13 For just as moths come from garments,<br>so a woman’s wickedness comes from a woman. ^sirach-42-13
 
-or in her husband’s house, lest she prove unfaithful;
-
-Lest she become pregnant in her father’s house,
-
-or be sterile in that of her husband.
-
-11 My son, keep a close watch on your daughter, ^sirach-42-11
-
-lest she make you a laughingstock for your enemies,
-
-A byword in the city and the assembly of the people,
-
-an object of derision in public gatherings.
-
-See that there is no lattice in her room,
-
-or spot that overlooks the approaches to the house.
-
-12 Do not let her reveal her beauty to any male, ^sirach-42-12
-
-or spend her time with married women;
-
-13 For just as moths come from garments, ^sirach-42-13
-
-so a woman’s wickedness comes from a woman.
-
-14 Better a man’s harshness than a woman’s indulgence, ^sirach-42-14
-
-a frightened daughter than any disgrace.
+14 Better a man’s harshness than a woman’s indulgence,<br>a frightened daughter than any disgrace. ^sirach-42-14
 
 ### The Works of God in Nature
 
-15 Now will I recall God’s works; ^sirach-42-15
+15 Now will I recall God’s works;<br>what I have seen, I will describe.<br>By the LORD’s word his works were brought into being;<br>he accepts the one who does his will. ^sirach-42-15
 
-what I have seen, I will describe.
+16 As the shining sun is clear to all,<br>so the glory of the LORD fills all his works; ^sirach-42-16
 
-By the LORD’s word his works were brought into being;
+17 Yet even God’s holy ones must fail<br>in recounting the wonders of the LORD,<br>Though God has given his hosts the strength<br>to stand firm before his glory. ^sirach-42-17
 
-he accepts the one who does his will.
+18 He searches out the abyss and penetrates the heart;<br>their secrets he understands.<br>For the Most High possesses all knowledge,<br>and sees from of old the things that are to come. ^sirach-42-18
 
-16 As the shining sun is clear to all, ^sirach-42-16
+19 He makes known the past and the future,<br>and reveals the deepest secrets. ^sirach-42-19
 
-so the glory of the LORD fills all his works;
+20 He lacks no understanding;<br>no single thing escapes him. ^sirach-42-20
 
-17 Yet even God’s holy ones must fail ^sirach-42-17
+21 He regulates the mighty deeds of his wisdom;<br>he is from all eternity one and the same,<br>With nothing added, nothing taken away;<br>no need of a counselor for him! ^sirach-42-21
 
-in recounting the wonders of the LORD,
+22 How beautiful are all his works,<br>delightful to gaze upon and a joy to behold! ^sirach-42-22
 
-Though God has given his hosts the strength
+23 Everything lives and abides forever;<br>and to meet each need all things are preserved. ^sirach-42-23
 
-to stand firm before his glory.
+24 All of them differ, one from another,<br>yet none of them has he made in vain; ^sirach-42-24
 
-18 He searches out the abyss and penetrates the heart; ^sirach-42-18
-
-their secrets he understands.
-
-For the Most High possesses all knowledge,
-
-and sees from of old the things that are to come.
-
-19 He makes known the past and the future, ^sirach-42-19
-
-and reveals the deepest secrets.
-
-20 He lacks no understanding; ^sirach-42-20
-
-no single thing escapes him.
-
-21 He regulates the mighty deeds of his wisdom; ^sirach-42-21
-
-he is from all eternity one and the same,
-
-With nothing added, nothing taken away;
-
-no need of a counselor for him!
-
-22 How beautiful are all his works, ^sirach-42-22
-
-delightful to gaze upon and a joy to behold!
-
-23 Everything lives and abides forever; ^sirach-42-23
-
-and to meet each need all things are preserved.
-
-24 All of them differ, one from another, ^sirach-42-24
-
-yet none of them has he made in vain;
-
-25 For each in turn, as it comes, is good; ^sirach-42-25
-
-can one ever see enough of their splendor?
+25 For each in turn, as it comes, is good;<br>can one ever see enough of their splendor? ^sirach-42-25
 
 \* (42:9] – [14) Ben Sira considers a daughter to be a source of anxiety to her father, lest she fail to marry, or be defiled, or lest, marrying, she be childless, prove unfaithful, or find herself sterile (vv. [9] – [10]). He is advised to keep a close watch on her and on her companions, lest he suffer on her account among the people (vv. [11] – [12]). The exhortations, which take into account only a father’s concern, are quite unflattering to young women. The concluding statements (vv. [13] – [14]) show the limitations of Ben Sira’s perspective in the male-oriented society of his day.
 

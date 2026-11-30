@@ -22,269 +22,137 @@ description: Lamentations, Chapter 3
 
 ### The Voice of a Suffering Individual
 
-1 I am one who has known affliction ^lamentations-03-1
+1 I am one who has known affliction<br>under the rod of God’s anger, ^lamentations-03-1
 
-under the rod of God’s anger,
+2 One whom he has driven and forced to walk<br>in darkness, not in light; ^lamentations-03-2
 
-2 One whom he has driven and forced to walk ^lamentations-03-2
+3 Against me alone he turns his hand—<br>again and again all day long. ^lamentations-03-3
 
-in darkness, not in light;
+4 He has worn away my flesh and my skin,<br>he has broken my bones; ^lamentations-03-4
 
-3 Against me alone he turns his hand— ^lamentations-03-3
+5 He has besieged me all around<br>with poverty and hardship; ^lamentations-03-5
 
-again and again all day long.
+6 He has left me to dwell in dark places<br>like those long dead. ^lamentations-03-6
 
-4 He has worn away my flesh and my skin, ^lamentations-03-4
+7 He has hemmed me in with no escape,<br>weighed me down with chains; ^lamentations-03-7
 
-he has broken my bones;
+8 Even when I cry for help,<br>he stops my prayer; ^lamentations-03-8
 
-5 He has besieged me all around ^lamentations-03-5
+9 He has hemmed in my ways with fitted stones,<br>and made my paths crooked. ^lamentations-03-9
 
-with poverty and hardship;
+10 He has been a bear lying in wait for me,<br>a lion in hiding! ^lamentations-03-10
 
-6 He has left me to dwell in dark places ^lamentations-03-6
+11 He turned me aside and tore me apart,<br>leaving me ravaged. ^lamentations-03-11
 
-like those long dead.
+12 He bent his bow, and set me up<br>as a target for his arrow. ^lamentations-03-12
 
-7 He has hemmed me in with no escape, ^lamentations-03-7
+13 He pierced my kidneys<br>with shafts from his quiver. ^lamentations-03-13
 
-weighed me down with chains;
+14 I have become a laughingstock to all my people,<br>their taunt all day long; ^lamentations-03-14
 
-8 Even when I cry for help, ^lamentations-03-8
+15 He has sated me with bitterness,<br>filled me with wormwood. ^lamentations-03-15
 
-he stops my prayer;
+16 He has made me eat gravel,<br>trampled me into the dust; ^lamentations-03-16
 
-9 He has hemmed in my ways with fitted stones, ^lamentations-03-9
+17 My life is deprived of peace,<br>I have forgotten what happiness is; ^lamentations-03-17
 
-and made my paths crooked.
+18 My enduring hope, I said,<br>has perished before the LORD. ^lamentations-03-18
 
-10 He has been a bear lying in wait for me, ^lamentations-03-10
+19 The thought of my wretched homelessness<br>is wormwood and poison; ^lamentations-03-19
 
-a lion in hiding!
+20 Remembering it over and over,<br>my soul is downcast. ^lamentations-03-20
 
-11 He turned me aside and tore me apart, ^lamentations-03-11
+21 But this I will call to mind;<br>therefore I will hope: ^lamentations-03-21
 
-leaving me ravaged.
+22 The LORD’s acts of mercy are not exhausted,<br>his compassion is not spent; ^lamentations-03-22
 
-12 He bent his bow, and set me up ^lamentations-03-12
+23 They are renewed each morning—<br>great is your faithfulness! ^lamentations-03-23
 
-as a target for his arrow.
+24 The LORD is my portion, I tell myself,<br>therefore I will hope in him. ^lamentations-03-24
 
-13 He pierced my kidneys ^lamentations-03-13
+25 The LORD is good to those who trust in him,<br>to the one that seeks him; ^lamentations-03-25
 
-with shafts from his quiver.
+26 It is good to hope in silence<br>for the LORD’s deliverance. ^lamentations-03-26
 
-14 I have become a laughingstock to all my people, ^lamentations-03-14
+27 It is good for a person, when young,<br>to bear the yoke, ^lamentations-03-27
 
-their taunt all day long;
+28 To sit alone and in silence,<br>when its weight lies heavy, ^lamentations-03-28
 
-15 He has sated me with bitterness, ^lamentations-03-15
+29 To put one’s mouth in the dust—<br>there may yet be hope— ^lamentations-03-29
 
-filled me with wormwood.
+30 To offer one’s cheek to be struck,<br>to be filled with disgrace. ^lamentations-03-30
 
-16 He has made me eat gravel, ^lamentations-03-16
+31 For the Lord does not<br>reject forever; ^lamentations-03-31
 
-trampled me into the dust;
+32 Though he brings grief, he takes pity,<br>according to the abundance of his mercy; ^lamentations-03-32
 
-17 My life is deprived of peace, ^lamentations-03-17
+33 He does not willingly afflict<br>or bring grief to human beings. ^lamentations-03-33
 
-I have forgotten what happiness is;
+34 That someone tramples underfoot<br>all the prisoners in the land, ^lamentations-03-34
 
-18 My enduring hope, I said, ^lamentations-03-18
+35 Or denies justice to anyone<br>in the very sight of the Most High, ^lamentations-03-35
 
-has perished before the LORD.
+36 Or subverts a person’s lawsuit—<br>does the Lord not see? ^lamentations-03-36
 
-19 The thought of my wretched homelessness ^lamentations-03-19
+37 Who speaks so that it comes to pass,<br>unless the Lord commands it? ^lamentations-03-37
 
-is wormwood and poison;
+38 Is it not at the word of the Most High<br>that both good and bad take place? ^lamentations-03-38
 
-20 Remembering it over and over, ^lamentations-03-20
+39 What should the living complain about?<br>about their sins! ^lamentations-03-39
 
-my soul is downcast.
+40 Let us search and examine our ways,<br>and return to the LORD! ^lamentations-03-40
 
-21 But this I will call to mind; ^lamentations-03-21
+41 Let us lift up our hearts as well as our hands<br>toward God in heaven! ^lamentations-03-41
 
-therefore I will hope:
+42 We have rebelled and been obstinate;<br>you have not forgiven us. ^lamentations-03-42
 
-22 The LORD’s acts of mercy are not exhausted, ^lamentations-03-22
+43 You wrapped yourself in wrath and pursued us,<br>killing without pity; ^lamentations-03-43
 
-his compassion is not spent;
+44 You wrapped yourself in a cloud,<br>which no prayer could pierce. ^lamentations-03-44
 
-23 They are renewed each morning— ^lamentations-03-23
+45 You have made us filth and rubbish<br>among the peoples. ^lamentations-03-45
 
-great is your faithfulness!
+46 They have opened their mouths against us,<br>all our enemies; ^lamentations-03-46
 
-24 The LORD is my portion, I tell myself, ^lamentations-03-24
+47 Panic and the pit have been our lot,<br>desolation and destruction; ^lamentations-03-47
 
-therefore I will hope in him.
+48 My eyes stream with tears over the destruction<br>of the daughter of my people. ^lamentations-03-48
 
-25 The LORD is good to those who trust in him, ^lamentations-03-25
+49 My eyes will flow without ceasing,<br>without rest, ^lamentations-03-49
 
-to the one that seeks him;
+50 Until the LORD from heaven<br>looks down and sees. ^lamentations-03-50
 
-26 It is good to hope in silence ^lamentations-03-26
+51 I am tormented by the sight<br>of all the daughters of my city. ^lamentations-03-51
 
-for the LORD’s deliverance.
+52 Without cause, my enemies snared me<br>as though I were a bird; ^lamentations-03-52
 
-27 It is good for a person, when young, ^lamentations-03-27
+53 They tried to end my life in the pit,<br>pelting me with stones. ^lamentations-03-53
 
-to bear the yoke,
+54 The waters flowed over my head:<br>and I said, “I am lost!” ^lamentations-03-54
 
-28 To sit alone and in silence, ^lamentations-03-28
+55 I have called upon your name, O LORD,<br>from the bottom of the pit; ^lamentations-03-55
 
-when its weight lies heavy,
+56 You heard me call, “Do not let your ear be deaf<br>to my cry for help.” ^lamentations-03-56
 
-29 To put one’s mouth in the dust— ^lamentations-03-29
+57 You drew near on the day I called you;<br>you said, “Do not fear!” ^lamentations-03-57
 
-there may yet be hope—
+58 You pleaded my case, Lord,<br>you redeemed my life. ^lamentations-03-58
 
-30 To offer one’s cheek to be struck, ^lamentations-03-30
+59 You see, LORD, how I am wronged;<br>do me justice! ^lamentations-03-59
 
-to be filled with disgrace.
+60 You see all their vindictiveness,<br>all their plots against me. ^lamentations-03-60
 
-31 For the Lord does not ^lamentations-03-31
+61 You hear their reproach, LORD,<br>all their plots against me, ^lamentations-03-61
 
-reject forever;
+62 The whispered murmurings of my adversaries,<br>against me all day long; ^lamentations-03-62
 
-32 Though he brings grief, he takes pity, ^lamentations-03-32
+63 Look! Whether they sit or stand,<br>I am the butt of their taunt. ^lamentations-03-63
 
-according to the abundance of his mercy;
+64 Give them what they deserve, LORD,<br>according to their deeds; ^lamentations-03-64
 
-33 He does not willingly afflict ^lamentations-03-33
+65 Give them hardness of heart;<br>your curse be upon them; ^lamentations-03-65
 
-or bring grief to human beings.
-
-34 That someone tramples underfoot ^lamentations-03-34
-
-all the prisoners in the land,
-
-35 Or denies justice to anyone ^lamentations-03-35
-
-in the very sight of the Most High,
-
-36 Or subverts a person’s lawsuit— ^lamentations-03-36
-
-does the Lord not see?
-
-37 Who speaks so that it comes to pass, ^lamentations-03-37
-
-unless the Lord commands it?
-
-38 Is it not at the word of the Most High ^lamentations-03-38
-
-that both good and bad take place?
-
-39 What should the living complain about? ^lamentations-03-39
-
-about their sins!
-
-40 Let us search and examine our ways, ^lamentations-03-40
-
-and return to the LORD!
-
-41 Let us lift up our hearts as well as our hands ^lamentations-03-41
-
-toward God in heaven!
-
-42 We have rebelled and been obstinate; ^lamentations-03-42
-
-you have not forgiven us.
-
-43 You wrapped yourself in wrath and pursued us, ^lamentations-03-43
-
-killing without pity;
-
-44 You wrapped yourself in a cloud, ^lamentations-03-44
-
-which no prayer could pierce.
-
-45 You have made us filth and rubbish ^lamentations-03-45
-
-among the peoples.
-
-46 They have opened their mouths against us, ^lamentations-03-46
-
-all our enemies;
-
-47 Panic and the pit have been our lot, ^lamentations-03-47
-
-desolation and destruction;
-
-48 My eyes stream with tears over the destruction ^lamentations-03-48
-
-of the daughter of my people.
-
-49 My eyes will flow without ceasing, ^lamentations-03-49
-
-without rest,
-
-50 Until the LORD from heaven ^lamentations-03-50
-
-looks down and sees.
-
-51 I am tormented by the sight ^lamentations-03-51
-
-of all the daughters of my city.
-
-52 Without cause, my enemies snared me ^lamentations-03-52
-
-as though I were a bird;
-
-53 They tried to end my life in the pit, ^lamentations-03-53
-
-pelting me with stones.
-
-54 The waters flowed over my head: ^lamentations-03-54
-
-and I said, “I am lost!”
-
-55 I have called upon your name, O LORD, ^lamentations-03-55
-
-from the bottom of the pit;
-
-56 You heard me call, “Do not let your ear be deaf ^lamentations-03-56
-
-to my cry for help.”
-
-57 You drew near on the day I called you; ^lamentations-03-57
-
-you said, “Do not fear!”
-
-58 You pleaded my case, Lord, ^lamentations-03-58
-
-you redeemed my life.
-
-59 You see, LORD, how I am wronged; ^lamentations-03-59
-
-do me justice!
-
-60 You see all their vindictiveness, ^lamentations-03-60
-
-all their plots against me.
-
-61 You hear their reproach, LORD, ^lamentations-03-61
-
-all their plots against me,
-
-62 The whispered murmurings of my adversaries, ^lamentations-03-62
-
-against me all day long;
-
-63 Look! Whether they sit or stand, ^lamentations-03-63
-
-I am the butt of their taunt.
-
-64 Give them what they deserve, LORD, ^lamentations-03-64
-
-according to their deeds;
-
-65 Give them hardness of heart; ^lamentations-03-65
-
-your curse be upon them;
-
-66 Pursue them in wrath and destroy them ^lamentations-03-66
-
-from under the LORD’s heaven!
+66 Pursue them in wrath and destroy them<br>from under the LORD’s heaven! ^lamentations-03-66
 
 \* (3:1] – [66) This chapter is focused less on the destruction of Jerusalem than are chaps. [1] and [2] and more on the suffering of an individual. The identity of the individual is never given, and one probably should not search for a specific identification of the speaker. The figure of the representative sufferer makes concrete the pain of the people in a way similar to the personification of Zion as a woman in chaps. [1] and [2]. Indeed, in vv. [40] – [48] the individual voice gives way to a communal voice, returning in vv. [49] – [66] to the individual sufferer.
 

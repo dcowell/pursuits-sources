@@ -60,67 +60,23 @@ description: 2 Samuel, Chapter 1
 
 18 (he commanded that it be taught to the Judahites; it is recorded in the Book of Jashar): ^2-samuel-01-18
 
-19 Alas! the glory of Israel, ^2-samuel-01-19
+19 Alas! the glory of Israel,<br>slain upon your heights!<br>How can the warriors have fallen! ^2-samuel-01-19
 
-slain upon your heights!
+20 Do not report it in Gath,<br>as good news in Ashkelon’s streets,<br>Lest Philistine women rejoice,<br>lest the women of the uncircumcised exult! ^2-samuel-01-20
 
-How can the warriors have fallen!
+21 O mountains of Gilboa,<br>upon you be neither dew nor rain,<br>nor surging from the deeps!<br>Defiled there the warriors’ shields,<br>the shield of Saul—no longer anointed with oil! ^2-samuel-01-21
 
-20 Do not report it in Gath, ^2-samuel-01-20
+22 From the blood of the slain,<br>from the bodies of the warriors,<br>The bow of Jonathan did not turn back,<br>nor the sword of Saul return unstained. ^2-samuel-01-22
 
-as good news in Ashkelon’s streets,
+23 Saul and Jonathan, beloved and dear,<br>separated neither in life nor death,<br>swifter than eagles, stronger than lions! ^2-samuel-01-23
 
-Lest Philistine women rejoice,
+24 Women of Israel, weep over Saul,<br>who clothed you in scarlet and in finery,<br>covered your clothing with ornaments of gold. ^2-samuel-01-24
 
-lest the women of the uncircumcised exult!
+25 How can the warriors have fallen<br>in the thick of battle!<br>Jonathan—slain upon your heights! ^2-samuel-01-25
 
-21 O mountains of Gilboa, ^2-samuel-01-21
+26 I grieve for you, Jonathan my brother!<br>Most dear have you been to me;<br>More wondrous your love to me<br>than the love of women. ^2-samuel-01-26
 
-upon you be neither dew nor rain,
-
-nor surging from the deeps!
-
-Defiled there the warriors’ shields,
-
-the shield of Saul—no longer anointed with oil!
-
-22 From the blood of the slain, ^2-samuel-01-22
-
-from the bodies of the warriors,
-
-The bow of Jonathan did not turn back,
-
-nor the sword of Saul return unstained.
-
-23 Saul and Jonathan, beloved and dear, ^2-samuel-01-23
-
-separated neither in life nor death,
-
-swifter than eagles, stronger than lions!
-
-24 Women of Israel, weep over Saul, ^2-samuel-01-24
-
-who clothed you in scarlet and in finery,
-
-covered your clothing with ornaments of gold.
-
-25 How can the warriors have fallen ^2-samuel-01-25
-
-in the thick of battle!
-
-Jonathan—slain upon your heights!
-
-26 I grieve for you, Jonathan my brother! ^2-samuel-01-26
-
-Most dear have you been to me;
-
-More wondrous your love to me
-
-than the love of women.
-
-27 How can the warriors have fallen, ^2-samuel-01-27
-
-the weapons of war have perished!
+27 How can the warriors have fallen,<br>the weapons of war have perished! ^2-samuel-01-27
 
 \* (1:21) Surging from the deeps: this conjectural reading of the Hebrew yields a parallelism with dew and rain: the mountains where the warriors have fallen in battle are to be desiccated, deprived of water from above (rain, dew) and below (the primordial deeps).
 

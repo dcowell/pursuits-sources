@@ -32,9 +32,7 @@ description: 2 Chronicles, Chapter 33
 
 5 and he built altars to the whole host of heaven in the two courts of the house of the LORD. ^2-chronicles-33-5
 
-6 It was he, too, who immolated his children by fire in the Valley of Ben-hinnom. He practiced soothsaying and divination, and reintroduced the consulting of ghosts and spirits. ^2-chronicles-33-6
-
-He did much evil in the LORD’s sight and provoked him to anger.
+6 It was he, too, who immolated his children by fire in the Valley of Ben-hinnom. He practiced soothsaying and divination, and reintroduced the consulting of ghosts and spirits.<br>He did much evil in the LORD’s sight and provoked him to anger. ^2-chronicles-33-6
 
 7 An idol he had made he placed in the house of God, of which God had said to David and to his son Solomon: In this house and in Jerusalem, which I have chosen out of all the tribes of Israel, I shall set my name forever. ^2-chronicles-33-7
 

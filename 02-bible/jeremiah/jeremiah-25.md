@@ -82,71 +82,23 @@ description: Jeremiah, Chapter 25
 
 29 Now that I am inflicting evil on this city, called by my name, how can you possibly escape? You shall not escape! I am calling down the sword upon all the inhabitants of the earth—oracle of the LORD of hosts. ^jeremiah-25-29
 
-30 As for you, prophesy against them all these words and say to them: ^jeremiah-25-30
+30 As for you, prophesy against them all these words and say to them:<br>The LORD roars from on high,<br>from his holy dwelling he raises his voice;<br>Mightily he roars over his sheepfold,<br>a shout like that of vintagers echoes<br>over all the inhabitants of the earth. ^jeremiah-25-30
 
-The LORD roars from on high,
+31 The uproar spreads<br>to the end of the earth;<br>For the LORD has an indictment against the nations,<br>he enters into judgment against all flesh:<br>The wicked shall be given to the sword—<br>oracle of the LORD. ^jeremiah-25-31
 
-from his holy dwelling he raises his voice;
-
-Mightily he roars over his sheepfold,
-
-a shout like that of vintagers echoes
-
-over all the inhabitants of the earth.
-
-31 The uproar spreads ^jeremiah-25-31
-
-to the end of the earth;
-
-For the LORD has an indictment against the nations,
-
-he enters into judgment against all flesh:
-
-The wicked shall be given to the sword—
-
-oracle of the LORD.
-
-32 Thus says the LORD of hosts: ^jeremiah-25-32
-
-Look! disaster stalks
-
-nation after nation;
-
-A violent storm surges
-
-from the recesses of the earth.
+32 Thus says the LORD of hosts:<br>Look! disaster stalks<br>nation after nation;<br>A violent storm surges<br>from the recesses of the earth. ^jeremiah-25-32
 
 33 On that day, those whom the LORD has slain will be strewn from one end of the earth to the other. They will not be mourned, they will not be gathered, they will not be buried; they shall lie like dung upon the ground. ^jeremiah-25-33
 
-34 Howl, you shepherds, and wail! ^jeremiah-25-34
+34 Howl, you shepherds, and wail!<br>roll on the ground, leaders of the flock!<br>The time for your slaughter has come;<br>like choice rams you shall fall. ^jeremiah-25-34
 
-roll on the ground, leaders of the flock!
+35 There is no flight for the shepherds,<br>no escape for the leaders of the flock. ^jeremiah-25-35
 
-The time for your slaughter has come;
+36 Listen! Wailing from the shepherds,<br>howling from the leaders of the flock!<br>For the LORD lays waste their grazing place; ^jeremiah-25-36
 
-like choice rams you shall fall.
+37 desolate are the peaceful pastures,<br>from the burning wrath of the LORD. ^jeremiah-25-37
 
-35 There is no flight for the shepherds, ^jeremiah-25-35
-
-no escape for the leaders of the flock.
-
-36 Listen! Wailing from the shepherds, ^jeremiah-25-36
-
-howling from the leaders of the flock!
-
-For the LORD lays waste their grazing place;
-
-37 desolate are the peaceful pastures, ^jeremiah-25-37
-
-from the burning wrath of the LORD.
-
-38 Like a lion he leaves his lair, ^jeremiah-25-38
-
-and their land is made desolate
-
-By the sweeping sword,
-
-and the burning wrath of the LORD.
+38 Like a lion he leaves his lair,<br>and their land is made desolate<br>By the sweeping sword,<br>and the burning wrath of the LORD. ^jeremiah-25-38
 
 \* (25:1] – [14) The fourth year of Jehoiakim: 605 B.C. Officially, the first year of Nebuchadnezzar began the following year; but as early as his victory over Egypt at Carchemish in 605, Nebuchadnezzar wielded dominant power in the Near East. Jeremiah saw in him the fulfillment of his prophecy of the enemy to come from the north (cf. [1:13]; [6:22] – [24]). In vv. [11] – [12] the prophecy of the seventy years’ exile occurs for the first time; cf. [29:10]. This number signifies that the present generation must die out; cf. forty in the exodus tradition ([Nm 14:20] – [23]).
 

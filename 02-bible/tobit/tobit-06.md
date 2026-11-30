@@ -58,9 +58,7 @@ description: Tobit, Chapter 6
 
 17 When you go into the bridal chamber, take some of the fish’s liver and the heart, and place them on the embers intended for incense, and an odor will be given off. ^tobit-06-17
 
-18 As soon as the demon smells the odor, it will flee and never again show itself near her. Then when you are about to have intercourse with her, both of you must first get up to pray. Beg the Lord of heaven that mercy and protection be granted you. Do not be afraid, for she was set apart for you before the world existed. You will save her, and she will go with you. And I assume that you will have children by her, and they will be like brothers for you. So do not worry.” ^tobit-06-18
-
-When Tobiah heard Raphael’s words that she was his kinswoman, and of the lineage of his ancestral house, he loved her deeply, and his heart was truly set on her.
+18 As soon as the demon smells the odor, it will flee and never again show itself near her. Then when you are about to have intercourse with her, both of you must first get up to pray. Beg the Lord of heaven that mercy and protection be granted you. Do not be afraid, for she was set apart for you before the world existed. You will save her, and she will go with you. And I assume that you will have children by her, and they will be like brothers for you. So do not worry.”<br>When Tobiah heard Raphael’s words that she was his kinswoman, and of the lineage of his ancestral house, he loved her deeply, and his heart was truly set on her. ^tobit-06-18
 
 \* (6:2) Tigris River: this river is actually west of Nineveh, so they would not have come to it on their way to Media. See note on [1:15] and the Introduction.
 

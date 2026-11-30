@@ -38,9 +38,7 @@ description: Daniel, Chapter 14
 
 8 Enraged, the king called his priests and said to them, “Unless you tell me who it is that consumes these provisions, you shall die. But if you can show that Bel consumes them, Daniel shall die for blaspheming Bel.” ^daniel-14-8
 
-9 Daniel said to the king, “Let it be as you say!” ^daniel-14-9
-
-There were seventy priests of Bel, besides their wives and children.
+9 Daniel said to the king, “Let it be as you say!”<br>There were seventy priests of Bel, besides their wives and children. ^daniel-14-9
 
 10 When the king went with Daniel into the temple of Bel, ^daniel-14-10
 

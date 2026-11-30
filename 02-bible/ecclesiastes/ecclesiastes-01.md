@@ -22,43 +22,21 @@ description: Ecclesiastes, Chapter 1
 
 1 The words of David’s son, Qoheleth, king in Jerusalem: ^ecclesiastes-01-1
 
-2 Vanity of vanities, says Qoheleth, ^ecclesiastes-01-2
-
-vanity of vanities! All things are vanity!
+2 Vanity of vanities, says Qoheleth,<br>vanity of vanities! All things are vanity! ^ecclesiastes-01-2
 
 ### Vanity of Human Toil
 
-3 What profit have we from all the toil ^ecclesiastes-01-3
+3 What profit have we from all the toil<br>which we toil at under the sun? ^ecclesiastes-01-3
 
-which we toil at under the sun?
+4 One generation departs and another generation comes,<br>but the world forever stays. ^ecclesiastes-01-4
 
-4 One generation departs and another generation comes, ^ecclesiastes-01-4
+5 The sun rises and the sun sets;<br>then it presses on to the place where it rises. ^ecclesiastes-01-5
 
-but the world forever stays.
+6 Shifting south, then north,<br>back and forth shifts the wind, constantly shifting its course. ^ecclesiastes-01-6
 
-5 The sun rises and the sun sets; ^ecclesiastes-01-5
+7 All rivers flow to the sea,<br>yet never does the sea become full.<br>To the place where they flow,<br>the rivers continue to flow. ^ecclesiastes-01-7
 
-then it presses on to the place where it rises.
-
-6 Shifting south, then north, ^ecclesiastes-01-6
-
-back and forth shifts the wind, constantly shifting its course.
-
-7 All rivers flow to the sea, ^ecclesiastes-01-7
-
-yet never does the sea become full.
-
-To the place where they flow,
-
-the rivers continue to flow.
-
-8 All things are wearisome, ^ecclesiastes-01-8
-
-too wearisome for words.
-
-The eye is not satisfied by seeing
-
-nor has the ear enough of hearing.
+8 All things are wearisome,<br>too wearisome for words.<br>The eye is not satisfied by seeing<br>nor has the ear enough of hearing. ^ecclesiastes-01-8
 
 9 What has been, that will be; what has been done, that will be done. Nothing is new under the sun! ^ecclesiastes-01-9
 
@@ -72,25 +50,17 @@ nor has the ear enough of hearing.
 
 12 I, Qoheleth, was king over Israel in Jerusalem, ^ecclesiastes-01-12
 
-13 and I applied my mind to search and investigate in wisdom all things that are done under the sun. ^ecclesiastes-01-13
-
-A bad business God has given
-
-to human beings to be busied with.
+13 and I applied my mind to search and investigate in wisdom all things that are done under the sun.<br>A bad business God has given<br>to human beings to be busied with. ^ecclesiastes-01-13
 
 14 I have seen all things that are done under the sun, and behold, all is vanity and a chase after wind. ^ecclesiastes-01-14
 
-15 What is crooked cannot be made straight, ^ecclesiastes-01-15
-
-and you cannot count what is not there.
+15 What is crooked cannot be made straight,<br>and you cannot count what is not there. ^ecclesiastes-01-15
 
 16 Though I said to myself, “See, I have greatly increased my wisdom beyond all who were before me in Jerusalem, and my mind has broad experience of wisdom and knowledge,” ^ecclesiastes-01-16
 
 17 yet when I applied my mind to know wisdom and knowledge, madness and folly, I learned that this also is a chase after wind. ^ecclesiastes-01-17
 
-18 For in much wisdom there is much sorrow; ^ecclesiastes-01-18
-
-whoever increases knowledge increases grief.
+18 For in much wisdom there is much sorrow;<br>whoever increases knowledge increases grief. ^ecclesiastes-01-18
 
 \* (1]\] David’s son…king in Jerusalem: the intent of the author is to identify himself with Solomon. This is a literary device, by which the author hopes to commend his work to the public under the name of Israel’s most famous sage (see [1 Kgs 5:9] – [14]).
 

@@ -50,11 +50,7 @@ description: 2 Corinthians, Chapter 8
 
 14 your surplus at the present time should supply their needs, so that their surplus may also supply your needs, that there may be equality. ^2-corinthians-08-14
 
-15 As it is written: ^2-corinthians-08-15
-
-“Whoever had much did not have more,
-
-and whoever had little did not have less.”
+15 As it is written:<br>“Whoever had much did not have more,<br>and whoever had little did not have less.” ^2-corinthians-08-15
 
 **Titus and His Collaborators.**
 

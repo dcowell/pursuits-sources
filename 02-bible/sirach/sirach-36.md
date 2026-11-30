@@ -26,17 +26,11 @@ description: sirach-chapter 36
 
 2 and put all the nations in dread of you! ^sirach-36-2
 
-3 Raise your hand against the foreign people, ^sirach-36-3
+3 Raise your hand against the foreign people,<br>that they may see your mighty deeds. ^sirach-36-3
 
-that they may see your mighty deeds.
+4 As you have used us to show them your holiness,<br>so now use them to show us your glory. ^sirach-36-4
 
-4 As you have used us to show them your holiness, ^sirach-36-4
-
-so now use them to show us your glory.
-
-5 Thus they will know, as we know, ^sirach-36-5
-
-that there is no God but you.
+5 Thus they will know, as we know,<br>that there is no God but you. ^sirach-36-5
 
 6 Give new signs and work new wonders; ^sirach-36-6
 
@@ -46,17 +40,11 @@ that there is no God but you.
 
 9 humble the enemy, scatter the foe. ^sirach-36-9
 
-10 Hasten the ending, appoint the time, ^sirach-36-10
+10 Hasten the ending, appoint the time,<br>and let people proclaim your mighty deeds. ^sirach-36-10
 
-and let people proclaim your mighty deeds.
+11 Let raging fire consume the fugitive,<br>and your people’s oppressors meet destruction. ^sirach-36-11
 
-11 Let raging fire consume the fugitive, ^sirach-36-11
-
-and your people’s oppressors meet destruction.
-
-12 Crush the heads of the hostile rulers ^sirach-36-12
-
-who say, “There is no one besides me.”
+12 Crush the heads of the hostile rulers<br>who say, “There is no one besides me.” ^sirach-36-12
 
 13 Gather all the tribes of Jacob, ^sirach-36-13
 
@@ -66,75 +54,37 @@ who say, “There is no one besides me.”
 
 16 that they may inherit the land as in days of old. ^sirach-36-16
 
-17 Show mercy to the people called by your name: ^sirach-36-17
+17 Show mercy to the people called by your name:<br>Israel, whom you named your firstborn. ^sirach-36-17
 
-Israel, whom you named your firstborn.
+18 Take pity on your holy city:<br>Jerusalem, your dwelling place. ^sirach-36-18
 
-18 Take pity on your holy city: ^sirach-36-18
+19 Fill Zion with your majesty,<br>your temple with your glory. ^sirach-36-19
 
-Jerusalem, your dwelling place.
+20 Give evidence of your deeds of old;<br>fulfill the prophecies spoken in your name. ^sirach-36-20
 
-19 Fill Zion with your majesty, ^sirach-36-19
+21 Reward those who have hoped in you,<br>and let your prophets be proved true. ^sirach-36-21
 
-your temple with your glory.
-
-20 Give evidence of your deeds of old; ^sirach-36-20
-
-fulfill the prophecies spoken in your name.
-
-21 Reward those who have hoped in you, ^sirach-36-21
-
-and let your prophets be proved true.
-
-22 Hear the prayer of your servants, ^sirach-36-22
-
-according to your good will toward your people.
-
-Thus all the ends of the earth will know
-
-that you are the eternal God.
+22 Hear the prayer of your servants,<br>according to your good will toward your people.<br>Thus all the ends of the earth will know<br>that you are the eternal God. ^sirach-36-22
 
 ### Choice of Associates
 
-23 The throat can swallow any food, ^sirach-36-23
+23 The throat can swallow any food,<br>yet some foods are more agreeable than others. ^sirach-36-23
 
-yet some foods are more agreeable than others.
+24 The palate tests delicacies put forward as gifts,<br>so does a keen mind test deceitful tidbits. ^sirach-36-24
 
-24 The palate tests delicacies put forward as gifts, ^sirach-36-24
+25 One with a tortuous heart brings about grief,<br>but an experienced person can turn the tables on him. ^sirach-36-25
 
-so does a keen mind test deceitful tidbits.
+26 A woman will accept any man as husband,<br>but one woman will be preferable to another. ^sirach-36-26
 
-25 One with a tortuous heart brings about grief, ^sirach-36-25
+27 A woman’s beauty makes her husband’s face light up,<br>for it surpasses all else that delights the eye. ^sirach-36-27
 
-but an experienced person can turn the tables on him.
+28 And if, besides, her speech is soothing,<br>her husband’s lot is beyond that of mortal men. ^sirach-36-28
 
-26 A woman will accept any man as husband, ^sirach-36-26
+29 A wife is her husband’s richest treasure,<br>a help like himself and a staunch support. ^sirach-36-29
 
-but one woman will be preferable to another.
+30 A vineyard with no hedge will be overrun;<br>and a man with no wife becomes a homeless wanderer. ^sirach-36-30
 
-27 A woman’s beauty makes her husband’s face light up, ^sirach-36-27
-
-for it surpasses all else that delights the eye.
-
-28 And if, besides, her speech is soothing, ^sirach-36-28
-
-her husband’s lot is beyond that of mortal men.
-
-29 A wife is her husband’s richest treasure, ^sirach-36-29
-
-a help like himself and a staunch support.
-
-30 A vineyard with no hedge will be overrun; ^sirach-36-30
-
-and a man with no wife becomes a homeless wanderer.
-
-31 Who will trust an armed band ^sirach-36-31
-
-that shifts from city to city?
-
-Or a man who has no nest,
-
-who lodges wherever night overtakes him?
+31 Who will trust an armed band<br>that shifts from city to city?<br>Or a man who has no nest,<br>who lodges wherever night overtakes him? ^sirach-36-31
 
 \* (36:1] – [22) A prayer that God hasten the day for the gathering of the tribes of Israel, and Zion once more be filled with the divine glory. All the earth will then know that the Lord is the eternal God.
 

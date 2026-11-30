@@ -22,87 +22,23 @@ description: Isaiah, Chapter 15
 
 ### Moab
 
-1 Oracle on Moab: ^isaiah-15-1
+1 Oracle on Moab:<br>Laid waste in a night,<br>Ar of Moab is destroyed;<br>Laid waste in a night,<br>Kir of Moab is destroyed. ^isaiah-15-1
 
-Laid waste in a night,
+2 Daughter Dibon has gone up<br>to the high places to weep;<br>Over Nebo and over Medeba<br>Moab is wailing.<br>Every head is shaved,<br>every beard sheared off. ^isaiah-15-2
 
-Ar of Moab is destroyed;
+3 In the streets they wear sackcloth,<br>and on the rooftops;<br>In the squares<br>everyone wails, streaming with tears. ^isaiah-15-3
 
-Laid waste in a night,
+4 Heshbon and Elealeh cry out,<br>they are heard as far as Jahaz.<br>At this the loins of Moab tremble,<br>his soul quivers within him; ^isaiah-15-4
 
-Kir of Moab is destroyed.
+5 My heart cries out for Moab,<br>his fugitives reach Zoar,<br>Eglath-shelishiyah:<br>The ascent of Luhith<br>they ascend weeping;<br>On the way to Horonaim<br>they utter rending cries; ^isaiah-15-5
 
-2 Daughter Dibon has gone up ^isaiah-15-2
+6 The waters of Nimrim<br>have become a waste,<br>The grass is withered,<br>new growth is gone,<br>nothing is green. ^isaiah-15-6
 
-to the high places to weep;
+7 So now whatever they have acquired or stored away<br>they carry across the Wadi of the Poplars. ^isaiah-15-7
 
-Over Nebo and over Medeba
+8 The cry has gone round<br>the territory of Moab;<br>As far as Eglaim his wailing,<br>even at Beer-elim his wailing. ^isaiah-15-8
 
-Moab is wailing.
-
-Every head is shaved,
-
-every beard sheared off.
-
-3 In the streets they wear sackcloth, ^isaiah-15-3
-
-and on the rooftops;
-
-In the squares
-
-everyone wails, streaming with tears.
-
-4 Heshbon and Elealeh cry out, ^isaiah-15-4
-
-they are heard as far as Jahaz.
-
-At this the loins of Moab tremble,
-
-his soul quivers within him;
-
-5 My heart cries out for Moab, ^isaiah-15-5
-
-his fugitives reach Zoar,
-
-Eglath-shelishiyah:
-
-The ascent of Luhith
-
-they ascend weeping;
-
-On the way to Horonaim
-
-they utter rending cries;
-
-6 The waters of Nimrim ^isaiah-15-6
-
-have become a waste,
-
-The grass is withered,
-
-new growth is gone,
-
-nothing is green.
-
-7 So now whatever they have acquired or stored away ^isaiah-15-7
-
-they carry across the Wadi of the Poplars.
-
-8 The cry has gone round ^isaiah-15-8
-
-the territory of Moab;
-
-As far as Eglaim his wailing,
-
-even at Beer-elim his wailing.
-
-9 The waters of Dimon are filled with blood, ^isaiah-15-9
-
-but I will bring still more upon Dimon:
-
-Lions for those who are fleeing from Moab
-
-and for those who remain in the land!
+9 The waters of Dimon are filled with blood,<br>but I will bring still more upon Dimon:<br>Lions for those who are fleeing from Moab<br>and for those who remain in the land! ^isaiah-15-9
 
 \* (15:1] – [16:14) Both the historical situation reflected in this oracle against Moab and the date of composition are uncertain. Variants of the same poem are found in [Jer 48], and there are connections with [Nm 21:27] – [30] as well.
 

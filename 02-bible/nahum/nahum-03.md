@@ -20,187 +20,45 @@ description: Nahum, Chapter 3
 
 ## Chapter 3
 
-1 Ah! The bloody city, ^nahum-03-1
+1 Ah! The bloody city,<br>all lies,<br>Full of plunder,<br>whose looting never stops! ^nahum-03-1
 
-all lies,
+2 The crack of the whip,<br>the rumbling of wheels;<br>Horses galloping,<br>chariots bounding, ^nahum-03-2
 
-Full of plunder,
+3 Cavalry charging,<br>the flash of the sword,<br>the gleam of the spear;<br>A multitude of slain,<br>a mass of corpses,<br>Endless bodies<br>to stumble upon! ^nahum-03-3
 
-whose looting never stops!
+4 For the many debaucheries of the prostitute,<br>a charming mistress of witchcraft,<br>Who enslaved nations with her prostitution,<br>and peoples by her witchcraft: ^nahum-03-4
 
-2 The crack of the whip, ^nahum-03-2
+5 I now come against you—<br>oracle of the LORD of hosts—<br>and I will lift your skirt above your face;<br>I will show your nakedness to the nations,<br>to the kingdoms your shame! ^nahum-03-5
 
-the rumbling of wheels;
+6 I will cast filth upon you,<br>disgrace you and make you a spectacle; ^nahum-03-6
 
-Horses galloping,
-
-chariots bounding,
-
-3 Cavalry charging, ^nahum-03-3
-
-the flash of the sword,
-
-the gleam of the spear;
-
-A multitude of slain,
-
-a mass of corpses,
-
-Endless bodies
-
-to stumble upon!
-
-4 For the many debaucheries of the prostitute, ^nahum-03-4
-
-a charming mistress of witchcraft,
-
-Who enslaved nations with her prostitution,
-
-and peoples by her witchcraft:
-
-5 I now come against you— ^nahum-03-5
-
-oracle of the LORD of hosts—
-
-and I will lift your skirt above your face;
-
-I will show your nakedness to the nations,
-
-to the kingdoms your shame!
-
-6 I will cast filth upon you, ^nahum-03-6
-
-disgrace you and make you a spectacle;
-
-7 Until everyone who sees you ^nahum-03-7
-
-runs from you saying,
-
-“Nineveh is destroyed;
-
-who can pity her?
-
-Where can I find
-
-any to console you?”
+7 Until everyone who sees you<br>runs from you saying,<br>“Nineveh is destroyed;<br>who can pity her?<br>Where can I find<br>any to console you?” ^nahum-03-7
 
 ### Nineveh’s Inescapable Fate
 
-8 Are you better than No-amon ^nahum-03-8
+8 Are you better than No-amon<br>that was set among the Nile’s canals,<br>Surrounded by waters,<br>with the river for her rampart<br>and water for her wall? ^nahum-03-8
 
-that was set among the Nile’s canals,
+9 Ethiopia was her strength,<br>and Egypt without end;<br>Put and the Libyans<br>were her allies. ^nahum-03-9
 
-Surrounded by waters,
+10 Yet even she became an exile,<br>and went into captivity;<br>Even her little ones were dashed to pieces<br>at the corner of every street;<br>For her nobles they cast lots,<br>and all her great ones were put into chains. ^nahum-03-10
 
-with the river for her rampart
+11 You, too, will drink of this;<br>you will be overcome;<br>You, too, will seek<br>a refuge from the foe. ^nahum-03-11
 
-and water for her wall?
+12 But all your fortresses are fig trees,<br>bearing early figs;<br>When shaken, they fall<br>into the devourer’s mouth. ^nahum-03-12
 
-9 Ethiopia was her strength, ^nahum-03-9
+13 Indeed your troops<br>are women in your midst;<br>To your foes are open wide<br>the gates of your land,<br>fire has consumed their bars. ^nahum-03-13
 
-and Egypt without end;
+14 Draw water for the siege,<br>strengthen your fortresses;<br>Go down into the mud<br>and tread the clay,<br>take hold of the brick mold! ^nahum-03-14
 
-Put and the Libyans
+15 There the fire will consume you,<br>the sword will cut you down;<br>it will consume you like the grasshoppers.<br>Multiply like the grasshoppers,<br>multiply like the locusts! ^nahum-03-15
 
-were her allies.
+16 You have made your traders more numerous<br>than the stars of the heavens;<br>like grasshoppers that shed their skins and fly away. ^nahum-03-16
 
-10 Yet even she became an exile, ^nahum-03-10
+17 Your sentries are like locusts,<br>and your scribes like locust swarms<br>Gathered on the rubble fences<br>on a cold day!<br>Yet when the sun rises, they vanish,<br>and no one knows where they have gone. ^nahum-03-17
 
-and went into captivity;
+18 Your shepherds slumber,<br>O king of Assyria,<br>your nobles have gone to rest;<br>Your people are scattered upon the mountains,<br>with none to gather them. ^nahum-03-18
 
-Even her little ones were dashed to pieces
-
-at the corner of every street;
-
-For her nobles they cast lots,
-
-and all her great ones were put into chains.
-
-11 You, too, will drink of this; ^nahum-03-11
-
-you will be overcome;
-
-You, too, will seek
-
-a refuge from the foe.
-
-12 But all your fortresses are fig trees, ^nahum-03-12
-
-bearing early figs;
-
-When shaken, they fall
-
-into the devourer’s mouth.
-
-13 Indeed your troops ^nahum-03-13
-
-are women in your midst;
-
-To your foes are open wide
-
-the gates of your land,
-
-fire has consumed their bars.
-
-14 Draw water for the siege, ^nahum-03-14
-
-strengthen your fortresses;
-
-Go down into the mud
-
-and tread the clay,
-
-take hold of the brick mold!
-
-15 There the fire will consume you, ^nahum-03-15
-
-the sword will cut you down;
-
-it will consume you like the grasshoppers.
-
-Multiply like the grasshoppers,
-
-multiply like the locusts!
-
-16 You have made your traders more numerous ^nahum-03-16
-
-than the stars of the heavens;
-
-like grasshoppers that shed their skins and fly away.
-
-17 Your sentries are like locusts, ^nahum-03-17
-
-and your scribes like locust swarms
-
-Gathered on the rubble fences
-
-on a cold day!
-
-Yet when the sun rises, they vanish,
-
-and no one knows where they have gone.
-
-18 Your shepherds slumber, ^nahum-03-18
-
-O king of Assyria,
-
-your nobles have gone to rest;
-
-Your people are scattered upon the mountains,
-
-with none to gather them.
-
-19 There is no healing for your hurt, ^nahum-03-19
-
-your wound is fatal.
-
-All who hear this news of you
-
-clap their hands over you;
-
-For who has not suffered
-
-under your endless malice?
+19 There is no healing for your hurt,<br>your wound is fatal.<br>All who hear this news of you<br>clap their hands over you;<br>For who has not suffered<br>under your endless malice? ^nahum-03-19
 
 \* (3:5] – [6) The punishment for adulterous women.
 

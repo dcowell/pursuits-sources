@@ -24,153 +24,49 @@ description: Isaiah, Chapter 2
 
 ### Zion, the Royal City of God
 
-2 In days to come, ^isaiah-02-2
+2 In days to come,<br>The mountain of the LORD’s house<br>shall be established as the highest mountain<br>and raised above the hills.<br>All nations shall stream toward it. ^isaiah-02-2
 
-The mountain of the LORD’s house
+3 Many peoples shall come and say:<br>“Come, let us go up to the LORD’s mountain,<br>to the house of the God of Jacob,<br>That he may instruct us in his ways,<br>and we may walk in his paths.”<br>For from Zion shall go forth instruction,<br>and the word of the LORD from Jerusalem. ^isaiah-02-3
 
-shall be established as the highest mountain
+4 He shall judge between the nations,<br>and set terms for many peoples.<br>They shall beat their swords into plowshares<br>and their spears into pruning hooks;<br>One nation shall not raise the sword against another,<br>nor shall they train for war again. ^isaiah-02-4
 
-and raised above the hills.
-
-All nations shall stream toward it.
-
-3 Many peoples shall come and say: ^isaiah-02-3
-
-“Come, let us go up to the LORD’s mountain,
-
-to the house of the God of Jacob,
-
-That he may instruct us in his ways,
-
-and we may walk in his paths.”
-
-For from Zion shall go forth instruction,
-
-and the word of the LORD from Jerusalem.
-
-4 He shall judge between the nations, ^isaiah-02-4
-
-and set terms for many peoples.
-
-They shall beat their swords into plowshares
-
-and their spears into pruning hooks;
-
-One nation shall not raise the sword against another,
-
-nor shall they train for war again.
-
-5 House of Jacob, come, ^isaiah-02-5
-
-let us walk in the light of the LORD!
+5 House of Jacob, come,<br>let us walk in the light of the LORD! ^isaiah-02-5
 
 ### The Lord’s Day of Judgment on Pride
 
-6 You have abandoned your people, ^isaiah-02-6
+6 You have abandoned your people,<br>the house of Jacob!<br>Because they are filled with diviners,<br>and soothsayers, like the Philistines;<br>with foreigners they clasp hands. ^isaiah-02-6
 
-the house of Jacob!
+7 Their land is full of silver and gold,<br>there is no end to their treasures;<br>Their land is full of horses,<br>there is no end to their chariots. ^isaiah-02-7
 
-Because they are filled with diviners,
+8 Their land is full of idols;<br>they bow down to the works of their hands,<br>what their fingers have made. ^isaiah-02-8
 
-and soothsayers, like the Philistines;
+9 So all shall be abased,<br>each one brought low.<br>Do not pardon them! ^isaiah-02-9
 
-with foreigners they clasp hands.
+10 Get behind the rocks,<br>hide in the dust,<br>From the terror of the LORD<br>and the splendor of his majesty! ^isaiah-02-10
 
-7 Their land is full of silver and gold, ^isaiah-02-7
+11 The eyes of human pride shall be lowered,<br>the arrogance of mortals shall be abased,<br>and the LORD alone will be exalted, on that day. ^isaiah-02-11
 
-there is no end to their treasures;
+12 For the LORD of hosts will have his day<br>against all that is proud and arrogant,<br>against all that is high, and it will be brought low; ^isaiah-02-12
 
-Their land is full of horses,
+13 Yes, against all the cedars of Lebanon<br>and against all the oaks of Bashan, ^isaiah-02-13
 
-there is no end to their chariots.
+14 Against all the lofty mountains<br>and all the high hills, ^isaiah-02-14
 
-8 Their land is full of idols; ^isaiah-02-8
+15 Against every lofty tower<br>and every fortified wall, ^isaiah-02-15
 
-they bow down to the works of their hands,
+16 Against all the ships of Tarshish<br>and all stately vessels. ^isaiah-02-16
 
-what their fingers have made.
-
-9 So all shall be abased, ^isaiah-02-9
-
-each one brought low.
-
-Do not pardon them!
-
-10 Get behind the rocks, ^isaiah-02-10
-
-hide in the dust,
-
-From the terror of the LORD
-
-and the splendor of his majesty!
-
-11 The eyes of human pride shall be lowered, ^isaiah-02-11
-
-the arrogance of mortals shall be abased,
-
-and the LORD alone will be exalted, on that day.
-
-12 For the LORD of hosts will have his day ^isaiah-02-12
-
-against all that is proud and arrogant,
-
-against all that is high, and it will be brought low;
-
-13 Yes, against all the cedars of Lebanon ^isaiah-02-13
-
-and against all the oaks of Bashan,
-
-14 Against all the lofty mountains ^isaiah-02-14
-
-and all the high hills,
-
-15 Against every lofty tower ^isaiah-02-15
-
-and every fortified wall,
-
-16 Against all the ships of Tarshish ^isaiah-02-16
-
-and all stately vessels.
-
-17 Then human pride shall be abased, ^isaiah-02-17
-
-the arrogance of mortals brought low,
-
-And the LORD alone will be exalted on that day.
+17 Then human pride shall be abased,<br>the arrogance of mortals brought low,<br>And the LORD alone will be exalted on that day. ^isaiah-02-17
 
 18 The idols will vanish completely. ^isaiah-02-18
 
-19 People will go into caves in the rocks ^isaiah-02-19
+19 People will go into caves in the rocks<br>and into holes in the earth,<br>At the terror of the LORD<br>and the splendor of his majesty,<br>as he rises to overawe the earth. ^isaiah-02-19
 
-and into holes in the earth,
+20 On that day people shall throw to moles and bats<br>their idols of silver and their idols of gold<br>which they made for themselves to worship. ^isaiah-02-20
 
-At the terror of the LORD
+21 And they shall go into caverns in the rocks<br>and into crevices in the cliffs,<br>At the terror of the LORD<br>and the splendor of his majesty,<br>as he rises to overawe the earth. ^isaiah-02-21
 
-and the splendor of his majesty,
-
-as he rises to overawe the earth.
-
-20 On that day people shall throw to moles and bats ^isaiah-02-20
-
-their idols of silver and their idols of gold
-
-which they made for themselves to worship.
-
-21 And they shall go into caverns in the rocks ^isaiah-02-21
-
-and into crevices in the cliffs,
-
-At the terror of the LORD
-
-and the splendor of his majesty,
-
-as he rises to overawe the earth.
-
-22 As for you, stop worrying about mortals, ^isaiah-02-22
-
-in whose nostrils is but a breath;
-
-for of what worth are they?
+22 As for you, stop worrying about mortals,<br>in whose nostrils is but a breath;<br>for of what worth are they? ^isaiah-02-22
 
 \* (2:1) This editorial heading probably introduced the collection of chaps. [2] – [12], to which chap. [1] with its introduction was added later (see note on [1:2] – [31]).
 

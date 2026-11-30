@@ -76,9 +76,7 @@ description: exodus-chapter 12
 
 26 When your children ask you, ‘What does this rite of yours mean?’ ^exodus-12-26
 
-27 you will reply, ‘It is the Passover sacrifice for the LORD, who passed over the houses of the Israelites in Egypt; when he struck down the Egyptians, he delivered our houses.’” ^exodus-12-27
-
-Then the people knelt and bowed down,
+27 you will reply, ‘It is the Passover sacrifice for the LORD, who passed over the houses of the Israelites in Egypt; when he struck down the Egyptians, he delivered our houses.’”<br>Then the people knelt and bowed down, ^exodus-12-27
 
 28 and the Israelites went and did exactly as the LORD had commanded Moses and Aaron. ^exodus-12-28
 

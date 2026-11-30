@@ -20,125 +20,65 @@ description: Proverbs, Chapter 20
 
 ## Chapter 20
 
-1 Wine is arrogant, strong drink is riotous; ^proverbs-20-1
+1 Wine is arrogant, strong drink is riotous;<br>none who are intoxicated by them are wise. ^proverbs-20-1
 
-none who are intoxicated by them are wise.
+2 The terror of a king is like the roar of a lion;<br>those who incur his anger forfeit their lives. ^proverbs-20-2
 
-2 The terror of a king is like the roar of a lion; ^proverbs-20-2
+3 A person gains honor by avoiding strife,<br>while every fool starts a quarrel. ^proverbs-20-3
 
-those who incur his anger forfeit their lives.
+4 In seedtime sluggards do not plow;<br>when they look for the harvest, it is not there. ^proverbs-20-4
 
-3 A person gains honor by avoiding strife, ^proverbs-20-3
+5 The intention of the human heart is deep water,<br>but the intelligent draw it forth. ^proverbs-20-5
 
-while every fool starts a quarrel.
+6 Many say, “My loyal friend,”<br>but who can find someone worthy of trust? ^proverbs-20-6
 
-4 In seedtime sluggards do not plow; ^proverbs-20-4
+7 The just walk in integrity;<br>happy are their children after them! ^proverbs-20-7
 
-when they look for the harvest, it is not there.
+8 A king seated on the throne of judgment<br>dispels all evil with his glance. ^proverbs-20-8
 
-5 The intention of the human heart is deep water, ^proverbs-20-5
+9 Who can say, “I have made my heart clean,<br>I am cleansed of my sin”? ^proverbs-20-9
 
-but the intelligent draw it forth.
+10 Varying weights, varying measures,<br>are both an abomination to the LORD. ^proverbs-20-10
 
-6 Many say, “My loyal friend,” ^proverbs-20-6
+11 In their actions even children can playact<br>though their deeds be blameless and right. ^proverbs-20-11
 
-but who can find someone worthy of trust?
+12 The ear that hears, the eye that sees—<br>the LORD has made them both. ^proverbs-20-12
 
-7 The just walk in integrity; ^proverbs-20-7
+13 Do not love sleep lest you be reduced to poverty;<br>keep your eyes open, have your fill of food. ^proverbs-20-13
 
-happy are their children after them!
+14 “Bad, bad!” says the buyer,<br>then goes away only to boast. ^proverbs-20-14
 
-8 A king seated on the throne of judgment ^proverbs-20-8
+15 One can put on gold and abundant jewels,<br>but wise lips are the most precious ornament. ^proverbs-20-15
 
-dispels all evil with his glance.
+16 Take the garment of the one who became surety for a stranger;<br>if for foreigners, exact the pledge! ^proverbs-20-16
 
-9 Who can say, “I have made my heart clean, ^proverbs-20-9
+17 Bread earned by deceit is sweet,<br>but afterward the mouth is filled with gravel. ^proverbs-20-17
 
-I am cleansed of my sin”?
+18 Plans made with advice succeed;<br>with wise direction wage your war. ^proverbs-20-18
 
-10 Varying weights, varying measures, ^proverbs-20-10
+19 A slanderer reveals secrets;<br>so have nothing to do with a babbler! ^proverbs-20-19
 
-are both an abomination to the LORD.
+20 Those who curse father or mother—<br>their lamp will go out in the dead of night. ^proverbs-20-20
 
-11 In their actions even children can playact ^proverbs-20-11
+21 Possessions greedily guarded at the outset<br>will not be blessed in the end. ^proverbs-20-21
 
-though their deeds be blameless and right.
+22 Do not say, “I will repay evil!”<br>Wait for the LORD, who will help you. ^proverbs-20-22
 
-12 The ear that hears, the eye that sees— ^proverbs-20-12
+23 Varying weights are an abomination to the LORD,<br>and false scales are not good. ^proverbs-20-23
 
-the LORD has made them both.
+24 Our steps are from the LORD;<br>how, then, can mortals understand their way? ^proverbs-20-24
 
-13 Do not love sleep lest you be reduced to poverty; ^proverbs-20-13
+25 It is a trap to pledge rashly a sacred gift,<br>and after a vow, then to reflect. ^proverbs-20-25
 
-keep your eyes open, have your fill of food.
+26 A wise king winnows the wicked,<br>and threshes them under the cartwheel. ^proverbs-20-26
 
-14 “Bad, bad!” says the buyer, ^proverbs-20-14
+27 A lamp from the LORD is human life-breath;<br>it searches through the inmost being. ^proverbs-20-27
 
-then goes away only to boast.
+28 His steadfast loyalty safeguards the king,<br>and he upholds his throne by justice. ^proverbs-20-28
 
-15 One can put on gold and abundant jewels, ^proverbs-20-15
+29 The glory of the young is their strength,<br>and the dignity of the old is gray hair. ^proverbs-20-29
 
-but wise lips are the most precious ornament.
-
-16 Take the garment of the one who became surety for a stranger; ^proverbs-20-16
-
-if for foreigners, exact the pledge!
-
-17 Bread earned by deceit is sweet, ^proverbs-20-17
-
-but afterward the mouth is filled with gravel.
-
-18 Plans made with advice succeed; ^proverbs-20-18
-
-with wise direction wage your war.
-
-19 A slanderer reveals secrets; ^proverbs-20-19
-
-so have nothing to do with a babbler!
-
-20 Those who curse father or mother— ^proverbs-20-20
-
-their lamp will go out in the dead of night.
-
-21 Possessions greedily guarded at the outset ^proverbs-20-21
-
-will not be blessed in the end.
-
-22 Do not say, “I will repay evil!” ^proverbs-20-22
-
-Wait for the LORD, who will help you.
-
-23 Varying weights are an abomination to the LORD, ^proverbs-20-23
-
-and false scales are not good.
-
-24 Our steps are from the LORD; ^proverbs-20-24
-
-how, then, can mortals understand their way?
-
-25 It is a trap to pledge rashly a sacred gift, ^proverbs-20-25
-
-and after a vow, then to reflect.
-
-26 A wise king winnows the wicked, ^proverbs-20-26
-
-and threshes them under the cartwheel.
-
-27 A lamp from the LORD is human life-breath; ^proverbs-20-27
-
-it searches through the inmost being.
-
-28 His steadfast loyalty safeguards the king, ^proverbs-20-28
-
-and he upholds his throne by justice.
-
-29 The glory of the young is their strength, ^proverbs-20-29
-
-and the dignity of the old is gray hair.
-
-30 Evil is cleansed away by bloody lashes, ^proverbs-20-30
-
-and a scourging to the inmost being.
+30 Evil is cleansed away by bloody lashes,<br>and a scourging to the inmost being. ^proverbs-20-30
 
 \* (20:1) The cause stands for its effect (wine, drunken behavior). In Proverbs wine is a sign of prosperity and a symbol of feasting ([3:10]; [4:17]; [9:2], [5]) but also a potential threat to wisdom as in [20:1]; [21:17]; [23:29] – [35].
 

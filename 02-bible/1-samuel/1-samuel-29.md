@@ -30,11 +30,7 @@ description: 1 Samuel, Chapter 29
 
 4 But the Philistine commanders were angered at this and said to him: “Send that man back! Let him return to the place you picked out for him. He must not go down into battle with us; during the battle he might become our enemy. For how else can he win back his master’s favor, if not at the expense of our soldiers? ^1-samuel-29-4
 
-5 Is this not the David for whom they sing during their dances, ^1-samuel-29-5
-
-‘Saul has slain his thousands,
-
-David his tens of thousands’?”
+5 Is this not the David for whom they sing during their dances,<br>‘Saul has slain his thousands,<br>David his tens of thousands’?” ^1-samuel-29-5
 
 6 So Achish summoned David and said to him: “As the LORD lives, you are honest, and I would want you with me in all my battles. To this day I have found nothing wrong with you since you came to me. But in the view of the chiefs you are not welcome. ^1-samuel-29-6
 

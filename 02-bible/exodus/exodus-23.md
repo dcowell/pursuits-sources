@@ -46,9 +46,7 @@ description: exodus-chapter 23
 
 12 For six days you may do your work, but on the seventh day you must rest, that your ox and your donkey may have rest, and that the son of your maidservant and the resident alien may be refreshed. ^exodus-23-12
 
-13 Give heed to all that I have told you. ^exodus-23-13
-
-You shall not mention the name of any other god; it shall not be heard from your lips.
+13 Give heed to all that I have told you.<br>You shall not mention the name of any other god; it shall not be heard from your lips. ^exodus-23-13
 
 14 Three times a year you shall celebrate a pilgrim feast to me. ^exodus-23-14
 
@@ -60,9 +58,7 @@ You shall not mention the name of any other god; it shall not be heard from your
 
 18 You shall not offer the blood of my sacrifice with anything leavened; nor shall the fat of my feast be kept overnight till the next day. ^exodus-23-18
 
-19 The choicest first fruits of your soil you shall bring to the house of the LORD, your God. ^exodus-23-19
-
-You shall not boil a young goat in its mother’s milk.
+19 The choicest first fruits of your soil you shall bring to the house of the LORD, your God.<br>You shall not boil a young goat in its mother’s milk. ^exodus-23-19
 
 **Reward of Fidelity.**
 

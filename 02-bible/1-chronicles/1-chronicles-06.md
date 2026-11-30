@@ -26,9 +26,7 @@ description: 1 Chronicles, Chapter 6
 
 3 The sons of Kohath were Amram, Izhar, Hebron, and Uzziel. ^1-chronicles-06-3
 
-4 The sons of Merari were Mahli and Mushi. ^1-chronicles-06-4
-
-These were the clans of Levi, according to their ancestors.
+4 The sons of Merari were Mahli and Mushi.<br>These were the clans of Levi, according to their ancestors. ^1-chronicles-06-4
 
 5 Of Gershon: his son Libni, whose son was Jahath, whose son was Zimmah, ^1-chronicles-06-5
 
@@ -56,9 +54,7 @@ These were the clans of Levi, according to their ancestors.
 
 17 They served as singers before the tabernacle of the tent of meeting until Solomon built the house of the LORD in Jerusalem, and they performed their services according to the order prescribed for them. ^1-chronicles-06-17
 
-18 Those who so performed are the following, together with their sons. ^1-chronicles-06-18
-
-Among the Kohathites: Heman, the chanter, son of Joel, son of Samuel,
+18 Those who so performed are the following, together with their sons.<br>Among the Kohathites: Heman, the chanter, son of Joel, son of Samuel, ^1-chronicles-06-18
 
 19 son of Elkanah, son of Jeroham, son of Eliel, son of Toah, ^1-chronicles-06-19
 

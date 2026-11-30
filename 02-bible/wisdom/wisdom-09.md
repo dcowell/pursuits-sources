@@ -22,99 +22,41 @@ description: Wisdom, Chapter 9
 
 ### Solomon’s Prayer
 
-1 God of my ancestors, Lord of mercy, ^wisdom-09-1
+1 God of my ancestors, Lord of mercy,<br>you who have made all things by your word ^wisdom-09-1
 
-you who have made all things by your word
+2 And in your wisdom have established humankind<br>to rule the creatures produced by you, ^wisdom-09-2
 
-2 And in your wisdom have established humankind ^wisdom-09-2
+3 And to govern the world in holiness and righteousness,<br>and to render judgment in integrity of heart: ^wisdom-09-3
 
-to rule the creatures produced by you,
+4 Give me Wisdom, the consort at your throne,<br>and do not reject me from among your children; ^wisdom-09-4
 
-3 And to govern the world in holiness and righteousness, ^wisdom-09-3
+5 For I am your servant, the child of your maidservant,<br>a man weak and short-lived<br>and lacking in comprehension of judgment and of laws. ^wisdom-09-5
 
-and to render judgment in integrity of heart:
+6 Indeed, though one be perfect among mortals,<br>if Wisdom, who comes from you, be lacking,<br>that one will count for nothing. ^wisdom-09-6
 
-4 Give me Wisdom, the consort at your throne, ^wisdom-09-4
+7 You have chosen me king over your people<br>and magistrate over your sons and daughters. ^wisdom-09-7
 
-and do not reject me from among your children;
+8 You have bid me build a temple on your holy mountain<br>and an altar in the city that is your dwelling place,<br>a copy of the holy tabernacle which you had established from of old. ^wisdom-09-8
 
-5 For I am your servant, the child of your maidservant, ^wisdom-09-5
+9 Now with you is Wisdom, who knows your works<br>and was present when you made the world;<br>Who understands what is pleasing in your eyes<br>and what is conformable with your commands. ^wisdom-09-9
 
-a man weak and short-lived
+10 Send her forth from your holy heavens<br>and from your glorious throne dispatch her<br>That she may be with me and work with me,<br>that I may know what is pleasing to you. ^wisdom-09-10
 
-and lacking in comprehension of judgment and of laws.
+11 For she knows and understands all things,<br>and will guide me prudently in my affairs<br>and safeguard me by her glory; ^wisdom-09-11
 
-6 Indeed, though one be perfect among mortals, ^wisdom-09-6
+12 Thus my deeds will be acceptable,<br>and I will judge your people justly<br>and be worthy of my father’s throne. ^wisdom-09-12
 
-if Wisdom, who comes from you, be lacking,
+13 For who knows God’s counsel,<br>or who can conceive what the Lord intends? ^wisdom-09-13
 
-that one will count for nothing.
+14 For the deliberations of mortals are timid,<br>and uncertain our plans. ^wisdom-09-14
 
-7 You have chosen me king over your people ^wisdom-09-7
+15 For the corruptible body burdens the soul<br>and the earthly tent weighs down the mind with its many concerns. ^wisdom-09-15
 
-and magistrate over your sons and daughters.
+16 Scarcely can we guess the things on earth,<br>and only with difficulty grasp what is at hand;<br>but things in heaven, who can search them out? ^wisdom-09-16
 
-8 You have bid me build a temple on your holy mountain ^wisdom-09-8
+17 Or who can know your counsel, unless you give Wisdom<br>and send your holy spirit from on high? ^wisdom-09-17
 
-and an altar in the city that is your dwelling place,
-
-a copy of the holy tabernacle which you had established from of old.
-
-9 Now with you is Wisdom, who knows your works ^wisdom-09-9
-
-and was present when you made the world;
-
-Who understands what is pleasing in your eyes
-
-and what is conformable with your commands.
-
-10 Send her forth from your holy heavens ^wisdom-09-10
-
-and from your glorious throne dispatch her
-
-That she may be with me and work with me,
-
-that I may know what is pleasing to you.
-
-11 For she knows and understands all things, ^wisdom-09-11
-
-and will guide me prudently in my affairs
-
-and safeguard me by her glory;
-
-12 Thus my deeds will be acceptable, ^wisdom-09-12
-
-and I will judge your people justly
-
-and be worthy of my father’s throne.
-
-13 For who knows God’s counsel, ^wisdom-09-13
-
-or who can conceive what the Lord intends?
-
-14 For the deliberations of mortals are timid, ^wisdom-09-14
-
-and uncertain our plans.
-
-15 For the corruptible body burdens the soul ^wisdom-09-15
-
-and the earthly tent weighs down the mind with its many concerns.
-
-16 Scarcely can we guess the things on earth, ^wisdom-09-16
-
-and only with difficulty grasp what is at hand;
-
-but things in heaven, who can search them out?
-
-17 Or who can know your counsel, unless you give Wisdom ^wisdom-09-17
-
-and send your holy spirit from on high?
-
-18 Thus were the paths of those on earth made straight, ^wisdom-09-18
-
-and people learned what pleases you,
-
-and were saved by Wisdom.
+18 Thus were the paths of those on earth made straight,<br>and people learned what pleases you,<br>and were saved by Wisdom. ^wisdom-09-18
 
 \* (9:1] – [18) The author presents his version of Solomon’s prayer ([1 Kgs 3:6] – [9]; [2 Chr 1:8] – [10]).
 

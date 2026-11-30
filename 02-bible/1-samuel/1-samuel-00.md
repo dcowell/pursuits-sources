@@ -28,11 +28,11 @@ These books include independent blocks (e.g., the Ark Narrative (1 Sm 4:1] – [
 
 The contents of the Books of Samuel may be divided as follows:
 
-1. The Last Judges, Eli and Samuel ([1 Sm 1:1] – [7:17])
-2. Establishment of the Monarchy ([1 Sm 8:1] – [12:25])
-3. Saul and David ([1 Sm 13:1] – [2 Sm 2:7])
-4. The Reign of David ([2 Sm 2:8] – [20:26])
-5. Appendixes ([2 Sm 21:1] – [24:25])
+1 The Last Judges, Eli and Samuel ([1 Sm 1:1] – [7:17]) ^1-samuel-00-1
+2 Establishment of the Monarchy ([1 Sm 8:1] – [12:25]) ^1-samuel-00-2
+3 Saul and David ([1 Sm 13:1] – [2 Sm 2:7]) ^1-samuel-00-3
+4 The Reign of David ([2 Sm 2:8] – [20:26]) ^1-samuel-00-4
+5 Appendixes ([2 Sm 21:1] – [24:25]) ^1-samuel-00-5
 
 # 1 Samuel – Chapter Index
 

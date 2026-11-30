@@ -24,9 +24,7 @@ description: Daniel, Chapter 11
 
 **The Hellenistic Age.**
 
-2 “Now I shall tell you the truth. ^daniel-11-2
-
-“Three kings of Persia are yet to appear; and a fourth shall acquire the greatest riches of all. Strengthened by his riches, he shall stir up all kingdoms, even that of Greece.
+2 “Now I shall tell you the truth.<br>“Three kings of Persia are yet to appear; and a fourth shall acquire the greatest riches of all. Strengthened by his riches, he shall stir up all kingdoms, even that of Greece. ^daniel-11-2
 
 3 But a powerful king shall appear and rule with great might, doing as he wills. ^daniel-11-3
 

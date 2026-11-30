@@ -22,129 +22,67 @@ description: sirach-chapter 20
 
 ### Conduct of the Wise and the Foolish
 
-1 There is an admonition that is untimely, ^sirach-20-1
-
-but the silent person is the wise one.
+1 There is an admonition that is untimely,<br>but the silent person is the wise one. ^sirach-20-1
 
 2 It is much better to admonish than to lose one’s temper; ^sirach-20-2
 
 3 one who admits a fault will be kept from disgrace. ^sirach-20-3
 
-4 Like a eunuch lusting to violate a young woman ^sirach-20-4
+4 Like a eunuch lusting to violate a young woman<br>is the one who does right under compulsion. ^sirach-20-4
 
-is the one who does right under compulsion.
+5 One is silent and is thought wise;<br>another, for being talkative, is disliked. ^sirach-20-5
 
-5 One is silent and is thought wise; ^sirach-20-5
+6 One is silent, having nothing to say;<br>another is silent, biding his time. ^sirach-20-6
 
-another, for being talkative, is disliked.
+7 The wise remain silent till the right time comes,<br>but a boasting fool misses the proper time. ^sirach-20-7
 
-6 One is silent, having nothing to say; ^sirach-20-6
+8 Whoever talks too much is detested;<br>whoever pretends to authority is hated. ^sirach-20-8
 
-another is silent, biding his time.
+9 There is the misfortune that brings success;<br>and there is the gain that turns into loss. ^sirach-20-9
 
-7 The wise remain silent till the right time comes, ^sirach-20-7
+10 There is the gift that profits you nothing,<br>and there is the gift that must be paid back double. ^sirach-20-10
 
-but a boasting fool misses the proper time.
+11 There is the loss for the sake of glory,<br>and there is the one who rises above humble circumstances. ^sirach-20-11
 
-8 Whoever talks too much is detested; ^sirach-20-8
+12 There is one who buys much for little,<br>but pays for it seven times over. ^sirach-20-12
 
-whoever pretends to authority is hated.
+13 The wise make themselves beloved by a few words,<br>but the courtesies of fools are wasted. ^sirach-20-13
 
-9 There is the misfortune that brings success; ^sirach-20-9
+14 A gift from a fool will do you no good,<br>for in his eyes this one gift is equal to many. ^sirach-20-14
 
-and there is the gain that turns into loss.
+15 He gives little, criticizes often,<br>and opens his mouth like a town crier.<br>He lends today and asks for it tomorrow;<br>such a person is hateful. ^sirach-20-15
 
-10 There is the gift that profits you nothing, ^sirach-20-10
-
-and there is the gift that must be paid back double.
-
-11 There is the loss for the sake of glory, ^sirach-20-11
-
-and there is the one who rises above humble circumstances.
-
-12 There is one who buys much for little, ^sirach-20-12
-
-but pays for it seven times over.
-
-13 The wise make themselves beloved by a few words, ^sirach-20-13
-
-but the courtesies of fools are wasted.
-
-14 A gift from a fool will do you no good, ^sirach-20-14
-
-for in his eyes this one gift is equal to many.
-
-15 He gives little, criticizes often, ^sirach-20-15
-
-and opens his mouth like a town crier.
-
-He lends today and asks for it tomorrow;
-
-such a person is hateful.
-
-16 A fool says, “I have no friends ^sirach-20-16
-
-nor thanks for my generosity.”
-
-Those who eat his bread have a mocking tongue.
+16 A fool says, “I have no friends<br>nor thanks for my generosity.”<br>Those who eat his bread have a mocking tongue. ^sirach-20-16
 
 17 How many will ridicule him, and how often! ^sirach-20-17
 
-18 A slip on the floor is better than a slip of the tongue; ^sirach-20-18
+18 A slip on the floor is better than a slip of the tongue;<br>in like manner the downfall of the wicked comes quickly. ^sirach-20-18
 
-in like manner the downfall of the wicked comes quickly.
+19 A coarse person, an untimely story;<br>the ignorant are always ready to offer it. ^sirach-20-19
 
-19 A coarse person, an untimely story; ^sirach-20-19
+20 A proverb spoken by a fool is unwelcome,<br>for he does not tell it at the proper time. ^sirach-20-20
 
-the ignorant are always ready to offer it.
+21 There is a person whose poverty prevents him from sinning,<br>but when he takes his rest he has no regrets. ^sirach-20-21
 
-20 A proverb spoken by a fool is unwelcome, ^sirach-20-20
+22 There is a person who is destroyed through shame,<br>and ruined by foolish posturing. ^sirach-20-22
 
-for he does not tell it at the proper time.
+23 There is one who promises a friend out of shame,<br>and so makes an enemy needlessly. ^sirach-20-23
 
-21 There is a person whose poverty prevents him from sinning, ^sirach-20-21
+24 A lie is a foul blot in a person,<br>yet it is always on the lips of the ignorant. ^sirach-20-24
 
-but when he takes his rest he has no regrets.
+25 A thief is better than an inveterate liar,<br>yet both will suffer ruin. ^sirach-20-25
 
-22 There is a person who is destroyed through shame, ^sirach-20-22
+26 A liar’s way leads to dishonor,<br>and his shame remains ever with him. ^sirach-20-26
 
-and ruined by foolish posturing.
+27 The wise gain promotion with few words,<br>the prudent please the great. ^sirach-20-27
 
-23 There is one who promises a friend out of shame, ^sirach-20-23
+28 Those who work the land have abundant crops,<br>and those who please the great are pardoned their faults. ^sirach-20-28
 
-and so makes an enemy needlessly.
+29 Favors and gifts blind the eyes;<br>like a muzzle over the mouth they silence reproofs. ^sirach-20-29
 
-24 A lie is a foul blot in a person, ^sirach-20-24
+30 Hidden wisdom and unseen treasure—<br>what value has either? ^sirach-20-30
 
-yet it is always on the lips of the ignorant.
-
-25 A thief is better than an inveterate liar, ^sirach-20-25
-
-yet both will suffer ruin.
-
-26 A liar’s way leads to dishonor, ^sirach-20-26
-
-and his shame remains ever with him.
-
-27 The wise gain promotion with few words, ^sirach-20-27
-
-the prudent please the great.
-
-28 Those who work the land have abundant crops, ^sirach-20-28
-
-and those who please the great are pardoned their faults.
-
-29 Favors and gifts blind the eyes; ^sirach-20-29
-
-like a muzzle over the mouth they silence reproofs.
-
-30 Hidden wisdom and unseen treasure— ^sirach-20-30
-
-what value has either?
-
-31 Better are those who hide their folly ^sirach-20-31
-
-than those who hide their wisdom.
+31 Better are those who hide their folly<br>than those who hide their wisdom. ^sirach-20-31
 
 \* (20:1] – [8) The wise know the proper times for speech and silence, that is, the occasions when the most benefit can be gained from them. On the ambiguity of silences, see [Prv 17:27] – [28].
 

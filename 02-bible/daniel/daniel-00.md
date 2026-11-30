@@ -32,9 +32,9 @@ The added episodes of Susanna, Bel, and the Dragon, found only in the Greek vers
 
 These three sections constitute the divisions of the Book of Daniel:
 
-1. Daniel and the Kings of Babylon ([1:1] – [6:29])
-2. Daniel’s Visions ([7:1] – [12:13])
-3. Appendix: Susanna, Bel, and the Dragon ([13:1] – [14:42])
+1 Daniel and the Kings of Babylon ([1:1] – [6:29]) ^daniel-00-1
+2 Daniel’s Visions ([7:1] – [12:13]) ^daniel-00-2
+3 Appendix: Susanna, Bel, and the Dragon ([13:1] – [14:42]) ^daniel-00-3
 
 # Daniel – Chapter Index
 

@@ -63,17 +63,9 @@ bible_chapter: "14"
 
 18 Melchizedek, king of Salem, brought out bread and wine. He was a priest of God Most High. ^genesis-14-18
 
-19 He blessed Abram with these words: ^genesis-14-19
+19 He blessed Abram with these words:<br>“Blessed be Abram by God Most High,<br>the creator of heaven and earth; ^genesis-14-19
 
-“Blessed be Abram by God Most High,
-
-the creator of heaven and earth;
-
-20 And blessed be God Most High, ^genesis-14-20
-
-who delivered your foes into your hand.”
-
-Then Abram gave him a tenth of everything.
+20 And blessed be God Most High,<br>who delivered your foes into your hand.”<br>Then Abram gave him a tenth of everything. ^genesis-14-20
 
 21 The king of Sodom said to Abram, “Give me the captives; the goods you may keep.” ^genesis-14-21
 

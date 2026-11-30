@@ -86,9 +86,7 @@ description: John, Chapter 6
 
 30 So they said to him, “What sign can you do, that we may see and believe in you? What can you do? ^john-06-30
 
-31 Our ancestors ate manna in the desert, as it is written: ^john-06-31
-
-‘He gave them bread from heaven to eat.’”
+31 Our ancestors ate manna in the desert, as it is written:<br>‘He gave them bread from heaven to eat.’” ^john-06-31
 
 32 So Jesus said to them, “Amen, amen, I say to you, it was not Moses who gave the bread from heaven; my Father gives you the true bread from heaven. ^john-06-32
 
@@ -116,11 +114,7 @@ description: John, Chapter 6
 
 44 No one can come to me unless the Father who sent me draw him, and I will raise him on the last day. ^john-06-44
 
-45 It is written in the prophets: ^john-06-45
-
-‘They shall all be taught by God.’
-
-Everyone who listens to my Father and learns from him comes to me.
+45 It is written in the prophets:<br>‘They shall all be taught by God.’<br>Everyone who listens to my Father and learns from him comes to me. ^john-06-45
 
 46 Not that anyone has seen the Father except the one who is from God; he has seen the Father. ^john-06-46
 
@@ -212,7 +206,7 @@ Everyone who listens to my Father and learns from him comes to me.
 
 \* (6:43) Murmuring: the word may reflect the Greek of ([[exodus-16|Ex 16]]:2], [7] – [8].
 
-\* (6:54] – [58) Eats: the verb used in these verses is not the classical Greek verb used of human eating, but that of animal eating: “munch,” “gnaw.” This may be part of John’s emphasis on the reality of the flesh and blood of Jesus (cf. [[john-06|Jn 6]]:55]), but the same verb eventually became the ordinary verb in Greek meaning “eat.” ^7686ff
+\* (6:54] – [58) Eats: the verb used in these verses is not the classical Greek verb used of human eating, but that of animal eating: “munch,” “gnaw.” This may be part of John’s emphasis on the reality of the flesh and blood of Jesus (cf. [[john-06|Jn 6]]:55]), but the same verb eventually became the ordinary verb in Greek meaning “eat.”
 
 \* (6:60] – [71) These verses refer more to themes of [[john-06|Jn 6]]:35] – [50] than to those of [[john-06|Jn 6]]:51] – [58] and seem to be addressed to members of the Johannine community who found it difficult to accept the high christology reflected in the bread of life discourse.
 

@@ -73,25 +73,13 @@ bible_chapter: "04"
 
 22 Zillah, on her part, gave birth to Tubalcain, the ancestor of all who forge instruments of bronze and iron. The sister of Tubalcain was Naamah. ^genesis-04-22
 
-23 Lamech said to his wives: ^genesis-04-23
+23 Lamech said to his wives:<br>“Adah and Zillah, hear my voice;<br>wives of Lamech, listen to my utterance:<br>I have killed a man for wounding me,<br>a young man for bruising me. ^genesis-04-23
 
-“Adah and Zillah, hear my voice;
-
-wives of Lamech, listen to my utterance:
-
-I have killed a man for wounding me,
-
-a young man for bruising me.
-
-24 If Cain is avenged seven times, ^genesis-04-24
-
-then Lamech seventy-seven times.”
+24 If Cain is avenged seven times,<br>then Lamech seventy-seven times.” ^genesis-04-24
 
 25 Adam again had intercourse with his wife, and she gave birth to a son whom she called Seth. “God has granted me another offspring in place of Abel,” she said, “because Cain killed him.” ^genesis-04-25
 
-26 To Seth, in turn, a son was born, and he named him Enosh. ^genesis-04-26
-
-At that time people began to invoke the LORD by name.
+26 To Seth, in turn, a son was born, and he named him Enosh.<br>At that time people began to invoke the LORD by name. ^genesis-04-26
 
 \* (4:1) The Hebrew name *qayin* (“Cain”) and the term *qaniti* (“I have produced”) present a wordplay that refers to metalworking; such wordplays are frequent in Genesis.
 

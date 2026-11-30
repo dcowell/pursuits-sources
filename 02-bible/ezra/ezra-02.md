@@ -24,9 +24,7 @@ description: ezra-chapter 2
 
 1 These are the inhabitants of the province who returned from the captivity of the exiles, whom Nebuchadnezzar, king of Babylon, had carried away to Babylon, and who came back to Jerusalem and Judah, to their various cities ^ezra-02-1
 
-2 (those who returned with Zerubbabel, Jeshua, Nehemiah, Seraiah, Reelaiah, Mordecai, Bilshan, Mispar, Bigvai, Rehum, and Baanah): ^ezra-02-2
-
-The census of the people of Israel:
+2 (those who returned with Zerubbabel, Jeshua, Nehemiah, Seraiah, Reelaiah, Mordecai, Bilshan, Mispar, Bigvai, Rehum, and Baanah):<br>The census of the people of Israel: ^ezra-02-2
 
 3 descendants of Parosh, two thousand one hundred and seventy-two; ^ezra-02-3
 

@@ -1,13 +1,13 @@
-﻿---
+---
 type: bible
 title: Psalm 134
 url: https://bible.usccb.org/bible/psalms/134
 aliases:
- - Psalm 134
- - psalm-134
+  - Psalm 134
+  - psalm-134
 tags:
- - bible/psalms
- - graph/bible-ccc
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -18,11 +18,11 @@ description: Psalms, Psalm 134
 
 ## Exhortation to the Night Watch to Bless God
 
-1. A song of ascents.<br>O come, bless the LORD,<br>all you servants of the LORD<br>You who stand in the house of the LORD<br>throughout the nights. ^psalm-134-1
+1 A song of ascents.<br>O come, bless the LORD,<br>all you servants of the LORD<br>You who stand in the house of the LORD<br>throughout the nights. ^psalm-134-1
 
-2. Lift up your hands toward the sanctuary,<br>and bless the LORD. ^psalm-134-2
+2 Lift up your hands toward the sanctuary,<br>and bless the LORD. ^psalm-134-2
 
-3. May the LORD bless you from Zion,<br>the Maker of heaven and earth. ^psalm-134-3
+3 May the LORD bless you from Zion,<br>the Maker of heaven and earth. ^psalm-134-3
 
 \* (Psalm 134) A brief liturgy exhorting all those who serve in the Jerusalem Temple during the night (cf. [Is 30:29]) to praise God with words and gestures. Although he is the Creator of the whole universe, God’s blessings emanate in a unique way from Zion, the city of Jerusalem.
 

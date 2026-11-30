@@ -20,141 +20,67 @@ description: Job, Chapter 30
 
 ## Chapter 30
 
-1 But now they hold me in derision ^job-30-1
+1 But now they hold me in derision<br>who are younger than I,<br>Whose fathers I should have disdained<br>to rank with the dogs of my flock. ^job-30-1
 
-who are younger than I,
+2 Such strength as they had meant nothing to me;<br>their vigor had perished. ^job-30-2
 
-Whose fathers I should have disdained
+3 In want and emaciating hunger<br>they fled to the parched lands:<br>to the desolate wasteland by night. ^job-30-3
 
-to rank with the dogs of my flock.
+4 They plucked saltwort and shrubs;<br>the roots of the broom plant were their food. ^job-30-4
 
-2 Such strength as they had meant nothing to me; ^job-30-2
+5 They were banished from the community,<br>with an outcry like that against a thief— ^job-30-5
 
-their vigor had perished.
+6 To dwell on the slopes of the wadies,<br>in caves of sand and stone; ^job-30-6
 
-3 In want and emaciating hunger ^job-30-3
+7 Among the bushes they brayed;<br>under the nettles they huddled together. ^job-30-7
 
-they fled to the parched lands:
+8 Irresponsible, of no account,<br>they were driven out of the land. ^job-30-8
 
-to the desolate wasteland by night.
+9 Yet now they sing of me in mockery;<br>I have become a byword among them. ^job-30-9
 
-4 They plucked saltwort and shrubs; ^job-30-4
+10 They abhor me, they stand aloof,<br>they do not hesitate to spit in my face! ^job-30-10
 
-the roots of the broom plant were their food.
+11 Because he has loosened my bowstring and afflicted me,<br>they have thrown off restraint in my presence. ^job-30-11
 
-5 They were banished from the community, ^job-30-5
+12 On my right the young rabble rise up;<br>they trip my feet,<br>they build their approaches for my ruin. ^job-30-12
 
-with an outcry like that against a thief—
+13 They tear up my path,<br>they promote my ruin,<br>no helper is there against them. ^job-30-13
 
-6 To dwell on the slopes of the wadies, ^job-30-6
+14 As through a wide breach they advance;<br>amid the uproar they come on in waves; ^job-30-14
 
-in caves of sand and stone;
+15 terrors roll over me.<br>My dignity is driven off like the wind,<br>and my well-being vanishes like a cloud. ^job-30-15
 
-7 Among the bushes they brayed; ^job-30-7
+16 And now my life ebbs away from me,<br>days of affliction have taken hold of me. ^job-30-16
 
-under the nettles they huddled together.
+17 At night he pierces my bones,<br>my sinews have no rest. ^job-30-17
 
-8 Irresponsible, of no account, ^job-30-8
+18 With great difficulty I change my clothes,<br>the collar of my tunic fits around my waist. ^job-30-18
 
-they were driven out of the land.
+19 He has cast me into the mire;<br>I have become like dust and ashes. ^job-30-19
 
-9 Yet now they sing of me in mockery; ^job-30-9
+20 I cry to you, but you do not answer me;<br>I stand, but you take no notice. ^job-30-20
 
-I have become a byword among them.
+21 You have turned into my tormentor,<br>and with your strong hand you attack me. ^job-30-21
 
-10 They abhor me, they stand aloof, ^job-30-10
+22 You raise me up and drive me before the wind;<br>I am tossed about by the tempest. ^job-30-22
 
-they do not hesitate to spit in my face!
+23 Indeed I know that you will return me to death<br>to the house destined for everyone alive. ^job-30-23
 
-11 Because he has loosened my bowstring and afflicted me, ^job-30-11
+24 Yet should not a hand be held out<br>to help a wretched person in distress? ^job-30-24
 
-they have thrown off restraint in my presence.
+25 Did I not weep for the hardships of others;<br>was not my soul grieved for the poor? ^job-30-25
 
-12 On my right the young rabble rise up; ^job-30-12
+26 Yet when I looked for good, evil came;<br>when I expected light, darkness came. ^job-30-26
 
-they trip my feet,
+27 My inward parts seethe and will not be stilled;<br>days of affliction have overtaken me. ^job-30-27
 
-they build their approaches for my ruin.
+28 I go about in gloom, without the sun;<br>I rise in the assembly and cry for help. ^job-30-28
 
-13 They tear up my path, ^job-30-13
+29 I have become a brother to jackals,<br>a companion to ostriches. ^job-30-29
 
-they promote my ruin,
+30 My blackened skin falls away from me;<br>my very frame is scorched by the heat. ^job-30-30
 
-no helper is there against them.
-
-14 As through a wide breach they advance; ^job-30-14
-
-amid the uproar they come on in waves;
-
-15 terrors roll over me. ^job-30-15
-
-My dignity is driven off like the wind,
-
-and my well-being vanishes like a cloud.
-
-16 And now my life ebbs away from me, ^job-30-16
-
-days of affliction have taken hold of me.
-
-17 At night he pierces my bones, ^job-30-17
-
-my sinews have no rest.
-
-18 With great difficulty I change my clothes, ^job-30-18
-
-the collar of my tunic fits around my waist.
-
-19 He has cast me into the mire; ^job-30-19
-
-I have become like dust and ashes.
-
-20 I cry to you, but you do not answer me; ^job-30-20
-
-I stand, but you take no notice.
-
-21 You have turned into my tormentor, ^job-30-21
-
-and with your strong hand you attack me.
-
-22 You raise me up and drive me before the wind; ^job-30-22
-
-I am tossed about by the tempest.
-
-23 Indeed I know that you will return me to death ^job-30-23
-
-to the house destined for everyone alive.
-
-24 Yet should not a hand be held out ^job-30-24
-
-to help a wretched person in distress?
-
-25 Did I not weep for the hardships of others; ^job-30-25
-
-was not my soul grieved for the poor?
-
-26 Yet when I looked for good, evil came; ^job-30-26
-
-when I expected light, darkness came.
-
-27 My inward parts seethe and will not be stilled; ^job-30-27
-
-days of affliction have overtaken me.
-
-28 I go about in gloom, without the sun; ^job-30-28
-
-I rise in the assembly and cry for help.
-
-29 I have become a brother to jackals, ^job-30-29
-
-a companion to ostriches.
-
-30 My blackened skin falls away from me; ^job-30-30
-
-my very frame is scorched by the heat.
-
-31 My lyre is tuned to mourning, ^job-30-31
-
-and my reed pipe to sounds of weeping.
+31 My lyre is tuned to mourning,<br>and my reed pipe to sounds of weeping. ^job-30-31
 
 \* (30:4) Saltwort: found in salt marshes and very sour to the taste; eaten by the extremely poor as a cooked vegetable. Broom plant: the juniper or brushwood; cf. [Ps 120:4]; a figure of bitterness and poverty, because of its bitter-tasting roots which are practically inedible.
 

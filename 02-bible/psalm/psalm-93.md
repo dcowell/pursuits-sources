@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 93
 url: https://bible.usccb.org/bible/psalms/93
 aliases:
- - Psalm 93
- - psalm-93
+  - Psalm 93
+  - psalm-93
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,15 +20,15 @@ description: Psalms, Psalm 93
 
 ## God Is a Mighty King
 
-1. The LORD is king, robed with majesty;<br>the LORD is robed, girded with might.<br>The world will surely stand in place,<br>never to be moved. ^psalm-93-1
+1 The LORD is king, robed with majesty;<br>the LORD is robed, girded with might.<br>The world will surely stand in place,<br>never to be moved. ^psalm-93-1
 
-2. Your throne stands firm from of old;<br>you are from everlasting. ^psalm-93-2
+2 Your throne stands firm from of old;<br>you are from everlasting. ^psalm-93-2
 
-3. The flood has raised up, LORD;<br>the flood has raised up its roar;<br>the flood has raised its pounding waves. ^psalm-93-3
+3 The flood has raised up, LORD;<br>the flood has raised up its roar;<br>the flood has raised its pounding waves. ^psalm-93-3
 
-4. More powerful than the roar of many waters,<br>more powerful than the breakers of the sea,<br>powerful in the heavens is the LORD. ^psalm-93-4
+4 More powerful than the roar of many waters,<br>more powerful than the breakers of the sea,<br>powerful in the heavens is the LORD. ^psalm-93-4
 
-5. Your decrees are firmly established;<br>holiness befits your house, LORD,<br>for all the length of days. ^psalm-93-5
+5 Your decrees are firmly established;<br>holiness befits your house, LORD,<br>for all the length of days. ^psalm-93-5
 
 \* (Psalm 93) A hymn celebrating the kingship of God, who created the world ([Ps 93:1] – [2]) by defeating the sea ([Ps 93:3] – [4]). In the ancient myth that is alluded to here, Sea completely covered the land, making it impossible for the human community to live. Sea, or Flood, roars in anger against God, who is personified in the storm. God’s utterances or decrees are given authority by the victory over Sea ([Ps 93:5]).
 

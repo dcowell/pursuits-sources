@@ -52,9 +52,7 @@ description: Leviticus, Chapter 3
 
 15 as well as the two kidneys, with the fat on them near the loins, and the lobe of the liver, which is removed with the kidneys. ^leviticus-03-15
 
-16 The priest shall burn these on the altar as food, a sweet-smelling oblation. ^leviticus-03-16
-
-All the fat belongs to the LORD.
+16 The priest shall burn these on the altar as food, a sweet-smelling oblation.<br>All the fat belongs to the LORD. ^leviticus-03-16
 
 17 This shall be a perpetuaLORDinance for your descendants wherever they may dwell. You shall not eat any fat or any blood. ^leviticus-03-17
 

@@ -66,23 +66,9 @@ description: 1 Samuel, Chapter 15
 
 21 But from the spoil the army took sheep and oxen, the best of what had been banned, to sacrifice to the LORD your God in Gilgal.” ^1-samuel-15-21
 
-22 But Samuel said: ^1-samuel-15-22
+22 But Samuel said:<br>“Does the LORD delight in burnt offerings and sacrifices<br>as much as in obedience to the LORD’s command?<br>Obedience is better than sacrifice,<br>to listen, better than the fat of rams. ^1-samuel-15-22
 
-“Does the LORD delight in burnt offerings and sacrifices
-
-as much as in obedience to the LORD’s command?
-
-Obedience is better than sacrifice,
-
-to listen, better than the fat of rams.
-
-23 For a sin of divination is rebellion, ^1-samuel-15-23
-
-and arrogance, the crime of idolatry.
-
-Because you have rejected the word of the LORD,
-
-the LORD in turn has rejected you as king.”
+23 For a sin of divination is rebellion,<br>and arrogance, the crime of idolatry.<br>Because you have rejected the word of the LORD,<br>the LORD in turn has rejected you as king.” ^1-samuel-15-23
 
 **Rejection of Saul.**
 
@@ -106,13 +92,7 @@ the LORD in turn has rejected you as king.”
 
 32 Afterward Samuel commanded, “Bring Agag, king of Amalek, to me.” Agag came to him struggling and saying, “So it is bitter death!” ^1-samuel-15-32
 
-33 And Samuel said, ^1-samuel-15-33
-
-“As your sword has made women childless,
-
-so shall your mother be childless among women.”
-
-Then he cut Agag to pieces before the LORD in Gilgal.
+33 And Samuel said,<br>“As your sword has made women childless,<br>so shall your mother be childless among women.”<br>Then he cut Agag to pieces before the LORD in Gilgal. ^1-samuel-15-33
 
 34 Samuel departed for Ramah, while Saul went up to his home in Gibeah of Saul. ^1-samuel-15-34
 

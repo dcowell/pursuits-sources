@@ -26,13 +26,7 @@ description: Matthew, Chapter 3
 
 2 \[and\] saying, “Repent, for the kingdom of heaven is at hand!” ^matthew-03-2
 
-3 It was of him that the prophet Isaiah had spoken when he said: ^matthew-03-3
-
-“A voice of one crying out in the desert,
-
-‘Prepare the way of the Lord,
-
-make straight his paths.’”
+3 It was of him that the prophet Isaiah had spoken when he said:<br>“A voice of one crying out in the desert,<br>‘Prepare the way of the Lord,<br>make straight his paths.’” ^matthew-03-3
 
 4 John wore clothing made of camel’s hair and had a leather belt around his waist. His food was locusts and wild honey. ^matthew-03-4
 

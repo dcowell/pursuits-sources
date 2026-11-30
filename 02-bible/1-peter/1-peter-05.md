@@ -32,11 +32,7 @@ description: 1 Peter, Chapter 5
 
 **Advice to the Community.**
 
-5 Likewise, you younger members, be subject to the presbyters. And all of you, clothe yourselves with humility in your dealings with one another, for: ^1-peter-05-5
-
-“God opposes the proud
-
-but bestows favor on the humble.”
+5 Likewise, you younger members, be subject to the presbyters. And all of you, clothe yourselves with humility in your dealings with one another, for:<br>“God opposes the proud<br>but bestows favor on the humble.” ^1-peter-05-5
 
 6 So humble yourselves under the mighty hand of God, that he may exalt you in due time. ^1-peter-05-6
 

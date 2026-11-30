@@ -64,9 +64,7 @@ description: Deuteronomy, Chapter 14
 
 20 Any clean winged creatures you may eat. ^deuteronomy-14-20
 
-21 You shall not eat the carcass of any animal that has died of itself; but you may give it to a resident alien within your gates to eat, or you may sell it to a foreigner. For you are a people holy to the LORD, your God. ^deuteronomy-14-21
-
-You shall not boil a young goat in its mother’s milk.
+21 You shall not eat the carcass of any animal that has died of itself; but you may give it to a resident alien within your gates to eat, or you may sell it to a foreigner. For you are a people holy to the LORD, your God.<br>You shall not boil a young goat in its mother’s milk. ^deuteronomy-14-21
 
 **Tithes.**
 

@@ -28,21 +28,11 @@ description: Matthew, Chapter 4
 
 3 The tempter approached and said to him, “If you are the Son of God, command that these stones become loaves of bread.” ^matthew-04-3
 
-4 He said in reply, “It is written: ^matthew-04-4
-
-‘One does not live by bread alone,
-
-but by every word that comes forth from the mouth of God.’”
+4 He said in reply, “It is written:<br>‘One does not live by bread alone,<br>but by every word that comes forth from the mouth of God.’” ^matthew-04-4
 
 5 Then the devil took him to the holy city, and made him stand on the parapet of the temple, ^matthew-04-5
 
-6 and said to him, “If you are the Son of God, throw yourself down. For it is written: ^matthew-04-6
-
-‘He will command his angels concerning you’
-
-and ‘with their hands they will support you,
-
-lest you dash your foot against a stone.’”
+6 and said to him, “If you are the Son of God, throw yourself down. For it is written:<br>‘He will command his angels concerning you’<br>and ‘with their hands they will support you,<br>lest you dash your foot against a stone.’” ^matthew-04-6
 
 7 Jesus answered him, “Again it is written, ‘You shall not put the Lord, your God, to the test.’” ^matthew-04-7
 
@@ -50,11 +40,7 @@ lest you dash your foot against a stone.’”
 
 9 and he said to him, “All these I shall give to you, if you will prostrate yourself and worship me.” ^matthew-04-9
 
-10 At this, Jesus said to him, “Get away, Satan! It is written: ^matthew-04-10
-
-‘The Lord, your God, shall you worship
-
-and him alone shall you serve.’”
+10 At this, Jesus said to him, “Get away, Satan! It is written:<br>‘The Lord, your God, shall you worship<br>and him alone shall you serve.’” ^matthew-04-10
 
 11 Then the devil left him and, behold, angels came and ministered to him. ^matthew-04-11
 
@@ -66,19 +52,9 @@ and him alone shall you serve.’”
 
 14 that what had been said through Isaiah the prophet might be fulfilled: ^matthew-04-14
 
-15 “Land of Zebulun and land of Naphtali, ^matthew-04-15
+15 “Land of Zebulun and land of Naphtali,<br>the way to the sea, beyond the Jordan,<br>Galilee of the Gentiles, ^matthew-04-15
 
-the way to the sea, beyond the Jordan,
-
-Galilee of the Gentiles,
-
-16 the people who sit in darkness ^matthew-04-16
-
-have seen a great light,
-
-on those dwelling in a land overshadowed by death
-
-light has arisen.”
+16 the people who sit in darkness<br>have seen a great light,<br>on those dwelling in a land overshadowed by death<br>light has arisen.” ^matthew-04-16
 
 17 From that time on, Jesus began to preach and say, “Repent, for the kingdom of heaven is at hand.” ^matthew-04-17
 

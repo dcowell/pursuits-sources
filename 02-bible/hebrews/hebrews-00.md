@@ -42,12 +42,12 @@ Since the letter of Clement of Rome to the Corinthians, written about A.D. 96, m
 
 The principal divisions of the Letter to the Hebrews are the following:
 
-1. Introduction ([1:1] – [4])
-2. The Son Higher than the Angels ([1:5] – [2:18])
-3. Jesus, Faithful and Compassionate High Priest ([3:1] – [5:10])
-4. Jesus’ Eternal Priesthood and Eternal Sacrifice ([5:11] – [10:39])
-5. Examples, Discipline, Disobedience ([11:1] – [12:29])
-6. Final Exhortation, Blessing, Greetings ([13:1] – [25])
+1 Introduction ([1:1] – [4]) ^hebrews-00-1
+2 The Son Higher than the Angels ([1:5] – [2:18]) ^hebrews-00-2
+3 Jesus, Faithful and Compassionate High Priest ([3:1] – [5:10]) ^hebrews-00-3
+4 Jesus’ Eternal Priesthood and Eternal Sacrifice ([5:11] – [10:39]) ^hebrews-00-4
+5 Examples, Discipline, Disobedience ([11:1] – [12:29]) ^hebrews-00-5
+6 Final Exhortation, Blessing, Greetings ([13:1] – [25]) ^hebrews-00-6
 
 # Hebrews – Chapter Index
 

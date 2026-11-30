@@ -66,17 +66,7 @@ description: 1 Corinthians, Chapter 14
 
 20 Brothers, stop being childish in your thinking. In respect to evil be like infants, but in your thinking be mature. ^1-corinthians-14-20
 
-21 It is written in the law: ^1-corinthians-14-21
-
-“By people speaking strange tongues
-
-and by the lips of foreigners
-
-I will speak to this people,
-
-and even so they will not listen to me,
-
-says the Lord.”
+21 It is written in the law:<br>“By people speaking strange tongues<br>and by the lips of foreigners<br>I will speak to this people,<br>and even so they will not listen to me,<br>says the Lord.” ^1-corinthians-14-21
 
 22 Thus, tongues are a sign not for those who believe but for unbelievers, whereas prophecy is not for unbelievers but for those who believe. ^1-corinthians-14-22
 
@@ -102,9 +92,7 @@ says the Lord.”
 
 32 Indeed, the spirits of prophets are under the prophets’ control, ^1-corinthians-14-32
 
-33 since he is not the God of disorder but of peace. ^1-corinthians-14-33
-
-As in all the churches of the holy ones,
+33 since he is not the God of disorder but of peace.<br>As in all the churches of the holy ones, ^1-corinthians-14-33
 
 34 women should keep silent in the churches, for they are not allowed to speak, but should be subordinate, as even the law says. ^1-corinthians-14-34
 

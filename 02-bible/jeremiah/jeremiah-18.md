@@ -48,99 +48,29 @@ description: Jeremiah, Chapter 18
 
 ### Unnatural [[apostasy]]
 
-13 Therefore thus says the LORD: ^jeremiah-18-13
+13 Therefore thus says the LORD:<br>Ask among the nations—<br>who has ever heard the like?<br>Truly horrible things<br>virgin Israel has done! ^jeremiah-18-13
 
-Ask among the nations—
+14 Does the snow of Lebanon<br>desert the rocky heights?<br>Do the gushing waters dry up<br>that flow fresh down the mountains? ^jeremiah-18-14
 
-who has ever heard the like?
+15 Yet my people have forgotten me:<br>they offer incense in vain.<br>They stumble off their paths,<br>the ways of old,<br>Traveling on bypaths,<br>not the beaten track. ^jeremiah-18-15
 
-Truly horrible things
+16 Their land shall be made a waste,<br>an object of endless hissing:<br>All passersby will be horrified,<br>shaking their heads. ^jeremiah-18-16
 
-virgin Israel has done!
-
-14 Does the snow of Lebanon ^jeremiah-18-14
-
-desert the rocky heights?
-
-Do the gushing waters dry up
-
-that flow fresh down the mountains?
-
-15 Yet my people have forgotten me: ^jeremiah-18-15
-
-they offer incense in vain.
-
-They stumble off their paths,
-
-the ways of old,
-
-Traveling on bypaths,
-
-not the beaten track.
-
-16 Their land shall be made a waste, ^jeremiah-18-16
-
-an object of endless hissing:
-
-All passersby will be horrified,
-
-shaking their heads.
-
-17 Like the east wind, I will scatter them ^jeremiah-18-17
-
-before their enemies;
-
-I will show them my back, not my face,
-
-in their day of disaster.
+17 Like the east wind, I will scatter them<br>before their enemies;<br>I will show them my back, not my face,<br>in their day of disaster. ^jeremiah-18-17
 
 **Another Prayer for Vengeance.**
 
 18 “Come,” they said, “let us devise a plot against Jeremiah, for instruction will not perish from the priests, nor counsel from the wise, nor the word from the prophets. Come, let us destroy him by his own tongue. Let us pay careful attention to his every word.” ^jeremiah-18-18
 
-19 Pay attention to me, O LORD, ^jeremiah-18-19
+19 Pay attention to me, O LORD,<br>and listen to what my adversaries say. ^jeremiah-18-19
 
-and listen to what my adversaries say.
+20 Must good be repaid with evil<br>that they should dig a pit to take my life?<br>Remember that I stood before you<br>to speak on their behalf,<br>to turn your wrath away from them. ^jeremiah-18-20
 
-20 Must good be repaid with evil ^jeremiah-18-20
+21 So now, give their children to famine,<br>deliver them to the power of the sword.<br>Let their wives be childless and widows;<br>let their husbands die of pestilence,<br>their youths be struck down by the sword in battle. ^jeremiah-18-21
 
-that they should dig a pit to take my life?
+22 May cries be heard from their homes,<br>when suddenly you send plunderers against them.<br>For they have dug a pit to capture me,<br>they have hidden snares for my feet; ^jeremiah-18-22
 
-Remember that I stood before you
-
-to speak on their behalf,
-
-to turn your wrath away from them.
-
-21 So now, give their children to famine, ^jeremiah-18-21
-
-deliver them to the power of the sword.
-
-Let their wives be childless and widows;
-
-let their husbands die of pestilence,
-
-their youths be struck down by the sword in battle.
-
-22 May cries be heard from their homes, ^jeremiah-18-22
-
-when suddenly you send plunderers against them.
-
-For they have dug a pit to capture me,
-
-they have hidden snares for my feet;
-
-23 But you, LORD, know ^jeremiah-18-23
-
-all their planning for my death.
-
-Do not forgive their crime,
-
-and their sin do not blot out from your sight!
-
-Let them stumble before you,
-
-in the time of your anger act against them.
+23 But you, LORD, know<br>all their planning for my death.<br>Do not forgive their crime,<br>and their sin do not blot out from your sight!<br>Let them stumble before you,<br>in the time of your anger act against them. ^jeremiah-18-23
 
 \* (18:1] – [12) The lesson of the potter is that God has the power to destroy or restore, changing his plans accordingly as these nations disobey him or fulfill his will. Cf. [Jon 3:10].
 

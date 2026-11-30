@@ -22,141 +22,47 @@ description: Jeremiah, Chapter 17
 
 ### The sin of Judah and Its Punishment
 
-1 The sin of Judah is written ^jeremiah-17-1
-
-with an iron stylus,
-
-Engraved with a diamond point
-
-upon the tablets of their hearts,
-
-And the horns of their altars,
+1 The sin of Judah is written<br>with an iron stylus,<br>Engraved with a diamond point<br>upon the tablets of their hearts,<br>And the horns of their altars, ^jeremiah-17-1
 
 2 when their children remember their altars and their asherahs, beside the green trees, on the high hills, ^jeremiah-17-2
 
-3 the peaks in the country. ^jeremiah-17-3
+3 the peaks in the country.<br>Your wealth and all your treasures<br>I give as plunder,<br>As payment for all your sins<br>throughout your territory, ^jeremiah-17-3
 
-Your wealth and all your treasures
-
-I give as plunder,
-
-As payment for all your sins
-
-throughout your territory,
-
-4 You will relinquish your hold on your heritage ^jeremiah-17-4
-
-which I have given you.
-
-I will enslave you to your enemies
-
-in a land you do not know:
-
-For a fire has broken out from my anger,
-
-burning forever.
+4 You will relinquish your hold on your heritage<br>which I have given you.<br>I will enslave you to your enemies<br>in a land you do not know:<br>For a fire has broken out from my anger,<br>burning forever. ^jeremiah-17-4
 
 ### True Wisdom
 
-5 Thus says the LORD: ^jeremiah-17-5
+5 Thus says the LORD:<br>Cursed is the man who trusts in human beings,<br>who makes flesh his strength,<br>whose heart turns away from the LORD. ^jeremiah-17-5
 
-Cursed is the man who trusts in human beings,
+6 He is like a barren bush in the wasteland<br>that enjoys no change of season,<br>But stands in lava beds in the wilderness,<br>a land, salty and uninhabited. ^jeremiah-17-6
 
-who makes flesh his strength,
+7 Blessed are those who trust in the LORD;<br>the LORD will be their trust. ^jeremiah-17-7
 
-whose heart turns away from the LORD.
+8 They are like a tree planted beside the waters<br>that stretches out its roots to the stream:<br>It does not fear heat when it comes,<br>its leaves stay green;<br>In the year of drought it shows no distress,<br>but still produces fruit. ^jeremiah-17-8
 
-6 He is like a barren bush in the wasteland ^jeremiah-17-6
+9 More tortuous than anything is the human heart,<br>beyond remedy; who can understand it? ^jeremiah-17-9
 
-that enjoys no change of season,
+10 I, the LORD, explore the mind<br>and test the heart,<br>Giving to all according to their ways,<br>according to the fruit of their deeds. ^jeremiah-17-10
 
-But stands in lava beds in the wilderness,
-
-a land, salty and uninhabited.
-
-7 Blessed are those who trust in the LORD; ^jeremiah-17-7
-
-the LORD will be their trust.
-
-8 They are like a tree planted beside the waters ^jeremiah-17-8
-
-that stretches out its roots to the stream:
-
-It does not fear heat when it comes,
-
-its leaves stay green;
-
-In the year of drought it shows no distress,
-
-but still produces fruit.
-
-9 More tortuous than anything is the human heart, ^jeremiah-17-9
-
-beyond remedy; who can understand it?
-
-10 I, the LORD, explore the mind ^jeremiah-17-10
-
-and test the heart,
-
-Giving to all according to their ways,
-
-according to the fruit of their deeds.
-
-11 A partridge that broods but does not hatch ^jeremiah-17-11
-
-are those who acquire wealth unjustly:
-
-In midlife it will desert them;
-
-in the end they are only fools.
+11 A partridge that broods but does not hatch<br>are those who acquire wealth unjustly:<br>In midlife it will desert them;<br>in the end they are only fools. ^jeremiah-17-11
 
 ### The Source of Life
 
-12 A throne of glory, exalted from the beginning, ^jeremiah-17-12
+12 A throne of glory, exalted from the beginning,<br>such is our holy place. ^jeremiah-17-12
 
-such is our holy place.
-
-13 O Hope of Israel, LORD! ^jeremiah-17-13
-
-all who forsake you shall be put to shame;
-
-The rebels shall be enrolled in the netherworld;
-
-they have forsaken the LORD, source of living waters.
+13 O Hope of Israel, LORD!<br>all who forsake you shall be put to shame;<br>The rebels shall be enrolled in the netherworld;<br>they have forsaken the LORD, source of living waters. ^jeremiah-17-13
 
 ### Prayer for Vengeance
 
-14 Heal me, LORD, that I may be healed; ^jeremiah-17-14
+14 Heal me, LORD, that I may be healed;<br>save me, that I may be saved,<br>for you are my praise. ^jeremiah-17-14
 
-save me, that I may be saved,
+15 See how they say to me,<br>“Where is the word of the LORD?<br>Let it come to pass!” ^jeremiah-17-15
 
-for you are my praise.
+16 Yet I did not press you to send disaster;<br>the day without remedy I have not desired.<br>You know what passed my lips;<br>it is present before you. ^jeremiah-17-16
 
-15 See how they say to me, ^jeremiah-17-15
+17 Do not become a terror to me,<br>you are my refuge in the day of disaster. ^jeremiah-17-17
 
-“Where is the word of the LORD?
-
-Let it come to pass!”
-
-16 Yet I did not press you to send disaster; ^jeremiah-17-16
-
-the day without remedy I have not desired.
-
-You know what passed my lips;
-
-it is present before you.
-
-17 Do not become a terror to me, ^jeremiah-17-17
-
-you are my refuge in the day of disaster.
-
-18 Let my persecutors be confounded—not me! ^jeremiah-17-18
-
-let them be terrified—not me!
-
-Bring upon them the day of disaster,
-
-crush them with double destruction.
+18 Let my persecutors be confounded—not me!<br>let them be terrified—not me!<br>Bring upon them the day of disaster,<br>crush them with double destruction. ^jeremiah-17-18
 
 **Observance of the Sabbath.**
 

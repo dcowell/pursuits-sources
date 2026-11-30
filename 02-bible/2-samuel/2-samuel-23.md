@@ -22,53 +22,19 @@ description: 2 Samuel, Chapter 23
 
 **The Last Words of David.**
 
-1 These are the last words of David: ^2-samuel-23-1
+1 These are the last words of David:<br>The oracle of David, son of Jesse;<br>the oracle of the man God raised up,<br>Anointed of the God of Jacob,<br>favorite of the Mighty One of Israel. ^2-samuel-23-1
 
-The oracle of David, son of Jesse;
+2 The spirit of the LORD spoke through me;<br>his word was on my tongue. ^2-samuel-23-2
 
-the oracle of the man God raised up,
+3 The God of Israel spoke;<br>of me the Rock of Israel said,<br>“One who rules over humankind with justice,<br>who rules in the fear of God, ^2-samuel-23-3
 
-Anointed of the God of Jacob,
+4 Is like the light at sunrise<br>on a cloudless morning,<br>making the land’s vegetation glisten after rain.” ^2-samuel-23-4
 
-favorite of the Mighty One of Israel.
+5 Is not my house firm before God?<br>He has made an eternal covenant with me,<br>set forth in detail and secured.<br>Will he not bring to fruition<br>all my salvation and my every desire? ^2-samuel-23-5
 
-2 The spirit of the LORD spoke through me; ^2-samuel-23-2
+6 But the wicked are all like thorns to be cast away;<br>they cannot be taken up by hand. ^2-samuel-23-6
 
-his word was on my tongue.
-
-3 The God of Israel spoke; ^2-samuel-23-3
-
-of me the Rock of Israel said,
-
-“One who rules over humankind with justice,
-
-who rules in the fear of God,
-
-4 Is like the light at sunrise ^2-samuel-23-4
-
-on a cloudless morning,
-
-making the land’s vegetation glisten after rain.”
-
-5 Is not my house firm before God? ^2-samuel-23-5
-
-He has made an eternal covenant with me,
-
-set forth in detail and secured.
-
-Will he not bring to fruition
-
-all my salvation and my every desire?
-
-6 But the wicked are all like thorns to be cast away; ^2-samuel-23-6
-
-they cannot be taken up by hand.
-
-7 One wishing to touch them ^2-samuel-23-7
-
-must be armed with iron or the shaft of a spear.
-
-They must be utterly consumed by fire.
+7 One wishing to touch them<br>must be armed with iron or the shaft of a spear.<br>They must be utterly consumed by fire. ^2-samuel-23-7
 
 **David’s Warriors.**
 

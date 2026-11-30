@@ -22,125 +22,31 @@ description: Amos, Chapter 4
 
 ### Second Summons
 
-1 Hear this word, you cows of Bashan, ^amos-04-1
+1 Hear this word, you cows of Bashan,<br>who live on the mount of Samaria:<br>Who oppress the destitute<br>and abuse the needy;<br>Who say to your husbands,<br>“Bring us a drink!” ^amos-04-1
 
-who live on the mount of Samaria:
+2 The Lord G OD has sworn by his holiness:<br>Truly days are coming upon you<br>when they shall drag you away with ropes,<br>your children with fishhooks; ^amos-04-2
 
-Who oppress the destitute
+3 You shall go out through the breached walls<br>one in front of the other,<br>And you shall be exiled to Harmon—<br>oracle of the LORD. ^amos-04-3
 
-and abuse the needy;
+4 Come to Bethel and sin,<br>to Gilgal and sin all the more!<br>Each morning bring your sacrifices,<br>every third day your tithes; ^amos-04-4
 
-Who say to your husbands,
+5 Burn leavened bread as a thanksgiving sacrifice,<br>proclaim publicly your voluntary offerings,<br>For so you love to do, Israelites—<br>oracle of the Lord G OD. ^amos-04-5
 
-“Bring us a drink!”
+6 Though I made your teeth<br>clean of food in all your cities,<br>and made bread scarce in all your dwellings,<br>Yet you did not return to me—<br>oracle of the LORD. ^amos-04-6
 
-2 The Lord G OD has sworn by his holiness: ^amos-04-2
+7 And I withheld the rain from you<br>when the harvest was still three months away;<br>I sent rain upon one city<br>but not upon another;<br>One field was watered by rain,<br>but the one I did not water dried up; ^amos-04-7
 
-Truly days are coming upon you
+8 Two or three cities staggered to another to drink water<br>but were not satisfied;<br>Yet you did not return to me—<br>oracle of the LORD. ^amos-04-8
 
-when they shall drag you away with ropes,
+9 I struck you with blight and mildew;<br>locusts devoured your gardens and vineyards,<br>the caterpillar consumed your fig trees and olive trees;<br>Yet you did not return to me—<br>oracle of the LORD. ^amos-04-9
 
-your children with fishhooks;
+10 I sent upon you pestilence like that of Egypt;<br>with the sword I killed your young men and your captured horses,<br>and to your nostrils I brought the stench of your camps;<br>Yet you did not return to me—<br>oracle of the LORD. ^amos-04-10
 
-3 You shall go out through the breached walls ^amos-04-3
+11 I overthrew you<br>as when God overthrew Sodom and Gomorrah;<br>you were like a brand plucked from the fire,<br>Yet you did not return to me—<br>oracle of the LORD. ^amos-04-11
 
-one in front of the other,
+12 Therefore thus I will do to you, Israel:<br>and since I will deal thus with you,<br>prepare to meet your God, O Israel! ^amos-04-12
 
-And you shall be exiled to Harmon—
-
-oracle of the LORD.
-
-4 Come to Bethel and sin, ^amos-04-4
-
-to Gilgal and sin all the more!
-
-Each morning bring your sacrifices,
-
-every third day your tithes;
-
-5 Burn leavened bread as a thanksgiving sacrifice, ^amos-04-5
-
-proclaim publicly your voluntary offerings,
-
-For so you love to do, Israelites—
-
-oracle of the Lord G OD.
-
-6 Though I made your teeth ^amos-04-6
-
-clean of food in all your cities,
-
-and made bread scarce in all your dwellings,
-
-Yet you did not return to me—
-
-oracle of the LORD.
-
-7 And I withheld the rain from you ^amos-04-7
-
-when the harvest was still three months away;
-
-I sent rain upon one city
-
-but not upon another;
-
-One field was watered by rain,
-
-but the one I did not water dried up;
-
-8 Two or three cities staggered to another to drink water ^amos-04-8
-
-but were not satisfied;
-
-Yet you did not return to me—
-
-oracle of the LORD.
-
-9 I struck you with blight and mildew; ^amos-04-9
-
-locusts devoured your gardens and vineyards,
-
-the caterpillar consumed your fig trees and olive trees;
-
-Yet you did not return to me—
-
-oracle of the LORD.
-
-10 I sent upon you pestilence like that of Egypt; ^amos-04-10
-
-with the sword I killed your young men and your captured horses,
-
-and to your nostrils I brought the stench of your camps;
-
-Yet you did not return to me—
-
-oracle of the LORD.
-
-11 I overthrew you ^amos-04-11
-
-as when God overthrew Sodom and Gomorrah;
-
-you were like a brand plucked from the fire,
-
-Yet you did not return to me—
-
-oracle of the LORD.
-
-12 Therefore thus I will do to you, Israel: ^amos-04-12
-
-and since I will deal thus with you,
-
-prepare to meet your God, O Israel!
-
-13 The one who forms mountains and creates winds, ^amos-04-13
-
-and declares to mortals their thoughts;
-
-Who makes dawn into darkness
-
-and strides upon the heights of the earth,
-
-the LORD, the God of hosts, is his name!
+13 The one who forms mountains and creates winds,<br>and declares to mortals their thoughts;<br>Who makes dawn into darkness<br>and strides upon the heights of the earth,<br>the LORD, the God of hosts, is his name! ^amos-04-13
 
 \* (4:1) Cows of Bashan: the pampered women of Samaria; Bashan was a region east of the Sea of Galilee, famous for its rich pasture and fattened herds.
 

@@ -26,101 +26,29 @@ description: Ezekiel, Chapter 24
 
 2 Son of man, write down today’s date this very day, for on this very day the king of Babylon lays siege to Jerusalem. ^ezekiel-24-2
 
-3 Propose this parable to the rebellious house and say to them: Thus says the Lord G OD: ^ezekiel-24-3
+3 Propose this parable to the rebellious house and say to them: Thus says the Lord G OD:<br>Put the pot on, put it on!<br>Pour in some water; ^ezekiel-24-3
 
-Put the pot on, put it on!
+4 Add to it pieces of meat,<br>all choice pieces;<br>With thigh and shoulder,<br>with choice cuts fill it. ^ezekiel-24-4
 
-Pour in some water;
+5 Choose the pick of the flock,<br>then pile logs beneath it;<br>Bring it to a boil,<br>cook all the pieces in it. ^ezekiel-24-5
 
-4 Add to it pieces of meat, ^ezekiel-24-4
+6 Therefore thus says the Lord G OD:<br>Woe to the city full of blood!<br>A pot containing filth,<br>whose filth cannot be removed!<br>Take out its pieces one by one,<br>for no lot has fallen on their behalf. ^ezekiel-24-6
 
-all choice pieces;
+7 For her blood is still in her midst;<br>on a bare rock she left it;<br>She did not pour it on the ground<br>to be covered with dirt. ^ezekiel-24-7
 
-With thigh and shoulder,
+8 To arouse wrath, to exact vengeance,<br>I have left her blood on bare rock<br>not to be covered. ^ezekiel-24-8
 
-with choice cuts fill it.
+9 Therefore, thus says the Lord G OD:<br>Woe to the city full of blood!<br>I will make the pyre great! ^ezekiel-24-9
 
-5 Choose the pick of the flock, ^ezekiel-24-5
+10 Pile on the wood, kindle the fire.<br>Cook the meat, stir the spicy mixture,<br>char the bones! ^ezekiel-24-10
 
-then pile logs beneath it;
+11 Then set it empty on the coals,<br>to heat up until its copper glows,<br>So its impurities melt,<br>its filth disappears. ^ezekiel-24-11
 
-Bring it to a boil,
+12 The toil is exhausting,<br>but the great filth will not come out—<br>Filth, even with fire. ^ezekiel-24-12
 
-cook all the pieces in it.
+13 Even in defiling yourself with depravity<br>I would still have cleansed you,<br>but you would not have your impurity cleansed.<br>You will not be cleansed now<br>until I wreak my fury on you. ^ezekiel-24-13
 
-6 Therefore thus says the Lord G OD: ^ezekiel-24-6
-
-Woe to the city full of blood!
-
-A pot containing filth,
-
-whose filth cannot be removed!
-
-Take out its pieces one by one,
-
-for no lot has fallen on their behalf.
-
-7 For her blood is still in her midst; ^ezekiel-24-7
-
-on a bare rock she left it;
-
-She did not pour it on the ground
-
-to be covered with dirt.
-
-8 To arouse wrath, to exact vengeance, ^ezekiel-24-8
-
-I have left her blood on bare rock
-
-not to be covered.
-
-9 Therefore, thus says the Lord G OD: ^ezekiel-24-9
-
-Woe to the city full of blood!
-
-I will make the pyre great!
-
-10 Pile on the wood, kindle the fire. ^ezekiel-24-10
-
-Cook the meat, stir the spicy mixture,
-
-char the bones!
-
-11 Then set it empty on the coals, ^ezekiel-24-11
-
-to heat up until its copper glows,
-
-So its impurities melt,
-
-its filth disappears.
-
-12 The toil is exhausting, ^ezekiel-24-12
-
-but the great filth will not come out—
-
-Filth, even with fire.
-
-13 Even in defiling yourself with depravity ^ezekiel-24-13
-
-I would still have cleansed you,
-
-but you would not have your impurity cleansed.
-
-You will not be cleansed now
-
-until I wreak my fury on you.
-
-14 I, the LORD, have spoken; ^ezekiel-24-14
-
-it will happen!
-
-I will do it and not hold back!
-
-I will not have pity or relent.
-
-By your conduct and deeds you shall be judged—
-
-oracle of the Lord G OD.
+14 I, the LORD, have spoken;<br>it will happen!<br>I will do it and not hold back!<br>I will not have pity or relent.<br>By your conduct and deeds you shall be judged—<br>oracle of the Lord G OD. ^ezekiel-24-14
 
 **Ezekiel as a Sign for the Exiles.**
 

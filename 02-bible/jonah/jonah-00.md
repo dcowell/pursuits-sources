@@ -28,10 +28,10 @@ Unlike other prophetic books, this is not a collection of oracles but the story 
 
 The Book of Jonah may be divided as follows:
 
-1. Jonah’s Disobedience and Flight ([1:1] – [16])
-2. Jonah’s Prayer ([2:1] – [11])
-3. Jonah’s Obedience and the Ninevites’ Repentance ([3:1] – [10])
-4. Jonah’s Anger and God’s Reproof ([4:1] – [11])
+1 Jonah’s Disobedience and Flight ([1:1] – [16]) ^jonah-00-1
+2 Jonah’s Prayer ([2:1] – [11]) ^jonah-00-2
+3 Jonah’s Obedience and the Ninevites’ Repentance ([3:1] – [10]) ^jonah-00-3
+4 Jonah’s Anger and God’s Reproof ([4:1] – [11]) ^jonah-00-4
 
 # Jonah – Chapter Index
 

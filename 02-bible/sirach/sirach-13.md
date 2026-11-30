@@ -22,129 +22,57 @@ description: sirach-chapter 13
 
 ### Caution Regarding Associates
 
-1 Touch pitch and you blacken your hand; ^sirach-13-1
+1 Touch pitch and you blacken your hand;<br>associate with scoundrels and you learn their ways. ^sirach-13-1
 
-associate with scoundrels and you learn their ways.
+2 Do not lift a weight too heavy for you,<br>or associate with anyone wealthier than you.<br>How can the clay pot go with the metal cauldron?<br>When they knock together, the pot will be smashed: ^sirach-13-2
 
-2 Do not lift a weight too heavy for you, ^sirach-13-2
+3 The rich do wrong and boast of it,<br>while the poor are wronged and beg forgiveness. ^sirach-13-3
 
-or associate with anyone wealthier than you.
+4 As long as the rich can use you they will enslave you,<br>but when you are down and out they will abandon you. ^sirach-13-4
 
-How can the clay pot go with the metal cauldron?
+5 As long as you have anything they will live with you,<br>but they will drain you dry without remorse. ^sirach-13-5
 
-When they knock together, the pot will be smashed:
+6 When they need you they will deceive you<br>and smile at you and raise your hopes;<br>they will speak kindly to you and say, “What do you need?” ^sirach-13-6
 
-3 The rich do wrong and boast of it, ^sirach-13-3
+7 They will embarrass you at their dinner parties,<br>and finally laugh at you.<br>Afterwards, when they see you, they will pass you by,<br>and shake their heads at you. ^sirach-13-7
 
-while the poor are wronged and beg forgiveness.
+8 Be on guard: do not act too boldly;<br>do not be like those who lack sense. ^sirach-13-8
 
-4 As long as the rich can use you they will enslave you, ^sirach-13-4
+9 When the influential draw near, keep your distance;<br>then they will urge you all the more. ^sirach-13-9
 
-but when you are down and out they will abandon you.
+10 Do not draw too close, lest you be rebuffed,<br>but do not keep too far away lest you be regarded as an enemy. ^sirach-13-10
 
-5 As long as you have anything they will live with you, ^sirach-13-5
+11 Do not venture to be free with them,<br>do not trust their many words;<br>For by prolonged talk they will test you,<br>and though smiling they will probe you. ^sirach-13-11
 
-but they will drain you dry without remorse.
+12 Mercilessly they will make you a laughingstock,<br>and will not refrain from injury or chains. ^sirach-13-12
 
-6 When they need you they will deceive you ^sirach-13-6
-
-and smile at you and raise your hopes;
-
-they will speak kindly to you and say, “What do you need?”
-
-7 They will embarrass you at their dinner parties, ^sirach-13-7
-
-and finally laugh at you.
-
-Afterwards, when they see you, they will pass you by,
-
-and shake their heads at you.
-
-8 Be on guard: do not act too boldly; ^sirach-13-8
-
-do not be like those who lack sense.
-
-9 When the influential draw near, keep your distance; ^sirach-13-9
-
-then they will urge you all the more.
-
-10 Do not draw too close, lest you be rebuffed, ^sirach-13-10
-
-but do not keep too far away lest you be regarded as an enemy.
-
-11 Do not venture to be free with them, ^sirach-13-11
-
-do not trust their many words;
-
-For by prolonged talk they will test you,
-
-and though smiling they will probe you.
-
-12 Mercilessly they will make you a laughingstock, ^sirach-13-12
-
-and will not refrain from injury or chains.
-
-13 Be on your guard and take care ^sirach-13-13
-
-never to accompany lawless people.
+13 Be on your guard and take care<br>never to accompany lawless people. ^sirach-13-13
 
 14 * ^sirach-13-14
 
-15 Every living thing loves its own kind, ^sirach-13-15
+15 Every living thing loves its own kind,<br>and we all love someone like ourselves. ^sirach-13-15
 
-and we all love someone like ourselves.
+16 Every living being keeps close to its own kind;<br>and people associate with their own kind. ^sirach-13-16
 
-16 Every living being keeps close to its own kind; ^sirach-13-16
+17 Is a wolf ever allied with a lamb?<br>So the sinner with the righteous. ^sirach-13-17
 
-and people associate with their own kind.
+18 Can there be peace between the hyena and the dog?<br>Or peace between the rich and the poor? ^sirach-13-18
 
-17 Is a wolf ever allied with a lamb? ^sirach-13-17
+19 Wild donkeys of the desert are lion’s prey;<br>likewise the poor are feeding grounds for the rich. ^sirach-13-19
 
-So the sinner with the righteous.
+20 Humility is an abomination to the proud;<br>and the poor are an abomination to the rich. ^sirach-13-20
 
-18 Can there be peace between the hyena and the dog? ^sirach-13-18
+21 When the rich stumble they are supported by friends;<br>when the poor trip they are pushed down by friends. ^sirach-13-21
 
-Or peace between the rich and the poor?
+22 When the rich speak they have many supporters;<br>though what they say is repugnant, it wins approval.<br>When the poor speak people say, “Come, come, speak up!”<br>though they are talking sense, they get no hearing. ^sirach-13-22
 
-19 Wild donkeys of the desert are lion’s prey; ^sirach-13-19
+23 When the rich speak all are silent,<br>their wisdom people extol to the clouds.<br>When the poor speak people say: “Who is that?”<br>If they stumble, people knock them down. ^sirach-13-23
 
-likewise the poor are feeding grounds for the rich.
+24 Wealth is good where there is no sin;<br>but poverty is evil by the standards of the proud. ^sirach-13-24
 
-20 Humility is an abomination to the proud; ^sirach-13-20
+25 The heart changes one’s face,<br>either for good or for evil. ^sirach-13-25
 
-and the poor are an abomination to the rich.
-
-21 When the rich stumble they are supported by friends; ^sirach-13-21
-
-when the poor trip they are pushed down by friends.
-
-22 When the rich speak they have many supporters; ^sirach-13-22
-
-though what they say is repugnant, it wins approval.
-
-When the poor speak people say, “Come, come, speak up!”
-
-though they are talking sense, they get no hearing.
-
-23 When the rich speak all are silent, ^sirach-13-23
-
-their wisdom people extol to the clouds.
-
-When the poor speak people say: “Who is that?”
-
-If they stumble, people knock them down.
-
-24 Wealth is good where there is no sin; ^sirach-13-24
-
-but poverty is evil by the standards of the proud.
-
-25 The heart changes one’s face, ^sirach-13-25
-
-either for good or for evil.
-
-26 The sign of a good heart is a radiant face; ^sirach-13-26
-
-withdrawn and perplexed is the toiling schemer.
+26 The sign of a good heart is a radiant face;<br>withdrawn and perplexed is the toiling schemer. ^sirach-13-26
 
 \* (13:1] – [14:2) By means of various images, most of them unfavorable to the rich, Ben Sira indicates the practical impossibility of genuine and sincere companionship between the poor and the rich. He lays down a principle of associating with equals ([13:6] – [19]).
 

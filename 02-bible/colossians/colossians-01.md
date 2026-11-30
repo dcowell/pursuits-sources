@@ -62,9 +62,7 @@ description: Colossians, Chapter 1
 
 16 For in him were created all things in heaven and on earth, the visible and the invisible, whether thrones or dominions or principalities or powers; all things were created through him and for him. ^colossians-01-16
 
-17 He is before all things, ^colossians-01-17
-
-and in him all things hold together.
+17 He is before all things,<br>and in him all things hold together. ^colossians-01-17
 
 18 He is the head of the body, the church. He is the beginning, the firstborn from the dead, that in all things he himself might be preeminent. ^colossians-01-18
 

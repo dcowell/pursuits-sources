@@ -42,27 +42,15 @@ description: Matthew, Chapter 6
 
 **The Lord’s Prayer.**
 
-9 “This is how you are to pray: ^matthew-06-9
+9 “This is how you are to pray:<br>Our Father in heaven,<br>hallowed be your name, ^matthew-06-9
 
-Our Father in heaven,
-
-hallowed be your name,
-
-10 your kingdom come, ^matthew-06-10
-
-your will be done,
-
-on earth as in heaven.
+10 your kingdom come,<br>your will be done,<br>on earth as in heaven. ^matthew-06-10
 
 11 Give us today our daily bread; ^matthew-06-11
 
-12 and forgive us our debts, ^matthew-06-12
+12 and forgive us our debts,<br>as we forgive our debtors; ^matthew-06-12
 
-as we forgive our debtors;
-
-13 and do not subject us to the final test, ^matthew-06-13
-
-but deliver us from the evil one.
+13 and do not subject us to the final test,<br>but deliver us from the evil one. ^matthew-06-13
 
 14 If you forgive others their transgressions, your heavenly Father will forgive you. ^matthew-06-14
 

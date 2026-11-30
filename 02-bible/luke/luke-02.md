@@ -48,9 +48,7 @@ description: Luke, Chapter 2
 
 13 And suddenly there was a multitude of the heavenly host with the angel, praising God and saying: ^luke-02-13
 
-14 “Glory to God in the highest ^luke-02-14
-
-and on earth peace to those on whom his favor rests.”
+14 “Glory to God in the highest<br>and on earth peace to those on whom his favor rests.” ^luke-02-14
 
 **The Visit of the Shepherds.**
 
@@ -86,17 +84,13 @@ and on earth peace to those on whom his favor rests.”
 
 28 he took him into his arms and blessed God, saying: ^luke-02-28
 
-29 “Now, Master, you may let your servant go ^luke-02-29
-
-in peace, according to your word,
+29 “Now, Master, you may let your servant go<br>in peace, according to your word, ^luke-02-29
 
 30 for my eyes have seen your salvation, ^luke-02-30
 
 31 which you prepared in sight of all the peoples, ^luke-02-31
 
-32 a light for revelation to the Gentiles, ^luke-02-32
-
-and glory for your people Israel.”
+32 a light for revelation to the Gentiles,<br>and glory for your people Israel.” ^luke-02-32
 
 33 The child’s father and mother were amazed at what was said about him; ^luke-02-33
 

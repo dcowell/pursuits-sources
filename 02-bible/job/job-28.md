@@ -24,121 +24,61 @@ description: Job, Chapter 28
 
 ## Where Is Wisdom to Be Found?
 
-1 There is indeed a mine for silver, ^job-28-1
+1 There is indeed a mine for silver,<br>and a place for refining gold. ^job-28-1
 
-and a place for refining gold.
+2 Iron is taken from the earth,<br>and copper smelted out of stone. ^job-28-2
 
-2 Iron is taken from the earth, ^job-28-2
+3 He sets a boundary for the darkness;<br>the farthest confines he explores. ^job-28-3
 
-and copper smelted out of stone.
+4 He breaks open a shaft far from habitation,<br>unknown to human feet;<br>suspended, far from people, they sway. ^job-28-4
 
-3 He sets a boundary for the darkness; ^job-28-3
+5 The earth, though out of it comes forth bread,<br>is in fiery upheaval underneath. ^job-28-5
 
-the farthest confines he explores.
+6 Its stones are the source of lapis lazuli,<br>and there is gold in its dust. ^job-28-6
 
-4 He breaks open a shaft far from habitation, ^job-28-4
+7 The path no bird of prey knows,<br>nor has the hawk’s eye seen it. ^job-28-7
 
-unknown to human feet;
+8 The proud beasts have not trodden it,<br>nor has the lion gone that way. ^job-28-8
 
-suspended, far from people, they sway.
+9 He sets his hand to the flinty rock,<br>and overturns the mountains at their root. ^job-28-9
 
-5 The earth, though out of it comes forth bread, ^job-28-5
+10 He splits channels in the rocks;<br>his eyes behold all that is precious. ^job-28-10
 
-is in fiery upheaval underneath.
+11 He dams up the sources of the streams,<br>and brings hidden things to light. ^job-28-11
 
-6 Its stones are the source of lapis lazuli, ^job-28-6
+12 As for wisdom—where can she be found?<br>Where is the place of understanding? ^job-28-12
 
-and there is gold in its dust.
+13 Mortals do not know her path,<br>nor is she to be found in the land of the living. ^job-28-13
 
-7 The path no bird of prey knows, ^job-28-7
+14 The Deep says, “She is not in me”;<br>and the Sea says, “She is not with me.” ^job-28-14
 
-nor has the hawk’s eye seen it.
+15 Solid gold cannot purchase her,<br>nor can her price be paid with silver. ^job-28-15
 
-8 The proud beasts have not trodden it, ^job-28-8
+16 She cannot be bought with gold of Ophir,<br>with precious onyx or lapis lazuli, ^job-28-16
 
-nor has the lion gone that way.
+17 Gold or crystal cannot equal her,<br>nor can golden vessels be exchanged for her. ^job-28-17
 
-9 He sets his hand to the flinty rock, ^job-28-9
+18 Neither coral nor crystal should be thought of;<br>the value of wisdom surpasses pearls. ^job-28-18
 
-and overturns the mountains at their root.
+19 Ethiopian topaz does not equal her,<br>nor can she be weighed out for pure gold. ^job-28-19
 
-10 He splits channels in the rocks; ^job-28-10
+20 As for wisdom, where does she come from?<br>Where is the place of understanding? ^job-28-20
 
-his eyes behold all that is precious.
+21 She is hidden from the eyes of every living thing;<br>even from the birds of the air she is concealed. ^job-28-21
 
-11 He dams up the sources of the streams, ^job-28-11
+22 Abaddon and Death say,<br>“Only by rumor have we heard of her.” ^job-28-22
 
-and brings hidden things to light.
+23 But God understands the way to her;<br>it is he who knows her place. ^job-28-23
 
-12 As for wisdom—where can she be found? ^job-28-12
+24 For he beholds the ends of the earth<br>and sees all that is under the heavens. ^job-28-24
 
-Where is the place of understanding?
+25 When he weighed out the wind,<br>and measured out the waters; ^job-28-25
 
-13 Mortals do not know her path, ^job-28-13
+26 When he made a rule for the rain<br>and a path for the thunderbolts, ^job-28-26
 
-nor is she to be found in the land of the living.
+27 Then he saw wisdom and appraised her,<br>established her, and searched her out. ^job-28-27
 
-14 The Deep says, “She is not in me”; ^job-28-14
-
-and the Sea says, “She is not with me.”
-
-15 Solid gold cannot purchase her, ^job-28-15
-
-nor can her price be paid with silver.
-
-16 She cannot be bought with gold of Ophir, ^job-28-16
-
-with precious onyx or lapis lazuli,
-
-17 Gold or crystal cannot equal her, ^job-28-17
-
-nor can golden vessels be exchanged for her.
-
-18 Neither coral nor crystal should be thought of; ^job-28-18
-
-the value of wisdom surpasses pearls.
-
-19 Ethiopian topaz does not equal her, ^job-28-19
-
-nor can she be weighed out for pure gold.
-
-20 As for wisdom, where does she come from? ^job-28-20
-
-Where is the place of understanding?
-
-21 She is hidden from the eyes of every living thing; ^job-28-21
-
-even from the birds of the air she is concealed.
-
-22 Abaddon and Death say, ^job-28-22
-
-“Only by rumor have we heard of her.”
-
-23 But God understands the way to her; ^job-28-23
-
-it is he who knows her place.
-
-24 For he beholds the ends of the earth ^job-28-24
-
-and sees all that is under the heavens.
-
-25 When he weighed out the wind, ^job-28-25
-
-and measured out the waters;
-
-26 When he made a rule for the rain ^job-28-26
-
-and a path for the thunderbolts,
-
-27 Then he saw wisdom and appraised her, ^job-28-27
-
-established her, and searched her out.
-
-28 And to mortals he said: ^job-28-28
-
-See: the fear of the Lord is wisdom;
-
-and avoiding evil is understanding.
+28 And to mortals he said:<br>See: the fear of the Lord is wisdom;<br>and avoiding evil is understanding. ^job-28-28
 
 \* (28:1] – [28) This chapter contains a beautifully vivid description of that Wisdom which is beyond the attainment of creatures and known only to God. The pronouns referring to Wisdom may be translated as either feminine or neuter; in view of Wisdom’s role as God’s companion and partner in creation (see [Prv 8:22] – [30]; [[sirach-24|Sir 24]]:1 – [21]; ([[wisdom-09|Wis 9]]:9]; ([[baruch-03|Bar 3]]:9] – [4:4]), the feminine is used here. There is no consensus about the authorship of this poem; it may originally have been an independent composition incorporated into the Book of Job.
 

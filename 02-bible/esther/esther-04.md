@@ -70,67 +70,67 @@ c. (4:16) [Est 4:17l] – [17l].
 
 **Prayer of Mordecai.**
 
-17a. Recalling all that the Lord had done, Mordecai prayed to the Lord ^esther-04-17a
+17a. Recalling all that the Lord had done, Mordecai prayed to the Lord
 
-17b. and said: “Lord, Lord, King and Ruler of all, everything is in your power, and there is no one to oppose you when it is your will to save Israel. ^esther-04-17b
+17b. and said: “Lord, Lord, King and Ruler of all, everything is in your power, and there is no one to oppose you when it is your will to save Israel.
 
-17c. You made heaven and earth and every wonderful thing under heaven. ^esther-04-17c
+17c. You made heaven and earth and every wonderful thing under heaven.
 
-17d. You are Lord of all, and there is no one who can resist you, the Lord. ^esther-04-17d
+17d. You are Lord of all, and there is no one who can resist you, the Lord.
 
-17e. You know all things. You know, Lord, that it was not out of insolence or arrogance or desire for glory that I acted thus in not bowing down to the arrogant Haman. ^esther-04-17e
+17e. You know all things. You know, Lord, that it was not out of insolence or arrogance or desire for glory that I acted thus in not bowing down to the arrogant Haman.
 
-17f. I would have gladly kissed the soles of his feet for the salvation of Israel. ^esther-04-17f
+17f. I would have gladly kissed the soles of his feet for the salvation of Israel.
 
-17g. But I acted as I did so as not to place the honor of a mortal above that of God. I will not bow down to anyone but you, my Lord. It is not out of arrogance that I am acting thus. ^esther-04-17g
+17g. But I acted as I did so as not to place the honor of a mortal above that of God. I will not bow down to anyone but you, my Lord. It is not out of arrogance that I am acting thus.
 
-17h. And now, Lord God, King, God of [[abraham|Abraham]], spare your people, for our enemies regard us with deadly envy and are bent upon destroying the inheritance that was yours from the beginning. ^esther-04-17h
+17h. And now, Lord God, King, God of [[abraham|Abraham]], spare your people, for our enemies regard us with deadly envy and are bent upon destroying the inheritance that was yours from the beginning.
 
-17i. Do not spurn your portion, which you redeemed for yourself out of the land of Egypt. ^esther-04-17i
+17i. Do not spurn your portion, which you redeemed for yourself out of the land of Egypt.
 
-17j. Hear my prayer; have pity on your inheritance and turn our mourning into feasting, that we may live to sing praise to your name, Lord. Do not silence the mouths of those who praise you.” ^esther-04-17j
+17j. Hear my prayer; have pity on your inheritance and turn our mourning into feasting, that we may live to sing praise to your name, Lord. Do not silence the mouths of those who praise you.”
 
-17k. All Israel, too, cried out with all their strength, for death was staring them in the face. ^esther-04-17k
+17k. All Israel, too, cried out with all their strength, for death was staring them in the face.
 
 **Prayer of Esther.**
 
-17l. Queen Esther, seized with mortal anguish, fled to the Lord for refuge. ^esther-04-17l
+17l. Queen Esther, seized with mortal anguish, fled to the Lord for refuge.
 
-17m. Taking off her splendid garments, she put on garments of distress and mourning. In place of her precious ointments she covered her head with dung and ashes. She afflicted her body severely and in place of her festive adornments, her tangled hair covered her. ^esther-04-17m
+17m. Taking off her splendid garments, she put on garments of distress and mourning. In place of her precious ointments she covered her head with dung and ashes. She afflicted her body severely and in place of her festive adornments, her tangled hair covered her.
 
-17n. Then she prayed to the Lord, the God of Israel, saying: “My Lord, you alone are our King. Help me, who am alone and have no help but you, ^esther-04-17n
+17n. Then she prayed to the Lord, the God of Israel, saying: “My Lord, you alone are our King. Help me, who am alone and have no help but you,
 
-17o. for I am taking my life in my hand. ^esther-04-17o
+17o. for I am taking my life in my hand.
 
-17p. From birth, I have heard among my people that you, Lord, chose Israel from among all nations, and our ancestors from among all their forebears, as a lasting inheritance, and that you fulfilled all your promises to them. ^esther-04-17p
+17p. From birth, I have heard among my people that you, Lord, chose Israel from among all nations, and our ancestors from among all their forebears, as a lasting inheritance, and that you fulfilled all your promises to them.
 
-17q. But now we have sinned in your sight, and you have delivered us into the hands of our enemies, ^esther-04-17q
+17q. But now we have sinned in your sight, and you have delivered us into the hands of our enemies,
 
-17r. because we worshiped their gods. You are just, O Lord. ^esther-04-17r
+17r. because we worshiped their gods. You are just, O Lord.
 
-17s. But now they are not satisfied with our bitter servitude, but have sworn an oath to their idols ^esther-04-17s
+17s. But now they are not satisfied with our bitter servitude, but have sworn an oath to their idols
 
-17t. to do away with the decree you have pronounced, to destroy your inheritance, to close the mouths of those who praise you, to extinguish the glory of your house and your altar, ^esther-04-17t
+17t. to do away with the decree you have pronounced, to destroy your inheritance, to close the mouths of those who praise you, to extinguish the glory of your house and your altar,
 
-17u. to open the mouths of the nations to acclaim their worthless gods, and to extol a mortal king forever. ^esther-04-17u
+17u. to open the mouths of the nations to acclaim their worthless gods, and to extol a mortal king forever.
 
-17v. “Lord, do not relinquish your scepter to those who are nothing. Do not let our foes gloat over our ruin, but turn their own counsel against them and make an example of the one who began this against us. ^esther-04-17v
+17v. “Lord, do not relinquish your scepter to those who are nothing. Do not let our foes gloat over our ruin, but turn their own counsel against them and make an example of the one who began this against us.
 
-17w. Be mindful of us, Lord. Make yourself known in the time of our distress and give me courage, King of gods and Ruler of every power. ^esther-04-17w
+17w. Be mindful of us, Lord. Make yourself known in the time of our distress and give me courage, King of gods and Ruler of every power.
 
-17x. Put in my mouth persuasive words in the presence of the lion, and turn his heart to hatred for our enemy, so that he and his co-conspirators may perish. ^esther-04-17x
+17x. Put in my mouth persuasive words in the presence of the lion, and turn his heart to hatred for our enemy, so that he and his co-conspirators may perish.
 
-17y. Save us by your power, and help me, who am alone and have no one but you, Lord. ^esther-04-17y
+17y. Save us by your power, and help me, who am alone and have no one but you, Lord.
 
-17z. “You know all things. You know that I hate the pomp of the lawless, and abhor the bed of the uncircumcised or of any foreigner. ^esther-04-17z
+17z. “You know all things. You know that I hate the pomp of the lawless, and abhor the bed of the uncircumcised or of any foreigner.
 
-17aa. You know that I am under constraint, that I abhor the sign of grandeur that rests on my head when I appear in public. I abhor it like a polluted rag, and do not wear it in private. ^esther-04-17aa
+17aa. You know that I am under constraint, that I abhor the sign of grandeur that rests on my head when I appear in public. I abhor it like a polluted rag, and do not wear it in private.
 
-17bb. I, your servant, have never eaten at the table of Haman, nor have I graced the banquet of the king or drunk the wine of libations. ^esther-04-17bb
+17bb. I, your servant, have never eaten at the table of Haman, nor have I graced the banquet of the king or drunk the wine of libations.
 
-17cc. From the day I was brought here till now, your servant has had no joy except in you, Lord, God of [[abraham|Abraham]]. ^esther-04-17cc
+17cc. From the day I was brought here till now, your servant has had no joy except in you, Lord, God of [[abraham|Abraham]].
 
-17dd. O God, whose power is over all, hear the voice of those in despair. Save us from the power of the wicked, and deliver me from my fear.” ^esther-04-17dd
+17dd. O God, whose power is over all, hear the voice of those in despair. Save us from the power of the wicked, and deliver me from my fear.”
 
 \* (4:17bb) Wine of libations: offered in sacrifice to the gods.
 

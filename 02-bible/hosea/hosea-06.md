@@ -20,71 +20,29 @@ description: Hosea, Chapter 6
 
 ## Chapter 6
 
-1 “Come, let us return to the LORD, ^hosea-06-1
+1 “Come, let us return to the LORD,<br>For it is he who has torn, but he will heal us;<br>he has struck down, but he will bind our wounds. ^hosea-06-1
 
-For it is he who has torn, but he will heal us;
+2 He will revive us after two days;<br>on the third day he will raise us up,<br>to live in his presence. ^hosea-06-2
 
-he has struck down, but he will bind our wounds.
+3 Let us know, let us strive to know the LORD;<br>as certain as the dawn is his coming.<br>He will come to us like the rain,<br>like spring rain that waters the earth.” ^hosea-06-3
 
-2 He will revive us after two days; ^hosea-06-2
+4 What can I do with you, Ephraim?<br>What can I do with you, Judah?<br>Your loyalty is like morning mist,<br>like the dew that disappears early. ^hosea-06-4
 
-on the third day he will raise us up,
+5 For this reason I struck them down through the prophets,<br>I killed them by the words of my mouth;<br>my judgment shines forth like the light. ^hosea-06-5
 
-to live in his presence.
-
-3 Let us know, let us strive to know the LORD; ^hosea-06-3
-
-as certain as the dawn is his coming.
-
-He will come to us like the rain,
-
-like spring rain that waters the earth.”
-
-4 What can I do with you, Ephraim? ^hosea-06-4
-
-What can I do with you, Judah?
-
-Your loyalty is like morning mist,
-
-like the dew that disappears early.
-
-5 For this reason I struck them down through the prophets, ^hosea-06-5
-
-I killed them by the words of my mouth;
-
-my judgment shines forth like the light.
-
-6 For it is loyalty that I desire, not sacrifice, ^hosea-06-6
-
-and knowledge of God rather than burnt offerings.
+6 For it is loyalty that I desire, not sacrifice,<br>and knowledge of God rather than burnt offerings. ^hosea-06-6
 
 ### Further Crimes of Israel
 
-7 But they, at Adam, violated the covenant; ^hosea-06-7
+7 But they, at Adam, violated the covenant;<br>there they betrayed me. ^hosea-06-7
 
-there they betrayed me.
+8 Gilead is a city of evildoers,<br>tracked with blood. ^hosea-06-8
 
-8 Gilead is a city of evildoers, ^hosea-06-8
+9 Like brigands lying in wait<br>is the band of priests.<br>They murder on the road to Shechem,<br>indeed they commit a monstrous crime. ^hosea-06-9
 
-tracked with blood.
+10 In the house of Israel I have seen a horrible thing:<br>there is found Ephraim’s prostitution,<br>Israel is defiled. ^hosea-06-10
 
-9 Like brigands lying in wait ^hosea-06-9
-
-is the band of priests.
-
-They murder on the road to Shechem,
-
-indeed they commit a monstrous crime.
-
-10 In the house of Israel I have seen a horrible thing: ^hosea-06-10
-
-there is found Ephraim’s prostitution,
-
-Israel is defiled.
-
-11 For you also, Judah, ^hosea-06-11
-
-a harvest has been appointed!
+11 For you also, Judah,<br>a harvest has been appointed! ^hosea-06-11
 
 \* (6:2) After two days; on the third day: presumptuous Israel expects that soon God will renew them (cf. [Ez 37]).
 

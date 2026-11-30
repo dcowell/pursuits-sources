@@ -62,17 +62,7 @@ description: 2 Chronicles, Chapter 25
 
 18 Joash, king of Israel, sent this reply to Amaziah, king of Judah: “A thistle of Lebanon sent word to a cedar of Lebanon, ‘Give your daughter to my son in marriage,’ but an animal of Lebanon passed by and trampled the thistle underfoot. ^2-chronicles-25-18
 
-19 You are thinking, ^2-chronicles-25-19
-
-‘See, I have struck down Edom!’
-
-Your heart is lifted up,
-
-And glories in it. Stay home!
-
-Why bring misfortune and failure
-
-on yourself and on Judah with you?”
+19 You are thinking,<br>‘See, I have struck down Edom!’<br>Your heart is lifted up,<br>And glories in it. Stay home!<br>Why bring misfortune and failure<br>on yourself and on Judah with you?” ^2-chronicles-25-19
 
 20 But Amaziah did not listen; for it was God’s doing that they be handed over because they sought the gods of Edom. ^2-chronicles-25-20
 

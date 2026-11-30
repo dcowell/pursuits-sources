@@ -24,125 +24,63 @@ description: Job, Chapter 6
 
 1 Then Job answered and said: ^job-06-1
 
-2 Ah, could my anguish but be measured ^job-06-2
+2 Ah, could my anguish but be measured<br>and my calamity laid with it in the scales, ^job-06-2
 
-and my calamity laid with it in the scales,
+3 They would now outweigh the sands of the sea!<br>Because of this I speak without restraint. ^job-06-3
 
-3 They would now outweigh the sands of the sea! ^job-06-3
+4 For the arrows of the Almighty are in me,<br>and my spirit drinks in their poison;<br>the terrors of God are arrayed against me. ^job-06-4
 
-Because of this I speak without restraint.
+5 Does the wild donkey bray when it has grass?<br>Does the ox low over its fodder? ^job-06-5
 
-4 For the arrows of the Almighty are in me, ^job-06-4
+6 Can anything insipid be eaten without salt?<br>Is there flavor in the white of an egg? ^job-06-6
 
-and my spirit drinks in their poison;
+7 I refuse to touch them;<br>they are like loathsome food to me. ^job-06-7
 
-the terrors of God are arrayed against me.
+8 Oh, that I might have my request,<br>and that God would grant what I long for: ^job-06-8
 
-5 Does the wild donkey bray when it has grass? ^job-06-5
+9 Even that God would decide to crush me,<br>that he would put forth his hand and cut me off! ^job-06-9
 
-Does the ox low over its fodder?
+10 Then I should still have consolation<br>and could exult through unremitting pain,<br>because I have not transgressed the commands of the Holy One. ^job-06-10
 
-6 Can anything insipid be eaten without salt? ^job-06-6
+11 What strength have I that I should endure,<br>and what is my limit that I should be patient? ^job-06-11
 
-Is there flavor in the white of an egg?
+12 Have I the strength of stones,<br>or is my flesh of bronze? ^job-06-12
 
-7 I refuse to touch them; ^job-06-7
+13 Have I no helper,<br>and has my good sense deserted me? ^job-06-13
 
-they are like loathsome food to me.
+14 A friend owes kindness to one in despair,<br>though he has forsaken the fear of the Almighty. ^job-06-14
 
-8 Oh, that I might have my request, ^job-06-8
+15 My companions are undependable as a wadi,<br>as watercourses that run dry in the wadies; ^job-06-15
 
-and that God would grant what I long for:
+16 Though they may be black with ice,<br>and with snow heaped upon them, ^job-06-16
 
-9 Even that God would decide to crush me, ^job-06-9
+17 Yet once they flow, they cease to be;<br>in the heat, they disappear from their place. ^job-06-17
 
-that he would put forth his hand and cut me off!
+18 Caravans wander from their routes;<br>they go into the wasteland and perish. ^job-06-18
 
-10 Then I should still have consolation ^job-06-10
+19 The caravans of Tema search,<br>the companies of Sheba have hopes; ^job-06-19
 
-and could exult through unremitting pain,
+20 They are disappointed, though they were confident;<br>they come there and are frustrated. ^job-06-20
 
-because I have not transgressed the commands of the Holy One.
+21 It is thus that you have now become for me;<br>you see a terrifying thing and are afraid. ^job-06-21
 
-11 What strength have I that I should endure, ^job-06-11
+22 Have I said, “Give me something,<br>make a bribe on my behalf from your possessions”? ^job-06-22
 
-and what is my limit that I should be patient?
+23 Or “Deliver me from the hand of the enemy,<br>redeem me from oppressors”? ^job-06-23
 
-12 Have I the strength of stones, ^job-06-12
+24 Teach me, and I will be silent;<br>make me understand how I have erred. ^job-06-24
 
-or is my flesh of bronze?
+25 How painful honest words can be;<br>yet how unconvincing is your argument! ^job-06-25
 
-13 Have I no helper, ^job-06-13
+26 Do you consider your words as proof,<br>but the sayings of a desperate man as wind? ^job-06-26
 
-and has my good sense deserted me?
+27 You would even cast lots for the orphan,<br>and would barter over your friend! ^job-06-27
 
-14 A friend owes kindness to one in despair, ^job-06-14
+28 Come, now, give me your attention;<br>surely I will not lie to your face. ^job-06-28
 
-though he has forsaken the fear of the Almighty.
+29 Think it over; let there be no injustice.<br>Think it over; I still am right. ^job-06-29
 
-15 My companions are undependable as a wadi, ^job-06-15
-
-as watercourses that run dry in the wadies;
-
-16 Though they may be black with ice, ^job-06-16
-
-and with snow heaped upon them,
-
-17 Yet once they flow, they cease to be; ^job-06-17
-
-in the heat, they disappear from their place.
-
-18 Caravans wander from their routes; ^job-06-18
-
-they go into the wasteland and perish.
-
-19 The caravans of Tema search, ^job-06-19
-
-the companies of Sheba have hopes;
-
-20 They are disappointed, though they were confident; ^job-06-20
-
-they come there and are frustrated.
-
-21 It is thus that you have now become for me; ^job-06-21
-
-you see a terrifying thing and are afraid.
-
-22 Have I said, “Give me something, ^job-06-22
-
-make a bribe on my behalf from your possessions”?
-
-23 Or “Deliver me from the hand of the enemy, ^job-06-23
-
-redeem me from oppressors”?
-
-24 Teach me, and I will be silent; ^job-06-24
-
-make me understand how I have erred.
-
-25 How painful honest words can be; ^job-06-25
-
-yet how unconvincing is your argument!
-
-26 Do you consider your words as proof, ^job-06-26
-
-but the sayings of a desperate man as wind?
-
-27 You would even cast lots for the orphan, ^job-06-27
-
-and would barter over your friend!
-
-28 Come, now, give me your attention; ^job-06-28
-
-surely I will not lie to your face.
-
-29 Think it over; let there be no injustice. ^job-06-29
-
-Think it over; I still am right.
-
-30 Is there insincerity on my tongue, ^job-06-30
-
-or cannot my taste discern falsehood?
+30 Is there insincerity on my tongue,<br>or cannot my taste discern falsehood? ^job-06-30
 
 \* (6:5] – [6) Job would not complain if his life were as pleasant to him as fodder to a hungry animal; but his life is as disagreeable as insipid food. White of an egg: thus the obscure Hebrew has been understood in Jewish tradition; some render it “mallow juice.”
 

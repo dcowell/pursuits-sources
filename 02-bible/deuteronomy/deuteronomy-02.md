@@ -48,9 +48,7 @@ description: Deuteronomy, Chapter 2
 
 12 In Seir, however, the former inhabitants were the Horites; the descendants of Esau dispossessed them, clearing them out of the way and dwelling in their place, just as Israel has done in the land of its possession which the LORD gave it.) ^deuteronomy-02-12
 
-13 Now get ready to cross the Wadi Zered. ^deuteronomy-02-13
-
-So we crossed the Wadi Zered.
+13 Now get ready to cross the Wadi Zered.<br>So we crossed the Wadi Zered. ^deuteronomy-02-13
 
 14 Now thirty-eight years had elapsed between our departure from Kadesh-barnea and the crossing of the Wadi Zered; in the meantime the whole generation of soldiers had perished from the camp, as the LORD had sworn they should. ^deuteronomy-02-14
 

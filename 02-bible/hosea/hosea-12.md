@@ -22,103 +22,35 @@ description: Hosea, Chapter 12
 
 ### Infidelity of Israel
 
-1 Ephraim has surrounded me with lies, ^hosea-12-1
+1 Ephraim has surrounded me with lies,<br>the house of Israel, with deceit;<br>Judah still wanders about with gods,<br>and is faithful to holy ones. ^hosea-12-1
 
-the house of Israel, with deceit;
+2 Ephraim shepherds the wind,<br>and pursues the east wind all day long.<br>He multiplies lies and violence:<br>They make a covenant with Assyria,<br>and oil is carried to Egypt. ^hosea-12-2
 
-Judah still wanders about with gods,
+3 The LORD has a dispute with Judah,<br>and will punish Jacob for his conduct,<br>and repay him for his deeds. ^hosea-12-3
 
-and is faithful to holy ones.
+4 In the womb he supplanted his brother,<br>and in his vigor he contended with a divine being; ^hosea-12-4
 
-2 Ephraim shepherds the wind, ^hosea-12-2
+5 He contended with an angel and prevailed,<br>he wept and entreated him.<br>At Bethel he met with him,<br>and there he spoke with him. ^hosea-12-5
 
-and pursues the east wind all day long.
+6 The LORD is the God of hosts,<br>the LORD is his name! ^hosea-12-6
 
-He multiplies lies and violence:
+7 You must return to your God.<br>Maintain loyalty and justice<br>and always hope in your God. ^hosea-12-7
 
-They make a covenant with Assyria,
+8 A merchant who holds a false balance,<br>he loves to extort! ^hosea-12-8
 
-and oil is carried to Egypt.
+9 Ephraim has said,<br>“How rich I have become;<br>I have made a fortune!”<br>All his gain will not suffice<br>for the guilt of his sin. ^hosea-12-9
 
-3 The LORD has a dispute with Judah, ^hosea-12-3
+10 I the LORD have been your God,<br>since the land of Egypt;<br>I will again have you live in tents,<br>as on feast days. ^hosea-12-10
 
-and will punish Jacob for his conduct,
+11 I spoke to the prophets,<br>I granted many visions,<br>and through the prophets I told parables. ^hosea-12-11
 
-and repay him for his deeds.
+12 In Gilead is falsehood, they have come to nothing;<br>in Gilgal they sacrifice bulls,<br>But their altars are like heaps of stones<br>in the furrows of the field. ^hosea-12-12
 
-4 In the womb he supplanted his brother, ^hosea-12-4
+13 Jacob fled to the land of Aram,<br>and Israel served for a wife;<br>for a wife he tended sheep. ^hosea-12-13
 
-and in his vigor he contended with a divine being;
+14 But by a prophet the LORD brought Israel out of Egypt,<br>and by a prophet Israel was tended. ^hosea-12-14
 
-5 He contended with an angel and prevailed, ^hosea-12-5
-
-he wept and entreated him.
-
-At Bethel he met with him,
-
-and there he spoke with him.
-
-6 The LORD is the God of hosts, ^hosea-12-6
-
-the LORD is his name!
-
-7 You must return to your God. ^hosea-12-7
-
-Maintain loyalty and justice
-
-and always hope in your God.
-
-8 A merchant who holds a false balance, ^hosea-12-8
-
-he loves to extort!
-
-9 Ephraim has said, ^hosea-12-9
-
-“How rich I have become;
-
-I have made a fortune!”
-
-All his gain will not suffice
-
-for the guilt of his sin.
-
-10 I the LORD have been your God, ^hosea-12-10
-
-since the land of Egypt;
-
-I will again have you live in tents,
-
-as on feast days.
-
-11 I spoke to the prophets, ^hosea-12-11
-
-I granted many visions,
-
-and through the prophets I told parables.
-
-12 In Gilead is falsehood, they have come to nothing; ^hosea-12-12
-
-in Gilgal they sacrifice bulls,
-
-But their altars are like heaps of stones
-
-in the furrows of the field.
-
-13 Jacob fled to the land of Aram, ^hosea-12-13
-
-and Israel served for a wife;
-
-for a wife he tended sheep.
-
-14 But by a prophet the LORD brought Israel out of Egypt, ^hosea-12-14
-
-and by a prophet Israel was tended.
-
-15 Ephraim has aroused bitter anger, ^hosea-12-15
-
-so his Lord shall cast his bloodguilt upon him
-
-and repay him for his scorn.
+15 Ephraim has aroused bitter anger,<br>so his Lord shall cast his bloodguilt upon him<br>and repay him for his scorn. ^hosea-12-15
 
 \* (12:1] – [15) This chapter draws a parallel between the history of Israel and events in the life of Jacob-Israel, the ancestor.
 

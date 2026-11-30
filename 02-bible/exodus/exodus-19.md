@@ -24,9 +24,7 @@ description: exodus-chapter 19
 
 1 In the third month after the Israelites’ departure from the land of Egypt, on the first day, they came to the wilderness of Sinai. ^exodus-19-1
 
-2 After they made the journey from Rephidim and entered the wilderness of Sinai, they then pitched camp in the wilderness. ^exodus-19-2
-
-While Israel was encamped there in front of the mountain,
+2 After they made the journey from Rephidim and entered the wilderness of Sinai, they then pitched camp in the wilderness.<br>While Israel was encamped there in front of the mountain, ^exodus-19-2
 
 3 Moses went up to the mountain of God. Then the LORD called to him from the mountain, saying: This is what you will say to the house of Jacob; tell the Israelites: ^exodus-19-3
 
@@ -40,9 +38,7 @@ While Israel was encamped there in front of the mountain,
 
 8 all the people answered together, “Everything the LORD has said, we will do.” Then Moses brought back to the LORD the response of the people. ^exodus-19-8
 
-9 The LORD said to Moses: I am coming to you now in a dense cloud, so that when the people hear me speaking with you, they will also remain faithful to you. ^exodus-19-9
-
-When Moses, then, had reported the response of the people to the LORD,
+9 The LORD said to Moses: I am coming to you now in a dense cloud, so that when the people hear me speaking with you, they will also remain faithful to you.<br>When Moses, then, had reported the response of the people to the LORD, ^exodus-19-9
 
 10 the LORD said to Moses: Go to the people and have them sanctify themselves today and tomorrow. Have them wash their garments ^exodus-19-10
 

@@ -26,109 +26,53 @@ description: Job, Chapter 3
 
 2 Job spoke out and said: ^job-03-2
 
-3 Perish the day on which I was born, ^job-03-3
+3 Perish the day on which I was born,<br>the night when they said, “The child is a boy!” ^job-03-3
 
-the night when they said, “The child is a boy!”
+4 May that day be darkness:<br>may God above not care for it,<br>may light not shine upon it! ^job-03-4
 
-4 May that day be darkness: ^job-03-4
+5 May darkness and gloom claim it,<br>clouds settle upon it,<br>blackness of day affright it! ^job-03-5
 
-may God above not care for it,
+6 May obscurity seize that night;<br>may it not be counted among the days of the year,<br>nor enter into the number of the months! ^job-03-6
 
-may light not shine upon it!
+7 May that night be barren;<br>let no joyful outcry greet it! ^job-03-7
 
-5 May darkness and gloom claim it, ^job-03-5
+8 Let them curse it who curse the Sea,<br>those skilled at disturbing Leviathan! ^job-03-8
 
-clouds settle upon it,
+9 May the stars of its twilight be darkened;<br>may it look for daylight, but have none,<br>nor gaze on the eyes of the dawn, ^job-03-9
 
-blackness of day affright it!
+10 Because it did not keep shut the doors of the womb<br>to shield my eyes from trouble! ^job-03-10
 
-6 May obscurity seize that night; ^job-03-6
+11 Why did I not die at birth,<br>come forth from the womb and expire? ^job-03-11
 
-may it not be counted among the days of the year,
+12 Why did knees receive me,<br>or breasts nurse me? ^job-03-12
 
-nor enter into the number of the months!
+13 For then I should have lain down and been tranquil;<br>had I slept, I should then have been at rest ^job-03-13
 
-7 May that night be barren; ^job-03-7
+14 With kings and counselors of the earth<br>who rebuilt what were ruins ^job-03-14
 
-let no joyful outcry greet it!
+15 Or with princes who had gold<br>and filled their houses with silver. ^job-03-15
 
-8 Let them curse it who curse the Sea, ^job-03-8
+16 Or why was I not buried away like a stillborn child,<br>like babies that have never seen the light? ^job-03-16
 
-those skilled at disturbing Leviathan!
+17 There the wicked cease from troubling,<br>there the weary are at rest. ^job-03-17
 
-9 May the stars of its twilight be darkened; ^job-03-9
+18 The captives are at ease together,<br>and hear no overseer’s voice. ^job-03-18
 
-may it look for daylight, but have none,
+19 Small and great are there;<br>the servant is free from the master. ^job-03-19
 
-nor gaze on the eyes of the dawn,
+20 Why is light given to the toilers,<br>life to the bitter in spirit? ^job-03-20
 
-10 Because it did not keep shut the doors of the womb ^job-03-10
+21 They wait for death and it does not come;<br>they search for it more than for hidden treasures. ^job-03-21
 
-to shield my eyes from trouble!
+22 They rejoice in it exultingly,<br>and are glad when they find the grave: ^job-03-22
 
-11 Why did I not die at birth, ^job-03-11
+23 A man whose path is hidden from him,<br>one whom God has hemmed in! ^job-03-23
 
-come forth from the womb and expire?
+24 For to me sighing comes more readily than food;<br>my groans well forth like water. ^job-03-24
 
-12 Why did knees receive me, ^job-03-12
+25 For what I feared overtakes me;<br>what I dreaded comes upon me. ^job-03-25
 
-or breasts nurse me?
-
-13 For then I should have lain down and been tranquil; ^job-03-13
-
-had I slept, I should then have been at rest
-
-14 With kings and counselors of the earth ^job-03-14
-
-who rebuilt what were ruins
-
-15 Or with princes who had gold ^job-03-15
-
-and filled their houses with silver.
-
-16 Or why was I not buried away like a stillborn child, ^job-03-16
-
-like babies that have never seen the light?
-
-17 There the wicked cease from troubling, ^job-03-17
-
-there the weary are at rest.
-
-18 The captives are at ease together, ^job-03-18
-
-and hear no overseer’s voice.
-
-19 Small and great are there; ^job-03-19
-
-the servant is free from the master.
-
-20 Why is light given to the toilers, ^job-03-20
-
-life to the bitter in spirit?
-
-21 They wait for death and it does not come; ^job-03-21
-
-they search for it more than for hidden treasures.
-
-22 They rejoice in it exultingly, ^job-03-22
-
-and are glad when they find the grave:
-
-23 A man whose path is hidden from him, ^job-03-23
-
-one whom God has hemmed in!
-
-24 For to me sighing comes more readily than food; ^job-03-24
-
-my groans well forth like water.
-
-25 For what I feared overtakes me; ^job-03-25
-
-what I dreaded comes upon me.
-
-26 I have no peace nor ease; ^job-03-26
-
-I have no rest, for trouble has come!
+26 I have no peace nor ease;<br>I have no rest, for trouble has come! ^job-03-26
 
 \* (3:1) His day: that is, the day of his birth.
 

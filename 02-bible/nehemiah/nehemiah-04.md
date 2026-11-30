@@ -26,15 +26,7 @@ description: Nehemiah, Chapter 4
 
 3 We prayed to our God and posted a watch against them day and night for fear of what they might do. ^nehemiah-04-3
 
-4 Meanwhile the Judahites were saying: ^nehemiah-04-4
-
-“Slackened is the bearers’ strength,
-
-there is no end to the rubbish;
-
-Never will we be able
-
-to rebuild the wall.”
+4 Meanwhile the Judahites were saying:<br>“Slackened is the bearers’ strength,<br>there is no end to the rubbish;<br>Never will we be able<br>to rebuild the wall.” ^nehemiah-04-4
 
 5 Our enemies thought, “Before they are aware of it or see us, we will come into their midst, kill them, and put an end to the work.” ^nehemiah-04-5
 

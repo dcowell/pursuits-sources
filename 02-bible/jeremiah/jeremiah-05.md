@@ -22,237 +22,67 @@ description: Jeremiah, Chapter 5
 
 ### Universal Corruption
 
-1 Roam the streets of Jerusalem, ^jeremiah-05-1
+1 Roam the streets of Jerusalem,<br>look about and observe,<br>Search through her squares,<br>to find even one<br>Who acts justly<br>and seeks honesty,<br>and I will pardon her! ^jeremiah-05-1
 
-look about and observe,
+2 They say, “As the LORD lives,”<br>but in fact they swear falsely. ^jeremiah-05-2
 
-Search through her squares,
+3 LORD, do your eyes not search for honesty?<br>You struck them, but they did not flinch;<br>you laid them low, but they refused correction;<br>They set their faces harder than stone,<br>and refused to return. ^jeremiah-05-3
 
-to find even one
+4 I thought: These are only the lowly,<br>they behave foolishly;<br>For they do not know the way of the LORD,<br>the justice of their God. ^jeremiah-05-4
 
-Who acts justly
+5 Let me go to the leaders<br>and speak with them;<br>For they must know the way of the LORD,<br>the justice of their God.<br>But, one and all, they have broken the yoke,<br>torn off the harness. ^jeremiah-05-5
 
-and seeks honesty,
+6 Therefore, lions from the forest slay them,<br>wolves of the desert ravage them,<br>Leopards keep watch round their cities:<br>all who come out are torn to pieces,<br>For their crimes are many,<br>their rebellions numerous. ^jeremiah-05-6
 
-and I will pardon her!
+7 Why should I pardon you?<br>Your children have forsaken me,<br>they swear by gods that are no gods.<br>I fed them, but they commit [[adultery]];<br>to the prostitute’s house they throng. ^jeremiah-05-7
 
-2 They say, “As the LORD lives,” ^jeremiah-05-2
+8 They are lustful stallions,<br>each neighs after the other’s wife. ^jeremiah-05-8
 
-but in fact they swear falsely.
+9 Should I not punish them for this?—oracle of the LORD;<br>on a nation like this should I not take vengeance? ^jeremiah-05-9
 
-3 LORD, do your eyes not search for honesty? ^jeremiah-05-3
+10 Climb her terraces, and ravage them,<br>destroy them completely.<br>Tear away her tendrils,<br>they do not belong to the LORD. ^jeremiah-05-10
 
-You struck them, but they did not flinch;
+11 For they have openly rebelled against me,<br>both the house of Israel and the house of Judah—<br>oracle of the LORD. ^jeremiah-05-11
 
-you laid them low, but they refused correction;
+12 They denied the LORD,<br>saying, “He is nothing,<br>No evil shall come to us,<br>neither sword nor famine shall we see. ^jeremiah-05-12
 
-They set their faces harder than stone,
+13 The prophets are wind,<br>and the word is not with them.<br>Let it be done to them!” ^jeremiah-05-13
 
-and refused to return.
+14 Therefore, thus says the LORD, the God of hosts,<br>because you have said this—<br>See! I make my words<br>a fire in your mouth,<br>And this people the wood<br>that it shall devour!— ^jeremiah-05-14
 
-4 I thought: These are only the lowly, ^jeremiah-05-4
+15 Beware! I will bring against you<br>a nation from far away,<br>O House of Israel—oracle of the LORD;<br>A long-lived nation, an ancient nation,<br>a people whose language you do not know,<br>whose speech you cannot understand. ^jeremiah-05-15
 
-they behave foolishly;
+16 Their quivers are like open graves;<br>all of them are warriors. ^jeremiah-05-16
 
-For they do not know the way of the LORD,
-
-the justice of their God.
-
-5 Let me go to the leaders ^jeremiah-05-5
-
-and speak with them;
-
-For they must know the way of the LORD,
-
-the justice of their God.
-
-But, one and all, they have broken the yoke,
-
-torn off the harness.
-
-6 Therefore, lions from the forest slay them, ^jeremiah-05-6
-
-wolves of the desert ravage them,
-
-Leopards keep watch round their cities:
-
-all who come out are torn to pieces,
-
-For their crimes are many,
-
-their rebellions numerous.
-
-7 Why should I pardon you? ^jeremiah-05-7
-
-Your children have forsaken me,
-
-they swear by gods that are no gods.
-
-I fed them, but they commit [[adultery]];
-
-to the prostitute’s house they throng.
-
-8 They are lustful stallions, ^jeremiah-05-8
-
-each neighs after the other’s wife.
-
-9 Should I not punish them for this?—oracle of the LORD; ^jeremiah-05-9
-
-on a nation like this should I not take vengeance?
-
-10 Climb her terraces, and ravage them, ^jeremiah-05-10
-
-destroy them completely.
-
-Tear away her tendrils,
-
-they do not belong to the LORD.
-
-11 For they have openly rebelled against me, ^jeremiah-05-11
-
-both the house of Israel and the house of Judah—
-
-oracle of the LORD.
-
-12 They denied the LORD, ^jeremiah-05-12
-
-saying, “He is nothing,
-
-No evil shall come to us,
-
-neither sword nor famine shall we see.
-
-13 The prophets are wind, ^jeremiah-05-13
-
-and the word is not with them.
-
-Let it be done to them!”
-
-14 Therefore, thus says the LORD, the God of hosts, ^jeremiah-05-14
-
-because you have said this—
-
-See! I make my words
-
-a fire in your mouth,
-
-And this people the wood
-
-that it shall devour!—
-
-15 Beware! I will bring against you ^jeremiah-05-15
-
-a nation from far away,
-
-O House of Israel—oracle of the LORD;
-
-A long-lived nation, an ancient nation,
-
-a people whose language you do not know,
-
-whose speech you cannot understand.
-
-16 Their quivers are like open graves; ^jeremiah-05-16
-
-all of them are warriors.
-
-17 They will devour your harvest and your bread, ^jeremiah-05-17
-
-devour your sons and your daughters,
-
-Devour your sheep and cattle,
-
-devour your vines and fig trees;
-
-With their swords they will beat down
-
-the fortified cities in which you trust.
+17 They will devour your harvest and your bread,<br>devour your sons and your daughters,<br>Devour your sheep and cattle,<br>devour your vines and fig trees;<br>With their swords they will beat down<br>the fortified cities in which you trust. ^jeremiah-05-17
 
 18 Yet even in those days—oracle of the LORD —I will not completely destroy you. ^jeremiah-05-18
 
 19 And when they ask, “Why has the LORD our God done all these things to us?” say to them, “As you have abandoned me to serve foreign gods in your own land, so shall you serve foreigners in a land not your own.” ^jeremiah-05-19
 
-20 Announce this to the house of Jacob, ^jeremiah-05-20
+20 Announce this to the house of Jacob,<br>proclaim it in Judah: ^jeremiah-05-20
 
-proclaim it in Judah:
+21 Pay attention to this,<br>you foolish and senseless people,<br>Who have eyes and do not see,<br>who have ears and do not hear. ^jeremiah-05-21
 
-21 Pay attention to this, ^jeremiah-05-21
+22 Should you not fear me—oracle of the LORD —<br>should you not tremble before me?<br>I made the sandy shore the sea’s limit,<br>which by eternal decree it may not overstep.<br>Toss though it may, it is to no avail;<br>though its billows roar, they cannot overstep. ^jeremiah-05-22
 
-you foolish and senseless people,
+23 But this people’s heart is stubborn and rebellious;<br>they turn and go away, ^jeremiah-05-23
 
-Who have eyes and do not see,
+24 And do not say in their hearts,<br>“Let us fear the LORD, our God,<br>Who gives us rain<br>early and late, in its time;<br>Who watches for us<br>over the appointed weeks of harvest.” ^jeremiah-05-24
 
-who have ears and do not hear.
+25 Your crimes have prevented these things,<br>your sins have turned these blessings away from you. ^jeremiah-05-25
 
-22 Should you not fear me—oracle of the LORD — ^jeremiah-05-22
+26 For criminals lurk among my people;<br>like fowlers they set traps,<br>but it is human beings they catch. ^jeremiah-05-26
 
-should you not tremble before me?
+27 Their houses are as full of treachery<br>as a bird-cage is of birds;<br>Therefore they grow powerful and rich, ^jeremiah-05-27
 
-I made the sandy shore the sea’s limit,
+28 fat and sleek.<br>They pass over wicked deeds;<br>justice they do not defend<br>By advancing the claim of the orphan<br>or judging the cause of the poor. ^jeremiah-05-28
 
-which by eternal decree it may not overstep.
+29 Shall I not punish these things?—oracle of the LORD;<br>on a nation such as this shall I not take vengeance? ^jeremiah-05-29
 
-Toss though it may, it is to no avail;
+30 Something shocking and horrible<br>has happened in the land: ^jeremiah-05-30
 
-though its billows roar, they cannot overstep.
-
-23 But this people’s heart is stubborn and rebellious; ^jeremiah-05-23
-
-they turn and go away,
-
-24 And do not say in their hearts, ^jeremiah-05-24
-
-“Let us fear the LORD, our God,
-
-Who gives us rain
-
-early and late, in its time;
-
-Who watches for us
-
-over the appointed weeks of harvest.”
-
-25 Your crimes have prevented these things, ^jeremiah-05-25
-
-your sins have turned these blessings away from you.
-
-26 For criminals lurk among my people; ^jeremiah-05-26
-
-like fowlers they set traps,
-
-but it is human beings they catch.
-
-27 Their houses are as full of treachery ^jeremiah-05-27
-
-as a bird-cage is of birds;
-
-Therefore they grow powerful and rich,
-
-28 fat and sleek. ^jeremiah-05-28
-
-They pass over wicked deeds;
-
-justice they do not defend
-
-By advancing the claim of the orphan
-
-or judging the cause of the poor.
-
-29 Shall I not punish these things?—oracle of the LORD; ^jeremiah-05-29
-
-on a nation such as this shall I not take vengeance?
-
-30 Something shocking and horrible ^jeremiah-05-30
-
-has happened in the land:
-
-31 The prophets prophesy falsely, ^jeremiah-05-31
-
-and the priests teach on their own authority;
-
-Yet my people like it this way;
-
-what will you do when the end comes?
+31 The prophets prophesy falsely,<br>and the priests teach on their own authority;<br>Yet my people like it this way;<br>what will you do when the end comes? ^jeremiah-05-31
 
 \* (5:12) They denied the LORD: the people act as though God does not matter and will not interfere.
 

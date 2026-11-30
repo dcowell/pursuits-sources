@@ -20,113 +20,33 @@ description: Micah, Chapter 5
 
 ## Chapter 5
 
-1 But you, Bethlehem-Ephrathah ^micah-05-1
+1 But you, Bethlehem-Ephrathah<br>least among the clans of Judah,<br>From you shall come forth for me<br>one who is to be ruler in Israel;<br>Whose origin is from of old,<br>from ancient times. ^micah-05-1
 
-least among the clans of Judah,
+2 Therefore the Lord will give them up, until the time<br>when she who is to give birth has borne,<br>Then the rest of his kindred shall return<br>to the children of Israel. ^micah-05-2
 
-From you shall come forth for me
+3 He shall take his place as shepherd<br>by the strength of the LORD,<br>by the majestic name of the LORD, his God;<br>And they shall dwell securely, for now his greatness<br>shall reach to the ends of the earth: ^micah-05-3
 
-one who is to be ruler in Israel;
+4 he shall be peace.<br>If Assyria invades our country<br>and treads upon our land,<br>We shall raise against it seven shepherds,<br>eight of royal standing; ^micah-05-4
 
-Whose origin is from of old,
+5 They shall tend the land of Assyria with the sword,<br>and the land of Nimrod with the drawn sword;<br>They will deliver us from Assyria,<br>when it invades our land,<br>when it treads upon our borders. ^micah-05-5
 
-from ancient times.
+6 The remnant of Jacob shall be<br>in the midst of many peoples,<br>Like dew coming from the LORD,<br>like showers on the grass,<br>Which wait for no one,<br>delay for no human being. ^micah-05-6
 
-2 Therefore the Lord will give them up, until the time ^micah-05-2
+7 And the remnant of Jacob shall be among the nations,<br>in the midst of many peoples,<br>Like a lion among beasts of the forest,<br>like a young lion among flocks of sheep;<br>When it passes through it tramples;<br>it tears and no one can rescue. ^micah-05-7
 
-when she who is to give birth has borne,
+8 Your hand shall be lifted above your foes,<br>and all your enemies shall be cut down. ^micah-05-8
 
-Then the rest of his kindred shall return
+9 On that day—oracle of the LORD —<br>I will destroy the horses from your midst<br>and ruin your chariots; ^micah-05-9
 
-to the children of Israel.
+10 I will destroy the cities of your land<br>and tear down all your fortresses. ^micah-05-10
 
-3 He shall take his place as shepherd ^micah-05-3
+11 I will destroy the sorcery you practice,<br>and there shall no longer be soothsayers among you. ^micah-05-11
 
-by the strength of the LORD,
+12 I will destroy your carved figures<br>and the sacred stones from your midst;<br>And you shall no longer worship<br>the works of your hands. ^micah-05-12
 
-by the majestic name of the LORD, his God;
+13 I will tear out the asherahs from your midst,<br>and destroy your cities. ^micah-05-13
 
-And they shall dwell securely, for now his greatness
-
-shall reach to the ends of the earth:
-
-4 he shall be peace. ^micah-05-4
-
-If Assyria invades our country
-
-and treads upon our land,
-
-We shall raise against it seven shepherds,
-
-eight of royal standing;
-
-5 They shall tend the land of Assyria with the sword, ^micah-05-5
-
-and the land of Nimrod with the drawn sword;
-
-They will deliver us from Assyria,
-
-when it invades our land,
-
-when it treads upon our borders.
-
-6 The remnant of Jacob shall be ^micah-05-6
-
-in the midst of many peoples,
-
-Like dew coming from the LORD,
-
-like showers on the grass,
-
-Which wait for no one,
-
-delay for no human being.
-
-7 And the remnant of Jacob shall be among the nations, ^micah-05-7
-
-in the midst of many peoples,
-
-Like a lion among beasts of the forest,
-
-like a young lion among flocks of sheep;
-
-When it passes through it tramples;
-
-it tears and no one can rescue.
-
-8 Your hand shall be lifted above your foes, ^micah-05-8
-
-and all your enemies shall be cut down.
-
-9 On that day—oracle of the LORD — ^micah-05-9
-
-I will destroy the horses from your midst
-
-and ruin your chariots;
-
-10 I will destroy the cities of your land ^micah-05-10
-
-and tear down all your fortresses.
-
-11 I will destroy the sorcery you practice, ^micah-05-11
-
-and there shall no longer be soothsayers among you.
-
-12 I will destroy your carved figures ^micah-05-12
-
-and the sacred stones from your midst;
-
-And you shall no longer worship
-
-the works of your hands.
-
-13 I will tear out the asherahs from your midst, ^micah-05-13
-
-and destroy your cities.
-
-14 I will wreak vengeance in anger and wrath ^micah-05-14
-
-upon the nations that have not listened.
+14 I will wreak vengeance in anger and wrath<br>upon the nations that have not listened. ^micah-05-14
 
 \* (5:1] – [6) Salvation will come through a “messiah,” an anointed ruler. The Book of Micah shares with Isaiah the expectation that God will deliver Israel through a king in the line of David. Bethlehem-Ephrathah is the home of the Davidic line.
 

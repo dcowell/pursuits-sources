@@ -24,167 +24,45 @@ description: Joel, Chapter 1
 
 # I. Announcement of Unprecedented Disaster
 
-2 Listen to this, you elders! ^joel-01-2
+2 Listen to this, you elders!<br>Pay attention, all who dwell in the land!<br>Has anything like this ever happened in your lifetime,<br>or in the lifetime of your ancestors? ^joel-01-2
 
-Pay attention, all who dwell in the land!
+3 Report it to your children.<br>Have your children report it to their children,<br>and their children to the next generation. ^joel-01-3
 
-Has anything like this ever happened in your lifetime,
+4 What the cutter left,<br>the swarming locust has devoured;<br>What the swarming locust left,<br>the hopper has devoured;<br>What the hopper left,<br>the consuming locust has devoured. ^joel-01-4
 
-or in the lifetime of your ancestors?
+5 Wake up, you drunkards, and weep;<br>wail, all you wine drinkers,<br>Over the new wine,<br>taken away from your mouths. ^joel-01-5
 
-3 Report it to your children. ^joel-01-3
+6 For a nation invaded my land,<br>powerful and past counting,<br>With teeth like a lion’s,<br>fangs like those of a lioness. ^joel-01-6
 
-Have your children report it to their children,
+7 It has stripped bare my vines,<br>splintered my fig tree,<br>Shearing off its bark and throwing it away,<br>until its branches turn white. ^joel-01-7
 
-and their children to the next generation.
+8 Wail like a young woman dressed in sackcloth<br>for the husband of her youth. ^joel-01-8
 
-4 What the cutter left, ^joel-01-4
+9 Grain offering and libation are cut off<br>from the house of the LORD;<br>In mourning are the priests,<br>the ministers of the LORD. ^joel-01-9
 
-the swarming locust has devoured;
+10 The field is devastated;<br>the farmland mourns,<br>Because the grain is devastated,<br>the wine has dried up,<br>the oil has failed. ^joel-01-10
 
-What the swarming locust left,
+11 Be appalled, you farmers!<br>wail, you vinedressers,<br>Over the wheat and the barley,<br>because the harvest in the field is ruined. ^joel-01-11
 
-the hopper has devoured;
-
-What the hopper left,
-
-the consuming locust has devoured.
-
-5 Wake up, you drunkards, and weep; ^joel-01-5
-
-wail, all you wine drinkers,
-
-Over the new wine,
-
-taken away from your mouths.
-
-6 For a nation invaded my land, ^joel-01-6
-
-powerful and past counting,
-
-With teeth like a lion’s,
-
-fangs like those of a lioness.
-
-7 It has stripped bare my vines, ^joel-01-7
-
-splintered my fig tree,
-
-Shearing off its bark and throwing it away,
-
-until its branches turn white.
-
-8 Wail like a young woman dressed in sackcloth ^joel-01-8
-
-for the husband of her youth.
-
-9 Grain offering and libation are cut off ^joel-01-9
-
-from the house of the LORD;
-
-In mourning are the priests,
-
-the ministers of the LORD.
-
-10 The field is devastated; ^joel-01-10
-
-the farmland mourns,
-
-Because the grain is devastated,
-
-the wine has dried up,
-
-the oil has failed.
-
-11 Be appalled, you farmers! ^joel-01-11
-
-wail, you vinedressers,
-
-Over the wheat and the barley,
-
-because the harvest in the field is ruined.
-
-12 The vine has dried up, ^joel-01-12
-
-the fig tree has withered;
-
-The pomegranate, even the date palm and the apple—
-
-every tree in the field has dried up.
-
-Joy itself has dried up
-
-among the people.
+12 The vine has dried up,<br>the fig tree has withered;<br>The pomegranate, even the date palm and the apple—<br>every tree in the field has dried up.<br>Joy itself has dried up<br>among the people. ^joel-01-12
 
 ## Cry out to the Lord
 
-13 Gird yourselves and lament, you priests! ^joel-01-13
+13 Gird yourselves and lament, you priests!<br>wail, ministers of the altar!<br>Come, spend the night in sackcloth,<br>ministers of my God!<br>For the grain offering and the libation<br>are withheld from the house of your God. ^joel-01-13
 
-wail, ministers of the altar!
+14 Proclaim a holy fast!<br>Call an assembly!<br>Gather the elders,<br>all who dwell in the land,<br>To the house of the LORD, your God,<br>and cry out to the LORD! ^joel-01-14
 
-Come, spend the night in sackcloth,
+15 O! The day!<br>For near is the day of the LORD,<br>like destruction from the Almighty it is coming! ^joel-01-15
 
-ministers of my God!
+16 Before our very eyes<br>has not food been cut off?<br>And from the house of our God,<br>joy and gladness? ^joel-01-16
 
-For the grain offering and the libation
+17 The seed lies shriveled beneath clods of dirt;<br>the storehouses are emptied.<br>The granaries are broken down,<br>for the grain is dried up. ^joel-01-17
 
-are withheld from the house of your God.
+18 How the animals groan!<br>The herds of cattle are bewildered!<br>Because they have no pasture,<br>even the flocks of sheep are starving. ^joel-01-18
 
-14 Proclaim a holy fast! ^joel-01-14
+19 To you, LORD, I cry!<br>for fire has devoured the wilderness pastures,<br>flame has scorched all the trees in the field. ^joel-01-19
 
-Call an assembly!
-
-Gather the elders,
-
-all who dwell in the land,
-
-To the house of the LORD, your God,
-
-and cry out to the LORD!
-
-15 O! The day! ^joel-01-15
-
-For near is the day of the LORD,
-
-like destruction from the Almighty it is coming!
-
-16 Before our very eyes ^joel-01-16
-
-has not food been cut off?
-
-And from the house of our God,
-
-joy and gladness?
-
-17 The seed lies shriveled beneath clods of dirt; ^joel-01-17
-
-the storehouses are emptied.
-
-The granaries are broken down,
-
-for the grain is dried up.
-
-18 How the animals groan! ^joel-01-18
-
-The herds of cattle are bewildered!
-
-Because they have no pasture,
-
-even the flocks of sheep are starving.
-
-19 To you, LORD, I cry! ^joel-01-19
-
-for fire has devoured the wilderness pastures,
-
-flame has scorched all the trees in the field.
-
-20 Even the animals in the wild ^joel-01-20
-
-cry out to you;
-
-For the streams of water have run dry,
-
-and fire has devoured the wilderness pastures.
+20 Even the animals in the wild<br>cry out to you;<br>For the streams of water have run dry,<br>and fire has devoured the wilderness pastures. ^joel-01-20
 
 \* (1:4) Cutter…swarming locust…hopper…consuming locust: these names may refer to various species of locusts, or to some phases in the insect’s life cycle, or to successive waves of locusts ravaging the countryside.
 

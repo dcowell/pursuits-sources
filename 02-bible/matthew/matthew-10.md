@@ -98,13 +98,7 @@ description: Matthew, Chapter 10
 
 34 “Do not think that I have come to bring peace upon the earth. I have come to bring not peace but the sword. ^matthew-10-34
 
-35 For I have come to set ^matthew-10-35
-
-a man ‘against his father,
-
-a daughter against her mother,
-
-and a daughter-in-law against her mother-in-law;
+35 For I have come to set<br>a man ‘against his father,<br>a daughter against her mother,<br>and a daughter-in-law against her mother-in-law; ^matthew-10-35
 
 36 and one’s enemies will be those of his household.’ ^matthew-10-36
 

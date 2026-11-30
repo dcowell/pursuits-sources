@@ -24,13 +24,7 @@ description: 2 Corinthians, Chapter 6
 
 1 Working together, then, we appeal to you not to receive the grace of God in vain. ^2-corinthians-06-1
 
-2 For he says: ^2-corinthians-06-2
-
-“In an acceptable time I heard you,
-
-and on the day of salvation I helped you.”
-
-Behold, now is a very acceptable time; behold, now is the day of salvation.
+2 For he says:<br>“In an acceptable time I heard you,<br>and on the day of salvation I helped you.”<br>Behold, now is a very acceptable time; behold, now is the day of salvation. ^2-corinthians-06-2
 
 3 We cause no one to stumble in anything, in order that no fault may be found with our ministry; ^2-corinthians-06-3
 
@@ -60,27 +54,11 @@ Behold, now is a very acceptable time; behold, now is the day of salvation.
 
 15 What accord has Christ with Beliar? Or what has a believer in common with an unbeliever? ^2-corinthians-06-15
 
-16 What agreement has the temple of God with idols? For we are the temple of the living God; as God said: ^2-corinthians-06-16
+16 What agreement has the temple of God with idols? For we are the temple of the living God; as God said:<br>“I will live with them and move among them,<br>and I will be their God<br>and they shall be my people. ^2-corinthians-06-16
 
-“I will live with them and move among them,
+17 Therefore, come forth from them<br>and be separate,” says the Lord,<br>“and touch nothing unclean;<br>then I will receive you ^2-corinthians-06-17
 
-and I will be their God
-
-and they shall be my people.
-
-17 Therefore, come forth from them ^2-corinthians-06-17
-
-and be separate,” says the Lord,
-
-“and touch nothing unclean;
-
-then I will receive you
-
-18 and I will be a father to you, ^2-corinthians-06-18
-
-and you shall be sons and daughters to me,
-
-says the Lord Almighty.”
+18 and I will be a father to you,<br>and you shall be sons and daughters to me,<br>says the Lord Almighty.” ^2-corinthians-06-18
 
 \* (6:1] – [10) This paragraph is a single long sentence in the Greek, interrupted by the parenthesis of ([[2-corinthians-05|2 Cor 5]]:2]. The one main verb is “we appeal.” In this paragraph Paul both exercises his ministry of reconciliation (cf. ([[2-corinthians-05|2 Cor 5]]:20]) and describes how his ministry is exercised: the “message of reconciliation” (([[2-corinthians-05|2 Cor 5]]:19]) is lived existentially in his apostolic experience.
 

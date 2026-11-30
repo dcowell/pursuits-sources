@@ -38,51 +38,17 @@ description: Daniel, Chapter 7
 
 8 I was considering the ten horns it had, when suddenly another, a little horn, sprang out of their midst, and three of the previous horns were torn away to make room for it. This horn had eyes like human eyes, and a mouth that spoke arrogantly. ^daniel-07-8
 
-9 As I watched, ^daniel-07-9
+9 As I watched,<br>Thrones were set up<br>and the Ancient of Days took his throne.<br>His clothing was white as snow,<br>the hair on his head like pure wool;<br>His throne was flames of fire,<br>with wheels of burning fire. ^daniel-07-9
 
-Thrones were set up
-
-and the Ancient of Days took his throne.
-
-His clothing was white as snow,
-
-the hair on his head like pure wool;
-
-His throne was flames of fire,
-
-with wheels of burning fire.
-
-10 A river of fire surged forth, ^daniel-07-10
-
-flowing from where he sat;
-
-Thousands upon thousands were ministering to him,
-
-and myriads upon myriads stood before him.
-
-The court was convened, and the books were opened.
+10 A river of fire surged forth,<br>flowing from where he sat;<br>Thousands upon thousands were ministering to him,<br>and myriads upon myriads stood before him.<br>The court was convened, and the books were opened. ^daniel-07-10
 
 11 I watched, then, from the first of the arrogant words which the horn spoke, until the beast was slain and its body destroyed and thrown into the burning fire. ^daniel-07-11
 
 12 As for the other beasts, their dominion was taken away, but they were granted a prolongation of life for a time and a season. ^daniel-07-12
 
-13 As the visions during the night continued, I saw coming with the clouds of heaven ^daniel-07-13
+13 As the visions during the night continued, I saw coming with the clouds of heaven<br>One like a son of man.<br>When he reached the Ancient of Days<br>and was presented before him, ^daniel-07-13
 
-One like a son of man.
-
-When he reached the Ancient of Days
-
-and was presented before him,
-
-14 He received dominion, splendor, and kingship; ^daniel-07-14
-
-all nations, peoples and tongues will serve him.
-
-His dominion is an everlasting dominion
-
-that shall not pass away,
-
-his kingship, one that shall not be destroyed.
+14 He received dominion, splendor, and kingship;<br>all nations, peoples and tongues will serve him.<br>His dominion is an everlasting dominion<br>that shall not pass away,<br>his kingship, one that shall not be destroyed. ^daniel-07-14
 
 15 Because of this, my spirit was anguished and I, Daniel, was terrified by my visions. ^daniel-07-15
 
@@ -100,51 +66,15 @@ his kingship, one that shall not be destroyed.
 
 22 until the Ancient of Days came, and judgment was pronounced in favor of the holy ones of the Most High, and the time arrived for the holy ones to possess the kingship. ^daniel-07-22
 
-23 He answered me thus: ^daniel-07-23
+23 He answered me thus:<br>“The fourth beast shall be a fourth kingdom on earth,<br>different from all the others;<br>The whole earth it shall devour,<br>trample down and crush. ^daniel-07-23
 
-“The fourth beast shall be a fourth kingdom on earth,
+24 The ten horns shall be ten kings<br>rising out of that kingdom;<br>another shall rise up after them,<br>Different from those before him,<br>who shall lay low three kings. ^daniel-07-24
 
-different from all the others;
+25 He shall speak against the Most High<br>and wear down the holy ones of the Most High,<br>intending to change the feast days and the law.<br>They shall be handed over to him<br>for a time, two times, and half a time. ^daniel-07-25
 
-The whole earth it shall devour,
+26 But when the court is convened,<br>and his dominion is taken away<br>to be abolished and completely destroyed, ^daniel-07-26
 
-trample down and crush.
-
-24 The ten horns shall be ten kings ^daniel-07-24
-
-rising out of that kingdom;
-
-another shall rise up after them,
-
-Different from those before him,
-
-who shall lay low three kings.
-
-25 He shall speak against the Most High ^daniel-07-25
-
-and wear down the holy ones of the Most High,
-
-intending to change the feast days and the law.
-
-They shall be handed over to him
-
-for a time, two times, and half a time.
-
-26 But when the court is convened, ^daniel-07-26
-
-and his dominion is taken away
-
-to be abolished and completely destroyed,
-
-27 Then the kingship and dominion and majesty ^daniel-07-27
-
-of all the kingdoms under the heavens
-
-shall be given to the people of the holy ones of the Most High,
-
-Whose kingship shall be an everlasting kingship,
-
-whom all dominions shall serve and obey.”
+27 Then the kingship and dominion and majesty<br>of all the kingdoms under the heavens<br>shall be given to the people of the holy ones of the Most High,<br>Whose kingship shall be an everlasting kingship,<br>whom all dominions shall serve and obey.” ^daniel-07-27
 
 28 This is the end of the report. I, Daniel, was greatly terrified by my thoughts, and my face became pale, but I kept the matter to myself. ^daniel-07-28
 

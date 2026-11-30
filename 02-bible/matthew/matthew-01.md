@@ -32,9 +32,7 @@ description: Matthew, Chapter 1
 
 5 Salmon the father of Boaz, whose mother was Rahab. Boaz became the father of Obed, whose mother was Ruth. Obed became the father of Jesse, ^matthew-01-5
 
-6 Jesse the father of David the king. ^matthew-01-6
-
-David became the father of Solomon, whose mother had been the wife of Uriah.
+6 Jesse the father of David the king.<br>David became the father of Solomon, whose mother had been the wife of Uriah. ^matthew-01-6
 
 7 Solomon became the father of Rehoboam, Rehoboam the father of Abijah, Abijah the father of Asaph. ^matthew-01-7
 
@@ -70,11 +68,7 @@ David became the father of Solomon, whose mother had been the wife of Uriah.
 
 22 All this took place to fulfill what the Lord had said through the prophet: ^matthew-01-22
 
-23 “Behold, the virgin shall be with child and bear a son, ^matthew-01-23
-
-and they shall name him Emmanuel,”
-
-which means “God is with us.”
+23 “Behold, the virgin shall be with child and bear a son,<br>and they shall name him Emmanuel,”<br>which means “God is with us.” ^matthew-01-23
 
 24 When Joseph awoke, he did as the angel of the Lord had commanded him and took his wife into his home. ^matthew-01-24
 

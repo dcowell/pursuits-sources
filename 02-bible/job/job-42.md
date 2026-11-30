@@ -22,27 +22,15 @@ description: Job, Chapter 42
 
 1 Then Job answered the LORD and said: ^job-42-1
 
-2 I know that you can do all things, ^job-42-2
+2 I know that you can do all things,<br>and that no purpose of yours can be hindered. ^job-42-2
 
-and that no purpose of yours can be hindered.
+3 “Who is this who obscures counsel with ignorance?”<br>I have spoken but did not understand;<br>things too marvelous for me, which I did not know. ^job-42-3
 
-3 “Who is this who obscures counsel with ignorance?” ^job-42-3
+4 “Listen, and I will speak;<br>I will question you, and you tell me the answers.” ^job-42-4
 
-I have spoken but did not understand;
+5 By hearsay I had heard of you,<br>but now my eye has seen you. ^job-42-5
 
-things too marvelous for me, which I did not know.
-
-4 “Listen, and I will speak; ^job-42-4
-
-I will question you, and you tell me the answers.”
-
-5 By hearsay I had heard of you, ^job-42-5
-
-but now my eye has seen you.
-
-6 Therefore I disown what I have said, ^job-42-6
-
-and repent in dust and ashes.
+6 Therefore I disown what I have said,<br>and repent in dust and ashes. ^job-42-6
 
 # Ix. Epilogue
 

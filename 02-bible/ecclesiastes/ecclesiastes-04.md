@@ -30,13 +30,9 @@ description: Ecclesiastes, Chapter 4
 
 4 Then I saw that all toil and skillful work is the rivalry of one person with another. This also is vanity and a chase after wind. ^ecclesiastes-04-4
 
-5 “Fools fold their arms ^ecclesiastes-04-5
+5 “Fools fold their arms<br>and consume their own flesh”— ^ecclesiastes-04-5
 
-and consume their own flesh”—
-
-6 Better is one handful with tranquility ^ecclesiastes-04-6
-
-than two with toil and a chase after wind!
+6 Better is one handful with tranquility<br>than two with toil and a chase after wind! ^ecclesiastes-04-6
 
 **Companions and Successors.**
 

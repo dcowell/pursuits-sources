@@ -20,101 +20,47 @@ description: Job, Chapter 7
 
 ## Chapter 7
 
-1 Is not life on earth a drudgery, ^job-07-1
+1 Is not life on earth a drudgery,<br>its days like those of a hireling? ^job-07-1
 
-its days like those of a hireling?
+2 Like a slave who longs for the shade,<br>a hireling who waits for wages, ^job-07-2
 
-2 Like a slave who longs for the shade, ^job-07-2
+3 So I have been assigned months of futility,<br>and troubled nights have been counted off for me. ^job-07-3
 
-a hireling who waits for wages,
+4 When I lie down I say, “When shall I arise?”<br>then the night drags on;<br>I am filled with restlessness until the dawn. ^job-07-4
 
-3 So I have been assigned months of futility, ^job-07-3
+5 My flesh is clothed with worms and scabs;<br>my skin cracks and festers; ^job-07-5
 
-and troubled nights have been counted off for me.
+6 My days are swifter than a weaver’s shuttle;<br>they come to an end without hope. ^job-07-6
 
-4 When I lie down I say, “When shall I arise?” ^job-07-4
+7 Remember that my life is like the wind;<br>my eye will not see happiness again. ^job-07-7
 
-then the night drags on;
+8 The eye that now sees me shall no more behold me;<br>when your eye is on me, I shall be gone. ^job-07-8
 
-I am filled with restlessness until the dawn.
+9 As a cloud dissolves and vanishes,<br>so whoever goes down to Sheol shall not come up. ^job-07-9
 
-5 My flesh is clothed with worms and scabs; ^job-07-5
+10 They shall not return home again;<br>their place shall know them no more. ^job-07-10
 
-my skin cracks and festers;
+11 My own utterance I will not restrain;<br>I will speak in the anguish of my spirit;<br>I will complain in the bitterness of my soul. ^job-07-11
 
-6 My days are swifter than a weaver’s shuttle; ^job-07-6
+12 Am I the Sea, or the dragon,<br>that you place a watch over me? ^job-07-12
 
-they come to an end without hope.
+13 When I say, “My bed shall comfort me,<br>my couch shall ease my complaint,” ^job-07-13
 
-7 Remember that my life is like the wind; ^job-07-7
+14 Then you frighten me with dreams<br>and terrify me with visions, ^job-07-14
 
-my eye will not see happiness again.
+15 So that I should prefer strangulation<br>and death rather than my existence. ^job-07-15
 
-8 The eye that now sees me shall no more behold me; ^job-07-8
+16 I waste away: I will not live forever;<br>let me alone, for my days are but a breath. ^job-07-16
 
-when your eye is on me, I shall be gone.
+17 What are human beings, that you make much of them,<br>or pay them any heed? ^job-07-17
 
-9 As a cloud dissolves and vanishes, ^job-07-9
+18 You observe them every morning<br>and try them at every moment! ^job-07-18
 
-so whoever goes down to Sheol shall not come up.
+19 How long before you look away from me,<br>and let me alone till I swallow my spit? ^job-07-19
 
-10 They shall not return home again; ^job-07-10
+20 If I sin, what do I do to you,<br>O watcher of mortals?<br>Why have you made me your target?<br>Why should I be a burden for you? ^job-07-20
 
-their place shall know them no more.
-
-11 My own utterance I will not restrain; ^job-07-11
-
-I will speak in the anguish of my spirit;
-
-I will complain in the bitterness of my soul.
-
-12 Am I the Sea, or the dragon, ^job-07-12
-
-that you place a watch over me?
-
-13 When I say, “My bed shall comfort me, ^job-07-13
-
-my couch shall ease my complaint,”
-
-14 Then you frighten me with dreams ^job-07-14
-
-and terrify me with visions,
-
-15 So that I should prefer strangulation ^job-07-15
-
-and death rather than my existence.
-
-16 I waste away: I will not live forever; ^job-07-16
-
-let me alone, for my days are but a breath.
-
-17 What are human beings, that you make much of them, ^job-07-17
-
-or pay them any heed?
-
-18 You observe them every morning ^job-07-18
-
-and try them at every moment!
-
-19 How long before you look away from me, ^job-07-19
-
-and let me alone till I swallow my spit?
-
-20 If I sin, what do I do to you, ^job-07-20
-
-O watcher of mortals?
-
-Why have you made me your target?
-
-Why should I be a burden for you?
-
-21 Why do you not pardon my offense, ^job-07-21
-
-or take away my guilt?
-
-For soon I shall lie down in the dust;
-
-and should you seek me I shall be gone.
+21 Why do you not pardon my offense,<br>or take away my guilt?<br>For soon I shall lie down in the dust;<br>and should you seek me I shall be gone. ^job-07-21
 
 \* (7:1) Drudgery: taken by some to refer to military service; cf. also [14:14].
 

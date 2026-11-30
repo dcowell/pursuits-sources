@@ -53,61 +53,17 @@ bible_chapter: "03"
 
 13 The LORD God then asked the woman: What is this you have done? The woman answered, “The snake tricked me, so I ate it.” ^genesis-03-13
 
-14 Then the LORD God said to the snake: ^genesis-03-14
+14 Then the LORD God said to the snake:<br>Because you have done this,<br>cursed are you<br>among all the animals, tame or wild;<br>On your belly you shall crawl,<br>and dust you shall eat<br>all the days of your life. ^genesis-03-14
 
-Because you have done this,
+15 I will put enmity between you and the woman,<br>and between your offspring and hers;<br>They will strike at your head,<br>while you strike at their heel. ^genesis-03-15
 
-cursed are you
+16 To the woman he said:<br>I will intensify your toil in childbearing;<br>in pain you shall bring forth children.<br>Yet your urge shall be for your husband,<br>and he shall rule over you. ^genesis-03-16
 
-among all the animals, tame or wild;
+17 To the man he said: Because you listened to your wife and ate from the tree about which I commanded you, You shall not eat from it,<br>Cursed is the ground because of you!<br>In toil you shall eat its yield<br>all the days of your life. ^genesis-03-17
 
-On your belly you shall crawl,
+18 Thorns and thistles it shall bear for you,<br>and you shall eat the grass of the field. ^genesis-03-18
 
-and dust you shall eat
-
-all the days of your life.
-
-15 I will put enmity between you and the woman, ^genesis-03-15
-
-and between your offspring and hers;
-
-They will strike at your head,
-
-while you strike at their heel.
-
-16 To the woman he said: ^genesis-03-16
-
-I will intensify your toil in childbearing;
-
-in pain you shall bring forth children.
-
-Yet your urge shall be for your husband,
-
-and he shall rule over you.
-
-17 To the man he said: Because you listened to your wife and ate from the tree about which I commanded you, You shall not eat from it, ^genesis-03-17
-
-Cursed is the ground because of you!
-
-In toil you shall eat its yield
-
-all the days of your life.
-
-18 Thorns and thistles it shall bear for you, ^genesis-03-18
-
-and you shall eat the grass of the field.
-
-19 By the sweat of your brow ^genesis-03-19
-
-you shall eat bread,
-
-Until you return to the ground,
-
-from which you were taken;
-
-For you are dust,
-
-and to dust you shall return.
+19 By the sweat of your brow<br>you shall eat bread,<br>Until you return to the ground,<br>from which you were taken;<br>For you are dust,<br>and to dust you shall return. ^genesis-03-19
 
 20 The man gave his wife the name “Eve,” because she was the mother of all the living. ^genesis-03-20
 

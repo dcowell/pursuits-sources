@@ -50,11 +50,7 @@ description: Ecclesiastes, Chapter 2
 
 13 And I saw that wisdom has as much profit over folly as light has over darkness. ^ecclesiastes-02-13
 
-14 Wise people have eyes in their heads, ^ecclesiastes-02-14
-
-but fools walk in darkness.
-
-Yet I knew that the same lot befalls both.
+14 Wise people have eyes in their heads,<br>but fools walk in darkness.<br>Yet I knew that the same lot befalls both. ^ecclesiastes-02-14
 
 15 So I said in my heart, if the fool’s lot is to befall me also, why should I be wise? Where is the profit? And in my heart I decided that this too is vanity. ^ecclesiastes-02-15
 

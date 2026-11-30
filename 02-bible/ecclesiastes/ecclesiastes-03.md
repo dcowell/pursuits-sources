@@ -22,37 +22,21 @@ description: Ecclesiastes, Chapter 3
 
 ### No One Can Determine the Right Time to Act
 
-1 There is an appointed time for everything, ^ecclesiastes-03-1
+1 There is an appointed time for everything,<br>and a time for every affair under the heavens. ^ecclesiastes-03-1
 
-and a time for every affair under the heavens.
+2 A time to give birth, and a time to die;<br>a time to plant, and a time to uproot the plant. ^ecclesiastes-03-2
 
-2 A time to give birth, and a time to die; ^ecclesiastes-03-2
+3 A time to kill, and a time to heal;<br>a time to tear down, and a time to build. ^ecclesiastes-03-3
 
-a time to plant, and a time to uproot the plant.
+4 A time to weep, and a time to laugh;<br>a time to mourn, and a time to dance. ^ecclesiastes-03-4
 
-3 A time to kill, and a time to heal; ^ecclesiastes-03-3
+5 A time to scatter stones, and a time to gather them;<br>a time to embrace, and a time to be far from embraces. ^ecclesiastes-03-5
 
-a time to tear down, and a time to build.
+6 A time to seek, and a time to lose;<br>a time to keep, and a time to cast away. ^ecclesiastes-03-6
 
-4 A time to weep, and a time to laugh; ^ecclesiastes-03-4
+7 A time to rend, and a time to sew;<br>a time to be silent, and a time to speak. ^ecclesiastes-03-7
 
-a time to mourn, and a time to dance.
-
-5 A time to scatter stones, and a time to gather them; ^ecclesiastes-03-5
-
-a time to embrace, and a time to be far from embraces.
-
-6 A time to seek, and a time to lose; ^ecclesiastes-03-6
-
-a time to keep, and a time to cast away.
-
-7 A time to rend, and a time to sew; ^ecclesiastes-03-7
-
-a time to be silent, and a time to speak.
-
-8 A time to love, and a time to hate; ^ecclesiastes-03-8
-
-a time of war, and a time of peace.
+8 A time to love, and a time to hate;<br>a time of war, and a time of peace. ^ecclesiastes-03-8
 
 9 What profit have workers from their toil? ^ecclesiastes-03-9
 

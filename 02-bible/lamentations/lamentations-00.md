@@ -30,11 +30,11 @@ As a literary work, the Book of Lamentations combines elements of communal and i
 
 The book may be divided as follows:
 
-1. The Desolation of Jerusalem ([1:1] – [22]).
-2. The Lord’s Wrath and Zion’s Ruin ([2:1] – [22]).
-3. The Voice of a Suffering Individual ([3:1] – [66]).
-4. Miseries of the Besieged City ([4:1] – [22]).
-5. The Community’s Lament to the Lord ([5:1] – [22]).
+1 The Desolation of Jerusalem ([1:1] – [22]). ^lamentations-00-1
+2 The Lord’s Wrath and Zion’s Ruin ([2:1] – [22]). ^lamentations-00-2
+3 The Voice of a Suffering Individual ([3:1] – [66]). ^lamentations-00-3
+4 Miseries of the Besieged City ([4:1] – [22]). ^lamentations-00-4
+5 The Community’s Lament to the Lord ([5:1] – [22]). ^lamentations-00-5
 
 ---
 

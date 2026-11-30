@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 72
 url: https://bible.usccb.org/bible/psalms/72
 aliases:
- - Psalm 72
- - psalm-72
+  - Psalm 72
+  - psalm-72
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,53 +20,53 @@ description: Psalms, Psalm 72
 
 ## A Prayer for the King
 
-1. Of Solomon. ^psalm-72-1
+1 Of Solomon. ^psalm-72-1
 
 ### I
 
-2. O God, give your judgment to the king;<br>your justice to the king’s son;<br>That he may govern your people with justice,<br>your oppressed with right judgment, ^psalm-72-2
+2 O God, give your judgment to the king;<br>your justice to the king’s son;<br>That he may govern your people with justice,<br>your oppressed with right judgment, ^psalm-72-2
 
-3. That the mountains may yield their bounty for the people,<br>and the hills great abundance, ^psalm-72-3
+3 That the mountains may yield their bounty for the people,<br>and the hills great abundance, ^psalm-72-3
 
-4. That he may defend the oppressed among the people,<br>save the children of the poor and crush the oppressor. ^psalm-72-4
+4 That he may defend the oppressed among the people,<br>save the children of the poor and crush the oppressor. ^psalm-72-4
 
 ### II
 
-5. May they fear you with the sun,<br>and before the moon, through all generations. ^psalm-72-5
+5 May they fear you with the sun,<br>and before the moon, through all generations. ^psalm-72-5
 
-6. May he be like rain coming down upon the fields,<br>like showers watering the earth, ^psalm-72-6
+6 May he be like rain coming down upon the fields,<br>like showers watering the earth, ^psalm-72-6
 
-7. That abundance may flourish in his days,<br>great bounty, till the moon be no more. ^psalm-72-7
+7 That abundance may flourish in his days,<br>great bounty, till the moon be no more. ^psalm-72-7
 
 ### III
 
-8. May he rule from sea to sea,<br>from the river to the ends of the earth. ^psalm-72-8
+8 May he rule from sea to sea,<br>from the river to the ends of the earth. ^psalm-72-8
 
-9. May his foes kneel before him,<br>his enemies lick the dust. ^psalm-72-9
+9 May his foes kneel before him,<br>his enemies lick the dust. ^psalm-72-9
 
-10. May the kings of Tarshish and the islands bring tribute,<br>the kings of Sheba and Seba offer gifts. ^psalm-72-10
+10 May the kings of Tarshish and the islands bring tribute,<br>the kings of Sheba and Seba offer gifts. ^psalm-72-10
 
-11. May all kings bow before him,<br>all nations serve him. ^psalm-72-11
+11 May all kings bow before him,<br>all nations serve him. ^psalm-72-11
 
-12. For he rescues the poor when they cry out,<br>the oppressed who have no one to help. ^psalm-72-12
+12 For he rescues the poor when they cry out,<br>the oppressed who have no one to help. ^psalm-72-12
 
-13. He shows pity to the needy and the poor<br>and saves the lives of the poor. ^psalm-72-13
+13 He shows pity to the needy and the poor<br>and saves the lives of the poor. ^psalm-72-13
 
-14. From extortion and violence he redeems them,<br>for precious is their blood in his sight. ^psalm-72-14
+14 From extortion and violence he redeems them,<br>for precious is their blood in his sight. ^psalm-72-14
 
 ### IV
 
-15. Long may he live, receiving gold from Sheba,<br>prayed for without cease, blessed day by day. ^psalm-72-15
+15 Long may he live, receiving gold from Sheba,<br>prayed for without cease, blessed day by day. ^psalm-72-15
 
-16. May wheat abound in the land,<br>flourish even on the mountain heights.<br>May his fruit be like that of Lebanon,<br>and flourish in the city like the grasses of the land. ^psalm-72-16
+16 May wheat abound in the land,<br>flourish even on the mountain heights.<br>May his fruit be like that of Lebanon,<br>and flourish in the city like the grasses of the land. ^psalm-72-16
 
-17. May his name be forever;<br>as long as the sun, may his name endure.<br>May the tribes of the earth give blessings with his name;<br>may all the nations regard him as favored. ^psalm-72-17
+17 May his name be forever;<br>as long as the sun, may his name endure.<br>May the tribes of the earth give blessings with his name;<br>may all the nations regard him as favored. ^psalm-72-17
 
-18. Blessed be the LORD God, the God of Israel,<br>who alone does wonderful deeds. ^psalm-72-18
+18 Blessed be the LORD God, the God of Israel,<br>who alone does wonderful deeds. ^psalm-72-18
 
-19. Blessed be his glorious name forever;<br>may he fill all the earth with his glory.<br>Amen and amen. ^psalm-72-19
+19 Blessed be his glorious name forever;<br>may he fill all the earth with his glory.<br>Amen and amen. ^psalm-72-19
 
-20. The end of the psalms of David, son of Jesse. ^psalm-72-20
+20 The end of the psalms of David, son of Jesse. ^psalm-72-20
 
 \* (Psalm 72) A royal Psalm in which the Israelite king, as the representative of God, is the instrument of divine justice ([Ps 72:1] – [4], [12] – [14]) and blessing ([Ps 72:5] – [7], [15] – [17]) for the whole world. The king is human, giving only what he has received from God. Hence intercession must be made for him. The extravagant language is typical of oriental royal courts.
 

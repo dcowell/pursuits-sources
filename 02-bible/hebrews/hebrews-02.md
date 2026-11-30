@@ -34,9 +34,7 @@ description: Hebrews, Chapter 2
 
 5 For it was not to angels that he subjected the world to come, of which we are speaking. ^hebrews-02-5
 
-6 Instead, someone has testified somewhere:  ^hebrews-02-6
-
-“What is man that you are mindful of him, or the son of man that you care for him? ^hebrews-02-6
+6 Instead, someone has testified somewhere:<br>“What is man that you are mindful of him, or the son of man that you care for him? ^hebrews-02-6
 
 7 You made him for a little while lower than the angels; you crowned him with glory and honor, ^hebrews-02-7
 

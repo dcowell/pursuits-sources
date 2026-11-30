@@ -38,23 +38,9 @@ description: Judith, Chapter 15
 
 8 Then the high priest Joakim and the senate of the Israelites who lived in Jerusalem came to see for themselves the good things that the Lord had done for Israel, and to meet and congratulate Judith. ^judith-15-8
 
-9 When they came to her, all with one accord blessed her, saying: ^judith-15-9
+9 When they came to her, all with one accord blessed her, saying:<br>“You are the glory of Jerusalem!<br>You are the great pride of Israel!<br>You are the great boast of our nation! ^judith-15-9
 
-“You are the glory of Jerusalem!
-
-You are the great pride of Israel!
-
-You are the great boast of our nation!
-
-10 By your own hand you have done all this. ^judith-15-10
-
-You have done good things for Israel,
-
-and God is pleased with them.
-
-May the Almighty Lord bless you forever!”
-
-And all the people said, “Amen!”
+10 By your own hand you have done all this.<br>You have done good things for Israel,<br>and God is pleased with them.<br>May the Almighty Lord bless you forever!”<br>And all the people said, “Amen!” ^judith-15-10
 
 11 For thirty days all the people plundered the camp, giving Judith the tent of Holofernes, with all his silver, his beds, his dishes, and all his furniture. She took them and loaded her mule, hitched her carts, and loaded these things on them. ^judith-15-11
 

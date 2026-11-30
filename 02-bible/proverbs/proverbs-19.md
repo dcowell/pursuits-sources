@@ -20,121 +20,63 @@ description: Proverbs, Chapter 19
 
 ## Chapter 19
 
-1 Better to be poor and walk in integrity ^proverbs-19-1
+1 Better to be poor and walk in integrity<br>than rich and crooked in one’s ways. ^proverbs-19-1
 
-than rich and crooked in one’s ways.
+2 Desire without knowledge is not good;<br>and whoever acts hastily, blunders. ^proverbs-19-2
 
-2 Desire without knowledge is not good; ^proverbs-19-2
+3 Their own folly leads people astray;<br>in their hearts they rage against the LORD. ^proverbs-19-3
 
-and whoever acts hastily, blunders.
+4 Wealth adds many friends,<br>but the poor are left friendless. ^proverbs-19-4
 
-3 Their own folly leads people astray; ^proverbs-19-3
+5 The false witness will not go unpunished,<br>and whoever utters lies will not escape. ^proverbs-19-5
 
-in their hearts they rage against the LORD.
+6 Many curry favor with a noble;<br>everybody is a friend of a gift giver. ^proverbs-19-6
 
-4 Wealth adds many friends, ^proverbs-19-4
+7 All the kin of the poor despise them;<br>how much more do their friends shun them! ^proverbs-19-7
 
-but the poor are left friendless.
+8 Those who gain sense truly love themselves;<br>those who preserve understanding will find success. ^proverbs-19-8
 
-5 The false witness will not go unpunished, ^proverbs-19-5
+9 The false witness will not go unpunished,<br>and whoever utters lies will perish. ^proverbs-19-9
 
-and whoever utters lies will not escape.
+10 Luxury is not befitting a fool;<br>much less should a slave rule over princes. ^proverbs-19-10
 
-6 Many curry favor with a noble; ^proverbs-19-6
+11 It is good sense to be slow to anger,<br>and an honor to overlook an offense. ^proverbs-19-11
 
-everybody is a friend of a gift giver.
+12 The king’s wrath is like the roar of a lion,<br>but his favor, like dew on the grass. ^proverbs-19-12
 
-7 All the kin of the poor despise them; ^proverbs-19-7
+13 The foolish son is ruin to his father,<br>and a quarrelsome wife is water constantly dripping. ^proverbs-19-13
 
-how much more do their friends shun them!
+14 Home and possessions are an inheritance from parents,<br>but a prudent wife is from the LORD. ^proverbs-19-14
 
-8 Those who gain sense truly love themselves; ^proverbs-19-8
+15 Laziness brings on deep sleep,<br>and the sluggard goes hungry. ^proverbs-19-15
 
-those who preserve understanding will find success.
+16 Those who keep commands keep their lives,<br>but those who despise these ways will die. ^proverbs-19-16
 
-9 The false witness will not go unpunished, ^proverbs-19-9
+17 Whoever cares for the poor lends to the LORD,<br>who will pay back the sum in full. ^proverbs-19-17
 
-and whoever utters lies will perish.
+18 Discipline your son, for there is hope;<br>but do not be intent on his death. ^proverbs-19-18
 
-10 Luxury is not befitting a fool; ^proverbs-19-10
+19 A wrathful person bears the penalty;<br>after one rescue, you will have it to do again. ^proverbs-19-19
 
-much less should a slave rule over princes.
+20 Listen to counsel and receive instruction,<br>that you may eventually become wise. ^proverbs-19-20
 
-11 It is good sense to be slow to anger, ^proverbs-19-11
+21 Many are the plans of the human heart,<br>but it is the decision of the LORD that endures. ^proverbs-19-21
 
-and an honor to overlook an offense.
+22 What is desired of a person is fidelity;<br>rather be poor than a liar. ^proverbs-19-22
 
-12 The king’s wrath is like the roar of a lion, ^proverbs-19-12
+23 The fear of the LORD leads to life;<br>one eats and sleeps free from any harm. ^proverbs-19-23
 
-but his favor, like dew on the grass.
+24 The sluggard buries a hand in the dish;<br>not even lifting it to the mouth. ^proverbs-19-24
 
-13 The foolish son is ruin to his father, ^proverbs-19-13
+25 Beat a scoffer and the naive learn a lesson;<br>rebuke the intelligent and they gain knowledge. ^proverbs-19-25
 
-and a quarrelsome wife is water constantly dripping.
+26 Whoever mistreats a father or drives away a mother,<br>is a shameless and disgraceful child. ^proverbs-19-26
 
-14 Home and possessions are an inheritance from parents, ^proverbs-19-14
+27 My son, stop attending to correction;<br>start straying from words of knowledge. ^proverbs-19-27
 
-but a prudent wife is from the LORD.
+28 An unprincipled witness scoffs at justice,<br>and the mouth of the wicked pours out iniquity. ^proverbs-19-28
 
-15 Laziness brings on deep sleep, ^proverbs-19-15
-
-and the sluggard goes hungry.
-
-16 Those who keep commands keep their lives, ^proverbs-19-16
-
-but those who despise these ways will die.
-
-17 Whoever cares for the poor lends to the LORD, ^proverbs-19-17
-
-who will pay back the sum in full.
-
-18 Discipline your son, for there is hope; ^proverbs-19-18
-
-but do not be intent on his death.
-
-19 A wrathful person bears the penalty; ^proverbs-19-19
-
-after one rescue, you will have it to do again.
-
-20 Listen to counsel and receive instruction, ^proverbs-19-20
-
-that you may eventually become wise.
-
-21 Many are the plans of the human heart, ^proverbs-19-21
-
-but it is the decision of the LORD that endures.
-
-22 What is desired of a person is fidelity; ^proverbs-19-22
-
-rather be poor than a liar.
-
-23 The fear of the LORD leads to life; ^proverbs-19-23
-
-one eats and sleeps free from any harm.
-
-24 The sluggard buries a hand in the dish; ^proverbs-19-24
-
-not even lifting it to the mouth.
-
-25 Beat a scoffer and the naive learn a lesson; ^proverbs-19-25
-
-rebuke the intelligent and they gain knowledge.
-
-26 Whoever mistreats a father or drives away a mother, ^proverbs-19-26
-
-is a shameless and disgraceful child.
-
-27 My son, stop attending to correction; ^proverbs-19-27
-
-start straying from words of knowledge.
-
-28 An unprincipled witness scoffs at justice, ^proverbs-19-28
-
-and the mouth of the wicked pours out iniquity.
-
-29 Rods are prepared for scoffers, ^proverbs-19-29
-
-and blows for the backs of fools.
+29 Rods are prepared for scoffers,<br>and blows for the backs of fools. ^proverbs-19-29
 
 \* (19:2) When not guided by wisdom, appetite—or desire—is not good. “Running feet” (so the Hebrew) miss the mark, i.e., do not reach their destination.
 

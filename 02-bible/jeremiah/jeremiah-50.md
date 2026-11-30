@@ -24,375 +24,95 @@ description: Jeremiah, Chapter 50
 
 1 The word the LORD spoke against Babylon, against the land of the Chaldeans, through Jeremiah the prophet: ^jeremiah-50-1
 
-2 Proclaim this among the nations, announce it! ^jeremiah-50-2
+2 Proclaim this among the nations, announce it!<br>Announce it, do not hide it, but say:<br>Babylon is captured, Bel put to shame, Marduk terrified;<br>its images are put to shame, its idols shattered. ^jeremiah-50-2
 
-Announce it, do not hide it, but say:
+3 A nation from the north advances against it,<br>making the land desolate<br>So that no one can live there;<br>human beings and animals have fled. ^jeremiah-50-3
 
-Babylon is captured, Bel put to shame, Marduk terrified;
+4 In those days and at that time—oracle of the LORD —<br>Israelite and Judahite shall come together,<br>Weeping as they come, to seek the LORD, their God; ^jeremiah-50-4
 
-its images are put to shame, its idols shattered.
+5 They shall ask for Zion,<br>seeking out the way.<br>“Come, let us join ourselves to the LORD<br>in an everlasting covenant, never to be forgotten.” ^jeremiah-50-5
 
-3 A nation from the north advances against it, ^jeremiah-50-3
+6 Lost sheep were my people,<br>their shepherds misled them,<br>leading them astray on the mountains;<br>From mountain to hill they wandered,<br>forgetting their fold. ^jeremiah-50-6
 
-making the land desolate
+7 Whoever happened upon them devoured them;<br>their enemies said, “We are not guilty,<br>Because they sinned against the LORD,<br>the abode of justice, the hope of their ancestors.” ^jeremiah-50-7
 
-So that no one can live there;
+8 Flee from the midst of Babylon,<br>leave the land of the Chaldeans,<br>be like rams at the head of the flock. ^jeremiah-50-8
 
-human beings and animals have fled.
+9 See, I am stirring up against Babylon<br>a band of great nations from the land of the north;<br>They are arrayed against her,<br>from there she shall be taken.<br>Their arrows are like the arrows of a skilled warrior<br>who never returns empty-handed. ^jeremiah-50-9
 
-4 In those days and at that time—oracle of the LORD — ^jeremiah-50-4
+10 Chaldea shall become plunder;<br>all its plunderers shall be enriched—<br>oracle of the LORD. ^jeremiah-50-10
 
-Israelite and Judahite shall come together,
+11 Yes, rejoice and exult,<br>you that plunder my heritage;<br>Frisk like calves on the grass,<br>neigh like stallions! ^jeremiah-50-11
 
-Weeping as they come, to seek the LORD, their God;
+12 Your mother will indeed be put to shame,<br>she that bore you shall be abashed;<br>See, the last of the nations,<br>a wilderness, a dry wasteland. ^jeremiah-50-12
 
-5 They shall ask for Zion, ^jeremiah-50-5
+13 Because of the LORD’s wrath it shall be uninhabited,<br>become an utter wasteland;<br>Everyone who passes by Babylon will be appalled<br>and hiss at all its wounds. ^jeremiah-50-13
 
-seeking out the way.
+14 Take your posts encircling Babylon,<br>you who bend the bow;<br>Shoot at it, do not spare your arrows, ^jeremiah-50-14
 
-“Come, let us join ourselves to the LORD
+15 raise the war cry against it on every side.<br>It surrenders, its bastions fall,<br>its walls are torn down:<br>This is retribution from the LORD! Take retribution on her,<br>as she has done, do to her;<br>for she sinned against the LORD. ^jeremiah-50-15
 
-in an everlasting covenant, never to be forgotten.”
+16 Cut off the sower from Babylon<br>and those who wield sickles at harvest time!<br>Before the destroying sword,<br>all of them turn back to their own people,<br>all flee to their own land. ^jeremiah-50-16
 
-6 Lost sheep were my people, ^jeremiah-50-6
+17 Israel was a stray sheep<br>that lions pursued;<br>The king of Assyria once devoured him;<br>now Nebuchadnezzar of Babylon gnaws his bones. ^jeremiah-50-17
 
-their shepherds misled them,
+18 Therefore, thus says the LORD of hosts, the God of Israel:<br>I will punish the king of Babylon and his land,<br>as I once punished the king of Assyria; ^jeremiah-50-18
 
-leading them astray on the mountains;
+19 But I will bring Israel back to its pasture,<br>to feed on Carmel and Bashan,<br>And on Mount Ephraim and Gilead,<br>until they have their fill. ^jeremiah-50-19
 
-From mountain to hill they wandered,
+20 In those days, at that time—oracle of the LORD:<br>The guilt of Israel may be sought, but it no longer exists,<br>the sin of Judah, but it can no longer be found;<br>for I will forgive the remnant I preserve. ^jeremiah-50-20
 
-forgetting their fold.
+21 Attack the land of Merathaim,<br>and those who live in Pekod;<br>Slaughter and put them under the ban—oracle of the LORD —<br>do all I have commanded you. ^jeremiah-50-21
 
-7 Whoever happened upon them devoured them; ^jeremiah-50-7
+22 Battle alarm in the land,<br>great destruction! ^jeremiah-50-22
 
-their enemies said, “We are not guilty,
+23 How the hammer of the whole earth<br>has been cut off and broken!<br>What an object of horror<br>Babylon has become among the nations! ^jeremiah-50-23
 
-Because they sinned against the LORD,
+24 You ensnared yourself and were caught,<br>Babylon, before you knew it!<br>You were discovered and seized,<br>because you challenged the LORD. ^jeremiah-50-24
 
-the abode of justice, the hope of their ancestors.”
+25 The LORD opens his armory,<br>brings out the weapons of his wrath;<br>The Lord G OD of hosts has work to do<br>in the land of the Chaldeans. ^jeremiah-50-25
 
-8 Flee from the midst of Babylon, ^jeremiah-50-8
+26 Come upon them from every side,<br>open their granaries,<br>Pile them up in heaps and put them under the ban;<br>do not leave a remnant. ^jeremiah-50-26
 
-leave the land of the Chaldeans,
+27 Slay all the oxen,<br>take them down to slaughter;<br>Woe to them! their day has come,<br>the time of their punishment. ^jeremiah-50-27
 
-be like rams at the head of the flock.
+28 Listen! the fugitives, the refugees<br>from the land of Babylon:<br>They announce in Zion<br>the retribution of the LORD, our God. ^jeremiah-50-28
 
-9 See, I am stirring up against Babylon ^jeremiah-50-9
+29 Call archers out against Babylon,<br>all who bend the bow;<br>Encamp around them;<br>let no one escape.<br>Repay them for their deeds;<br>what they have done, do to them,<br>For they insulted the LORD,<br>the Holy One of Israel. ^jeremiah-50-29
 
-a band of great nations from the land of the north;
+30 Therefore their young men shall fall in the squares,<br>all their warriors shall be stilled on that day—<br>oracle of the LORD. ^jeremiah-50-30
 
-They are arrayed against her,
+31 I am against you, O Insolence—<br>oracle of the Lord G OD of hosts;<br>For your day has come,<br>the time for me to punish you. ^jeremiah-50-31
 
-from there she shall be taken.
+32 Insolence stumbles and falls;<br>there is no one to raise him up.<br>I will kindle a fire in his cities<br>to devour everything around him. ^jeremiah-50-32
 
-Their arrows are like the arrows of a skilled warrior
+33 Thus says the LORD of hosts:<br>Oppressed are the people of Israel,<br>together with the people of Judah;<br>All their captors hold them fast<br>and refuse to let them go. ^jeremiah-50-33
 
-who never returns empty-handed.
+34 Strong is their Redeemer,<br>whose name is LORD of hosts,<br>The sure defender of their cause,<br>who gives rest to their land,<br>but unrest to those who live in Babylon. ^jeremiah-50-34
 
-10 Chaldea shall become plunder; ^jeremiah-50-10
+35 A sword upon the Chaldeans—oracle of the LORD —<br>upon the inhabitants of Babylon, her princes and sages! ^jeremiah-50-35
 
-all its plunderers shall be enriched—
+36 A sword upon the soothsayers,<br>and they become fools!<br>A sword upon the warriors,<br>and they tremble; ^jeremiah-50-36
 
-oracle of the LORD.
+37 A sword upon their motley throng,<br>and they become women!<br>A sword upon their treasures,<br>and they are plundered; ^jeremiah-50-37
 
-11 Yes, rejoice and exult, ^jeremiah-50-11
+38 A drought upon the waters,<br>and they dry up!<br>For it is a land of idols,<br>soon made frantic by phantoms. ^jeremiah-50-38
 
-you that plunder my heritage;
+39 Hence, wildcats shall dwell there with hyenas,<br>and ostriches occupy it;<br>Never again shall it be inhabited or settled,<br>from age to age. ^jeremiah-50-39
 
-Frisk like calves on the grass,
+40 As happened when God overturned Sodom<br>and Gomorrah and their neighbors—oracle of the LORD —<br>No one shall dwell there,<br>no mortal shall settle there. ^jeremiah-50-40
 
-neigh like stallions!
+41 See, a people comes from the north,<br>a great nation, and mighty kings<br>rising from the ends of the earth. ^jeremiah-50-41
 
-12 Your mother will indeed be put to shame, ^jeremiah-50-12
+42 Bow and javelin they wield,<br>cruel and pitiless are they;<br>They sound like the roaring sea,<br>as they ride forth on horses,<br>Each in place for battle<br>against you, daughter Babylon. ^jeremiah-50-42
 
-she that bore you shall be abashed;
+43 The king of Babylon hears news of them,<br>and his hands hang helpless;<br>Anguish takes hold of him,<br>like the pangs of a woman giving birth. ^jeremiah-50-43
 
-See, the last of the nations,
+44 As happens when a lion comes up from a thicket of the Jordan<br>to permanent pasture,<br>So I, in an instant, will chase them off,<br>and establish there whomever I choose!<br>For who is like me? Who can call me to account?<br>What shepherd can stand against me? ^jeremiah-50-44
 
-a wilderness, a dry wasteland.
+45 Therefore, hear the strategy of the LORD,<br>which he has devised against Babylon;<br>Hear the plans drawn up<br>against the land of the Chaldeans:<br>They shall be dragged away, even the smallest sheep;<br>their own pasture aghast because of them. ^jeremiah-50-45
 
-13 Because of the LORD’s wrath it shall be uninhabited, ^jeremiah-50-13
-
-become an utter wasteland;
-
-Everyone who passes by Babylon will be appalled
-
-and hiss at all its wounds.
-
-14 Take your posts encircling Babylon, ^jeremiah-50-14
-
-you who bend the bow;
-
-Shoot at it, do not spare your arrows,
-
-15 raise the war cry against it on every side. ^jeremiah-50-15
-
-It surrenders, its bastions fall,
-
-its walls are torn down:
-
-This is retribution from the LORD! Take retribution on her,
-
-as she has done, do to her;
-
-for she sinned against the LORD.
-
-16 Cut off the sower from Babylon ^jeremiah-50-16
-
-and those who wield sickles at harvest time!
-
-Before the destroying sword,
-
-all of them turn back to their own people,
-
-all flee to their own land.
-
-17 Israel was a stray sheep ^jeremiah-50-17
-
-that lions pursued;
-
-The king of Assyria once devoured him;
-
-now Nebuchadnezzar of Babylon gnaws his bones.
-
-18 Therefore, thus says the LORD of hosts, the God of Israel: ^jeremiah-50-18
-
-I will punish the king of Babylon and his land,
-
-as I once punished the king of Assyria;
-
-19 But I will bring Israel back to its pasture, ^jeremiah-50-19
-
-to feed on Carmel and Bashan,
-
-And on Mount Ephraim and Gilead,
-
-until they have their fill.
-
-20 In those days, at that time—oracle of the LORD: ^jeremiah-50-20
-
-The guilt of Israel may be sought, but it no longer exists,
-
-the sin of Judah, but it can no longer be found;
-
-for I will forgive the remnant I preserve.
-
-21 Attack the land of Merathaim, ^jeremiah-50-21
-
-and those who live in Pekod;
-
-Slaughter and put them under the ban—oracle of the LORD —
-
-do all I have commanded you.
-
-22 Battle alarm in the land, ^jeremiah-50-22
-
-great destruction!
-
-23 How the hammer of the whole earth ^jeremiah-50-23
-
-has been cut off and broken!
-
-What an object of horror
-
-Babylon has become among the nations!
-
-24 You ensnared yourself and were caught, ^jeremiah-50-24
-
-Babylon, before you knew it!
-
-You were discovered and seized,
-
-because you challenged the LORD.
-
-25 The LORD opens his armory, ^jeremiah-50-25
-
-brings out the weapons of his wrath;
-
-The Lord G OD of hosts has work to do
-
-in the land of the Chaldeans.
-
-26 Come upon them from every side, ^jeremiah-50-26
-
-open their granaries,
-
-Pile them up in heaps and put them under the ban;
-
-do not leave a remnant.
-
-27 Slay all the oxen, ^jeremiah-50-27
-
-take them down to slaughter;
-
-Woe to them! their day has come,
-
-the time of their punishment.
-
-28 Listen! the fugitives, the refugees ^jeremiah-50-28
-
-from the land of Babylon:
-
-They announce in Zion
-
-the retribution of the LORD, our God.
-
-29 Call archers out against Babylon, ^jeremiah-50-29
-
-all who bend the bow;
-
-Encamp around them;
-
-let no one escape.
-
-Repay them for their deeds;
-
-what they have done, do to them,
-
-For they insulted the LORD,
-
-the Holy One of Israel.
-
-30 Therefore their young men shall fall in the squares, ^jeremiah-50-30
-
-all their warriors shall be stilled on that day—
-
-oracle of the LORD.
-
-31 I am against you, O Insolence— ^jeremiah-50-31
-
-oracle of the Lord G OD of hosts;
-
-For your day has come,
-
-the time for me to punish you.
-
-32 Insolence stumbles and falls; ^jeremiah-50-32
-
-there is no one to raise him up.
-
-I will kindle a fire in his cities
-
-to devour everything around him.
-
-33 Thus says the LORD of hosts: ^jeremiah-50-33
-
-Oppressed are the people of Israel,
-
-together with the people of Judah;
-
-All their captors hold them fast
-
-and refuse to let them go.
-
-34 Strong is their Redeemer, ^jeremiah-50-34
-
-whose name is LORD of hosts,
-
-The sure defender of their cause,
-
-who gives rest to their land,
-
-but unrest to those who live in Babylon.
-
-35 A sword upon the Chaldeans—oracle of the LORD — ^jeremiah-50-35
-
-upon the inhabitants of Babylon, her princes and sages!
-
-36 A sword upon the soothsayers, ^jeremiah-50-36
-
-and they become fools!
-
-A sword upon the warriors,
-
-and they tremble;
-
-37 A sword upon their motley throng, ^jeremiah-50-37
-
-and they become women!
-
-A sword upon their treasures,
-
-and they are plundered;
-
-38 A drought upon the waters, ^jeremiah-50-38
-
-and they dry up!
-
-For it is a land of idols,
-
-soon made frantic by phantoms.
-
-39 Hence, wildcats shall dwell there with hyenas, ^jeremiah-50-39
-
-and ostriches occupy it;
-
-Never again shall it be inhabited or settled,
-
-from age to age.
-
-40 As happened when God overturned Sodom ^jeremiah-50-40
-
-and Gomorrah and their neighbors—oracle of the LORD —
-
-No one shall dwell there,
-
-no mortal shall settle there.
-
-41 See, a people comes from the north, ^jeremiah-50-41
-
-a great nation, and mighty kings
-
-rising from the ends of the earth.
-
-42 Bow and javelin they wield, ^jeremiah-50-42
-
-cruel and pitiless are they;
-
-They sound like the roaring sea,
-
-as they ride forth on horses,
-
-Each in place for battle
-
-against you, daughter Babylon.
-
-43 The king of Babylon hears news of them, ^jeremiah-50-43
-
-and his hands hang helpless;
-
-Anguish takes hold of him,
-
-like the pangs of a woman giving birth.
-
-44 As happens when a lion comes up from a thicket of the Jordan ^jeremiah-50-44
-
-to permanent pasture,
-
-So I, in an instant, will chase them off,
-
-and establish there whomever I choose!
-
-For who is like me? Who can call me to account?
-
-What shepherd can stand against me?
-
-45 Therefore, hear the strategy of the LORD, ^jeremiah-50-45
-
-which he has devised against Babylon;
-
-Hear the plans drawn up
-
-against the land of the Chaldeans:
-
-They shall be dragged away, even the smallest sheep;
-
-their own pasture aghast because of them.
-
-46 At the cry “Babylon is captured!” the earth quakes; ^jeremiah-50-46
-
-the outcry is heard among the nations.
+46 At the cry “Babylon is captured!” the earth quakes;<br>the outcry is heard among the nations. ^jeremiah-50-46
 
 \* (50:1] – [51:58) A collection of miscellaneous oracles against Babylon introducing the story in [51:59] – [64].
 

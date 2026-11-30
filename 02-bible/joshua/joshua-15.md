@@ -30,9 +30,7 @@ description: Joshua, Chapter 15
 
 4 it crossed to Azmon and then joined the Wadi of Egypt before coming out at the sea. (This is your southern boundary.) ^joshua-15-4
 
-5 The eastern boundary was the Salt Sea as far as the mouth of the Jordan. ^joshua-15-5
-
-The northern boundary climbed northward from the tongue of the sea, toward the mouth of the Jordan,
+5 The eastern boundary was the Salt Sea as far as the mouth of the Jordan.<br>The northern boundary climbed northward from the tongue of the sea, toward the mouth of the Jordan, ^joshua-15-5
 
 6 up to Beth-hoglah, and ran north of Beth-arabah, up to Eben-Bohan-ben-Reuben. ^joshua-15-6
 

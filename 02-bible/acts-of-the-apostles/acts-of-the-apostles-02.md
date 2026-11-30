@@ -58,37 +58,15 @@ description: Acts of the Apostles, Chapter 2
 
 16 No, this is what was spoken through the prophet Joel: ^acts-of-the-apostles-02-16
 
-17 ‘It will come to pass in the last days,’ God says, ^acts-of-the-apostles-02-17
+17 ‘It will come to pass in the last days,’ God says,<br>‘that I will pour out a portion of my spirit upon all flesh.<br>Your sons and your daughters shall prophesy,<br>your young men shall see visions,<br>your old men shall dream dreams. ^acts-of-the-apostles-02-17
 
-‘that I will pour out a portion of my spirit upon all flesh.
+18 Indeed, upon my servants and my handmaids<br>I will pour out a portion of my spirit in those days,<br>and they shall prophesy. ^acts-of-the-apostles-02-18
 
-Your sons and your daughters shall prophesy,
+19 And I will work wonders in the heavens above<br>and signs on the earth below:<br>blood, fire, and a cloud of smoke. ^acts-of-the-apostles-02-19
 
-your young men shall see visions,
+20 The sun shall be turned to darkness,<br>and the moon to blood,<br>before the coming of the great and splendid day of the Lord, ^acts-of-the-apostles-02-20
 
-your old men shall dream dreams.
-
-18 Indeed, upon my servants and my handmaids ^acts-of-the-apostles-02-18
-
-I will pour out a portion of my spirit in those days,
-
-and they shall prophesy.
-
-19 And I will work wonders in the heavens above ^acts-of-the-apostles-02-19
-
-and signs on the earth below:
-
-blood, fire, and a cloud of smoke.
-
-20 The sun shall be turned to darkness, ^acts-of-the-apostles-02-20
-
-and the moon to blood,
-
-before the coming of the great and splendid day of the Lord,
-
-21 and it shall be that everyone shall be saved who calls on ^acts-of-the-apostles-02-21
-
-the name of the Lord.’
+21 and it shall be that everyone shall be saved who calls on<br>the name of the Lord.’ ^acts-of-the-apostles-02-21
 
 22 You who are Israelites, hear these words. Jesus the Nazorean was a man commended to you by God with mighty deeds, wonders, and signs, which God worked through him in your midst, as you yourselves know. ^acts-of-the-apostles-02-22
 
@@ -96,23 +74,13 @@ the name of the Lord.’
 
 24 But God raised him up, releasing him from the throes of death, because it was impossible for him to be held by it. ^acts-of-the-apostles-02-24
 
-25 For David says of him: ^acts-of-the-apostles-02-25
+25 For David says of him:<br>‘I saw the Lord ever before me,<br>with him at my right hand I shall not be disturbed. ^acts-of-the-apostles-02-25
 
-‘I saw the Lord ever before me,
+26 Therefore my heart has been glad and my tongue has exulted;<br>my flesh, too, will dwell in hope, ^acts-of-the-apostles-02-26
 
-with him at my right hand I shall not be disturbed.
+27 because you will not abandon my soul to the netherworld,<br>nor will you suffer your holy one to see corruption. ^acts-of-the-apostles-02-27
 
-26 Therefore my heart has been glad and my tongue has exulted; ^acts-of-the-apostles-02-26
-
-my flesh, too, will dwell in hope,
-
-27 because you will not abandon my soul to the netherworld, ^acts-of-the-apostles-02-27
-
-nor will you suffer your holy one to see corruption.
-
-28 You have made known to me the paths of life; ^acts-of-the-apostles-02-28
-
-you will fill me with joy in your presence.’
+28 You have made known to me the paths of life;<br>you will fill me with joy in your presence.’ ^acts-of-the-apostles-02-28
 
 29 My brothers, one can confidently say to you about the patriarch David that he died and was buried, and his tomb is in our midst to this day. ^acts-of-the-apostles-02-29
 
@@ -124,9 +92,7 @@ you will fill me with joy in your presence.’
 
 33 Exalted at the right hand of God, he received the promise of the holy Spirit from the Father and poured it forth, as you (both) see and hear. ^acts-of-the-apostles-02-33
 
-34 For David did not go up into heaven, but he himself said: ^acts-of-the-apostles-02-34
-
-‘The Lord said to my Lord, “Sit at my right hand
+34 For David did not go up into heaven, but he himself said:<br>‘The Lord said to my Lord, “Sit at my right hand ^acts-of-the-apostles-02-34
 
 35 until I make your enemies your footstool.”’ ^acts-of-the-apostles-02-35
 

@@ -20,13 +20,9 @@ description: Ecclesiastes, Chapter 10
 
 ## Chapter 10
 
-1 Dead flies corrupt and spoil the perfumer’s oil; ^ecclesiastes-10-1
+1 Dead flies corrupt and spoil the perfumer’s oil;<br>more weighty than wisdom or wealth is a little folly! ^ecclesiastes-10-1
 
-more weighty than wisdom or wealth is a little folly!
-
-2 The wise heart turns to the right; ^ecclesiastes-10-2
-
-the foolish heart to the left.
+2 The wise heart turns to the right;<br>the foolish heart to the left. ^ecclesiastes-10-2
 
 3 Even when walking in the street the fool, lacking understanding, calls everyone a fool. ^ecclesiastes-10-3
 
@@ -38,67 +34,33 @@ the foolish heart to the left.
 
 7 I have seen slaves on horseback, while princes went on foot like slaves. ^ecclesiastes-10-7
 
-8 Whoever digs a pit may fall into it, ^ecclesiastes-10-8
+8 Whoever digs a pit may fall into it,<br>and whoever breaks through a wall, a snake may bite. ^ecclesiastes-10-8
 
-and whoever breaks through a wall, a snake may bite.
-
-9 Whoever quarries stones may be hurt by them, ^ecclesiastes-10-9
-
-and whoever chops wood is in danger from it.
+9 Whoever quarries stones may be hurt by them,<br>and whoever chops wood is in danger from it. ^ecclesiastes-10-9
 
 10 If the ax becomes dull, and the blade is not sharpened, then effort must be increased. But the advantage of wisdom is success. ^ecclesiastes-10-10
 
-11 If the snake bites before it is charmed, ^ecclesiastes-10-11
+11 If the snake bites before it is charmed,<br>then there is no advantage in a charmer. ^ecclesiastes-10-11
 
-then there is no advantage in a charmer.
+12 Words from the mouth of the wise win favor,<br>but the lips of fools consume them. ^ecclesiastes-10-12
 
-12 Words from the mouth of the wise win favor, ^ecclesiastes-10-12
+13 The beginning of their words is folly,<br>and the end of their talk is utter madness; ^ecclesiastes-10-13
 
-but the lips of fools consume them.
+14 yet fools multiply words.<br>No one knows what is to come,<br>for who can tell anyone what will be? ^ecclesiastes-10-14
 
-13 The beginning of their words is folly, ^ecclesiastes-10-13
-
-and the end of their talk is utter madness;
-
-14 yet fools multiply words. ^ecclesiastes-10-14
-
-No one knows what is to come,
-
-for who can tell anyone what will be?
-
-15 The toil of fools wearies them, ^ecclesiastes-10-15
-
-so they do not know even the way to town.
+15 The toil of fools wearies them,<br>so they do not know even the way to town. ^ecclesiastes-10-15
 
 ### No One Knows What Evil Will Come
 
-16 Woe to you, O land, whose king is a youth, ^ecclesiastes-10-16
+16 Woe to you, O land, whose king is a youth,<br>and whose princes feast in the morning! ^ecclesiastes-10-16
 
-and whose princes feast in the morning!
+17 Happy are you, O land, whose king is of noble birth,<br>and whose princes dine at the right time—<br>for vigor and not in drinking bouts. ^ecclesiastes-10-17
 
-17 Happy are you, O land, whose king is of noble birth, ^ecclesiastes-10-17
+18 Because of laziness, the rafters sag;<br>when hands are slack, the house leaks. ^ecclesiastes-10-18
 
-and whose princes dine at the right time—
+19 A feast is made for merriment<br>and wine gives joy to the living,<br>but money answers for everything. ^ecclesiastes-10-19
 
-for vigor and not in drinking bouts.
-
-18 Because of laziness, the rafters sag; ^ecclesiastes-10-18
-
-when hands are slack, the house leaks.
-
-19 A feast is made for merriment ^ecclesiastes-10-19
-
-and wine gives joy to the living,
-
-but money answers for everything.
-
-20 Even in your thoughts do not curse the king, ^ecclesiastes-10-20
-
-nor in the privacy of your bedroom curse the rich;
-
-For the birds of the air may carry your voice,
-
-a winged creature may tell what you say.
+20 Even in your thoughts do not curse the king,<br>nor in the privacy of your bedroom curse the rich;<br>For the birds of the air may carry your voice,<br>a winged creature may tell what you say. ^ecclesiastes-10-20
 
 \* (:1]\] Dead flies…a little folly: wisdom is vulnerable to even the smallest amount of folly. The collection of proverbs and sayings in chaps. [10] and [11] demonstrates the author’s sharp insight and strengthens his credentials as a sage. It thus adds weight to his critique of the wisdom tradition’s tendencies to self-assurance and naive optimism.
 

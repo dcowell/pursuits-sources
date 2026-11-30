@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 54
 url: https://bible.usccb.org/bible/psalms/54
 aliases:
- - Psalm 54
- - psalm-54
+  - Psalm 54
+  - psalm-54
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,29 +20,29 @@ description: Psalms, Psalm 54
 
 ## Confident Prayer in Great Peril
 
-1. For the leader. On stringed instruments. A *maskil* of David, ^psalm-54-1
+1 For the leader. On stringed instruments. A *maskil* of David, ^psalm-54-1
 
-2. when the Ziphites came and said to Saul, “David is hiding among us.” ^psalm-54-2
+2 when the Ziphites came and said to Saul, “David is hiding among us.” ^psalm-54-2
 
 ### I
 
-3. O God, by your name save me.<br>By your strength defend my cause. ^psalm-54-3
+3 O God, by your name save me.<br>By your strength defend my cause. ^psalm-54-3
 
-4. O God, hear my prayer.<br>Listen to the words of my mouth. ^psalm-54-4
+4 O God, hear my prayer.<br>Listen to the words of my mouth. ^psalm-54-4
 
-5. Strangers have risen against me;<br>the ruthless seek my life;<br>they do not keep God before them. ^psalm-54-5
+5 Strangers have risen against me;<br>the ruthless seek my life;<br>they do not keep God before them. ^psalm-54-5
 
 *Selah*
 
 ### II
 
-6. God is present as my helper;<br>the Lord sustains my life. ^psalm-54-6
+6 God is present as my helper;<br>the Lord sustains my life. ^psalm-54-6
 
-7. Turn back the evil upon my foes;<br>in your faithfulness, destroy them. ^psalm-54-7
+7 Turn back the evil upon my foes;<br>in your faithfulness, destroy them. ^psalm-54-7
 
-8. Then I will offer you generous sacrifice<br>and give thanks to your name, LORD, for it is good. ^psalm-54-8
+8 Then I will offer you generous sacrifice<br>and give thanks to your name, LORD, for it is good. ^psalm-54-8
 
-9. Because it has rescued me from every trouble,<br>and my eyes look down on my foes. ^psalm-54-9
+9 Because it has rescued me from every trouble,<br>and my eyes look down on my foes. ^psalm-54-9
 
 \* (Psalm 54) A lament in which the person under attack calls directly upon God for help ([Ps 54:3] – [5]). Refusing to despair, the psalmist hopes in God, who is active in history and just ([Ps 54:6] – [7]). The Psalm ends with a serene promise to return thanks ([Ps 54:8] – [9]).
 

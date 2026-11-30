@@ -24,203 +24,65 @@ description: Judges, Chapter 5
 
 1 On that day Deborah sang this song—and Barak, son of Abinoam: ^judges-05-1
 
-2 When uprising broke out in Israel, ^judges-05-2
+2 When uprising broke out in Israel,<br>when the people rallied for duty—bless the LORD! ^judges-05-2
 
-when the people rallied for duty—bless the LORD!
+3 Hear, O kings! Give ear, O princes!<br>I will sing, I will sing to the LORD,<br>I will make music to the LORD, the God of Israel. ^judges-05-3
 
-3 Hear, O kings! Give ear, O princes! ^judges-05-3
+4 LORD, when you went out from Seir,<br>when you marched from the plains of Edom,<br>The earth shook, the heavens poured,<br>the clouds poured rain, ^judges-05-4
 
-I will sing, I will sing to the LORD,
+5 The mountains streamed,<br>before the LORD, the One of Sinai,<br>before the LORD, the God of Israel. ^judges-05-5
 
-I will make music to the LORD, the God of Israel.
+6 In the days of Shamgar, son of Anath,<br>in the days of Jael, caravans ceased:<br>Those who traveled the roads<br>now traveled by roundabout paths. ^judges-05-6
 
-4 LORD, when you went out from Seir, ^judges-05-4
+7 Gone was freedom beyond the walls,<br>gone indeed from Israel.<br>When I, Deborah, arose,<br>when I arose, a mother in Israel. ^judges-05-7
 
-when you marched from the plains of Edom,
+8 New gods were their choice;<br>then war was at the gates.<br>No shield was to be found, no spear,<br>among forty thousand in Israel! ^judges-05-8
 
-The earth shook, the heavens poured,
+9 My heart is with the leaders of Israel,<br>with the dedicated ones of the people—bless the LORD; ^judges-05-9
 
-the clouds poured rain,
+10 Those who ride on white donkeys,<br>seated on saddle rugs,<br>and those who travel the road,<br>Sing of them ^judges-05-10
 
-5 The mountains streamed, ^judges-05-5
+11 to the sounds of musicians at the wells.<br>There they recount the just deeds of the LORD,<br>his just deeds bringing freedom to Israel. ^judges-05-11
 
-before the LORD, the One of Sinai,
+12 Awake, awake, Deborah!<br>Awake, awake, strike up a song!<br>Arise, Barak!<br>Take captive your captors, son of Abinoam! ^judges-05-12
 
-before the LORD, the God of Israel.
+13 Then down went Israel against the mighty,<br>the army of the LORD went down for him against the warriors. ^judges-05-13
 
-6 In the days of Shamgar, son of Anath, ^judges-05-6
+14 From Ephraim, their base in the valley;<br>behind you, Benjamin, among your troops.<br>From Machir came down commanders,<br>from Zebulun wielders of the marshal’s staff. ^judges-05-14
 
-in the days of Jael, caravans ceased:
+15 The princes of Issachar were with Deborah,<br>Issachar, faithful to Barak;<br>in the valley they followed at his heels.<br>Among the clans of Reuben<br>great were the searchings of heart! ^judges-05-15
 
-Those who traveled the roads
+16 Why did you stay beside your hearths<br>listening to the lowing of the herds?<br>Among the clans of Reuben<br>great were the searchings of heart! ^judges-05-16
 
-now traveled by roundabout paths.
+17 Gilead stayed beyond the Jordan;<br>Why did Dan spend his time in ships?<br>Asher remained along the shore,<br>he stayed in his havens. ^judges-05-17
 
-7 Gone was freedom beyond the walls, ^judges-05-7
+18 Zebulun was a people who defied death,<br>Naphtali, too, on the open heights! ^judges-05-18
 
-gone indeed from Israel.
+19 The kings came and fought;<br>then they fought, those kings of Canaan,<br>At Taanach by the waters of Megiddo;<br>no spoil of silver did they take. ^judges-05-19
 
-When I, Deborah, arose,
+20 From the heavens the stars fought;<br>from their courses they fought against Sisera. ^judges-05-20
 
-when I arose, a mother in Israel.
+21 The Wadi Kishon swept them away;<br>the wadi overwhelmed them, the Wadi Kishon.<br>Trample down the strong! ^judges-05-21
 
-8 New gods were their choice; ^judges-05-8
+22 Then the hoofs of the horses hammered,<br>the galloping, galloping of steeds. ^judges-05-22
 
-then war was at the gates.
+23 “Curse Meroz,” says the messenger of the LORD,<br>“curse, curse its inhabitants!<br>For they did not come when the LORD helped,<br>the help of the LORD against the warriors.” ^judges-05-23
 
-No shield was to be found, no spear,
+24 Most blessed of women is Jael,<br>the wife of Heber the Kenite,<br>blessed among tent-dwelling women! ^judges-05-24
 
-among forty thousand in Israel!
+25 He asked for water, she gave him milk,<br>in a princely bowl she brought him curds. ^judges-05-25
 
-9 My heart is with the leaders of Israel, ^judges-05-9
+26 With her hand she reached for the peg,<br>with her right hand, the workman’s hammer.<br>She hammered Sisera, crushed his head;<br>she smashed, pierced his temple. ^judges-05-26
 
-with the dedicated ones of the people—bless the LORD;
+27 At her feet he sank down, fell, lay still;<br>down at her feet he sank and fell;<br>where he sank down, there he fell, slain. ^judges-05-27
 
-10 Those who ride on white donkeys, ^judges-05-10
+28 From the window she looked down,<br>the mother of Sisera peered through the lattice:<br>“Why is his chariot so long in coming?<br>why are the hoofbeats of his chariots delayed?” ^judges-05-28
 
-seated on saddle rugs,
+29 The wisest of her princesses answers her;<br>she even replies to herself, ^judges-05-29
 
-and those who travel the road,
+30 “They must be dividing the spoil they took:<br>a slave woman or two for each man,<br>Spoil of dyed cloth for Sisera,<br>spoil of ornate dyed cloth,<br>a pair of ornate dyed cloths for my neck in the spoil.” ^judges-05-30
 
-Sing of them
-
-11 to the sounds of musicians at the wells. ^judges-05-11
-
-There they recount the just deeds of the LORD,
-
-his just deeds bringing freedom to Israel.
-
-12 Awake, awake, Deborah! ^judges-05-12
-
-Awake, awake, strike up a song!
-
-Arise, Barak!
-
-Take captive your captors, son of Abinoam!
-
-13 Then down went Israel against the mighty, ^judges-05-13
-
-the army of the LORD went down for him against the warriors.
-
-14 From Ephraim, their base in the valley; ^judges-05-14
-
-behind you, Benjamin, among your troops.
-
-From Machir came down commanders,
-
-from Zebulun wielders of the marshal’s staff.
-
-15 The princes of Issachar were with Deborah, ^judges-05-15
-
-Issachar, faithful to Barak;
-
-in the valley they followed at his heels.
-
-Among the clans of Reuben
-
-great were the searchings of heart!
-
-16 Why did you stay beside your hearths ^judges-05-16
-
-listening to the lowing of the herds?
-
-Among the clans of Reuben
-
-great were the searchings of heart!
-
-17 Gilead stayed beyond the Jordan; ^judges-05-17
-
-Why did Dan spend his time in ships?
-
-Asher remained along the shore,
-
-he stayed in his havens.
-
-18 Zebulun was a people who defied death, ^judges-05-18
-
-Naphtali, too, on the open heights!
-
-19 The kings came and fought; ^judges-05-19
-
-then they fought, those kings of Canaan,
-
-At Taanach by the waters of Megiddo;
-
-no spoil of silver did they take.
-
-20 From the heavens the stars fought; ^judges-05-20
-
-from their courses they fought against Sisera.
-
-21 The Wadi Kishon swept them away; ^judges-05-21
-
-the wadi overwhelmed them, the Wadi Kishon.
-
-Trample down the strong!
-
-22 Then the hoofs of the horses hammered, ^judges-05-22
-
-the galloping, galloping of steeds.
-
-23 “Curse Meroz,” says the messenger of the LORD, ^judges-05-23
-
-“curse, curse its inhabitants!
-
-For they did not come when the LORD helped,
-
-the help of the LORD against the warriors.”
-
-24 Most blessed of women is Jael, ^judges-05-24
-
-the wife of Heber the Kenite,
-
-blessed among tent-dwelling women!
-
-25 He asked for water, she gave him milk, ^judges-05-25
-
-in a princely bowl she brought him curds.
-
-26 With her hand she reached for the peg, ^judges-05-26
-
-with her right hand, the workman’s hammer.
-
-She hammered Sisera, crushed his head;
-
-she smashed, pierced his temple.
-
-27 At her feet he sank down, fell, lay still; ^judges-05-27
-
-down at her feet he sank and fell;
-
-where he sank down, there he fell, slain.
-
-28 From the window she looked down, ^judges-05-28
-
-the mother of Sisera peered through the lattice:
-
-“Why is his chariot so long in coming?
-
-why are the hoofbeats of his chariots delayed?”
-
-29 The wisest of her princesses answers her; ^judges-05-29
-
-she even replies to herself,
-
-30 “They must be dividing the spoil they took: ^judges-05-30
-
-a slave woman or two for each man,
-
-Spoil of dyed cloth for Sisera,
-
-spoil of ornate dyed cloth,
-
-a pair of ornate dyed cloths for my neck in the spoil.”
-
-31 So perish all your enemies, O LORD! ^judges-05-31
-
-But may those who love you be like the sun rising in its might!
-
-And the land was at rest for forty years.
+31 So perish all your enemies, O LORD!<br>But may those who love you be like the sun rising in its might!<br>And the land was at rest for forty years. ^judges-05-31
 
 \* (5:2] – [31) This canticle is an excellent example of early Hebrew poetry, even though some of its verses are now obscure.
 

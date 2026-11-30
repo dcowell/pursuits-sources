@@ -60,33 +60,13 @@ description: Daniel, Chapter 2
 
 19 During the night the mystery was revealed to Daniel in a vision, and he blessed the God of heaven: ^daniel-02-19
 
-20 “Blessed be the name of God forever and ever, ^daniel-02-20
+20 “Blessed be the name of God forever and ever,<br>for wisdom and power are his. ^daniel-02-20
 
-for wisdom and power are his.
+21 He causes the changes of the times and seasons,<br>establishes kings and deposes them.<br>He gives wisdom to the wise<br>and knowledge to those who understand. ^daniel-02-21
 
-21 He causes the changes of the times and seasons, ^daniel-02-21
+22 He reveals deep and hidden things<br>and knows what is in the darkness,<br>for the light dwells with him. ^daniel-02-22
 
-establishes kings and deposes them.
-
-He gives wisdom to the wise
-
-and knowledge to those who understand.
-
-22 He reveals deep and hidden things ^daniel-02-22
-
-and knows what is in the darkness,
-
-for the light dwells with him.
-
-23 To you, God of my ancestors, ^daniel-02-23
-
-I give thanks and praise,
-
-because you have given me wisdom and power.
-
-Now you have shown me what we asked of you,
-
-you have made known to us the king’s dream.”
+23 To you, God of my ancestors,<br>I give thanks and praise,<br>because you have given me wisdom and power.<br>Now you have shown me what we asked of you,<br>you have made known to us the king’s dream.” ^daniel-02-23
 
 24 So Daniel went to Arioch, whom the king had appointed to destroy the wise men of Babylon, and said to him, “Do not put the wise men of Babylon to death. Bring me before the king, and I will tell him the interpretation of the dream.” Arioch quickly brought Daniel to the king and said, ^daniel-02-24
 
@@ -94,9 +74,7 @@ you have made known to us the king’s dream.”
 
 26 The king asked Daniel, whose name was Belteshazzar, “Can you tell me the dream that I had and its meaning?” ^daniel-02-26
 
-27 In the king’s presence Daniel made this reply: ^daniel-02-27
-
-“The mystery about which the king has inquired, the wise men, enchanters, magicians, and diviners could not explain to the king.
+27 In the king’s presence Daniel made this reply:<br>“The mystery about which the king has inquired, the wise men, enchanters, magicians, and diviners could not explain to the king. ^daniel-02-27
 
 28 But there is a God in heaven who reveals mysteries, and he has shown King Nebuchadnezzar what is to happen in the last days; this was your dream, the visions you saw as you lay in bed. ^daniel-02-28
 

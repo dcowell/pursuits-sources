@@ -22,117 +22,41 @@ description: Isaiah, Chapter 3
 
 ### Judgment on Jerusalem and Judah
 
-1 The Lord, the LORD of hosts, ^isaiah-03-1
+1 The Lord, the LORD of hosts,<br>will take away from Jerusalem and from Judah<br>Support and staff—<br>all support of bread,<br>all support of water: ^isaiah-03-1
 
-will take away from Jerusalem and from Judah
+2 Hero and warrior,<br>judge and prophet, diviner and elder, ^isaiah-03-2
 
-Support and staff—
+3 The captain of fifty and the nobleman,<br>counselor, skilled magician, and expert charmer. ^isaiah-03-3
 
-all support of bread,
+4 I will place boys as their princes;<br>the fickle will govern them, ^isaiah-03-4
 
-all support of water:
+5 And the people will oppress one another,<br>yes, each one the neighbor.<br>The child will be insolent toward the elder,<br>and the base toward the honorable. ^isaiah-03-5
 
-2 Hero and warrior, ^isaiah-03-2
+6 When anyone seizes a brother<br>in their father’s house, saying,<br>“You have clothes! Be our ruler,<br>and take in hand this ruin!”— ^isaiah-03-6
 
-judge and prophet, diviner and elder,
+7 He will cry out in that day:<br>“I cannot be a healer,<br>when there is neither bread nor clothing in my own house!<br>You will not make me a ruler of the people!” ^isaiah-03-7
 
-3 The captain of fifty and the nobleman, ^isaiah-03-3
+8 Jerusalem has stumbled, Judah has fallen;<br>for their speech and deeds affront the LORD,<br>a provocation in the sight of his majesty. ^isaiah-03-8
 
-counselor, skilled magician, and expert charmer.
+9 Their very look bears witness against them;<br>they boast of their sin like Sodom,<br>They do not hide it.<br>Woe to them!<br>They deal out evil to themselves. ^isaiah-03-9
 
-4 I will place boys as their princes; ^isaiah-03-4
+10 Happy the just, for it will go well with them,<br>the fruit of their works they will eat. ^isaiah-03-10
 
-the fickle will govern them,
+11 Woe to the wicked! It will go ill with them,<br>with the work of their hands they will be repaid. ^isaiah-03-11
 
-5 And the people will oppress one another, ^isaiah-03-5
+12 My people—infants oppress them,<br>women rule over them!<br>My people, your leaders deceive you,<br>they confuse the paths you should follow. ^isaiah-03-12
 
-yes, each one the neighbor.
+13 The LORD rises to accuse,<br>stands to try his people. ^isaiah-03-13
 
-The child will be insolent toward the elder,
+14 The Lord enters into judgment<br>with the people’s elders and princes:<br>You, you who have devoured the vineyard;<br>the loot wrested from the poor is in your houses. ^isaiah-03-14
 
-and the base toward the honorable.
-
-6 When anyone seizes a brother ^isaiah-03-6
-
-in their father’s house, saying,
-
-“You have clothes! Be our ruler,
-
-and take in hand this ruin!”—
-
-7 He will cry out in that day: ^isaiah-03-7
-
-“I cannot be a healer,
-
-when there is neither bread nor clothing in my own house!
-
-You will not make me a ruler of the people!”
-
-8 Jerusalem has stumbled, Judah has fallen; ^isaiah-03-8
-
-for their speech and deeds affront the LORD,
-
-a provocation in the sight of his majesty.
-
-9 Their very look bears witness against them; ^isaiah-03-9
-
-they boast of their sin like Sodom,
-
-They do not hide it.
-
-Woe to them!
-
-They deal out evil to themselves.
-
-10 Happy the just, for it will go well with them, ^isaiah-03-10
-
-the fruit of their works they will eat.
-
-11 Woe to the wicked! It will go ill with them, ^isaiah-03-11
-
-with the work of their hands they will be repaid.
-
-12 My people—infants oppress them, ^isaiah-03-12
-
-women rule over them!
-
-My people, your leaders deceive you,
-
-they confuse the paths you should follow.
-
-13 The LORD rises to accuse, ^isaiah-03-13
-
-stands to try his people.
-
-14 The Lord enters into judgment ^isaiah-03-14
-
-with the people’s elders and princes:
-
-You, you who have devoured the vineyard;
-
-the loot wrested from the poor is in your houses.
-
-15 What do you mean by crushing my people, ^isaiah-03-15
-
-and grinding down the faces of the poor?
-
-says the Lord, the G OD of hosts.
+15 What do you mean by crushing my people,<br>and grinding down the faces of the poor?<br>says the Lord, the G OD of hosts. ^isaiah-03-15
 
 ### The Haughty Women of Zion
 
-16 The LORD said: ^isaiah-03-16
+16 The LORD said:<br>Because the daughters of Zion are haughty,<br>and walk with necks outstretched,<br>Ogling and mincing as they go,<br>their anklets tinkling with every step, ^isaiah-03-16
 
-Because the daughters of Zion are haughty,
-
-and walk with necks outstretched,
-
-Ogling and mincing as they go,
-
-their anklets tinkling with every step,
-
-17 The Lord shall cover the scalps of Zion’s daughters with scabs, ^isaiah-03-17
-
-and the LORD shall lay bare their heads.
+17 The Lord shall cover the scalps of Zion’s daughters with scabs,<br>and the LORD shall lay bare their heads. ^isaiah-03-17
 
 18 On that day the LORD will do away with the finery of the anklets, sunbursts, and crescents; ^isaiah-03-18
 
@@ -146,23 +70,11 @@ and the LORD shall lay bare their heads.
 
 23 the lace gowns, linen tunics, turbans, and shawls. ^isaiah-03-23
 
-24 Instead of perfume there will be stench, ^isaiah-03-24
+24 Instead of perfume there will be stench,<br>instead of a girdle, a rope,<br>And instead of elaborate coiffure, baldness;<br>instead of a rich gown, a sackcloth skirt.<br>Then, instead of beauty, shame. ^isaiah-03-24
 
-instead of a girdle, a rope,
+25 Your men will fall by the sword,<br>and your champions, in war; ^isaiah-03-25
 
-And instead of elaborate coiffure, baldness;
-
-instead of a rich gown, a sackcloth skirt.
-
-Then, instead of beauty, shame.
-
-25 Your men will fall by the sword, ^isaiah-03-25
-
-and your champions, in war;
-
-26 Her gates will lament and mourn, ^isaiah-03-26
-
-as the city sits desolate on the ground.
+26 Her gates will lament and mourn,<br>as the city sits desolate on the ground. ^isaiah-03-26
 
 \* (3:1] – [12) These verses suggest deportation, with resulting social upheaval, and thus may date to sometime after Ahaz submitted as vassal to Assyria. The deportation practiced by Assyria, as later by Babylon, exiled the leading elements of society, such as those named in vv. [2] – [3]; cf. [[2-kings-24|2 Kgs 24]]:12, [14] – [16] for a similar list of those exiled by the Babylonians. Denuding society of its leaders opens the way to near anarchy and a situation in which leadership is seized by or thrust upon those unqualified for it (vv. [5] – [7]). The situation has been provoked by sinfully inept leadership (vv. [4], [8] – [9], [12]). Some suggest that vv. [4] and [12] refer to Ahaz, who may have come to the throne at an early age. Verses [10] – [11] form a wisdom couplet that was inserted later.
 

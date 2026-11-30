@@ -20,111 +20,33 @@ description: Jeremiah, Chapter 12
 
 ## Chapter 12
 
-1 You would be in the right, O LORD, ^jeremiah-12-1
+1 You would be in the right, O LORD,<br>if I should dispute with you;<br>even so, I must lay out the case against you.<br>Why does the way of the wicked prosper,<br>why do all the treacherous live in contentment? ^jeremiah-12-1
 
-if I should dispute with you;
+2 You planted them; they have taken root,<br>they flourish and bear fruit as well.<br>You are upon their lips,<br>but far from their thoughts. ^jeremiah-12-2
 
-even so, I must lay out the case against you.
+3 LORD, you know me, you see me,<br>you have found that my heart is with you.<br>Pick them out like sheep for the butcher,<br>set them apart for the day of slaughter. ^jeremiah-12-3
 
-Why does the way of the wicked prosper,
+4 How long must the land mourn,<br>the grass of the whole countryside wither?<br>Because of the wickedness of those who dwell in it<br>beasts and birds disappear,<br>for they say, “God does not care about our future.” ^jeremiah-12-4
 
-why do all the treacherous live in contentment?
-
-2 You planted them; they have taken root, ^jeremiah-12-2
-
-they flourish and bear fruit as well.
-
-You are upon their lips,
-
-but far from their thoughts.
-
-3 LORD, you know me, you see me, ^jeremiah-12-3
-
-you have found that my heart is with you.
-
-Pick them out like sheep for the butcher,
-
-set them apart for the day of slaughter.
-
-4 How long must the land mourn, ^jeremiah-12-4
-
-the grass of the whole countryside wither?
-
-Because of the wickedness of those who dwell in it
-
-beasts and birds disappear,
-
-for they say, “God does not care about our future.”
-
-5 If running against men has wearied you, ^jeremiah-12-5
-
-how will you race against horses?
-
-And if you are safe only on a level stretch,
-
-what will you do in the jungle of the Jordan?
+5 If running against men has wearied you,<br>how will you race against horses?<br>And if you are safe only on a level stretch,<br>what will you do in the jungle of the Jordan? ^jeremiah-12-5
 
 6 Your kindred and your father’s house, even they betray you; they have recruited a force against you. Do not believe them, even when they speak fair words to you. ^jeremiah-12-6
 
 ### The Lord’s Complaint
 
-7 I have abandoned my house, ^jeremiah-12-7
+7 I have abandoned my house,<br>cast off my heritage;<br>The beloved of my soul I have delivered<br>into the hand of her foes. ^jeremiah-12-7
 
-cast off my heritage;
+8 My heritage has become for me<br>like a lion in the thicket;<br>She has raised her voice against me,<br>therefore she has incurred my hatred. ^jeremiah-12-8
 
-The beloved of my soul I have delivered
+9 My heritage is a prey for hyenas,<br>is surrounded by vultures;<br>Come, gather together, all you wild animals,<br>come and eat! ^jeremiah-12-9
 
-into the hand of her foes.
+10 Many shepherds have ravaged my vineyard,<br>have trampled down my heritage;<br>My delightful portion they have turned<br>into a desert waste. ^jeremiah-12-10
 
-8 My heritage has become for me ^jeremiah-12-8
+11 They have made it a mournful waste,<br>desolate before me,<br>Desolate, the whole land,<br>because no one takes it to heart. ^jeremiah-12-11
 
-like a lion in the thicket;
+12 Upon every height in the wilderness<br>marauders have appeared.<br>The LORD has a sword that consumes<br>the land from end to end:<br>no peace for any living thing. ^jeremiah-12-12
 
-She has raised her voice against me,
-
-therefore she has incurred my hatred.
-
-9 My heritage is a prey for hyenas, ^jeremiah-12-9
-
-is surrounded by vultures;
-
-Come, gather together, all you wild animals,
-
-come and eat!
-
-10 Many shepherds have ravaged my vineyard, ^jeremiah-12-10
-
-have trampled down my heritage;
-
-My delightful portion they have turned
-
-into a desert waste.
-
-11 They have made it a mournful waste, ^jeremiah-12-11
-
-desolate before me,
-
-Desolate, the whole land,
-
-because no one takes it to heart.
-
-12 Upon every height in the wilderness ^jeremiah-12-12
-
-marauders have appeared.
-
-The LORD has a sword that consumes
-
-the land from end to end:
-
-no peace for any living thing.
-
-13 They have sown wheat and reaped thorns, ^jeremiah-12-13
-
-they have tired themselves out for no purpose;
-
-They are shamed by their harvest,
-
-the burning anger of the LORD.
+13 They have sown wheat and reaped thorns,<br>they have tired themselves out for no purpose;<br>They are shamed by their harvest,<br>the burning anger of the LORD. ^jeremiah-12-13
 
 **Judah’s Neighbors.**
 

@@ -72,7 +72,7 @@ description: 2 Maccabees, Chapter
 
 24 By the might of your arm may those be struck down who have blasphemously come against your holy people!” With these words he ended his prayer. ^2-maccabees-15-24
 
-25 Nicanor and his troops advanced to the sound of trumpets and battle songs.  ^2-maccabees-15-25
+25 Nicanor and his troops advanced to the sound of trumpets and battle songs. ^2-maccabees-15-25
 
 26 But Judas and his troops met the enemy with supplication and prayers. ^2-maccabees-15-26
 

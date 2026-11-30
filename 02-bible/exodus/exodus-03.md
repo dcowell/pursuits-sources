@@ -50,11 +50,7 @@ description: Exodus, Chapter 3
 
 14 God replied to Moses: I am who I am. Then he added: This is what you will tell the Israelites: I AM has sent me to you. ^exodus-03-14
 
-15 God spoke further to Moses: This is what you will say to the Israelites: The LORD, the God of your ancestors, the God of [[abraham|Abraham]], the God of Isaac, and the God of Jacob, has sent me to you. ^exodus-03-15
-
-This is my name forever;
-
-this is my title for all generations.
+15 God spoke further to Moses: This is what you will say to the Israelites: The LORD, the God of your ancestors, the God of [[abraham|Abraham]], the God of Isaac, and the God of Jacob, has sent me to you.<br>This is my name forever;<br>this is my title for all generations. ^exodus-03-15
 
 16 Go and gather the elders of the Israelites, and tell them, The LORD, the God of your ancestors, the God of [[abraham|Abraham]], Isaac, and Jacob, has appeared to me and said: I have observed you and what is being done to you in Egypt; ^exodus-03-16
 

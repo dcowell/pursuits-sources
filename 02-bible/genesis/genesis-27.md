@@ -79,33 +79,11 @@ bible_chapter: "27"
 
 26 Finally his father Isaac said to him, “Come closer, my son, and kiss me.” ^genesis-27-26
 
-27 As Jacob went up to kiss him, Isaac smelled the fragrance of his clothes. With that, he blessed him, saying, ^genesis-27-27
+27 As Jacob went up to kiss him, Isaac smelled the fragrance of his clothes. With that, he blessed him, saying,<br>“Ah, the fragrance of my son<br>is like the fragrance of a field<br>that the LORD has blessed! ^genesis-27-27
 
-“Ah, the fragrance of my son
+28 May God give to you<br>of the dew of the heavens<br>And of the fertility of the earth<br>abundance of grain and wine. ^genesis-27-28
 
-is like the fragrance of a field
-
-that the LORD has blessed!
-
-28 May God give to you ^genesis-27-28
-
-of the dew of the heavens
-
-And of the fertility of the earth
-
-abundance of grain and wine.
-
-29 May peoples serve you, ^genesis-27-29
-
-and nations bow down to you;
-
-Be master of your brothers,
-
-and may your mother’s sons bow down to you.
-
-Cursed be those who curse you,
-
-and blessed be those who bless you.”
+29 May peoples serve you,<br>and nations bow down to you;<br>Be master of your brothers,<br>and may your mother’s sons bow down to you.<br>Cursed be those who curse you,<br>and blessed be those who bless you.” ^genesis-27-29
 
 30 Jacob had scarcely left his father after Isaac had finished blessing him, when his brother Esau came back from his hunt. ^genesis-27-30
 
@@ -125,21 +103,9 @@ and blessed be those who bless you.”
 
 38 But Esau said to his father, “Have you only one blessing, father? Bless me too, father!” and Esau wept aloud. ^genesis-27-38
 
-39 His father Isaac said in response: ^genesis-27-39
+39 His father Isaac said in response:<br>“See, far from the fertile earth<br>will be your dwelling;<br>far from the dew of the heavens above! ^genesis-27-39
 
-“See, far from the fertile earth
-
-will be your dwelling;
-
-far from the dew of the heavens above!
-
-40 By your sword you will live, ^genesis-27-40
-
-and your brother you will serve;
-
-But when you become restless,
-
-you will throw off his yoke from your neck.”
+40 By your sword you will live,<br>and your brother you will serve;<br>But when you become restless,<br>you will throw off his yoke from your neck.” ^genesis-27-40
 
 41 Esau bore a grudge against Jacob because of the blessing his father had given him. Esau said to himself, “Let the time of mourning for my father come, so that I may kill my brother Jacob.” ^genesis-27-41
 

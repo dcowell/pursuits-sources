@@ -24,101 +24,47 @@ description: Job, Chapter 16
 
 1 Then Job answered and said: ^job-16-1
 
-2 I have heard this sort of thing many times. ^job-16-2
+2 I have heard this sort of thing many times.<br>Troublesome comforters, all of you! ^job-16-2
 
-Troublesome comforters, all of you!
+3 Is there no end to windy words?<br>What sickness makes you rattle on? ^job-16-3
 
-3 Is there no end to windy words? ^job-16-3
+4 I also could talk as you do,<br>were you in my place.<br>I could declaim over you,<br>or wag my head at you; ^job-16-4
 
-What sickness makes you rattle on?
+5 I could strengthen you with talk,<br>with mere chatter give relief. ^job-16-5
 
-4 I also could talk as you do, ^job-16-4
+6 If I speak, my pain is not relieved;<br>if I stop speaking, nothing changes. ^job-16-6
 
-were you in my place.
+7 But now he has exhausted me;<br>you have stunned all my companions. ^job-16-7
 
-I could declaim over you,
+8 You have shriveled me up; it is a witness,<br>my gauntness rises up to testify against me; ^job-16-8
 
-or wag my head at you;
+9 His wrath tears and assails me,<br>he gnashes his teeth against me;<br>My enemy looks daggers at me. ^job-16-9
 
-5 I could strengthen you with talk, ^job-16-5
+10 They gape at me with their mouths;<br>They strike me on the cheek with insults;<br>they are all enlisted against me. ^job-16-10
 
-with mere chatter give relief.
+11 God has given me over to the impious;<br>into the hands of the wicked he has cast me. ^job-16-11
 
-6 If I speak, my pain is not relieved; ^job-16-6
+12 I was in peace, but he dislodged me,<br>seized me by the neck, dashed me to pieces.<br>He has set me up for a target; ^job-16-12
 
-if I stop speaking, nothing changes.
+13 his arrows strike me from all directions.<br>He pierces my sides without mercy,<br>pours out my gall upon the ground. ^job-16-13
 
-7 But now he has exhausted me; ^job-16-7
+14 He pierces me, thrust upon thrust,<br>rushes at me like a warrior. ^job-16-14
 
-you have stunned all my companions.
+15 I have sewn sackcloth on my skin,<br>laid my horn low in the dust. ^job-16-15
 
-8 You have shriveled me up; it is a witness, ^job-16-8
+16 My face is inflamed with weeping,<br>darkness covers my eyes, ^job-16-16
 
-my gauntness rises up to testify against me;
+17 Although my hands are free from violence,<br>and my prayer sincere. ^job-16-17
 
-9 His wrath tears and assails me, ^job-16-9
+18 O earth, do not cover my blood,<br>nor let my outcry come to rest! ^job-16-18
 
-he gnashes his teeth against me;
+19 Even now my witness is in heaven,<br>my advocate is on high. ^job-16-19
 
-My enemy looks daggers at me.
+20 My friends it is who wrong me;<br>before God my eyes shed tears, ^job-16-20
 
-10 They gape at me with their mouths; ^job-16-10
+21 That justice may be done for a mortal with God:<br>as for a man with his neighbor. ^job-16-21
 
-They strike me on the cheek with insults;
-
-they are all enlisted against me.
-
-11 God has given me over to the impious; ^job-16-11
-
-into the hands of the wicked he has cast me.
-
-12 I was in peace, but he dislodged me, ^job-16-12
-
-seized me by the neck, dashed me to pieces.
-
-He has set me up for a target;
-
-13 his arrows strike me from all directions. ^job-16-13
-
-He pierces my sides without mercy,
-
-pours out my gall upon the ground.
-
-14 He pierces me, thrust upon thrust, ^job-16-14
-
-rushes at me like a warrior.
-
-15 I have sewn sackcloth on my skin, ^job-16-15
-
-laid my horn low in the dust.
-
-16 My face is inflamed with weeping, ^job-16-16
-
-darkness covers my eyes,
-
-17 Although my hands are free from violence, ^job-16-17
-
-and my prayer sincere.
-
-18 O earth, do not cover my blood, ^job-16-18
-
-nor let my outcry come to rest!
-
-19 Even now my witness is in heaven, ^job-16-19
-
-my advocate is on high.
-
-20 My friends it is who wrong me; ^job-16-20
-
-before God my eyes shed tears,
-
-21 That justice may be done for a mortal with God: ^job-16-21
-
-as for a man with his neighbor.
-
-22 For my years are numbered, ^job-16-22
-
-and I go the road of no return.
+22 For my years are numbered,<br>and I go the road of no return. ^job-16-22
 
 \* (16:8) You: God. Job then describes in vv. [9] – [17] the savage treatment that he has received from God.
 

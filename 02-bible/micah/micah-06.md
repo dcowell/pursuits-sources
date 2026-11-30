@@ -20,63 +20,21 @@ description: Micah, Chapter 6
 
 ## Chapter 6
 
-1 Hear, then, what the LORD says: ^micah-06-1
+1 Hear, then, what the LORD says:<br>Arise, plead your case before the mountains,<br>and let the hills hear your voice! ^micah-06-1
 
-Arise, plead your case before the mountains,
+2 Hear, O mountains, the LORD’s case,<br>pay attention, O foundations of the earth!<br>For the LORD has a case against his people;<br>he enters into trial with Israel. ^micah-06-2
 
-and let the hills hear your voice!
+3 My people, what have I done to you?<br>how have I wearied you? Answer me! ^micah-06-3
 
-2 Hear, O mountains, the LORD’s case, ^micah-06-2
+4 I brought you up from the land of Egypt,<br>from the place of slavery I ransomed you;<br>And I sent before you Moses,<br>Aaron, and Miriam. ^micah-06-4
 
-pay attention, O foundations of the earth!
+5 My people, remember what Moab’s King Balak planned,<br>and how Balaam, the son of Beor, answered him.<br>Recall the passage from Shittim to Gilgal,<br>that you may know the just deeds of the LORD. ^micah-06-5
 
-For the LORD has a case against his people;
+6 With what shall I come before the LORD,<br>and bow before God most high?<br>Shall I come before him with burnt offerings,<br>with calves a year old? ^micah-06-6
 
-he enters into trial with Israel.
+7 Will the LORD be pleased with thousands of rams,<br>with myriad streams of oil?<br>Shall I give my firstborn for my crime,<br>the fruit of my body for the sin of my soul? ^micah-06-7
 
-3 My people, what have I done to you? ^micah-06-3
-
-how have I wearied you? Answer me!
-
-4 I brought you up from the land of Egypt, ^micah-06-4
-
-from the place of slavery I ransomed you;
-
-And I sent before you Moses,
-
-Aaron, and Miriam.
-
-5 My people, remember what Moab’s King Balak planned, ^micah-06-5
-
-and how Balaam, the son of Beor, answered him.
-
-Recall the passage from Shittim to Gilgal,
-
-that you may know the just deeds of the LORD.
-
-6 With what shall I come before the LORD, ^micah-06-6
-
-and bow before God most high?
-
-Shall I come before him with burnt offerings,
-
-with calves a year old?
-
-7 Will the LORD be pleased with thousands of rams, ^micah-06-7
-
-with myriad streams of oil?
-
-Shall I give my firstborn for my crime,
-
-the fruit of my body for the sin of my soul?
-
-8 You have been told, O mortal, what is good, ^micah-06-8
-
-and what the LORD requires of you:
-
-Only to do justice and to love goodness,
-
-and to walk humbly with your God.
+8 You have been told, O mortal, what is good,<br>and what the LORD requires of you:<br>Only to do justice and to love goodness,<br>and to walk humbly with your God. ^micah-06-8
 
 9 The LORD cries aloud to the city ^micah-06-9
 
@@ -84,49 +42,19 @@ and to walk humbly with your God.
 
 Hear, O tribe and city assembly,
 
-10 Am I to bear criminal hoarding ^micah-06-10
+10 Am I to bear criminal hoarding<br>and the accursed short ephah? ^micah-06-10
 
-and the accursed short ephah?
+11 Shall I acquit crooked scales,<br>bags of false weights? ^micah-06-11
 
-11 Shall I acquit crooked scales, ^micah-06-11
+12 You whose wealthy are full of violence,<br>whose inhabitants speak falsehood<br>with deceitful tongues in their mouths! ^micah-06-12
 
-bags of false weights?
+13 I have begun to strike you<br>with devastation because of your sins. ^micah-06-13
 
-12 You whose wealthy are full of violence, ^micah-06-12
+14 You shall eat, without being satisfied,<br>food that will leave you empty;<br>What you acquire, you cannot save;<br>what you do save, I will deliver up to the sword. ^micah-06-14
 
-whose inhabitants speak falsehood
+15 You shall sow, yet not reap,<br>tread out the olive, yet pour no oil,<br>crush the grapes, yet drink no wine. ^micah-06-15
 
-with deceitful tongues in their mouths!
-
-13 I have begun to strike you ^micah-06-13
-
-with devastation because of your sins.
-
-14 You shall eat, without being satisfied, ^micah-06-14
-
-food that will leave you empty;
-
-What you acquire, you cannot save;
-
-what you do save, I will deliver up to the sword.
-
-15 You shall sow, yet not reap, ^micah-06-15
-
-tread out the olive, yet pour no oil,
-
-crush the grapes, yet drink no wine.
-
-16 You have kept the decrees of Omri, ^micah-06-16
-
-and all the works of the house of Ahab,
-
-and you have walked in their counsels;
-
-Therefore I will deliver you up to ruin,
-
-and your citizens to derision;
-
-and you shall bear the reproach of the nations.
+16 You have kept the decrees of Omri,<br>and all the works of the house of Ahab,<br>and you have walked in their counsels;<br>Therefore I will deliver you up to ruin,<br>and your citizens to derision;<br>and you shall bear the reproach of the nations. ^micah-06-16
 
 \* (6:1] – [5) The Lord, through the prophet, initiates a legal case against the people. The initial calls (vv. [1] – [2]) signal the beginning of a trial, and the proclamation that the Lord intends to enter into a legal dispute with Israel. One would expect accusations to follow such an introduction, but instead the Lord speaks in self-defense, reciting mighty acts done in behalf of Israel (vv. [3] – [5]).
 

@@ -20,129 +20,67 @@ description: Proverbs, Chapter 21
 
 ## Chapter 21
 
-1 A king’s heart is channeled water in the hand of the LORD; ^proverbs-21-1
+1 A king’s heart is channeled water in the hand of the LORD;<br>God directs it where he pleases. ^proverbs-21-1
 
-God directs it where he pleases.
+2 All your ways may be straight in your own eyes,<br>but it is the LORD who weighs hearts. ^proverbs-21-2
 
-2 All your ways may be straight in your own eyes, ^proverbs-21-2
+3 To do what is right and just<br>is more acceptable to the LORD than sacrifice. ^proverbs-21-3
 
-but it is the LORD who weighs hearts.
+4 Haughty eyes and a proud heart—<br>the lamp of the wicked will fail. ^proverbs-21-4
 
-3 To do what is right and just ^proverbs-21-3
+5 The plans of the diligent end in profit,<br>but those of the hasty end in loss. ^proverbs-21-5
 
-is more acceptable to the LORD than sacrifice.
+6 Trying to get rich by lying<br>is chasing a bubble over deadly snares. ^proverbs-21-6
 
-4 Haughty eyes and a proud heart— ^proverbs-21-4
+7 The violence of the wicked will sweep them away,<br>because they refuse to do what is right. ^proverbs-21-7
 
-the lamp of the wicked will fail.
+8 One’s path may be winding and unfamiliar,<br>but one’s conduct is blameless and right. ^proverbs-21-8
 
-5 The plans of the diligent end in profit, ^proverbs-21-5
+9 It is better to dwell in a corner of the housetop<br>than in a mansion with a quarrelsome woman. ^proverbs-21-9
 
-but those of the hasty end in loss.
+10 The soul of the wicked desires evil;<br>their neighbor finds no pity in their eyes. ^proverbs-21-10
 
-6 Trying to get rich by lying ^proverbs-21-6
+11 When scoffers are punished the naive become wise;<br>when the wise succeed, they gain knowledge. ^proverbs-21-11
 
-is chasing a bubble over deadly snares.
+12 The Righteous One appraises the house of the wicked,<br>bringing down the wicked to ruin. ^proverbs-21-12
 
-7 The violence of the wicked will sweep them away, ^proverbs-21-7
+13 Those who shut their ears to the cry of the poor<br>will themselves call out and not be answered. ^proverbs-21-13
 
-because they refuse to do what is right.
+14 A secret gift allays anger,<br>and a present concealed, violent wrath. ^proverbs-21-14
 
-8 One’s path may be winding and unfamiliar, ^proverbs-21-8
+15 When justice is done it is a joy for the just,<br>downfall for evildoers. ^proverbs-21-15
 
-but one’s conduct is blameless and right.
+16 Whoever strays from the way of good sense<br>will abide in the assembly of the shades. ^proverbs-21-16
 
-9 It is better to dwell in a corner of the housetop ^proverbs-21-9
+17 The lover of pleasure will suffer want;<br>the lover of wine and perfume will never be rich. ^proverbs-21-17
 
-than in a mansion with a quarrelsome woman.
+18 The wicked serve as ransom for the just,<br>and the faithless for the upright. ^proverbs-21-18
 
-10 The soul of the wicked desires evil; ^proverbs-21-10
+19 It is better to dwell in a wilderness<br>than with a quarrelsome wife and trouble. ^proverbs-21-19
 
-their neighbor finds no pity in their eyes.
+20 Precious treasure and oil are in the house of the wise,<br>but the fool consumes them. ^proverbs-21-20
 
-11 When scoffers are punished the naive become wise; ^proverbs-21-11
+21 Whoever pursues justice and kindness<br>will find life and honor. ^proverbs-21-21
 
-when the wise succeed, they gain knowledge.
+22 The wise person storms the city of the mighty,<br>and overthrows the stronghold in which they trust. ^proverbs-21-22
 
-12 The Righteous One appraises the house of the wicked, ^proverbs-21-12
+23 Those who guard mouth and tongue<br>guard themselves from trouble. ^proverbs-21-23
 
-bringing down the wicked to ruin.
+24 Proud, boastful—scoffer is the name:<br>those who act with overbearing pride. ^proverbs-21-24
 
-13 Those who shut their ears to the cry of the poor ^proverbs-21-13
+25 The desire of sluggards will slay them,<br>for their hands refuse to work. ^proverbs-21-25
 
-will themselves call out and not be answered.
+26 Some are consumed with avarice all the day,<br>but the just give unsparingly. ^proverbs-21-26
 
-14 A secret gift allays anger, ^proverbs-21-14
+27 The sacrifice of the wicked is an abomination,<br>the more so when they offer it with bad intent. ^proverbs-21-27
 
-and a present concealed, violent wrath.
+28 The false witness will perish,<br>but one who listens will give lasting testimony. ^proverbs-21-28
 
-15 When justice is done it is a joy for the just, ^proverbs-21-15
+29 The face of the wicked hardens,<br>but the upright maintains a straight course. ^proverbs-21-29
 
-downfall for evildoers.
+30 No wisdom, no understanding,<br>no counsel prevail against the LORD. ^proverbs-21-30
 
-16 Whoever strays from the way of good sense ^proverbs-21-16
-
-will abide in the assembly of the shades.
-
-17 The lover of pleasure will suffer want; ^proverbs-21-17
-
-the lover of wine and perfume will never be rich.
-
-18 The wicked serve as ransom for the just, ^proverbs-21-18
-
-and the faithless for the upright.
-
-19 It is better to dwell in a wilderness ^proverbs-21-19
-
-than with a quarrelsome wife and trouble.
-
-20 Precious treasure and oil are in the house of the wise, ^proverbs-21-20
-
-but the fool consumes them.
-
-21 Whoever pursues justice and kindness ^proverbs-21-21
-
-will find life and honor.
-
-22 The wise person storms the city of the mighty, ^proverbs-21-22
-
-and overthrows the stronghold in which they trust.
-
-23 Those who guard mouth and tongue ^proverbs-21-23
-
-guard themselves from trouble.
-
-24 Proud, boastful—scoffer is the name: ^proverbs-21-24
-
-those who act with overbearing pride.
-
-25 The desire of sluggards will slay them, ^proverbs-21-25
-
-for their hands refuse to work.
-
-26 Some are consumed with avarice all the day, ^proverbs-21-26
-
-but the just give unsparingly.
-
-27 The sacrifice of the wicked is an abomination, ^proverbs-21-27
-
-the more so when they offer it with bad intent.
-
-28 The false witness will perish, ^proverbs-21-28
-
-but one who listens will give lasting testimony.
-
-29 The face of the wicked hardens, ^proverbs-21-29
-
-but the upright maintains a straight course.
-
-30 No wisdom, no understanding, ^proverbs-21-30
-
-no counsel prevail against the LORD.
-
-31 The horse is equipped for the day of battle, ^proverbs-21-31
-
-but victory is the LORD’s.
+31 The horse is equipped for the day of battle,<br>but victory is the LORD’s. ^proverbs-21-31
 
 \* (21:1) “Channeled water” in [Is 32:2] and [Prv 5:16] is water that fertilizes arid land. It takes great skill to direct water, whether it be water to fertilize fields or cosmic floods harnessed at creation, for water is powerful and seems to have a mind of its own. It also requires great skill to direct the heart of a king, for it is inscrutable and beyond ordinary human control.
 

@@ -52,21 +52,9 @@ description: Ruth, Chapter 1
 
 15 “See now,” she said, “your sister-in-law has gone back to her people and her god. Go back after your sister-in-law!” ^ruth-01-15
 
-16 But Ruth said, “Do not press me to go back and abandon you! ^ruth-01-16
+16 But Ruth said, “Do not press me to go back and abandon you!<br>Wherever you go I will go,<br>wherever you lodge I will lodge.<br>Your people shall be my people<br>and your God, my God. ^ruth-01-16
 
-Wherever you go I will go,
-
-wherever you lodge I will lodge.
-
-Your people shall be my people
-
-and your God, my God.
-
-17 Where you die I will die, ^ruth-01-17
-
-and there be buried.
-
-May the LORD do thus to me, and more, if even death separates me from you!”
+17 Where you die I will die,<br>and there be buried.<br>May the LORD do thus to me, and more, if even death separates me from you!” ^ruth-01-17
 
 18 Naomi then ceased to urge her, for she saw she was determined to go with her. ^ruth-01-18
 

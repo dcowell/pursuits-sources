@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 117
 url: https://bible.usccb.org/bible/psalms/117
 aliases:
- - Psalm 117
- - psalm-117
+  - Psalm 117
+  - psalm-117
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,9 +20,9 @@ description: Psalms, Psalm 117
 
 ## The Nations Called to Praise
 
-1. Praise the LORD, all you nations!<br>Extol him, all you peoples! ^psalm-117-1
+1 Praise the LORD, all you nations!<br>Extol him, all you peoples! ^psalm-117-1
 
-2. His mercy for us is strong;<br>the faithfulness of the LORD is forever.<br>Hallelujah! ^psalm-117-2
+2 His mercy for us is strong;<br>the faithfulness of the LORD is forever.<br>Hallelujah! ^psalm-117-2
 
 \* (Psalm 117) This shortest of hymns calls on the nations to acknowledge God’s supremacy. The supremacy of Israel’s God has been demonstrated to them by the people’s secure existence, which is owed entirely to God’s gracious fidelity.
 

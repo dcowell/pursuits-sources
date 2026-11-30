@@ -26,27 +26,9 @@ description: Revelation, Chapter 15
 
 2 Then I saw something like a sea of glass mingled with fire. On the sea of glass were standing those who had won the victory over the beast and its image and the number that signified its name. They were holding God’s harps, ^revelation-15-2
 
-3 and they sang the song of Moses, the servant of God, and the song of the Lamb: ^revelation-15-3
+3 and they sang the song of Moses, the servant of God, and the song of the Lamb:<br>“Great and wonderful are your works,<br>Lord God almighty.<br>Just and true are your ways,<br>O king of the nations. ^revelation-15-3
 
-“Great and wonderful are your works,
-
-Lord God almighty.
-
-Just and true are your ways,
-
-O king of the nations.
-
-4 Who will not fear you, Lord, ^revelation-15-4
-
-or glorify your name?
-
-For you alone are holy.
-
-All the nations will come
-
-and worship before you,
-
-for your righteous acts have been revealed.”
+4 Who will not fear you, Lord,<br>or glorify your name?<br>For you alone are holy.<br>All the nations will come<br>and worship before you,<br>for your righteous acts have been revealed.” ^revelation-15-4
 
 5 After this I had another vision. The temple that is the heavenly tent of testimony opened, ^revelation-15-5
 

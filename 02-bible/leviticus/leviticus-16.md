@@ -66,9 +66,7 @@ description: Leviticus, Chapter 16
 
 21 Laying both hands on its head, he shall confess over it all the iniquities of the Israelites and their trespasses, including all their sins, and so put them on the goat’s head. He shall then have it led into the wilderness by an attendant. ^leviticus-16-21
 
-22 The goat will carry off all their iniquities to an isolated region. ^leviticus-16-22
-
-When the goat is dispatched into the wilderness,
+22 The goat will carry off all their iniquities to an isolated region.<br>When the goat is dispatched into the wilderness, ^leviticus-16-22
 
 23 Aaron shall go into the tent of meeting, strip off the linen vestments he had put on when he entered the inner sanctuary, and leave them in the tent of meeting. ^leviticus-16-23
 

@@ -26,15 +26,7 @@ description: 2 Kings, Chapter 19
 
 2 He sent Eliakim, the master of the palace, Shebnah the scribe, and the elders of the priests, covered with sackcloth, to tell the prophet Isaiah, son of Amoz, ^2-kings-19-2
 
-3 “Thus says Hezekiah: ^2-kings-19-3
-
-A day of distress and rebuke,
-
-a day of disgrace is this day!
-
-Children are due to come forth,
-
-but the strength to give birth is lacking.
+3 “Thus says Hezekiah:<br>A day of distress and rebuke,<br>a day of disgrace is this day!<br>Children are due to come forth,<br>but the strength to give birth is lacking. ^2-kings-19-3
 
 4 Perhaps the LORD, your God, will hear all the words of the commander, whom his lord, the king of Assyria, sent to taunt the living God, and will rebuke him for the words which the LORD, your God, has heard. So lift up a prayer for the remnant that is here.” ^2-kings-19-4
 
@@ -72,131 +64,33 @@ but the strength to give birth is lacking.
 
 20 Then Isaiah, son of Amoz, sent this message to Hezekiah: “Thus says the LORD, the God of Israel, to whom you have prayed concerning Sennacherib, king of Assyria: I have listened! ^2-kings-19-20
 
-21 This is the word the LORD has spoken concerning him: ^2-kings-19-21
+21 This is the word the LORD has spoken concerning him:<br>She despises you, laughs you to scorn,<br>the virgin daughter Zion!<br>Behind you she wags her head,<br>daughter Jerusalem. ^2-kings-19-21
 
-She despises you, laughs you to scorn,
+22 Whom have you insulted and blasphemed,<br>at whom have you raised your voice<br>And lifted up your eyes on high?<br>At the Holy One of Israel! ^2-kings-19-22
 
-the virgin daughter Zion!
+23 Through the mouths of your messengers<br>you insulted the Lord when you said,<br>‘With my many chariots I went up<br>to the tops of the peaks,<br>to the recesses of Lebanon,<br>To cut down its lofty cedars,<br>its choice cypresses;<br>I reached to the farthest shelter,<br>the forest ranges. ^2-kings-19-23
 
-Behind you she wags her head,
+24 I myself dug wells<br>and drank foreign waters,<br>Drying up all the rivers of Egypt<br>beneath the soles of my feet.’ ^2-kings-19-24
 
-daughter Jerusalem.
+25 “Have you not heard?<br>A long time ago I prepared it,<br>from days of old I planned it.<br>Now I have brought it about:<br>You are here to reduce<br>fortified cities to heaps of ruins, ^2-kings-19-25
 
-22 Whom have you insulted and blasphemed, ^2-kings-19-22
+26 Their people powerless,<br>dismayed and distraught.<br>They are plants of the field,<br>green growth,<br>thatch on the rooftops,<br>Grain scorched by the east wind. ^2-kings-19-26
 
-at whom have you raised your voice
+27 I know when you stand or sit,<br>when you come or go<br>and how you rage against me. ^2-kings-19-27
 
-And lifted up your eyes on high?
+28 Because you rage against me,<br>and your smugness has reached my ears,<br>I will put my hook in your nose<br>and my bit in your mouth,<br>And make you leave by the way you came. ^2-kings-19-28
 
-At the Holy One of Israel!
+29 “This shall be a sign for you:<br>This year you shall eat the aftergrowth,<br>next year, what grows of itself;<br>But in the third year, sow and reap,<br>plant vineyards and eat their fruit! ^2-kings-19-29
 
-23 Through the mouths of your messengers ^2-kings-19-23
+30 The remaining survivors of the house of Judah<br>shall again strike root below<br>and bear fruit above. ^2-kings-19-30
 
-you insulted the Lord when you said,
+31 For out of Jerusalem shall come a remnant,<br>and from Mount Zion, survivors.<br>The zeal of the LORD of hosts shall do this. ^2-kings-19-31
 
-‘With my many chariots I went up
+32 “Therefore, thus says the LORD about the king:<br>He shall not come as far as this city,<br>nor shoot there an arrow,<br>nor confront it with a shield,<br>Nor cast up a siege-work against it. ^2-kings-19-32
 
-to the tops of the peaks,
+33 By the way he came he shall leave,<br>never coming as far as this city,<br>oracle of the LORD. ^2-kings-19-33
 
-to the recesses of Lebanon,
-
-To cut down its lofty cedars,
-
-its choice cypresses;
-
-I reached to the farthest shelter,
-
-the forest ranges.
-
-24 I myself dug wells ^2-kings-19-24
-
-and drank foreign waters,
-
-Drying up all the rivers of Egypt
-
-beneath the soles of my feet.’
-
-25 “Have you not heard? ^2-kings-19-25
-
-A long time ago I prepared it,
-
-from days of old I planned it.
-
-Now I have brought it about:
-
-You are here to reduce
-
-fortified cities to heaps of ruins,
-
-26 Their people powerless, ^2-kings-19-26
-
-dismayed and distraught.
-
-They are plants of the field,
-
-green growth,
-
-thatch on the rooftops,
-
-Grain scorched by the east wind.
-
-27 I know when you stand or sit, ^2-kings-19-27
-
-when you come or go
-
-and how you rage against me.
-
-28 Because you rage against me, ^2-kings-19-28
-
-and your smugness has reached my ears,
-
-I will put my hook in your nose
-
-and my bit in your mouth,
-
-And make you leave by the way you came.
-
-29 “This shall be a sign for you: ^2-kings-19-29
-
-This year you shall eat the aftergrowth,
-
-next year, what grows of itself;
-
-But in the third year, sow and reap,
-
-plant vineyards and eat their fruit!
-
-30 The remaining survivors of the house of Judah ^2-kings-19-30
-
-shall again strike root below
-
-and bear fruit above.
-
-31 For out of Jerusalem shall come a remnant, ^2-kings-19-31
-
-and from Mount Zion, survivors.
-
-The zeal of the LORD of hosts shall do this.
-
-32 “Therefore, thus says the LORD about the king: ^2-kings-19-32
-
-He shall not come as far as this city,
-
-nor shoot there an arrow,
-
-nor confront it with a shield,
-
-Nor cast up a siege-work against it.
-
-33 By the way he came he shall leave, ^2-kings-19-33
-
-never coming as far as this city,
-
-oracle of the LORD.
-
-34 I will shield and save this city ^2-kings-19-34
-
-for my own sake and the sake of David my servant.”
+34 I will shield and save this city<br>for my own sake and the sake of David my servant.” ^2-kings-19-34
 
 35 That night the angel of the LORD went forth and struck down one hundred and eighty-five thousand men in the Assyrian camp. Early the next morning, there they were, dead, all those corpses! ^2-kings-19-35
 

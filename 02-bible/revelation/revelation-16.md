@@ -30,25 +30,11 @@ description: Revelation, Chapter 16
 
 4 The third angel poured out his bowl on the rivers and springs of water. These also turned to blood. ^revelation-16-4
 
-5 Then I heard the angel in charge of the waters say: ^revelation-16-5
+5 Then I heard the angel in charge of the waters say:<br>“You are just, O Holy One,<br>who are and who were,<br>in passing this sentence. ^revelation-16-5
 
-“You are just, O Holy One,
+6 For they have shed the blood of the holy ones and the prophets,<br>and you \[have\] given them blood to drink;<br>it is what they deserve.” ^revelation-16-6
 
-who are and who were,
-
-in passing this sentence.
-
-6 For they have shed the blood of the holy ones and the prophets, ^revelation-16-6
-
-and you \[have\] given them blood to drink;
-
-it is what they deserve.”
-
-7 Then I heard the altar cry out, ^revelation-16-7
-
-“Yes, Lord God almighty,
-
-your judgments are true and just.”
+7 Then I heard the altar cry out,<br>“Yes, Lord God almighty,<br>your judgments are true and just.” ^revelation-16-7
 
 8 The fourth angel poured out his bowl on the sun. It was given the power to burn people with fire. ^revelation-16-8
 

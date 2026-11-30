@@ -32,17 +32,13 @@ description: 2 Kings, Chapter 21
 
 5 And he built altars for the whole host of heaven in the two courts of the house of the LORD. ^2-kings-21-5
 
-6 He immolated his child by fire. He practiced soothsaying and divination, and reintroduced the consulting of ghosts and spirits. ^2-kings-21-6
-
-He did much evil in the LORD’s sight and provoked him to anger.
+6 He immolated his child by fire. He practiced soothsaying and divination, and reintroduced the consulting of ghosts and spirits.<br>He did much evil in the LORD’s sight and provoked him to anger. ^2-kings-21-6
 
 7 The Asherah idol he had made, he placed in the LORD’s house, of which the LORD had said to David and to his son Solomon: In this house and in Jerusalem, which I have chosen out of all the tribes of Israel, I shall set my name forever. ^2-kings-21-7
 
 8 I will no longer make Israel step out of the land I gave their ancestors, provided that they are careful to observe all I have commanded them and the entire law which Moses my servant enjoined upon them. ^2-kings-21-8
 
-9 But they did not listen. ^2-kings-21-9
-
-Manasseh misled them into doing even greater evil than the nations the LORD had destroyed at the coming of the Israelites.
+9 But they did not listen.<br>Manasseh misled them into doing even greater evil than the nations the LORD had destroyed at the coming of the Israelites. ^2-kings-21-9
 
 10 Then the LORD spoke through his servants the prophets: ^2-kings-21-10
 

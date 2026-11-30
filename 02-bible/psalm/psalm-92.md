@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 92
 url: https://bible.usccb.org/bible/psalms/92
 aliases:
- - Psalm 92
- - psalm-92
+  - Psalm 92
+  - psalm-92
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,43 +20,43 @@ description: Psalms, Psalm 92
 
 ## A Hymn of Thanksgiving for God’s Fidelity
 
-1. A psalm. A sabbath song. ^psalm-92-1
+1 A psalm. A sabbath song. ^psalm-92-1
 
 ### I
 
-2. It is good to give thanks to the LORD,<br>to sing praise to your name, Most High, ^psalm-92-2
+2 It is good to give thanks to the LORD,<br>to sing praise to your name, Most High, ^psalm-92-2
 
-3. To proclaim your love at daybreak,<br>your faithfulness in the night, ^psalm-92-3
+3 To proclaim your love at daybreak,<br>your faithfulness in the night, ^psalm-92-3
 
-4. With the ten-stringed harp,<br>with melody upon the lyre. ^psalm-92-4
+4 With the ten-stringed harp,<br>with melody upon the lyre. ^psalm-92-4
 
-5. For you make me jubilant, LORD, by your deeds;<br>at the works of your hands I shout for joy. ^psalm-92-5
+5 For you make me jubilant, LORD, by your deeds;<br>at the works of your hands I shout for joy. ^psalm-92-5
 
 ### II
 
-6. How great are your works, LORD!<br>How profound your designs! ^psalm-92-6
+6 How great are your works, LORD!<br>How profound your designs! ^psalm-92-6
 
-7. A senseless person cannot know this;<br>a fool cannot comprehend. ^psalm-92-7
+7 A senseless person cannot know this;<br>a fool cannot comprehend. ^psalm-92-7
 
-8. Though the wicked flourish like grass<br>and all sinners thrive,<br>They are destined for eternal destruction; ^psalm-92-8
+8 Though the wicked flourish like grass<br>and all sinners thrive,<br>They are destined for eternal destruction; ^psalm-92-8
 
-9. but you, LORD, are forever on high. ^psalm-92-9
+9 but you, LORD, are forever on high. ^psalm-92-9
 
-10. Indeed your enemies, LORD,<br>indeed your enemies shall perish;<br>all sinners shall be scattered. ^psalm-92-10
+10 Indeed your enemies, LORD,<br>indeed your enemies shall perish;<br>all sinners shall be scattered. ^psalm-92-10
 
 ### III
 
-11. You have given me the strength of a wild ox;<br>you have poured rich oil upon me. ^psalm-92-11
+11 You have given me the strength of a wild ox;<br>you have poured rich oil upon me. ^psalm-92-11
 
-12. My eyes look with glee on my wicked enemies;<br>my ears shall hear what happens to my wicked foes. ^psalm-92-12
+12 My eyes look with glee on my wicked enemies;<br>my ears shall hear what happens to my wicked foes. ^psalm-92-12
 
-13. The just shall flourish like the palm tree,<br>shall grow like a cedar of Lebanon. ^psalm-92-13
+13 The just shall flourish like the palm tree,<br>shall grow like a cedar of Lebanon. ^psalm-92-13
 
-14. Planted in the house of the LORD,<br>they shall flourish in the courts of our God. ^psalm-92-14
+14 Planted in the house of the LORD,<br>they shall flourish in the courts of our God. ^psalm-92-14
 
-15. They shall bear fruit even in old age,<br>they will stay fresh and green, ^psalm-92-15
+15 They shall bear fruit even in old age,<br>they will stay fresh and green, ^psalm-92-15
 
-16. To proclaim: “The LORD is just;<br>my rock, in whom there is no wrong.” ^psalm-92-16
+16 To proclaim: “The LORD is just;<br>my rock, in whom there is no wrong.” ^psalm-92-16
 
 \* (Psalm 92) A hymn of praise and thanks for God’s faithful deeds ([Ps 92:2] – [5]). The wicked, deluded by their prosperity ([Ps 92:6] – [9]), are punished ([Ps 92:10]), whereas the psalmist has already experienced God’s protection ([Ps 92:11] – [15]).
 

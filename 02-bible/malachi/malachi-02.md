@@ -20,147 +20,43 @@ description: Malachi, Chapter 2
 
 ## Chapter 2
 
-1 And now, priests, this commandment is for you: ^malachi-02-1
+1 And now, priests, this commandment is for you:<br>If you do not listen, ^malachi-02-1
 
-If you do not listen,
+2 And if you do not take to heart<br>giving honor to my name, says the LORD of hosts,<br>I will send a curse upon you<br>and your blessing I will curse.<br>In fact, I have already cursed it,<br>because you do not take it to heart. ^malachi-02-2
 
-2 And if you do not take to heart ^malachi-02-2
+3 I will rebuke your offspring;<br>I will spread dung on your faces,<br>Dung from your feasts,<br>and will carry you to it. ^malachi-02-3
 
-giving honor to my name, says the LORD of hosts,
+4 You should know that I sent you this commandment<br>so that my covenant with Levi might endure,<br>says the LORD of hosts. ^malachi-02-4
 
-I will send a curse upon you
+5 My covenant with him was the life and peace which I gave him,<br>and the fear he had for me,<br>standing in awe of my name. ^malachi-02-5
 
-and your blessing I will curse.
+6 Reliable instruction was in his mouth,<br>no perversity was found upon his lips;<br>He walked with me in integrity and uprightness,<br>and turned many away from evil. ^malachi-02-6
 
-In fact, I have already cursed it,
+7 For a priest’s lips preserve knowledge,<br>and instruction is to be sought from his mouth,<br>because he is the messenger of the LORD of hosts. ^malachi-02-7
 
-because you do not take it to heart.
+8 But you have turned aside from the way,<br>and have caused many to stumble by your instruction;<br>You have corrupted the covenant of Levi,<br>says the LORD of hosts. ^malachi-02-8
 
-3 I will rebuke your offspring; ^malachi-02-3
-
-I will spread dung on your faces,
-
-Dung from your feasts,
-
-and will carry you to it.
-
-4 You should know that I sent you this commandment ^malachi-02-4
-
-so that my covenant with Levi might endure,
-
-says the LORD of hosts.
-
-5 My covenant with him was the life and peace which I gave him, ^malachi-02-5
-
-and the fear he had for me,
-
-standing in awe of my name.
-
-6 Reliable instruction was in his mouth, ^malachi-02-6
-
-no perversity was found upon his lips;
-
-He walked with me in integrity and uprightness,
-
-and turned many away from evil.
-
-7 For a priest’s lips preserve knowledge, ^malachi-02-7
-
-and instruction is to be sought from his mouth,
-
-because he is the messenger of the LORD of hosts.
-
-8 But you have turned aside from the way, ^malachi-02-8
-
-and have caused many to stumble by your instruction;
-
-You have corrupted the covenant of Levi,
-
-says the LORD of hosts.
-
-9 I, therefore, have made you contemptible ^malachi-02-9
-
-and base before all the people,
-
-For you do not keep my ways,
-
-but show partiality in your instruction.
+9 I, therefore, have made you contemptible<br>and base before all the people,<br>For you do not keep my ways,<br>but show partiality in your instruction. ^malachi-02-9
 
 ### Iii. Marriage and Divorce
 
-10 Have we not all one father? ^malachi-02-10
+10 Have we not all one father?<br>Has not one God created us?<br>Why, then, do we break faith with each other,<br>profaning the covenant of our ancestors? ^malachi-02-10
 
-Has not one God created us?
+11 Judah has broken faith; an abominable thing<br>has been done in Israel and in Jerusalem.<br>Judah has profaned the LORD’s holy place, which he loves,<br>and has married a daughter of a foreign god. ^malachi-02-11
 
-Why, then, do we break faith with each other,
+12 May the LORD cut off from the man who does this<br>both witness and advocate from the tents of Jacob,<br>and anyone to bring an offering to the LORD of hosts! ^malachi-02-12
 
-profaning the covenant of our ancestors?
+13 This also you do: the altar of the LORD you cover<br>with tears, weeping, and groaning,<br>Because the Lord no longer takes note of your offering<br>or accepts it favorably from your hand. ^malachi-02-13
 
-11 Judah has broken faith; an abominable thing ^malachi-02-11
+14 And you say, “Why?”—<br>Because the LORD is witness<br>between you and the wife of your youth<br>With whom you have broken faith,<br>though she is your companion, your covenanted wife. ^malachi-02-14
 
-has been done in Israel and in Jerusalem.
+15 Did he not make them one, with flesh and spirit?<br>And what does the One require? Godly offspring!<br>You should be on guard, then, for your life,<br>and do not break faith with the wife of your youth. ^malachi-02-15
 
-Judah has profaned the LORD’s holy place, which he loves,
-
-and has married a daughter of a foreign god.
-
-12 May the LORD cut off from the man who does this ^malachi-02-12
-
-both witness and advocate from the tents of Jacob,
-
-and anyone to bring an offering to the LORD of hosts!
-
-13 This also you do: the altar of the LORD you cover ^malachi-02-13
-
-with tears, weeping, and groaning,
-
-Because the Lord no longer takes note of your offering
-
-or accepts it favorably from your hand.
-
-14 And you say, “Why?”— ^malachi-02-14
-
-Because the LORD is witness
-
-between you and the wife of your youth
-
-With whom you have broken faith,
-
-though she is your companion, your covenanted wife.
-
-15 Did he not make them one, with flesh and spirit? ^malachi-02-15
-
-And what does the One require? Godly offspring!
-
-You should be on guard, then, for your life,
-
-and do not break faith with the wife of your youth.
-
-16 For I hate divorce, ^malachi-02-16
-
-says the LORD, the God of Israel,
-
-And the one who covers his garment with violence,
-
-says the LORD of hosts.
-
-You should be on guard, then, for your life,
-
-and you must not break faith.
+16 For I hate divorce,<br>says the LORD, the God of Israel,<br>And the one who covers his garment with violence,<br>says the LORD of hosts.<br>You should be on guard, then, for your life,<br>and you must not break faith. ^malachi-02-16
 
 ### Iv. Purification and Just Judgment
 
-17 You have wearied the LORD with your words, ^malachi-02-17
-
-yet you say, “How have we wearied him?”
-
-By saying, “All evildoers
-
-are good in the sight of the LORD,
-
-And he is pleased with them,”
-
-or “Where is the just God?”
+17 You have wearied the LORD with your words,<br>yet you say, “How have we wearied him?”<br>By saying, “All evildoers<br>are good in the sight of the LORD,<br>And he is pleased with them,”<br>or “Where is the just God?” ^malachi-02-17
 
 \* (2:8) The covenant of Levi: not mentioned elsewhere in the Bible. The covenant with Phinehas the grandson of Aaron ([Nm 25:11] – [13]) and the Blessing of Levi ([Dt 33:8] – [11]) may lie in the background.
 

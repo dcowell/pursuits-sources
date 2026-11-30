@@ -36,11 +36,7 @@ description: 1 Samuel, Chapter 18
 
 6 At the approach of Saul and David, on David’s return after striking down the Philistine, women came out from all the cities of Israel to meet Saul the king, singing and dancing, with tambourines, joyful songs, and stringed instruments. ^1-samuel-18-6
 
-7 The women played and sang: ^1-samuel-18-7
-
-“Saul has slain his thousands,
-
-David his tens of thousands.”
+7 The women played and sang:<br>“Saul has slain his thousands,<br>David his tens of thousands.” ^1-samuel-18-7
 
 8 Saul was very angry and resentful of the song, for he thought: “They give David tens of thousands, but only thousands to me. All that remains for him is the kingship.” ^1-samuel-18-8
 

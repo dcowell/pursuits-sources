@@ -22,273 +22,49 @@ description: Lamentations, Chapter 1
 
 ### The Desolation of Jerusalem
 
-1 How solitary sits the city, ^lamentations-01-1
+1 How solitary sits the city,<br>once filled with people.<br>She who was great among the nations<br>is now like a widow.<br>Once a princess among the provinces,<br>now a toiling slave. ^lamentations-01-1
 
-once filled with people.
+2 She weeps incessantly in the night,<br>her cheeks damp with tears.<br>She has no one to comfort her<br>from all her lovers;<br>Her friends have all betrayed her,<br>and become her enemies. ^lamentations-01-2
 
-She who was great among the nations
+3 Judah has gone into exile,<br>after oppression and harsh labor;<br>She dwells among the nations,<br>yet finds no rest:<br>All her pursuers overtake her<br>in the narrow straits. ^lamentations-01-3
 
-is now like a widow.
+4 The roads to Zion mourn,<br>empty of pilgrims to her feasts.<br>All her gateways are desolate,<br>her priests groan,<br>Her young women grieve;<br>her lot is bitter. ^lamentations-01-4
 
-Once a princess among the provinces,
+5 Her foes have come out on top,<br>her enemies are secure;<br>Because the LORD has afflicted her<br>for her many rebellions.<br>Her children have gone away,<br>captive before the foe. ^lamentations-01-5
 
-now a toiling slave.
+6 From daughter Zion has gone<br>all her glory:<br>Her princes have become like rams<br>that find no pasture.<br>They have gone off exhausted<br>before their pursuers. ^lamentations-01-6
 
-2 She weeps incessantly in the night, ^lamentations-01-2
+7 Jerusalem remembers<br>in days of wretched homelessness,<br>All the precious things she once had<br>in days gone by.<br>But when her people fell into the hands of the foe,<br>and she had no help,<br>Her foes looked on and laughed<br>at her collapse. ^lamentations-01-7
 
-her cheeks damp with tears.
+8 Jerusalem has sinned grievously,<br>therefore she has become a mockery;<br>Those who honored her now demean her,<br>for they saw her nakedness;<br>She herself groans out loud,<br>and turns away. ^lamentations-01-8
 
-She has no one to comfort her
+9 Her uncleanness is on her skirt;<br>she has no thought of her future.<br>Her downfall is astonishing,<br>with no one to comfort her.<br>“Look, O LORD, at my misery;<br>how the enemy triumphs!” ^lamentations-01-9
 
-from all her lovers;
+10 The foe stretched out his hands<br>to all her precious things;<br>She has seen the nations<br>enter her sanctuary,<br>Those you forbade to come<br>into your assembly. ^lamentations-01-10
 
-Her friends have all betrayed her,
+11 All her people groan,<br>searching for bread;<br>They give their precious things for food,<br>to retain the breath of life.<br>“Look, O LORD, and pay attention<br>to how I have been demeaned! ^lamentations-01-11
 
-and become her enemies.
+12 Come, all who pass by the way,<br>pay attention and see:<br>Is there any pain like my pain,<br>which has been ruthlessly inflicted upon me,<br>With which the LORD has tormented me<br>on the day of his blazing wrath? ^lamentations-01-12
 
-3 Judah has gone into exile, ^lamentations-01-3
+13 From on high he hurled fire down<br>into my very bones;<br>He spread out a net for my feet,<br>and turned me back.<br>He has left me desolate,<br>in misery all day long. ^lamentations-01-13
 
-after oppression and harsh labor;
+14 The yoke of my rebellions is bound together,<br>fastened by his hand.<br>His yoke is upon my neck;<br>he has made my strength fail.<br>The Lord has delivered me into the grip<br>of those I cannot resist. ^lamentations-01-14
 
-She dwells among the nations,
+15 All my valiant warriors<br>my Lord has cast away;<br>He proclaimed a feast against me<br>to crush my young men;<br>My Lord has trodden in the wine press<br>virgin daughter Judah. ^lamentations-01-15
 
-yet finds no rest:
+16 For these things I weep—My eyes! My eyes!<br>They stream with tears!<br>How far from me is anyone to comfort,<br>anyone to restore my life.<br>My children are desolate;<br>the enemy has prevailed.” ^lamentations-01-16
 
-All her pursuers overtake her
+17 Zion stretches out her hands,<br>with no one to comfort her;<br>The LORD has ordered against Jacob<br>his foes all around;<br>Jerusalem has become in their midst<br>a thing unclean. ^lamentations-01-17
 
-in the narrow straits.
+18 “The LORD is in the right;<br>I had defied his command.<br>Listen, all you peoples,<br>and see my pain:<br>My young women and young men<br>have gone into captivity. ^lamentations-01-18
 
-4 The roads to Zion mourn, ^lamentations-01-4
+19 I cried out to my lovers,<br>but they failed me.<br>My priests and my elders<br>perished in the city;<br>How desperately they searched for food,<br>to save their lives! ^lamentations-01-19
 
-empty of pilgrims to her feasts.
+20 Look, O LORD, at the anguish I suffer!<br>My stomach churns,<br>And my heart recoils within me:<br>How bitter I am!<br>Outside the sword bereaves—<br>indoors, there is death. ^lamentations-01-20
 
-All her gateways are desolate,
+21 Hear how I am groaning;<br>there is no one to comfort me.<br>All my enemies hear of my misery and rejoice<br>over what you have done.<br>Bring on the day you proclaimed,<br>and let them become like me! ^lamentations-01-21
 
-her priests groan,
-
-Her young women grieve;
-
-her lot is bitter.
-
-5 Her foes have come out on top, ^lamentations-01-5
-
-her enemies are secure;
-
-Because the LORD has afflicted her
-
-for her many rebellions.
-
-Her children have gone away,
-
-captive before the foe.
-
-6 From daughter Zion has gone ^lamentations-01-6
-
-all her glory:
-
-Her princes have become like rams
-
-that find no pasture.
-
-They have gone off exhausted
-
-before their pursuers.
-
-7 Jerusalem remembers ^lamentations-01-7
-
-in days of wretched homelessness,
-
-All the precious things she once had
-
-in days gone by.
-
-But when her people fell into the hands of the foe,
-
-and she had no help,
-
-Her foes looked on and laughed
-
-at her collapse.
-
-8 Jerusalem has sinned grievously, ^lamentations-01-8
-
-therefore she has become a mockery;
-
-Those who honored her now demean her,
-
-for they saw her nakedness;
-
-She herself groans out loud,
-
-and turns away.
-
-9 Her uncleanness is on her skirt; ^lamentations-01-9
-
-she has no thought of her future.
-
-Her downfall is astonishing,
-
-with no one to comfort her.
-
-“Look, O LORD, at my misery;
-
-how the enemy triumphs!”
-
-10 The foe stretched out his hands ^lamentations-01-10
-
-to all her precious things;
-
-She has seen the nations
-
-enter her sanctuary,
-
-Those you forbade to come
-
-into your assembly.
-
-11 All her people groan, ^lamentations-01-11
-
-searching for bread;
-
-They give their precious things for food,
-
-to retain the breath of life.
-
-“Look, O LORD, and pay attention
-
-to how I have been demeaned!
-
-12 Come, all who pass by the way, ^lamentations-01-12
-
-pay attention and see:
-
-Is there any pain like my pain,
-
-which has been ruthlessly inflicted upon me,
-
-With which the LORD has tormented me
-
-on the day of his blazing wrath?
-
-13 From on high he hurled fire down ^lamentations-01-13
-
-into my very bones;
-
-He spread out a net for my feet,
-
-and turned me back.
-
-He has left me desolate,
-
-in misery all day long.
-
-14 The yoke of my rebellions is bound together, ^lamentations-01-14
-
-fastened by his hand.
-
-His yoke is upon my neck;
-
-he has made my strength fail.
-
-The Lord has delivered me into the grip
-
-of those I cannot resist.
-
-15 All my valiant warriors ^lamentations-01-15
-
-my Lord has cast away;
-
-He proclaimed a feast against me
-
-to crush my young men;
-
-My Lord has trodden in the wine press
-
-virgin daughter Judah.
-
-16 For these things I weep—My eyes! My eyes! ^lamentations-01-16
-
-They stream with tears!
-
-How far from me is anyone to comfort,
-
-anyone to restore my life.
-
-My children are desolate;
-
-the enemy has prevailed.”
-
-17 Zion stretches out her hands, ^lamentations-01-17
-
-with no one to comfort her;
-
-The LORD has ordered against Jacob
-
-his foes all around;
-
-Jerusalem has become in their midst
-
-a thing unclean.
-
-18 “The LORD is in the right; ^lamentations-01-18
-
-I had defied his command.
-
-Listen, all you peoples,
-
-and see my pain:
-
-My young women and young men
-
-have gone into captivity.
-
-19 I cried out to my lovers, ^lamentations-01-19
-
-but they failed me.
-
-My priests and my elders
-
-perished in the city;
-
-How desperately they searched for food,
-
-to save their lives!
-
-20 Look, O LORD, at the anguish I suffer! ^lamentations-01-20
-
-My stomach churns,
-
-And my heart recoils within me:
-
-How bitter I am!
-
-Outside the sword bereaves—
-
-indoors, there is death.
-
-21 Hear how I am groaning; ^lamentations-01-21
-
-there is no one to comfort me.
-
-All my enemies hear of my misery and rejoice
-
-over what you have done.
-
-Bring on the day you proclaimed,
-
-and let them become like me!
-
-22 Let all their evil come before you ^lamentations-01-22
-
-and deal with them
-
-As you have so ruthlessly dealt with me
-
-for all my rebellions.
-
-My groans are many,
-
-my heart is sick.”
+22 Let all their evil come before you<br>and deal with them<br>As you have so ruthlessly dealt with me<br>for all my rebellions.<br>My groans are many,<br>my heart is sick.” ^lamentations-01-22
 
 \* (1:1] – [22) In this poem the poet first takes on the persona of an observer describing Jerusalem’s abject state after the destruction wrought by the Babylonian army (vv. [1] – [11a]); but the detached tone gives way to a more impassioned appeal when the city itself—personified as the grieving widow and mother Zion—abruptly intrudes upon this description (vv. [9c], [11c] – [16], [18] – [22]) to demand that God look squarely at her misery.
 

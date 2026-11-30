@@ -26,9 +26,7 @@ description: exodus-chapter 14
 
 3 Pharaoh will then say, “The Israelites are wandering about aimlessly in the land. The wilderness has closed in on them.” ^exodus-14-3
 
-4 I will so harden Pharaoh’s heart that he will pursue them. Thus I will receive glory through Pharaoh and all his army, and the Egyptians will know that I am the LORD. ^exodus-14-4
-
-This the Israelites did.
+4 I will so harden Pharaoh’s heart that he will pursue them. Thus I will receive glory through Pharaoh and all his army, and the Egyptians will know that I am the LORD.<br>This the Israelites did. ^exodus-14-4
 
 5 When it was reported to the king of Egypt that the people had fled, Pharaoh and his servants had a change of heart about the people. “What in the world have we done!” they said. “We have released Israel from our service!” ^exodus-14-5
 

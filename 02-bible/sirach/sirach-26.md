@@ -20,85 +20,41 @@ description: sirach-chapter 26
 
 ## Chapter 26
 
-1 Happy the husband of a good wife; ^sirach-26-1
+1 Happy the husband of a good wife;<br>the number of his days will be doubled. ^sirach-26-1
 
-the number of his days will be doubled.
+2 A loyal wife brings joy to her husband,<br>and he will finish his years in peace. ^sirach-26-2
 
-2 A loyal wife brings joy to her husband, ^sirach-26-2
+3 A good wife is a generous gift<br>bestowed upon him who fears the Lord. ^sirach-26-3
 
-and he will finish his years in peace.
+4 Whether rich or poor, his heart is content,<br>a smile ever on his face. ^sirach-26-4
 
-3 A good wife is a generous gift ^sirach-26-3
+5 There are three things I dread,<br>and a fourth which terrifies me:<br>Public slander, the gathering of a mob,<br>and false accusation—all harder to bear than death. ^sirach-26-5
 
-bestowed upon him who fears the Lord.
+6 A wife jealous of another wife is heartache and mourning;<br>everyone feels the lash of her tongue. ^sirach-26-6
 
-4 Whether rich or poor, his heart is content, ^sirach-26-4
+7 A wicked wife is a chafing yoke;<br>taking hold of her is like grasping a scorpion. ^sirach-26-7
 
-a smile ever on his face.
+8 A drunken wife arouses great anger,<br>for she does not hide her shame. ^sirach-26-8
 
-5 There are three things I dread, ^sirach-26-5
+9 By her haughty stare and her eyelids<br>an unchaste wife can be recognized. ^sirach-26-9
 
-and a fourth which terrifies me:
+10 Keep a strict watch over an unruly wife,<br>lest, finding an opportunity, she use it; ^sirach-26-10
 
-Public slander, the gathering of a mob,
+11 Watch out for her impudent eye,<br>and do not be surprised if she betrays you: ^sirach-26-11
 
-and false accusation—all harder to bear than death.
+12 As a thirsty traveler opens his mouth<br>and drinks from any water nearby,<br>So she sits down before every tent peg<br>and opens her quiver for every arrow. ^sirach-26-12
 
-6 A wife jealous of another wife is heartache and mourning; ^sirach-26-6
+13 A gracious wife delights her husband;<br>her thoughtfulness puts flesh on his bones. ^sirach-26-13
 
-everyone feels the lash of her tongue.
+14 A silent wife is a gift from the Lord;<br>nothing is worth more than her self-discipline. ^sirach-26-14
 
-7 A wicked wife is a chafing yoke; ^sirach-26-7
+15 A modest wife is a supreme blessing;<br>no scales can weigh the worth of her chastity. ^sirach-26-15
 
-taking hold of her is like grasping a scorpion.
+16 The sun rising in the Lord’s heavens—<br>the beauty of a good wife in her well-ordered home. ^sirach-26-16
 
-8 A drunken wife arouses great anger, ^sirach-26-8
+17 The light which shines above the holy lampstand—<br>a beautiful face on a stately figure. ^sirach-26-17
 
-for she does not hide her shame.
-
-9 By her haughty stare and her eyelids ^sirach-26-9
-
-an unchaste wife can be recognized.
-
-10 Keep a strict watch over an unruly wife, ^sirach-26-10
-
-lest, finding an opportunity, she use it;
-
-11 Watch out for her impudent eye, ^sirach-26-11
-
-and do not be surprised if she betrays you:
-
-12 As a thirsty traveler opens his mouth ^sirach-26-12
-
-and drinks from any water nearby,
-
-So she sits down before every tent peg
-
-and opens her quiver for every arrow.
-
-13 A gracious wife delights her husband; ^sirach-26-13
-
-her thoughtfulness puts flesh on his bones.
-
-14 A silent wife is a gift from the Lord; ^sirach-26-14
-
-nothing is worth more than her self-discipline.
-
-15 A modest wife is a supreme blessing; ^sirach-26-15
-
-no scales can weigh the worth of her chastity.
-
-16 The sun rising in the Lord’s heavens— ^sirach-26-16
-
-the beauty of a good wife in her well-ordered home.
-
-17 The light which shines above the holy lampstand— ^sirach-26-17
-
-a beautiful face on a stately figure.
-
-18 Golden columns on silver bases— ^sirach-26-18
-
-so her shapely legs and steady feet.
+18 Golden columns on silver bases—<br>so her shapely legs and steady feet. ^sirach-26-18
 
 19 * ^sirach-26-19
 
@@ -120,21 +76,9 @@ so her shapely legs and steady feet.
 
 ### Dangers to Integrity and Friendship
 
-28 Two things bring grief to my heart, ^sirach-26-28
+28 Two things bring grief to my heart,<br>and a third arouses my anger:<br>The wealthy reduced to want,<br>the intelligent held in contempt,<br>And those who pass from righteousness to sin—<br>the Lord prepares them for the sword. ^sirach-26-28
 
-and a third arouses my anger:
-
-The wealthy reduced to want,
-
-the intelligent held in contempt,
-
-And those who pass from righteousness to sin—
-
-the Lord prepares them for the sword.
-
-29 A merchant can hardly keep from wrongdoing, ^sirach-26-29
-
-nor can a shopkeeper stay free from sin;
+29 A merchant can hardly keep from wrongdoing,<br>nor can a shopkeeper stay free from sin; ^sirach-26-29
 
 \* (26:1] – [4], [13] – [18) A good wife is as a gift from God, bringing joy and peace, happiness and contentment to her husband (vv. [1] – [4]) through her thoughtfulness, reserve, modesty and chastity, beauty, grace, and virtue (vv. [13] – [18]).
 

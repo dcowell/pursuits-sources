@@ -94,11 +94,7 @@ description: Matthew, Chapter 26
 
 **Peter’s Denial Foretold.**
 
-31 Then Jesus said to them, “This night all of you will have your faith in me shaken, for it is written: ^matthew-26-31
-
-‘I will strike the shepherd,
-
-and the sheep of the flock will be dispersed’;
+31 Then Jesus said to them, “This night all of you will have your faith in me shaken, for it is written:<br>‘I will strike the shepherd,<br>and the sheep of the flock will be dispersed’; ^matthew-26-31
 
 32 but after I have been raised up, I shall go before you to Galilee.” ^matthew-26-32
 
@@ -170,13 +166,7 @@ and the sheep of the flock will be dispersed’;
 
 63 But Jesus was silent. Then the high priest said to him, “I order you to tell us under oath before the living God whether you are the Messiah, the Son of God.” ^matthew-26-63
 
-64 Jesus said to him in reply, “You have said so. But I tell you: ^matthew-26-64
-
-From now on you will see ‘the Son of Man
-
-seated at the right hand of the Power’
-
-and ‘coming on the clouds of heaven.’”
+64 Jesus said to him in reply, “You have said so. But I tell you:<br>From now on you will see ‘the Son of Man<br>seated at the right hand of the Power’<br>and ‘coming on the clouds of heaven.’” ^matthew-26-64
 
 65 Then the high priest tore his robes and said, “He has blasphemed! What further need have we of witnesses? You have now heard the blasphemy; ^matthew-26-65
 

@@ -24,63 +24,17 @@ description: Jeremiah, Chapter 47
 
 1 The word of the LORD that came to Jeremiah the prophet concerning the Philistines, before Pharaoh attacked Gaza: ^jeremiah-47-1
 
-2 Thus says the LORD: ^jeremiah-47-2
+2 Thus says the LORD:<br>See: waters are rising from the north,<br>to become a torrent in flood;<br>They shall flood the land and all it contains,<br>the cities and their inhabitants.<br>People will howl and wail,<br>every inhabitant of the land. ^jeremiah-47-2
 
-See: waters are rising from the north,
+3 At the noise of the pounding hooves of his steeds,<br>the clanking chariots, the rumbling wheels,<br>Parents do not turn back for their children;<br>their hands hang helpless, ^jeremiah-47-3
 
-to become a torrent in flood;
+4 Because of the day that is coming<br>to destroy all the Philistines<br>And cut off from Tyre and Sidon<br>the last of their allies.<br>Yes, the LORD is destroying the Philistines,<br>the remnant from the coasts of Caphtor. ^jeremiah-47-4
 
-They shall flood the land and all it contains,
+5 Baldness is visited upon Gaza,<br>Ashkelon is reduced to silence;<br>Ashdod, remnant of their strength,<br>how long will you gash yourself? ^jeremiah-47-5
 
-the cities and their inhabitants.
+6 Ah! Sword of the LORD!<br>When will you find rest?<br>Return to your scabbard;<br>stop, be still! ^jeremiah-47-6
 
-People will howl and wail,
-
-every inhabitant of the land.
-
-3 At the noise of the pounding hooves of his steeds, ^jeremiah-47-3
-
-the clanking chariots, the rumbling wheels,
-
-Parents do not turn back for their children;
-
-their hands hang helpless,
-
-4 Because of the day that is coming ^jeremiah-47-4
-
-to destroy all the Philistines
-
-And cut off from Tyre and Sidon
-
-the last of their allies.
-
-Yes, the LORD is destroying the Philistines,
-
-the remnant from the coasts of Caphtor.
-
-5 Baldness is visited upon Gaza, ^jeremiah-47-5
-
-Ashkelon is reduced to silence;
-
-Ashdod, remnant of their strength,
-
-how long will you gash yourself?
-
-6 Ah! Sword of the LORD! ^jeremiah-47-6
-
-When will you find rest?
-
-Return to your scabbard;
-
-stop, be still!
-
-7 How can it find rest ^jeremiah-47-7
-
-when the LORD has commanded it?
-
-Against Ashkelon and the seacoast,
-
-there he has appointed it.
+7 How can it find rest<br>when the LORD has commanded it?<br>Against Ashkelon and the seacoast,<br>there he has appointed it. ^jeremiah-47-7
 
 \* (47:2] – [7) Nebuchadnezzar’s military campaign against Ashkelon in 604 B.C. may provide some historical background for this poem.
 

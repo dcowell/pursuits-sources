@@ -22,87 +22,33 @@ description: Song of Songs, Chapter 6
 
 ### The Lost Lover Found
 
-1 D Where has your lover gone, ^song-of-songs-06-1
+1 D Where has your lover gone,<br>most beautiful among women?<br>Where has your lover withdrawn<br>that we may seek him with you? ^song-of-songs-06-1
 
-most beautiful among women?
+2 W My lover has come down to his garden,<br>to the beds of spices,<br>To feed in the gardens<br>and to gather lilies. ^song-of-songs-06-2
 
-Where has your lover withdrawn
-
-that we may seek him with you?
-
-2 W My lover has come down to his garden, ^song-of-songs-06-2
-
-to the beds of spices,
-
-To feed in the gardens
-
-and to gather lilies.
-
-3 I belong to my lover, and my lover belongs to me; ^song-of-songs-06-3
-
-he feeds among the lilies.
+3 I belong to my lover, and my lover belongs to me;<br>he feeds among the lilies. ^song-of-songs-06-3
 
 ### The Beauty of the Woman
 
-4 M Beautiful as Tirzah are you, my friend; ^song-of-songs-06-4
+4 M Beautiful as Tirzah are you, my friend;<br>fair as Jerusalem,<br>fearsome as celestial visions! ^song-of-songs-06-4
 
-fair as Jerusalem,
+5 Turn your eyes away from me,<br>for they stir me up.<br>Your hair is like a flock of goats<br>streaming down from Gilead. ^song-of-songs-06-5
 
-fearsome as celestial visions!
+6 Your teeth are like a flock of ewes<br>that come up from the washing,<br>All of them big with twins,<br>none of them barren. ^song-of-songs-06-6
 
-5 Turn your eyes away from me, ^song-of-songs-06-5
+7 Like pomegranate halves,<br>your cheeks behind your veil. ^song-of-songs-06-7
 
-for they stir me up.
+8 Sixty are the queens, eighty the concubines,<br>and young women without number— ^song-of-songs-06-8
 
-Your hair is like a flock of goats
+9 One alone is my dove, my perfect one,<br>her mother’s special one,<br>favorite of the one who bore her.<br>Daughters see her and call her happy,<br>queens and concubines, and they praise her: ^song-of-songs-06-9
 
-streaming down from Gilead.
-
-6 Your teeth are like a flock of ewes ^song-of-songs-06-6
-
-that come up from the washing,
-
-All of them big with twins,
-
-none of them barren.
-
-7 Like pomegranate halves, ^song-of-songs-06-7
-
-your cheeks behind your veil.
-
-8 Sixty are the queens, eighty the concubines, ^song-of-songs-06-8
-
-and young women without number—
-
-9 One alone is my dove, my perfect one, ^song-of-songs-06-9
-
-her mother’s special one,
-
-favorite of the one who bore her.
-
-Daughters see her and call her happy,
-
-queens and concubines, and they praise her:
-
-10 “Who is this that comes forth like the dawn, ^song-of-songs-06-10
-
-beautiful as the white moon, pure as the blazing sun,
-
-fearsome as celestial visions?”
+10 “Who is this that comes forth like the dawn,<br>beautiful as the white moon, pure as the blazing sun,<br>fearsome as celestial visions?” ^song-of-songs-06-10
 
 ### Love’s Meeting
 
-11 W To the walnut grove I went down, ^song-of-songs-06-11
+11 W To the walnut grove I went down,<br>to see the young growth of the valley;<br>To see if the vines were in bloom,<br>if the pomegranates had blossomed. ^song-of-songs-06-11
 
-to see the young growth of the valley;
-
-To see if the vines were in bloom,
-
-if the pomegranates had blossomed.
-
-12 Before I knew it, my desire had made me ^song-of-songs-06-12
-
-the blessed one of the prince’s people.
+12 Before I knew it, my desire had made me<br>the blessed one of the prince’s people. ^song-of-songs-06-12
 
 \* (6:1) The Daughters of Jerusalem are won by this description of the lover and offer their aid in seeking him (cf. [5:6], [9]).
 

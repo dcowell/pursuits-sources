@@ -24,165 +24,83 @@ description: Proverbs, Chapter 6
 
 #### Against Going Surety for One’s Neighbor
 
-1 My son, if you have become surety to your neighbor, ^proverbs-06-1
+1 My son, if you have become surety to your neighbor,<br>given your hand in pledge to another, ^proverbs-06-1
 
-given your hand in pledge to another,
+2 You have been snared by the utterance of your lips,<br>caught by the words of your mouth; ^proverbs-06-2
 
-2 You have been snared by the utterance of your lips, ^proverbs-06-2
+3 So do this, my son, to free yourself,<br>since you have fallen into your neighbor’s power:<br>Go, hurry, rouse your neighbor! ^proverbs-06-3
 
-caught by the words of your mouth;
+4 Give no sleep to your eyes,<br>nor slumber to your eyelids; ^proverbs-06-4
 
-3 So do this, my son, to free yourself, ^proverbs-06-3
-
-since you have fallen into your neighbor’s power:
-
-Go, hurry, rouse your neighbor!
-
-4 Give no sleep to your eyes, ^proverbs-06-4
-
-nor slumber to your eyelids;
-
-5 Free yourself like a gazelle from the hunter, ^proverbs-06-5
-
-or like a bird from the hand of the fowler.
+5 Free yourself like a gazelle from the hunter,<br>or like a bird from the hand of the fowler. ^proverbs-06-5
 
 #### The Ant and the Sluggard at Harvest
 
-6 Go to the ant, O sluggard, ^proverbs-06-6
+6 Go to the ant, O sluggard,<br>study her ways and learn wisdom; ^proverbs-06-6
 
-study her ways and learn wisdom;
+7 For though she has no chief,<br>no commander or ruler, ^proverbs-06-7
 
-7 For though she has no chief, ^proverbs-06-7
+8 She procures her food in the summer,<br>stores up her provisions in the harvest. ^proverbs-06-8
 
-no commander or ruler,
+9 How long, O sluggard, will you lie there?<br>when will you rise from your sleep? ^proverbs-06-9
 
-8 She procures her food in the summer, ^proverbs-06-8
+10 A little sleep, a little slumber,<br>a little folding of the arms to rest— ^proverbs-06-10
 
-stores up her provisions in the harvest.
-
-9 How long, O sluggard, will you lie there? ^proverbs-06-9
-
-when will you rise from your sleep?
-
-10 A little sleep, a little slumber, ^proverbs-06-10
-
-a little folding of the arms to rest—
-
-11 Then poverty will come upon you like a robber, ^proverbs-06-11
-
-and want like a brigand.
+11 Then poverty will come upon you like a robber,<br>and want like a brigand. ^proverbs-06-11
 
 #### The Scoundrel
 
-12 Scoundrels, villains, are they ^proverbs-06-12
+12 Scoundrels, villains, are they<br>who deal in crooked talk. ^proverbs-06-12
 
-who deal in crooked talk.
+13 Shifty of eye,<br>feet ever moving,<br>pointing with fingers, ^proverbs-06-13
 
-13 Shifty of eye, ^proverbs-06-13
+14 They have perversity in their hearts,<br>always plotting evil,<br>sowing discord. ^proverbs-06-14
 
-feet ever moving,
-
-pointing with fingers,
-
-14 They have perversity in their hearts, ^proverbs-06-14
-
-always plotting evil,
-
-sowing discord.
-
-15 Therefore their doom comes suddenly; ^proverbs-06-15
-
-in an instant they are crushed beyond cure.
+15 Therefore their doom comes suddenly;<br>in an instant they are crushed beyond cure. ^proverbs-06-15
 
 #### What the Lord Rejects
 
-16 There are six things the LORD hates, ^proverbs-06-16
+16 There are six things the LORD hates,<br>yes, seven are an abomination to him; ^proverbs-06-16
 
-yes, seven are an abomination to him;
+17 Haughty eyes, a lying tongue,<br>hands that shed innocent blood, ^proverbs-06-17
 
-17 Haughty eyes, a lying tongue, ^proverbs-06-17
+18 A heart that plots wicked schemes,<br>feet that are quick to run to evil, ^proverbs-06-18
 
-hands that shed innocent blood,
-
-18 A heart that plots wicked schemes, ^proverbs-06-18
-
-feet that are quick to run to evil,
-
-19 The false witness who utters lies, ^proverbs-06-19
-
-and the one who sows discord among kindred.
+19 The false witness who utters lies,<br>and the one who sows discord among kindred. ^proverbs-06-19
 
 #### Warning Against [[adultery]]
 
-20 Observe, my son, your father’s command, ^proverbs-06-20
+20 Observe, my son, your father’s command,<br>and do not reject your mother’s teaching; ^proverbs-06-20
 
-and do not reject your mother’s teaching;
+21 Keep them fastened over your heart always,<br>tie them around your neck. ^proverbs-06-21
 
-21 Keep them fastened over your heart always, ^proverbs-06-21
+22 When you lie down they will watch over you,<br>when you wake, they will share your concerns;<br>wherever you turn, they will guide you. ^proverbs-06-22
 
-tie them around your neck.
+23 For the command is a lamp, and the teaching a light,<br>and a way to life are the reproofs that discipline, ^proverbs-06-23
 
-22 When you lie down they will watch over you, ^proverbs-06-22
+24 Keeping you from another’s wife,<br>from the smooth tongue of the foreign woman. ^proverbs-06-24
 
-when you wake, they will share your concerns;
+25 Do not lust in your heart after her beauty,<br>do not let her captivate you with her glance! ^proverbs-06-25
 
-wherever you turn, they will guide you.
+26 For the price of a harlot<br>may be scarcely a loaf of bread,<br>But a married woman<br>is a trap for your precious life. ^proverbs-06-26
 
-23 For the command is a lamp, and the teaching a light, ^proverbs-06-23
+27 Can a man take embers into his bosom,<br>and his garments not be burned? ^proverbs-06-27
 
-and a way to life are the reproofs that discipline,
+28 Or can a man walk on live coals,<br>and his feet not be scorched? ^proverbs-06-28
 
-24 Keeping you from another’s wife, ^proverbs-06-24
+29 So with him who sleeps with another’s wife—<br>none who touches her shall go unpunished. ^proverbs-06-29
 
-from the smooth tongue of the foreign woman.
+30 Thieves are not despised<br>if out of hunger they steal to satisfy their appetite. ^proverbs-06-30
 
-25 Do not lust in your heart after her beauty, ^proverbs-06-25
+31 Yet if caught they must pay back sevenfold,<br>yield up all the wealth of their house. ^proverbs-06-31
 
-do not let her captivate you with her glance!
+32 But those who commit [[adultery]] have no sense;<br>those who do it destroy themselves. ^proverbs-06-32
 
-26 For the price of a harlot ^proverbs-06-26
+33 They will be beaten and disgraced,<br>and their shame will not be wiped away; ^proverbs-06-33
 
-may be scarcely a loaf of bread,
+34 For passion enrages the husband,<br>he will have no pity on the day of vengeance; ^proverbs-06-34
 
-But a married woman
-
-is a trap for your precious life.
-
-27 Can a man take embers into his bosom, ^proverbs-06-27
-
-and his garments not be burned?
-
-28 Or can a man walk on live coals, ^proverbs-06-28
-
-and his feet not be scorched?
-
-29 So with him who sleeps with another’s wife— ^proverbs-06-29
-
-none who touches her shall go unpunished.
-
-30 Thieves are not despised ^proverbs-06-30
-
-if out of hunger they steal to satisfy their appetite.
-
-31 Yet if caught they must pay back sevenfold, ^proverbs-06-31
-
-yield up all the wealth of their house.
-
-32 But those who commit [[adultery]] have no sense; ^proverbs-06-32
-
-those who do it destroy themselves.
-
-33 They will be beaten and disgraced, ^proverbs-06-33
-
-and their shame will not be wiped away;
-
-34 For passion enrages the husband, ^proverbs-06-34
-
-he will have no pity on the day of vengeance;
-
-35 He will not consider any restitution, ^proverbs-06-35
-
-nor be satisfied by your many bribes.
+35 He will not consider any restitution,<br>nor be satisfied by your many bribes. ^proverbs-06-35
 
 \* (6:1] – [19) Four independent pieces akin to those in [30:1] – [5], [6] – [11], [12] – [15], and [16] – [19]. Some judge the verses to be an ancient addition, but the fact that the pieces differ from the other material in chaps. [1] – [9] is not a strong argument against their originality. Ancient anthologies did not always have the symmetry of modern collections. An editor may have placed the four pieces in the midst of the three poems on the forbidden woman to shed light on some of their themes. Verses [1] – [5] warn against getting trapped by one’s words to another person (the Hebrew word for “another” is the same used for the forbidden woman); vv. [6] – [11] proposes the ant as a model of forethought and diligence; vv. [12] – [15] describes the reprobate who bears some similarity to the seductive woman, especially as portrayed in chap. [7]; vv. [16] – [19] depicts the typical enemy of God, underscoring the person’s destructive words.
 

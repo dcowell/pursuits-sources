@@ -40,9 +40,7 @@ description: Ezekiel, Chapter 42
 
 9 At the base of these chambers, there was an entryway from the east so that one could enter from the outer court ^ezekiel-42-9
 
-10 where the wall of the court began. ^ezekiel-42-10
-
-To the south along the side of the restricted area and the building there were also chambers
+10 where the wall of the court began.<br>To the south along the side of the restricted area and the building there were also chambers ^ezekiel-42-10
 
 11 with a walkway in front of them. They looked like the chambers on the north side in length and width, in their exits, their design, and their doorways. ^ezekiel-42-11
 

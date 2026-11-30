@@ -30,21 +30,9 @@ description: Jeremiah, Chapter 23
 
 4 I will raise up shepherds for them who will shepherd them so that they need no longer fear or be terrified; none shall be missing—oracle of the LORD. ^jeremiah-23-4
 
-5 See, days are coming—oracle of the LORD — ^jeremiah-23-5
+5 See, days are coming—oracle of the LORD —<br>when I will raise up a righteous branch for David;<br>As king he shall reign and govern wisely,<br>he shall do what is just and right in the land. ^jeremiah-23-5
 
-when I will raise up a righteous branch for David;
-
-As king he shall reign and govern wisely,
-
-he shall do what is just and right in the land.
-
-6 In his days Judah shall be saved, ^jeremiah-23-6
-
-Israel shall dwell in security.
-
-This is the name to be given him:
-
-“The LORD our justice.”
+6 In his days Judah shall be saved,<br>Israel shall dwell in security.<br>This is the name to be given him:<br>“The LORD our justice.” ^jeremiah-23-6
 
 7 Therefore, the days are coming—oracle of the LORD —when they shall no longer say, “As the LORD lives, who brought the Israelites out of the land of Egypt”; ^jeremiah-23-7
 
@@ -52,59 +40,17 @@ This is the name to be given him:
 
 ### The False Prophets
 
-9 Concerning the prophets: ^jeremiah-23-9
+9 Concerning the prophets:<br>My heart is broken within me,<br>all my bones tremble;<br>I am like a drunk,<br>like one overcome by wine,<br>Because of the LORD,<br>because of his holy words. ^jeremiah-23-9
 
-My heart is broken within me,
+10 The land is filled with adulterers;<br>because of the curse the land mourns,<br>the pastures of the wilderness are withered.<br>Theirs is an evil course,<br>theirs is unjust power. ^jeremiah-23-10
 
-all my bones tremble;
+11 Both prophet and priest are godless!<br>In my very house I find their wickedness—<br>oracle of the LORD. ^jeremiah-23-11
 
-I am like a drunk,
+12 Hence their way shall become for them<br>slippery ground.<br>Into the darkness they shall be driven,<br>and fall headlong;<br>For I will bring disaster upon them,<br>the year of their punishment—oracle of the LORD. ^jeremiah-23-12
 
-like one overcome by wine,
+13 Among Samaria’s prophets<br>I saw something unseemly:<br>They prophesied by Baal<br>and led my people Israel astray. ^jeremiah-23-13
 
-Because of the LORD,
-
-because of his holy words.
-
-10 The land is filled with adulterers; ^jeremiah-23-10
-
-because of the curse the land mourns,
-
-the pastures of the wilderness are withered.
-
-Theirs is an evil course,
-
-theirs is unjust power.
-
-11 Both prophet and priest are godless! ^jeremiah-23-11
-
-In my very house I find their wickedness—
-
-oracle of the LORD.
-
-12 Hence their way shall become for them ^jeremiah-23-12
-
-slippery ground.
-
-Into the darkness they shall be driven,
-
-and fall headlong;
-
-For I will bring disaster upon them,
-
-the year of their punishment—oracle of the LORD.
-
-13 Among Samaria’s prophets ^jeremiah-23-13
-
-I saw something unseemly:
-
-They prophesied by Baal
-
-and led my people Israel astray.
-
-14 But among Jerusalem’s prophets ^jeremiah-23-14
-
-I saw something more shocking:
+14 But among Jerusalem’s prophets<br>I saw something more shocking: ^jeremiah-23-14
 
 [[adultery]], walking in deception,
 
@@ -116,85 +62,25 @@ To me they are all like Sodom,
 
 its inhabitants like Gomorrah.
 
-15 Therefore, thus says the LORD of hosts against the prophets: ^jeremiah-23-15
+15 Therefore, thus says the LORD of hosts against the prophets:<br>Look, I will give them wormwood to eat,<br>and poisoned water to drink;<br>For from Jerusalem’s prophets<br>ungodliness has gone forth into the whole land. ^jeremiah-23-15
 
-Look, I will give them wormwood to eat,
+16 Thus says the LORD of hosts:<br>Do not listen to the words of your prophets,<br>who fill you with emptiness;<br>They speak visions from their own fancy,<br>not from the mouth of the LORD. ^jeremiah-23-16
 
-and poisoned water to drink;
+17 They say to those who despise the word of the LORD,<br>“Peace shall be yours”;<br>And to everyone who walks in hardness of heart,<br>“No evil shall overtake you.” ^jeremiah-23-17
 
-For from Jerusalem’s prophets
+18 Now, who has stood in the council of the LORD,<br>to see him and to hear his word?<br>Who has heeded his word so as to announce it? ^jeremiah-23-18
 
-ungodliness has gone forth into the whole land.
+19 See, the storm of the LORD!<br>His wrath breaks forth<br>In a whirling storm<br>that bursts upon the heads of the wicked. ^jeremiah-23-19
 
-16 Thus says the LORD of hosts: ^jeremiah-23-16
+20 The anger of the LORD shall not abate<br>until he has carried out completely<br>the decisions of his heart.<br>In days to come<br>you will understand fully. ^jeremiah-23-20
 
-Do not listen to the words of your prophets,
+21 I did not send these prophets,<br>yet they ran;<br>I did not speak to them,<br>yet they prophesied. ^jeremiah-23-21
 
-who fill you with emptiness;
+22 Had they stood in my council,<br>they would have proclaimed my words to my people,<br>They would have brought them back from their evil ways<br>and from their wicked deeds. ^jeremiah-23-22
 
-They speak visions from their own fancy,
+23 Am I a God near at hand only—oracle of the LORD —<br>and not a God far off? ^jeremiah-23-23
 
-not from the mouth of the LORD.
-
-17 They say to those who despise the word of the LORD, ^jeremiah-23-17
-
-“Peace shall be yours”;
-
-And to everyone who walks in hardness of heart,
-
-“No evil shall overtake you.”
-
-18 Now, who has stood in the council of the LORD, ^jeremiah-23-18
-
-to see him and to hear his word?
-
-Who has heeded his word so as to announce it?
-
-19 See, the storm of the LORD! ^jeremiah-23-19
-
-His wrath breaks forth
-
-In a whirling storm
-
-that bursts upon the heads of the wicked.
-
-20 The anger of the LORD shall not abate ^jeremiah-23-20
-
-until he has carried out completely
-
-the decisions of his heart.
-
-In days to come
-
-you will understand fully.
-
-21 I did not send these prophets, ^jeremiah-23-21
-
-yet they ran;
-
-I did not speak to them,
-
-yet they prophesied.
-
-22 Had they stood in my council, ^jeremiah-23-22
-
-they would have proclaimed my words to my people,
-
-They would have brought them back from their evil ways
-
-and from their wicked deeds.
-
-23 Am I a God near at hand only—oracle of the LORD — ^jeremiah-23-23
-
-and not a God far off?
-
-24 Can anyone hide in secret ^jeremiah-23-24
-
-without my seeing them?—oracle of the LORD.
-
-Do I not fill
-
-heaven and earth?—oracle of the LORD.
+24 Can anyone hide in secret<br>without my seeing them?—oracle of the LORD.<br>Do I not fill<br>heaven and earth?—oracle of the LORD. ^jeremiah-23-24
 
 25 I have heard the prophets who prophesy lies in my name say, “I had a dream! I had a dream!” ^jeremiah-23-25
 
@@ -202,15 +88,9 @@ heaven and earth?—oracle of the LORD.
 
 27 By the dreams they tell each other, they plan to make my people forget my name, just as their ancestors forgot my name for Baal. ^jeremiah-23-27
 
-28 Let the prophets who have dreams tell their dreams; let those who have my word speak my word truthfully! ^jeremiah-23-28
+28 Let the prophets who have dreams tell their dreams; let those who have my word speak my word truthfully!<br>What has straw to do with wheat?<br>—oracle of the LORD. ^jeremiah-23-28
 
-What has straw to do with wheat?
-
-—oracle of the LORD.
-
-29 Is not my word like fire—oracle of the LORD — ^jeremiah-23-29
-
-like a hammer shattering rock?
+29 Is not my word like fire—oracle of the LORD —<br>like a hammer shattering rock? ^jeremiah-23-29
 
 30 Therefore I am against the prophets—oracle of the LORD —those who steal my words from each other. ^jeremiah-23-30
 

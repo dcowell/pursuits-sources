@@ -45,15 +45,7 @@ bible_chapter: "35"
 
 9 On Jacob’s arrival from Paddan-aram, God appeared to him again and blessed him. ^genesis-35-9
 
-10 God said to him: ^genesis-35-10
-
-Your name is Jacob.
-
-You will no longer be named Jacob,
-
-but Israel will be your name.
-
-So he was named Israel.
+10 God said to him:<br>Your name is Jacob.<br>You will no longer be named Jacob,<br>but Israel will be your name.<br>So he was named Israel. ^genesis-35-10
 
 11 Then God said to him: I am God Almighty; be fruitful and multiply. A nation, indeed an assembly of nations, will stem from you, and kings will issue from your loins. ^genesis-35-11
 
@@ -79,9 +71,7 @@ So he was named Israel.
 
 21 Israel moved on and pitched his tent beyond Migdal-eder. ^genesis-35-21
 
-22 While Israel was encamped in that region, Reuben went and lay with Bilhah, his father’s concubine. When Israel heard of it, he was greatly offended. ^genesis-35-22
-
-The sons of Jacob were now twelve.
+22 While Israel was encamped in that region, Reuben went and lay with Bilhah, his father’s concubine. When Israel heard of it, he was greatly offended.<br>The sons of Jacob were now twelve. ^genesis-35-22
 
 23 The sons of Leah: Reuben, Jacob’s firstborn, Simeon, Levi, Judah, Issachar, and Zebulun; ^genesis-35-23
 

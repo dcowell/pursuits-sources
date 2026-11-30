@@ -54,11 +54,7 @@ description: Hebrews, Chapter 7
 
 16 who has become so, not by a law expressed in a commandment concerning physical descent but by the power of a life that cannot be destroyed. ^hebrews-07-16
 
-17 For it is testified: ^hebrews-07-17
-
-“You are a priest forever
-
-according to the order of Melchizedek.”
+17 For it is testified:<br>“You are a priest forever<br>according to the order of Melchizedek.” ^hebrews-07-17
 
 18 On the one hand, a former commandment is annulled because of its weakness and uselessness, ^hebrews-07-18
 
@@ -66,11 +62,7 @@ according to the order of Melchizedek.”
 
 20 And to the degree that this happened not without the taking of an oath—for others became priests without an oath, ^hebrews-07-20
 
-21 but he with an oath, through the one who said to him: ^hebrews-07-21
-
-“The Lord has sworn, and he will not repent:
-
-‘You are a priest forever’”—
+21 but he with an oath, through the one who said to him:<br>“The Lord has sworn, and he will not repent:<br>‘You are a priest forever’”— ^hebrews-07-21
 
 22 to that same degree has Jesus \[also\] become the guarantee of an \[even\] better covenant. ^hebrews-07-22
 

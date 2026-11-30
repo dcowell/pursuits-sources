@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 87
 url: https://bible.usccb.org/bible/psalms/87
 aliases:
- - Psalm 87
- - psalm-87
+  - Psalm 87
+  - psalm-87
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -24,25 +24,25 @@ A psalm of the Korahites. A song.
 
 ### I
 
-1. His foundation is on holy mountains, ^psalm-87-1
+1 His foundation is on holy mountains, ^psalm-87-1
 
-2. The LORD loves the gates of Zion<br>more than any dwelling in Jacob. ^psalm-87-2
+2 The LORD loves the gates of Zion<br>more than any dwelling in Jacob. ^psalm-87-2
 
-3. Glorious things are said of you,<br>O city of God! ^psalm-87-3
+3 Glorious things are said of you,<br>O city of God! ^psalm-87-3
 
 *Selah*
 
 ### II
 
-4. Rahab and Babylon I count<br>among those who know me.<br>See, Philistia and Tyre, with Ethiopia,<br>“This one was born there.” ^psalm-87-4
+4 Rahab and Babylon I count<br>among those who know me.<br>See, Philistia and Tyre, with Ethiopia,<br>“This one was born there.” ^psalm-87-4
 
-5. And of Zion it will be said:<br>“Each one was born in it.”<br>The Most High will establish it; ^psalm-87-5
+5 And of Zion it will be said:<br>“Each one was born in it.”<br>The Most High will establish it; ^psalm-87-5
 
-6. the LORD notes in the register of the peoples<br>“This one was born there.” ^psalm-87-6
+6 the LORD notes in the register of the peoples<br>“This one was born there.” ^psalm-87-6
 
 *Selah*
 
-7. So singers and dancers:<br>“All my springs are in you.” ^psalm-87-7
+7 So singers and dancers:<br>“All my springs are in you.” ^psalm-87-7
 
 \* (Psalm 87) A song of Zion, like [Ps 46]; [48]; [76]; [132].
 

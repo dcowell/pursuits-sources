@@ -70,13 +70,7 @@ description: Judges, Chapter 16
 
 23 The lords of the Philistines assembled to offer a great sacrifice to their god Dagon and to celebrate. They said, “Our god has delivered Samson our enemy into our power.” ^judges-16-23
 
-24 When the people saw him, they praised their god. For they said, ^judges-16-24
-
-“Our god has delivered into our power
-
-our enemy, the ravager of our land,
-
-the one who has multiplied our slain.”
+24 When the people saw him, they praised their god. For they said,<br>“Our god has delivered into our power<br>our enemy, the ravager of our land,<br>the one who has multiplied our slain.” ^judges-16-24
 
 25 When their spirits were high, they said, “Call Samson that he may amuse us.” So they called Samson from the prison, and he provided amusement for them. They made him stand between the columns, ^judges-16-25
 

@@ -32,67 +32,23 @@ description: Judges, Chapter 9
 
 6 Then all the lords of Shechem and all Beth-millo came together and made Abimelech king by the terebinth at the memorial pillar in Shechem. ^judges-09-6
 
-7 When this was reported to Jotham, he went and stood at the top of Mount Gerizim and cried out in a loud voice: ^judges-09-7
+7 When this was reported to Jotham, he went and stood at the top of Mount Gerizim and cried out in a loud voice:<br>“Hear me, lords of Shechem,<br>and may God hear you! ^judges-09-7
 
-“Hear me, lords of Shechem,
+8 One day the trees went out<br>to anoint a king over themselves.<br>So they said to the olive tree,<br>‘Reign over us.’ ^judges-09-8
 
-and may God hear you!
+9 But the olive tree answered them,<br>‘Must I give up my rich oil,<br>whereby gods and human beings are honored,<br>and go off to hold sway over the trees?’ ^judges-09-9
 
-8 One day the trees went out ^judges-09-8
+10 Then the trees said to the fig tree,<br>‘Come; you reign over us!’ ^judges-09-10
 
-to anoint a king over themselves.
+11 But the fig tree answered them,<br>‘Must I give up my sweetness<br>and my sweet fruit,<br>and go off to hold sway over the trees?’ ^judges-09-11
 
-So they said to the olive tree,
+12 Then the trees said to the vine,<br>‘Come you, reign over us.’ ^judges-09-12
 
-‘Reign over us.’
+13 But the vine answered them,<br>‘Must I give up my wine<br>that cheers gods and human beings,<br>and go off to hold sway over the trees?’ ^judges-09-13
 
-9 But the olive tree answered them, ^judges-09-9
+14 Then all the trees said to the buckthorn,<br>‘Come; you reign over us!’ ^judges-09-14
 
-‘Must I give up my rich oil,
-
-whereby gods and human beings are honored,
-
-and go off to hold sway over the trees?’
-
-10 Then the trees said to the fig tree, ^judges-09-10
-
-‘Come; you reign over us!’
-
-11 But the fig tree answered them, ^judges-09-11
-
-‘Must I give up my sweetness
-
-and my sweet fruit,
-
-and go off to hold sway over the trees?’
-
-12 Then the trees said to the vine, ^judges-09-12
-
-‘Come you, reign over us.’
-
-13 But the vine answered them, ^judges-09-13
-
-‘Must I give up my wine
-
-that cheers gods and human beings,
-
-and go off to hold sway over the trees?’
-
-14 Then all the trees said to the buckthorn, ^judges-09-14
-
-‘Come; you reign over us!’
-
-15 The buckthorn answered the trees, ^judges-09-15
-
-‘If you are anointing me in good faith,
-
-to make me king over you,
-
-come, and take refuge in my shadow.
-
-But if not, let fire come from the buckthorn
-
-and devour the cedars of Lebanon.’
+15 The buckthorn answered the trees,<br>‘If you are anointing me in good faith,<br>to make me king over you,<br>come, and take refuge in my shadow.<br>But if not, let fire come from the buckthorn<br>and devour the cedars of Lebanon.’ ^judges-09-15
 
 16 “Now then, if you have acted in good faith and integrity in appointing Abimelech your king, if you have acted with good will toward Jerubbaal and his house, and if you have treated him as he deserved— ^judges-09-16
 

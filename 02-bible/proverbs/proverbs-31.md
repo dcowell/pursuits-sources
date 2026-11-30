@@ -22,133 +22,67 @@ description: Proverbs, Chapter 31
 
 1 The words of Lemuel, king of Massa, the instruction his mother taught him: ^proverbs-31-1
 
-2 What are you doing, my son! ^proverbs-31-2
+2 What are you doing, my son!<br>what are you doing, son of my womb;<br>what are you doing, son of my vows! ^proverbs-31-2
 
-what are you doing, son of my womb;
+3 Do not give your vigor to women,<br>or your strength to those who ruin kings. ^proverbs-31-3
 
-what are you doing, son of my vows!
+4 It is not for kings, Lemuel,<br>not for kings to drink wine;<br>strong drink is not for princes, ^proverbs-31-4
 
-3 Do not give your vigor to women, ^proverbs-31-3
+5 Lest in drinking they forget what has been decreed,<br>and violate the rights of any who are in need. ^proverbs-31-5
 
-or your strength to those who ruin kings.
+6 Give strong drink to anyone who is perishing,<br>and wine to the embittered; ^proverbs-31-6
 
-4 It is not for kings, Lemuel, ^proverbs-31-4
+7 When they drink, they will forget their misery,<br>and think no more of their troubles. ^proverbs-31-7
 
-not for kings to drink wine;
+8 Open your mouth in behalf of the mute,<br>and for the rights of the destitute; ^proverbs-31-8
 
-strong drink is not for princes,
-
-5 Lest in drinking they forget what has been decreed, ^proverbs-31-5
-
-and violate the rights of any who are in need.
-
-6 Give strong drink to anyone who is perishing, ^proverbs-31-6
-
-and wine to the embittered;
-
-7 When they drink, they will forget their misery, ^proverbs-31-7
-
-and think no more of their troubles.
-
-8 Open your mouth in behalf of the mute, ^proverbs-31-8
-
-and for the rights of the destitute;
-
-9 Open your mouth, judge justly, ^proverbs-31-9
-
-defend the needy and the poor!
+9 Open your mouth, judge justly,<br>defend the needy and the poor! ^proverbs-31-9
 
 # Ix. Poem on the Woman of Worth
 
-10 Who can find a woman of worth? ^proverbs-31-10
+10 Who can find a woman of worth?<br>Far beyond jewels is her value. ^proverbs-31-10
 
-Far beyond jewels is her value.
+11 Her husband trusts her judgment;<br>he does not lack income. ^proverbs-31-11
 
-11 Her husband trusts her judgment; ^proverbs-31-11
+12 She brings him profit, not loss,<br>all the days of her life. ^proverbs-31-12
 
-he does not lack income.
+13 She seeks out wool and flax<br>and weaves with skillful hands. ^proverbs-31-13
 
-12 She brings him profit, not loss, ^proverbs-31-12
+14 Like a merchant fleet,<br>she secures her provisions from afar. ^proverbs-31-14
 
-all the days of her life.
+15 She rises while it is still night,<br>and distributes food to her household,<br>a portion to her maidservants. ^proverbs-31-15
 
-13 She seeks out wool and flax ^proverbs-31-13
+16 She picks out a field and acquires it;<br>from her earnings she plants a vineyard. ^proverbs-31-16
 
-and weaves with skillful hands.
+17 She girds herself with strength;<br>she exerts her arms with vigor. ^proverbs-31-17
 
-14 Like a merchant fleet, ^proverbs-31-14
+18 She enjoys the profit from her dealings;<br>her lamp is never extinguished at night. ^proverbs-31-18
 
-she secures her provisions from afar.
+19 She puts her hands to the distaff,<br>and her fingers ply the spindle. ^proverbs-31-19
 
-15 She rises while it is still night, ^proverbs-31-15
+20 She reaches out her hands to the poor,<br>and extends her arms to the needy. ^proverbs-31-20
 
-and distributes food to her household,
+21 She is not concerned for her household when it snows—<br>all her charges are doubly clothed. ^proverbs-31-21
 
-a portion to her maidservants.
+22 She makes her own coverlets;<br>fine linen and purple are her clothing. ^proverbs-31-22
 
-16 She picks out a field and acquires it; ^proverbs-31-16
+23 Her husband is prominent at the city gates<br>as he sits with the elders of the land. ^proverbs-31-23
 
-from her earnings she plants a vineyard.
+24 She makes garments and sells them,<br>and stocks the merchants with belts. ^proverbs-31-24
 
-17 She girds herself with strength; ^proverbs-31-17
+25 She is clothed with strength and dignity,<br>and laughs at the days to come. ^proverbs-31-25
 
-she exerts her arms with vigor.
+26 She opens her mouth in wisdom;<br>kindly instruction is on her tongue. ^proverbs-31-26
 
-18 She enjoys the profit from her dealings; ^proverbs-31-18
+27 She watches over the affairs of her household,<br>and does not eat the bread of idleness. ^proverbs-31-27
 
-her lamp is never extinguished at night.
+28 Her children rise up and call her blessed;<br>her husband, too, praises her: ^proverbs-31-28
 
-19 She puts her hands to the distaff, ^proverbs-31-19
+29 “Many are the women of proven worth,<br>but you have excelled them all.” ^proverbs-31-29
 
-and her fingers ply the spindle.
+30 Charm is deceptive and beauty fleeting;<br>the woman who fears the LORD is to be praised. ^proverbs-31-30
 
-20 She reaches out her hands to the poor, ^proverbs-31-20
-
-and extends her arms to the needy.
-
-21 She is not concerned for her household when it snows— ^proverbs-31-21
-
-all her charges are doubly clothed.
-
-22 She makes her own coverlets; ^proverbs-31-22
-
-fine linen and purple are her clothing.
-
-23 Her husband is prominent at the city gates ^proverbs-31-23
-
-as he sits with the elders of the land.
-
-24 She makes garments and sells them, ^proverbs-31-24
-
-and stocks the merchants with belts.
-
-25 She is clothed with strength and dignity, ^proverbs-31-25
-
-and laughs at the days to come.
-
-26 She opens her mouth in wisdom; ^proverbs-31-26
-
-kindly instruction is on her tongue.
-
-27 She watches over the affairs of her household, ^proverbs-31-27
-
-and does not eat the bread of idleness.
-
-28 Her children rise up and call her blessed; ^proverbs-31-28
-
-her husband, too, praises her:
-
-29 “Many are the women of proven worth, ^proverbs-31-29
-
-but you have excelled them all.”
-
-30 Charm is deceptive and beauty fleeting; ^proverbs-31-30
-
-the woman who fears the LORD is to be praised.
-
-31 Acclaim her for the work of her hands, ^proverbs-31-31
-
-and let her deeds praise her at the city gates.
+31 Acclaim her for the work of her hands,<br>and let her deeds praise her at the city gates. ^proverbs-31-31
 
 \* (31:1] – [9) Though mothers are sources of wisdom in Proverbs ([1:8]; [6:20]), the mother of Lemuel is special in being queen mother, which was an important position in the palace. Queen mothers played an important role in ancient palace life because of their longevity, knowledge of palace politics, and loyalty to their sons; they were in a good position to offer him sound counsel. The language of the poem contains Aramaisms, a sign of its non-Israelite origin.
 

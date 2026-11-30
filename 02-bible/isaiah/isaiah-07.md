@@ -36,25 +36,11 @@ description: Isaiah, Chapter 7
 
 6 “Let us go up against Judah, tear it apart, make it our own by force, and appoint the son of Tabeel king there.” ^isaiah-07-6
 
-7 Thus says the Lord G OD: ^isaiah-07-7
+7 Thus says the Lord G OD:<br>It shall not stand, it shall not be! ^isaiah-07-7
 
-It shall not stand, it shall not be!
+8 The head of Aram is Damascus,<br>and the head of Damascus is Rezin; ^isaiah-07-8
 
-8 The head of Aram is Damascus, ^isaiah-07-8
-
-and the head of Damascus is Rezin;
-
-9 The head of Ephraim is Samaria, ^isaiah-07-9
-
-and the head of Samaria is the son of Remaliah.
-
-Within sixty-five years,
-
-Ephraim shall be crushed, no longer a nation.
-
-Unless your faith is firm,
-
-you shall not be firm!
+9 The head of Ephraim is Samaria,<br>and the head of Samaria is the son of Remaliah.<br>Within sixty-five years,<br>Ephraim shall be crushed, no longer a nation.<br>Unless your faith is firm,<br>you shall not be firm! ^isaiah-07-9
 
 **Emmanuel.**
 
@@ -74,19 +60,9 @@ you shall not be firm!
 
 17 The LORD shall bring upon you and your people and your father’s house such days as have not come since Ephraim seceded from Judah (the king of Assyria). ^isaiah-07-17
 
-18 On that day ^isaiah-07-18
+18 On that day<br>The LORD shall whistle<br>for the fly in the farthest streams of Egypt,<br>and for the bee in the land of Assyria. ^isaiah-07-18
 
-The LORD shall whistle
-
-for the fly in the farthest streams of Egypt,
-
-and for the bee in the land of Assyria.
-
-19 All of them shall come and settle ^isaiah-07-19
-
-in the steep ravines and in the rocky clefts,
-
-on all thornbushes and in all pastures.
+19 All of them shall come and settle<br>in the steep ravines and in the rocky clefts,<br>on all thornbushes and in all pastures. ^isaiah-07-19
 
 20 On that day the Lord shall shave with the razor hired from across the River (the king of Assyria) the head, and the hair of the feet; it shall also shave off the beard. ^isaiah-07-20
 

@@ -78,9 +78,7 @@ description: esther-chapter 9
 
 25 Yet, when the plot became known to the king, the king ordered in writing that the wicked plan Haman had devised against the Jews should instead be turned against Haman and that he and his sons should be impaled on stakes. ^esther-09-25
 
-26 And so these days have been named Purim after the word *pur*. ^esther-09-26
-
-Thus, because of all that was contained in this letter, and because of what they had witnessed and experienced in this event,
+26 And so these days have been named Purim after the word *pur*.<br>Thus, because of all that was contained in this letter, and because of what they had witnessed and experienced in this event, ^esther-09-26
 
 27 the Jews established and adopted as a custom for themselves, their descendants, and all who should join them, the perpetual obligation of celebrating these two days every year in the manner prescribed by this letter, and at the time appointed. ^esther-09-27
 

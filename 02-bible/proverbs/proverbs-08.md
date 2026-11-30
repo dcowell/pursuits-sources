@@ -22,157 +22,77 @@ description: Proverbs, Chapter 8
 
 ### The Discourse of Wisdom
 
-1 Does not Wisdom call, ^proverbs-08-1
+1 Does not Wisdom call,<br>and Understanding raise her voice? ^proverbs-08-1
 
-and Understanding raise her voice?
+2 On the top of the heights along the road,<br>at the crossroads she takes her stand; ^proverbs-08-2
 
-2 On the top of the heights along the road, ^proverbs-08-2
+3 By the gates at the approaches of the city,<br>in the entryways she cries aloud: ^proverbs-08-3
 
-at the crossroads she takes her stand;
+4 “To you, O people, I call;<br>my appeal is to you mortals. ^proverbs-08-4
 
-3 By the gates at the approaches of the city, ^proverbs-08-3
+5 You naive ones, gain prudence,<br>you fools, gain sense. ^proverbs-08-5
 
-in the entryways she cries aloud:
+6 Listen! for noble things I speak;<br>my lips proclaim honest words. ^proverbs-08-6
 
-4 “To you, O people, I call; ^proverbs-08-4
+7 Indeed, my mouth utters truth,<br>and my lips abhor wickedness. ^proverbs-08-7
 
-my appeal is to you mortals.
+8 All the words of my mouth are sincere,<br>none of them wily or crooked; ^proverbs-08-8
 
-5 You naive ones, gain prudence, ^proverbs-08-5
+9 All of them are straightforward to the intelligent,<br>and right to those who attain knowledge. ^proverbs-08-9
 
-you fools, gain sense.
+10 Take my instruction instead of silver,<br>and knowledge rather than choice gold. ^proverbs-08-10
 
-6 Listen! for noble things I speak; ^proverbs-08-6
+11 \[For Wisdom is better than corals,<br>and no treasures can compare with her.\] ^proverbs-08-11
 
-my lips proclaim honest words.
+12 I, Wisdom, dwell with prudence,<br>and useful knowledge I have. ^proverbs-08-12
 
-7 Indeed, my mouth utters truth, ^proverbs-08-7
+13 \[The fear of the LORD is hatred of evil;\]<br>Pride, arrogance, the evil way,<br>and the perverse mouth I hate. ^proverbs-08-13
 
-and my lips abhor wickedness.
+14 Mine are counsel and advice;<br>Mine is strength; I am understanding. ^proverbs-08-14
 
-8 All the words of my mouth are sincere, ^proverbs-08-8
+15 By me kings reign,<br>and rulers enact justice; ^proverbs-08-15
 
-none of them wily or crooked;
+16 By me princes govern,<br>and nobles, all the judges of the earth. ^proverbs-08-16
 
-9 All of them are straightforward to the intelligent, ^proverbs-08-9
+17 Those who love me I also love,<br>and those who seek me find me. ^proverbs-08-17
 
-and right to those who attain knowledge.
+18 With me are riches and honor,<br>wealth that endures, and righteousness. ^proverbs-08-18
 
-10 Take my instruction instead of silver, ^proverbs-08-10
+19 My fruit is better than gold, even pure gold,<br>and my yield than choice silver. ^proverbs-08-19
 
-and knowledge rather than choice gold.
+20 On the way of righteousness I walk,<br>along the paths of justice, ^proverbs-08-20
 
-11 \[For Wisdom is better than corals, ^proverbs-08-11
+21 Granting wealth to those who love me,<br>and filling their treasuries. ^proverbs-08-21
 
-and no treasures can compare with her.\]
+22 “The LORD begot me, the beginning of his works,<br>the forerunner of his deeds of long ago; ^proverbs-08-22
 
-12 I, Wisdom, dwell with prudence, ^proverbs-08-12
+23 From of old I was formed,<br>at the first, before the earth. ^proverbs-08-23
 
-and useful knowledge I have.
+24 When there were no deeps I was brought forth,<br>when there were no fountains or springs of water; ^proverbs-08-24
 
-13 \[The fear of the LORD is hatred of evil;\] ^proverbs-08-13
+25 Before the mountains were settled into place,<br>before the hills, I was brought forth; ^proverbs-08-25
 
-Pride, arrogance, the evil way,
+26 When the earth and the fields were not yet made,<br>nor the first clods of the world. ^proverbs-08-26
 
-and the perverse mouth I hate.
+27 When he established the heavens, there was I,<br>when he marked out the vault over the face of the deep; ^proverbs-08-27
 
-14 Mine are counsel and advice; ^proverbs-08-14
+28 When he made firm the skies above,<br>when he fixed fast the springs of the deep; ^proverbs-08-28
 
-Mine is strength; I am understanding.
+29 When he set for the sea its limit,<br>so that the waters should not transgress his command;<br>When he fixed the foundations of earth, ^proverbs-08-29
 
-15 By me kings reign, ^proverbs-08-15
+30 then was I beside him as artisan;<br>I was his delight day by day,<br>playing before him all the while, ^proverbs-08-30
 
-and rulers enact justice;
+31 Playing over the whole of his earth,<br>having my delight with human beings. ^proverbs-08-31
 
-16 By me princes govern, ^proverbs-08-16
+32 Now, children, listen to me;<br>happy are they who keep my ways. ^proverbs-08-32
 
-and nobles, all the judges of the earth.
+33 Listen to instruction and grow wise,<br>do not reject it! ^proverbs-08-33
 
-17 Those who love me I also love, ^proverbs-08-17
+34 Happy the one who listens to me,<br>attending daily at my gates,<br>keeping watch at my doorposts; ^proverbs-08-34
 
-and those who seek me find me.
+35 For whoever finds me finds life,<br>and wins favor from the LORD; ^proverbs-08-35
 
-18 With me are riches and honor, ^proverbs-08-18
-
-wealth that endures, and righteousness.
-
-19 My fruit is better than gold, even pure gold, ^proverbs-08-19
-
-and my yield than choice silver.
-
-20 On the way of righteousness I walk, ^proverbs-08-20
-
-along the paths of justice,
-
-21 Granting wealth to those who love me, ^proverbs-08-21
-
-and filling their treasuries.
-
-22 “The LORD begot me, the beginning of his works, ^proverbs-08-22
-
-the forerunner of his deeds of long ago;
-
-23 From of old I was formed, ^proverbs-08-23
-
-at the first, before the earth.
-
-24 When there were no deeps I was brought forth, ^proverbs-08-24
-
-when there were no fountains or springs of water;
-
-25 Before the mountains were settled into place, ^proverbs-08-25
-
-before the hills, I was brought forth;
-
-26 When the earth and the fields were not yet made, ^proverbs-08-26
-
-nor the first clods of the world.
-
-27 When he established the heavens, there was I, ^proverbs-08-27
-
-when he marked out the vault over the face of the deep;
-
-28 When he made firm the skies above, ^proverbs-08-28
-
-when he fixed fast the springs of the deep;
-
-29 When he set for the sea its limit, ^proverbs-08-29
-
-so that the waters should not transgress his command;
-
-When he fixed the foundations of earth,
-
-30 then was I beside him as artisan; ^proverbs-08-30
-
-I was his delight day by day,
-
-playing before him all the while,
-
-31 Playing over the whole of his earth, ^proverbs-08-31
-
-having my delight with human beings.
-
-32 Now, children, listen to me; ^proverbs-08-32
-
-happy are they who keep my ways.
-
-33 Listen to instruction and grow wise, ^proverbs-08-33
-
-do not reject it!
-
-34 Happy the one who listens to me, ^proverbs-08-34
-
-attending daily at my gates,
-
-keeping watch at my doorposts;
-
-35 For whoever finds me finds life, ^proverbs-08-35
-
-and wins favor from the LORD;
-
-36 But those who pass me by do violence to themselves; ^proverbs-08-36
-
-all who hate me love death.”
+36 But those who pass me by do violence to themselves;<br>all who hate me love death.” ^proverbs-08-36
 
 \* (8:1] – [36) Chapter [8] is Wisdom’s longest speech in the book. Wisdom is here personified as in [1:20] – [33]. She exalts her grandeur and origin, and invites all (vv. [1] – [11]) to be attentive to her salutary influence in human society (vv. [12] – [21]), for she was privileged to be present at the creation of the world (vv. [22] – [31]). Finally, she promises life and the favor of God to those who are devoted to her, death to those who reject her.
 
@@ -182,7 +102,7 @@ The poem has four sections, each (except the fourth) with two parts of five line
 | --- | --- | --- | --- | --- |
 | II. | A. | vv. [12] – [16] | B. | vv. [17] – [21] |
 | III. | A. | vv. [22] – [26] | B. | vv. [27] – [31] |
-| IV. |  | vv. [32] – [36] |  |  |
+| IV. | | vv. [32] – [36] | | |
 
 Within chaps. [1] – [9], chap. [8] is the companion piece to Wisdom’s first speech in [1:20] – [33]. There she spoke harshly, giving a promise only in the last line; here she speaks invitingly, giving a threat only in the last line.
 

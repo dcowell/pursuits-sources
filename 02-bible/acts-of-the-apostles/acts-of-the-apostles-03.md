@@ -66,17 +66,9 @@ description: Acts of the Apostles, Chapter 3
 
 21 whom heaven must receive until the times of universal restoration of which God spoke through the mouth of his holy prophets from of old. ^acts-of-the-apostles-03-21
 
-22 For Moses said: ^acts-of-the-apostles-03-22
+22 For Moses said:<br>‘A prophet like me will the Lord, your God, raise up for you<br>from among your own kinsmen;<br>to him you shall listen in all that he may say to you. ^acts-of-the-apostles-03-22
 
-‘A prophet like me will the Lord, your God, raise up for you
-
-from among your own kinsmen;
-
-to him you shall listen in all that he may say to you.
-
-23 Everyone who does not listen to that prophet ^acts-of-the-apostles-03-23
-
-will be cut off from the people.’
+23 Everyone who does not listen to that prophet<br>will be cut off from the people.’ ^acts-of-the-apostles-03-23
 
 24 Moreover, all the prophets who spoke, from Samuel and those afterwards, also announced these days. ^acts-of-the-apostles-03-24
 

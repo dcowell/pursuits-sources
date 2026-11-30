@@ -76,15 +76,9 @@ description: Mark, Chapter 13
 
 **The Coming of the Son of Man.**
 
-24 “But in those days after that tribulation ^mark-13-24
+24 “But in those days after that tribulation<br>the sun will be darkened,<br>and the moon will not give its light, ^mark-13-24
 
-the sun will be darkened,
-
-and the moon will not give its light,
-
-25 and the stars will be falling from the sky, ^mark-13-25
-
-and the powers in the heavens will be shaken.
+25 and the stars will be falling from the sky,<br>and the powers in the heavens will be shaken. ^mark-13-25
 
 26 And then they will see ‘the Son of Man coming in the clouds’ with great power and glory, ^mark-13-26
 

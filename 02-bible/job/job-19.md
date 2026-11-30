@@ -24,123 +24,61 @@ description: Job, Chapter 19
 
 1 Then Job answered and said: ^job-19-1
 
-2 How long will you afflict my spirit, ^job-19-2
+2 How long will you afflict my spirit,<br>grind me down with words? ^job-19-2
 
-grind me down with words?
+3 These ten times you have humiliated me,<br>have assailed me without shame! ^job-19-3
 
-3 These ten times you have humiliated me, ^job-19-3
+4 Even if it were true that I am at fault,<br>my fault would remain with me; ^job-19-4
 
-have assailed me without shame!
+5 If truly you exalt yourselves at my expense,<br>and use my shame as an argument against me, ^job-19-5
 
-4 Even if it were true that I am at fault, ^job-19-4
+6 Know then that it is God who has dealt unfairly with me,<br>and compassed me round with his net. ^job-19-6
 
-my fault would remain with me;
+7 If I cry out “Violence!” I am not answered.<br>I shout for help, but there is no justice. ^job-19-7
 
-5 If truly you exalt yourselves at my expense, ^job-19-5
+8 He has barred my way and I cannot pass;<br>veiled my path in darkness; ^job-19-8
 
-and use my shame as an argument against me,
+9 He has stripped me of my glory,<br>taken the diadem from my brow. ^job-19-9
 
-6 Know then that it is God who has dealt unfairly with me, ^job-19-6
+10 He breaks me down on every side, and I am gone;<br>he has uprooted my hope like a tree. ^job-19-10
 
-and compassed me round with his net.
+11 He has kindled his wrath against me;<br>he counts me one of his enemies. ^job-19-11
 
-7 If I cry out “Violence!” I am not answered. ^job-19-7
+12 His troops advance as one;<br>they build up their road to attack me,<br>encamp around my tent. ^job-19-12
 
-I shout for help, but there is no justice.
+13 My family has withdrawn from me,<br>my friends are wholly estranged. ^job-19-13
 
-8 He has barred my way and I cannot pass; ^job-19-8
+14 My relatives and companions neglect me,<br>my guests have forgotten me. ^job-19-14
 
-veiled my path in darkness;
+15 Even my maidservants consider me a stranger;<br>I am a foreigner in their sight. ^job-19-15
 
-9 He has stripped me of my glory, ^job-19-9
+16 I call my servant, but he gives no answer,<br>though I plead aloud with him. ^job-19-16
 
-taken the diadem from my brow.
+17 My breath is abhorrent to my wife;<br>I am loathsome to my very children. ^job-19-17
 
-10 He breaks me down on every side, and I am gone; ^job-19-10
+18 Even young children despise me;<br>when I appear, they speak against me. ^job-19-18
 
-he has uprooted my hope like a tree.
+19 All my intimate friends hold me in horror;<br>those whom I loved have turned against me! ^job-19-19
 
-11 He has kindled his wrath against me; ^job-19-11
+20 My bones cling to my skin,<br>and I have escaped by the skin of my teeth. ^job-19-20
 
-he counts me one of his enemies.
+21 Pity me, pity me, you my friends,<br>for the hand of God has struck me! ^job-19-21
 
-12 His troops advance as one; ^job-19-12
+22 Why do you pursue me like God,<br>and prey insatiably upon me? ^job-19-22
 
-they build up their road to attack me,
+23 Oh, would that my words were written down!<br>Would that they were inscribed in a record: ^job-19-23
 
-encamp around my tent.
+24 That with an iron chisel and with lead<br>they were cut in the rock forever! ^job-19-24
 
-13 My family has withdrawn from me, ^job-19-13
+25 As for me, I know that my vindicator lives,<br>and that he will at last stand forth upon the dust. ^job-19-25
 
-my friends are wholly estranged.
+26 This will happen when my skin has been stripped off,<br>and from my flesh I will see God: ^job-19-26
 
-14 My relatives and companions neglect me, ^job-19-14
+27 I will see for myself,<br>my own eyes, not another’s, will behold him:<br>my inmost being is consumed with longing. ^job-19-27
 
-my guests have forgotten me.
+28 But you who say, “How shall we persecute him,<br>seeing that the root of the matter is found in him?” ^job-19-28
 
-15 Even my maidservants consider me a stranger; ^job-19-15
-
-I am a foreigner in their sight.
-
-16 I call my servant, but he gives no answer, ^job-19-16
-
-though I plead aloud with him.
-
-17 My breath is abhorrent to my wife; ^job-19-17
-
-I am loathsome to my very children.
-
-18 Even young children despise me; ^job-19-18
-
-when I appear, they speak against me.
-
-19 All my intimate friends hold me in horror; ^job-19-19
-
-those whom I loved have turned against me!
-
-20 My bones cling to my skin, ^job-19-20
-
-and I have escaped by the skin of my teeth.
-
-21 Pity me, pity me, you my friends, ^job-19-21
-
-for the hand of God has struck me!
-
-22 Why do you pursue me like God, ^job-19-22
-
-and prey insatiably upon me?
-
-23 Oh, would that my words were written down! ^job-19-23
-
-Would that they were inscribed in a record:
-
-24 That with an iron chisel and with lead ^job-19-24
-
-they were cut in the rock forever!
-
-25 As for me, I know that my vindicator lives, ^job-19-25
-
-and that he will at last stand forth upon the dust.
-
-26 This will happen when my skin has been stripped off, ^job-19-26
-
-and from my flesh I will see God:
-
-27 I will see for myself, ^job-19-27
-
-my own eyes, not another’s, will behold him:
-
-my inmost being is consumed with longing.
-
-28 But you who say, “How shall we persecute him, ^job-19-28
-
-seeing that the root of the matter is found in him?”
-
-29 Be afraid of the sword for yourselves, ^job-19-29
-
-for your anger is a crime deserving the sword;
-
-that you may know that there is a judgment.
+29 Be afraid of the sword for yourselves,<br>for your anger is a crime deserving the sword;<br>that you may know that there is a judgment. ^job-19-29
 
 \* (19:1) Job continues railing against his friends (vv. [2] – [5]), and describing God’s savage attack in words reminiscent of [16:9] – [17].
 

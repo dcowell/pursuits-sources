@@ -24,35 +24,11 @@ description: 1 John, Chapter 1
 
 **The Word of Life**
 
-1 What was from the beginning, ^1-john-01-1
+1 What was from the beginning,<br>what we have heard,<br>what we have seen with our eyes,<br>what we looked upon<br>and touched with our hands<br>concerns the Word of life— ^1-john-01-1
 
-what we have heard,
+2 for the life was made visible;<br>we have seen it and testify to it<br>and proclaim to you the eternal life<br>that was with the Father and was made visible to us— ^1-john-01-2
 
-what we have seen with our eyes,
-
-what we looked upon
-
-and touched with our hands
-
-concerns the Word of life—
-
-2 for the life was made visible; ^1-john-01-2
-
-we have seen it and testify to it
-
-and proclaim to you the eternal life
-
-that was with the Father and was made visible to us—
-
-3 what we have seen and heard ^1-john-01-3
-
-we proclaim now to you,
-
-so that you too may have fellowship with us;
-
-for our fellowship is with the Father
-
-and with his Son, Jesus Christ.
+3 what we have seen and heard<br>we proclaim now to you,<br>so that you too may have fellowship with us;<br>for our fellowship is with the Father<br>and with his Son, Jesus Christ. ^1-john-01-3
 
 4 We are writing this so that our joy may be complete. ^1-john-01-4
 

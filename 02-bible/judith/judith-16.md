@@ -22,127 +22,39 @@ description: Judith, Chapter 16
 
 ### Judith’s Hymn of Deliverance
 
-1 And Judith sang: ^judith-16-1
+1 And Judith sang:<br>“Strike up a song to my God with tambourines,<br>sing to the Lord with cymbals;<br>Improvise for him a new song,<br>exalt and acclaim his name. ^judith-16-1
 
-“Strike up a song to my God with tambourines,
+2 For the Lord is a God who crushes wars;<br>he sets his encampment among his people;<br>he delivered me from the hands of my pursuers. ^judith-16-2
 
-sing to the Lord with cymbals;
+3 “The Assyrian came from the mountains of the north,<br>with myriads of his forces he came;<br>Their numbers blocked the wadies,<br>their cavalry covered the hills. ^judith-16-3
 
-Improvise for him a new song,
+4 He threatened to burn my territory,<br>put my youths to the sword,<br>Dash my infants to the ground,<br>seize my children as plunder.<br>And carry off my virgins as spoil. ^judith-16-4
 
-exalt and acclaim his name.
+5 “But the Lord Almighty thwarted them,<br>by the hand of a female! ^judith-16-5
 
-2 For the Lord is a God who crushes wars; ^judith-16-2
+6 Not by youths was their champion struck down,<br>nor did Titans bring him low,<br>nor did tall giants attack him;<br>But Judith, the daughter of Merari,<br>by the beauty of her face brought him down. ^judith-16-6
 
-he sets his encampment among his people;
+7 She took off her widow’s garb<br>to raise up the afflicted in Israel.<br>She anointed her face with fragrant oil; ^judith-16-7
 
-he delivered me from the hands of my pursuers.
+8 fixed her hair with a diadem,<br>and put on a linen robe to beguile him. ^judith-16-8
 
-3 “The Assyrian came from the mountains of the north, ^judith-16-3
+9 Her sandals ravished his eyes,<br>her beauty captivated his mind,<br>the sword cut through his neck! ^judith-16-9
 
-with myriads of his forces he came;
+10 “The Persians trembled at her boldness,<br>the Medes were daunted at her daring. ^judith-16-10
 
-Their numbers blocked the wadies,
+11 When my lowly ones shouted,<br>and my weak ones cried out,<br>The enemy was terrified,<br>screamed and took to flight. ^judith-16-11
 
-their cavalry covered the hills.
+12 Sons of maidservants pierced them through;<br>wounded them like deserters’ children.<br>They perished before the ranks of my Lord. ^judith-16-12
 
-4 He threatened to burn my territory, ^judith-16-4
+13 “I will sing a new song to my God.<br>O Lord, great are you and glorious,<br>marvelous in power and unsurpassable. ^judith-16-13
 
-put my youths to the sword,
+14 Let your every creature serve you;<br>for you spoke, and they were made.<br>You sent forth your spirit, and it created them;<br>no one can resist your voice. ^judith-16-14
 
-Dash my infants to the ground,
+15 For the mountains to their bases<br>are tossed with the waters;<br>the rocks, like wax, melt before your glance.<br>“But to those who fear you,<br>you will show mercy. ^judith-16-15
 
-seize my children as plunder.
+16 Though the sweet fragrance of every sacrifice is a trifle,<br>and the fat of all burnt offerings but little in your sight,<br>one who fears the Lord is forever great. ^judith-16-16
 
-And carry off my virgins as spoil.
-
-5 “But the Lord Almighty thwarted them, ^judith-16-5
-
-by the hand of a female!
-
-6 Not by youths was their champion struck down, ^judith-16-6
-
-nor did Titans bring him low,
-
-nor did tall giants attack him;
-
-But Judith, the daughter of Merari,
-
-by the beauty of her face brought him down.
-
-7 She took off her widow’s garb ^judith-16-7
-
-to raise up the afflicted in Israel.
-
-She anointed her face with fragrant oil;
-
-8 fixed her hair with a diadem, ^judith-16-8
-
-and put on a linen robe to beguile him.
-
-9 Her sandals ravished his eyes, ^judith-16-9
-
-her beauty captivated his mind,
-
-the sword cut through his neck!
-
-10 “The Persians trembled at her boldness, ^judith-16-10
-
-the Medes were daunted at her daring.
-
-11 When my lowly ones shouted, ^judith-16-11
-
-and my weak ones cried out,
-
-The enemy was terrified,
-
-screamed and took to flight.
-
-12 Sons of maidservants pierced them through; ^judith-16-12
-
-wounded them like deserters’ children.
-
-They perished before the ranks of my Lord.
-
-13 “I will sing a new song to my God. ^judith-16-13
-
-O Lord, great are you and glorious,
-
-marvelous in power and unsurpassable.
-
-14 Let your every creature serve you; ^judith-16-14
-
-for you spoke, and they were made.
-
-You sent forth your spirit, and it created them;
-
-no one can resist your voice.
-
-15 For the mountains to their bases ^judith-16-15
-
-are tossed with the waters;
-
-the rocks, like wax, melt before your glance.
-
-“But to those who fear you,
-
-you will show mercy.
-
-16 Though the sweet fragrance of every sacrifice is a trifle, ^judith-16-16
-
-and the fat of all burnt offerings but little in your sight,
-
-one who fears the Lord is forever great.
-
-17 “Woe to the nations that rise against my people! ^judith-16-17
-
-the Lord Almighty will requite them;
-
-in the day of judgment he will punish them:
-
-He will send fire and worms into their flesh,
-
-and they will weep and suffer forever.”
+17 “Woe to the nations that rise against my people!<br>the Lord Almighty will requite them;<br>in the day of judgment he will punish them:<br>He will send fire and worms into their flesh,<br>and they will weep and suffer forever.” ^judith-16-17
 
 18 When they arrived at Jerusalem, they worshiped God. As soon as the people were purified, they offered their burnt offerings, voluntary offerings, and donations. ^judith-16-18
 

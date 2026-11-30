@@ -50,25 +50,9 @@ description: Tobit, Chapter 11
 
 13 Tobiah used both hands to peel the white scales from the corners of his eyes. Tobit saw his son and threw his arms around him. ^tobit-11-13
 
-14 Weeping, he exclaimed, “I can see you, son, the light of my eyes!” Then he prayed, ^tobit-11-14
+14 Weeping, he exclaimed, “I can see you, son, the light of my eyes!” Then he prayed,<br>“Blessed be God,<br>blessed be his great name,<br>and blessed be all his holy angels.<br>May his great name be with us,<br>and blessed be all the angels throughout all the ages. ^tobit-11-14
 
-“Blessed be God,
-
-blessed be his great name,
-
-and blessed be all his holy angels.
-
-May his great name be with us,
-
-and blessed be all the angels throughout all the ages.
-
-15 God it was who afflicted me, ^tobit-11-15
-
-and God who has had mercy on me.
-
-Now I see my son Tobiah!”
-
-Then Tobit went back in, rejoicing and praising God with full voice. Tobiah related to his father how his journey had been a success; that he had brought back the money; and that he had married Raguel’s daughter Sarah, who was about to arrive, for she was near the gate of Nineveh.
+15 God it was who afflicted me,<br>and God who has had mercy on me.<br>Now I see my son Tobiah!”<br>Then Tobit went back in, rejoicing and praising God with full voice. Tobiah related to his father how his journey had been a success; that he had brought back the money; and that he had married Raguel’s daughter Sarah, who was about to arrive, for she was near the gate of Nineveh. ^tobit-11-15
 
 16 Rejoicing and blessing God, Tobit went out to the gate of Nineveh to meet his daughter-in-law. When the people of Nineveh saw him coming, walking along briskly, with no one leading him by the hand, they were amazed. ^tobit-11-16
 

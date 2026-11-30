@@ -38,15 +38,9 @@ description: Mark, Chapter 11
 
 8 Many people spread their cloaks on the road, and others spread leafy branches that they had cut from the fields. ^mark-11-8
 
-9 Those preceding him as well as those following kept crying out: ^mark-11-9
+9 Those preceding him as well as those following kept crying out:<br>“Hosanna!<br>Blessed is he who comes in the name of the Lord! ^mark-11-9
 
-“Hosanna!
-
-Blessed is he who comes in the name of the Lord!
-
-10 Blessed is the kingdom of our father David that is to come! ^mark-11-10
-
-Hosanna in the highest!”
+10 Blessed is the kingdom of our father David that is to come!<br>Hosanna in the highest!” ^mark-11-10
 
 11 He entered Jerusalem and went into the temple area. He looked around at everything and, since it was already late, went out to Bethany with the Twelve. ^mark-11-11
 
@@ -64,11 +58,7 @@ Hosanna in the highest!”
 
 16 He did not permit anyone to carry anything through the temple area. ^mark-11-16
 
-17 Then he taught them saying, “Is it not written: ^mark-11-17
-
-‘My house shall be called a house of prayer for all peoples’?
-
-But you have made it a den of thieves.”
+17 Then he taught them saying, “Is it not written:<br>‘My house shall be called a house of prayer for all peoples’?<br>But you have made it a den of thieves.” ^mark-11-17
 
 18 The chief priests and the scribes came to hear of it and were seeking a way to put him to death, yet they feared him because the whole crowd was astonished at his teaching. ^mark-11-18
 

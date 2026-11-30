@@ -56,11 +56,7 @@ description: Luke, Chapter 20
 
 16 He will come and put those tenant farmers to death and turn over the vineyard to others.” When the people heard this, they exclaimed, “Let it not be so!” ^luke-20-16
 
-17 But he looked at them and asked, “What then does this scripture passage mean: ^luke-20-17
-
-‘The stone which the builders rejected
-
-has become the cornerstone’?
+17 But he looked at them and asked, “What then does this scripture passage mean:<br>‘The stone which the builders rejected<br>has become the cornerstone’? ^luke-20-17
 
 18 Everyone who falls on that stone will be dashed to pieces; and it will crush anyone on whom it falls.” ^luke-20-18
 
@@ -116,11 +112,7 @@ has become the cornerstone’?
 
 41 Then he said to them, “How do they claim that the Messiah is the Son of David? ^luke-20-41
 
-42 For David himself in the Book of Psalms says: ^luke-20-42
-
-‘The Lord said to my lord,
-
-“Sit at my right hand
+42 For David himself in the Book of Psalms says:<br>‘The Lord said to my lord,<br>“Sit at my right hand ^luke-20-42
 
 43 till I make your enemies your footstool.”’ ^luke-20-43
 

@@ -50,13 +50,10 @@ Traditionally, the gospel is said to have been written shortly before A.D. 70 in
 
 The principal divisions of the Gospel according to Mark are the following:
 
-1. The Preparation for the Public Ministry of Jesus ([1:1] – [13])
-2. The Mystery of Jesus ([1:14] – [8:26])
-3. The Mystery Begins to Be Revealed ([8:27] – [9:32])
-4. The Full Revelation of the Mystery ([9:33] – [16:8])
-	The Longer Ending ([16:9] – [20])
-	The Shorter Ending
-	The Freer Logion (in the note on [16:9] – [20])
+1 The Preparation for the Public Ministry of Jesus ([1:1] – [13]) ^mark-00-1
+2 The Mystery of Jesus ([1:14] – [8:26]) ^mark-00-2
+3 The Mystery Begins to Be Revealed ([8:27] – [9:32]) ^mark-00-3
+4 The Full Revelation of the Mystery ([9:33] – [16:8])<br>	The Longer Ending ([16:9] – [20])<br>	The Shorter Ending<br>	The Freer Logion (in the note on [16:9] – [20]) ^mark-00-4
 
 ---
 

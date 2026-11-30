@@ -24,141 +24,71 @@ description: Job, Chapter 21
 
 1 Then Job answered and said: ^job-21-1
 
-2 At least listen to my words, ^job-21-2
+2 At least listen to my words,<br>and let that be the consolation you offer. ^job-21-2
 
-and let that be the consolation you offer.
+3 Bear with me while I speak;<br>and after I have spoken, you can mock! ^job-21-3
 
-3 Bear with me while I speak; ^job-21-3
+4 Is my complaint toward any human being?<br>Why should I not be impatient? ^job-21-4
 
-and after I have spoken, you can mock!
+5 Look at me and be appalled,<br>put your hands over your mouths. ^job-21-5
 
-4 Is my complaint toward any human being? ^job-21-4
+6 When I think of it, I am dismayed,<br>and shuddering seizes my flesh. ^job-21-6
 
-Why should I not be impatient?
+7 Why do the wicked keep on living,<br>grow old, become mighty in power? ^job-21-7
 
-5 Look at me and be appalled, ^job-21-5
+8 Their progeny is secure in their sight;<br>their offspring are before their eyes. ^job-21-8
 
-put your hands over your mouths.
+9 Their homes are safe, without fear,<br>and the rod of God is not upon them. ^job-21-9
 
-6 When I think of it, I am dismayed, ^job-21-6
+10 Their bulls breed without fail;<br>their cows calve and do not miscarry. ^job-21-10
 
-and shuddering seizes my flesh.
+11 They let their young run free like sheep,<br>their children skip about. ^job-21-11
 
-7 Why do the wicked keep on living, ^job-21-7
+12 They sing along with drum and lyre,<br>and make merry to the sound of the pipe. ^job-21-12
 
-grow old, become mighty in power?
+13 They live out their days in prosperity,<br>and tranquilly go down to Sheol. ^job-21-13
 
-8 Their progeny is secure in their sight; ^job-21-8
+14 Yet they say to God, “Depart from us,<br>for we have no desire to know your ways! ^job-21-14
 
-their offspring are before their eyes.
+15 What is the Almighty that we should serve him?<br>And what do we gain by praying to him?” ^job-21-15
 
-9 Their homes are safe, without fear, ^job-21-9
+16 Their happiness is not in their own hands.<br>The designs of the wicked are far from me! ^job-21-16
 
-and the rod of God is not upon them.
+17 How often is the lamp of the wicked put out?<br>How often does destruction come upon them,<br>the portion God allots in his anger? ^job-21-17
 
-10 Their bulls breed without fail; ^job-21-10
+18 Let them be like straw before the wind,<br>like chaff the storm carries away! ^job-21-18
 
-their cows calve and do not miscarry.
+19 “God is storing up the man’s misery for his children”?—<br>let him requite the man himself so that he knows it! ^job-21-19
 
-11 They let their young run free like sheep, ^job-21-11
+20 Let his own eyes behold his calamity,<br>and the wrath of the Almighty let him drink! ^job-21-20
 
-their children skip about.
+21 For what interest has he in his family after him,<br>when the number of his months is finished? ^job-21-21
 
-12 They sing along with drum and lyre, ^job-21-12
+22 Can anyone teach God knowledge,<br>seeing that he judges those on high? ^job-21-22
 
-and make merry to the sound of the pipe.
+23 One dies in his full vigor,<br>wholly at ease and content; ^job-21-23
 
-13 They live out their days in prosperity, ^job-21-13
+24 His figure is full and nourished,<br>his bones are moist with marrow. ^job-21-24
 
-and tranquilly go down to Sheol.
+25 Another dies with a bitter spirit,<br>never having tasted happiness. ^job-21-25
 
-14 Yet they say to God, “Depart from us, ^job-21-14
+26 Alike they lie down in the dust,<br>and worms cover them both. ^job-21-26
 
-for we have no desire to know your ways!
+27 See, I know your thoughts,<br>and the arguments you plot against me. ^job-21-27
 
-15 What is the Almighty that we should serve him? ^job-21-15
+28 For you say, “Where is the house of the great,<br>and where the dwelling place of the wicked?” ^job-21-28
 
-And what do we gain by praying to him?”
+29 Have you not asked the wayfarers<br>and do you not acknowledge the witness they give? ^job-21-29
 
-16 Their happiness is not in their own hands. ^job-21-16
+30 On the day of calamity the evil man is spared,<br>on the day that wrath is released. ^job-21-30
 
-The designs of the wicked are far from me!
+31 Who will charge him to his face about his conduct,<br>and for what he has done who will repay him? ^job-21-31
 
-17 How often is the lamp of the wicked put out? ^job-21-17
+32 He is carried to the grave<br>and at his tomb they keep watch. ^job-21-32
 
-How often does destruction come upon them,
+33 Sweet to him are the clods of the valley.<br>All humankind will follow after him,<br>and countless others before him. ^job-21-33
 
-the portion God allots in his anger?
-
-18 Let them be like straw before the wind, ^job-21-18
-
-like chaff the storm carries away!
-
-19 “God is storing up the man’s misery for his children”?— ^job-21-19
-
-let him requite the man himself so that he knows it!
-
-20 Let his own eyes behold his calamity, ^job-21-20
-
-and the wrath of the Almighty let him drink!
-
-21 For what interest has he in his family after him, ^job-21-21
-
-when the number of his months is finished?
-
-22 Can anyone teach God knowledge, ^job-21-22
-
-seeing that he judges those on high?
-
-23 One dies in his full vigor, ^job-21-23
-
-wholly at ease and content;
-
-24 His figure is full and nourished, ^job-21-24
-
-his bones are moist with marrow.
-
-25 Another dies with a bitter spirit, ^job-21-25
-
-never having tasted happiness.
-
-26 Alike they lie down in the dust, ^job-21-26
-
-and worms cover them both.
-
-27 See, I know your thoughts, ^job-21-27
-
-and the arguments you plot against me.
-
-28 For you say, “Where is the house of the great, ^job-21-28
-
-and where the dwelling place of the wicked?”
-
-29 Have you not asked the wayfarers ^job-21-29
-
-and do you not acknowledge the witness they give?
-
-30 On the day of calamity the evil man is spared, ^job-21-30
-
-on the day that wrath is released.
-
-31 Who will charge him to his face about his conduct, ^job-21-31
-
-and for what he has done who will repay him?
-
-32 He is carried to the grave ^job-21-32
-
-and at his tomb they keep watch.
-
-33 Sweet to him are the clods of the valley. ^job-21-33
-
-All humankind will follow after him,
-
-and countless others before him.
-
-34 How empty the consolation you offer me! ^job-21-34
-
-Your arguments remain a fraud.
+34 How empty the consolation you offer me!<br>Your arguments remain a fraud. ^job-21-34
 
 \* (21:7) In vv. [7] – [29] Job launches into a realistic description of the fate of the wicked, contrary to the claims made by the friends.
 

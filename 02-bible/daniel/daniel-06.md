@@ -74,19 +74,9 @@ description: Daniel, Chapter 6
 
 26 Then King Darius wrote to the nations and peoples of every language, wherever they dwell on the earth: “May your peace abound! ^daniel-06-26
 
-27 I decree that throughout my royal domain the God of Daniel is to be reverenced and feared: ^daniel-06-27
+27 I decree that throughout my royal domain the God of Daniel is to be reverenced and feared:<br>“For he is the living God, enduring forever,<br>whose kingdom shall not be destroyed,<br>whose dominion shall be without end, ^daniel-06-27
 
-“For he is the living God, enduring forever,
-
-whose kingdom shall not be destroyed,
-
-whose dominion shall be without end,
-
-28 A savior and deliverer, ^daniel-06-28
-
-working signs and wonders in heaven and on earth,
-
-who saved Daniel from the lions’ power.”
+28 A savior and deliverer,<br>working signs and wonders in heaven and on earth,<br>who saved Daniel from the lions’ power.” ^daniel-06-28
 
 29 So Daniel fared well during the reign of Darius and the reign of Cyrus the Persian. ^daniel-06-29
 

@@ -22,65 +22,35 @@ description: Job, Chapter 35
 
 1 Then Elihu answered and said: ^job-35-1
 
-2 Do you think it right to say, ^job-35-2
+2 Do you think it right to say,<br>“I am in the right, not God”? ^job-35-2
 
-“I am in the right, not God”?
+3 When you ask what it profits you,<br>“What advantage do I have from not sinning?” ^job-35-3
 
-3 When you ask what it profits you, ^job-35-3
+4 I have words for a reply to you<br>and your friends as well. ^job-35-4
 
-“What advantage do I have from not sinning?”
+5 Look up to the skies and see;<br>behold the heavens high above you. ^job-35-5
 
-4 I have words for a reply to you ^job-35-4
+6 If you sin, what do you do to God?<br>Even if your offenses are many, how do you affect him? ^job-35-6
 
-and your friends as well.
+7 If you are righteous, what do you give him,<br>or what does he receive from your hand? ^job-35-7
 
-5 Look up to the skies and see; ^job-35-5
+8 Your wickedness affects only someone like yourself,<br>and your justice, only a fellow human being. ^job-35-8
 
-behold the heavens high above you.
+9 In great oppression people cry out;<br>they call for help because of the power of the great, ^job-35-9
 
-6 If you sin, what do you do to God? ^job-35-6
+10 No one says, “Where is God, my Maker,<br>who gives songs in the night, ^job-35-10
 
-Even if your offenses are many, how do you affect him?
+11 Teaches us more than the beasts of the earth,<br>and makes us wiser than the birds of the heavens?” ^job-35-11
 
-7 If you are righteous, what do you give him, ^job-35-7
+12 Though thus they cry out, he does not answer<br>because of the pride of the wicked. ^job-35-12
 
-or what does he receive from your hand?
+13 But it is idle to say God does not hear<br>or that the Almighty does not take notice. ^job-35-13
 
-8 Your wickedness affects only someone like yourself, ^job-35-8
+14 Even though you say, “You take no notice of it,”<br>the case is before him; with trembling wait upon him. ^job-35-14
 
-and your justice, only a fellow human being.
+15 But now that you have done otherwise, God’s anger punishes,<br>nor does he show much concern over a life. ^job-35-15
 
-9 In great oppression people cry out; ^job-35-9
-
-they call for help because of the power of the great,
-
-10 No one says, “Where is God, my Maker, ^job-35-10
-
-who gives songs in the night,
-
-11 Teaches us more than the beasts of the earth, ^job-35-11
-
-and makes us wiser than the birds of the heavens?”
-
-12 Though thus they cry out, he does not answer ^job-35-12
-
-because of the pride of the wicked.
-
-13 But it is idle to say God does not hear ^job-35-13
-
-or that the Almighty does not take notice.
-
-14 Even though you say, “You take no notice of it,” ^job-35-14
-
-the case is before him; with trembling wait upon him.
-
-15 But now that you have done otherwise, God’s anger punishes, ^job-35-15
-
-nor does he show much concern over a life.
-
-16 Yet Job to no purpose opens his mouth, ^job-35-16
-
-multiplying words without knowledge.
+16 Yet Job to no purpose opens his mouth,<br>multiplying words without knowledge. ^job-35-16
 
 \* (35:1) See note on [34:1].
 

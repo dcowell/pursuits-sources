@@ -28,9 +28,7 @@ description: 2 Samuel, Chapter 2
 
 3 David also brought up his men with their families, and they dwelt in the towns of Hebron. ^2-samuel-02-3
 
-4 Then the men of Judah came there and anointed David king over the house of Judah. ^2-samuel-02-4
-
-A report reached David that the people of Jabesh-gilead had buried Saul.
+4 Then the men of Judah came there and anointed David king over the house of Judah.<br>A report reached David that the people of Jabesh-gilead had buried Saul. ^2-samuel-02-4
 
 5 So David sent messengers to the people of Jabesh-gilead and said to them: “May you be blessed by the LORD for having done this kindness to your lord Saul in burying him. ^2-samuel-02-5
 

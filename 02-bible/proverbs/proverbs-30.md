@@ -20,173 +20,71 @@ description: Proverbs, Chapter 30
 
 ## Chapter 30
 
-1 The words of Agur, son of Jakeh the Massaite: ^proverbs-30-1
+1 The words of Agur, son of Jakeh the Massaite:<br>The pronouncement of mortal man: “I am weary, O God;<br>I am weary, O God, and I am exhausted. ^proverbs-30-1
 
-The pronouncement of mortal man: “I am weary, O God;
+2 I am more brute than human being,<br>without even human intelligence; ^proverbs-30-2
 
-I am weary, O God, and I am exhausted.
+3 Neither have I learned wisdom,<br>nor have I the knowledge of the Holy One. ^proverbs-30-3
 
-2 I am more brute than human being, ^proverbs-30-2
+4 Who has gone up to heaven and come down again—<br>who has cupped the wind in the hollow of the hand?<br>Who has bound up the waters in a cloak—<br>who has established all the ends of the earth?<br>What is that person’s name, or the name of his son?” ^proverbs-30-4
 
-without even human intelligence;
+5 Every word of God is tested;<br>he is a shield to those who take refuge in him. ^proverbs-30-5
 
-3 Neither have I learned wisdom, ^proverbs-30-3
+6 Add nothing to his words,<br>lest he reprimand you, and you be proved a liar. ^proverbs-30-6
 
-nor have I the knowledge of the Holy One.
+7 Two things I ask of you,<br>do not deny them to me before I die: ^proverbs-30-7
 
-4 Who has gone up to heaven and come down again— ^proverbs-30-4
+8 Put falsehood and lying far from me,<br>give me neither poverty nor riches;<br>provide me only with the food I need; ^proverbs-30-8
 
-who has cupped the wind in the hollow of the hand?
+9 Lest, being full, I deny you,<br>saying, “Who is the LORD?”<br>Or, being in want, I steal,<br>and profane the name of my God. ^proverbs-30-9
 
-Who has bound up the waters in a cloak—
+10 Do not criticize servants to their master,<br>lest they curse you, and you have to pay the penalty. ^proverbs-30-10
 
-who has established all the ends of the earth?
+11 There are some who curse their fathers,<br>and do not bless their mothers. ^proverbs-30-11
 
-What is that person’s name, or the name of his son?”
+12 There are some pure in their own eyes,<br>yet not cleansed of their filth. ^proverbs-30-12
 
-5 Every word of God is tested; ^proverbs-30-5
+13 There are some—how haughty their eyes!<br>how overbearing their glance! ^proverbs-30-13
 
-he is a shield to those who take refuge in him.
+14 There are some—their teeth are swords,<br>their teeth are knives,<br>Devouring the needy from the earth,<br>and the poor from the human race. ^proverbs-30-14
 
-6 Add nothing to his words, ^proverbs-30-6
+15 The leech has two daughters:<br>“Give,” and “Give.”<br>Three things never get their fill,<br>four never say, “Enough!” ^proverbs-30-15
 
-lest he reprimand you, and you be proved a liar.
+16 Sheol, a barren womb,<br>land that never gets its fill of water,<br>and fire, which never says, “Enough!” ^proverbs-30-16
 
-7 Two things I ask of you, ^proverbs-30-7
+17 The eye that mocks a father,<br>or scorns the homage due a mother,<br>Will be plucked out by brook ravens;<br>devoured by a brood of vultures. ^proverbs-30-17
 
-do not deny them to me before I die:
+18 Three things are too wonderful for me,<br>yes, four I cannot understand: ^proverbs-30-18
 
-8 Put falsehood and lying far from me, ^proverbs-30-8
+19 The way of an eagle in the sky,<br>the way of a serpent upon a rock,<br>The way of a ship on the high seas,<br>and the way of a man with a woman. ^proverbs-30-19
 
-give me neither poverty nor riches;
+20 This is the way of an adulterous woman:<br>she eats, wipes her mouth,<br>and says, “I have done no wrong.” ^proverbs-30-20
 
-provide me only with the food I need;
+21 Under three things the earth trembles,<br>yes, under four it cannot bear up: ^proverbs-30-21
 
-9 Lest, being full, I deny you, ^proverbs-30-9
+22 Under a slave who becomes king,<br>and a fool who is glutted with food; ^proverbs-30-22
 
-saying, “Who is the LORD?”
+23 Under an unloved woman who is wed,<br>and a maidservant who displaces her mistress. ^proverbs-30-23
 
-Or, being in want, I steal,
+24 Four things are among the smallest on the earth,<br>and yet are exceedingly wise: ^proverbs-30-24
 
-and profane the name of my God.
+25 Ants—a species not strong,<br>yet they store up their food in the summer; ^proverbs-30-25
 
-10 Do not criticize servants to their master, ^proverbs-30-10
+26 Badgers—a species not mighty,<br>yet they make their home in the crags; ^proverbs-30-26
 
-lest they curse you, and you have to pay the penalty.
+27 Locusts—they have no king,<br>yet they march forth in formation; ^proverbs-30-27
 
-11 There are some who curse their fathers, ^proverbs-30-11
+28 Lizards—you can catch them with your hands,<br>yet they find their way into kings’ palaces. ^proverbs-30-28
 
-and do not bless their mothers.
+29 Three things are stately in their stride,<br>yes, four are stately in their carriage: ^proverbs-30-29
 
-12 There are some pure in their own eyes, ^proverbs-30-12
+30 The lion, mightiest of beasts,<br>retreats before nothing; ^proverbs-30-30
 
-yet not cleansed of their filth.
+31 The strutting cock, and the he-goat,<br>and the king at the head of his people. ^proverbs-30-31
 
-13 There are some—how haughty their eyes! ^proverbs-30-13
+32 If you have foolishly been proud<br>or presumptuous—put your hand on your mouth; ^proverbs-30-32
 
-how overbearing their glance!
-
-14 There are some—their teeth are swords, ^proverbs-30-14
-
-their teeth are knives,
-
-Devouring the needy from the earth,
-
-and the poor from the human race.
-
-15 The leech has two daughters: ^proverbs-30-15
-
-“Give,” and “Give.”
-
-Three things never get their fill,
-
-four never say, “Enough!”
-
-16 Sheol, a barren womb, ^proverbs-30-16
-
-land that never gets its fill of water,
-
-and fire, which never says, “Enough!”
-
-17 The eye that mocks a father, ^proverbs-30-17
-
-or scorns the homage due a mother,
-
-Will be plucked out by brook ravens;
-
-devoured by a brood of vultures.
-
-18 Three things are too wonderful for me, ^proverbs-30-18
-
-yes, four I cannot understand:
-
-19 The way of an eagle in the sky, ^proverbs-30-19
-
-the way of a serpent upon a rock,
-
-The way of a ship on the high seas,
-
-and the way of a man with a woman.
-
-20 This is the way of an adulterous woman: ^proverbs-30-20
-
-she eats, wipes her mouth,
-
-and says, “I have done no wrong.”
-
-21 Under three things the earth trembles, ^proverbs-30-21
-
-yes, under four it cannot bear up:
-
-22 Under a slave who becomes king, ^proverbs-30-22
-
-and a fool who is glutted with food;
-
-23 Under an unloved woman who is wed, ^proverbs-30-23
-
-and a maidservant who displaces her mistress.
-
-24 Four things are among the smallest on the earth, ^proverbs-30-24
-
-and yet are exceedingly wise:
-
-25 Ants—a species not strong, ^proverbs-30-25
-
-yet they store up their food in the summer;
-
-26 Badgers—a species not mighty, ^proverbs-30-26
-
-yet they make their home in the crags;
-
-27 Locusts—they have no king, ^proverbs-30-27
-
-yet they march forth in formation;
-
-28 Lizards—you can catch them with your hands, ^proverbs-30-28
-
-yet they find their way into kings’ palaces.
-
-29 Three things are stately in their stride, ^proverbs-30-29
-
-yes, four are stately in their carriage:
-
-30 The lion, mightiest of beasts, ^proverbs-30-30
-
-retreats before nothing;
-
-31 The strutting cock, and the he-goat, ^proverbs-30-31
-
-and the king at the head of his people.
-
-32 If you have foolishly been proud ^proverbs-30-32
-
-or presumptuous—put your hand on your mouth;
-
-33 For as the churning of milk produces curds, ^proverbs-30-33
-
-and the pressing of the nose produces blood,
-
-the churning of anger produces strife.
+33 For as the churning of milk produces curds,<br>and the pressing of the nose produces blood,<br>the churning of anger produces strife. ^proverbs-30-33
 
 \* (30:1] – [6) Scholars are divided on the original literary unit. Is it vv. [1] – [3], [1] – [4], [1] – [5], or [1] – [6]? The unit is probably vv. [1] – [6], for a single contrast dominates: human fragility (and ignorance) and divine power (and knowledge). A similar contrast is found in [Jb 28]; [Ps 73]; [Is 49:1] – [4]. The language of self-abasement is hyperbolic; cf. [2 Sm 9:8]; [Ps 73:21] – [22]; [Jb 25:4] – [6]. Agur: an unknown person. Massaite: from Massa in northern Arabia, elsewhere referred to as an encampment of the Ishmaelites ([Gn 25:14]). But Heb. *massa* may not be intended as a place name; it might signify “an oracle,” “a prophecy,” as in [[isaiah-15|Is 15]]:1; [17:1]; etc.
 

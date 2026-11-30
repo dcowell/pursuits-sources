@@ -20,169 +20,85 @@ description: sirach-chapter 6
 
 ## Chapter 6
 
-1 Do not be a foe instead of a friend. ^sirach-06-1
-
-A bad name, disgrace, and dishonor you will inherit.
-
-Thus the wicked, the double-tongued!
+1 Do not be a foe instead of a friend.<br>A bad name, disgrace, and dishonor you will inherit.<br>Thus the wicked, the double-tongued! ^sirach-06-1
 
 ### Unruly Passions
 
-2 Do not fall into the grip of your passion, ^sirach-06-2
+2 Do not fall into the grip of your passion,<br>lest like fire it consume your strength. ^sirach-06-2
 
-lest like fire it consume your strength.
+3 It will eat your leaves and destroy your fruits,<br>and you will be left like a dry tree. ^sirach-06-3
 
-3 It will eat your leaves and destroy your fruits, ^sirach-06-3
-
-and you will be left like a dry tree.
-
-4 For fierce passion destroys its owner ^sirach-06-4
-
-and makes him the sport of his enemies.
+4 For fierce passion destroys its owner<br>and makes him the sport of his enemies. ^sirach-06-4
 
 ### True Friendship
 
-5 Pleasant speech multiplies friends, ^sirach-06-5
+5 Pleasant speech multiplies friends,<br>and gracious lips, friendly greetings. ^sirach-06-5
 
-and gracious lips, friendly greetings.
+6 Let those who are friendly to you be many,<br>but one in a thousand your confidant. ^sirach-06-6
 
-6 Let those who are friendly to you be many, ^sirach-06-6
+7 When you gain friends, gain them through testing,<br>and do not be quick to trust them. ^sirach-06-7
 
-but one in a thousand your confidant.
+8 For there are friends when it suits them,<br>but they will not be around in time of trouble. ^sirach-06-8
 
-7 When you gain friends, gain them through testing, ^sirach-06-7
+9 Another is a friend who turns into an enemy,<br>and tells of the quarrel to your disgrace. ^sirach-06-9
 
-and do not be quick to trust them.
+10 Others are friends, table companions,<br>but they cannot be found in time of affliction. ^sirach-06-10
 
-8 For there are friends when it suits them, ^sirach-06-8
+11 When things go well, they are your other self,<br>and lord it over your servants. ^sirach-06-11
 
-but they will not be around in time of trouble.
+12 If disaster comes upon you, they turn against you<br>and hide themselves. ^sirach-06-12
 
-9 Another is a friend who turns into an enemy, ^sirach-06-9
+13 Stay away from your enemies,<br>and be on guard with your friends. ^sirach-06-13
 
-and tells of the quarrel to your disgrace.
+14 Faithful friends are a sturdy shelter;<br>whoever finds one finds a treasure. ^sirach-06-14
 
-10 Others are friends, table companions, ^sirach-06-10
+15 Faithful friends are beyond price,<br>no amount can balance their worth. ^sirach-06-15
 
-but they cannot be found in time of affliction.
+16 Faithful friends are life-saving medicine;<br>those who fear God will find them. ^sirach-06-16
 
-11 When things go well, they are your other self, ^sirach-06-11
-
-and lord it over your servants.
-
-12 If disaster comes upon you, they turn against you ^sirach-06-12
-
-and hide themselves.
-
-13 Stay away from your enemies, ^sirach-06-13
-
-and be on guard with your friends.
-
-14 Faithful friends are a sturdy shelter; ^sirach-06-14
-
-whoever finds one finds a treasure.
-
-15 Faithful friends are beyond price, ^sirach-06-15
-
-no amount can balance their worth.
-
-16 Faithful friends are life-saving medicine; ^sirach-06-16
-
-those who fear God will find them.
-
-17 Those who fear the Lord enjoy stable friendship, ^sirach-06-17
-
-for as they are, so will their neighbors be.
+17 Those who fear the Lord enjoy stable friendship,<br>for as they are, so will their neighbors be. ^sirach-06-17
 
 ### Blessings of Wisdom
 
-18 My child, from your youth choose discipline; ^sirach-06-18
+18 My child, from your youth choose discipline;<br>and when you have gray hair you will find wisdom. ^sirach-06-18
 
-and when you have gray hair you will find wisdom.
+19 As though plowing and sowing, draw close to her;<br>then wait for her bountiful crops.<br>For in cultivating her you will work but little,<br>and soon you will eat her fruit. ^sirach-06-19
 
-19 As though plowing and sowing, draw close to her; ^sirach-06-19
+20 She is rough ground to the fool!<br>The stupid cannot abide her. ^sirach-06-20
 
-then wait for her bountiful crops.
+21 She will be like a burdensome stone to them,<br>and they will not delay in casting her aside. ^sirach-06-21
 
-For in cultivating her you will work but little,
+22 For discipline is like her name,<br>she is not accessible to many. ^sirach-06-22
 
-and soon you will eat her fruit.
+23 Listen, my child, and take my advice;<br>do not refuse my counsel. ^sirach-06-23
 
-20 She is rough ground to the fool! ^sirach-06-20
+24 Put your feet into her fetters,<br>and your neck under her yoke. ^sirach-06-24
 
-The stupid cannot abide her.
+25 Bend your shoulders and carry her<br>and do not be irked at her bonds. ^sirach-06-25
 
-21 She will be like a burdensome stone to them, ^sirach-06-21
+26 With all your soul draw close to her;<br>and with all your strength keep her ways. ^sirach-06-26
 
-and they will not delay in casting her aside.
+27 Inquire and search, seek and find;<br>when you get hold of her, do not let her go. ^sirach-06-27
 
-22 For discipline is like her name, ^sirach-06-22
+28 Thus at last you will find rest in her,<br>and she will become your joy. ^sirach-06-28
 
-she is not accessible to many.
+29 Her fetters will be a place of strength;<br>her snare, a robe of spun gold. ^sirach-06-29
 
-23 Listen, my child, and take my advice; ^sirach-06-23
+30 Her yoke will be a gold ornament;<br>her bonds, a purple cord. ^sirach-06-30
 
-do not refuse my counsel.
+31 You will wear her as a robe of glory,<br>and bear her as a splendid crown. ^sirach-06-31
 
-24 Put your feet into her fetters, ^sirach-06-24
+32 If you wish, my son, you can be wise;<br>if you apply yourself, you can be shrewd. ^sirach-06-32
 
-and your neck under her yoke.
+33 If you are willing to listen, you can learn;<br>if you pay attention, you can be instructed. ^sirach-06-33
 
-25 Bend your shoulders and carry her ^sirach-06-25
+34 Stand in the company of the elders;<br>stay close to whoever is wise. ^sirach-06-34
 
-and do not be irked at her bonds.
+35 Be eager to hear every discourse;<br>let no insightful saying escape you. ^sirach-06-35
 
-26 With all your soul draw close to her; ^sirach-06-26
+36 If you see the intelligent, seek them out;<br>let your feet wear away their doorsteps! ^sirach-06-36
 
-and with all your strength keep her ways.
-
-27 Inquire and search, seek and find; ^sirach-06-27
-
-when you get hold of her, do not let her go.
-
-28 Thus at last you will find rest in her, ^sirach-06-28
-
-and she will become your joy.
-
-29 Her fetters will be a place of strength; ^sirach-06-29
-
-her snare, a robe of spun gold.
-
-30 Her yoke will be a gold ornament; ^sirach-06-30
-
-her bonds, a purple cord.
-
-31 You will wear her as a robe of glory, ^sirach-06-31
-
-and bear her as a splendid crown.
-
-32 If you wish, my son, you can be wise; ^sirach-06-32
-
-if you apply yourself, you can be shrewd.
-
-33 If you are willing to listen, you can learn; ^sirach-06-33
-
-if you pay attention, you can be instructed.
-
-34 Stand in the company of the elders; ^sirach-06-34
-
-stay close to whoever is wise.
-
-35 Be eager to hear every discourse; ^sirach-06-35
-
-let no insightful saying escape you.
-
-36 If you see the intelligent, seek them out; ^sirach-06-36
-
-let your feet wear away their doorsteps!
-
-37 Reflect on the law of the Most High, ^sirach-06-37
-
-and let his commandments be your constant study.
-
-Then he will enlighten your mind,
-
-and make you wise as you desire.
+37 Reflect on the law of the Most High,<br>and let his commandments be your constant study.<br>Then he will enlighten your mind,<br>and make you wise as you desire. ^sirach-06-37
 
 \* (6:1) Thus…double-tongued!: people will say this against those disgraced by lying and double-talk.
 

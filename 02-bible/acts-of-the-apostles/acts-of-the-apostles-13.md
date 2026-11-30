@@ -106,15 +106,7 @@ description: Acts of the Apostles, Chapter 13
 
 40 Be careful, then, that what was said in the prophets not come about: ^acts-of-the-apostles-13-40
 
-41 ‘Look on, you scoffers, ^acts-of-the-apostles-13-41
-
-be amazed and disappear.
-
-For I am doing a work in your days,
-
-a work that you will never believe
-
-even if someone tells you.’”
+41 ‘Look on, you scoffers,<br>be amazed and disappear.<br>For I am doing a work in your days,<br>a work that you will never believe<br>even if someone tells you.’” ^acts-of-the-apostles-13-41
 
 42 As they were leaving, they invited them to speak on these subjects the following sabbath. ^acts-of-the-apostles-13-42
 

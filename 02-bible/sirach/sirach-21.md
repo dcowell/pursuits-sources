@@ -22,127 +22,63 @@ description: sirach-chapter 21
 
 ### Dangers from sin
 
-1 My child, if you have sinned, do so no more, ^sirach-21-1
+1 My child, if you have sinned, do so no more,<br>and for your past sins pray to be forgiven. ^sirach-21-1
 
-and for your past sins pray to be forgiven.
+2 Flee from sin as from a serpent<br>that will bite you if you go near it;<br>Its teeth, lion’s teeth,<br>destroying human lives. ^sirach-21-2
 
-2 Flee from sin as from a serpent ^sirach-21-2
+3 All lawlessness is like a two-edged sword;<br>when it cuts, there is no healing. ^sirach-21-3
 
-that will bite you if you go near it;
+4 Panic and pride wipe out wealth;<br>so too the house of the proud is uprooted. ^sirach-21-4
 
-Its teeth, lion’s teeth,
+5 Prayer from the lips of the poor is heard at once,<br>and justice is quickly granted them. ^sirach-21-5
 
-destroying human lives.
+6 Whoever hates correction walks the sinner’s path,<br>but whoever fears the Lord repents in his heart. ^sirach-21-6
 
-3 All lawlessness is like a two-edged sword; ^sirach-21-3
+7 Glib speakers are widely known,<br>but when they slip the sensible perceive it. ^sirach-21-7
 
-when it cuts, there is no healing.
+8 Those who build their houses with someone else’s money<br>are like those who collect stones for their funeral mounds. ^sirach-21-8
 
-4 Panic and pride wipe out wealth; ^sirach-21-4
+9 A band of criminals is like a bundle of tow;<br>they will end in a flaming fire. ^sirach-21-9
 
-so too the house of the proud is uprooted.
-
-5 Prayer from the lips of the poor is heard at once, ^sirach-21-5
-
-and justice is quickly granted them.
-
-6 Whoever hates correction walks the sinner’s path, ^sirach-21-6
-
-but whoever fears the Lord repents in his heart.
-
-7 Glib speakers are widely known, ^sirach-21-7
-
-but when they slip the sensible perceive it.
-
-8 Those who build their houses with someone else’s money ^sirach-21-8
-
-are like those who collect stones for their funeral mounds.
-
-9 A band of criminals is like a bundle of tow; ^sirach-21-9
-
-they will end in a flaming fire.
-
-10 The path of sinners is smooth stones, ^sirach-21-10
-
-but its end is the pit of Sheol.
+10 The path of sinners is smooth stones,<br>but its end is the pit of Sheol. ^sirach-21-10
 
 ### The Wise and Foolish: a Contrast
 
-11 Those who keep the Law control their thoughts; ^sirach-21-11
+11 Those who keep the Law control their thoughts;<br>perfect fear of the Lord is wisdom. ^sirach-21-11
 
-perfect fear of the Lord is wisdom.
+12 One who is not clever can never be taught,<br>but there is a cleverness filled with bitterness. ^sirach-21-12
 
-12 One who is not clever can never be taught, ^sirach-21-12
+13 The knowledge of the wise wells up like a flood,<br>and their counsel like a living spring. ^sirach-21-13
 
-but there is a cleverness filled with bitterness.
+14 A fool’s mind is like a broken jar:<br>it cannot hold any knowledge at all. ^sirach-21-14
 
-13 The knowledge of the wise wells up like a flood, ^sirach-21-13
+15 When the intelligent hear a wise saying,<br>they praise it and add to it.<br>The wanton hear it with distaste<br>and cast it behind their back. ^sirach-21-15
 
-and their counsel like a living spring.
+16 A fool’s chatter is like a load on a journey,<br>but delight is to be found on the lips of the intelligent. ^sirach-21-16
 
-14 A fool’s mind is like a broken jar: ^sirach-21-14
+17 The views of the prudent are sought in an assembly,<br>and their words are taken to heart. ^sirach-21-17
 
-it cannot hold any knowledge at all.
+18 Like a house in ruins is wisdom to a fool;<br>to the stupid, knowledge is incomprehensible chatter. ^sirach-21-18
 
-15 When the intelligent hear a wise saying, ^sirach-21-15
+19 To the senseless, education is fetters on the feet,<br>like manacles on the right hand. ^sirach-21-19
 
-they praise it and add to it.
+20 Fools raise their voice in laughter,<br>but the prudent at most smile quietly. ^sirach-21-20
 
-The wanton hear it with distaste
+21 Like a gold ornament is education to the wise,<br>like a bracelet on the right arm. ^sirach-21-21
 
-and cast it behind their back.
+22 A fool steps boldly into a house,<br>while the well-bred are slow to make an entrance. ^sirach-21-22
 
-16 A fool’s chatter is like a load on a journey, ^sirach-21-16
+23 A boor peeps through the doorway of a house,<br>but the educated stay outside. ^sirach-21-23
 
-but delight is to be found on the lips of the intelligent.
+24 It is rude for one to listen at a door;<br>the discreet person would be overwhelmed by the disgrace. ^sirach-21-24
 
-17 The views of the prudent are sought in an assembly, ^sirach-21-17
+25 The lips of the arrogant talk of what is not their concern,<br>but the discreet carefully weigh their words. ^sirach-21-25
 
-and their words are taken to heart.
+26 The mind of fools is in their mouths,<br>but the mouth of the wise is in their mind. ^sirach-21-26
 
-18 Like a house in ruins is wisdom to a fool; ^sirach-21-18
+27 When the godless curse their adversary,<br>they really curse themselves. ^sirach-21-27
 
-to the stupid, knowledge is incomprehensible chatter.
-
-19 To the senseless, education is fetters on the feet, ^sirach-21-19
-
-like manacles on the right hand.
-
-20 Fools raise their voice in laughter, ^sirach-21-20
-
-but the prudent at most smile quietly.
-
-21 Like a gold ornament is education to the wise, ^sirach-21-21
-
-like a bracelet on the right arm.
-
-22 A fool steps boldly into a house, ^sirach-21-22
-
-while the well-bred are slow to make an entrance.
-
-23 A boor peeps through the doorway of a house, ^sirach-21-23
-
-but the educated stay outside.
-
-24 It is rude for one to listen at a door; ^sirach-21-24
-
-the discreet person would be overwhelmed by the disgrace.
-
-25 The lips of the arrogant talk of what is not their concern, ^sirach-21-25
-
-but the discreet carefully weigh their words.
-
-26 The mind of fools is in their mouths, ^sirach-21-26
-
-but the mouth of the wise is in their mind.
-
-27 When the godless curse their adversary, ^sirach-21-27
-
-they really curse themselves.
-
-28 Slanderers sully themselves, ^sirach-21-28
-
-and are hated by their neighbors.
+28 Slanderers sully themselves,<br>and are hated by their neighbors. ^sirach-21-28
 
 \* (21:1] – [10) Under various figures, the consequences of sin are described as destructive of wealth, and even of life, deserving of death (vv. [2] – [4], [6a], [8] – [10]). Fear of the Lord motivates repentance (vv. [5], [6b]).
 

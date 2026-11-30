@@ -102,15 +102,7 @@ description: Luke, Chapter 19
 
 37 and now as he was approaching the slope of the Mount of Olives, the whole multitude of his disciples began to praise God aloud with joy for all the mighty deeds they had seen. ^luke-19-37
 
-38 They proclaimed: ^luke-19-38
-
-“Blessed is the king who comes
-
-in the name of the Lord.
-
-Peace in heaven
-
-and glory in the highest.”
+38 They proclaimed:<br>“Blessed is the king who comes<br>in the name of the Lord.<br>Peace in heaven<br>and glory in the highest.” ^luke-19-38
 
 39 Some of the Pharisees in the crowd said to him, “Teacher, rebuke your disciples.” ^luke-19-39
 

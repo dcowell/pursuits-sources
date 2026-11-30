@@ -24,61 +24,19 @@ description: Ezekiel, Chapter 15
 
 1 The word of the LORD came to me: ^ezekiel-15-1
 
-2 Son of man, ^ezekiel-15-2
+2 Son of man,<br>what makes the wood of the vine<br>Better than the wood of branches<br>found on the trees in the forest? ^ezekiel-15-2
 
-what makes the wood of the vine
+3 Can wood be taken from it<br>to make something useful?<br>Can someone make even a peg out of it<br>on which to hang a vessel? ^ezekiel-15-3
 
-Better than the wood of branches
+4 Of course not! If it is fed to the fire for fuel,<br>and the fire devours both ends of it,<br>Leaving the middle charred,<br>is it useful for anything then? ^ezekiel-15-4
 
-found on the trees in the forest?
+5 Even when it is whole<br>it cannot be used for anything;<br>So when fire has devoured and charred it,<br>how useful can it be? ^ezekiel-15-5
 
-3 Can wood be taken from it ^ezekiel-15-3
+6 Therefore, thus says the Lord G OD:<br>Like vine wood among forest trees,<br>which I have given as fuel for fire,<br>So I will give the inhabitants of Jerusalem. ^ezekiel-15-6
 
-to make something useful?
+7 I will set my face against them:<br>Although they have escaped the fire,<br>the fire will still devour them;<br>You shall know that I am the LORD,<br>when I set my face against them. ^ezekiel-15-7
 
-Can someone make even a peg out of it
-
-on which to hang a vessel?
-
-4 Of course not! If it is fed to the fire for fuel, ^ezekiel-15-4
-
-and the fire devours both ends of it,
-
-Leaving the middle charred,
-
-is it useful for anything then?
-
-5 Even when it is whole ^ezekiel-15-5
-
-it cannot be used for anything;
-
-So when fire has devoured and charred it,
-
-how useful can it be?
-
-6 Therefore, thus says the Lord G OD: ^ezekiel-15-6
-
-Like vine wood among forest trees,
-
-which I have given as fuel for fire,
-
-So I will give the inhabitants of Jerusalem.
-
-7 I will set my face against them: ^ezekiel-15-7
-
-Although they have escaped the fire,
-
-the fire will still devour them;
-
-You shall know that I am the LORD,
-
-when I set my face against them.
-
-8 Yes, I will make the land desolate, ^ezekiel-15-8
-
-because they are so unfaithful—
-
-oracle of the Lord G OD.
+8 Yes, I will make the land desolate,<br>because they are so unfaithful—<br>oracle of the Lord G OD. ^ezekiel-15-8
 
 \* (15:1] – [8) Verses [2] – [5] point out that the wood of the vinestock may be burned for fuel, fit only for destruction. In vv. [6] – [8] Ezekiel asserts that Jerusalem has the same destiny.
 

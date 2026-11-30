@@ -20,145 +20,47 @@ description: Isaiah, Chapter 9
 
 ## Chapter 9
 
-1 The people who walked in darkness ^isaiah-09-1
+1 The people who walked in darkness<br>have seen a great light;<br>Upon those who lived in a land of gloom<br>a light has shone. ^isaiah-09-1
 
-have seen a great light;
+2 You have brought them abundant joy<br>and great rejoicing;<br>They rejoice before you as people rejoice at harvest,<br>as they exult when dividing the spoils. ^isaiah-09-2
 
-Upon those who lived in a land of gloom
+3 For the yoke that burdened them,<br>the pole on their shoulder,<br>The rod of their taskmaster,<br>you have smashed, as on the day of Midian. ^isaiah-09-3
 
-a light has shone.
+4 For every boot that tramped in battle,<br>every cloak rolled in blood,<br>will be burned as fuel for fire. ^isaiah-09-4
 
-2 You have brought them abundant joy ^isaiah-09-2
+5 For a child is born to us, a son is given to us;<br>upon his shoulder dominion rests.<br>They name him Wonder-Counselor, God-Hero,<br>Father-Forever, Prince of Peace. ^isaiah-09-5
 
-and great rejoicing;
-
-They rejoice before you as people rejoice at harvest,
-
-as they exult when dividing the spoils.
-
-3 For the yoke that burdened them, ^isaiah-09-3
-
-the pole on their shoulder,
-
-The rod of their taskmaster,
-
-you have smashed, as on the day of Midian.
-
-4 For every boot that tramped in battle, ^isaiah-09-4
-
-every cloak rolled in blood,
-
-will be burned as fuel for fire.
-
-5 For a child is born to us, a son is given to us; ^isaiah-09-5
-
-upon his shoulder dominion rests.
-
-They name him Wonder-Counselor, God-Hero,
-
-Father-Forever, Prince of Peace.
-
-6 His dominion is vast ^isaiah-09-6
-
-and forever peaceful,
-
-Upon David’s throne, and over his kingdom,
-
-which he confirms and sustains
-
-By judgment and justice,
-
-both now and forever.
-
-The zeal of the LORD of hosts will do this!
+6 His dominion is vast<br>and forever peaceful,<br>Upon David’s throne, and over his kingdom,<br>which he confirms and sustains<br>By judgment and justice,<br>both now and forever.<br>The zeal of the LORD of hosts will do this! ^isaiah-09-6
 
 ### Judgment on the Northern Kingdom
 
-7 The Lord has sent a word against Jacob, ^isaiah-09-7
+7 The Lord has sent a word against Jacob,<br>and it falls upon Israel; ^isaiah-09-7
 
-and it falls upon Israel;
+8 And all the people know it—<br>Ephraim and those who dwell in Samaria—<br>those who say in arrogance and pride of heart, ^isaiah-09-8
 
-8 And all the people know it— ^isaiah-09-8
+9 “Bricks have fallen,<br>but we will rebuild with cut stone;<br>Sycamores have been felled,<br>but we will replace them with cedars.” ^isaiah-09-9
 
-Ephraim and those who dwell in Samaria—
+10 So the LORD raises up their foes against them<br>and stirs up their enemies to action— ^isaiah-09-10
 
-those who say in arrogance and pride of heart,
+11 Aram from the east and the Philistines from the west—<br>they devour Israel with open mouth.<br>For all this, his wrath is not turned back,<br>and his hand is still outstretched! ^isaiah-09-11
 
-9 “Bricks have fallen, ^isaiah-09-9
+12 The people do not turn back to the one who struck them,<br>nor do they seek the LORD of hosts. ^isaiah-09-12
 
-but we will rebuild with cut stone;
+13 So the LORD cuts off from Israel head and tail,<br>palm branch and reed in one day. ^isaiah-09-13
 
-Sycamores have been felled,
+14 (The elder and the noble are the head,<br>the prophet who teaches falsehood is the tail.) ^isaiah-09-14
 
-but we will replace them with cedars.”
+15 Those who lead this people lead them astray,<br>and those who are led are swallowed up. ^isaiah-09-15
 
-10 So the LORD raises up their foes against them ^isaiah-09-10
+16 That is why the Lord does not spare their young men,<br>and their orphans and widows he does not pity;<br>For they are totally impious and wicked,<br>and every mouth speaks folly.<br>For all this, his wrath is not turned back,<br>his hand is still outstretched! ^isaiah-09-16
 
-and stirs up their enemies to action—
+17 For wickedness burns like fire,<br>devouring brier and thorn;<br>It kindles the forest thickets,<br>which go up in columns of smoke. ^isaiah-09-17
 
-11 Aram from the east and the Philistines from the west— ^isaiah-09-11
+18 At the wrath of the LORD of hosts the land quakes,<br>and the people are like fuel for fire;<br>no one spares his brother. ^isaiah-09-18
 
-they devour Israel with open mouth.
+19 They hack on the right, but remain hungry;<br>they devour on the left, but are not filled.<br>Each devours the flesh of the neighbor; ^isaiah-09-19
 
-For all this, his wrath is not turned back,
-
-and his hand is still outstretched!
-
-12 The people do not turn back to the one who struck them, ^isaiah-09-12
-
-nor do they seek the LORD of hosts.
-
-13 So the LORD cuts off from Israel head and tail, ^isaiah-09-13
-
-palm branch and reed in one day.
-
-14 (The elder and the noble are the head, ^isaiah-09-14
-
-the prophet who teaches falsehood is the tail.)
-
-15 Those who lead this people lead them astray, ^isaiah-09-15
-
-and those who are led are swallowed up.
-
-16 That is why the Lord does not spare their young men, ^isaiah-09-16
-
-and their orphans and widows he does not pity;
-
-For they are totally impious and wicked,
-
-and every mouth speaks folly.
-
-For all this, his wrath is not turned back,
-
-his hand is still outstretched!
-
-17 For wickedness burns like fire, ^isaiah-09-17
-
-devouring brier and thorn;
-
-It kindles the forest thickets,
-
-which go up in columns of smoke.
-
-18 At the wrath of the LORD of hosts the land quakes, ^isaiah-09-18
-
-and the people are like fuel for fire;
-
-no one spares his brother.
-
-19 They hack on the right, but remain hungry; ^isaiah-09-19
-
-they devour on the left, but are not filled.
-
-Each devours the flesh of the neighbor;
-
-20 Manasseh devours Ephraim, and Ephraim Manasseh, ^isaiah-09-20
-
-together they turn on Judah.
-
-For all this, his wrath is not turned back,
-
-his hand is still outstretched!
+20 Manasseh devours Ephraim, and Ephraim Manasseh,<br>together they turn on Judah.<br>For all this, his wrath is not turned back,<br>his hand is still outstretched! ^isaiah-09-20
 
 \* (9:3) Day of Midian: when God used the judge Gideon to deliver these northern territories from Midianite oppression ([Jgs 6] – [7]).
 

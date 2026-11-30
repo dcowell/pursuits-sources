@@ -22,9 +22,7 @@ description: 1 Chronicles, Chapter 25
 
 **The Singers.**
 
-1 David and the leaders of the liturgy set apart for the service the sons of Asaph, Heman, and Jeduthun, who prophesied to the accompaniment of lyres and harps and cymbals. ^1-chronicles-25-1
-
-This is the list of those who performed this service:
+1 David and the leaders of the liturgy set apart for the service the sons of Asaph, Heman, and Jeduthun, who prophesied to the accompaniment of lyres and harps and cymbals.<br>This is the list of those who performed this service: ^1-chronicles-25-1
 
 2 Of the sons of Asaph: Zaccur, Joseph, Nethaniah, and Asharelah, sons of Asaph, under the direction of Asaph, who prophesied under the guidance of the king. ^1-chronicles-25-2
 

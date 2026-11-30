@@ -67,15 +67,7 @@ description: Acts of the Apostles, Chapter 1
 
 19 This became known to everyone who lived in Jerusalem, so that the parcel of land was called in their language ‘Akeldama,’ that is, Field of Blood. ^acts-of-the-apostles-01-19
 
-20 For it is written in the Book of Psalms: ^acts-of-the-apostles-01-20
-
-‘Let his encampment become desolate,
-
-and may no one dwell in it.’
-
-And:
-
-‘May another take his office.’
+20 For it is written in the Book of Psalms:<br>‘Let his encampment become desolate,<br>and may no one dwell in it.’<br>And:<br>‘May another take his office.’ ^acts-of-the-apostles-01-20
 
 21 Therefore, it is necessary that one of the men who accompanied us the whole time the Lord Jesus came and went among us, ^acts-of-the-apostles-01-21
 

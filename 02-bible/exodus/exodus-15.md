@@ -20,93 +20,39 @@ description: exodus-chapter 15
 
 ## Chapter 15
 
-1 Then Moses and the Israelites sang this song to the LORD: ^exodus-15-1
+1 Then Moses and the Israelites sang this song to the LORD:<br>I will sing to the LORD, for he is gloriously triumphant;<br>horse and chariot he has cast into the sea. ^exodus-15-1
 
-I will sing to the LORD, for he is gloriously triumphant;
+2 My strength and my refuge is the LORD,<br>and he has become my savior.<br>This is my God, I praise him;<br>the God of my father, I extol him. ^exodus-15-2
 
-horse and chariot he has cast into the sea.
+3 The LORD is a warrior,<br>LORD is his name! ^exodus-15-3
 
-2 My strength and my refuge is the LORD, ^exodus-15-2
+4 Pharaoh’s chariots and army he hurled into the sea;<br>the elite of his officers were drowned in the Red Sea. ^exodus-15-4
 
-and he has become my savior.
+5 The flood waters covered them,<br>they sank into the depths like a stone. ^exodus-15-5
 
-This is my God, I praise him;
+6 Your right hand, O LORD, magnificent in power,<br>your right hand, O LORD, shattered the enemy. ^exodus-15-6
 
-the God of my father, I extol him.
+7 In your great majesty you overthrew your adversaries;<br>you loosed your wrath to consume them like stubble. ^exodus-15-7
 
-3 The LORD is a warrior, ^exodus-15-3
+8 At the blast of your nostrils the waters piled up,<br>the flowing waters stood like a mound,<br>the flood waters foamed in the midst of the sea. ^exodus-15-8
 
-LORD is his name!
+9 The enemy boasted, “I will pursue and overtake them;<br>I will divide the spoils and have my fill of them;<br>I will draw my sword; my hand will despoil them!” ^exodus-15-9
 
-4 Pharaoh’s chariots and army he hurled into the sea; ^exodus-15-4
+10 When you blew with your breath, the sea covered them;<br>like lead they sank in the mighty waters. ^exodus-15-10
 
-the elite of his officers were drowned in the Red Sea.
-
-5 The flood waters covered them, ^exodus-15-5
-
-they sank into the depths like a stone.
-
-6 Your right hand, O LORD, magnificent in power, ^exodus-15-6
-
-your right hand, O LORD, shattered the enemy.
-
-7 In your great majesty you overthrew your adversaries; ^exodus-15-7
-
-you loosed your wrath to consume them like stubble.
-
-8 At the blast of your nostrils the waters piled up, ^exodus-15-8
-
-the flowing waters stood like a mound,
-
-the flood waters foamed in the midst of the sea.
-
-9 The enemy boasted, “I will pursue and overtake them; ^exodus-15-9
-
-I will divide the spoils and have my fill of them;
-
-I will draw my sword; my hand will despoil them!”
-
-10 When you blew with your breath, the sea covered them; ^exodus-15-10
-
-like lead they sank in the mighty waters.
-
-11 Who is like you among the gods, O LORD? ^exodus-15-11
-
-Who is like you, magnificent among the holy ones?
-
-Awe-inspiring in deeds of renown, worker of wonders,
+11 Who is like you among the gods, O LORD?<br>Who is like you, magnificent among the holy ones?<br>Awe-inspiring in deeds of renown, worker of wonders, ^exodus-15-11
 
 12 when you stretched out your right hand, the earth swallowed them! ^exodus-15-12
 
-13 In your love you led the people you redeemed; ^exodus-15-13
+13 In your love you led the people you redeemed;<br>in your strength you guided them to your holy dwelling. ^exodus-15-13
 
-in your strength you guided them to your holy dwelling.
+14 The peoples heard and quaked;<br>anguish gripped the dwellers in Philistia. ^exodus-15-14
 
-14 The peoples heard and quaked; ^exodus-15-14
+15 Then were the chieftains of Edom dismayed,<br>the nobles of Moab seized by trembling;<br>All the inhabitants of Canaan melted away; ^exodus-15-15
 
-anguish gripped the dwellers in Philistia.
+16 terror and dread fell upon them.<br>By the might of your arm they became silent like stone,<br>while your people, LORD, passed over,<br>while the people whom you created passed over. ^exodus-15-16
 
-15 Then were the chieftains of Edom dismayed, ^exodus-15-15
-
-the nobles of Moab seized by trembling;
-
-All the inhabitants of Canaan melted away;
-
-16 terror and dread fell upon them. ^exodus-15-16
-
-By the might of your arm they became silent like stone,
-
-while your people, LORD, passed over,
-
-while the people whom you created passed over.
-
-17 You brought them in, you planted them ^exodus-15-17
-
-on the mountain that is your own—
-
-The place you made the base of your throne, LORD,
-
-the sanctuary, LORD, your hands established.
+17 You brought them in, you planted them<br>on the mountain that is your own—<br>The place you made the base of your throne, LORD,<br>the sanctuary, LORD, your hands established. ^exodus-15-17
 
 18 May the LORD reign forever and ever! ^exodus-15-18
 
@@ -114,11 +60,7 @@ the sanctuary, LORD, your hands established.
 
 20 Then the prophet Miriam, Aaron’s sister, took a tambourine in her hand, while all the women went out after her with tambourines, dancing; ^exodus-15-20
 
-21 and she responded to them: ^exodus-15-21
-
-Sing to the LORD, for he is gloriously triumphant;
-
-horse and chariot he has cast into the sea.
+21 and she responded to them:<br>Sing to the LORD, for he is gloriously triumphant;<br>horse and chariot he has cast into the sea. ^exodus-15-21
 
 # V. the Journey in the Wilderness to Sinai
 
@@ -130,9 +72,7 @@ horse and chariot he has cast into the sea.
 
 24 As the people grumbled against Moses, saying, “What are we to drink?” ^exodus-15-24
 
-25 he cried out to the LORD, who pointed out to him a piece of wood. When he threw it into the water, the water became fresh. ^exodus-15-25
-
-It was here that God, in making statutes and ordinances for them, put them to the test.
+25 he cried out to the LORD, who pointed out to him a piece of wood. When he threw it into the water, the water became fresh.<br>It was here that God, in making statutes and ordinances for them, put them to the test. ^exodus-15-25
 
 26 He said: If you listen closely to the voice of the LORD, your God, and do what is right in his eyes: if you heed his commandments and keep all his statutes, I will not afflict you with any of the diseases with which I afflicted the Egyptians; for I, the LORD, am your healer. ^exodus-15-26
 

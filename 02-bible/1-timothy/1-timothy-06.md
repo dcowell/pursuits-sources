@@ -72,9 +72,7 @@ description: 1 Timothy, Chapter 6
 
 20 O Timothy, guard what has been entrusted to you. Avoid profane babbling and the absurdities of so-called knowledge. ^1-timothy-06-20
 
-21 By professing it, some people have deviated from the faith. ^1-timothy-06-21
-
-Grace be with all of you.
+21 By professing it, some people have deviated from the faith.<br>Grace be with all of you. ^1-timothy-06-21
 
 \* (6:1] – [2) Compare the tables for household duties, such as that of [Col 3:18] – [4:1]. Domestic relationships derive new meaning from the Christian faith.
 

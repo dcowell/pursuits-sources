@@ -30,301 +30,71 @@ description: Nehemiah, Chapter 9
 
 4 Standing on the platform of the Levites were Jeshua, Binnui, Kadmiel, Shebaniah, Bunni, Sherebiah, Bani, and Chenani, who cried out to the LORD their God, with a loud voice. ^nehemiah-09-4
 
-5 The Levites Jeshua, Kadmiel, Bani, Hashabneiah, Sherebiah, Hodiah, Shebaniah, and Pethahiah said, ^nehemiah-09-5
+5 The Levites Jeshua, Kadmiel, Bani, Hashabneiah, Sherebiah, Hodiah, Shebaniah, and Pethahiah said,<br>“Arise, bless the LORD, your God,<br>from eternity to eternity!”<br>“And may they bless your glorious name,<br>which is exalted above all blessing and praise.” ^nehemiah-09-5
 
-“Arise, bless the LORD, your God,
+6 “You are the LORD, you alone;<br>You made the heavens,<br>the highest heavens and all their host,<br>The earth and all that is upon it,<br>the seas and all that is in them.<br>To all of them you give life,<br>the heavenly hosts bow down before you. ^nehemiah-09-6
 
-from eternity to eternity!”
+7 You are the LORD God<br>who chose Abram,<br>Who brought him from Ur of the Chaldees,<br>who named him [[abraham|Abraham]]. ^nehemiah-09-7
 
-“And may they bless your glorious name,
+8 You found his heart faithful in your sight,<br>you made the covenant with him<br>To give the land of the Canaanites,<br>Hittites, Amorites,<br>Perizzites, Jebusites, and Girgashites<br>to him and his descendants.<br>You fulfilled your promises,<br>for you are just. ^nehemiah-09-8
 
-which is exalted above all blessing and praise.”
+9 You saw the affliction of our ancestors in Egypt,<br>you heard their cry by the Red Sea; ^nehemiah-09-9
 
-6 “You are the LORD, you alone; ^nehemiah-09-6
+10 You worked signs and wonders against Pharaoh,<br>against all his servants and the people of his land,<br>Because you knew of their insolence toward them;<br>thus you made for yourself a name even to this day. ^nehemiah-09-10
 
-You made the heavens,
+11 The sea you divided before them,<br>on dry ground they passed through the midst of the sea;<br>Their pursuers you hurled into the depths,<br>like a stone into the mighty waters. ^nehemiah-09-11
 
-the highest heavens and all their host,
+12 With a column of cloud you led them by day,<br>and by night with a column of fire,<br>To light the way of their journey,<br>the way in which they must travel. ^nehemiah-09-12
 
-The earth and all that is upon it,
+13 On Mount Sinai you came down,<br>you spoke with them from heaven;<br>You gave them just ordinances, true laws,<br>good statutes and commandments; ^nehemiah-09-13
 
-the seas and all that is in them.
+14 Your holy sabbath you made known to them,<br>commandments, statutes, and law you prescribed for them,<br>by the hand of Moses your servant. ^nehemiah-09-14
 
-To all of them you give life,
+15 Food from heaven you gave them in their hunger,<br>water from a rock you sent them in their thirst.<br>You told them to enter and occupy the land<br>which you had sworn to give them. ^nehemiah-09-15
 
-the heavenly hosts bow down before you.
+16 But they, our ancestors, proved to be insolent;<br>they were obdurate and did not obey your commandments. ^nehemiah-09-16
 
-7 You are the LORD God ^nehemiah-09-7
+17 They refused to obey and no longer remembered<br>the wonders you had worked for them.<br>They were obdurate and appointed a leader<br>in order to return to their slavery in Egypt.<br>But you are a forgiving God, gracious and merciful,<br>slow to anger and rich in mercy;<br>you did not forsake them. ^nehemiah-09-17
 
-who chose Abram,
+18 Though they made for themselves a molten calf,<br>and proclaimed, ‘Here is your God who brought you up from Egypt,’<br>and were guilty of great insults, ^nehemiah-09-18
 
-Who brought him from Ur of the Chaldees,
+19 Yet in your great mercy<br>you did not forsake them in the desert.<br>By day the column of cloud did not cease to lead them on their journey,<br>by night the column of fire did not cease to light the way they were to travel. ^nehemiah-09-19
 
-who named him [[abraham|Abraham]].
+20 Your good spirit you bestowed on them,<br>to give them understanding;<br>Your manna you did not withhold from their mouths,<br>and you gave them water in their thirst. ^nehemiah-09-20
 
-8 You found his heart faithful in your sight, ^nehemiah-09-8
+21 Forty years in the desert you sustained them:<br>they did not want;<br>Their garments did not become worn,<br>and their feet did not swell. ^nehemiah-09-21
 
-you made the covenant with him
+22 You gave them kingdoms and peoples,<br>which you divided among them as border lands.<br>They possessed the land of Sihon, king of Heshbon,<br>and the land of Og, king of Bashan. ^nehemiah-09-22
 
-To give the land of the Canaanites,
+23 You made their children as numerous as the stars of the heavens,<br>and you brought them into the land<br>which you had commanded their ancestors to enter and possess. ^nehemiah-09-23
 
-Hittites, Amorites,
+24 The children went in to possess the land;<br>you humbled before them the Canaanite inhabitants<br>and gave them into their power,<br>Their kings and the peoples of the land,<br>to do with them as they wished. ^nehemiah-09-24
 
-Perizzites, Jebusites, and Girgashites
+25 They captured fortified cities and fertile land;<br>they took possession of houses filled with all good things,<br>Cisterns already dug, vineyards, olive groves,<br>and fruit trees in abundance.<br>They ate and had their fill,<br>fattened and feasted on your great goodness. ^nehemiah-09-25
 
-to him and his descendants.
+26 But they were contemptuous and rebelled against you:<br>they cast your law behind their backs.<br>They murdered your prophets<br>who bore witness against them to bring them back to you:<br>they were guilty of great insults. ^nehemiah-09-26
 
-You fulfilled your promises,
+27 Therefore you gave them into the power of their enemies,<br>who oppressed them.<br>But in the time of their oppression they would cry out to you,<br>and you would hear them from heaven,<br>And according to your great mercy give them saviors<br>to deliver them from the power of their enemies. ^nehemiah-09-27
 
-for you are just.
+28 As soon as they had relief,<br>they would go back to doing evil in your sight.<br>Again you abandoned them to the power of their enemies,<br>who crushed them.<br>Once again they cried out to you, and you heard them from heaven<br>and delivered them according to your mercy, many times over. ^nehemiah-09-28
 
-9 You saw the affliction of our ancestors in Egypt, ^nehemiah-09-9
+29 You bore witness against them,<br>to bring them back to your law.<br>But they were insolent<br>and would not obey your commandments;<br>They sinned against your ordinances,<br>which give life to those who keep them.<br>They turned stubborn backs, stiffened their necks,<br>and would not obey. ^nehemiah-09-29
 
-you heard their cry by the Red Sea;
+30 You were patient with them for many years,<br>bearing witness against them through your spirit, by means of your prophets;<br>Still they would not listen.<br>Therefore you delivered them into the power of the peoples of the lands. ^nehemiah-09-30
 
-10 You worked signs and wonders against Pharaoh, ^nehemiah-09-10
+31 Yet in your great mercy you did not completely destroy them<br>and did not forsake them, for you are a gracious and merciful God. ^nehemiah-09-31
 
-against all his servants and the people of his land,
+32 Now, our God, great, mighty, and awesome God,<br>who preserves the covenant of mercy,<br>do not discount all the hardship that has befallen us,<br>Our kings, our princes, our priests,<br>our prophets, our ancestors, and your entire people,<br>from the time of the kings of Assyria until this day! ^nehemiah-09-32
 
-Because you knew of their insolence toward them;
+33 In all that has come upon us you have been just,<br>for you kept faith while we have done evil. ^nehemiah-09-33
 
-thus you made for yourself a name even to this day.
+34 Yes, our kings, our princes, our priests, and our ancestors<br>have not kept your law;<br>They paid no attention to your commandments<br>and the warnings which you gave them. ^nehemiah-09-34
 
-11 The sea you divided before them, ^nehemiah-09-11
+35 While they were still in their kingdom,<br>in the midst of the many good things that you had given them<br>And in the wide, fertile land<br>that you had spread out before them,<br>They did not serve you<br>nor turn away from their evil deeds. ^nehemiah-09-35
 
-on dry ground they passed through the midst of the sea;
+36 Today we are slaves!<br>As for the land which you gave our ancestors<br>That they might eat its fruits and good things—<br>see, we have become slaves upon it! ^nehemiah-09-36
 
-Their pursuers you hurled into the depths,
-
-like a stone into the mighty waters.
-
-12 With a column of cloud you led them by day, ^nehemiah-09-12
-
-and by night with a column of fire,
-
-To light the way of their journey,
-
-the way in which they must travel.
-
-13 On Mount Sinai you came down, ^nehemiah-09-13
-
-you spoke with them from heaven;
-
-You gave them just ordinances, true laws,
-
-good statutes and commandments;
-
-14 Your holy sabbath you made known to them, ^nehemiah-09-14
-
-commandments, statutes, and law you prescribed for them,
-
-by the hand of Moses your servant.
-
-15 Food from heaven you gave them in their hunger, ^nehemiah-09-15
-
-water from a rock you sent them in their thirst.
-
-You told them to enter and occupy the land
-
-which you had sworn to give them.
-
-16 But they, our ancestors, proved to be insolent; ^nehemiah-09-16
-
-they were obdurate and did not obey your commandments.
-
-17 They refused to obey and no longer remembered ^nehemiah-09-17
-
-the wonders you had worked for them.
-
-They were obdurate and appointed a leader
-
-in order to return to their slavery in Egypt.
-
-But you are a forgiving God, gracious and merciful,
-
-slow to anger and rich in mercy;
-
-you did not forsake them.
-
-18 Though they made for themselves a molten calf, ^nehemiah-09-18
-
-and proclaimed, ‘Here is your God who brought you up from Egypt,’
-
-and were guilty of great insults,
-
-19 Yet in your great mercy ^nehemiah-09-19
-
-you did not forsake them in the desert.
-
-By day the column of cloud did not cease to lead them on their journey,
-
-by night the column of fire did not cease to light the way they were to travel.
-
-20 Your good spirit you bestowed on them, ^nehemiah-09-20
-
-to give them understanding;
-
-Your manna you did not withhold from their mouths,
-
-and you gave them water in their thirst.
-
-21 Forty years in the desert you sustained them: ^nehemiah-09-21
-
-they did not want;
-
-Their garments did not become worn,
-
-and their feet did not swell.
-
-22 You gave them kingdoms and peoples, ^nehemiah-09-22
-
-which you divided among them as border lands.
-
-They possessed the land of Sihon, king of Heshbon,
-
-and the land of Og, king of Bashan.
-
-23 You made their children as numerous as the stars of the heavens, ^nehemiah-09-23
-
-and you brought them into the land
-
-which you had commanded their ancestors to enter and possess.
-
-24 The children went in to possess the land; ^nehemiah-09-24
-
-you humbled before them the Canaanite inhabitants
-
-and gave them into their power,
-
-Their kings and the peoples of the land,
-
-to do with them as they wished.
-
-25 They captured fortified cities and fertile land; ^nehemiah-09-25
-
-they took possession of houses filled with all good things,
-
-Cisterns already dug, vineyards, olive groves,
-
-and fruit trees in abundance.
-
-They ate and had their fill,
-
-fattened and feasted on your great goodness.
-
-26 But they were contemptuous and rebelled against you: ^nehemiah-09-26
-
-they cast your law behind their backs.
-
-They murdered your prophets
-
-who bore witness against them to bring them back to you:
-
-they were guilty of great insults.
-
-27 Therefore you gave them into the power of their enemies, ^nehemiah-09-27
-
-who oppressed them.
-
-But in the time of their oppression they would cry out to you,
-
-and you would hear them from heaven,
-
-And according to your great mercy give them saviors
-
-to deliver them from the power of their enemies.
-
-28 As soon as they had relief, ^nehemiah-09-28
-
-they would go back to doing evil in your sight.
-
-Again you abandoned them to the power of their enemies,
-
-who crushed them.
-
-Once again they cried out to you, and you heard them from heaven
-
-and delivered them according to your mercy, many times over.
-
-29 You bore witness against them, ^nehemiah-09-29
-
-to bring them back to your law.
-
-But they were insolent
-
-and would not obey your commandments;
-
-They sinned against your ordinances,
-
-which give life to those who keep them.
-
-They turned stubborn backs, stiffened their necks,
-
-and would not obey.
-
-30 You were patient with them for many years, ^nehemiah-09-30
-
-bearing witness against them through your spirit, by means of your prophets;
-
-Still they would not listen.
-
-Therefore you delivered them into the power of the peoples of the lands.
-
-31 Yet in your great mercy you did not completely destroy them ^nehemiah-09-31
-
-and did not forsake them, for you are a gracious and merciful God.
-
-32 Now, our God, great, mighty, and awesome God, ^nehemiah-09-32
-
-who preserves the covenant of mercy,
-
-do not discount all the hardship that has befallen us,
-
-Our kings, our princes, our priests,
-
-our prophets, our ancestors, and your entire people,
-
-from the time of the kings of Assyria until this day!
-
-33 In all that has come upon us you have been just, ^nehemiah-09-33
-
-for you kept faith while we have done evil.
-
-34 Yes, our kings, our princes, our priests, and our ancestors ^nehemiah-09-34
-
-have not kept your law;
-
-They paid no attention to your commandments
-
-and the warnings which you gave them.
-
-35 While they were still in their kingdom, ^nehemiah-09-35
-
-in the midst of the many good things that you had given them
-
-And in the wide, fertile land
-
-that you had spread out before them,
-
-They did not serve you
-
-nor turn away from their evil deeds.
-
-36 Today we are slaves! ^nehemiah-09-36
-
-As for the land which you gave our ancestors
-
-That they might eat its fruits and good things—
-
-see, we have become slaves upon it!
-
-37 Its rich produce goes to the kings ^nehemiah-09-37
-
-you set over us because of our sins,
-
-Who rule over our bodies and our cattle as they please.
-
-We are in great distress!”
+37 Its rich produce goes to the kings<br>you set over us because of our sins,<br>Who rule over our bodies and our cattle as they please.<br>We are in great distress!” ^nehemiah-09-37
 
 \* (9:1] – [5) The feast of Booths is followed by a penitential liturgy. Since it includes separation from foreigners, some read it as a sequel to [Ezr 9] – [10].
 

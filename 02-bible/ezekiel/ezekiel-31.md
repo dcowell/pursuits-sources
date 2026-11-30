@@ -26,195 +26,37 @@ description: Ezekiel, Chapter 31
 
 2 Son of man, say to Pharaoh, the king of Egypt, and to his hordes: In your greatness, whom do you resemble? ^ezekiel-31-2
 
-3 Assyria! It is Assyria! ^ezekiel-31-3
+3 Assyria! It is Assyria!<br>A cedar of Lebanon—<br>Beautiful branches,<br>thick shade,<br>Towering heights,<br>its crown in the clouds! ^ezekiel-31-3
 
-A cedar of Lebanon—
+4 The waters made it grow,<br>the deep made it tall,<br>Letting its currents flow<br>around the place it was planted,<br>Then sending its channels<br>to all the other trees of the field. ^ezekiel-31-4
 
-Beautiful branches,
+5 Thereupon it towered in height<br>above all the trees in the field;<br>Its branches were numerous<br>and its boughs long,<br>Because of the many waters<br>sent to its shoots. ^ezekiel-31-5
 
-thick shade,
+6 In its branches nested<br>all the birds of the sky;<br>Under its boughs all the wild animals<br>gave birth,<br>And in its shade dwelt<br>all the mighty nations. ^ezekiel-31-6
 
-Towering heights,
+7 It was magnificent in size<br>and in the length of its branches,<br>For its roots reached down<br>to the many waters. ^ezekiel-31-7
 
-its crown in the clouds!
+8 In the garden of God,<br>no cedars could rival it,<br>No juniper could equal its branches,<br>no plane tree match its boughs.<br>No tree in the garden of God<br>could match its beauty. ^ezekiel-31-8
 
-4 The waters made it grow, ^ezekiel-31-4
+9 I made it beautiful<br>with abundant foliage,<br>So that all the trees in Eden<br>were envious of it. ^ezekiel-31-9
 
-the deep made it tall,
+10 Therefore, thus says the Lord G OD:<br>Because it was arrogant about its height,<br>lifting its crown among the clouds<br>and exalting itself because of its size, ^ezekiel-31-10
 
-Letting its currents flow
+11 I handed it over to a ruler of nations<br>to deal with it according to its evil.<br>I have cast it off, ^ezekiel-31-11
 
-around the place it was planted,
+12 and foreigners have cut it down,<br>The most ruthless nations,<br>have hurled it on the mountains.<br>Its boughs fell into every valley<br>and its branches lay broken<br>in every ravine in the land.<br>All the peoples of the earth<br>departed from its shade<br>when it was hurled down. ^ezekiel-31-12
 
-Then sending its channels
+13 On its fallen trunk<br>sit all the birds of the sky;<br>Beside its fallen branches,<br>are found all the beasts of the field. ^ezekiel-31-13
 
-to all the other trees of the field.
+14 This has happened so no well-watered tree<br>will gain such lofty height,<br>or lift its crown to the clouds.<br>Not one of those fed by water<br>will tower in height over the rest.<br>For all of them are destined for death,<br>for the underworld, among mere mortals,<br>with those who go down to the pit. ^ezekiel-31-14
 
-5 Thereupon it towered in height ^ezekiel-31-5
+15 Thus says the Lord G OD:<br>On the day it went down to Sheol,<br>I made the deep close up<br>in mourning for it.<br>I restrained the currents of the deep,<br>and held back the many waters.<br>I darkened Lebanon because of it,<br>and all the trees of the field<br>languished because of it. ^ezekiel-31-15
 
-above all the trees in the field;
+16 At the sound of its fall,<br>I made nations shudder,<br>When I cast it down to Sheol<br>with those who go down to the pit.<br>In the underworld<br>all the trees of Eden took comfort:<br>Lebanon’s choicest and best,<br>all that were fed by the waters. ^ezekiel-31-16
 
-Its branches were numerous
+17 They too will go down to Sheol,<br>to those slain by the sword,<br>Its allies who dwelt<br>in its shade among the nations. ^ezekiel-31-17
 
-and its boughs long,
-
-Because of the many waters
-
-sent to its shoots.
-
-6 In its branches nested ^ezekiel-31-6
-
-all the birds of the sky;
-
-Under its boughs all the wild animals
-
-gave birth,
-
-And in its shade dwelt
-
-all the mighty nations.
-
-7 It was magnificent in size ^ezekiel-31-7
-
-and in the length of its branches,
-
-For its roots reached down
-
-to the many waters.
-
-8 In the garden of God, ^ezekiel-31-8
-
-no cedars could rival it,
-
-No juniper could equal its branches,
-
-no plane tree match its boughs.
-
-No tree in the garden of God
-
-could match its beauty.
-
-9 I made it beautiful ^ezekiel-31-9
-
-with abundant foliage,
-
-So that all the trees in Eden
-
-were envious of it.
-
-10 Therefore, thus says the Lord G OD: ^ezekiel-31-10
-
-Because it was arrogant about its height,
-
-lifting its crown among the clouds
-
-and exalting itself because of its size,
-
-11 I handed it over to a ruler of nations ^ezekiel-31-11
-
-to deal with it according to its evil.
-
-I have cast it off,
-
-12 and foreigners have cut it down, ^ezekiel-31-12
-
-The most ruthless nations,
-
-have hurled it on the mountains.
-
-Its boughs fell into every valley
-
-and its branches lay broken
-
-in every ravine in the land.
-
-All the peoples of the earth
-
-departed from its shade
-
-when it was hurled down.
-
-13 On its fallen trunk ^ezekiel-31-13
-
-sit all the birds of the sky;
-
-Beside its fallen branches,
-
-are found all the beasts of the field.
-
-14 This has happened so no well-watered tree ^ezekiel-31-14
-
-will gain such lofty height,
-
-or lift its crown to the clouds.
-
-Not one of those fed by water
-
-will tower in height over the rest.
-
-For all of them are destined for death,
-
-for the underworld, among mere mortals,
-
-with those who go down to the pit.
-
-15 Thus says the Lord G OD: ^ezekiel-31-15
-
-On the day it went down to Sheol,
-
-I made the deep close up
-
-in mourning for it.
-
-I restrained the currents of the deep,
-
-and held back the many waters.
-
-I darkened Lebanon because of it,
-
-and all the trees of the field
-
-languished because of it.
-
-16 At the sound of its fall, ^ezekiel-31-16
-
-I made nations shudder,
-
-When I cast it down to Sheol
-
-with those who go down to the pit.
-
-In the underworld
-
-all the trees of Eden took comfort:
-
-Lebanon’s choicest and best,
-
-all that were fed by the waters.
-
-17 They too will go down to Sheol, ^ezekiel-31-17
-
-to those slain by the sword,
-
-Its allies who dwelt
-
-in its shade among the nations.
-
-18 To whom among the trees of Eden ^ezekiel-31-18
-
-do you compare in glory and greatness?
-
-You will be brought down
-
-with the trees of Eden to the underworld,
-
-And lie among the uncircumcised,
-
-with those slain by the sword.
-
-Such is Pharaoh and all his hordes—
-
-oracle of the Lord G OD.
+18 To whom among the trees of Eden<br>do you compare in glory and greatness?<br>You will be brought down<br>with the trees of Eden to the underworld,<br>And lie among the uncircumcised,<br>with those slain by the sword.<br>Such is Pharaoh and all his hordes—<br>oracle of the Lord G OD. ^ezekiel-31-18
 
 \* (31:1) The first day of the third month in the eleventh year: June 21, 587 B.C.
 

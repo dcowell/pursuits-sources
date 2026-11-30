@@ -20,43 +20,19 @@ description: Ecclesiastes, Chapter 11
 
 ## Chapter 11
 
-1 Send forth your bread upon the face of the waters; ^ecclesiastes-11-1
+1 Send forth your bread upon the face of the waters;<br>after a long time you may find it again. ^ecclesiastes-11-1
 
-after a long time you may find it again.
-
-2 Make seven, or even eight portions; ^ecclesiastes-11-2
-
-you know not what misfortune may come upon the earth.
+2 Make seven, or even eight portions;<br>you know not what misfortune may come upon the earth. ^ecclesiastes-11-2
 
 ### No One Knows What Good Will Come
 
-3 When the clouds are full, ^ecclesiastes-11-3
+3 When the clouds are full,<br>they pour out rain upon the earth.<br>Whether a tree falls to the south or to the north,<br>wherever it falls, there shall it lie. ^ecclesiastes-11-3
 
-they pour out rain upon the earth.
+4 One who pays heed to the wind will never sow,<br>and one who watches the clouds will never reap. ^ecclesiastes-11-4
 
-Whether a tree falls to the south or to the north,
+5 Just as you do not know how the life breath<br>enters the human frame in the mother’s womb,<br>So you do not know the work of God,<br>who is working in everything. ^ecclesiastes-11-5
 
-wherever it falls, there shall it lie.
-
-4 One who pays heed to the wind will never sow, ^ecclesiastes-11-4
-
-and one who watches the clouds will never reap.
-
-5 Just as you do not know how the life breath ^ecclesiastes-11-5
-
-enters the human frame in the mother’s womb,
-
-So you do not know the work of God,
-
-who is working in everything.
-
-6 In the morning sow your seed, ^ecclesiastes-11-6
-
-and at evening do not let your hand be idle:
-
-For you do not know which of the two will be successful,
-
-or whether both alike will turn out well.
+6 In the morning sow your seed,<br>and at evening do not let your hand be idle:<br>For you do not know which of the two will be successful,<br>or whether both alike will turn out well. ^ecclesiastes-11-6
 
 **Poem on Youth and Old Age.**
 
@@ -64,23 +40,9 @@ or whether both alike will turn out well.
 
 8 However many years mortals may live, let them, as they enjoy them all, remember that the days of darkness will be many. All that is to come is vanity. ^ecclesiastes-11-8
 
-9 Rejoice, O youth, while you are young ^ecclesiastes-11-9
+9 Rejoice, O youth, while you are young<br>and let your heart be glad in the days of your youth.<br>Follow the ways of your heart,<br>the vision of your eyes;<br>Yet understand regarding all this<br>that God will bring you to judgment. ^ecclesiastes-11-9
 
-and let your heart be glad in the days of your youth.
-
-Follow the ways of your heart,
-
-the vision of your eyes;
-
-Yet understand regarding all this
-
-that God will bring you to judgment.
-
-10 Banish misery from your heart ^ecclesiastes-11-10
-
-and remove pain from your body,
-
-for youth and black hair are fleeting.
+10 Banish misery from your heart<br>and remove pain from your body,<br>for youth and black hair are fleeting. ^ecclesiastes-11-10
 
 \* (:1] – [2]\] These two sayings can be understood against a commercial background. They acknowledge the uncertainty and risk such activity involves. At the same time they encourage action and a spirit of adventure. The first (v. [1]) speaks of trade and overseas investment: Export your grain (“bread”) to foreign markets and you may be surprised at the substantial profits. The second (v. [2]) encourages diversification of investment (seven, or even eight shipments of grain) to insure against heavy losses.
 

@@ -22,59 +22,21 @@ description: Isaiah, Chapter 22
 
 ### The Valley of Vision
 
-1 Oracle on the Valley of Vision: ^isaiah-22-1
+1 Oracle on the Valley of Vision:<br>What is the matter with you now, that you have gone up,<br>all of you, to the housetops, ^isaiah-22-1
 
-What is the matter with you now, that you have gone up,
+2 You who were full of noise,<br>tumultuous city,<br>exultant town?<br>Your slain are not slain with the sword,<br>nor killed in battle. ^isaiah-22-2
 
-all of you, to the housetops,
+3 All your leaders fled away together,<br>they were captured without use of bow;<br>All who were found were captured together,<br>though they had fled afar off. ^isaiah-22-3
 
-2 You who were full of noise, ^isaiah-22-2
+4 That is why I say: Turn away from me,<br>let me weep bitterly;<br>Do not try to comfort me<br>for the ruin of the daughter of my people. ^isaiah-22-4
 
-tumultuous city,
+5 It is a day of panic, rout and confusion,<br>from the Lord, the G OD of hosts, in the Valley of Vision<br>Walls crash;<br>a cry for help to the mountains. ^isaiah-22-5
 
-exultant town?
+6 Elam takes up the quiver,<br>Aram mounts the horses<br>and Kir uncovers the shields. ^isaiah-22-6
 
-Your slain are not slain with the sword,
+7 Your choice valleys are filled with chariots,<br>horses are posted at the gates— ^isaiah-22-7
 
-nor killed in battle.
-
-3 All your leaders fled away together, ^isaiah-22-3
-
-they were captured without use of bow;
-
-All who were found were captured together,
-
-though they had fled afar off.
-
-4 That is why I say: Turn away from me, ^isaiah-22-4
-
-let me weep bitterly;
-
-Do not try to comfort me
-
-for the ruin of the daughter of my people.
-
-5 It is a day of panic, rout and confusion, ^isaiah-22-5
-
-from the Lord, the G OD of hosts, in the Valley of Vision
-
-Walls crash;
-
-a cry for help to the mountains.
-
-6 Elam takes up the quiver, ^isaiah-22-6
-
-Aram mounts the horses
-
-and Kir uncovers the shields.
-
-7 Your choice valleys are filled with chariots, ^isaiah-22-7
-
-horses are posted at the gates—
-
-8 and shelter over Judah is removed. ^isaiah-22-8
-
-On that day you looked to the weapons in the House of the Forest;
+8 and shelter over Judah is removed.<br>On that day you looked to the weapons in the House of the Forest; ^isaiah-22-8
 
 9 you saw that the breaches in the City of David were many; you collected the water of the lower pool. ^isaiah-22-9
 
@@ -82,89 +44,33 @@ On that day you looked to the weapons in the House of the Forest;
 
 11 you made a reservoir between the two walls for the water of the old pool. But you did not look to the city’s Maker, nor consider the one who fashioned it long ago. ^isaiah-22-11
 
-12 On that day the Lord, ^isaiah-22-12
+12 On that day the Lord,<br>the G OD of hosts, called<br>For weeping and mourning,<br>for shaving the head and wearing sackcloth. ^isaiah-22-12
 
-the G OD of hosts, called
+13 But look! instead, there was celebration and joy,<br>slaughtering cattle and butchering sheep,<br>Eating meat and drinking wine:<br>“Eat and drink, for tomorrow we die!” ^isaiah-22-13
 
-For weeping and mourning,
-
-for shaving the head and wearing sackcloth.
-
-13 But look! instead, there was celebration and joy, ^isaiah-22-13
-
-slaughtering cattle and butchering sheep,
-
-Eating meat and drinking wine:
-
-“Eat and drink, for tomorrow we die!”
-
-14 This message was revealed in my hearing from the LORD of hosts: ^isaiah-22-14
-
-This iniquity will not be forgiven you until you die,
-
-says the Lord, the G OD of hosts.
+14 This message was revealed in my hearing from the LORD of hosts:<br>This iniquity will not be forgiven you until you die,<br>says the Lord, the G OD of hosts. ^isaiah-22-14
 
 ### Shebna and Eliakim
 
-15 Thus says the Lord, the G OD of hosts: ^isaiah-22-15
+15 Thus says the Lord, the G OD of hosts:<br>Up, go to that official,<br>Shebna, master of the palace, ^isaiah-22-15
 
-Up, go to that official,
+16 “What have you here? Whom have you here,<br>that you have hewn for yourself a tomb here,<br>Hewing a tomb on high,<br>carving a resting place in the rock?” ^isaiah-22-16
 
-Shebna, master of the palace,
+17 The LORD shall hurl you down headlong, mortal man!<br>He shall grip you firmly, ^isaiah-22-17
 
-16 “What have you here? Whom have you here, ^isaiah-22-16
+18 And roll you up and toss you like a ball<br>into a broad land.<br>There you will die, there with the chariots you glory in,<br>you disgrace to your master’s house! ^isaiah-22-18
 
-that you have hewn for yourself a tomb here,
+19 I will thrust you from your office<br>and pull you down from your station. ^isaiah-22-19
 
-Hewing a tomb on high,
+20 On that day I will summon my servant<br>Eliakim, son of Hilkiah; ^isaiah-22-20
 
-carving a resting place in the rock?”
+21 I will clothe him with your robe,<br>gird him with your sash,<br>confer on him your authority.<br>He shall be a father to the inhabitants of Jerusalem,<br>and to the house of Judah. ^isaiah-22-21
 
-17 The LORD shall hurl you down headlong, mortal man! ^isaiah-22-17
+22 I will place the key of the House of David on his shoulder;<br>what he opens, no one will shut,<br>what he shuts, no one will open. ^isaiah-22-22
 
-He shall grip you firmly,
+23 I will fix him as a peg in a firm place,<br>a seat of honor for his ancestral house; ^isaiah-22-23
 
-18 And roll you up and toss you like a ball ^isaiah-22-18
-
-into a broad land.
-
-There you will die, there with the chariots you glory in,
-
-you disgrace to your master’s house!
-
-19 I will thrust you from your office ^isaiah-22-19
-
-and pull you down from your station.
-
-20 On that day I will summon my servant ^isaiah-22-20
-
-Eliakim, son of Hilkiah;
-
-21 I will clothe him with your robe, ^isaiah-22-21
-
-gird him with your sash,
-
-confer on him your authority.
-
-He shall be a father to the inhabitants of Jerusalem,
-
-and to the house of Judah.
-
-22 I will place the key of the House of David on his shoulder; ^isaiah-22-22
-
-what he opens, no one will shut,
-
-what he shuts, no one will open.
-
-23 I will fix him as a peg in a firm place, ^isaiah-22-23
-
-a seat of honor for his ancestral house;
-
-24 On him shall hang all the glory of his ancestral house: ^isaiah-22-24
-
-descendants and offspring,
-
-all the little dishes, from bowls to jugs.
+24 On him shall hang all the glory of his ancestral house:<br>descendants and offspring,<br>all the little dishes, from bowls to jugs. ^isaiah-22-24
 
 25 On that day, says the LORD of hosts, the peg fixed in a firm place shall give way, break off and fall, and the weight that hung on it shall be done away with; for the LORD has spoken. ^isaiah-22-25
 

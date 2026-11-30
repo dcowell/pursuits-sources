@@ -22,99 +22,35 @@ description: Song of Songs, Chapter 7
 
 ### The Beauty of the Beloved
 
-1 D? Turn, turn, O Shulammite! ^song-of-songs-07-1
+1 D? Turn, turn, O Shulammite!<br>turn, turn that we may gaze upon you!<br>W How can you gaze upon the Shulammite<br>as at the dance of the two camps? ^song-of-songs-07-1
 
-turn, turn that we may gaze upon you!
+2 M How beautiful are your feet in sandals,<br>O noble daughter!<br>Your curving thighs like jewels,<br>the product of skilled hands. ^song-of-songs-07-2
 
-W How can you gaze upon the Shulammite
+3 Your valley, a round bowl<br>that should never lack mixed wine.<br>Your belly, a mound of wheat,<br>encircled with lilies. ^song-of-songs-07-3
 
-as at the dance of the two camps?
+4 Your breasts are like two fawns,<br>twins of a gazelle. ^song-of-songs-07-4
 
-2 M How beautiful are your feet in sandals, ^song-of-songs-07-2
+5 Your neck like a tower of ivory;<br>your eyes, pools in Heshbon<br>by the gate of Bath-rabbim.<br>Your nose like the tower of Lebanon<br>that looks toward Damascus. ^song-of-songs-07-5
 
-O noble daughter!
-
-Your curving thighs like jewels,
-
-the product of skilled hands.
-
-3 Your valley, a round bowl ^song-of-songs-07-3
-
-that should never lack mixed wine.
-
-Your belly, a mound of wheat,
-
-encircled with lilies.
-
-4 Your breasts are like two fawns, ^song-of-songs-07-4
-
-twins of a gazelle.
-
-5 Your neck like a tower of ivory; ^song-of-songs-07-5
-
-your eyes, pools in Heshbon
-
-by the gate of Bath-rabbim.
-
-Your nose like the tower of Lebanon
-
-that looks toward Damascus.
-
-6 Your head rises upon you like Carmel; ^song-of-songs-07-6
-
-your hair is like purple;
-
-a king is caught in its locks.
+6 Your head rises upon you like Carmel;<br>your hair is like purple;<br>a king is caught in its locks. ^song-of-songs-07-6
 
 ### Love’s Desires
 
-7 How beautiful you are, how fair, ^song-of-songs-07-7
+7 How beautiful you are, how fair,<br>my love, daughter of delights! ^song-of-songs-07-7
 
-my love, daughter of delights!
+8 Your very form resembles a date-palm,<br>and your breasts, clusters. ^song-of-songs-07-8
 
-8 Your very form resembles a date-palm, ^song-of-songs-07-8
+9 I thought, “Let me climb the date-palm!<br>Let me take hold of its branches!<br>Let your breasts be like clusters of the vine<br>and the fragrance of your breath like apples, ^song-of-songs-07-9
 
-and your breasts, clusters.
+10 And your mouth like the best wine—<br>W that flows down smoothly for my lover,<br>gliding over my lips and teeth. ^song-of-songs-07-10
 
-9 I thought, “Let me climb the date-palm! ^song-of-songs-07-9
+11 I belong to my lover,<br>his yearning is for me. ^song-of-songs-07-11
 
-Let me take hold of its branches!
+12 Come, my lover! Let us go out to the fields,<br>let us pass the night among the henna. ^song-of-songs-07-12
 
-Let your breasts be like clusters of the vine
+13 Let us go early to the vineyards, and see<br>if the vines are in bloom,<br>If the buds have opened,<br>if the pomegranates have blossomed;<br>There will I give you my love. ^song-of-songs-07-13
 
-and the fragrance of your breath like apples,
-
-10 And your mouth like the best wine— ^song-of-songs-07-10
-
-W that flows down smoothly for my lover,
-
-gliding over my lips and teeth.
-
-11 I belong to my lover, ^song-of-songs-07-11
-
-his yearning is for me.
-
-12 Come, my lover! Let us go out to the fields, ^song-of-songs-07-12
-
-let us pass the night among the henna.
-
-13 Let us go early to the vineyards, and see ^song-of-songs-07-13
-
-if the vines are in bloom,
-
-If the buds have opened,
-
-if the pomegranates have blossomed;
-
-There will I give you my love.
-
-14 The mandrakes give forth fragrance, ^song-of-songs-07-14
-
-and over our doors are all choice fruits;
-
-Fruits both fresh and dried, my lover,
-
-have I kept in store for you.
+14 The mandrakes give forth fragrance,<br>and over our doors are all choice fruits;<br>Fruits both fresh and dried, my lover,<br>have I kept in store for you. ^song-of-songs-07-14
 
 \* (7:1) Shulammite: the woman is so designated because she is considered to be from Shulam (or Shunem) in the plain of Esdraelon (cf. [1 Kgs 1:3]), or because the name may mean “the peaceful one,” and thus recall the name of Solomon. Turn: she is asked to face the speaker(s). How…: she refuses to be regarded as a spectacle (“the dance of the two camps” is unknown). Some interpret the episode as an invitation to her to dance.
 

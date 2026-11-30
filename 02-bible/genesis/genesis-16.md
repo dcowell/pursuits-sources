@@ -47,23 +47,9 @@ bible_chapter: "16"
 
 10 I will make your descendants so numerous,” added the LORD’s angel, “that they will be too many to count.” ^genesis-16-10
 
-11 Then the LORD’s angel said to her: ^genesis-16-11
+11 Then the LORD’s angel said to her:<br>“You are now pregnant and shall bear a son;<br>you shall name him Ishmael,<br>For the LORD has heeded your affliction. ^genesis-16-11
 
-“You are now pregnant and shall bear a son;
-
-you shall name him Ishmael,
-
-For the LORD has heeded your affliction.
-
-12 He shall be a wild ass of a man, ^genesis-16-12
-
-his hand against everyone,
-
-and everyone’s hand against him;
-
-Alongside all his kindred
-
-shall he encamp.”
+12 He shall be a wild ass of a man,<br>his hand against everyone,<br>and everyone’s hand against him;<br>Alongside all his kindred<br>shall he encamp.” ^genesis-16-12
 
 13 To the LORD who spoke to her she gave a name, saying, “You are God who sees me”; she meant, “Have I really seen God and remained alive after he saw me?” ^genesis-16-13
 

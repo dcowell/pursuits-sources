@@ -24,121 +24,41 @@ description: Habakkuk, Chapter 1
 
 ### Habakkuk’s First Complaint
 
-2 How long, O LORD, must I cry for help ^habakkuk-01-2
+2 How long, O LORD, must I cry for help<br>and you do not listen?<br>Or cry out to you, “Violence!”<br>and you do not intervene? ^habakkuk-01-2
 
-and you do not listen?
+3 Why do you let me see iniquity?<br>why do you simply gaze at evil?<br>Destruction and violence are before me;<br>there is strife and discord. ^habakkuk-01-3
 
-Or cry out to you, “Violence!”
-
-and you do not intervene?
-
-3 Why do you let me see iniquity? ^habakkuk-01-3
-
-why do you simply gaze at evil?
-
-Destruction and violence are before me;
-
-there is strife and discord.
-
-4 This is why the law is numb ^habakkuk-01-4
-
-and justice never comes,
-
-For the wicked surround the just;
-
-this is why justice comes forth perverted.
+4 This is why the law is numb<br>and justice never comes,<br>For the wicked surround the just;<br>this is why justice comes forth perverted. ^habakkuk-01-4
 
 ### God’s Response
 
-5 Look over the nations and see! ^habakkuk-01-5
+5 Look over the nations and see!<br>Be utterly amazed!<br>For a work is being done in your days<br>that you would not believe, were it told. ^habakkuk-01-5
 
-Be utterly amazed!
+6 For now I am raising up the Chaldeans,<br>that bitter and impulsive people,<br>Who march the breadth of the land<br>to take dwellings not their own. ^habakkuk-01-6
 
-For a work is being done in your days
+7 They are terrifying and dreadful;<br>their right and their exalted position are of their own making. ^habakkuk-01-7
 
-that you would not believe, were it told.
+8 Swifter than leopards are their horses,<br>and faster than desert wolves.<br>Their horses spring forward;<br>they come from far away;<br>they fly like an eagle hastening to devour. ^habakkuk-01-8
 
-6 For now I am raising up the Chaldeans, ^habakkuk-01-6
+9 All of them come for violence,<br>their combined onslaught, a stormwind<br>to gather up captives like sand. ^habakkuk-01-9
 
-that bitter and impulsive people,
+10 They scoff at kings,<br>ridicule princes;<br>They laugh at any fortress,<br>heap up an earthen ramp, and conquer it. ^habakkuk-01-10
 
-Who march the breadth of the land
-
-to take dwellings not their own.
-
-7 They are terrifying and dreadful; ^habakkuk-01-7
-
-their right and their exalted position are of their own making.
-
-8 Swifter than leopards are their horses, ^habakkuk-01-8
-
-and faster than desert wolves.
-
-Their horses spring forward;
-
-they come from far away;
-
-they fly like an eagle hastening to devour.
-
-9 All of them come for violence, ^habakkuk-01-9
-
-their combined onslaught, a stormwind
-
-to gather up captives like sand.
-
-10 They scoff at kings, ^habakkuk-01-10
-
-ridicule princes;
-
-They laugh at any fortress,
-
-heap up an earthen ramp, and conquer it.
-
-11 Then they sweep through like the wind and vanish— ^habakkuk-01-11
-
-they make their own strength their god!
+11 Then they sweep through like the wind and vanish—<br>they make their own strength their god! ^habakkuk-01-11
 
 ### Habakkuk’s Second Complaint
 
-12 Are you not from of old, O LORD, ^habakkuk-01-12
+12 Are you not from of old, O LORD,<br>my holy God, immortal?<br>LORD, you have appointed them for judgment,<br>O Rock, you have set them in place to punish! ^habakkuk-01-12
 
-my holy God, immortal?
+13 Your eyes are too pure to look upon wickedness,<br>and the sight of evil you cannot endure.<br>Why, then, do you gaze on the faithless in silence<br>while the wicked devour those more just than themselves? ^habakkuk-01-13
 
-LORD, you have appointed them for judgment,
+14 You have made mortals like the fish in the sea,<br>like creeping things without a leader. ^habakkuk-01-14
 
-O Rock, you have set them in place to punish!
+15 He brings them all up with a hook,<br>and hauls them away with his net;<br>He gathers them in his fishing net,<br>and then rejoices and exults. ^habakkuk-01-15
 
-13 Your eyes are too pure to look upon wickedness, ^habakkuk-01-13
+16 Therefore he makes sacrifices to his net,<br>and burns incense to his fishing net;<br>For thanks to them his portion is rich,<br>and his meal lavish. ^habakkuk-01-16
 
-and the sight of evil you cannot endure.
-
-Why, then, do you gaze on the faithless in silence
-
-while the wicked devour those more just than themselves?
-
-14 You have made mortals like the fish in the sea, ^habakkuk-01-14
-
-like creeping things without a leader.
-
-15 He brings them all up with a hook, ^habakkuk-01-15
-
-and hauls them away with his net;
-
-He gathers them in his fishing net,
-
-and then rejoices and exults.
-
-16 Therefore he makes sacrifices to his net, ^habakkuk-01-16
-
-and burns incense to his fishing net;
-
-For thanks to them his portion is rich,
-
-and his meal lavish.
-
-17 Shall they, then, keep on drawing his sword ^habakkuk-01-17
-
-to slaughter nations without mercy?
+17 Shall they, then, keep on drawing his sword<br>to slaughter nations without mercy? ^habakkuk-01-17
 
 \* (1:2] – [4) The prophet complains about God’s apparent disregard for Judah’s internal evils in language that echoes the preaching of prophets like Amos, Isaiah, and Jeremiah.
 

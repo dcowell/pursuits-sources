@@ -20,143 +20,33 @@ description: Micah, Chapter 4
 
 ## Chapter 4
 
-1 In days to come ^micah-04-1
+1 In days to come<br>the mount of the LORD’s house<br>Shall be established as the highest mountain;<br>it shall be raised above the hills,<br>And peoples shall stream to it: ^micah-04-1
 
-the mount of the LORD’s house
+2 Many nations shall come, and say,<br>“Come, let us climb the LORD’s mountain,<br>to the house of the God of Jacob,<br>That he may instruct us in his ways,<br>that we may walk in his paths.”<br>For from Zion shall go forth instruction,<br>and the word of the LORD from Jerusalem. ^micah-04-2
 
-Shall be established as the highest mountain;
+3 He shall judge between many peoples<br>and set terms for strong and distant nations;<br>They shall beat their swords into plowshares,<br>and their spears into pruning hooks;<br>One nation shall not raise the sword against another,<br>nor shall they train for war again. ^micah-04-3
 
-it shall be raised above the hills,
+4 They shall all sit under their own vines,<br>under their own fig trees, undisturbed;<br>for the LORD of hosts has spoken. ^micah-04-4
 
-And peoples shall stream to it:
+5 Though all the peoples walk,<br>each in the name of its god,<br>We will walk in the name of the LORD,<br>our God, forever and ever. ^micah-04-5
 
-2 Many nations shall come, and say, ^micah-04-2
+6 On that day—oracle of the LORD —<br>I will gather the lame,<br>And I will assemble the outcasts,<br>and those whom I have afflicted. ^micah-04-6
 
-“Come, let us climb the LORD’s mountain,
+7 I will make of the lame a remnant,<br>and of the weak a strong nation;<br>The LORD shall be king over them on Mount Zion,<br>from now on and forever. ^micah-04-7
 
-to the house of the God of Jacob,
+8 And you, O tower of the flock,<br>hill of daughter Zion!<br>To you it shall come:<br>the former dominion shall be restored,<br>the reign of daughter Jerusalem. ^micah-04-8
 
-That he may instruct us in his ways,
+9 Now why do you cry out so?<br>Are you without a king?<br>Or has your adviser perished,<br>That you are seized with pains<br>like a woman in labor? ^micah-04-9
 
-that we may walk in his paths.”
+10 Writhe, go into labor,<br>O daughter Zion,<br>like a woman giving birth;<br>For now you shall leave the city<br>and camp in the fields;<br>To Babylon you shall go,<br>there you shall be rescued.<br>There the LORD shall redeem you<br>from the hand of your enemies. ^micah-04-10
 
-For from Zion shall go forth instruction,
+11 And now many nations are gathered against you!<br>They say, “Let her be profaned,<br>let our eyes see Zion’s downfall!” ^micah-04-11
 
-and the word of the LORD from Jerusalem.
+12 But they do not know the thoughts of the LORD,<br>nor understand his plan:<br>He has gathered them<br>like sheaves to the threshing floor. ^micah-04-12
 
-3 He shall judge between many peoples ^micah-04-3
+13 Arise and thresh, O daughter Zion;<br>your horn I will make iron<br>And your hoofs I will make bronze,<br>that you may crush many peoples;<br>You shall devote their spoils to the LORD,<br>their riches to the Lord of the whole earth. ^micah-04-13
 
-and set terms for strong and distant nations;
-
-They shall beat their swords into plowshares,
-
-and their spears into pruning hooks;
-
-One nation shall not raise the sword against another,
-
-nor shall they train for war again.
-
-4 They shall all sit under their own vines, ^micah-04-4
-
-under their own fig trees, undisturbed;
-
-for the LORD of hosts has spoken.
-
-5 Though all the peoples walk, ^micah-04-5
-
-each in the name of its god,
-
-We will walk in the name of the LORD,
-
-our God, forever and ever.
-
-6 On that day—oracle of the LORD — ^micah-04-6
-
-I will gather the lame,
-
-And I will assemble the outcasts,
-
-and those whom I have afflicted.
-
-7 I will make of the lame a remnant, ^micah-04-7
-
-and of the weak a strong nation;
-
-The LORD shall be king over them on Mount Zion,
-
-from now on and forever.
-
-8 And you, O tower of the flock, ^micah-04-8
-
-hill of daughter Zion!
-
-To you it shall come:
-
-the former dominion shall be restored,
-
-the reign of daughter Jerusalem.
-
-9 Now why do you cry out so? ^micah-04-9
-
-Are you without a king?
-
-Or has your adviser perished,
-
-That you are seized with pains
-
-like a woman in labor?
-
-10 Writhe, go into labor, ^micah-04-10
-
-O daughter Zion,
-
-like a woman giving birth;
-
-For now you shall leave the city
-
-and camp in the fields;
-
-To Babylon you shall go,
-
-there you shall be rescued.
-
-There the LORD shall redeem you
-
-from the hand of your enemies.
-
-11 And now many nations are gathered against you! ^micah-04-11
-
-They say, “Let her be profaned,
-
-let our eyes see Zion’s downfall!”
-
-12 But they do not know the thoughts of the LORD, ^micah-04-12
-
-nor understand his plan:
-
-He has gathered them
-
-like sheaves to the threshing floor.
-
-13 Arise and thresh, O daughter Zion; ^micah-04-13
-
-your horn I will make iron
-
-And your hoofs I will make bronze,
-
-that you may crush many peoples;
-
-You shall devote their spoils to the LORD,
-
-their riches to the Lord of the whole earth.
-
-14 Now grieve, O grieving daughter! ^micah-04-14
-
-“They have laid siege against us!”
-
-With the rod they strike on the cheek
-
-the ruler of Israel.
+14 Now grieve, O grieving daughter!<br>“They have laid siege against us!”<br>With the rod they strike on the cheek<br>the ruler of Israel. ^micah-04-14
 
 \* (4:1] – [4) This magnificent prophecy of salvation is almost identical to [Is 2:2] – [5], with the exception of its last verse. See also [Jl 4:9] – [10], which transforms the promise into a call to war. It is not known if Micah or an editor of the book picked up the announcement from his contemporary Isaiah or if Isaiah borrowed it from Micah. Perhaps both Isaiah and Micah depended upon another, more ancient tradition. The ground of the prophetic hope voiced here is the justice and grace of the God who has chosen Israel. The basis for peace shall be a just order where all are obedient to the divine will. While the vision is a universal one, including all peoples and nations (vv. [3] – [4]), its center and wellspring is the Temple of the Lord of Israel on Mount Zion in Jerusalem.
 

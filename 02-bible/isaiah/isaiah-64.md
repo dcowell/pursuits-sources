@@ -20,77 +20,29 @@ description: Isaiah, Chapter 64
 
 ## Chapter 64
 
-1 As when brushwood is set ablaze, ^isaiah-64-1
-
-or fire makes the water boil!
-
-Then your name would be made known to your enemies
-
-and the nations would tremble before you,
+1 As when brushwood is set ablaze,<br>or fire makes the water boil!<br>Then your name would be made known to your enemies<br>and the nations would tremble before you, ^isaiah-64-1
 
 2 While you worked awesome deeds we could not hope for, ^isaiah-64-2
 
-3 such as had not been heard of from of old. ^isaiah-64-3
+3 such as had not been heard of from of old.<br>No ear has ever heard, no eye ever seen,<br>any God but you<br>working such deeds for those who wait for him. ^isaiah-64-3
 
-No ear has ever heard, no eye ever seen,
+4 Would that you might meet us doing right,<br>that we might be mindful of you in our ways!<br>Indeed, you are angry; we have sinned,<br>we have acted wickedly. ^isaiah-64-4
 
-any God but you
+5 We have all become like something unclean,<br>all our just deeds are like polluted rags;<br>We have all withered like leaves,<br>and our crimes carry us away like the wind. ^isaiah-64-5
 
-working such deeds for those who wait for him.
-
-4 Would that you might meet us doing right, ^isaiah-64-4
-
-that we might be mindful of you in our ways!
-
-Indeed, you are angry; we have sinned,
-
-we have acted wickedly.
-
-5 We have all become like something unclean, ^isaiah-64-5
-
-all our just deeds are like polluted rags;
-
-We have all withered like leaves,
-
-and our crimes carry us away like the wind.
-
-6 There are none who call upon your name, ^isaiah-64-6
-
-none who rouse themselves to take hold of you;
-
-For you have hidden your face from us
-
-and have delivered us up to our crimes.
+6 There are none who call upon your name,<br>none who rouse themselves to take hold of you;<br>For you have hidden your face from us<br>and have delivered us up to our crimes. ^isaiah-64-6
 
 ### A Final Plea
 
-7 Yet, LORD, you are our father; ^isaiah-64-7
+7 Yet, LORD, you are our father;<br>we are the clay and you our potter:<br>we are all the work of your hand. ^isaiah-64-7
 
-we are the clay and you our potter:
+8 Do not be so very angry, LORD,<br>do not remember our crimes forever;<br>look upon us, who are all your people! ^isaiah-64-8
 
-we are all the work of your hand.
+9 Your holy cities have become a wilderness;<br>Zion has become wilderness, Jerusalem desolation! ^isaiah-64-9
 
-8 Do not be so very angry, LORD, ^isaiah-64-8
+10 Our holy and glorious house<br>in which our ancestors praised you<br>Has been burned with fire;<br>all that was dear to us is laid waste. ^isaiah-64-10
 
-do not remember our crimes forever;
-
-look upon us, who are all your people!
-
-9 Your holy cities have become a wilderness; ^isaiah-64-9
-
-Zion has become wilderness, Jerusalem desolation!
-
-10 Our holy and glorious house ^isaiah-64-10
-
-in which our ancestors praised you
-
-Has been burned with fire;
-
-all that was dear to us is laid waste.
-
-11 Can you hold back, LORD, after all this? ^isaiah-64-11
-
-Can you remain silent, and afflict us so severely?
+11 Can you hold back, LORD, after all this?<br>Can you remain silent, and afflict us so severely? ^isaiah-64-11
 
 \* (64:2) The translation here omits some words repeated in the Hebrew from [63:19] (“would that you would come down, with the mountains trembling before you”).
 

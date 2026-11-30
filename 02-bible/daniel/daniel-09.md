@@ -68,67 +68,13 @@ description: Daniel, Chapter 9
 
 23 When you began your petition, an answer was given which I have come to announce, because you are beloved. Therefore, mark the answer and understand the vision. ^daniel-09-23
 
-24 “Seventy weeks are decreed ^daniel-09-24
+24 “Seventy weeks are decreed<br>for your people and for your holy city:<br>Then transgression will stop and sin will end,<br>guilt will be expiated,<br>Everlasting justice will be introduced,<br>vision and prophecy ratified,<br>and a holy of holies will be anointed. ^daniel-09-24
 
-for your people and for your holy city:
+25 Know and understand:<br>From the utterance of the word<br>that Jerusalem was to be rebuilt<br>Until there is an anointed ruler,<br>there shall be seven weeks.<br>In the course of sixty-two weeks<br>it shall be rebuilt,<br>With squares and trenches,<br>in time of affliction. ^daniel-09-25
 
-Then transgression will stop and sin will end,
+26 After the sixty-two weeks<br>an anointed one shall be cut down<br>with no one to help him.<br>And the people of a leader who will come<br>shall destroy the city and the sanctuary.<br>His end shall come in a flood;<br>until the end of the war, which is decreed,<br>there will be desolation. ^daniel-09-26
 
-guilt will be expiated,
-
-Everlasting justice will be introduced,
-
-vision and prophecy ratified,
-
-and a holy of holies will be anointed.
-
-25 Know and understand: ^daniel-09-25
-
-From the utterance of the word
-
-that Jerusalem was to be rebuilt
-
-Until there is an anointed ruler,
-
-there shall be seven weeks.
-
-In the course of sixty-two weeks
-
-it shall be rebuilt,
-
-With squares and trenches,
-
-in time of affliction.
-
-26 After the sixty-two weeks ^daniel-09-26
-
-an anointed one shall be cut down
-
-with no one to help him.
-
-And the people of a leader who will come
-
-shall destroy the city and the sanctuary.
-
-His end shall come in a flood;
-
-until the end of the war, which is decreed,
-
-there will be desolation.
-
-27 For one week he shall make ^daniel-09-27
-
-a firm covenant with the many;
-
-Half the week
-
-he shall abolish sacrifice and offering;
-
-In their place shall be the desolating abomination
-
-until the ruin that is decreed
-
-is poured out upon the desolator.”
+27 For one week he shall make<br>a firm covenant with the many;<br>Half the week<br>he shall abolish sacrifice and offering;<br>In their place shall be the desolating abomination<br>until the ruin that is decreed<br>is poured out upon the desolator.” ^daniel-09-27
 
 \* (9:1) Darius: see note on [6:1].
 

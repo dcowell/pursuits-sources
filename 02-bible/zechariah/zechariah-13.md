@@ -36,35 +36,11 @@ description: Zechariah, Chapter 13
 
 ### The Song of the Sword
 
-7 Awake, O sword, against my shepherd, ^zechariah-13-7
+7 Awake, O sword, against my shepherd,<br>against the one who is my associate<br>—oracle of the LORD of hosts.<br>Strike the shepherd<br>that the sheep may be scattered;<br>I will turn my hand against the little ones. ^zechariah-13-7
 
-against the one who is my associate
+8 In all the land—oracle of the LORD —<br>two thirds of them will be cut off and perish,<br>and one third will be left. ^zechariah-13-8
 
-—oracle of the LORD of hosts.
-
-Strike the shepherd
-
-that the sheep may be scattered;
-
-I will turn my hand against the little ones.
-
-8 In all the land—oracle of the LORD — ^zechariah-13-8
-
-two thirds of them will be cut off and perish,
-
-and one third will be left.
-
-9 I will bring the one third through the fire; ^zechariah-13-9
-
-I will refine them as one refines silver,
-
-and I will test them as one tests gold.
-
-They will call upon my name, and I will answer them;
-
-I will say, “They are my people,”
-
-and they will say, “The LORD is my God.”
+9 I will bring the one third through the fire;<br>I will refine them as one refines silver,<br>and I will test them as one tests gold.<br>They will call upon my name, and I will answer them;<br>I will say, “They are my people,”<br>and they will say, “The LORD is my God.” ^zechariah-13-9
 
 \* (13:1] – [6) False prophecy is a major theme of Second Zechariah (chaps. [9] – [14]) and figures in many other passages ([10:1] – [2]; [11]; [12:10]). Problems of idolatry and false prophecy occurred in postexilic Judah as they had in preexilic times. The understanding of the role of the prophet as an intermediary was challenged because (1) there was no king in Jerusalem, and (2) the texts of earlier prophets were beginning to be accorded the authority of prophetic tradition.
 

@@ -22,115 +22,37 @@ description: Isaiah, Chapter 23
 
 ### Tyre and Sidon
 
-1 Oracle on Tyre: ^isaiah-23-1
+1 Oracle on Tyre:<br>Wail, ships of Tarshish,<br>for your port is destroyed;<br>From the land of the Kittim<br>the news reaches them. ^isaiah-23-1
 
-Wail, ships of Tarshish,
+2 Silence! you who dwell on the coast,<br>you merchants of Sidon,<br>Whose messengers crossed the sea ^isaiah-23-2
 
-for your port is destroyed;
+3 over the deep waters,<br>Whose revenue was the grain of Shihor, the harvest of the Nile,<br>you who were the merchant among the nations. ^isaiah-23-3
 
-From the land of the Kittim
+4 Be ashamed, Sidon, fortress on the sea,<br>for the sea has spoken,<br>“I have not been in labor, nor given birth,<br>nor raised young men,<br>nor reared young women.” ^isaiah-23-4
 
-the news reaches them.
+5 When the report reaches Egypt<br>they shall be in anguish at the report about Tyre. ^isaiah-23-5
 
-2 Silence! you who dwell on the coast, ^isaiah-23-2
+6 Pass over to Tarshish,<br>wail, you who dwell on the coast! ^isaiah-23-6
 
-you merchants of Sidon,
+7 Is this your exultant city,<br>whose origin is from old,<br>Whose feet have taken her<br>to dwell in distant lands? ^isaiah-23-7
 
-Whose messengers crossed the sea
+8 Who has planned such a thing<br>against Tyre, the bestower of crowns,<br>Whose merchants are princes,<br>whose traders are the earth’s honored men? ^isaiah-23-8
 
-3 over the deep waters, ^isaiah-23-3
+9 The LORD of hosts has planned it,<br>to disgrace the height of all beauty,<br>to degrade all the honored of the earth. ^isaiah-23-9
 
-Whose revenue was the grain of Shihor, the harvest of the Nile,
+10 Cross to your own land,<br>ship of Tarshish;<br>the harbor is no more. ^isaiah-23-10
 
-you who were the merchant among the nations.
+11 His hand he stretches out over the sea,<br>he shakes kingdoms;<br>The LORD commanded the destruction<br>of Canaan’s strongholds: ^isaiah-23-11
 
-4 Be ashamed, Sidon, fortress on the sea, ^isaiah-23-4
+12 Crushed, you shall exult no more,<br>virgin daughter Sidon.<br>Arise, pass over to the Kittim,<br>even there you shall find no rest. ^isaiah-23-12
 
-for the sea has spoken,
+13 Look at the land of the Chaldeans,<br>the people that has ceased to be.<br>Assyria founded it for ships,<br>raised its towers,<br>Only to tear down its palaces,<br>and turn it into a ruin. ^isaiah-23-13
 
-“I have not been in labor, nor given birth,
-
-nor raised young men,
-
-nor reared young women.”
-
-5 When the report reaches Egypt ^isaiah-23-5
-
-they shall be in anguish at the report about Tyre.
-
-6 Pass over to Tarshish, ^isaiah-23-6
-
-wail, you who dwell on the coast!
-
-7 Is this your exultant city, ^isaiah-23-7
-
-whose origin is from old,
-
-Whose feet have taken her
-
-to dwell in distant lands?
-
-8 Who has planned such a thing ^isaiah-23-8
-
-against Tyre, the bestower of crowns,
-
-Whose merchants are princes,
-
-whose traders are the earth’s honored men?
-
-9 The LORD of hosts has planned it, ^isaiah-23-9
-
-to disgrace the height of all beauty,
-
-to degrade all the honored of the earth.
-
-10 Cross to your own land, ^isaiah-23-10
-
-ship of Tarshish;
-
-the harbor is no more.
-
-11 His hand he stretches out over the sea, ^isaiah-23-11
-
-he shakes kingdoms;
-
-The LORD commanded the destruction
-
-of Canaan’s strongholds:
-
-12 Crushed, you shall exult no more, ^isaiah-23-12
-
-virgin daughter Sidon.
-
-Arise, pass over to the Kittim,
-
-even there you shall find no rest.
-
-13 Look at the land of the Chaldeans, ^isaiah-23-13
-
-the people that has ceased to be.
-
-Assyria founded it for ships,
-
-raised its towers,
-
-Only to tear down its palaces,
-
-and turn it into a ruin.
-
-14 Lament, ships of Tarshish, ^isaiah-23-14
-
-for your stronghold is destroyed.
+14 Lament, ships of Tarshish,<br>for your stronghold is destroyed. ^isaiah-23-14
 
 15 On that day, Tyre shall be forgotten for seventy years, the lifetime of one king. At the end of seventy years, the song about the prostitute will be Tyre’s song: ^isaiah-23-15
 
-16 Take a harp, go about the city, ^isaiah-23-16
-
-forgotten prostitute;
-
-Pluck the strings skillfully, sing many songs,
-
-that you may be remembered.
+16 Take a harp, go about the city,<br>forgotten prostitute;<br>Pluck the strings skillfully, sing many songs,<br>that you may be remembered. ^isaiah-23-16
 
 17 At the end of the seventy years the LORD shall visit Tyre. She shall return to her hire and serve as prostitute with all the world’s kingdoms on the face of the earth. ^isaiah-23-17
 

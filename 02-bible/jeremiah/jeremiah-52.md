@@ -76,9 +76,7 @@ description: Jeremiah, Chapter 52
 
 26 The captain of the guard, Nebuzaradan, arrested them and brought them to the king of Babylon at Riblah, ^jeremiah-52-26
 
-27 who had them struck down and executed in Riblah, in the land of Hamath. ^jeremiah-52-27
-
-Thus Judah was exiled from the land.
+27 who had them struck down and executed in Riblah, in the land of Hamath.<br>Thus Judah was exiled from the land. ^jeremiah-52-27
 
 28 This is the number of people Nebuchadnezzar led away captive: in his seventh year, three thousand twenty-three people of Judah; ^jeremiah-52-28
 

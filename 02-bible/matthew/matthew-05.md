@@ -28,37 +28,21 @@ description: Matthew, Chapter 5
 
 ### The [[pursuits-texts/01-glossary/beatitudes|Beatitudes]]
 
-3 “Blessed are the poor in spirit, ^matthew-05-3
+3 “Blessed are the poor in spirit,<br>for theirs is the kingdom of heaven. ^matthew-05-3
 
-for theirs is the kingdom of heaven.
+4 Blessed are they who mourn,<br>for they will be comforted. ^matthew-05-4
 
-4 Blessed are they who mourn, ^matthew-05-4
+5 Blessed are the meek,<br>for they will inherit the land. ^matthew-05-5
 
-for they will be comforted.
+6 Blessed are they who hunger and thirst for righteousness,<br>for they will be satisfied. ^matthew-05-6
 
-5 Blessed are the meek, ^matthew-05-5
+7 Blessed are the merciful,<br>for they will be shown mercy. ^matthew-05-7
 
-for they will inherit the land.
+8 Blessed are the clean of heart,<br>for they will see God. ^matthew-05-8
 
-6 Blessed are they who hunger and thirst for righteousness, ^matthew-05-6
+9 Blessed are the peacemakers,<br>for they will be called children of God. ^matthew-05-9
 
-for they will be satisfied.
-
-7 Blessed are the merciful, ^matthew-05-7
-
-for they will be shown mercy.
-
-8 Blessed are the clean of heart, ^matthew-05-8
-
-for they will see God.
-
-9 Blessed are the peacemakers, ^matthew-05-9
-
-for they will be called children of God.
-
-10 Blessed are they who are persecuted for the sake of righteousness, ^matthew-05-10
-
-for theirs is the kingdom of heaven.
+10 Blessed are they who are persecuted for the sake of righteousness,<br>for theirs is the kingdom of heaven. ^matthew-05-10
 
 11 Blessed are you when they insult you and persecute you and utter every kind of evil against you \[falsely\] because of me. ^matthew-05-11
 

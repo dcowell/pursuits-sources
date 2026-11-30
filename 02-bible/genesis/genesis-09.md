@@ -37,13 +37,7 @@ bible_chapter: "09"
 
 5 Indeed for your own lifeblood I will demand an accounting: from every animal I will demand it, and from a human being, each one for the blood of another, I will demand an accounting for human life. ^genesis-09-5
 
-6 Anyone who sheds the blood of a human being, ^genesis-09-6
-
-by a human being shall that one’s blood be shed;
-
-For in the image of God
-
-have human beings been made.
+6 Anyone who sheds the blood of a human being,<br>by a human being shall that one’s blood be shed;<br>For in the image of God<br>have human beings been made. ^genesis-09-6
 
 7 Be fertile, then, and multiply; abound on earth and subdue it. ^genesis-09-7
 
@@ -83,25 +77,11 @@ have human beings been made.
 
 24 When Noah woke up from his wine and learned what his youngest son had done to him, ^genesis-09-24
 
-25 he said: ^genesis-09-25
+25 he said:<br>“Cursed be Canaan!<br>The lowest of slaves<br>shall he be to his brothers.” ^genesis-09-25
 
-“Cursed be Canaan!
+26 He also said:<br>“Blessed be the LORD, the God of Shem!<br>Let Canaan be his slave. ^genesis-09-26
 
-The lowest of slaves
-
-shall he be to his brothers.”
-
-26 He also said: ^genesis-09-26
-
-“Blessed be the LORD, the God of Shem!
-
-Let Canaan be his slave.
-
-27 May God expand Japheth, ^genesis-09-27
-
-and may he dwell among the tents of Shem;
-
-and let Canaan be his slave.”
+27 May God expand Japheth,<br>and may he dwell among the tents of Shem;<br>and let Canaan be his slave.” ^genesis-09-27
 
 28 Noah lived three hundred and fifty years after the flood. ^genesis-09-28
 

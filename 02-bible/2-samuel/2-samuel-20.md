@@ -22,13 +22,7 @@ description: 2 Samuel, Chapter 20
 
 **Sheba’s Rebellion.**
 
-1 Now a scoundrel named Sheba, the son of Bichri, a Benjaminite, happened to be there. He sounded the horn and cried out, ^2-samuel-20-1
-
-“We have no share in David,
-
-nor any heritage in the son of Jesse.
-
-Everyone to your tents, O Israel!”
+1 Now a scoundrel named Sheba, the son of Bichri, a Benjaminite, happened to be there. He sounded the horn and cried out,<br>“We have no share in David,<br>nor any heritage in the son of Jesse.<br>Everyone to your tents, O Israel!” ^2-samuel-20-1
 
 2 So all the Israelites left David to follow Sheba, son of Bichri. But the Judahites, from the Jordan to Jerusalem, remained loyal to their king. ^2-samuel-20-2
 

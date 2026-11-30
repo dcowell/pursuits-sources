@@ -28,10 +28,10 @@ But Nahum is not a prophet of unrestrained revenge. He asserts God’s moral gov
 
 The book is divided as follows:
 
-1. God’s Terrifying Appearance ([1:2] – [8])
-2. Nineveh’s Judgment and Judah’s Restoration ([1:9] – [2:1])
-3. The Attack on Nineveh ([2:2] – [3:7])
-4. Nineveh’s Inescapable Fate ([3:8] – [19])
+1 God’s Terrifying Appearance ([1:2] – [8]) ^nahum-00-1
+2 Nineveh’s Judgment and Judah’s Restoration ([1:9] – [2:1]) ^nahum-00-2
+3 The Attack on Nineveh ([2:2] – [3:7]) ^nahum-00-3
+4 Nineveh’s Inescapable Fate ([3:8] – [19]) ^nahum-00-4
 
 ---
 

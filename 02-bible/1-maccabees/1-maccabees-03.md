@@ -26,43 +26,19 @@ description: 1 Maccabees, Chapter 3
 
 2 All his brothers and all who had joined his father supported him, and they gladly carried on Israel’s war. ^1-maccabees-03-2
 
-3 He spread abroad the glory of his people, ^1-maccabees-03-3
+3 He spread abroad the glory of his people,<br>and put on his breastplate like a giant.<br>He armed himself with weapons of war;<br>he fought battles and protected the camp with his sword. ^1-maccabees-03-3
 
-and put on his breastplate like a giant.
+4 In his deeds he was like a lion,<br>like a young lion roaring for prey. ^1-maccabees-03-4
 
-He armed himself with weapons of war;
+5 He pursued the lawless, hunting them out,<br>and those who troubled his people he destroyed by fire. ^1-maccabees-03-5
 
-he fought battles and protected the camp with his sword.
+6 The lawless were cowed by fear of him,<br>and all evildoers were dismayed.<br>By his hand deliverance was happily achieved, ^1-maccabees-03-6
 
-4 In his deeds he was like a lion, ^1-maccabees-03-4
+7 and he afflicted many kings.<br>He gave joy to Jacob by his deeds,<br>and his memory is blessed forever. ^1-maccabees-03-7
 
-like a young lion roaring for prey.
+8 He went about the cities of Judah<br>destroying the renegades there.<br>He turned away wrath from Israel, ^1-maccabees-03-8
 
-5 He pursued the lawless, hunting them out, ^1-maccabees-03-5
-
-and those who troubled his people he destroyed by fire.
-
-6 The lawless were cowed by fear of him, ^1-maccabees-03-6
-
-and all evildoers were dismayed.
-
-By his hand deliverance was happily achieved,
-
-7 and he afflicted many kings. ^1-maccabees-03-7
-
-He gave joy to Jacob by his deeds,
-
-and his memory is blessed forever.
-
-8 He went about the cities of Judah ^1-maccabees-03-8
-
-destroying the renegades there.
-
-He turned away wrath from Israel,
-
-9 was renowned to the ends of the earth; ^1-maccabees-03-9
-
-and gathered together those who were perishing.
+9 was renowned to the ends of the earth;<br>and gathered together those who were perishing. ^1-maccabees-03-9
 
 10 Then Apollonius gathered together the Gentiles, along with a large army from Samaria, to fight against Israel. ^1-maccabees-03-10
 
@@ -138,19 +114,7 @@ and gathered together those who were perishing.
 
 44 The assembly gathered together to prepare for battle and to pray and ask for mercy and compassion. ^1-maccabees-03-44
 
-45 Jerusalem was uninhabited, like a wilderness; ^1-maccabees-03-45
-
-not one of her children came in or went out.
-
-The sanctuary was trampled on,
-
-and foreigners were in the citadel;
-
-it was a habitation for Gentiles.
-
-Joy had disappeared from Jacob,
-
-and the flute and the harp were silent.
+45 Jerusalem was uninhabited, like a wilderness;<br>not one of her children came in or went out.<br>The sanctuary was trampled on,<br>and foreigners were in the citadel;<br>it was a habitation for Gentiles.<br>Joy had disappeared from Jacob,<br>and the flute and the harp were silent. ^1-maccabees-03-45
 
 46 Thus they assembled and went to Mizpah near Jerusalem, because formerly at Mizpah there was a place of prayer for Israel. ^1-maccabees-03-46
 

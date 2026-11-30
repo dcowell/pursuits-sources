@@ -32,10 +32,10 @@ Like [Is 1] – [39], the Book of Micah is focused on Jerusalem, Zion, and the J
 
 The Book of Micah is divided as follows:
 
-1. Oracles of Punishment ([1:2] – [3:12])
-2. Oracles of Salvation ([4:1] – [5:14])
-3. Announcement of Judgment ([6:1] – [7:6])
-4. Confidence in God’s Future ([7:7] – [20])
+1 Oracles of Punishment ([1:2] – [3:12]) ^micah-00-1
+2 Oracles of Salvation ([4:1] – [5:14]) ^micah-00-2
+3 Announcement of Judgment ([6:1] – [7:6]) ^micah-00-3
+4 Confidence in God’s Future ([7:7] – [20]) ^micah-00-4
 
 ---
 

@@ -64,29 +64,11 @@ description: Jeremiah, Chapter 16
 
 ### Conversion of the Nations
 
-19 LORD, my strength, my fortress, ^jeremiah-16-19
+19 LORD, my strength, my fortress,<br>my refuge in the day of distress!<br>To you nations will come<br>from the ends of the earth, and say,<br>“Our ancestors inherited mere frauds,<br>empty, worthless.” ^jeremiah-16-19
 
-my refuge in the day of distress!
+20 Can human beings make for themselves gods?<br>But these are not gods at all! ^jeremiah-16-20
 
-To you nations will come
-
-from the ends of the earth, and say,
-
-“Our ancestors inherited mere frauds,
-
-empty, worthless.”
-
-20 Can human beings make for themselves gods? ^jeremiah-16-20
-
-But these are not gods at all!
-
-21 Therefore, I will indeed give them knowledge; ^jeremiah-16-21
-
-this time I will make them acknowledge
-
-My strength and my power:
-
-they shall know that my name is LORD.
+21 Therefore, I will indeed give them knowledge;<br>this time I will make them acknowledge<br>My strength and my power:<br>they shall know that my name is LORD. ^jeremiah-16-21
 
 \* (16:6] – [7) These verses refer to popular mourning practices in the land; cf. [Dt 14:1] – [2].
 

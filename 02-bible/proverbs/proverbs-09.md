@@ -24,81 +24,45 @@ description: Proverbs, Chapter 9
 
 #### Woman Wisdom Issues Her Invitation
 
-1 Wisdom has built her house, ^proverbs-09-1
+1 Wisdom has built her house,<br>she has set up her seven columns; ^proverbs-09-1
 
-she has set up her seven columns;
+2 She has prepared her meat, mixed her wine,<br>yes, she has spread her table. ^proverbs-09-2
 
-2 She has prepared her meat, mixed her wine, ^proverbs-09-2
+3 She has sent out her maidservants; she calls<br>from the heights out over the city: ^proverbs-09-3
 
-yes, she has spread her table.
+4 “Let whoever is naive turn in here;<br>to any who lack sense I say, ^proverbs-09-4
 
-3 She has sent out her maidservants; she calls ^proverbs-09-3
+5 Come, eat of my food,<br>and drink of the wine I have mixed! ^proverbs-09-5
 
-from the heights out over the city:
-
-4 “Let whoever is naive turn in here; ^proverbs-09-4
-
-to any who lack sense I say,
-
-5 Come, eat of my food, ^proverbs-09-5
-
-and drink of the wine I have mixed!
-
-6 Forsake foolishness that you may live; ^proverbs-09-6
-
-advance in the way of understanding.”
+6 Forsake foolishness that you may live;<br>advance in the way of understanding.” ^proverbs-09-6
 
 #### Miscellaneous Aphorisms
 
-7 Whoever corrects the arrogant earns insults; ^proverbs-09-7
+7 Whoever corrects the arrogant earns insults;<br>and whoever reproves the wicked incurs opprobrium. ^proverbs-09-7
 
-and whoever reproves the wicked incurs opprobrium.
+8 Do not reprove the arrogant, lest they hate you;<br>reprove the wise, and they will love you. ^proverbs-09-8
 
-8 Do not reprove the arrogant, lest they hate you; ^proverbs-09-8
+9 Instruct the wise, and they become still wiser;<br>teach the just, and they advance in learning. ^proverbs-09-9
 
-reprove the wise, and they will love you.
+10 The beginning of wisdom is fear of the LORD,<br>and knowledge of the Holy One is understanding. ^proverbs-09-10
 
-9 Instruct the wise, and they become still wiser; ^proverbs-09-9
+11 For by me your days will be multiplied<br>and the years of your life increased. ^proverbs-09-11
 
-teach the just, and they advance in learning.
-
-10 The beginning of wisdom is fear of the LORD, ^proverbs-09-10
-
-and knowledge of the Holy One is understanding.
-
-11 For by me your days will be multiplied ^proverbs-09-11
-
-and the years of your life increased.
-
-12 If you are wise, wisdom is to your advantage; ^proverbs-09-12
-
-if you are arrogant, you alone shall bear it.
+12 If you are wise, wisdom is to your advantage;<br>if you are arrogant, you alone shall bear it. ^proverbs-09-12
 
 #### Woman Folly Issues Her Invitation
 
-13 Woman Folly is raucous, ^proverbs-09-13
+13 Woman Folly is raucous,<br>utterly foolish; she knows nothing. ^proverbs-09-13
 
-utterly foolish; she knows nothing.
+14 She sits at the door of her house<br>upon a seat on the city heights, ^proverbs-09-14
 
-14 She sits at the door of her house ^proverbs-09-14
+15 Calling to passersby<br>as they go on their way straight ahead: ^proverbs-09-15
 
-upon a seat on the city heights,
+16 “Let those who are naive turn in here,<br>to those who lack sense I say, ^proverbs-09-16
 
-15 Calling to passersby ^proverbs-09-15
+17 Stolen water is sweet,<br>and bread taken secretly is pleasing!” ^proverbs-09-17
 
-as they go on their way straight ahead:
-
-16 “Let those who are naive turn in here, ^proverbs-09-16
-
-to those who lack sense I say,
-
-17 Stolen water is sweet, ^proverbs-09-17
-
-and bread taken secretly is pleasing!”
-
-18 Little do they know that the shades are there, ^proverbs-09-18
-
-that her guests are in the depths of Sheol!
+18 Little do they know that the shades are there,<br>that her guests are in the depths of Sheol! ^proverbs-09-18
 
 \* (9:1] – [6], [13] – [18) Wisdom and folly are represented as women, each inviting people to her banquet. Wisdom’s banquet symbolizes joy and closeness to God. Unstable and senseless Folly furnishes stolen bread and water of deceit and vice that bring death to her guests. The opposition between wisdom and folly was stated at the beginning of chaps. [1] – [9] (folly in [1:8] – [19] and wisdom in [1:20] – [33]) and is maintained throughout, down to this last chapter.
 

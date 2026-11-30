@@ -52,25 +52,9 @@ description: Isaiah, Chapter 36
 
 15 And do not let Hezekiah induce you to trust in the LORD, saying, ‘The LORD will surely rescue us, and this city will not be handed over to the king of Assyria.’ ^isaiah-36-15
 
-16 Do not listen to Hezekiah, for thus says the king of Assyria: ^isaiah-36-16
+16 Do not listen to Hezekiah, for thus says the king of Assyria:<br>Make peace with me<br>and surrender to me!<br>Eat, each of you, from your vine,<br>each from your own fig tree.<br>Drink water, each from your own well, ^isaiah-36-16
 
-Make peace with me
-
-and surrender to me!
-
-Eat, each of you, from your vine,
-
-each from your own fig tree.
-
-Drink water, each from your own well,
-
-17 until I arrive and take you ^isaiah-36-17
-
-to a land like your own,
-
-A land of grain and wine,
-
-a land of bread and vineyards.
+17 until I arrive and take you<br>to a land like your own,<br>A land of grain and wine,<br>a land of bread and vineyards. ^isaiah-36-17
 
 18 Do not let Hezekiah seduce you by saying, ‘The LORD will rescue us.’ Has any of the gods of the nations rescued his land from the power of the king of Assyria? ^isaiah-36-18
 

@@ -20,149 +20,69 @@ description: sirach-chapter 33
 
 ## Chapter 33
 
-1 No evil can harm the one who fears the LORD; ^sirach-33-1
+1 No evil can harm the one who fears the LORD;<br>through trials, again and again he is rescued. ^sirach-33-1
 
-through trials, again and again he is rescued.
+2 Whoever hates the law is without wisdom,<br>and is tossed about like a boat in a storm. ^sirach-33-2
 
-2 Whoever hates the law is without wisdom, ^sirach-33-2
+3 The prudent trust in the word of the LORD,<br>and the law is dependable for them as a divine oracle. ^sirach-33-3
 
-and is tossed about like a boat in a storm.
+4 Prepare your words and then you will be listened to;<br>draw upon your training, and give your answer. ^sirach-33-4
 
-3 The prudent trust in the word of the LORD, ^sirach-33-3
+5 Like the wheel of a cart is the mind of a fool,<br>and his thoughts like a turning axle. ^sirach-33-5
 
-and the law is dependable for them as a divine oracle.
+6 A mocking friend is like a stallion<br>that neighs, no matter who the rider may be. ^sirach-33-6
 
-4 Prepare your words and then you will be listened to; ^sirach-33-4
+7 Why is one day more important than another,<br>when the same sun lights up every day of the year? ^sirach-33-7
 
-draw upon your training, and give your answer.
+8 By the LORD’s knowledge they are kept distinct;<br>and he designates the seasons and feasts. ^sirach-33-8
 
-5 Like the wheel of a cart is the mind of a fool, ^sirach-33-5
+9 Some he exalts and sanctifies,<br>and others he lists as ordinary days. ^sirach-33-9
 
-and his thoughts like a turning axle.
+10 Likewise, all people are of clay,<br>and from earth humankind was formed; ^sirach-33-10
 
-6 A mocking friend is like a stallion ^sirach-33-6
+11 In the fullness of his knowledge the Lord distinguished them,<br>and he designated their different ways. ^sirach-33-11
 
-that neighs, no matter who the rider may be.
+12 Some he blessed and exalted,<br>and some he sanctified and drew to himself.<br>Others he cursed and brought low,<br>and expelled them from their place. ^sirach-33-12
 
-7 Why is one day more important than another, ^sirach-33-7
+13 Like clay in the hands of a potter,<br>to be molded according to his pleasure,<br>So are people in the hands of their Maker,<br>to be dealt with as he decides. ^sirach-33-13
 
-when the same sun lights up every day of the year?
+14 As evil contrasts with good, and death with life,<br>so are sinners in contrast with the godly. ^sirach-33-14
 
-8 By the LORD’s knowledge they are kept distinct; ^sirach-33-8
+15 See now all the works of the Most High:<br>they come in pairs, one the opposite of the other. ^sirach-33-15
 
-and he designates the seasons and feasts.
+16 Now I am the last to keep vigil,<br>like a gleaner following the grape-pickers; ^sirach-33-16
 
-9 Some he exalts and sanctifies, ^sirach-33-9
+17 Since by the Lord’s blessing I have made progress<br>till like a grape-picker I have filled my wine press, ^sirach-33-17
 
-and others he lists as ordinary days.
-
-10 Likewise, all people are of clay, ^sirach-33-10
-
-and from earth humankind was formed;
-
-11 In the fullness of his knowledge the Lord distinguished them, ^sirach-33-11
-
-and he designated their different ways.
-
-12 Some he blessed and exalted, ^sirach-33-12
-
-and some he sanctified and drew to himself.
-
-Others he cursed and brought low,
-
-and expelled them from their place.
-
-13 Like clay in the hands of a potter, ^sirach-33-13
-
-to be molded according to his pleasure,
-
-So are people in the hands of their Maker,
-
-to be dealt with as he decides.
-
-14 As evil contrasts with good, and death with life, ^sirach-33-14
-
-so are sinners in contrast with the godly.
-
-15 See now all the works of the Most High: ^sirach-33-15
-
-they come in pairs, one the opposite of the other.
-
-16 Now I am the last to keep vigil, ^sirach-33-16
-
-like a gleaner following the grape-pickers;
-
-17 Since by the Lord’s blessing I have made progress ^sirach-33-17
-
-till like a grape-picker I have filled my wine press,
-
-18 Consider that not for myself only have I labored, ^sirach-33-18
-
-but for all who seek instruction.
+18 Consider that not for myself only have I labored,<br>but for all who seek instruction. ^sirach-33-18
 
 ### Property and Servants
 
-19 Listen to me, leaders of the people; ^sirach-33-19
+19 Listen to me, leaders of the people;<br>rulers of the congregation, pay heed! ^sirach-33-19
 
-rulers of the congregation, pay heed!
+20 *<br>20a. Let neither son nor wife, neither brother nor friend,<br>have power over you as long as you live. ^sirach-33-20
 
-20 * ^sirach-33-20
+21 While breath of life is still in you,<br>let no one take your place.<br>20b. Do not give your wealth to another,<br>lest you must plead for support yourself. ^sirach-33-21
 
-20a. Let neither son nor wife, neither brother nor friend,
+22 Far better that your children plead with you<br>than that you should look for a handout from them. ^sirach-33-22
 
-have power over you as long as you live.
+23 Keep control over all your affairs;<br>bring no stain on your honor. ^sirach-33-23
 
-21 While breath of life is still in you, ^sirach-33-21
+24 When your few days reach their limit,<br>at the time of death distribute your inheritance. ^sirach-33-24
 
-let no one take your place.
+25 Fodder and whip and loads for a donkey;<br>food, correction and work for a slave. ^sirach-33-25
 
-20b. Do not give your wealth to another,
+26 Make a slave work, and he will look for rest;<br>let his hands be idle and he will seek to be free. ^sirach-33-26
 
-lest you must plead for support yourself.
-
-22 Far better that your children plead with you ^sirach-33-22
-
-than that you should look for a handout from them.
-
-23 Keep control over all your affairs; ^sirach-33-23
-
-bring no stain on your honor.
-
-24 When your few days reach their limit, ^sirach-33-24
-
-at the time of death distribute your inheritance.
-
-25 Fodder and whip and loads for a donkey; ^sirach-33-25
-
-food, correction and work for a slave.
-
-26 Make a slave work, and he will look for rest; ^sirach-33-26
-
-let his hands be idle and he will seek to be free.
-
-27 The yoke and harness will bow the neck; ^sirach-33-27
-
-and for a wicked slave, punishment in the stocks.
+27 The yoke and harness will bow the neck;<br>and for a wicked slave, punishment in the stocks. ^sirach-33-27
 
 28 Force him to work that he be not idle, ^sirach-33-28
 
 29 for idleness teaches much mischief. ^sirach-33-29
 
-30 Put him to work, as is fitting for him; ^sirach-33-30
+30 Put him to work, as is fitting for him;<br>and if he does not obey, load him with chains.<br>But never lord it over any human being,<br>and do nothing unjust. ^sirach-33-30
 
-and if he does not obey, load him with chains.
-
-But never lord it over any human being,
-
-and do nothing unjust.
-
-31 If you have but one slave, treat him like yourself, ^sirach-33-31
-
-for you have acquired him with your life’s blood;
-
-If you have but one slave, deal with him as a brother,
-
-for you need him as you need your life.
+31 If you have but one slave, treat him like yourself,<br>for you have acquired him with your life’s blood;<br>If you have but one slave, deal with him as a brother,<br>for you need him as you need your life. ^sirach-33-31
 
 32 If you mistreat him and he runs away, ^sirach-33-32
 

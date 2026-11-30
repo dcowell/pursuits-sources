@@ -20,135 +20,69 @@ description: Proverbs, Chapter 10
 
 ## Chapter 10
 
-1 The Proverbs of Solomon: ^proverbs-10-1
+1 The Proverbs of Solomon:<br>A wise son gives his father joy,<br>but a foolish son is a grief to his mother. ^proverbs-10-1
 
-A wise son gives his father joy,
+2 Ill-gotten treasures profit nothing,<br>but justice saves from death. ^proverbs-10-2
 
-but a foolish son is a grief to his mother.
+3 The LORD does not let the just go hungry,<br>but the craving of the wicked he thwarts. ^proverbs-10-3
 
-2 Ill-gotten treasures profit nothing, ^proverbs-10-2
+4 The slack hand impoverishes,<br>but the busy hand brings riches. ^proverbs-10-4
 
-but justice saves from death.
+5 A son who gathers in summer is a credit;<br>a son who slumbers during harvest, a disgrace. ^proverbs-10-5
 
-3 The LORD does not let the just go hungry, ^proverbs-10-3
+6 Blessings are for the head of the just;<br>but the mouth of the wicked conceals violence. ^proverbs-10-6
 
-but the craving of the wicked he thwarts.
+7 The memory of the just serves as blessing,<br>but the name of the wicked will rot. ^proverbs-10-7
 
-4 The slack hand impoverishes, ^proverbs-10-4
+8 A wise heart accepts commands,<br>but a babbling fool will be overthrown. ^proverbs-10-8
 
-but the busy hand brings riches.
+9 Whoever walks honestly walks securely,<br>but one whose ways are crooked will fare badly. ^proverbs-10-9
 
-5 A son who gathers in summer is a credit; ^proverbs-10-5
+10 One who winks at a fault causes trouble,<br>but one who frankly reproves promotes peace. ^proverbs-10-10
 
-a son who slumbers during harvest, a disgrace.
+11 The mouth of the just is a fountain of life,<br>but the mouth of the wicked conceals violence. ^proverbs-10-11
 
-6 Blessings are for the head of the just; ^proverbs-10-6
+12 Hatred stirs up disputes,<br>but love covers all offenses. ^proverbs-10-12
 
-but the mouth of the wicked conceals violence.
+13 On the lips of the intelligent is found wisdom,<br>but a rod for the back of one without sense. ^proverbs-10-13
 
-7 The memory of the just serves as blessing, ^proverbs-10-7
+14 The wise store up knowledge,<br>but the mouth of a fool is imminent ruin. ^proverbs-10-14
 
-but the name of the wicked will rot.
+15 The wealth of the rich is their strong city;<br>the ruin of the poor is their poverty. ^proverbs-10-15
 
-8 A wise heart accepts commands, ^proverbs-10-8
+16 The labor of the just leads to life,<br>the gains of the wicked, to futility. ^proverbs-10-16
 
-but a babbling fool will be overthrown.
+17 Whoever follows instruction is in the path to life,<br>but whoever disregards reproof goes astray. ^proverbs-10-17
 
-9 Whoever walks honestly walks securely, ^proverbs-10-9
+18 Whoever conceals hatred has lying lips,<br>and whoever spreads slander is a fool. ^proverbs-10-18
 
-but one whose ways are crooked will fare badly.
+19 Where words are many, sin is not wanting;<br>but those who restrain their lips do well. ^proverbs-10-19
 
-10 One who winks at a fault causes trouble, ^proverbs-10-10
+20 Choice silver is the tongue of the just;<br>the heart of the wicked is of little worth. ^proverbs-10-20
 
-but one who frankly reproves promotes peace.
+21 The lips of the just nourish many,<br>but fools die for want of sense. ^proverbs-10-21
 
-11 The mouth of the just is a fountain of life, ^proverbs-10-11
+22 It is the LORD’s blessing that brings wealth,<br>and no effort can substitute for it. ^proverbs-10-22
 
-but the mouth of the wicked conceals violence.
+23 Crime is the entertainment of the fool;<br>but wisdom is for the person of understanding. ^proverbs-10-23
 
-12 Hatred stirs up disputes, ^proverbs-10-12
+24 What the wicked fear will befall them,<br>but the desire of the just will be granted. ^proverbs-10-24
 
-but love covers all offenses.
+25 When the tempest passes, the wicked are no more;<br>but the just are established forever. ^proverbs-10-25
 
-13 On the lips of the intelligent is found wisdom, ^proverbs-10-13
+26 As vinegar to the teeth, and smoke to the eyes,<br>are sluggards to those who send them. ^proverbs-10-26
 
-but a rod for the back of one without sense.
+27 Fear of the LORD prolongs life,<br>but the years of the wicked are cut short. ^proverbs-10-27
 
-14 The wise store up knowledge, ^proverbs-10-14
+28 The hope of the just brings joy,<br>but the expectation of the wicked perishes. ^proverbs-10-28
 
-but the mouth of a fool is imminent ruin.
+29 The LORD is a stronghold to those who walk honestly,<br>downfall for evildoers. ^proverbs-10-29
 
-15 The wealth of the rich is their strong city; ^proverbs-10-15
+30 The just will never be disturbed,<br>but the wicked will not abide in the land. ^proverbs-10-30
 
-the ruin of the poor is their poverty.
+31 The mouth of the just yields wisdom,<br>but the perverse tongue will be cut off. ^proverbs-10-31
 
-16 The labor of the just leads to life, ^proverbs-10-16
-
-the gains of the wicked, to futility.
-
-17 Whoever follows instruction is in the path to life, ^proverbs-10-17
-
-but whoever disregards reproof goes astray.
-
-18 Whoever conceals hatred has lying lips, ^proverbs-10-18
-
-and whoever spreads slander is a fool.
-
-19 Where words are many, sin is not wanting; ^proverbs-10-19
-
-but those who restrain their lips do well.
-
-20 Choice silver is the tongue of the just; ^proverbs-10-20
-
-the heart of the wicked is of little worth.
-
-21 The lips of the just nourish many, ^proverbs-10-21
-
-but fools die for want of sense.
-
-22 It is the LORD’s blessing that brings wealth, ^proverbs-10-22
-
-and no effort can substitute for it.
-
-23 Crime is the entertainment of the fool; ^proverbs-10-23
-
-but wisdom is for the person of understanding.
-
-24 What the wicked fear will befall them, ^proverbs-10-24
-
-but the desire of the just will be granted.
-
-25 When the tempest passes, the wicked are no more; ^proverbs-10-25
-
-but the just are established forever.
-
-26 As vinegar to the teeth, and smoke to the eyes, ^proverbs-10-26
-
-are sluggards to those who send them.
-
-27 Fear of the LORD prolongs life, ^proverbs-10-27
-
-but the years of the wicked are cut short.
-
-28 The hope of the just brings joy, ^proverbs-10-28
-
-but the expectation of the wicked perishes.
-
-29 The LORD is a stronghold to those who walk honestly, ^proverbs-10-29
-
-downfall for evildoers.
-
-30 The just will never be disturbed, ^proverbs-10-30
-
-but the wicked will not abide in the land.
-
-31 The mouth of the just yields wisdom, ^proverbs-10-31
-
-but the perverse tongue will be cut off.
-
-32 The lips of the just know favor, ^proverbs-10-32
-
-but the mouth of the wicked, perversion.
+32 The lips of the just know favor,<br>but the mouth of the wicked, perversion. ^proverbs-10-32
 
 \* (10:1] – [22:16) The Proverbs of Solomon are a collection of three hundred and seventy-five proverbs on a wide variety of subjects. No overall arrangement is discernible, but there are many clusters of sayings related by vocabulary and theme. One thread running through the whole is the relationship of the “son,” the disciple, to the parents, and its effect upon the house(hold). In chaps. [10] – [14] almost all the proverbs are antithetical; “the righteous” and “the wicked” (ethical), “the wise” and “the foolish” (sapiential), and “the devout, the pious” and “the irreverent” (religious). Chapters [15] – [22] have fewer sharp antitheses. The sayings are generally witty, often indirect, and are rich in irony and paradox.
 

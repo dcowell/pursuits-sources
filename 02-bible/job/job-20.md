@@ -24,123 +24,61 @@ description: Job, Chapter 20
 
 1 Then Zophar the Naamathite answered and said: ^job-20-1
 
-2 So now my thoughts provide an answer for me, ^job-20-2
+2 So now my thoughts provide an answer for me,<br>because of the feelings within me. ^job-20-2
 
-because of the feelings within me.
+3 A rebuke that puts me to shame I hear,<br>and from my understanding a spirit gives me a reply. ^job-20-3
 
-3 A rebuke that puts me to shame I hear, ^job-20-3
+4 Do you not know this: from of old,<br>since human beings were placed upon the earth, ^job-20-4
 
-and from my understanding a spirit gives me a reply.
+5 The triumph of the wicked is short<br>and the joy of the impious but for a moment? ^job-20-5
 
-4 Do you not know this: from of old, ^job-20-4
+6 Though his pride mount up to the heavens<br>and his head reach to the clouds, ^job-20-6
 
-since human beings were placed upon the earth,
+7 Yet he perishes forever like the dung he uses for fuel,<br>and onlookers say, “Where is he?” ^job-20-7
 
-5 The triumph of the wicked is short ^job-20-5
+8 Like a dream he takes flight and cannot be found;<br>he fades away like a vision of the night. ^job-20-8
 
-and the joy of the impious but for a moment?
+9 The eye which saw him does so no more;<br>nor shall his dwelling again behold him. ^job-20-9
 
-6 Though his pride mount up to the heavens ^job-20-6
+10 His sons will restore to the poor,<br>and his hands will yield up his riches. ^job-20-10
 
-and his head reach to the clouds,
+11 Though his bones are full of youthful vigor,<br>it shall lie with him in the dust. ^job-20-11
 
-7 Yet he perishes forever like the dung he uses for fuel, ^job-20-7
+12 Though wickedness is sweet in his mouth,<br>and he hides it under his tongue, ^job-20-12
 
-and onlookers say, “Where is he?”
+13 Though he retains it and will not let it go<br>but keeps it still within his mouth, ^job-20-13
 
-8 Like a dream he takes flight and cannot be found; ^job-20-8
+14 Yet in his stomach the food shall turn;<br>it shall be venom of asps inside him. ^job-20-14
 
-he fades away like a vision of the night.
+15 The riches he swallowed he shall vomit up;<br>God shall make his belly disgorge them. ^job-20-15
 
-9 The eye which saw him does so no more; ^job-20-9
+16 The poison of asps he shall drink in;<br>the viper’s fangs shall slay him. ^job-20-16
 
-nor shall his dwelling again behold him.
+17 He shall see no streams of oil,<br>no torrents of honey or milk. ^job-20-17
 
-10 His sons will restore to the poor, ^job-20-10
+18 He shall give back his gains, never used;<br>like his profit from trade, never enjoyed. ^job-20-18
 
-and his hands will yield up his riches.
+19 Because he has oppressed and neglected the poor,<br>and stolen a house he did not build; ^job-20-19
 
-11 Though his bones are full of youthful vigor, ^job-20-11
+20 For he has known no quiet in his greed,<br>in his treasure he cannot save himself. ^job-20-20
 
-it shall lie with him in the dust.
+21 None of his survivors will consume it,<br>therefore his prosperity shall not endure. ^job-20-21
 
-12 Though wickedness is sweet in his mouth, ^job-20-12
+22 When he has more than enough, distress shall be his,<br>every sort of trouble shall come upon him. ^job-20-22
 
-and he hides it under his tongue,
+23 When he has filled his belly,<br>God shall send against him the fury of his wrath<br>and rain down his missiles upon him. ^job-20-23
 
-13 Though he retains it and will not let it go ^job-20-13
+24 Should he escape an iron weapon,<br>a bronze bow shall pierce him through; ^job-20-24
 
-but keeps it still within his mouth,
+25 The dart shall come out of his back,<br>a shining point out of his gall-bladder:<br>terrors fall upon him. ^job-20-25
 
-14 Yet in his stomach the food shall turn; ^job-20-14
+26 Complete darkness is in store for his treasured ones;<br>a fire unfanned shall consume him;<br>any survivor in his tent shall be destroyed. ^job-20-26
 
-it shall be venom of asps inside him.
+27 The heavens shall reveal his guilt,<br>and the earth rise up against him. ^job-20-27
 
-15 The riches he swallowed he shall vomit up; ^job-20-15
+28 The flood shall sweep away his house,<br>torrents in the day of God’s anger. ^job-20-28
 
-God shall make his belly disgorge them.
-
-16 The poison of asps he shall drink in; ^job-20-16
-
-the viper’s fangs shall slay him.
-
-17 He shall see no streams of oil, ^job-20-17
-
-no torrents of honey or milk.
-
-18 He shall give back his gains, never used; ^job-20-18
-
-like his profit from trade, never enjoyed.
-
-19 Because he has oppressed and neglected the poor, ^job-20-19
-
-and stolen a house he did not build;
-
-20 For he has known no quiet in his greed, ^job-20-20
-
-in his treasure he cannot save himself.
-
-21 None of his survivors will consume it, ^job-20-21
-
-therefore his prosperity shall not endure.
-
-22 When he has more than enough, distress shall be his, ^job-20-22
-
-every sort of trouble shall come upon him.
-
-23 When he has filled his belly, ^job-20-23
-
-God shall send against him the fury of his wrath
-
-and rain down his missiles upon him.
-
-24 Should he escape an iron weapon, ^job-20-24
-
-a bronze bow shall pierce him through;
-
-25 The dart shall come out of his back, ^job-20-25
-
-a shining point out of his gall-bladder:
-
-terrors fall upon him.
-
-26 Complete darkness is in store for his treasured ones; ^job-20-26
-
-a fire unfanned shall consume him;
-
-any survivor in his tent shall be destroyed.
-
-27 The heavens shall reveal his guilt, ^job-20-27
-
-and the earth rise up against him.
-
-28 The flood shall sweep away his house, ^job-20-28
-
-torrents in the day of God’s anger.
-
-29 This is the portion of the wicked, ^job-20-29
-
-the heritage appointed him by God.
+29 This is the portion of the wicked,<br>the heritage appointed him by God. ^job-20-29
 
 \* (20:17) Oil: olive oil, one of the main agricultural products of ancient Palestine, a land proverbially rich in honey and milk; see ([[exodus-03|Ex 3]]:8]; etc.
 

@@ -100,9 +100,7 @@ description: Judges, Chapter 11
 
 38 “Go,” he replied, and sent her away for two months. So she departed with her companions and wept for her virginity in the mountains. ^judges-11-38
 
-39 At the end of the two months she returned to her father, and he did to her as he had vowed. She had not had relations with any man. ^judges-11-39
-
-It became a custom in Israel
+39 At the end of the two months she returned to her father, and he did to her as he had vowed. She had not had relations with any man.<br>It became a custom in Israel ^judges-11-39
 
 40 for Israelite women to go yearly to mourn the daughter of Jephthah the Gileadite for four days of the year. ^judges-11-40
 

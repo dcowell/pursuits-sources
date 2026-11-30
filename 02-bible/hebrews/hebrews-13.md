@@ -30,9 +30,7 @@ description: Hebrews, Chapter 13
 
 5 Let your life be free from love of money but be content with what you have, for he has said, “I will never forsake you or abandon you.” ^hebrews-13-5
 
-6 Thus we may say with confidence: ^hebrews-13-6
-
-“The Lord is my helper,
+6 Thus we may say with confidence:<br>“The Lord is my helper, ^hebrews-13-6
 
 \[and\] I will not be afraid.
 

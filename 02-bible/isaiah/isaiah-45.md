@@ -20,221 +20,55 @@ description: Isaiah, Chapter 45
 
 ## Chapter 45
 
-1 Thus says the LORD to his anointed, Cyrus, ^isaiah-45-1
+1 Thus says the LORD to his anointed, Cyrus,<br>whose right hand I grasp,<br>Subduing nations before him,<br>stripping kings of their strength,<br>Opening doors before him,<br>leaving the gates unbarred: ^isaiah-45-1
 
-whose right hand I grasp,
+2 I will go before you<br>and level the mountains;<br>Bronze doors I will shatter,<br>iron bars I will snap. ^isaiah-45-2
 
-Subduing nations before him,
+3 I will give you treasures of darkness,<br>riches hidden away,<br>That you may know I am the LORD,<br>the God of Israel, who calls you by name. ^isaiah-45-3
 
-stripping kings of their strength,
+4 For the sake of Jacob, my servant,<br>of Israel my chosen one,<br>I have called you by name,<br>giving you a title, though you do not know me. ^isaiah-45-4
 
-Opening doors before him,
+5 I am the LORD, there is no other,<br>there is no God besides me.<br>It is I who arm you, though you do not know me, ^isaiah-45-5
 
-leaving the gates unbarred:
+6 so that all may know, from the rising of the sun<br>to its setting, that there is none besides me.<br>I am the LORD, there is no other. ^isaiah-45-6
 
-2 I will go before you ^isaiah-45-2
+7 I form the light, and create the darkness,<br>I make weal and create woe;<br>I, the LORD, do all these things. ^isaiah-45-7
 
-and level the mountains;
+8 Let justice descend, you heavens, like dew from above,<br>like gentle rain let the clouds drop it down.<br>Let the earth open and salvation bud forth;<br>let righteousness spring up with them!<br>I, the LORD, have created this. ^isaiah-45-8
 
-Bronze doors I will shatter,
+9 Woe to anyone who contends with their Maker;<br>a potsherd among potsherds of the earth!<br>Shall the clay say to the potter, “What are you doing?”<br>or, “What you are making has no handles”? ^isaiah-45-9
 
-iron bars I will snap.
+10 Woe to anyone who asks a father, “What are you begetting?”<br>or a woman, “What are you giving birth to?” ^isaiah-45-10
 
-3 I will give you treasures of darkness, ^isaiah-45-3
+11 Thus says the LORD,<br>the Holy One of Israel, his maker:<br>Do you question me about my children,<br>tell me how to treat the work of my hands? ^isaiah-45-11
 
-riches hidden away,
+12 It was I who made the earth<br>and created the people upon it;<br>It was my hands that stretched out the heavens;<br>I gave the order to all their host. ^isaiah-45-12
 
-That you may know I am the LORD,
+13 It was I who stirred him up for justice;<br>all his ways I make level.<br>He shall rebuild my city<br>and let my exiles go free<br>Without price or payment,<br>says the LORD of hosts. ^isaiah-45-13
 
-the God of Israel, who calls you by name.
+14 Thus says the LORD:<br>The earnings of Egypt, the gain of Ethiopia,<br>and the Sabeans, tall of stature,<br>Shall come over to you and belong to you;<br>they shall follow you, coming in chains.<br>Before you they shall bow down,<br>saying in prayer:<br>“With you alone is God; and there is none other,<br>no other god! ^isaiah-45-14
 
-4 For the sake of Jacob, my servant, ^isaiah-45-4
+15 Truly with you God is hidden,<br>the God of Israel, the savior! ^isaiah-45-15
 
-of Israel my chosen one,
+16 They are put to shame and disgrace, all of them;<br>they go in disgrace who carve images. ^isaiah-45-16
 
-I have called you by name,
+17 Israel has been saved by the LORD,<br>saved forever!<br>You shall never be put to shame or disgrace<br>in any future age.” ^isaiah-45-17
 
-giving you a title, though you do not know me.
+18 For thus says the LORD,<br>The creator of the heavens,<br>who is God,<br>The designer and maker of the earth<br>who established it,<br>Not as an empty waste did he create it,<br>but designing it to be lived in:<br>I am the LORD, and there is no other. ^isaiah-45-18
 
-5 I am the LORD, there is no other, ^isaiah-45-5
+19 I have not spoken in secret<br>from some place in the land of darkness,<br>I have not said to the descendants of Jacob,<br>“Look for me in an empty waste.”<br>I, the LORD, promise justice,<br>I declare what is right. ^isaiah-45-19
 
-there is no God besides me.
+20 Come and assemble, gather together,<br>you fugitives from among the nations!<br>They are without knowledge who bear wooden idols<br>and pray to gods that cannot save. ^isaiah-45-20
 
-It is I who arm you, though you do not know me,
+21 Come close and declare;<br>let them take counsel together:<br>Who announced this from the beginning,<br>declared it from of old?<br>Was it not I, the LORD,<br>besides whom there is no other God?<br>There is no just and saving God but me. ^isaiah-45-21
 
-6 so that all may know, from the rising of the sun ^isaiah-45-6
+22 Turn to me and be safe,<br>all you ends of the earth,<br>for I am God; there is no other! ^isaiah-45-22
 
-to its setting, that there is none besides me.
+23 By myself I swear,<br>uttering my just decree,<br>a word that will not return:<br>To me every knee shall bend;<br>by me every tongue shall swear, ^isaiah-45-23
 
-I am the LORD, there is no other.
+24 Saying, “Only in the LORD<br>are just deeds and power.<br>Before him in shame shall come<br>all who vent their anger against him. ^isaiah-45-24
 
-7 I form the light, and create the darkness, ^isaiah-45-7
-
-I make weal and create woe;
-
-I, the LORD, do all these things.
-
-8 Let justice descend, you heavens, like dew from above, ^isaiah-45-8
-
-like gentle rain let the clouds drop it down.
-
-Let the earth open and salvation bud forth;
-
-let righteousness spring up with them!
-
-I, the LORD, have created this.
-
-9 Woe to anyone who contends with their Maker; ^isaiah-45-9
-
-a potsherd among potsherds of the earth!
-
-Shall the clay say to the potter, “What are you doing?”
-
-or, “What you are making has no handles”?
-
-10 Woe to anyone who asks a father, “What are you begetting?” ^isaiah-45-10
-
-or a woman, “What are you giving birth to?”
-
-11 Thus says the LORD, ^isaiah-45-11
-
-the Holy One of Israel, his maker:
-
-Do you question me about my children,
-
-tell me how to treat the work of my hands?
-
-12 It was I who made the earth ^isaiah-45-12
-
-and created the people upon it;
-
-It was my hands that stretched out the heavens;
-
-I gave the order to all their host.
-
-13 It was I who stirred him up for justice; ^isaiah-45-13
-
-all his ways I make level.
-
-He shall rebuild my city
-
-and let my exiles go free
-
-Without price or payment,
-
-says the LORD of hosts.
-
-14 Thus says the LORD: ^isaiah-45-14
-
-The earnings of Egypt, the gain of Ethiopia,
-
-and the Sabeans, tall of stature,
-
-Shall come over to you and belong to you;
-
-they shall follow you, coming in chains.
-
-Before you they shall bow down,
-
-saying in prayer:
-
-“With you alone is God; and there is none other,
-
-no other god!
-
-15 Truly with you God is hidden, ^isaiah-45-15
-
-the God of Israel, the savior!
-
-16 They are put to shame and disgrace, all of them; ^isaiah-45-16
-
-they go in disgrace who carve images.
-
-17 Israel has been saved by the LORD, ^isaiah-45-17
-
-saved forever!
-
-You shall never be put to shame or disgrace
-
-in any future age.”
-
-18 For thus says the LORD, ^isaiah-45-18
-
-The creator of the heavens,
-
-who is God,
-
-The designer and maker of the earth
-
-who established it,
-
-Not as an empty waste did he create it,
-
-but designing it to be lived in:
-
-I am the LORD, and there is no other.
-
-19 I have not spoken in secret ^isaiah-45-19
-
-from some place in the land of darkness,
-
-I have not said to the descendants of Jacob,
-
-“Look for me in an empty waste.”
-
-I, the LORD, promise justice,
-
-I declare what is right.
-
-20 Come and assemble, gather together, ^isaiah-45-20
-
-you fugitives from among the nations!
-
-They are without knowledge who bear wooden idols
-
-and pray to gods that cannot save.
-
-21 Come close and declare; ^isaiah-45-21
-
-let them take counsel together:
-
-Who announced this from the beginning,
-
-declared it from of old?
-
-Was it not I, the LORD,
-
-besides whom there is no other God?
-
-There is no just and saving God but me.
-
-22 Turn to me and be safe, ^isaiah-45-22
-
-all you ends of the earth,
-
-for I am God; there is no other!
-
-23 By myself I swear, ^isaiah-45-23
-
-uttering my just decree,
-
-a word that will not return:
-
-To me every knee shall bend;
-
-by me every tongue shall swear,
-
-24 Saying, “Only in the LORD ^isaiah-45-24
-
-are just deeds and power.
-
-Before him in shame shall come
-
-all who vent their anger against him.
-
-25 In the LORD all the descendants of Israel ^isaiah-45-25
-
-shall have vindication and glory.”
+25 In the LORD all the descendants of Israel<br>shall have vindication and glory.” ^isaiah-45-25
 
 \* (45:1) Anointed: in Hebrew, *mashiah*, from which the word “Messiah” is derived; from its Greek translation, *Christos*, we have the title “Christ.” Applied to kings, “anointed” originally referred only to those of Israel, but it is here given to Cyrus because he is the agent of the Lord.
 

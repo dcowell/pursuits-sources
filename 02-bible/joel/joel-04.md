@@ -22,29 +22,11 @@ description: Joel, Chapter 4
 
 ### The Lord’s Case Against the Nations
 
-1 For see, in those days and at that time, ^joel-04-1
+1 For see, in those days and at that time,<br>when I restore the fortunes<br>of Judah and Jerusalem, ^joel-04-1
 
-when I restore the fortunes
+2 I will gather all the nations<br>and bring them down to the Valley of Jehoshaphat.<br>There I will enter into judgment with them<br>on behalf of my people, my heritage, Israel;<br>Because they scattered them among the nations,<br>they divided up my land. ^joel-04-2
 
-of Judah and Jerusalem,
-
-2 I will gather all the nations ^joel-04-2
-
-and bring them down to the Valley of Jehoshaphat.
-
-There I will enter into judgment with them
-
-on behalf of my people, my heritage, Israel;
-
-Because they scattered them among the nations,
-
-they divided up my land.
-
-3 For my people they cast lots, ^joel-04-3
-
-trading a young boy for the price of a prostitute,
-
-exchanging a young girl for the wine they drank.
+3 For my people they cast lots,<br>trading a young boy for the price of a prostitute,<br>exchanging a young girl for the wine they drank. ^joel-04-3
 
 4 Moreover, what are you doing to me, Tyre and Sidon, and all the regions of Philistia? Are you paying me back for something? If you are, I will very quickly turn your deeds back upon your own head. ^joel-04-4
 
@@ -58,111 +40,33 @@ exchanging a young girl for the wine they drank.
 
 ### The Nations Destroyed
 
-9 Announce this to the nations: ^joel-04-9
+9 Announce this to the nations:<br>Proclaim a holy war!<br>Alert the warriors!<br>Let all the soldiers<br>report and march! ^joel-04-9
 
-Proclaim a holy war!
+10 Beat your plowshares into swords,<br>and your pruning knives into spears;<br>let the weakling boast, “I am a warrior!” ^joel-04-10
 
-Alert the warriors!
+11 Hurry and come, all you neighboring peoples,<br>assemble there!<br>Bring down, LORD, your warriors! ^joel-04-11
 
-Let all the soldiers
+12 Let the nations rouse themselves and come up<br>to the Valley of Jehoshaphat;<br>For there I will sit in judgment<br>upon all the neighboring nations. ^joel-04-12
 
-report and march!
+13 Wield the sickle,<br>for the harvest is ripe;<br>Come and tread,<br>for the wine press is full;<br>The vats overflow,<br>for their crimes are numerous. ^joel-04-13
 
-10 Beat your plowshares into swords, ^joel-04-10
+14 Crowds upon crowds<br>in the Valley of Decision;<br>For near is the day of the LORD<br>in the Valley of Decision. ^joel-04-14
 
-and your pruning knives into spears;
+15 Sun and moon are darkened,<br>and the stars withhold their brightness, ^joel-04-15
 
-let the weakling boast, “I am a warrior!”
-
-11 Hurry and come, all you neighboring peoples, ^joel-04-11
-
-assemble there!
-
-Bring down, LORD, your warriors!
-
-12 Let the nations rouse themselves and come up ^joel-04-12
-
-to the Valley of Jehoshaphat;
-
-For there I will sit in judgment
-
-upon all the neighboring nations.
-
-13 Wield the sickle, ^joel-04-13
-
-for the harvest is ripe;
-
-Come and tread,
-
-for the wine press is full;
-
-The vats overflow,
-
-for their crimes are numerous.
-
-14 Crowds upon crowds ^joel-04-14
-
-in the Valley of Decision;
-
-For near is the day of the LORD
-
-in the Valley of Decision.
-
-15 Sun and moon are darkened, ^joel-04-15
-
-and the stars withhold their brightness,
-
-16 The LORD roars from Zion, ^joel-04-16
-
-and from Jerusalem raises his voice,
-
-The heavens and the earth quake,
-
-but the LORD will be a shelter for his people,
-
-a fortress for the people of Israel.
+16 The LORD roars from Zion,<br>and from Jerusalem raises his voice,<br>The heavens and the earth quake,<br>but the LORD will be a shelter for his people,<br>a fortress for the people of Israel. ^joel-04-16
 
 ### A Secure Future for Judah
 
-17 Then you will know that I the LORD am your God, ^joel-04-17
+17 Then you will know that I the LORD am your God,<br>dwelling on Zion, my holy mountain;<br>Jerusalem will be holy,<br>and strangers will never again travel through her. ^joel-04-17
 
-dwelling on Zion, my holy mountain;
+18 On that day<br>the mountains will drip new wine,<br>and the hills flow with milk,<br>All the streams of Judah<br>will flow with water.<br>A spring will rise from the house of the LORD,<br>watering the Valley of Shittim. ^joel-04-18
 
-Jerusalem will be holy,
+19 Egypt will be a waste,<br>Edom a desolate wilderness,<br>Because of violence done to the Judahites,<br>because they shed innocent blood in their land. ^joel-04-19
 
-and strangers will never again travel through her.
+20 But Judah will be inhabited forever,<br>and Jerusalem for all generations. ^joel-04-20
 
-18 On that day ^joel-04-18
-
-the mountains will drip new wine,
-
-and the hills flow with milk,
-
-All the streams of Judah
-
-will flow with water.
-
-A spring will rise from the house of the LORD,
-
-watering the Valley of Shittim.
-
-19 Egypt will be a waste, ^joel-04-19
-
-Edom a desolate wilderness,
-
-Because of violence done to the Judahites,
-
-because they shed innocent blood in their land.
-
-20 But Judah will be inhabited forever, ^joel-04-20
-
-and Jerusalem for all generations.
-
-21 I will avenge their blood, ^joel-04-21
-
-and I will not acquit the guilt.
-
-The LORD dwells in Zion.
+21 I will avenge their blood,<br>and I will not acquit the guilt.<br>The LORD dwells in Zion. ^joel-04-21
 
 \* (4:2) Valley of Jehoshaphat: one of the symbolic names of the place of punishment for Judah’s enemies; the other is “Valley of Decision” (v. [14]). The name Jehoshaphat means “the Lord judges.” If the popular identification of this place as the Kidron Valley is accurate, Joel may imagine the Lord seated above the valley on Mount Zion directing his troops in the destruction of nations in the valley below.
 

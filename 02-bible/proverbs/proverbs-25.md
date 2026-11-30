@@ -22,119 +22,59 @@ description: Proverbs, Chapter 25
 
 1 These also are proverbs of Solomon. The servants of Hezekiah, king of Judah, transmitted them. ^proverbs-25-1
 
-2 It is the glory of God to conceal a matter, ^proverbs-25-2
+2 It is the glory of God to conceal a matter,<br>and the glory of kings to fathom a matter. ^proverbs-25-2
 
-and the glory of kings to fathom a matter.
+3 Like the heavens in height, and the earth in depth,<br>the heart of kings is unfathomable. ^proverbs-25-3
 
-3 Like the heavens in height, and the earth in depth, ^proverbs-25-3
+4 Remove the dross from silver,<br>and it comes forth perfectly purified; ^proverbs-25-4
 
-the heart of kings is unfathomable.
+5 Remove the wicked from the presence of the king,<br>and his throne is made firm through justice. ^proverbs-25-5
 
-4 Remove the dross from silver, ^proverbs-25-4
+6 Claim no honor in the king’s presence,<br>nor occupy the place of superiors; ^proverbs-25-6
 
-and it comes forth perfectly purified;
+7 For it is better to be told, “Come up closer!”<br>than to be humbled before the prince. ^proverbs-25-7
 
-5 Remove the wicked from the presence of the king, ^proverbs-25-5
+8 What your eyes have seen<br>do not bring forth too quickly against an opponent;<br>For what will you do later on<br>when your neighbor puts you to shame? ^proverbs-25-8
 
-and his throne is made firm through justice.
+9 Argue your own case with your neighbor,<br>but the secrets of others do not disclose; ^proverbs-25-9
 
-6 Claim no honor in the king’s presence, ^proverbs-25-6
+10 Lest, hearing it, they reproach you,<br>and your ill repute never ceases. ^proverbs-25-10
 
-nor occupy the place of superiors;
+11 Golden apples in silver settings<br>are words spoken at the proper time. ^proverbs-25-11
 
-7 For it is better to be told, “Come up closer!” ^proverbs-25-7
+12 A golden earring or a necklace of fine gold—<br>one who gives wise reproof to a listening ear. ^proverbs-25-12
 
-than to be humbled before the prince.
+13 Like the coolness of snow in the heat of the harvest<br>are faithful messengers for those who send them,<br>lifting the spirits of their masters. ^proverbs-25-13
 
-8 What your eyes have seen ^proverbs-25-8
+14 Clouds and wind but no rain—<br>the one who boasts of a gift not given. ^proverbs-25-14
 
-do not bring forth too quickly against an opponent;
+15 By patience is a ruler persuaded,<br>and a soft tongue can break a bone. ^proverbs-25-15
 
-For what will you do later on
+16 If you find honey, eat only what you need,<br>lest you have your fill and vomit it up. ^proverbs-25-16
 
-when your neighbor puts you to shame?
+17 Let your foot be seldom in your neighbors’ house,<br>lest they have their fill of you—and hate you. ^proverbs-25-17
 
-9 Argue your own case with your neighbor, ^proverbs-25-9
+18 A club, sword, or sharp arrow—<br>the one who bears false witness against a neighbor. ^proverbs-25-18
 
-but the secrets of others do not disclose;
+19 A bad tooth or an unsteady foot—<br>a trust betrayed in time of trouble. ^proverbs-25-19
 
-10 Lest, hearing it, they reproach you, ^proverbs-25-10
+20 Like the removal of clothes on a cold day, or vinegar on soda,<br>is the one who sings to a troubled heart. ^proverbs-25-20
 
-and your ill repute never ceases.
+21 If your enemies are hungry, give them food to eat,<br>if thirsty, give something to drink; ^proverbs-25-21
 
-11 Golden apples in silver settings ^proverbs-25-11
+22 For live coals you will heap on their heads,<br>and the LORD will vindicate you. ^proverbs-25-22
 
-are words spoken at the proper time.
+23 The north wind brings rain,<br>and a backbiting tongue, angry looks. ^proverbs-25-23
 
-12 A golden earring or a necklace of fine gold— ^proverbs-25-12
+24 It is better to dwell in a corner of the housetop<br>than in a mansion with a quarrelsome wife. ^proverbs-25-24
 
-one who gives wise reproof to a listening ear.
+25 Cool water to one faint from thirst<br>is good news from a far country. ^proverbs-25-25
 
-13 Like the coolness of snow in the heat of the harvest ^proverbs-25-13
+26 A trampled fountain or a polluted spring—<br>a just person fallen before the wicked. ^proverbs-25-26
 
-are faithful messengers for those who send them,
+27 To eat too much honey is not good;<br>nor to seek honor after honor. ^proverbs-25-27
 
-lifting the spirits of their masters.
-
-14 Clouds and wind but no rain— ^proverbs-25-14
-
-the one who boasts of a gift not given.
-
-15 By patience is a ruler persuaded, ^proverbs-25-15
-
-and a soft tongue can break a bone.
-
-16 If you find honey, eat only what you need, ^proverbs-25-16
-
-lest you have your fill and vomit it up.
-
-17 Let your foot be seldom in your neighbors’ house, ^proverbs-25-17
-
-lest they have their fill of you—and hate you.
-
-18 A club, sword, or sharp arrow— ^proverbs-25-18
-
-the one who bears false witness against a neighbor.
-
-19 A bad tooth or an unsteady foot— ^proverbs-25-19
-
-a trust betrayed in time of trouble.
-
-20 Like the removal of clothes on a cold day, or vinegar on soda, ^proverbs-25-20
-
-is the one who sings to a troubled heart.
-
-21 If your enemies are hungry, give them food to eat, ^proverbs-25-21
-
-if thirsty, give something to drink;
-
-22 For live coals you will heap on their heads, ^proverbs-25-22
-
-and the LORD will vindicate you.
-
-23 The north wind brings rain, ^proverbs-25-23
-
-and a backbiting tongue, angry looks.
-
-24 It is better to dwell in a corner of the housetop ^proverbs-25-24
-
-than in a mansion with a quarrelsome wife.
-
-25 Cool water to one faint from thirst ^proverbs-25-25
-
-is good news from a far country.
-
-26 A trampled fountain or a polluted spring— ^proverbs-25-26
-
-a just person fallen before the wicked.
-
-27 To eat too much honey is not good; ^proverbs-25-27
-
-nor to seek honor after honor.
-
-28 A city breached and left defenseless ^proverbs-25-28
-
-are those who do not control their temper.
+28 A city breached and left defenseless<br>are those who do not control their temper. ^proverbs-25-28
 
 \* (25:1] – [29:27) Chaps. [25] – [29] make up the fifth collection in the book, and the third longest. King Hezekiah reigned in Judah in 715–687 B.C. According to [2 Kgs 18] – [20] and [2 Chr 29] – [32], he initiated political and religious reforms after the destruction of the Northern Kingdom in 722 B.C. Such reforms probably included copying and editing sacred literature such as Proverbs. [Prv 25:1] is an important piece of evidence about the composition of the book, suggesting this collection was added to an already-existing collection also attributed to Solomon. The older collection is probably [10:1] – [22:16] (or part of it). By the end of the eighth century B.C., therefore, there existed in Israel two large collections of aphorisms.
 

@@ -32,10 +32,10 @@ Others, however, believe it more likely that James is a pseudonymous work of a l
 
 The principal divisions of the Letter of James are the following:
 
-1. Address ([1:1])
-2. The Value of Trials and Temptation ([1:2] – [18])
-3. Exhortations and Warnings ([1:19] – [5:12])
-4. The Power of Prayer ([5:13] – [20])
+1 Address ([1:1]) ^james-00-1
+2 The Value of Trials and Temptation ([1:2] – [18]) ^james-00-2
+3 Exhortations and Warnings ([1:19] – [5:12]) ^james-00-3
+4 The Power of Prayer ([5:13] – [20]) ^james-00-4
 
 ---
 

@@ -26,9 +26,7 @@ description: 1 Kings, Chapter 12
 
 2 When Jeroboam, son of Nebat, heard about it, he was still in Egypt. He had fled from King Solomon and remained in Egypt, ^1-kings-12-2
 
-3 and they sent for him. ^1-kings-12-3
-
-Then Jeroboam and the whole assembly of Israel came and they said to Rehoboam,
+3 and they sent for him.<br>Then Jeroboam and the whole assembly of Israel came and they said to Rehoboam, ^1-kings-12-3
 
 4 “Your father put a heavy yoke on us. If you now lighten the harsh servitude and the heavy yoke your father imposed on us, we will be your servants.” ^1-kings-12-4
 
@@ -54,17 +52,7 @@ Then Jeroboam and the whole assembly of Israel came and they said to Rehoboam,
 
 15 The king did not listen to the people, for this turn of events was from the LORD: he fulfilled the word the LORD had spoken through Ahijah the Shilonite to Jeroboam, son of Nebat. ^1-kings-12-15
 
-16 When all Israel saw that the king did not listen to them, the people answered the king: ^1-kings-12-16
-
-“What share have we in David?
-
-We have no heritage in the son of Jesse.
-
-To your tents, Israel!
-
-Now look to your own house, David.”
-
-So Israel went off to their tents.
+16 When all Israel saw that the king did not listen to them, the people answered the king:<br>“What share have we in David?<br>We have no heritage in the son of Jesse.<br>To your tents, Israel!<br>Now look to your own house, David.”<br>So Israel went off to their tents. ^1-kings-12-16
 
 17 But Rehoboam continued to reign over the Israelites who lived in the cities of Judah. ^1-kings-12-17
 

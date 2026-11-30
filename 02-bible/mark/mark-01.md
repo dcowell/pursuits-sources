@@ -24,17 +24,9 @@ description: Mark, Chapter 1
 
 **The Preaching of John the Baptist.**
 
-2 As it is written in Isaiah the prophet: ^mark-01-2
+2 As it is written in Isaiah the prophet:<br>“Behold, I am sending my messenger ahead of you;<br>he will prepare your way. ^mark-01-2
 
-“Behold, I am sending my messenger ahead of you;
-
-he will prepare your way.
-
-3 A voice of one crying out in the desert: ^mark-01-3
-
-‘Prepare the way of the Lord,
-
-make straight his paths.’”
+3 A voice of one crying out in the desert:<br>‘Prepare the way of the Lord,<br>make straight his paths.’” ^mark-01-3
 
 4 John \[the\] Baptist appeared in the desert proclaiming a baptism of repentance for the forgiveness of sins. ^mark-01-4
 

@@ -94,17 +94,9 @@ description: 2 Samuel, Chapter 3
 
 32 When they had buried Abner in Hebron, the king wept aloud at the grave of Abner, and all the people wept. ^2-samuel-03-32
 
-33 And the king sang this lament over Abner: ^2-samuel-03-33
+33 And the king sang this lament over Abner:<br>Should Abner have died like a fool? ^2-samuel-03-33
 
-Should Abner have died like a fool?
-
-34 Your hands were not bound with chains, ^2-samuel-03-34
-
-nor your feet placed in fetters;
-
-As one falls before the wicked, you fell.
-
-And all the people continued to weep for him.
+34 Your hands were not bound with chains,<br>nor your feet placed in fetters;<br>As one falls before the wicked, you fell.<br>And all the people continued to weep for him. ^2-samuel-03-34
 
 35 Then they went to console David with food while it was still day. But David swore, “May God do thus to me, and more, if before the sun goes down I eat bread or anything else.” ^2-samuel-03-35
 

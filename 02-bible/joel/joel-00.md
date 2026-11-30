@@ -28,9 +28,9 @@ The second speech begins with a summary description (chap. [3]) of the prophet�
 
 The Book of Joel may be divided as follows:
 
-1. Announcement of Unprecedented Disaster ([1:2] – [20])
-2. The Day of the Lord ([2:1] – [27])
-3. The Lord’s Final Judgment ([3:1] – [4:21])
+1 Announcement of Unprecedented Disaster ([1:2] – [20]) ^joel-00-1
+2 The Day of the Lord ([2:1] – [27]) ^joel-00-2
+3 The Lord’s Final Judgment ([3:1] – [4:21]) ^joel-00-3
 
 # Joel – Chapter Index
 

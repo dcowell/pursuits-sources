@@ -24,117 +24,33 @@ description: Ezekiel, Chapter 19
 
 1 As for you, raise a lamentation over the princes of Israel, ^ezekiel-19-1
 
-2 and say: ^ezekiel-19-2
+2 and say:<br>What a lioness was your mother,<br>a lion among lions!<br>She made her lair among young lions,<br>to raise her cubs; ^ezekiel-19-2
 
-What a lioness was your mother,
+3 One cub she raised up,<br>a young lion he became;<br>He learned to tear apart prey,<br>he devoured people. ^ezekiel-19-3
 
-a lion among lions!
+4 Nations heard about him;<br>in their pit he was caught;<br>They took him away with hooks<br>to the land of Egypt. ^ezekiel-19-4
 
-She made her lair among young lions,
+5 When she realized she had waited in vain,<br>she lost hope.<br>She took another of her cubs,<br>and made him a young lion. ^ezekiel-19-5
 
-to raise her cubs;
+6 He prowled among the lions,<br>became a young lion;<br>He learned to tear apart prey,<br>he devoured people. ^ezekiel-19-6
 
-3 One cub she raised up, ^ezekiel-19-3
+7 He ravaged their strongholds,<br>laid waste their cities.<br>The earth and everything in it were terrified<br>at the sound of his roar. ^ezekiel-19-7
 
-a young lion he became;
+8 Nations laid out against him<br>snares all around;<br>They spread their net for him,<br>in their pit he was caught. ^ezekiel-19-8
 
-He learned to tear apart prey,
-
-he devoured people.
-
-4 Nations heard about him; ^ezekiel-19-4
-
-in their pit he was caught;
-
-They took him away with hooks
-
-to the land of Egypt.
-
-5 When she realized she had waited in vain, ^ezekiel-19-5
-
-she lost hope.
-
-She took another of her cubs,
-
-and made him a young lion.
-
-6 He prowled among the lions, ^ezekiel-19-6
-
-became a young lion;
-
-He learned to tear apart prey,
-
-he devoured people.
-
-7 He ravaged their strongholds, ^ezekiel-19-7
-
-laid waste their cities.
-
-The earth and everything in it were terrified
-
-at the sound of his roar.
-
-8 Nations laid out against him ^ezekiel-19-8
-
-snares all around;
-
-They spread their net for him,
-
-in their pit he was caught.
-
-9 They put him in fetters and took him away ^ezekiel-19-9
-
-to the king of Babylon,
-
-So his roar would no longer be heard
-
-on the mountains of Israel.
+9 They put him in fetters and took him away<br>to the king of Babylon,<br>So his roar would no longer be heard<br>on the mountains of Israel. ^ezekiel-19-9
 
 ### Allegory of the Vine Branch
 
-10 Your mother was like a leafy vine ^ezekiel-19-10
+10 Your mother was like a leafy vine<br>planted by water,<br>Fruitful and full of branches<br>because of abundant water. ^ezekiel-19-10
 
-planted by water,
+11 One strong branch grew<br>into a royal scepter.<br>So tall it towered among the clouds,<br>conspicuous in height,<br>with dense foliage. ^ezekiel-19-11
 
-Fruitful and full of branches
+12 But she was torn out in fury<br>and flung to the ground;<br>The east wind withered her up,<br>her fruit was plucked away;<br>Her strongest branch dried up,<br>fire devoured it. ^ezekiel-19-12
 
-because of abundant water.
+13 Now she is planted in a wilderness,<br>in a dry, parched land. ^ezekiel-19-13
 
-11 One strong branch grew ^ezekiel-19-11
-
-into a royal scepter.
-
-So tall it towered among the clouds,
-
-conspicuous in height,
-
-with dense foliage.
-
-12 But she was torn out in fury ^ezekiel-19-12
-
-and flung to the ground;
-
-The east wind withered her up,
-
-her fruit was plucked away;
-
-Her strongest branch dried up,
-
-fire devoured it.
-
-13 Now she is planted in a wilderness, ^ezekiel-19-13
-
-in a dry, parched land.
-
-14 Fire flashed from her branch, ^ezekiel-19-14
-
-and devoured her shoots;
-
-Now she does not have a strong branch,
-
-a royal scepter!
-
-This is a lamentation and serves as a lamentation.
+14 Fire flashed from her branch,<br>and devoured her shoots;<br>Now she does not have a strong branch,<br>a royal scepter!<br>This is a lamentation and serves as a lamentation. ^ezekiel-19-14
 
 \* (19:1] – [9) Some commentators identify Jehoahaz and Zedekiah, sons of the same mother, as the “two young lions”; they were deported to Egypt and Babylon respectively. Cf. [[2-kings-23|2 Kgs 23]]:31 – [34]; [24:18] – [20].
 

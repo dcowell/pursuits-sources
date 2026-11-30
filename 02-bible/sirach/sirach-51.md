@@ -22,179 +22,67 @@ description: sirach-chapter 51
 
 ### A Prayer of Thanksgiving
 
-1 I give you thanks, LORD and King, ^sirach-51-1
+1 I give you thanks, LORD and King,<br>I praise you, God my savior!<br>I declare your name, refuge of my life, ^sirach-51-1
 
-I praise you, God my savior!
+2 because you have ransomed my life from death;<br>You held back my body from the pit,<br>and delivered my foot from the power of Sheol.<br>You have preserved me from the scourge of the slanderous tongue,<br>and from the lips of those who went over to falsehood.<br>You were with me against those who rise up against me; ^sirach-51-2
 
-I declare your name, refuge of my life,
+3 You have rescued me according to your abundant mercy<br>From the snare of those who look for my downfall,<br>and from the power of those who seek my life.<br>From many dangers you have saved me, ^sirach-51-3
 
-2 because you have ransomed my life from death; ^sirach-51-2
+4 from flames that beset me on every side,<br>From the midst of fire till there was not a whiff of it, ^sirach-51-4
 
-You held back my body from the pit,
+5 from the deep belly of Sheol,<br>From deceiving lips and painters of lies, ^sirach-51-5
 
-and delivered my foot from the power of Sheol.
+6 from the arrows of a treacherous tongue.<br>I was at the point of death,<br>my life was nearing the depths of Sheol; ^sirach-51-6
 
-You have preserved me from the scourge of the slanderous tongue,
+7 I turned every way, but there was no one to help;<br>I looked for support but there was none. ^sirach-51-7
 
-and from the lips of those who went over to falsehood.
+8 Then I remembered the mercies of the LORD,<br>his acts of kindness through ages past;<br>For he saves those who take refuge in him,<br>and rescues them from every evil. ^sirach-51-8
 
-You were with me against those who rise up against me;
+9 So I raised my voice from the grave;<br>from the gates of Sheol I cried for help. ^sirach-51-9
 
-3 You have rescued me according to your abundant mercy ^sirach-51-3
+10 I called out: LORD, you are my Father,<br>my champion, my savior!<br>Do not abandon me in time of trouble,<br>in the midst of storms and dangers. ^sirach-51-10
 
-From the snare of those who look for my downfall,
+11 I will always praise your name<br>and remember you in prayer!<br>Then the LORD heard my voice,<br>and listened to my appeal. ^sirach-51-11
 
-and from the power of those who seek my life.
-
-From many dangers you have saved me,
-
-4 from flames that beset me on every side, ^sirach-51-4
-
-From the midst of fire till there was not a whiff of it,
-
-5 from the deep belly of Sheol, ^sirach-51-5
-
-From deceiving lips and painters of lies,
-
-6 from the arrows of a treacherous tongue. ^sirach-51-6
-
-I was at the point of death,
-
-my life was nearing the depths of Sheol;
-
-7 I turned every way, but there was no one to help; ^sirach-51-7
-
-I looked for support but there was none.
-
-8 Then I remembered the mercies of the LORD, ^sirach-51-8
-
-his acts of kindness through ages past;
-
-For he saves those who take refuge in him,
-
-and rescues them from every evil.
-
-9 So I raised my voice from the grave; ^sirach-51-9
-
-from the gates of Sheol I cried for help.
-
-10 I called out: LORD, you are my Father, ^sirach-51-10
-
-my champion, my savior!
-
-Do not abandon me in time of trouble,
-
-in the midst of storms and dangers.
-
-11 I will always praise your name ^sirach-51-11
-
-and remember you in prayer!
-
-Then the LORD heard my voice,
-
-and listened to my appeal.
-
-12 He saved me from every evil ^sirach-51-12
-
-and preserved me in time of trouble.
-
-For this reason I thank and praise him;
-
-I bless the name of the LORD.
+12 He saved me from every evil<br>and preserved me in time of trouble.<br>For this reason I thank and praise him;<br>I bless the name of the LORD. ^sirach-51-12
 
 ### Ben Sira’s Pursuit of Wisdom
 
-13 When I was young and innocent, ^sirach-51-13
+13 When I was young and innocent,<br>I sought wisdom. ^sirach-51-13
 
-I sought wisdom.
+14 She came to me in her beauty,<br>and until the end I will cultivate her. ^sirach-51-14
 
-14 She came to me in her beauty, ^sirach-51-14
+15 As the blossoms yielded to ripening grapes,<br>the heart’s joy,<br>My feet kept to the level path<br>because from earliest youth I was familiar with her. ^sirach-51-15
 
-and until the end I will cultivate her.
+16 In the short time I paid heed,<br>I met with great instruction. ^sirach-51-16
 
-15 As the blossoms yielded to ripening grapes, ^sirach-51-15
+17 Since in this way I have profited,<br>I will give my Teacher grateful praise. ^sirach-51-17
 
-the heart’s joy,
+18 I resolved to tread her paths;<br>I have been jealous for the good and will not turn back. ^sirach-51-18
 
-My feet kept to the level path
+19 I burned with desire for her,<br>never relenting.<br>I became preoccupied with her,<br>never weary of extolling her.<br>I spread out my hands to the heavens<br>and I came to know her secrets. ^sirach-51-19
 
-because from earliest youth I was familiar with her.
+20 For her I purified my hands;<br>in cleanness I attained to her.<br>At first acquaintance with her, I gained understanding<br>such that I will never forsake her. ^sirach-51-20
 
-16 In the short time I paid heed, ^sirach-51-16
+21 My whole being was stirred to seek her;<br>therefore I have made her my prize possession. ^sirach-51-21
 
-I met with great instruction.
+22 The LORD has rewarded me with lips,<br>with a tongue for praising him. ^sirach-51-22
 
-17 Since in this way I have profited, ^sirach-51-17
+23 Come aside to me, you untutored,<br>and take up lodging in the house of instruction; ^sirach-51-23
 
-I will give my Teacher grateful praise.
+24 How long will you deprive yourself of wisdom’s food,<br>how long endure such bitter thirst? ^sirach-51-24
 
-18 I resolved to tread her paths; ^sirach-51-18
+25 I open my mouth and speak of her:<br>gain wisdom for yourselves at no cost. ^sirach-51-25
 
-I have been jealous for the good and will not turn back.
+26 Take her yoke upon your neck;<br>that your mind may receive her teaching.<br>For she is close to those who seek her,<br>and the one who is in earnest finds her. ^sirach-51-26
 
-19 I burned with desire for her, ^sirach-51-19
+27 See for yourselves! I have labored only a little,<br>but have found much. ^sirach-51-27
 
-never relenting.
+28 Acquire but a little instruction,<br>and you will win silver and gold through her. ^sirach-51-28
 
-I became preoccupied with her,
+29 May your soul rejoice in God’s mercy;<br>do not be ashamed to give him praise. ^sirach-51-29
 
-never weary of extolling her.
-
-I spread out my hands to the heavens
-
-and I came to know her secrets.
-
-20 For her I purified my hands; ^sirach-51-20
-
-in cleanness I attained to her.
-
-At first acquaintance with her, I gained understanding
-
-such that I will never forsake her.
-
-21 My whole being was stirred to seek her; ^sirach-51-21
-
-therefore I have made her my prize possession.
-
-22 The LORD has rewarded me with lips, ^sirach-51-22
-
-with a tongue for praising him.
-
-23 Come aside to me, you untutored, ^sirach-51-23
-
-and take up lodging in the house of instruction;
-
-24 How long will you deprive yourself of wisdom’s food, ^sirach-51-24
-
-how long endure such bitter thirst?
-
-25 I open my mouth and speak of her: ^sirach-51-25
-
-gain wisdom for yourselves at no cost.
-
-26 Take her yoke upon your neck; ^sirach-51-26
-
-that your mind may receive her teaching.
-
-For she is close to those who seek her,
-
-and the one who is in earnest finds her.
-
-27 See for yourselves! I have labored only a little, ^sirach-51-27
-
-but have found much.
-
-28 Acquire but a little instruction, ^sirach-51-28
-
-and you will win silver and gold through her.
-
-29 May your soul rejoice in God’s mercy; ^sirach-51-29
-
-do not be ashamed to give him praise.
-
-30 Work at your tasks in due season, ^sirach-51-30
-
-and in his own time God will give you your reward.
+30 Work at your tasks in due season,<br>and in his own time God will give you your reward. ^sirach-51-30
 
 \* (51:1] – [30) This chapter contains two appendixes: a prayer (vv. [1] – [12]) and an autobiographical poem praising wisdom (vv. [13] – [30]).
 

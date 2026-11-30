@@ -48,9 +48,7 @@ description: 2 Kings, Chapter 6
 
 12 “No one, my lord king,” answered one of the officers. “The Israelite prophet Elisha can tell the king of Israel the very words you speak in your bedroom.” ^2-kings-06-12
 
-13 He said, “Go, find out where he is, so that I may take him captive.” ^2-kings-06-13
-
-Informed that Elisha was in Dothan,
+13 He said, “Go, find out where he is, so that I may take him captive.”<br>Informed that Elisha was in Dothan, ^2-kings-06-13
 
 14 he sent there a strong force with horses and chariots. They arrived by night and encircled the city. ^2-kings-06-14
 

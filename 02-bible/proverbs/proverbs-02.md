@@ -22,93 +22,49 @@ description: Proverbs, Chapter 2
 
 ### The Blessings of Wisdom
 
-1 My son, if you receive my words ^proverbs-02-1
+1 My son, if you receive my words<br>and treasure my commands, ^proverbs-02-1
 
-and treasure my commands,
+2 Turning your ear to wisdom,<br>inclining your heart to understanding; ^proverbs-02-2
 
-2 Turning your ear to wisdom, ^proverbs-02-2
+3 Yes, if you call for intelligence,<br>and to understanding raise your voice; ^proverbs-02-3
 
-inclining your heart to understanding;
+4 If you seek her like silver,<br>and like hidden treasures search her out, ^proverbs-02-4
 
-3 Yes, if you call for intelligence, ^proverbs-02-3
+5 Then will you understand the fear of the LORD;<br>the knowledge of God you will find; ^proverbs-02-5
 
-and to understanding raise your voice;
+6 For the LORD gives wisdom,<br>from his mouth come knowledge and understanding; ^proverbs-02-6
 
-4 If you seek her like silver, ^proverbs-02-4
+7 He has success in store for the upright,<br>is the shield of those who walk honestly, ^proverbs-02-7
 
-and like hidden treasures search her out,
+8 Guarding the paths of justice,<br>protecting the way of his faithful ones, ^proverbs-02-8
 
-5 Then will you understand the fear of the LORD; ^proverbs-02-5
+9 Then you will understand what is right and just,<br>what is fair, every good path; ^proverbs-02-9
 
-the knowledge of God you will find;
+10 For wisdom will enter your heart,<br>knowledge will be at home in your soul, ^proverbs-02-10
 
-6 For the LORD gives wisdom, ^proverbs-02-6
+11 Discretion will watch over you,<br>understanding will guard you; ^proverbs-02-11
 
-from his mouth come knowledge and understanding;
+12 Saving you from the way of the wicked,<br>from those whose speech is perverse. ^proverbs-02-12
 
-7 He has success in store for the upright, ^proverbs-02-7
+13 From those who have left the straight paths<br>to walk in the ways of darkness, ^proverbs-02-13
 
-is the shield of those who walk honestly,
+14 Who delight in doing evil<br>and celebrate perversity; ^proverbs-02-14
 
-8 Guarding the paths of justice, ^proverbs-02-8
+15 Whose ways are crooked,<br>whose paths are devious; ^proverbs-02-15
 
-protecting the way of his faithful ones,
+16 Saving you from a stranger,<br>from a foreign woman with her smooth words, ^proverbs-02-16
 
-9 Then you will understand what is right and just, ^proverbs-02-9
+17 One who forsakes the companion of her youth<br>and forgets the covenant of her God; ^proverbs-02-17
 
-what is fair, every good path;
+18 For her path sinks down to death,<br>and her footsteps lead to the shades. ^proverbs-02-18
 
-10 For wisdom will enter your heart, ^proverbs-02-10
+19 None who enter there come back,<br>or gain the paths of life. ^proverbs-02-19
 
-knowledge will be at home in your soul,
+20 Thus you may walk in the way of the good,<br>and keep to the paths of the just. ^proverbs-02-20
 
-11 Discretion will watch over you, ^proverbs-02-11
+21 For the upright will dwell in the land,<br>people of integrity will remain in it; ^proverbs-02-21
 
-understanding will guard you;
-
-12 Saving you from the way of the wicked, ^proverbs-02-12
-
-from those whose speech is perverse.
-
-13 From those who have left the straight paths ^proverbs-02-13
-
-to walk in the ways of darkness,
-
-14 Who delight in doing evil ^proverbs-02-14
-
-and celebrate perversity;
-
-15 Whose ways are crooked, ^proverbs-02-15
-
-whose paths are devious;
-
-16 Saving you from a stranger, ^proverbs-02-16
-
-from a foreign woman with her smooth words,
-
-17 One who forsakes the companion of her youth ^proverbs-02-17
-
-and forgets the covenant of her God;
-
-18 For her path sinks down to death, ^proverbs-02-18
-
-and her footsteps lead to the shades.
-
-19 None who enter there come back, ^proverbs-02-19
-
-or gain the paths of life.
-
-20 Thus you may walk in the way of the good, ^proverbs-02-20
-
-and keep to the paths of the just.
-
-21 For the upright will dwell in the land, ^proverbs-02-21
-
-people of integrity will remain in it;
-
-22 But the wicked will be cut off from the land, ^proverbs-02-22
-
-the faithless will be rooted out of it.
+22 But the wicked will be cut off from the land,<br>the faithless will be rooted out of it. ^proverbs-02-22
 
 \* (2:1] – [22) Chapter [2] is a single poem, an acrostic of twenty-two lines, the number of consonants in the Hebrew alphabet. In vv. [1] – [11], the letter *aleph*, the first letter of the alphabet, predominates, and in vv. [12] – [22], the letter *lamed*, the first letter of the second half of the alphabet. A single structure runs through the whole: if (*aleph*) you search…then (*aleph*) the Lord/Wisdom will grant…saving (*lamed*) you from the wicked man/woman…thus (*lamed*) you can walk in the safe way….
 

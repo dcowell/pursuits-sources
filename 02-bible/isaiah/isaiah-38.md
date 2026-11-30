@@ -42,93 +42,27 @@ description: Isaiah, Chapter 38
 
 9 The song of Hezekiah, king of Judah, after he had been sick and had recovered from his illness: ^isaiah-38-9
 
-10 In the noontime of life I said, ^isaiah-38-10
+10 In the noontime of life I said,<br>I must depart!<br>To the gates of Sheol I have been consigned<br>for the rest of my years. ^isaiah-38-10
 
-I must depart!
+11 I said, I shall see the LORD no more<br>in the land of the living.<br>Nor look on any mortals<br>among those who dwell in the world. ^isaiah-38-11
 
-To the gates of Sheol I have been consigned
+12 My dwelling, like a shepherd’s tent,<br>is struck down and borne away from me;<br>You have folded up my life, like a weaver<br>who severs me from the last thread.<br>From morning to night you make an end of me; ^isaiah-38-12
 
-for the rest of my years.
+13 I cry out even until the dawn.<br>Like a lion he breaks all my bones;<br>from morning to night you make an end of me. ^isaiah-38-13
 
-11 I said, I shall see the LORD no more ^isaiah-38-11
+14 Like a swallow I chirp;<br>I moan like a dove.<br>My eyes grow weary looking heavenward:<br>Lord, I am overwhelmed; go security for me! ^isaiah-38-14
 
-in the land of the living.
+15 What am I to say or tell him?<br>He is the one who has done it!<br>All my sleep has fled,<br>because of the bitterness of my soul. ^isaiah-38-15
 
-Nor look on any mortals
+16 Those live whom the LORD protects;<br>yours is the life of my spirit.<br>You have given me health and restored my life! ^isaiah-38-16
 
-among those who dwell in the world.
+17 Peace in place of bitterness!<br>You have preserved my life<br>from the pit of destruction;<br>Behind your back<br>you cast all my sins. ^isaiah-38-17
 
-12 My dwelling, like a shepherd’s tent, ^isaiah-38-12
+18 For it is not Sheol that gives you thanks,<br>nor death that praises you;<br>Neither do those who go down into the pit<br>await your kindness. ^isaiah-38-18
 
-is struck down and borne away from me;
+19 The living, the living give you thanks,<br>as I do today.<br>Parents declare to their children,<br>O God, your faithfulness. ^isaiah-38-19
 
-You have folded up my life, like a weaver
-
-who severs me from the last thread.
-
-From morning to night you make an end of me;
-
-13 I cry out even until the dawn. ^isaiah-38-13
-
-Like a lion he breaks all my bones;
-
-from morning to night you make an end of me.
-
-14 Like a swallow I chirp; ^isaiah-38-14
-
-I moan like a dove.
-
-My eyes grow weary looking heavenward:
-
-Lord, I am overwhelmed; go security for me!
-
-15 What am I to say or tell him? ^isaiah-38-15
-
-He is the one who has done it!
-
-All my sleep has fled,
-
-because of the bitterness of my soul.
-
-16 Those live whom the LORD protects; ^isaiah-38-16
-
-yours is the life of my spirit.
-
-You have given me health and restored my life!
-
-17 Peace in place of bitterness! ^isaiah-38-17
-
-You have preserved my life
-
-from the pit of destruction;
-
-Behind your back
-
-you cast all my sins.
-
-18 For it is not Sheol that gives you thanks, ^isaiah-38-18
-
-nor death that praises you;
-
-Neither do those who go down into the pit
-
-await your kindness.
-
-19 The living, the living give you thanks, ^isaiah-38-19
-
-as I do today.
-
-Parents declare to their children,
-
-O God, your faithfulness.
-
-20 The LORD is there to save us. ^isaiah-38-20
-
-We shall play our music
-
-In the house of the LORD
-
-all the days of our life.
+20 The LORD is there to save us.<br>We shall play our music<br>In the house of the LORD<br>all the days of our life. ^isaiah-38-20
 
 21 Then Isaiah said, “Bring a poultice of figs and apply it to the boil for his recovery.” ^isaiah-38-21
 

@@ -77,15 +77,7 @@ bible_chapter: "25"
 
 22 But the children jostled each other in the womb so much that she exclaimed, “If it is like this, why go on living!” She went to consult the LORD, ^genesis-25-22
 
-23 and the LORD answered her: ^genesis-25-23
-
-Two nations are in your womb,
-
-two peoples are separating while still within you;
-
-But one will be stronger than the other,
-
-and the older will serve the younger.
+23 and the LORD answered her:<br>Two nations are in your womb,<br>two peoples are separating while still within you;<br>But one will be stronger than the other,<br>and the older will serve the younger. ^genesis-25-23
 
 24 When the time of her delivery came, there were twins in her womb. ^genesis-25-24
 

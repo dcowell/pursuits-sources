@@ -40,33 +40,11 @@ description: Revelation, Chapter 12
 
 9 The huge dragon, the ancient serpent, who is called the Devil and Satan, who deceived the whole world, was thrown down to earth, and its angels were thrown down with it. ^revelation-12-9
 
-10 Then I heard a loud voice in heaven say: ^revelation-12-10
+10 Then I heard a loud voice in heaven say:<br>“Now have salvation and power come,<br>and the kingdom of our God<br>and the authority of his Anointed.<br>For the accuser of our brothers is cast out,<br>who accuses them before our God day and night. ^revelation-12-10
 
-“Now have salvation and power come,
+11 They conquered him by the blood of the Lamb<br>and by the word of their testimony;<br>love for life did not deter them from death. ^revelation-12-11
 
-and the kingdom of our God
-
-and the authority of his Anointed.
-
-For the accuser of our brothers is cast out,
-
-who accuses them before our God day and night.
-
-11 They conquered him by the blood of the Lamb ^revelation-12-11
-
-and by the word of their testimony;
-
-love for life did not deter them from death.
-
-12 Therefore, rejoice, you heavens, ^revelation-12-12
-
-and you who dwell in them.
-
-But woe to you, earth and sea,
-
-for the Devil has come down to you in great fury,
-
-for he knows he has but a short time.”
+12 Therefore, rejoice, you heavens,<br>and you who dwell in them.<br>But woe to you, earth and sea,<br>for the Devil has come down to you in great fury,<br>for he knows he has but a short time.” ^revelation-12-12
 
 13 When the dragon saw that it had been thrown down to the earth, it pursued the woman who had given birth to the male child. ^revelation-12-13
 

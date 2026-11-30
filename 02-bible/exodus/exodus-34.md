@@ -44,9 +44,7 @@ description: exodus-chapter 34
 
 10 The LORD said: Here is the covenant I will make. Before all your people I will perform marvels never before done in any nation anywhere on earth, so that all the people among whom you live may see the work of the LORD. Awe-inspiring are the deeds I will perform with you! ^exodus-34-10
 
-11 As for you, observe what I am commanding you today. ^exodus-34-11
-
-See, I am about to drive out before you the Amorites, Canaanites, Hittites, Perizzites, Hivites and Jebusites.
+11 As for you, observe what I am commanding you today.<br>See, I am about to drive out before you the Amorites, Canaanites, Hittites, Perizzites, Hivites and Jebusites. ^exodus-34-11
 
 12 Take care not to make a covenant with the inhabitants of the land that you are to enter; lest they become a snare among you. ^exodus-34-12
 
@@ -64,9 +62,7 @@ See, I am about to drive out before you the Amorites, Canaanites, Hittites, Peri
 
 19 To me belongs every male that opens the womb among all your livestock, whether in the herd or in the flock. ^exodus-34-19
 
-20 The firstling of a donkey you shall redeem with a lamb; if you do not redeem it, you must break its neck. The firstborn among your sons you shall redeem. ^exodus-34-20
-
-No one shall appear before me empty-handed.
+20 The firstling of a donkey you shall redeem with a lamb; if you do not redeem it, you must break its neck. The firstborn among your sons you shall redeem.<br>No one shall appear before me empty-handed. ^exodus-34-20
 
 21 Six days you may labor, but on the seventh day you shall rest; even during the seasons of plowing and harvesting you must rest. ^exodus-34-21
 
@@ -78,9 +74,7 @@ No one shall appear before me empty-handed.
 
 25 You shall not offer me the blood of sacrifice with anything leavened, nor shall the sacrifice of the Passover feast be kept overnight for the next day. ^exodus-34-25
 
-26 The choicest first fruits of your soil you shall bring to the house of the LORD, your God. ^exodus-34-26
-
-You shall not boil a young goat in its mother’s milk.
+26 The choicest first fruits of your soil you shall bring to the house of the LORD, your God.<br>You shall not boil a young goat in its mother’s milk. ^exodus-34-26
 
 **Radiance of Moses’ Face.**
 

@@ -80,13 +80,7 @@ description: Jeremiah, Chapter 7
 
 28 Say to them: This is the nation which does not listen to the voice of the LORD, its God, or take correction. Faithfulness has disappeared; the word itself is banished from their speech. ^jeremiah-07-28
 
-29 Cut off your hair and throw it away! ^jeremiah-07-29
-
-on the heights raise a lament;
-
-The LORD has indeed rejected and cast off
-
-the generation that draws down his wrath.
+29 Cut off your hair and throw it away!<br>on the heights raise a lament;<br>The LORD has indeed rejected and cast off<br>the generation that draws down his wrath. ^jeremiah-07-29
 
 30 The people of Judah have done what is evil in my eyes—oracle of the LORD. They have set up their detestable things in the house which bears my name, thereby defiling it. ^jeremiah-07-30
 

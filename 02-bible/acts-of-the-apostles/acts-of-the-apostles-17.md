@@ -70,9 +70,7 @@ description: Acts of the Apostles, Chapter 17
 
 **Paul’s Speech at the Areopagus.**
 
-22 Then Paul stood up at the Areopagus and said: ^acts-of-the-apostles-17-22
-
-“You Athenians, I see that in every respect you are very religious.
+22 Then Paul stood up at the Areopagus and said:<br>“You Athenians, I see that in every respect you are very religious. ^acts-of-the-apostles-17-22
 
 23 For as I walked around looking carefully at your shrines, I even discovered an altar inscribed, ‘To an Unknown God.’ What therefore you unknowingly worship, I proclaim to you. ^acts-of-the-apostles-17-23
 

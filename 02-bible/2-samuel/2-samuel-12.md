@@ -54,9 +54,7 @@ description: 2 Samuel, Chapter 12
 
 14 but since you have utterly spurned the LORD by this deed, the child born to you will surely die.” ^2-samuel-12-14
 
-15 Then Nathan returned to his house. ^2-samuel-12-15
-
-The LORD struck the child that the wife of Uriah had borne to David, and it became desperately ill.
+15 Then Nathan returned to his house.<br>The LORD struck the child that the wife of Uriah had borne to David, and it became desperately ill. ^2-samuel-12-15
 
 16 David pleaded with God on behalf of the child. He kept a total fast, and spent the night lying on the ground clothed in sackcloth. ^2-samuel-12-16
 

@@ -30,161 +30,45 @@ description: Jeremiah, Chapter 30
 
 4 These are the words the LORD spoke to Israel and to Judah: ^jeremiah-30-4
 
-5 Thus says the LORD: ^jeremiah-30-5
+5 Thus says the LORD:<br>We hear a cry of fear:<br>terror, not peace. ^jeremiah-30-5
 
-We hear a cry of fear:
+6 Inquire and see:<br>does a male give birth?<br>Why, then, do I see all these men,<br>their hands on their loins<br>Like women in labor,<br>all their faces drained of color? ^jeremiah-30-6
 
-terror, not peace.
-
-6 Inquire and see: ^jeremiah-30-6
-
-does a male give birth?
-
-Why, then, do I see all these men,
-
-their hands on their loins
-
-Like women in labor,
-
-all their faces drained of color?
-
-7 Ah! How mighty is that day— ^jeremiah-30-7
-
-there is none like it!
-
-A time of distress for Jacob,
-
-though he shall be saved from it.
+7 Ah! How mighty is that day—<br>there is none like it!<br>A time of distress for Jacob,<br>though he shall be saved from it. ^jeremiah-30-7
 
 8 On that day—oracle of the LORD of hosts—I will break his yoke off your neck and snap your bonds. Strangers shall no longer enslave them; ^jeremiah-30-8
 
 9 instead, they shall serve the LORD, their God, and David, their king, whom I will raise up for them. ^jeremiah-30-9
 
-10 But you, my servant Jacob, do not fear!—oracle of the LORD — ^jeremiah-30-10
+10 But you, my servant Jacob, do not fear!—oracle of the LORD —<br>do not be dismayed, Israel!<br>For I will soon deliver you from places far away,<br>your offspring from the land of their exile;<br>Jacob shall again find rest,<br>secure, with none to frighten him, ^jeremiah-30-10
 
-do not be dismayed, Israel!
+11 for I am with you—oracle of the LORD —to save you.<br>I will bring to an end all the nations<br>among whom I have scattered you;<br>but you I will not bring to an end.<br>I will chastise you as you deserve,<br>I will not let you go unpunished. ^jeremiah-30-11
 
-For I will soon deliver you from places far away,
+12 For thus says the LORD:<br>Incurable is your wound,<br>grievous your injury; ^jeremiah-30-12
 
-your offspring from the land of their exile;
+13 There is none to plead your case,<br>no remedy for your running sore,<br>no healing for you. ^jeremiah-30-13
 
-Jacob shall again find rest,
+14 All your lovers have forgotten you,<br>they do not seek you out.<br>I struck you as an enemy would strike,<br>punishing you cruelly. ^jeremiah-30-14
 
-secure, with none to frighten him,
+15 Why cry out over your wound?<br>There is no relief for your pain.<br>Because of your great guilt,<br>your numerous sins,<br>I have done this to you. ^jeremiah-30-15
 
-11 for I am with you—oracle of the LORD —to save you. ^jeremiah-30-11
+16 Yet all who devour you shall be devoured,<br>all your enemies shall go into exile.<br>All who plunder you shall become plunder,<br>all who pillage you I will hand over to be pillaged. ^jeremiah-30-16
 
-I will bring to an end all the nations
+17 For I will restore your health;<br>I will heal your injuries—oracle of the LORD.<br>“The outcast” they have called you,<br>“whom no one looks for.” ^jeremiah-30-17
 
-among whom I have scattered you;
+18 Thus says the LORD:<br>See! I will restore the fortunes of Jacob’s tents,<br>on his dwellings I will have compassion;<br>A city shall be rebuilt upon its own ruins,<br>a citadel restored where it should be. ^jeremiah-30-18
 
-but you I will not bring to an end.
+19 From them will come praise,<br>the sound of people rejoicing.<br>I will increase them, they will not decrease,<br>I will glorify them, they will not be insignificant. ^jeremiah-30-19
 
-I will chastise you as you deserve,
+20 His children shall be as of old,<br>his assembly shall stand firm in my presence,<br>I will punish all his oppressors. ^jeremiah-30-20
 
-I will not let you go unpunished.
+21 His leader shall be one of his own,<br>and his ruler shall emerge from his ranks.<br>He shall approach me when I summon him;<br>Why else would he dare<br>approach me?—oracle of the LORD. ^jeremiah-30-21
 
-12 For thus says the LORD: ^jeremiah-30-12
+22 You shall be my people,<br>and I will be your God. ^jeremiah-30-22
 
-Incurable is your wound,
+23 Look! The storm of the LORD!<br>His wrath breaks out<br>In a whirling storm<br>that bursts upon the heads of the wicked. ^jeremiah-30-23
 
-grievous your injury;
-
-13 There is none to plead your case, ^jeremiah-30-13
-
-no remedy for your running sore,
-
-no healing for you.
-
-14 All your lovers have forgotten you, ^jeremiah-30-14
-
-they do not seek you out.
-
-I struck you as an enemy would strike,
-
-punishing you cruelly.
-
-15 Why cry out over your wound? ^jeremiah-30-15
-
-There is no relief for your pain.
-
-Because of your great guilt,
-
-your numerous sins,
-
-I have done this to you.
-
-16 Yet all who devour you shall be devoured, ^jeremiah-30-16
-
-all your enemies shall go into exile.
-
-All who plunder you shall become plunder,
-
-all who pillage you I will hand over to be pillaged.
-
-17 For I will restore your health; ^jeremiah-30-17
-
-I will heal your injuries—oracle of the LORD.
-
-“The outcast” they have called you,
-
-“whom no one looks for.”
-
-18 Thus says the LORD: ^jeremiah-30-18
-
-See! I will restore the fortunes of Jacob’s tents,
-
-on his dwellings I will have compassion;
-
-A city shall be rebuilt upon its own ruins,
-
-a citadel restored where it should be.
-
-19 From them will come praise, ^jeremiah-30-19
-
-the sound of people rejoicing.
-
-I will increase them, they will not decrease,
-
-I will glorify them, they will not be insignificant.
-
-20 His children shall be as of old, ^jeremiah-30-20
-
-his assembly shall stand firm in my presence,
-
-I will punish all his oppressors.
-
-21 His leader shall be one of his own, ^jeremiah-30-21
-
-and his ruler shall emerge from his ranks.
-
-He shall approach me when I summon him;
-
-Why else would he dare
-
-approach me?—oracle of the LORD.
-
-22 You shall be my people, ^jeremiah-30-22
-
-and I will be your God.
-
-23 Look! The storm of the LORD! ^jeremiah-30-23
-
-His wrath breaks out
-
-In a whirling storm
-
-that bursts upon the heads of the wicked.
-
-24 The anger of the LORD will not abate ^jeremiah-30-24
-
-until he has carried out completely
-
-the decisions of his heart.
-
-In days to come
-
-you will fully understand it.
+24 The anger of the LORD will not abate<br>until he has carried out completely<br>the decisions of his heart.<br>In days to come<br>you will fully understand it. ^jeremiah-30-24
 
 \* (30:1] – [31:40) These two chapters contain salvation oracles that originally expressed the double expectation that the Lord would return the exiled survivors of the Northern Kingdom of Israel and reunite Israel and Judah as one kingdom under a just Davidic king. They were probably composed early in Josiah’s reign (the reference of v. [9]), when he took advantage of Assyria’s internal disintegration and asserted control over northern Israel (cf. [[2-kings-23|2 Kgs 23]]:15 – [17]). With the destruction of Jerusalem, the oracles were re-worked to include Judah and their fulfillment along with the renewal of the Davidic dynasty became associated with the eschatological “day of the Lord.”
 

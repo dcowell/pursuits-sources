@@ -67,17 +67,7 @@ bible_chapter: "08"
 
 21 When the LORD smelled the sweet odor, the LORD said to himself: Never again will I curse the ground because of human beings, since the desires of the human heart are evil from youth; nor will I ever again strike down every living being, as I have done. ^genesis-08-21
 
-22 All the days of the earth, ^genesis-08-22
-
-seedtime and harvest,
-
-cold and heat,
-
-Summer and winter,
-
-and day and night
-
-shall not cease.
+22 All the days of the earth,<br>seedtime and harvest,<br>cold and heat,<br>Summer and winter,<br>and day and night<br>shall not cease. ^genesis-08-22
 
 \* (8:4) The mountains of Ararat: the mountain country of ancient Arartu in northwest Iraq, which was the highest part of the world to the biblical writer. There is no Mount Ararat in the Bible.
 

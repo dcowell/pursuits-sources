@@ -52,29 +52,15 @@ description: Numbers, Chapter 21
 
 13 Moving on from there, they encamped on the other side of the Arnon, in the wilderness that extends from the territory of the Amorites; for the Arnon forms Moab’s boundary, between Moab and the Amorites. ^numbers-21-13
 
-14 Hence it is said in the “Book of the Wars of the LORD”: ^numbers-21-14
+14 Hence it is said in the “Book of the Wars of the LORD”:<br>“Waheb in Suphah and the wadies, ^numbers-21-14
 
-“Waheb in Suphah and the wadies,
-
-15 Arnon and the wadi gorges ^numbers-21-15
-
-That reach back toward the site of Ar
-
-and lean against the border of Moab.”
+15 Arnon and the wadi gorges<br>That reach back toward the site of Ar<br>and lean against the border of Moab.” ^numbers-21-15
 
 16 From there they went to Beer, which is the well of which the LORD said to Moses, Gather the people together so that I may give them water. ^numbers-21-16
 
-17 Then Israel sang this song: ^numbers-21-17
+17 Then Israel sang this song:<br>Spring up, O well!—so sing to it— ^numbers-21-17
 
-Spring up, O well!—so sing to it—
-
-18 The well that the princes sank, ^numbers-21-18
-
-that the nobles of the people dug,
-
-With their scepters and their staffs—
-
-from the wilderness, a gift.
+18 The well that the princes sank,<br>that the nobles of the people dug,<br>With their scepters and their staffs—<br>from the wilderness, a gift. ^numbers-21-18
 
 19 From Beer to Nahaliel, from Nahaliel to Bamoth, ^numbers-21-19
 
@@ -94,31 +80,13 @@ from the wilderness, a gift.
 
 26 For Heshbon was the city of Sihon, king of the Amorites, who had fought against the former king of Moab and had taken all his land from him as far as the Arnon. ^numbers-21-26
 
-27 That is why the poets say: ^numbers-21-27
+27 That is why the poets say:<br>“Come to Heshbon, let it be rebuilt,<br>let Sihon’s city be firmly constructed. ^numbers-21-27
 
-“Come to Heshbon, let it be rebuilt,
+28 For fire went forth from Heshbon<br>and a blaze from the city of Sihon;<br>It consumed Ar of Moab<br>and swallowed up the high places of the Arnon. ^numbers-21-28
 
-let Sihon’s city be firmly constructed.
+29 Woe to you, Moab!<br>You are no more, people of Chemosh!<br>He let his sons become fugitives<br>and his daughters be taken captive by the Amorite king Sihon. ^numbers-21-29
 
-28 For fire went forth from Heshbon ^numbers-21-28
-
-and a blaze from the city of Sihon;
-
-It consumed Ar of Moab
-
-and swallowed up the high places of the Arnon.
-
-29 Woe to you, Moab! ^numbers-21-29
-
-You are no more, people of Chemosh!
-
-He let his sons become fugitives
-
-and his daughters be taken captive by the Amorite king Sihon.
-
-30 From Heshbon to Dibon their dominion is no more; ^numbers-21-30
-
-Ar is laid waste; fires blaze as far as Medeba.”
+30 From Heshbon to Dibon their dominion is no more;<br>Ar is laid waste; fires blaze as far as Medeba.” ^numbers-21-30
 
 31 So Israel settled in the land of the Amorites. ^numbers-21-31
 

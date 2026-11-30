@@ -22,133 +22,45 @@ description: Jeremiah, Chapter 48
 
 **Against Moab.**
 
-1 Concerning Moab. Thus says the LORD of hosts, the God of Israel: ^jeremiah-48-1
+1 Concerning Moab. Thus says the LORD of hosts, the God of Israel:<br>Ah, Nebo! it is ravaged;<br>Kiriathaim is disgraced, captured;<br>Disgraced and overthrown is the stronghold: ^jeremiah-48-1
 
-Ah, Nebo! it is ravaged;
+2 Moab’s glory is no more.<br>In Heshbon they plot evil against her:<br>“Come! We will put an end to her as a nation.”<br>You, too, Madmen, shall be silenced;<br>you the sword stalks! ^jeremiah-48-2
 
-Kiriathaim is disgraced, captured;
+3 Listen! an outcry from Horonaim,<br>“Ruin and great destruction!” ^jeremiah-48-3
 
-Disgraced and overthrown is the stronghold:
+4 “Moab is crushed!”<br>their outcry is heard in Zoar. ^jeremiah-48-4
 
-2 Moab’s glory is no more. ^jeremiah-48-2
+5 Up the ascent of Luhith<br>they go weeping;<br>At the descent to Horonaim<br>they hear cries of anguish: ^jeremiah-48-5
 
-In Heshbon they plot evil against her:
+6 “Flee, save your lives!<br>Be like a wild donkey in the wilderness!” ^jeremiah-48-6
 
-“Come! We will put an end to her as a nation.”
+7 Because you trusted in your works and your treasures,<br>you also shall be captured.<br>Chemosh shall go into exile,<br>his priests and princes with him. ^jeremiah-48-7
 
-You, too, Madmen, shall be silenced;
+8 The destroyer comes upon every city,<br>not a city escapes;<br>Ruined is the valley,<br>wasted the plateau—oracle of the LORD. ^jeremiah-48-8
 
-you the sword stalks!
+9 Set up a tombstone for Moab;<br>it will soon become a complete wasteland,<br>Its cities turned into ruins<br>where no one dwells. ^jeremiah-48-9
 
-3 Listen! an outcry from Horonaim, ^jeremiah-48-3
+10 Cursed are they who do the LORD’s work carelessly,<br>cursed those who keep their sword from shedding blood. ^jeremiah-48-10
 
-“Ruin and great destruction!”
-
-4 “Moab is crushed!” ^jeremiah-48-4
-
-their outcry is heard in Zoar.
-
-5 Up the ascent of Luhith ^jeremiah-48-5
-
-they go weeping;
-
-At the descent to Horonaim
-
-they hear cries of anguish:
-
-6 “Flee, save your lives! ^jeremiah-48-6
-
-Be like a wild donkey in the wilderness!”
-
-7 Because you trusted in your works and your treasures, ^jeremiah-48-7
-
-you also shall be captured.
-
-Chemosh shall go into exile,
-
-his priests and princes with him.
-
-8 The destroyer comes upon every city, ^jeremiah-48-8
-
-not a city escapes;
-
-Ruined is the valley,
-
-wasted the plateau—oracle of the LORD.
-
-9 Set up a tombstone for Moab; ^jeremiah-48-9
-
-it will soon become a complete wasteland,
-
-Its cities turned into ruins
-
-where no one dwells.
-
-10 Cursed are they who do the LORD’s work carelessly, ^jeremiah-48-10
-
-cursed those who keep their sword from shedding blood.
-
-11 Moab has been resting from its youth, ^jeremiah-48-11
-
-suspended above its dregs,
-
-Never poured from flask to flask,
-
-never driven into exile.
-
-Thus it retained its flavor,
-
-its bouquet is not lost.
+11 Moab has been resting from its youth,<br>suspended above its dregs,<br>Never poured from flask to flask,<br>never driven into exile.<br>Thus it retained its flavor,<br>its bouquet is not lost. ^jeremiah-48-11
 
 12 Be assured! The days are coming—oracle of the LORD —when I will send him wine-makers to decant the wine; they shall empty its flasks and smash its jars. ^jeremiah-48-12
 
 13 Chemosh shall disappoint Moab, just as the house of Israel was disappointed by Bethel, in which they trusted. ^jeremiah-48-13
 
-14 How can you say, “We are heroes, ^jeremiah-48-14
+14 How can you say, “We are heroes,<br>mighty warriors”? ^jeremiah-48-14
 
-mighty warriors”?
+15 The one who ravages Moab and its cities comes up,<br>the best of its youth go down to slaughter—<br>oracle of the King, whose name is LORD of hosts. ^jeremiah-48-15
 
-15 The one who ravages Moab and its cities comes up, ^jeremiah-48-15
+16 Moab’s ruin is near at hand,<br>its disaster approaches swiftly. ^jeremiah-48-16
 
-the best of its youth go down to slaughter—
+17 Mourn, all you neighbors,<br>all you who know its name!<br>Say: How the mighty scepter is broken,<br>the glorious staff! ^jeremiah-48-17
 
-oracle of the King, whose name is LORD of hosts.
+18 Come down from glory, sit on the parched ground,<br>enthroned daughter Dibon;<br>Moab’s destroyer has fallen upon you,<br>has shattered your strongholds. ^jeremiah-48-18
 
-16 Moab’s ruin is near at hand, ^jeremiah-48-16
+19 Stand along the road, keep watch,<br>enthroned Aroer;<br>Ask the fleeing man, the escaping woman:<br>ask them what has happened. ^jeremiah-48-19
 
-its disaster approaches swiftly.
-
-17 Mourn, all you neighbors, ^jeremiah-48-17
-
-all you who know its name!
-
-Say: How the mighty scepter is broken,
-
-the glorious staff!
-
-18 Come down from glory, sit on the parched ground, ^jeremiah-48-18
-
-enthroned daughter Dibon;
-
-Moab’s destroyer has fallen upon you,
-
-has shattered your strongholds.
-
-19 Stand along the road, keep watch, ^jeremiah-48-19
-
-enthroned Aroer;
-
-Ask the fleeing man, the escaping woman:
-
-ask them what has happened.
-
-20 “Moab is put to shame, destroyed.” ^jeremiah-48-20
-
-Wail and cry out,
-
-Proclaim it at the Arnon:
-
-“Moab is destroyed!”
+20 “Moab is put to shame, destroyed.”<br>Wail and cry out,<br>Proclaim it at the Arnon:<br>“Moab is destroyed!” ^jeremiah-48-20
 
 21 Judgment has come upon the plateau: on Holon, Jahzah, and Mephaath, ^jeremiah-48-21
 
@@ -158,61 +70,23 @@ Proclaim it at the Arnon:
 
 24 on Kerioth and on Bozrah: on all the cities of the land of Moab, far and near. ^jeremiah-48-24
 
-25 The horn of Moab is cut off, ^jeremiah-48-25
-
-its arm is broken—oracle of the LORD.
+25 The horn of Moab is cut off,<br>its arm is broken—oracle of the LORD. ^jeremiah-48-25
 
 26 Make him drunk because he set himself over against the LORD; let Moab swim in his vomit and become a laughingstock. ^jeremiah-48-26
 
 27 Has Israel not been a laughingstock to you? Was he caught among thieves that you wag your heads whenever you speak of him? ^jeremiah-48-27
 
-28 Abandon the cities, take shelter in the crags, ^jeremiah-48-28
+28 Abandon the cities, take shelter in the crags,<br>inhabitants of Moab.<br>Be like the dove that nests<br>in the walls of a gorge. ^jeremiah-48-28
 
-inhabitants of Moab.
+29 We have heard of the pride of Moab,<br>pride beyond bounds:<br>His loftiness, his pride, his scorn,<br>his insolent heart. ^jeremiah-48-29
 
-Be like the dove that nests
+30 I myself know his arrogance—oracle of the LORD —<br>liar in word, liar in deed. ^jeremiah-48-30
 
-in the walls of a gorge.
+31 And so I wail over Moab,<br>over all Moab I cry,<br>over the people of Kir-heres I moan. ^jeremiah-48-31
 
-29 We have heard of the pride of Moab, ^jeremiah-48-29
+32 More than for Jazer I weep for you,<br>vine of Sibmah.<br>Your tendrils trailed down to the sea,<br>as far as Jazer they stretched.<br>Upon your summer harvest and your vintage,<br>the destroyer has fallen. ^jeremiah-48-32
 
-pride beyond bounds:
-
-His loftiness, his pride, his scorn,
-
-his insolent heart.
-
-30 I myself know his arrogance—oracle of the LORD — ^jeremiah-48-30
-
-liar in word, liar in deed.
-
-31 And so I wail over Moab, ^jeremiah-48-31
-
-over all Moab I cry,
-
-over the people of Kir-heres I moan.
-
-32 More than for Jazer I weep for you, ^jeremiah-48-32
-
-vine of Sibmah.
-
-Your tendrils trailed down to the sea,
-
-as far as Jazer they stretched.
-
-Upon your summer harvest and your vintage,
-
-the destroyer has fallen.
-
-33 Joy and gladness are taken away ^jeremiah-48-33
-
-from the garden land, the land of Moab.
-
-I dry up the wine from the wine vats,
-
-the treader treads no more,
-
-the vintage shout is stilled.
+33 Joy and gladness are taken away<br>from the garden land, the land of Moab.<br>I dry up the wine from the wine vats,<br>the treader treads no more,<br>the vintage shout is stilled. ^jeremiah-48-33
 
 34 The cry of Heshbon and Elealeh is heard as far as Jahaz; they call from Zoar to Horonaim and to Eglath-shelishiyah; even the waters of Nimrim turn into a wasteland. ^jeremiah-48-34
 
@@ -226,65 +100,21 @@ the vintage shout is stilled.
 
 39 How terrified they are, how they wail! How Moab turns its back in shame! Moab has become a laughingstock and a horror to all its neighbors! ^jeremiah-48-39
 
-40 For thus says the LORD: ^jeremiah-48-40
+40 For thus says the LORD:<br>Look there! Like an eagle he swoops,<br>spreading his wings over Moab. ^jeremiah-48-40
 
-Look there! Like an eagle he swoops,
+41 Cities are captured,<br>strongholds seized:<br>On that day the hearts of Moab’s warriors<br>become like the heart of a woman in labor. ^jeremiah-48-41
 
-spreading his wings over Moab.
+42 Moab shall be wiped out, a people no more,<br>because it set itself over against the LORD. ^jeremiah-48-42
 
-41 Cities are captured, ^jeremiah-48-41
+43 Terror, pit, and trap be upon you,<br>enthroned Moab—oracle of the LORD. ^jeremiah-48-43
 
-strongholds seized:
+44 Those fleeing the terror<br>fall into the pit;<br>Those climbing out of the pit<br>are caught in the trap;<br>Ah, yes! I will bring these things upon Moab<br>in the year of their punishment—oracle of the LORD. ^jeremiah-48-44
 
-On that day the hearts of Moab’s warriors
+45 In Heshbon’s shadow the fugitives<br>stop short, exhausted;<br>For fire blazes up from Heshbon,<br>and flames up from the house of Sihon:<br>It consumes the forehead of Moab,<br>the scalp of the noisemakers. ^jeremiah-48-45
 
-become like the heart of a woman in labor.
+46 Woe to you, Moab!<br>You are finished, people of Chemosh!<br>Your sons are taken into exile,<br>your daughters into captivity. ^jeremiah-48-46
 
-42 Moab shall be wiped out, a people no more, ^jeremiah-48-42
-
-because it set itself over against the LORD.
-
-43 Terror, pit, and trap be upon you, ^jeremiah-48-43
-
-enthroned Moab—oracle of the LORD.
-
-44 Those fleeing the terror ^jeremiah-48-44
-
-fall into the pit;
-
-Those climbing out of the pit
-
-are caught in the trap;
-
-Ah, yes! I will bring these things upon Moab
-
-in the year of their punishment—oracle of the LORD.
-
-45 In Heshbon’s shadow the fugitives ^jeremiah-48-45
-
-stop short, exhausted;
-
-For fire blazes up from Heshbon,
-
-and flames up from the house of Sihon:
-
-It consumes the forehead of Moab,
-
-the scalp of the noisemakers.
-
-46 Woe to you, Moab! ^jeremiah-48-46
-
-You are finished, people of Chemosh!
-
-Your sons are taken into exile,
-
-your daughters into captivity.
-
-47 Yet I will restore the fortunes of Moab ^jeremiah-48-47
-
-in the days to come—oracle of the LORD.
-
-Thus far the judgment on Moab.
+47 Yet I will restore the fortunes of Moab<br>in the days to come—oracle of the LORD.<br>Thus far the judgment on Moab. ^jeremiah-48-47
 
 \* (48:1] – [47) Moab, located east of the Dead Sea, was one of Israel’s bitter enemies (cf., e.g., [Is 15] – [16]; [Am 2:1] – [3]). According to Flavius Josephus, Nebuchadnezzar conquered Moab and Ammon in his twenty-third year (582 B.C.), five years after the destruction of Jerusalem. This chapter is full of local place names in Moab.
 

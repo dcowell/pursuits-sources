@@ -36,11 +36,11 @@ Concerning the date of Acts, see the Introduction to the Gospel according to Luk
 
 The principal divisions of the Acts of the Apostles are the following:
 
-1. The Preparation for the Christian Mission ([1:1] – [2:13])
-2. The Mission in Jerusalem ([2:14] – [8:3])
-3. The Mission in Judea and Samaria ([8:4] – [9:43])
-4. The Inauguration of the Gentile Mission ([10:1] – [15:35])
-5. The Mission of Paul to the Ends of the Earth ([15:36] – [28:31])
+1 The Preparation for the Christian Mission ([1:1] – [2:13]) ^acts-of-the-apostles-00-1
+2 The Mission in Jerusalem ([2:14] – [8:3]) ^acts-of-the-apostles-00-2
+3 The Mission in Judea and Samaria ([8:4] – [9:43]) ^acts-of-the-apostles-00-3
+4 The Inauguration of the Gentile Mission ([10:1] – [15:35]) ^acts-of-the-apostles-00-4
+5 The Mission of Paul to the Ends of the Earth ([15:36] – [28:31]) ^acts-of-the-apostles-00-5
 
 # Acts of the Apostles – Chapter Index
 

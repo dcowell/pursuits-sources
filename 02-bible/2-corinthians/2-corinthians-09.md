@@ -38,11 +38,7 @@ description: 2 Corinthians, Chapter 9
 
 8 Moreover, God is able to make every grace abundant for you, so that in all things, always having all you need, you may have an abundance for every good work. ^2-corinthians-09-8
 
-9 As it is written: ^2-corinthians-09-9
-
-“He scatters abroad, he gives to the poor;
-
-his righteousness endures forever.”
+9 As it is written:<br>“He scatters abroad, he gives to the poor;<br>his righteousness endures forever.” ^2-corinthians-09-9
 
 10 The one who supplies seed to the sower and bread for food will supply and multiply your seed and increase the harvest of your righteousness. ^2-corinthians-09-10
 

@@ -22,355 +22,95 @@ description: Jeremiah, Chapter 51
 
 ### The Second Oracle Against Babylon
 
-1 Thus says the LORD: ^jeremiah-51-1
+1 Thus says the LORD:<br>See! I rouse against Babylon,<br>and the inhabitants of Chaldea,<br>a destroyer wind. ^jeremiah-51-1
 
-See! I rouse against Babylon,
+2 To Babylon I will send winnowers<br>to winnow and lay waste the land;<br>They shall besiege it on every side<br>on the day of affliction. ^jeremiah-51-2
 
-and the inhabitants of Chaldea,
+3 How can the archers draw back their bows,<br>lift their armor?<br>Do not spare her young men,<br>put the entire army under the ban. ^jeremiah-51-3
 
-a destroyer wind.
+4 The slain shall fall in the land of Chaldea,<br>the wounded, in its streets; ^jeremiah-51-4
 
-2 To Babylon I will send winnowers ^jeremiah-51-2
+5 For Israel and Judah are not left widowed<br>by their God, the LORD of hosts,<br>Even though the land is full of guilt<br>against the Holy One of Israel. ^jeremiah-51-5
 
-to winnow and lay waste the land;
+6 Flee from Babylon;<br>each of you save your own life,<br>do not perish because of her guilt;<br>This is a time of retribution from the LORD, ^jeremiah-51-6
 
-They shall besiege it on every side
+7 who pays out her due.<br>Babylon was a golden cup in the hand of the LORD<br>making the whole earth drunk;<br>The nations drank its wine,<br>thus they have gone mad. ^jeremiah-51-7
 
-on the day of affliction.
+8 Babylon suddenly falls and is broken:<br>wail over her!<br>Bring balm for her wounds,<br>in case she can be healed. ^jeremiah-51-8
 
-3 How can the archers draw back their bows, ^jeremiah-51-3
+9 “We have tried to heal Babylon,<br>but she cannot be healed.<br>Leave her, each of us must go to our own land.”<br>The judgment against her reaches the heavens,<br>it touches the clouds. ^jeremiah-51-9
 
-lift their armor?
+10 The LORD has brought forth our vindication;<br>come, let us tell in Zion<br>what the LORD, our God, has done. ^jeremiah-51-10
 
-Do not spare her young men,
+11 Sharpen the arrows,<br>fill the quivers;<br>The LORD has stirred up the spirit of the kings of the Medes,<br>for his resolve is Babylon’s destruction.<br>Yes, it is retribution from the LORD,<br>retribution for his temple. ^jeremiah-51-11
 
-put the entire army under the ban.
+12 Over the walls of Babylon raise a signal,<br>reinforce the watch;<br>Post sentries,<br>arrange ambushes!<br>For the LORD has both planned and carried out<br>what he spoke against the inhabitants of Babylon. ^jeremiah-51-12
 
-4 The slain shall fall in the land of Chaldea, ^jeremiah-51-4
+13 You who dwell by mighty waters,<br>rich in treasure,<br>Your end has come,<br>the time at which you shall be cut off! ^jeremiah-51-13
 
-the wounded, in its streets;
+14 The LORD of hosts has sworn by himself:<br>I will fill you with people as numerous as locusts,<br>who shall raise over you a joyous shout! ^jeremiah-51-14
 
-5 For Israel and Judah are not left widowed ^jeremiah-51-5
+15 He made the earth by his power,<br>established the world by wisdom,<br>and by his skill stretched out the heavens. ^jeremiah-51-15
 
-by their God, the LORD of hosts,
+16 When he thunders, the waters in the heavens roar,<br>he summons clouds from the ends of the earth,<br>Makes lightning flash in the rain,<br>and brings out winds from their storehouses. ^jeremiah-51-16
 
-Even though the land is full of guilt
+17 Every man is stupid, ignorant;<br>every artisan is put to shame by his idol:<br>He molds a fraud,<br>without life-breath. ^jeremiah-51-17
 
-against the Holy One of Israel.
+18 They are nothing, a ridiculous work,<br>that will perish at the time of punishment. ^jeremiah-51-18
 
-6 Flee from Babylon; ^jeremiah-51-6
+19 Jacob’s portion is nothing like them:<br>he is the creator of all things.<br>Israel is his very own tribe;<br>LORD of hosts is his name. ^jeremiah-51-19
 
-each of you save your own life,
+20 You are my hammer,<br>a weapon for war;<br>With you I shatter nations,<br>with you I destroy kingdoms. ^jeremiah-51-20
 
-do not perish because of her guilt;
+21 With you I shatter horse and rider,<br>with you I shatter chariot and driver. ^jeremiah-51-21
 
-This is a time of retribution from the LORD,
+22 With you I shatter man and woman,<br>with you I shatter old and young,<br>with you I shatter the young man and young woman. ^jeremiah-51-22
 
-7 who pays out her due. ^jeremiah-51-7
+23 With you I shatter shepherd and flock,<br>with you I shatter farmer and team,<br>with you I shatter governors and officers. ^jeremiah-51-23
 
-Babylon was a golden cup in the hand of the LORD
+24 Thus I will repay Babylon,<br>all the inhabitants of Chaldea,<br>For all the evil they committed against Zion,<br>before your very eyes—oracle of the LORD. ^jeremiah-51-24
 
-making the whole earth drunk;
+25 Beware! I am against you,<br>destroying mountain—oracle of the LORD —<br>destroyer of the entire earth,<br>I will stretch forth my hand against you,<br>roll you down over the cliffs,<br>and make you a burnt mountain: ^jeremiah-51-25
 
-The nations drank its wine,
+26 They will not take from you a cornerstone,<br>or a foundation stone;<br>You shall remain ruins forever—<br>oracle of the LORD. ^jeremiah-51-26
 
-thus they have gone mad.
+27 Raise a signal in the land,<br>sound the trumpet among the nations;<br>Dedicate nations for war against her,<br>summon against her the kingdoms:<br>Ararat, Minni, and Ashkenaz;<br>Appoint a recruiting officer against her,<br>dispatch horses like bristling locusts. ^jeremiah-51-27
 
-8 Babylon suddenly falls and is broken: ^jeremiah-51-8
+28 Dedicate nations for war against her:<br>the king of the Medes,<br>Its governors and all its officers,<br>every land in its domain. ^jeremiah-51-28
 
-wail over her!
+29 The earth quakes and writhes,<br>the LORD’s plan against Babylon is carried out,<br>Turning the land of Babylon<br>into a wasteland without inhabitants. ^jeremiah-51-29
 
-Bring balm for her wounds,
+30 Babylon’s warriors have ceased to fight,<br>they remain in their strongholds;<br>Dried up is their strength,<br>they have become women.<br>Burned down are their homes,<br>broken their gates. ^jeremiah-51-30
 
-in case she can be healed.
+31 One runner meets another,<br>herald meets herald,<br>Telling the king of Babylon<br>that his entire city has been taken. ^jeremiah-51-31
 
-9 “We have tried to heal Babylon, ^jeremiah-51-9
+32 The fords have been seized,<br>marshes set on fire,<br>warriors panic. ^jeremiah-51-32
 
-but she cannot be healed.
+33 For thus says the LORD of hosts, the God of Israel:<br>Daughter Babylon is like a threshing floor<br>at the time of treading;<br>Yet a little while,<br>and the harvest time will come for her. ^jeremiah-51-33
 
-Leave her, each of us must go to our own land.”
+34 “He consumed me, defeated me,<br>Nebuchadnezzar, king of Babylon;<br>he left me like an empty vessel,<br>Swallowed me like a sea monster,<br>filled his belly with my delicacies and cast me out. ^jeremiah-51-34
 
-The judgment against her reaches the heavens,
+35 Let my torn flesh be visited upon Babylon,”<br>says enthroned Zion;<br>“My blood upon the inhabitants of Chaldea,”<br>says Jerusalem. ^jeremiah-51-35
 
-it touches the clouds.
+36 But now, thus says the LORD:<br>I will certainly defend your cause,<br>I will certainly avenge you;<br>I will dry up her sea,<br>and drain her fountain. ^jeremiah-51-36
 
-10 The LORD has brought forth our vindication; ^jeremiah-51-10
+37 Babylon shall become a heap of ruins,<br>a haunt of jackals;<br>A place of horror and hissing,<br>without inhabitants. ^jeremiah-51-37
 
-come, let us tell in Zion
+38 They roar like lions,<br>growl like lion cubs. ^jeremiah-51-38
 
-what the LORD, our God, has done.
+39 When they are parched, I will set drink before them<br>to make them drunk, that they may be overcome<br>with everlasting sleep, never to awaken—<br>oracle of the LORD. ^jeremiah-51-39
 
-11 Sharpen the arrows, ^jeremiah-51-11
+40 I will bring them down like lambs to slaughter,<br>like rams and goats. ^jeremiah-51-40
 
-fill the quivers;
+41 How she has been seized, taken captive,<br>the glory of the whole world!<br>What a horror Babylon has become among the nations: ^jeremiah-51-41
 
-The LORD has stirred up the spirit of the kings of the Medes,
+42 against Babylon the sea rises,<br>she is overwhelmed by roaring waves! ^jeremiah-51-42
 
-for his resolve is Babylon’s destruction.
+43 Her cities have become wasteland,<br>a parched and arid land<br>Where no one lives,<br>no one passes through. ^jeremiah-51-43
 
-Yes, it is retribution from the LORD,
+44 I will punish Bel in Babylon,<br>and make him vomit up what he swallowed;<br>nations shall no longer stream to him.<br>Even the wall of Babylon falls! ^jeremiah-51-44
 
-retribution for his temple.
-
-12 Over the walls of Babylon raise a signal, ^jeremiah-51-12
-
-reinforce the watch;
-
-Post sentries,
-
-arrange ambushes!
-
-For the LORD has both planned and carried out
-
-what he spoke against the inhabitants of Babylon.
-
-13 You who dwell by mighty waters, ^jeremiah-51-13
-
-rich in treasure,
-
-Your end has come,
-
-the time at which you shall be cut off!
-
-14 The LORD of hosts has sworn by himself: ^jeremiah-51-14
-
-I will fill you with people as numerous as locusts,
-
-who shall raise over you a joyous shout!
-
-15 He made the earth by his power, ^jeremiah-51-15
-
-established the world by wisdom,
-
-and by his skill stretched out the heavens.
-
-16 When he thunders, the waters in the heavens roar, ^jeremiah-51-16
-
-he summons clouds from the ends of the earth,
-
-Makes lightning flash in the rain,
-
-and brings out winds from their storehouses.
-
-17 Every man is stupid, ignorant; ^jeremiah-51-17
-
-every artisan is put to shame by his idol:
-
-He molds a fraud,
-
-without life-breath.
-
-18 They are nothing, a ridiculous work, ^jeremiah-51-18
-
-that will perish at the time of punishment.
-
-19 Jacob’s portion is nothing like them: ^jeremiah-51-19
-
-he is the creator of all things.
-
-Israel is his very own tribe;
-
-LORD of hosts is his name.
-
-20 You are my hammer, ^jeremiah-51-20
-
-a weapon for war;
-
-With you I shatter nations,
-
-with you I destroy kingdoms.
-
-21 With you I shatter horse and rider, ^jeremiah-51-21
-
-with you I shatter chariot and driver.
-
-22 With you I shatter man and woman, ^jeremiah-51-22
-
-with you I shatter old and young,
-
-with you I shatter the young man and young woman.
-
-23 With you I shatter shepherd and flock, ^jeremiah-51-23
-
-with you I shatter farmer and team,
-
-with you I shatter governors and officers.
-
-24 Thus I will repay Babylon, ^jeremiah-51-24
-
-all the inhabitants of Chaldea,
-
-For all the evil they committed against Zion,
-
-before your very eyes—oracle of the LORD.
-
-25 Beware! I am against you, ^jeremiah-51-25
-
-destroying mountain—oracle of the LORD —
-
-destroyer of the entire earth,
-
-I will stretch forth my hand against you,
-
-roll you down over the cliffs,
-
-and make you a burnt mountain:
-
-26 They will not take from you a cornerstone, ^jeremiah-51-26
-
-or a foundation stone;
-
-You shall remain ruins forever—
-
-oracle of the LORD.
-
-27 Raise a signal in the land, ^jeremiah-51-27
-
-sound the trumpet among the nations;
-
-Dedicate nations for war against her,
-
-summon against her the kingdoms:
-
-Ararat, Minni, and Ashkenaz;
-
-Appoint a recruiting officer against her,
-
-dispatch horses like bristling locusts.
-
-28 Dedicate nations for war against her: ^jeremiah-51-28
-
-the king of the Medes,
-
-Its governors and all its officers,
-
-every land in its domain.
-
-29 The earth quakes and writhes, ^jeremiah-51-29
-
-the LORD’s plan against Babylon is carried out,
-
-Turning the land of Babylon
-
-into a wasteland without inhabitants.
-
-30 Babylon’s warriors have ceased to fight, ^jeremiah-51-30
-
-they remain in their strongholds;
-
-Dried up is their strength,
-
-they have become women.
-
-Burned down are their homes,
-
-broken their gates.
-
-31 One runner meets another, ^jeremiah-51-31
-
-herald meets herald,
-
-Telling the king of Babylon
-
-that his entire city has been taken.
-
-32 The fords have been seized, ^jeremiah-51-32
-
-marshes set on fire,
-
-warriors panic.
-
-33 For thus says the LORD of hosts, the God of Israel: ^jeremiah-51-33
-
-Daughter Babylon is like a threshing floor
-
-at the time of treading;
-
-Yet a little while,
-
-and the harvest time will come for her.
-
-34 “He consumed me, defeated me, ^jeremiah-51-34
-
-Nebuchadnezzar, king of Babylon;
-
-he left me like an empty vessel,
-
-Swallowed me like a sea monster,
-
-filled his belly with my delicacies and cast me out.
-
-35 Let my torn flesh be visited upon Babylon,” ^jeremiah-51-35
-
-says enthroned Zion;
-
-“My blood upon the inhabitants of Chaldea,”
-
-says Jerusalem.
-
-36 But now, thus says the LORD: ^jeremiah-51-36
-
-I will certainly defend your cause,
-
-I will certainly avenge you;
-
-I will dry up her sea,
-
-and drain her fountain.
-
-37 Babylon shall become a heap of ruins, ^jeremiah-51-37
-
-a haunt of jackals;
-
-A place of horror and hissing,
-
-without inhabitants.
-
-38 They roar like lions, ^jeremiah-51-38
-
-growl like lion cubs.
-
-39 When they are parched, I will set drink before them ^jeremiah-51-39
-
-to make them drunk, that they may be overcome
-
-with everlasting sleep, never to awaken—
-
-oracle of the LORD.
-
-40 I will bring them down like lambs to slaughter, ^jeremiah-51-40
-
-like rams and goats.
-
-41 How she has been seized, taken captive, ^jeremiah-51-41
-
-the glory of the whole world!
-
-What a horror Babylon has become among the nations:
-
-42 against Babylon the sea rises, ^jeremiah-51-42
-
-she is overwhelmed by roaring waves!
-
-43 Her cities have become wasteland, ^jeremiah-51-43
-
-a parched and arid land
-
-Where no one lives,
-
-no one passes through.
-
-44 I will punish Bel in Babylon, ^jeremiah-51-44
-
-and make him vomit up what he swallowed;
-
-nations shall no longer stream to him.
-
-Even the wall of Babylon falls!
-
-45 Leave her, my people; each of you save your own life ^jeremiah-51-45
-
-from the burning wrath of the LORD.
+45 Leave her, my people; each of you save your own life<br>from the burning wrath of the LORD. ^jeremiah-51-45
 
 46 Do not be discouraged when rumors spread through the land; this year one rumor comes, next year another: “Violence in the land!” or “Ruler against ruler!” ^jeremiah-51-46
 
@@ -380,63 +120,23 @@ from the burning wrath of the LORD.
 
 49 Babylon, too, must fall, you slain of Israel, because by the hand of Babylon the slain of all the earth have fallen. ^jeremiah-51-49
 
-50 You who have escaped the sword, ^jeremiah-51-50
+50 You who have escaped the sword,<br>go, do not stand idle;<br>Remember the LORD from far away,<br>let Jerusalem come to mind. ^jeremiah-51-50
 
-go, do not stand idle;
+51 We are ashamed because we have heard taunts,<br>disgrace covers our faces;<br>strangers have entered sanctuaries in the LORD’s house. ^jeremiah-51-51
 
-Remember the LORD from far away,
+52 Therefore see, the days are coming—oracle of the LORD —<br>when I will punish her idols,<br>and throughout the land the wounded will groan. ^jeremiah-51-52
 
-let Jerusalem come to mind.
+53 Though Babylon scale the heavens,<br>and make her strong heights inaccessible,<br>my destroyers shall reach her—oracle of the LORD. ^jeremiah-51-53
 
-51 We are ashamed because we have heard taunts, ^jeremiah-51-51
+54 A sound of crying from Babylon,<br>great destruction from the land of the Chaldeans; ^jeremiah-51-54
 
-disgrace covers our faces;
+55 For the LORD lays Babylon waste,<br>silences her loud cry,<br>Waves roaring like mighty waters,<br>a clamor resounding. ^jeremiah-51-55
 
-strangers have entered sanctuaries in the LORD’s house.
-
-52 Therefore see, the days are coming—oracle of the LORD — ^jeremiah-51-52
-
-when I will punish her idols,
-
-and throughout the land the wounded will groan.
-
-53 Though Babylon scale the heavens, ^jeremiah-51-53
-
-and make her strong heights inaccessible,
-
-my destroyers shall reach her—oracle of the LORD.
-
-54 A sound of crying from Babylon, ^jeremiah-51-54
-
-great destruction from the land of the Chaldeans;
-
-55 For the LORD lays Babylon waste, ^jeremiah-51-55
-
-silences her loud cry,
-
-Waves roaring like mighty waters,
-
-a clamor resounding.
-
-56 For the destroyer comes upon her, upon Babylon; ^jeremiah-51-56
-
-warriors are captured, their bows broken;
-
-The LORD is a God of recompense,
-
-he will surely repay.
+56 For the destroyer comes upon her, upon Babylon;<br>warriors are captured, their bows broken;<br>The LORD is a God of recompense,<br>he will surely repay. ^jeremiah-51-56
 
 57 I will make her princes and sages drunk, with her governors, officers, and warriors, so that they sleep an everlasting sleep, never to awaken—oracle of the King, whose name is LORD of hosts. ^jeremiah-51-57
 
-58 Thus says the LORD of hosts: ^jeremiah-51-58
-
-The walls of spacious Babylon shall be leveled to the ground,
-
-its lofty gates destroyed by fire.
-
-The toil of the peoples is for nothing;
-
-the nations weary themselves for what the flames consume.
+58 Thus says the LORD of hosts:<br>The walls of spacious Babylon shall be leveled to the ground,<br>its lofty gates destroyed by fire.<br>The toil of the peoples is for nothing;<br>the nations weary themselves for what the flames consume. ^jeremiah-51-58
 
 **The Prophecy Sent to Babylon.**
 

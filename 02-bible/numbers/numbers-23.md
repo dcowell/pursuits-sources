@@ -32,35 +32,13 @@ description: Numbers, Chapter 23
 
 6 So he went back to Balak, who was still standing by his burnt offering together with all the princes of Moab. ^numbers-23-6
 
-7 Then Balaam recited his poem: ^numbers-23-7
+7 Then Balaam recited his poem:<br>From Aram Balak has led me here,<br>Moab’s king, from the mountains of Qedem:<br>“Come, curse for me Jacob,<br>come, denounce Israel.” ^numbers-23-7
 
-From Aram Balak has led me here,
+8 How can I lay a curse on the one whom God has not cursed?<br>How denounce the one whom the LORD has not denounced? ^numbers-23-8
 
-Moab’s king, from the mountains of Qedem:
+9 For from the top of the crags I see him,<br>from the heights I behold him.<br>Here is a people that lives apart<br>and does not reckon itself among the nations. ^numbers-23-9
 
-“Come, curse for me Jacob,
-
-come, denounce Israel.”
-
-8 How can I lay a curse on the one whom God has not cursed? ^numbers-23-8
-
-How denounce the one whom the LORD has not denounced?
-
-9 For from the top of the crags I see him, ^numbers-23-9
-
-from the heights I behold him.
-
-Here is a people that lives apart
-
-and does not reckon itself among the nations.
-
-10 Who has ever counted the dust of Jacob, ^numbers-23-10
-
-who numbered Israel’s dust-cloud?
-
-May I die the death of the just,
-
-may my end be like theirs!
+10 Who has ever counted the dust of Jacob,<br>who numbered Israel’s dust-cloud?<br>May I die the death of the just,<br>may my end be like theirs! ^numbers-23-10
 
 11 “What have you done to me?” cried Balak to Balaam. “It was to lay a curse on my foes that I brought you here; but instead, you have blessed them!” ^numbers-23-11
 
@@ -78,51 +56,19 @@ may my end be like theirs!
 
 17 So he went to Balak, who was still standing by his burnt offering together with the princes of Moab. When Balak asked him, “What did the LORD say?” ^numbers-23-17
 
-18 Balaam recited his poem: ^numbers-23-18
+18 Balaam recited his poem:<br>Rise, Balak, and listen;<br>give ear to my testimony, son of Zippor! ^numbers-23-18
 
-Rise, Balak, and listen;
+19 God is not a human being who speaks falsely,<br>nor a mortal, who feels regret.<br>Is God one to speak and not act,<br>to decree and not bring it to pass? ^numbers-23-19
 
-give ear to my testimony, son of Zippor!
+20 I was summoned to bless;<br>I will bless; I cannot revoke it! ^numbers-23-20
 
-19 God is not a human being who speaks falsely, ^numbers-23-19
+21 Misfortune I do not see in Jacob,<br>nor do I see misery in Israel.<br>The LORD, their God, is with them;<br>among them is the war-cry of their King. ^numbers-23-21
 
-nor a mortal, who feels regret.
+22 They have the like of a wild ox’s horns:<br>God who brought them out of Egypt. ^numbers-23-22
 
-Is God one to speak and not act,
+23 No, there is no augury against Jacob,<br>nor divination against Israel.<br>Now it is said of Jacob,<br>of Israel, “Look what God has done!” ^numbers-23-23
 
-to decree and not bring it to pass?
-
-20 I was summoned to bless; ^numbers-23-20
-
-I will bless; I cannot revoke it!
-
-21 Misfortune I do not see in Jacob, ^numbers-23-21
-
-nor do I see misery in Israel.
-
-The LORD, their God, is with them;
-
-among them is the war-cry of their King.
-
-22 They have the like of a wild ox’s horns: ^numbers-23-22
-
-God who brought them out of Egypt.
-
-23 No, there is no augury against Jacob, ^numbers-23-23
-
-nor divination against Israel.
-
-Now it is said of Jacob,
-
-of Israel, “Look what God has done!”
-
-24 Here is a people that rises up like a lioness, ^numbers-23-24
-
-and gets up like a lion;
-
-It does not rest till it has devoured its prey
-
-and has drunk the blood of the slain.
+24 Here is a people that rises up like a lioness,<br>and gets up like a lion;<br>It does not rest till it has devoured its prey<br>and has drunk the blood of the slain. ^numbers-23-24
 
 25 “Neither lay a curse on them nor bless them,” said Balak to Balaam. ^numbers-23-25
 

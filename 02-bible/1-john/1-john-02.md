@@ -52,15 +52,9 @@ description: 1 John, Chapter 2
 
 12 I am writing to you, children, because your sins have been forgiven for his name’s sake. ^1-john-02-12
 
-13 I am writing to you, fathers, because you know him who is from the beginning. ^1-john-02-13
+13 I am writing to you, fathers, because you know him who is from the beginning.<br>I am writing to you, young men, because you have conquered the evil one. ^1-john-02-13
 
-I am writing to you, young men, because you have conquered the evil one.
-
-14 I write to you, children, because you know the Father. ^1-john-02-14
-
-I write to you, fathers, because you know him who is from the beginning.
-
-I write to you, young men, because you are strong and the word of God remains in you, and you have conquered the evil one.
+14 I write to you, children, because you know the Father.<br>I write to you, fathers, because you know him who is from the beginning.<br>I write to you, young men, because you are strong and the word of God remains in you, and you have conquered the evil one. ^1-john-02-14
 
 15 Do not love the world or the things of the world. If anyone loves the world, the love of the Father is not in him. ^1-john-02-15
 

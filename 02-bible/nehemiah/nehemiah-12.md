@@ -74,9 +74,7 @@ description: Nehemiah, Chapter 12
 
 24 The heads of the Levites were Hashabiah, Sherebiah, Jeshua, Binnui, Kadmiel. Their kinsmen who stood opposite them to sing praises and thanksgiving in fulfillment of the command of David, the man of God, one section opposite the other, ^nehemiah-12-24
 
-25 were Mattaniah, Bakbukiah, Obadiah. ^nehemiah-12-25
-
-Meshullam, Talmon, and Akkub were gatekeepers. They guarded the storerooms at the gates.
+25 were Mattaniah, Bakbukiah, Obadiah.<br>Meshullam, Talmon, and Akkub were gatekeepers. They guarded the storerooms at the gates. ^nehemiah-12-25
 
 26 All these lived in the time of Joiakim, son of Jeshua, son of Jozadak (and in the time of Nehemiah the governor and of Ezra the priest-scribe). ^nehemiah-12-26
 

@@ -30,57 +30,19 @@ description: Haggai, Chapter 1
 
 4 Is it time for you to dwell in your paneled houses while this house lies in ruins? ^haggai-01-4
 
-5 Now thus says the LORD of hosts: ^haggai-01-5
+5 Now thus says the LORD of hosts:<br>Reflect on your experience! ^haggai-01-5
 
-Reflect on your experience!
+6 You have sown much, but have brought in little;<br>you have eaten, but have not been satisfied;<br>You have drunk, but have not become intoxicated;<br>you have clothed yourselves, but have not been warmed;<br>And the hired worker labors for a bag full of holes. ^haggai-01-6
 
-6 You have sown much, but have brought in little; ^haggai-01-6
+7 Thus says the LORD of hosts:<br>Reflect on your experience! ^haggai-01-7
 
-you have eaten, but have not been satisfied;
+8 Go up into the hill country;<br>bring timber, and build the house<br>that I may be pleased with it,<br>and that I may be glorified, says the LORD. ^haggai-01-8
 
-You have drunk, but have not become intoxicated;
+9 You expected much, but it came to little;<br>and what you brought home, I blew away.<br>Why is this?—oracle of the LORD of hosts—<br>Because my house is the one which lies in ruins,<br>while each of you runs to your own house. ^haggai-01-9
 
-you have clothed yourselves, but have not been warmed;
+10 Therefore, the heavens withheld the dew,<br>and the earth its yield. ^haggai-01-10
 
-And the hired worker labors for a bag full of holes.
-
-7 Thus says the LORD of hosts: ^haggai-01-7
-
-Reflect on your experience!
-
-8 Go up into the hill country; ^haggai-01-8
-
-bring timber, and build the house
-
-that I may be pleased with it,
-
-and that I may be glorified, says the LORD.
-
-9 You expected much, but it came to little; ^haggai-01-9
-
-and what you brought home, I blew away.
-
-Why is this?—oracle of the LORD of hosts—
-
-Because my house is the one which lies in ruins,
-
-while each of you runs to your own house.
-
-10 Therefore, the heavens withheld the dew, ^haggai-01-10
-
-and the earth its yield.
-
-11 And I have proclaimed a devastating heat ^haggai-01-11
-
-upon the land and upon the mountains,
-
-Upon the grain, the new wine, and the olive oil,
-
-upon all that the ground brings forth;
-
-Upon human being and beast alike,
-
-and upon all they produce.
+11 And I have proclaimed a devastating heat<br>upon the land and upon the mountains,<br>Upon the grain, the new wine, and the olive oil,<br>upon all that the ground brings forth;<br>Upon human being and beast alike,<br>and upon all they produce. ^haggai-01-11
 
 **Response of Leaders and People.**
 

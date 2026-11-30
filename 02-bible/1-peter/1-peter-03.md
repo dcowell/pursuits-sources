@@ -42,25 +42,11 @@ description: 1 Peter, Chapter 3
 
 9 Do not return evil for evil, or insult for insult; but, on the contrary, a blessing, because to this you were called, that you might inherit a blessing. ^1-peter-03-9
 
-10 For: ^1-peter-03-10
+10 For:<br>“Whoever would love life<br>and see good days<br>must keep the tongue from evil<br>and the lips from speaking deceit, ^1-peter-03-10
 
-“Whoever would love life
+11 must turn from evil and do good,<br>seek peace and follow after it. ^1-peter-03-11
 
-and see good days
-
-must keep the tongue from evil
-
-and the lips from speaking deceit,
-
-11 must turn from evil and do good, ^1-peter-03-11
-
-seek peace and follow after it.
-
-12 For the eyes of the Lord are on the righteous ^1-peter-03-12
-
-and his ears turned to their prayer,
-
-but the face of the Lord is against evildoers.”
+12 For the eyes of the Lord are on the righteous<br>and his ears turned to their prayer,<br>but the face of the Lord is against evildoers.” ^1-peter-03-12
 
 **Christian Suffering.**
 

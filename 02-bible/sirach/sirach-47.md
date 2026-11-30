@@ -22,161 +22,59 @@ description: sirach-chapter 47
 
 ### Nathan, David, and Solomon
 
-1 After him came N ATHAN ^sirach-47-1
+1 After him came N ATHAN<br>who served in David’s presence. ^sirach-47-1
 
-who served in David’s presence.
+2 Like the choice fat of sacred offerings,<br>so was D AVID in Israel. ^sirach-47-2
 
-2 Like the choice fat of sacred offerings, ^sirach-47-2
+3 He played with lions as though they were young goats,<br>and with bears, like lambs of the flock. ^sirach-47-3
 
-so was D AVID in Israel.
+4 As a youth he struck down the giant<br>and wiped out the people’s disgrace;<br>His hand let fly the slingstone<br>that shattered the pride of Goliath. ^sirach-47-4
 
-3 He played with lions as though they were young goats, ^sirach-47-3
+5 For he had called upon the Most High God,<br>who gave strength to his right arm<br>To defeat the skilled warrior<br>and establish the might of his people. ^sirach-47-5
 
-and with bears, like lambs of the flock.
+6 Therefore the women sang his praises<br>and honored him for “the tens of thousands.”<br>When he received the royal crown, he battled ^sirach-47-6
 
-4 As a youth he struck down the giant ^sirach-47-4
+7 and subdued the enemy on every side.<br>He campaigned against the hostile Philistines<br>and shattered their power till our own day. ^sirach-47-7
 
-and wiped out the people’s disgrace;
-
-His hand let fly the slingstone
-
-that shattered the pride of Goliath.
-
-5 For he had called upon the Most High God, ^sirach-47-5
-
-who gave strength to his right arm
-
-To defeat the skilled warrior
-
-and establish the might of his people.
-
-6 Therefore the women sang his praises ^sirach-47-6
-
-and honored him for “the tens of thousands.”
-
-When he received the royal crown, he battled
-
-7 and subdued the enemy on every side. ^sirach-47-7
-
-He campaigned against the hostile Philistines
-
-and shattered their power till our own day.
-
-8 With his every deed he offered thanks ^sirach-47-8
-
-to God Most High, in words of praise.
-
-With his whole heart he loved his Maker
+8 With his every deed he offered thanks<br>to God Most High, in words of praise.<br>With his whole heart he loved his Maker ^sirach-47-8
 
 9 and daily had his praises sung; ^sirach-47-9
 
-10 He added beauty to the feasts ^sirach-47-10
+10 He added beauty to the feasts<br>and solemnized the seasons of each year<br>9b With string music before the altar,<br>providing sweet melody for the psalms<br>10b So that when the Holy Name was praised,<br>before daybreak the sanctuary would resound. ^sirach-47-10
 
-and solemnized the seasons of each year
+11 The LORD forgave him his sins<br>and exalted his strength forever;<br>He conferred on him the rights of royalty<br>and established his throne in Israel. ^sirach-47-11
 
-9b With string music before the altar,
+12 Because of his merits he had as successor<br>a wise son, who lived in security: ^sirach-47-12
 
-providing sweet melody for the psalms
+13 S OLOMON reigned during an era of peace,<br>for God brought rest to all his borders.<br>He built a house to the name of God,<br>and established a lasting sanctuary. ^sirach-47-13
 
-10b So that when the Holy Name was praised,
+14 How wise you were when you were young,<br>overflowing with instruction, like the Nile in flood! ^sirach-47-14
 
-before daybreak the sanctuary would resound.
+15 Your understanding covered the whole earth,<br>and, like a sea, filled it with knowledge. ^sirach-47-15
 
-11 The LORD forgave him his sins ^sirach-47-11
+16 Your fame reached distant coasts,<br>and you were beloved for your peaceful reign. ^sirach-47-16
 
-and exalted his strength forever;
+17 With song and proverb and riddle,<br>and with your answers, you astounded the nations. ^sirach-47-17
 
-He conferred on him the rights of royalty
+18 You were called by that glorious name<br>which was conferred upon Israel.<br>Gold you gathered like so much iron;<br>you heaped up silver as though it were lead. ^sirach-47-18
 
-and established his throne in Israel.
+19 But you abandoned yourself to women<br>and gave them dominion over your body. ^sirach-47-19
 
-12 Because of his merits he had as successor ^sirach-47-12
+20 You brought a stain upon your glory,<br>shame upon your marriage bed,<br>Wrath upon your descendants,<br>and groaning upon your deathbed. ^sirach-47-20
 
-a wise son, who lived in security:
+21 Thus two governments came into being,<br>when in Ephraim kingship was usurped. ^sirach-47-21
 
-13 S OLOMON reigned during an era of peace, ^sirach-47-13
-
-for God brought rest to all his borders.
-
-He built a house to the name of God,
-
-and established a lasting sanctuary.
-
-14 How wise you were when you were young, ^sirach-47-14
-
-overflowing with instruction, like the Nile in flood!
-
-15 Your understanding covered the whole earth, ^sirach-47-15
-
-and, like a sea, filled it with knowledge.
-
-16 Your fame reached distant coasts, ^sirach-47-16
-
-and you were beloved for your peaceful reign.
-
-17 With song and proverb and riddle, ^sirach-47-17
-
-and with your answers, you astounded the nations.
-
-18 You were called by that glorious name ^sirach-47-18
-
-which was conferred upon Israel.
-
-Gold you gathered like so much iron;
-
-you heaped up silver as though it were lead.
-
-19 But you abandoned yourself to women ^sirach-47-19
-
-and gave them dominion over your body.
-
-20 You brought a stain upon your glory, ^sirach-47-20
-
-shame upon your marriage bed,
-
-Wrath upon your descendants,
-
-and groaning upon your deathbed.
-
-21 Thus two governments came into being, ^sirach-47-21
-
-when in Ephraim kingship was usurped.
-
-22 But God does not withdraw his mercy, ^sirach-47-22
-
-nor permit even one of his promises to fail.
-
-He does not uproot the posterity of the chosen,
-
-nor destroy the offspring of his friends.
-
-So he gave to Jacob a remnant,
-
-to David a root from his own family.
+22 But God does not withdraw his mercy,<br>nor permit even one of his promises to fail.<br>He does not uproot the posterity of the chosen,<br>nor destroy the offspring of his friends.<br>So he gave to Jacob a remnant,<br>to David a root from his own family. ^sirach-47-22
 
 ### Rehoboam and Jeroboam
 
-23 Solomon finally slept with his ancestors, ^sirach-47-23
-
-and left behind him one of his sons,
-
-Broad in folly, narrow in sense,
-
-whose policy made the people rebel.
-
-Then arose the one who should not be remembered,
-
-the sinner who led Israel into sin,
-
-Who brought ruin to Ephraim
+23 Solomon finally slept with his ancestors,<br>and left behind him one of his sons,<br>Broad in folly, narrow in sense,<br>whose policy made the people rebel.<br>Then arose the one who should not be remembered,<br>the sinner who led Israel into sin,<br>Who brought ruin to Ephraim ^sirach-47-23
 
 24 and caused them to be exiled from their land. ^sirach-47-24
 
 ### Elijah and Elisha
 
-25 Their sinfulness grew more and more, ^sirach-47-25
-
-and they gave themselves to every evil
+25 Their sinfulness grew more and more,<br>and they gave themselves to every evil ^sirach-47-25
 
 \* (47:1] – [11) An idealized portrait of David; cf. 1 Chronicles.
 

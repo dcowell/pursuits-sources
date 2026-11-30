@@ -22,129 +22,73 @@ description: sirach-chapter 3
 
 ### Responsibilities to Parents
 
-1 Children, listen to me, your father; ^sirach-03-1
+1 Children, listen to me, your father;<br>act accordingly, that you may be safe. ^sirach-03-1
 
-act accordingly, that you may be safe.
-
-2 For the Lord sets a father in honor over his children ^sirach-03-2
-
-and confirms a mother’s authority over her sons.
+2 For the Lord sets a father in honor over his children<br>and confirms a mother’s authority over her sons. ^sirach-03-2
 
 3 Those who honor their father atone for sins; ^sirach-03-3
 
 4 they store up riches who respect their mother. ^sirach-03-4
 
-5 Those who honor their father will have joy in their own children, ^sirach-03-5
+5 Those who honor their father will have joy in their own children,<br>and when they pray they are heard. ^sirach-03-5
 
-and when they pray they are heard.
+6 Those who respect their father will live a long life;<br>those who obey the Lord honor their mother. ^sirach-03-6
 
-6 Those who respect their father will live a long life; ^sirach-03-6
+7 Those who fear the Lord honor their father,<br>and serve their parents as masters. ^sirach-03-7
 
-those who obey the Lord honor their mother.
+8 In word and deed honor your father,<br>that all blessings may come to you. ^sirach-03-8
 
-7 Those who fear the Lord honor their father, ^sirach-03-7
+9 A father’s blessing gives a person firm roots,<br>but a mother’s curse uproots the growing plant. ^sirach-03-9
 
-and serve their parents as masters.
+10 Do not glory in your father’s disgrace,<br>for that is no glory to you! ^sirach-03-10
 
-8 In word and deed honor your father, ^sirach-03-8
+11 A father’s glory is glory also for oneself;<br>they multiply sin who demean their mother. ^sirach-03-11
 
-that all blessings may come to you.
+12 My son, be steadfast in honoring your father;<br>do not grieve him as long as he lives. ^sirach-03-12
 
-9 A father’s blessing gives a person firm roots, ^sirach-03-9
+13 Even if his mind fails, be considerate of him;<br>do not revile him because you are in your prime. ^sirach-03-13
 
-but a mother’s curse uproots the growing plant.
+14 Kindness to a father will not be forgotten;<br>it will serve as a sin offering—it will take lasting root. ^sirach-03-14
 
-10 Do not glory in your father’s disgrace, ^sirach-03-10
+15 In time of trouble it will be recalled to your advantage,<br>like warmth upon frost it will melt away your sins. ^sirach-03-15
 
-for that is no glory to you!
-
-11 A father’s glory is glory also for oneself; ^sirach-03-11
-
-they multiply sin who demean their mother.
-
-12 My son, be steadfast in honoring your father; ^sirach-03-12
-
-do not grieve him as long as he lives.
-
-13 Even if his mind fails, be considerate of him; ^sirach-03-13
-
-do not revile him because you are in your prime.
-
-14 Kindness to a father will not be forgotten; ^sirach-03-14
-
-it will serve as a sin offering—it will take lasting root.
-
-15 In time of trouble it will be recalled to your advantage, ^sirach-03-15
-
-like warmth upon frost it will melt away your sins.
-
-16 Those who neglect their father are like blasphemers; ^sirach-03-16
-
-those who provoke their mother are accursed by their Creator.
+16 Those who neglect their father are like blasphemers;<br>those who provoke their mother are accursed by their Creator. ^sirach-03-16
 
 ### Humility
 
-17 My son, conduct your affairs with humility, ^sirach-03-17
+17 My son, conduct your affairs with humility,<br>and you will be loved more than a giver of gifts. ^sirach-03-17
 
-and you will be loved more than a giver of gifts.
-
-18 Humble yourself the more, the greater you are, ^sirach-03-18
-
-and you will find mercy in the sight of God.
+18 Humble yourself the more, the greater you are,<br>and you will find mercy in the sight of God. ^sirach-03-18
 
 19 * ^sirach-03-19
 
-20 For great is the power of the Lord; ^sirach-03-20
+20 For great is the power of the Lord;<br>by the humble he is glorified. ^sirach-03-20
 
-by the humble he is glorified.
+21 What is too sublime for you, do not seek;<br>do not reach into things that are hidden from you. ^sirach-03-21
 
-21 What is too sublime for you, do not seek; ^sirach-03-21
+22 What is committed to you, pay heed to;<br>what is hidden is not your concern. ^sirach-03-22
 
-do not reach into things that are hidden from you.
+23 In matters that are beyond you do not meddle,<br>when you have been shown more than you can understand. ^sirach-03-23
 
-22 What is committed to you, pay heed to; ^sirach-03-22
-
-what is hidden is not your concern.
-
-23 In matters that are beyond you do not meddle, ^sirach-03-23
-
-when you have been shown more than you can understand.
-
-24 Indeed, many are the conceits of human beings; ^sirach-03-24
-
-evil imaginations lead them astray.
+24 Indeed, many are the conceits of human beings;<br>evil imaginations lead them astray. ^sirach-03-24
 
 ### Docility
 
-25 Without the pupil of the eye, light is missing; ^sirach-03-25
+25 Without the pupil of the eye, light is missing;<br>without knowledge, wisdom is missing. ^sirach-03-25
 
-without knowledge, wisdom is missing.
+26 A stubborn heart will fare badly in the end;<br>those who love danger will perish in it. ^sirach-03-26
 
-26 A stubborn heart will fare badly in the end; ^sirach-03-26
+27 A stubborn heart will have many a hurt;<br>adding sin to sin is madness. ^sirach-03-27
 
-those who love danger will perish in it.
+28 When the proud are afflicted, there is no cure;<br>for they are offshoots of an evil plant. ^sirach-03-28
 
-27 A stubborn heart will have many a hurt; ^sirach-03-27
-
-adding sin to sin is madness.
-
-28 When the proud are afflicted, there is no cure; ^sirach-03-28
-
-for they are offshoots of an evil plant.
-
-29 The mind of the wise appreciates proverbs, ^sirach-03-29
-
-and the ear that listens to wisdom rejoices.
+29 The mind of the wise appreciates proverbs,<br>and the ear that listens to wisdom rejoices. ^sirach-03-29
 
 ### Alms for the Poor
 
-30 As water quenches a flaming fire, ^sirach-03-30
+30 As water quenches a flaming fire,<br>so [[almsgiving]] atones for sins. ^sirach-03-30
 
-so [[almsgiving]] atones for sins.
-
-31 The kindness people have done crosses their paths later on; ^sirach-03-31
-
-should they stumble, they will find support.
+31 The kindness people have done crosses their paths later on;<br>should they stumble, they will find support. ^sirach-03-31
 
 \* (3:1] – [16) Besides the virtues that must characterize our conduct toward God, special duties are enjoined, such as honor and respect toward parents, with corresponding blessings (vv. [1] – [9]). By showing such respect especially to old and infirm parents (vv. [10] – [13]), the sins of children are pardoned (vv. [14] – [15]). Failure to honor father and mother is blasphemy and merits a curse from God (v. [16]). Cf. ([[exodus-20|Ex 20]]:12]; [Eph 6:2] – [3].
 

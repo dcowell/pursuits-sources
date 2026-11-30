@@ -54,19 +54,19 @@ description: esther-chapter 3
 
 ## CHAPTER B
 
-13a. This is a copy of the letter: “The great King Ahasuerus writes to the satraps of the hundred and twenty-seven provinces from India to Ethiopia, and the governors subordinate to them, as follows: ^esther-03-13a
+13a. This is a copy of the letter: “The great King Ahasuerus writes to the satraps of the hundred and twenty-seven provinces from India to Ethiopia, and the governors subordinate to them, as follows:
 
-13b. When I came to rule many peoples and to hold sway over the whole world, not being carried away by a sense of my own authority but always acting fairly and with mildness, I determined to provide for my subjects a life of lasting tranquility; and, by making my kingdom civilized and safe for travel to its farthest borders, to restore the peace desired by all people. ^esther-03-13b
+13b. When I came to rule many peoples and to hold sway over the whole world, not being carried away by a sense of my own authority but always acting fairly and with mildness, I determined to provide for my subjects a life of lasting tranquility; and, by making my kingdom civilized and safe for travel to its farthest borders, to restore the peace desired by all people.
 
-13c When I consulted my counselors as to how this might be accomplished, Haman, who excels among us in discretion, who is outstanding for constant good will and steadfast loyalty, and who has gained a place in the kingdom second only to me, ^esther-03-13c
+13c When I consulted my counselors as to how this might be accomplished, Haman, who excels among us in discretion, who is outstanding for constant good will and steadfast loyalty, and who has gained a place in the kingdom second only to me,
 
-13d. brought it to our attention that, mixed among all the nations throughout the world, there is one people of ill will, which by its laws is opposed to every other people and continually disregards the decrees of kings, so that the unity of empire blamelessly designed by us cannot be established. ^esther-03-13d
+13d. brought it to our attention that, mixed among all the nations throughout the world, there is one people of ill will, which by its laws is opposed to every other people and continually disregards the decrees of kings, so that the unity of empire blamelessly designed by us cannot be established.
 
-13e. “Having noted, therefore, that this nation, and it alone, is continually at variance with all people, lives by divergent and alien laws, is inimical to our government, and does all the harm it can to undermine the stability of the kingdom, ^esther-03-13e
+13e. “Having noted, therefore, that this nation, and it alone, is continually at variance with all people, lives by divergent and alien laws, is inimical to our government, and does all the harm it can to undermine the stability of the kingdom,
 
-13f. we hereby decree that all those who are indicated to you in the letters of Haman, who is in charge of the administration and is a second father to us, shall, together with their wives and children, be utterly destroyed by the swords of their enemies, without any pity or mercy, on the fourteenth day of the twelfth month, Adar, of the current year; ^esther-03-13f
+13f. we hereby decree that all those who are indicated to you in the letters of Haman, who is in charge of the administration and is a second father to us, shall, together with their wives and children, be utterly destroyed by the swords of their enemies, without any pity or mercy, on the fourteenth day of the twelfth month, Adar, of the current year;
 
-13g. so that when these people, whose present ill will is of long standing, have gone down into Hades by a violent death on a single day, they may leave our government completely stable and undisturbed for the future.” ^esther-03-13g
+13g. so that when these people, whose present ill will is of long standing, have gone down into Hades by a violent death on a single day, they may leave our government completely stable and undisturbed for the future.”
 
 \* (3:13f) Fourteenth day: only the Greek text here names the fourteenth of Adar as the day set aside for the destruction of the Jews. The Hebrew text consistently gives the date as the thirteenth of Adar (e.g., [3:13]) as does Greek addition [8:12u]; see note on [9:17] – [19].
 

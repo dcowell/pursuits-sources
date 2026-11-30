@@ -46,9 +46,7 @@ description: 2 Kings, Chapter 2
 
 11 As they walked on still conversing, a fiery chariot and fiery horses came between the two of them, and Elijah went up to heaven in a whirlwind, ^2-kings-02-11
 
-12 and Elisha saw it happen. He cried out, “My father! my father! Israel’s chariot and steeds!” Then he saw him no longer. ^2-kings-02-12
-
-He gripped his own garment, tore it into two pieces,
+12 and Elisha saw it happen. He cried out, “My father! my father! Israel’s chariot and steeds!” Then he saw him no longer.<br>He gripped his own garment, tore it into two pieces, ^2-kings-02-12
 
 13 and picked up the mantle which had fallen from Elijah. Then he went back and stood at the bank of the Jordan. ^2-kings-02-13
 

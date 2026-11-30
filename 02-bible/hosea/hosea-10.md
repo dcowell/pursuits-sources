@@ -22,139 +22,37 @@ description: Hosea, Chapter 10
 
 ### Destruction of Idolatrous Cultic Objects
 
-1 Israel is a luxuriant vine ^hosea-10-1
+1 Israel is a luxuriant vine<br>whose fruit matches its growth.<br>The more abundant his fruit,<br>the more altars he built;<br>The more productive his land,<br>the more sacred pillars he set up. ^hosea-10-1
 
-whose fruit matches its growth.
+2 Their heart is false!<br>Now they will pay for their guilt:<br>God will break down their altars<br>and destroy their sacred pillars. ^hosea-10-2
 
-The more abundant his fruit,
+3 For now they will say,<br>“We have no king!<br>Since we do not fear the LORD,<br>the king—what could he do for us?” ^hosea-10-3
 
-the more altars he built;
+4 They make promises,<br>swear false oaths, and make covenants,<br>While lawsuits sprout<br>like poisonous weeds in the furrows of a field! ^hosea-10-4
 
-The more productive his land,
+5 The inhabitants of Samaria are afraid<br>for the calf of Beth-aven;<br>Its people mourn for it<br>and its idolatrous priests wail over it,<br>—over its glory which has departed from it. ^hosea-10-5
 
-the more sacred pillars he set up.
+6 It too will be carried to Assyria,<br>as an offering to the great king.<br>Ephraim will be put to shame,<br>Israel will be shamed by his schemes. ^hosea-10-6
 
-2 Their heart is false! ^hosea-10-2
+7 Samaria and her king will disappear,<br>like a twig upon the waters. ^hosea-10-7
 
-Now they will pay for their guilt:
-
-God will break down their altars
-
-and destroy their sacred pillars.
-
-3 For now they will say, ^hosea-10-3
-
-“We have no king!
-
-Since we do not fear the LORD,
-
-the king—what could he do for us?”
-
-4 They make promises, ^hosea-10-4
-
-swear false oaths, and make covenants,
-
-While lawsuits sprout
-
-like poisonous weeds in the furrows of a field!
-
-5 The inhabitants of Samaria are afraid ^hosea-10-5
-
-for the calf of Beth-aven;
-
-Its people mourn for it
-
-and its idolatrous priests wail over it,
-
-—over its glory which has departed from it.
-
-6 It too will be carried to Assyria, ^hosea-10-6
-
-as an offering to the great king.
-
-Ephraim will be put to shame,
-
-Israel will be shamed by his schemes.
-
-7 Samaria and her king will disappear, ^hosea-10-7
-
-like a twig upon the waters.
-
-8 The high places of Aven will be destroyed, ^hosea-10-8
-
-the sin of Israel;
-
-thorns and thistles will overgrow their altars.
-
-Then they will cry out to the mountains, “Cover us!”
-
-and to the hills, “Fall upon us!”
+8 The high places of Aven will be destroyed,<br>the sin of Israel;<br>thorns and thistles will overgrow their altars.<br>Then they will cry out to the mountains, “Cover us!”<br>and to the hills, “Fall upon us!” ^hosea-10-8
 
 ### War Because of Israel’s Wickedness
 
-9 Since the days of Gibeah ^hosea-10-9
+9 Since the days of Gibeah<br>you have sinned, Israel.<br>There they took their stand;<br>will war not reach them in Gibeah?<br>Against a perverse people ^hosea-10-9
 
-you have sinned, Israel.
+10 I came and I chastised them;<br>Peoples will be gathered against them<br>when I bind them to their two crimes. ^hosea-10-10
 
-There they took their stand;
+11 Ephraim was a trained heifer,<br>that loved to thresh;<br>I myself laid a yoke<br>upon her beautiful neck;<br>I will make Ephraim break ground, Judah must plow,<br>Jacob must harrow for himself: ^hosea-10-11
 
-will war not reach them in Gibeah?
+12 “Sow for yourselves justice,<br>reap the reward of loyalty;<br>Break up for yourselves a new field,<br>for it is time to seek the LORD,<br>till he comes and rains justice upon you.” ^hosea-10-12
 
-Against a perverse people
+13 But you have plowed wickedness,<br>reaped perversity,<br>and eaten the fruit of falsehood.<br>Because you have trusted in your own power,<br>and in your many warriors, ^hosea-10-13
 
-10 I came and I chastised them; ^hosea-10-10
+14 The clamor of war shall break out among your people<br>and all your fortresses shall be ravaged<br>As Salman ravaged Beth-arbel on the day of war,<br>smashing mothers along with their children. ^hosea-10-14
 
-Peoples will be gathered against them
-
-when I bind them to their two crimes.
-
-11 Ephraim was a trained heifer, ^hosea-10-11
-
-that loved to thresh;
-
-I myself laid a yoke
-
-upon her beautiful neck;
-
-I will make Ephraim break ground, Judah must plow,
-
-Jacob must harrow for himself:
-
-12 “Sow for yourselves justice, ^hosea-10-12
-
-reap the reward of loyalty;
-
-Break up for yourselves a new field,
-
-for it is time to seek the LORD,
-
-till he comes and rains justice upon you.”
-
-13 But you have plowed wickedness, ^hosea-10-13
-
-reaped perversity,
-
-and eaten the fruit of falsehood.
-
-Because you have trusted in your own power,
-
-and in your many warriors,
-
-14 The clamor of war shall break out among your people ^hosea-10-14
-
-and all your fortresses shall be ravaged
-
-As Salman ravaged Beth-arbel on the day of war,
-
-smashing mothers along with their children.
-
-15 So it will be done to you, Bethel, ^hosea-10-15
-
-because of your utter wickedness:
-
-At dawn the king of Israel
-
-will utterly disappear.
+15 So it will be done to you, Bethel,<br>because of your utter wickedness:<br>At dawn the king of Israel<br>will utterly disappear. ^hosea-10-15
 
 \* (10:1) Sacred pillars: see note on [3:4].
 

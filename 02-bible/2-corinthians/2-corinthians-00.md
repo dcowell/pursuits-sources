@@ -36,9 +36,9 @@ The principal divisions of the Second Letter to the Corinthians are the followin
 
 - I. Address ([[2-corinthians-01#^2-corinthians-01-1|1:1–11]])
 - II. The Crisis between Paul and the Corinthians ([[2-corinthians-01#^2-corinthians-01-12|1:12–7:16]])
-    - A. Past Relationships ([[2-corinthians-01#^2-corinthians-01-12|1:12–2:13]])
-    - B. Paul’s Ministry ([[2-corinthians-02#^2-corinthians-02-14|2:14–7:4]])
-    - C. Resolution of the Crisis ([[2-corinthians-07#^2-corinthians-07-5|7:5–16]])
+  - A. Past Relationships ([[2-corinthians-01#^2-corinthians-01-12|1:12–2:13]])
+  - B. Paul’s Ministry ([[2-corinthians-02#^2-corinthians-02-14|2:14–7:4]])
+  - C. Resolution of the Crisis ([[2-corinthians-07#^2-corinthians-07-5|7:5–16]])
 - III. The Collection for Jerusalem ([[2-corinthians-08#^2-corinthians-08-1|8:1–9:15]])
 - IV. Paul’s Defense of His Ministry ([[2-corinthians-10#^2-corinthians-10-1|10:1–13:10]])
 - V. Conclusion ([[2-corinthians-13#^2-corinthians-13-11|13:11–13]])

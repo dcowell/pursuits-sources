@@ -24,115 +24,47 @@ description: Wisdom, Chapter 13
 
 #### A. Nature Worship
 
-1 Foolish by nature were all who were in ignorance of God, ^wisdom-13-1
+1 Foolish by nature were all who were in ignorance of God,<br>and who from the good things seen did not succeed in knowing the one who is,<br>and from studying the works did not discern the artisan; ^wisdom-13-1
 
-and who from the good things seen did not succeed in knowing the one who is,
+2 Instead either fire, or wind, or the swift air,<br>or the circuit of the stars, or the mighty water,<br>or the luminaries of heaven, the governors of the world, they considered gods. ^wisdom-13-2
 
-and from studying the works did not discern the artisan;
+3 Now if out of joy in their beauty they thought them gods,<br>let them know how far more excellent is the Lord than these;<br>for the original source of beauty fashioned them. ^wisdom-13-3
 
-2 Instead either fire, or wind, or the swift air, ^wisdom-13-2
+4 Or if they were struck by their might and energy,<br>let them realize from these things how much more powerful is the one who made them. ^wisdom-13-4
 
-or the circuit of the stars, or the mighty water,
+5 For from the greatness and the beauty of created things<br>their original author, by analogy, is seen. ^wisdom-13-5
 
-or the luminaries of heaven, the governors of the world, they considered gods.
+6 But yet, for these the blame is less;<br>For they have gone astray perhaps,<br>though they seek God and wish to find him. ^wisdom-13-6
 
-3 Now if out of joy in their beauty they thought them gods, ^wisdom-13-3
-
-let them know how far more excellent is the Lord than these;
-
-for the original source of beauty fashioned them.
-
-4 Or if they were struck by their might and energy, ^wisdom-13-4
-
-let them realize from these things how much more powerful is the one who made them.
-
-5 For from the greatness and the beauty of created things ^wisdom-13-5
-
-their original author, by analogy, is seen.
-
-6 But yet, for these the blame is less; ^wisdom-13-6
-
-For they have gone astray perhaps,
-
-though they seek God and wish to find him.
-
-7 For they search busily among his works, ^wisdom-13-7
-
-but are distracted by what they see, because the things seen are fair.
+7 For they search busily among his works,<br>but are distracted by what they see, because the things seen are fair. ^wisdom-13-7
 
 8 But again, not even these are pardonable. ^wisdom-13-8
 
-9 For if they so far succeeded in knowledge ^wisdom-13-9
-
-that they could speculate about the world,
-
-how did they not more quickly find its Lord?
+9 For if they so far succeeded in knowledge<br>that they could speculate about the world,<br>how did they not more quickly find its Lord? ^wisdom-13-9
 
 #### B. Idolatry
 
-10 But wretched are they, and in dead things are their hopes, ^wisdom-13-10
-
-who termed gods things made by human hands:
-
-Gold and silver, the product of art, and images of beasts,
-
-or useless stone, the work of an ancient hand.
+10 But wretched are they, and in dead things are their hopes,<br>who termed gods things made by human hands:<br>Gold and silver, the product of art, and images of beasts,<br>or useless stone, the work of an ancient hand. ^wisdom-13-10
 
 ### The Carpenter and Wooden Idols
 
-11 A carpenter may cut down a suitable tree ^wisdom-13-11
+11 A carpenter may cut down a suitable tree<br>and skillfully scrape off all its bark,<br>And deftly plying his art<br>produce something fit for daily use, ^wisdom-13-11
 
-and skillfully scrape off all its bark,
+12 And use the scraps from his handiwork<br>in preparing his food, and have his fill; ^wisdom-13-12
 
-And deftly plying his art
+13 Then the good-for-nothing refuse from these remnants,<br>crooked wood grown full of knots,<br>he takes and carves to occupy his spare time.<br>This wood he models with mindless skill,<br>and patterns it on the image of a human being ^wisdom-13-13
 
-produce something fit for daily use,
+14 or makes it resemble some worthless beast.<br>When he has daubed it with red and crimsoned its surface with red stain,<br>and daubed over every blemish in it, ^wisdom-13-14
 
-12 And use the scraps from his handiwork ^wisdom-13-12
+15 He makes a fitting shrine for it<br>and puts it on the wall, fastening it with a nail. ^wisdom-13-15
 
-in preparing his food, and have his fill;
+16 Thus he provides for it lest it fall down,<br>knowing that it cannot help itself;<br>for, truly, it is an image and needs help. ^wisdom-13-16
 
-13 Then the good-for-nothing refuse from these remnants, ^wisdom-13-13
+17 But when he prays about his goods or marriage or children,<br>he is not ashamed to address the thing without a soul.<br>For vigor he invokes the powerless; ^wisdom-13-17
 
-crooked wood grown full of knots,
+18 for life he entreats the dead;<br>For aid he beseeches the wholly incompetent;<br>for travel, something that cannot even walk; ^wisdom-13-18
 
-he takes and carves to occupy his spare time.
-
-This wood he models with mindless skill,
-
-and patterns it on the image of a human being
-
-14 or makes it resemble some worthless beast. ^wisdom-13-14
-
-When he has daubed it with red and crimsoned its surface with red stain,
-
-and daubed over every blemish in it,
-
-15 He makes a fitting shrine for it ^wisdom-13-15
-
-and puts it on the wall, fastening it with a nail.
-
-16 Thus he provides for it lest it fall down, ^wisdom-13-16
-
-knowing that it cannot help itself;
-
-for, truly, it is an image and needs help.
-
-17 But when he prays about his goods or marriage or children, ^wisdom-13-17
-
-he is not ashamed to address the thing without a soul.
-
-For vigor he invokes the powerless;
-
-18 for life he entreats the dead; ^wisdom-13-18
-
-For aid he beseeches the wholly incompetent;
-
-for travel, something that cannot even walk;
-
-19 For profit in business and success with his hands ^wisdom-13-19
-
-he asks power of a thing with hands utterly powerless.
+19 For profit in business and success with his hands<br>he asks power of a thing with hands utterly powerless. ^wisdom-13-19
 
 \* (13:1] – [9) The author holds a relatively benign view of the efforts of the philosophers to come to know God from various natural phenomena. This is not a question of proving the existence of God in scholastic style. The author thinks that the beauty and might of the world should have pointed by analogy (v. [5]) to the Maker. Instead, those “in ignorance of God” remained fixed on the elements (v. [2], three named, along with the stars). His Greek counterparts are not totally blameless; they should have gone further and acknowledged the creator of nature’s wonders (vv. [4] – [5]). Cf. ([[romans-01|Rom 1]]:18] – [23]; ([[acts-of-the-apostles-17|Acts 17]]:27] – [28].
 

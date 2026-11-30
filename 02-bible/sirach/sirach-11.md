@@ -20,161 +20,77 @@ description: sirach-chapter 11
 
 ## Chapter 11
 
-1 The wisdom of the poor lifts their head high ^sirach-11-1
+1 The wisdom of the poor lifts their head high<br>and sets them among princes. ^sirach-11-1
 
-and sets them among princes.
+2 Do not praise anyone for good looks;<br>or despise anyone because of appearance. ^sirach-11-2
 
-2 Do not praise anyone for good looks; ^sirach-11-2
+3 The bee is least among winged creatures,<br>but it reaps the choicest of harvests. ^sirach-11-3
 
-or despise anyone because of appearance.
+4 Do not mock the one who wears only a loin-cloth,<br>or scoff at a person’s bitter day.<br>For strange are the deeds of the LORD,<br>hidden from mortals his work. ^sirach-11-4
 
-3 The bee is least among winged creatures, ^sirach-11-3
+5 Many are the oppressed who rise to the throne;<br>some that none would consider wear a crown. ^sirach-11-5
 
-but it reaps the choicest of harvests.
-
-4 Do not mock the one who wears only a loin-cloth, ^sirach-11-4
-
-or scoff at a person’s bitter day.
-
-For strange are the deeds of the LORD,
-
-hidden from mortals his work.
-
-5 Many are the oppressed who rise to the throne; ^sirach-11-5
-
-some that none would consider wear a crown.
-
-6 Many are the exalted who fall into utter disgrace, ^sirach-11-6
-
-many the honored who are given into the power of the few.
+6 Many are the exalted who fall into utter disgrace,<br>many the honored who are given into the power of the few. ^sirach-11-6
 
 ### Moderation and Patience
 
-7 Before investigating, do not find fault; ^sirach-11-7
+7 Before investigating, do not find fault;<br>examine first, then criticize. ^sirach-11-7
 
-examine first, then criticize.
+8 Before listening, do not say a word,<br>interrupt no one in the midst of speaking. ^sirach-11-8
 
-8 Before listening, do not say a word, ^sirach-11-8
+9 Do not dispute about what is not your concern;<br>in the quarrels of the arrogant do not take part. ^sirach-11-9
 
-interrupt no one in the midst of speaking.
+10 My son, why increase your anxiety,<br>since whoever is greedy for wealth will not be blameless?<br>Even if you chase after it, you will never overtake it;<br>and by fleeing you will not escape. ^sirach-11-10
 
-9 Do not dispute about what is not your concern; ^sirach-11-9
+11 One may work and struggle and drive,<br>and fall short all the same. ^sirach-11-11
 
-in the quarrels of the arrogant do not take part.
+12 Others go their way broken-down drifters,<br>with little strength and great misery—<br>Yet the eye of the LORD looks favorably upon them,<br>shaking them free of the stinking mire. ^sirach-11-12
 
-10 My son, why increase your anxiety, ^sirach-11-10
+13 He lifts up their heads and exalts them<br>to the amazement of the many. ^sirach-11-13
 
-since whoever is greedy for wealth will not be blameless?
-
-Even if you chase after it, you will never overtake it;
-
-and by fleeing you will not escape.
-
-11 One may work and struggle and drive, ^sirach-11-11
-
-and fall short all the same.
-
-12 Others go their way broken-down drifters, ^sirach-11-12
-
-with little strength and great misery—
-
-Yet the eye of the LORD looks favorably upon them,
-
-shaking them free of the stinking mire.
-
-13 He lifts up their heads and exalts them ^sirach-11-13
-
-to the amazement of the many.
-
-14 Good and evil, life and death, ^sirach-11-14
-
-poverty and riches—all are from the LORD.
+14 Good and evil, life and death,<br>poverty and riches—all are from the LORD. ^sirach-11-14
 
 15 * ^sirach-11-15
 
 16 * ^sirach-11-16
 
-17 The Lord’s gift remains with the devout; ^sirach-11-17
+17 The Lord’s gift remains with the devout;<br>his favor brings lasting success. ^sirach-11-17
 
-his favor brings lasting success.
+18 Some become rich through a miser’s life,<br>and this is their allotted reward: ^sirach-11-18
 
-18 Some become rich through a miser’s life, ^sirach-11-18
+19 When they say: “I have found rest,<br>now I will feast on my goods,”<br>They do not know how long it will be<br>till they die and leave them to others. ^sirach-11-19
 
-and this is their allotted reward:
+20 My child, stand by your agreement and attend to it,<br>grow old while doing your work. ^sirach-11-20
 
-19 When they say: “I have found rest, ^sirach-11-19
+21 Do not marvel at the works of a sinner,<br>but trust in the LORD and wait for his light;<br>For it is easy in the eyes of the LORD<br>suddenly, in an instant, to make the poor rich. ^sirach-11-21
 
-now I will feast on my goods,”
+22 God’s blessing is the lot of the righteous,<br>and in due time their hope bears fruit. ^sirach-11-22
 
-They do not know how long it will be
+23 Do not say: “What do I need?<br>What further benefits can be mine?” ^sirach-11-23
 
-till they die and leave them to others.
+24 Do not say: “I am self-sufficient.<br>What harm can come to me now?” ^sirach-11-24
 
-20 My child, stand by your agreement and attend to it, ^sirach-11-20
+25 The day of prosperity makes one forget adversity;<br>the day of adversity makes one forget prosperity. ^sirach-11-25
 
-grow old while doing your work.
+26 For it is easy for the Lord on the day of death<br>to repay mortals according to their conduct. ^sirach-11-26
 
-21 Do not marvel at the works of a sinner, ^sirach-11-21
+27 A time of affliction brings forgetfulness of past delights;<br>at the end of life one’s deeds are revealed. ^sirach-11-27
 
-but trust in the LORD and wait for his light;
-
-For it is easy in the eyes of the LORD
-
-suddenly, in an instant, to make the poor rich.
-
-22 God’s blessing is the lot of the righteous, ^sirach-11-22
-
-and in due time their hope bears fruit.
-
-23 Do not say: “What do I need? ^sirach-11-23
-
-What further benefits can be mine?”
-
-24 Do not say: “I am self-sufficient. ^sirach-11-24
-
-What harm can come to me now?”
-
-25 The day of prosperity makes one forget adversity; ^sirach-11-25
-
-the day of adversity makes one forget prosperity.
-
-26 For it is easy for the Lord on the day of death ^sirach-11-26
-
-to repay mortals according to their conduct.
-
-27 A time of affliction brings forgetfulness of past delights; ^sirach-11-27
-
-at the end of life one’s deeds are revealed.
-
-28 Call none happy before death, ^sirach-11-28
-
-for how they end, they are known.
+28 Call none happy before death,<br>for how they end, they are known. ^sirach-11-28
 
 ### Care in Choosing Friends
 
-29 Not everyone should be brought into your house, ^sirach-11-29
+29 Not everyone should be brought into your house,<br>for many are the snares of the crafty. ^sirach-11-29
 
-for many are the snares of the crafty.
+30 Like a decoy partridge in a cage, so is the heart of the proud,<br>and like a spy they will pick out the weak spots. ^sirach-11-30
 
-30 Like a decoy partridge in a cage, so is the heart of the proud, ^sirach-11-30
+31 For they lie in wait to turn good into evil,<br>and to praiseworthy deeds they attach blame. ^sirach-11-31
 
-and like a spy they will pick out the weak spots.
+32 One spark kindles many coals;<br>a sinner lies in wait for blood. ^sirach-11-32
 
-31 For they lie in wait to turn good into evil, ^sirach-11-31
+33 Beware of scoundrels, for they breed only evil,<br>and they may give you a lasting stain. ^sirach-11-33
 
-and to praiseworthy deeds they attach blame.
-
-32 One spark kindles many coals; ^sirach-11-32
-
-a sinner lies in wait for blood.
-
-33 Beware of scoundrels, for they breed only evil, ^sirach-11-33
-
-and they may give you a lasting stain.
-
-34 Admit strangers into your home, and they will stir up trouble ^sirach-11-34
-
-and make you a stranger to your own family.
+34 Admit strangers into your home, and they will stir up trouble<br>and make you a stranger to your own family. ^sirach-11-34
 
 \* (11:4) The implication is similar to [Eccl 7:13]; [8:17]: the mysterious work of God.
 

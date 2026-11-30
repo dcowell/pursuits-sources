@@ -20,117 +20,61 @@ description: Proverbs, Chapter 17
 
 ## Chapter 17
 
-1 Better a dry crust with quiet ^proverbs-17-1
+1 Better a dry crust with quiet<br>than a house full of feasting with strife. ^proverbs-17-1
 
-than a house full of feasting with strife.
+2 A wise servant will rule over an unworthy son,<br>and will share the inheritance of the children. ^proverbs-17-2
 
-2 A wise servant will rule over an unworthy son, ^proverbs-17-2
+3 The crucible for silver, and the furnace for gold,<br>but the tester of hearts is the LORD. ^proverbs-17-3
 
-and will share the inheritance of the children.
+4 The evildoer gives heed to wicked lips,<br>the liar, to a mischievous tongue. ^proverbs-17-4
 
-3 The crucible for silver, and the furnace for gold, ^proverbs-17-3
+5 Whoever mocks the poor reviles their Maker;<br>whoever rejoices in their misfortune will not go unpunished. ^proverbs-17-5
 
-but the tester of hearts is the LORD.
+6 Children’s children are the crown of the elderly,<br>and the glory of children is their parentage. ^proverbs-17-6
 
-4 The evildoer gives heed to wicked lips, ^proverbs-17-4
+7 Fine words ill fit a fool;<br>how much more lying lips, a noble! ^proverbs-17-7
 
-the liar, to a mischievous tongue.
+8 A bribe seems a charm to its user;<br>at every turn it brings success. ^proverbs-17-8
 
-5 Whoever mocks the poor reviles their Maker; ^proverbs-17-5
+9 Whoever overlooks an offense fosters friendship,<br>but whoever gossips about it separates friends. ^proverbs-17-9
 
-whoever rejoices in their misfortune will not go unpunished.
+10 A single reprimand does more for a discerning person<br>than a hundred lashes for a fool. ^proverbs-17-10
 
-6 Children’s children are the crown of the elderly, ^proverbs-17-6
+11 The wicked pursue only rebellion,<br>and a merciless messenger is sent against them. ^proverbs-17-11
 
-and the glory of children is their parentage.
+12 Face a bear robbed of her cubs,<br>but never fools in their folly! ^proverbs-17-12
 
-7 Fine words ill fit a fool; ^proverbs-17-7
+13 If you return evil for good,<br>evil will not depart from your house. ^proverbs-17-13
 
-how much more lying lips, a noble!
+14 The start of strife is like the opening of a dam;<br>check a quarrel before it bursts forth! ^proverbs-17-14
 
-8 A bribe seems a charm to its user; ^proverbs-17-8
+15 Whoever acquits the wicked, whoever condemns the just—<br>both are an abomination to the LORD. ^proverbs-17-15
 
-at every turn it brings success.
+16 Of what use is money in the hands of fools<br>when they have no heart to acquire wisdom? ^proverbs-17-16
 
-9 Whoever overlooks an offense fosters friendship, ^proverbs-17-9
+17 A friend is a friend at all times,<br>and a brother is born for the time of adversity. ^proverbs-17-17
 
-but whoever gossips about it separates friends.
+18 Those without sense give their hands in pledge,<br>becoming surety for their neighbors. ^proverbs-17-18
 
-10 A single reprimand does more for a discerning person ^proverbs-17-10
+19 Those who love an offense love a fight;<br>those who build their gate high court disaster. ^proverbs-17-19
 
-than a hundred lashes for a fool.
+20 The perverse in heart come to no good,<br>and the double-tongued fall into trouble. ^proverbs-17-20
 
-11 The wicked pursue only rebellion, ^proverbs-17-11
+21 Whoever conceives a fool has grief;<br>the father of a numskull has no joy. ^proverbs-17-21
 
-and a merciless messenger is sent against them.
+22 A joyful heart is the health of the body,<br>but a depressed spirit dries up the bones. ^proverbs-17-22
 
-12 Face a bear robbed of her cubs, ^proverbs-17-12
+23 A guilty person takes out a bribe from the pocket,<br>thus perverting the course of justice. ^proverbs-17-23
 
-but never fools in their folly!
+24 On the countenance of a discerning person is wisdom,<br>but the eyes of a fool are on the ends of the earth. ^proverbs-17-24
 
-13 If you return evil for good, ^proverbs-17-13
+25 A foolish son is vexation to his father,<br>and bitter sorrow to her who bore him. ^proverbs-17-25
 
-evil will not depart from your house.
+26 It is wrong to fine an innocent person,<br>but beyond reason to scourge nobles. ^proverbs-17-26
 
-14 The start of strife is like the opening of a dam; ^proverbs-17-14
+27 Those who spare their words are truly knowledgeable,<br>and those who are discreet are intelligent. ^proverbs-17-27
 
-check a quarrel before it bursts forth!
-
-15 Whoever acquits the wicked, whoever condemns the just— ^proverbs-17-15
-
-both are an abomination to the LORD.
-
-16 Of what use is money in the hands of fools ^proverbs-17-16
-
-when they have no heart to acquire wisdom?
-
-17 A friend is a friend at all times, ^proverbs-17-17
-
-and a brother is born for the time of adversity.
-
-18 Those without sense give their hands in pledge, ^proverbs-17-18
-
-becoming surety for their neighbors.
-
-19 Those who love an offense love a fight; ^proverbs-17-19
-
-those who build their gate high court disaster.
-
-20 The perverse in heart come to no good, ^proverbs-17-20
-
-and the double-tongued fall into trouble.
-
-21 Whoever conceives a fool has grief; ^proverbs-17-21
-
-the father of a numskull has no joy.
-
-22 A joyful heart is the health of the body, ^proverbs-17-22
-
-but a depressed spirit dries up the bones.
-
-23 A guilty person takes out a bribe from the pocket, ^proverbs-17-23
-
-thus perverting the course of justice.
-
-24 On the countenance of a discerning person is wisdom, ^proverbs-17-24
-
-but the eyes of a fool are on the ends of the earth.
-
-25 A foolish son is vexation to his father, ^proverbs-17-25
-
-and bitter sorrow to her who bore him.
-
-26 It is wrong to fine an innocent person, ^proverbs-17-26
-
-but beyond reason to scourge nobles.
-
-27 Those who spare their words are truly knowledgeable, ^proverbs-17-27
-
-and those who are discreet are intelligent.
-
-28 Even fools, keeping silent, are considered wise; ^proverbs-17-28
-
-if they keep their lips closed, intelligent.
+28 Even fools, keeping silent, are considered wise;<br>if they keep their lips closed, intelligent. ^proverbs-17-28
 
 \* (17:1) A “better than” saying, stating the circumstances when a dry crust is better than a banquet. Peace and fellowship give joy to a meal, not the richness of the food. For a similar thought, see [15:16] and [16:8].
 

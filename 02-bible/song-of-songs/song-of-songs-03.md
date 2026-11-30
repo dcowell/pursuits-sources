@@ -22,91 +22,29 @@ description: Song of Songs, Chapter 3
 
 ### Loss and Discovery
 
-1 W On my bed at night I sought him ^song-of-songs-03-1
+1 W On my bed at night I sought him<br>whom my soul loves—<br>I sought him but I did not find him. ^song-of-songs-03-1
 
-whom my soul loves—
+2 “Let me rise then and go about the city,<br>through the streets and squares;<br>Let me seek him whom my soul loves.”<br>I sought him but I did not find him. ^song-of-songs-03-2
 
-I sought him but I did not find him.
+3 The watchmen found me,<br>as they made their rounds in the city:<br>“Him whom my soul loves—have you seen him?” ^song-of-songs-03-3
 
-2 “Let me rise then and go about the city, ^song-of-songs-03-2
+4 Hardly had I left them<br>when I found him whom my soul loves.<br>I held him and would not let him go<br>until I had brought him to my mother’s house,<br>to the chamber of her who conceived me. ^song-of-songs-03-4
 
-through the streets and squares;
-
-Let me seek him whom my soul loves.”
-
-I sought him but I did not find him.
-
-3 The watchmen found me, ^song-of-songs-03-3
-
-as they made their rounds in the city:
-
-“Him whom my soul loves—have you seen him?”
-
-4 Hardly had I left them ^song-of-songs-03-4
-
-when I found him whom my soul loves.
-
-I held him and would not let him go
-
-until I had brought him to my mother’s house,
-
-to the chamber of her who conceived me.
-
-5 I adjure you, Daughters of Jerusalem, ^song-of-songs-03-5
-
-by the gazelles and the does of the field,
-
-Do not awaken or stir up love
-
-until it is ready.
+5 I adjure you, Daughters of Jerusalem,<br>by the gazelles and the does of the field,<br>Do not awaken or stir up love<br>until it is ready. ^song-of-songs-03-5
 
 ### Solomon’s Wedding Procession
 
-6 D Who is this coming up from the desert, ^song-of-songs-03-6
+6 D Who is this coming up from the desert,<br>like columns of smoke<br>Perfumed with myrrh and frankincense,<br>with all kinds of exotic powders? ^song-of-songs-03-6
 
-like columns of smoke
+7 See! it is the litter of Solomon;<br>sixty valiant men surround it,<br>of the valiant men of Israel: ^song-of-songs-03-7
 
-Perfumed with myrrh and frankincense,
+8 All of them expert with the sword,<br>skilled in battle,<br>Each with his sword at his side<br>against the terrors of the night. ^song-of-songs-03-8
 
-with all kinds of exotic powders?
+9 King Solomon made himself an enclosed litter<br>of wood from Lebanon. ^song-of-songs-03-9
 
-7 See! it is the litter of Solomon; ^song-of-songs-03-7
+10 He made its columns of silver,<br>its roof of gold,<br>Its seat of purple cloth,<br>its interior lovingly fitted.<br>Daughters of Jerusalem, ^song-of-songs-03-10
 
-sixty valiant men surround it,
-
-of the valiant men of Israel:
-
-8 All of them expert with the sword, ^song-of-songs-03-8
-
-skilled in battle,
-
-Each with his sword at his side
-
-against the terrors of the night.
-
-9 King Solomon made himself an enclosed litter ^song-of-songs-03-9
-
-of wood from Lebanon.
-
-10 He made its columns of silver, ^song-of-songs-03-10
-
-its roof of gold,
-
-Its seat of purple cloth,
-
-its interior lovingly fitted.
-
-Daughters of Jerusalem,
-
-11 go out ^song-of-songs-03-11
-
-and look upon King Solomon
-
-In the crown with which his mother has crowned him
-
-on the day of his marriage,
-
-on the day of the joy of his heart.
+11 go out<br>and look upon King Solomon<br>In the crown with which his mother has crowned him<br>on the day of his marriage,<br>on the day of the joy of his heart. ^song-of-songs-03-11
 
 \* (3:1] – [5) See the parallel in [5:2] – [8].
 

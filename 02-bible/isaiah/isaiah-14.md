@@ -30,137 +30,41 @@ description: Isaiah, Chapter 14
 
 3 On the day when the LORD gives you rest from your sorrow and turmoil, from the hard service with which you served, ^isaiah-14-3
 
-4 you will take up this taunt-song against the king of Babylon: ^isaiah-14-4
+4 you will take up this taunt-song against the king of Babylon:<br>How the oppressor has come to an end!<br>how the turmoil has ended! ^isaiah-14-4
 
-How the oppressor has come to an end!
+5 The LORD has broken the rod of the wicked,<br>the staff of the tyrants ^isaiah-14-5
 
-how the turmoil has ended!
+6 That struck the peoples in wrath<br>with relentless blows;<br>That ruled the nations in anger,<br>with boundless persecution. ^isaiah-14-6
 
-5 The LORD has broken the rod of the wicked, ^isaiah-14-5
+7 The whole earth rests peacefully,<br>song breaks forth; ^isaiah-14-7
 
-the staff of the tyrants
+8 The very cypresses rejoice over you,<br>the cedars of Lebanon:<br>“Now that you are laid to rest,<br>no one comes to cut us down.” ^isaiah-14-8
 
-6 That struck the peoples in wrath ^isaiah-14-6
+9 Below, Sheol is all astir<br>preparing for your coming;<br>Awakening the shades to greet you,<br>all the leaders of the earth;<br>Making all the kings of the nations<br>rise from their thrones. ^isaiah-14-9
 
-with relentless blows;
+10 All of them speak out<br>and say to you,<br>“You too have become weak like us,<br>you are just like us! ^isaiah-14-10
 
-That ruled the nations in anger,
+11 Down to Sheol your pomp is brought,<br>the sound of your harps.<br>Maggots are the couch beneath you,<br>worms your blanket.” ^isaiah-14-11
 
-with boundless persecution.
+12 How you have fallen from the heavens,<br>O Morning Star, son of the dawn!<br>How you have been cut down to the earth,<br>you who conquered nations! ^isaiah-14-12
 
-7 The whole earth rests peacefully, ^isaiah-14-7
+13 In your heart you said:<br>“I will scale the heavens;<br>Above the stars of God<br>I will set up my throne;<br>I will take my seat on the Mount of Assembly,<br>on the heights of Zaphon. ^isaiah-14-13
 
-song breaks forth;
+14 I will ascend above the tops of the clouds;<br>I will be like the Most High!” ^isaiah-14-14
 
-8 The very cypresses rejoice over you, ^isaiah-14-8
+15 No! Down to Sheol you will be brought<br>to the depths of the pit! ^isaiah-14-15
 
-the cedars of Lebanon:
+16 When they see you they will stare,<br>pondering over you:<br>“Is this the man who made the earth tremble,<br>who shook kingdoms? ^isaiah-14-16
 
-“Now that you are laid to rest,
+17 Who made the world a wilderness,<br>razed its cities,<br>and gave captives no release?” ^isaiah-14-17
 
-no one comes to cut us down.”
+18 All the kings of the nations lie in glory,<br>each in his own tomb; ^isaiah-14-18
 
-9 Below, Sheol is all astir ^isaiah-14-9
+19 But you are cast forth without burial,<br>like loathsome carrion,<br>Covered with the slain, with those struck by the sword,<br>a trampled corpse,<br>Going down to the very stones of the pit. ^isaiah-14-19
 
-preparing for your coming;
+20 You will never be together with them in the grave,<br>For you have ruined your land,<br>you have slain your people!<br>Let him never be named,<br>that offshoot of evil! ^isaiah-14-20
 
-Awakening the shades to greet you,
-
-all the leaders of the earth;
-
-Making all the kings of the nations
-
-rise from their thrones.
-
-10 All of them speak out ^isaiah-14-10
-
-and say to you,
-
-“You too have become weak like us,
-
-you are just like us!
-
-11 Down to Sheol your pomp is brought, ^isaiah-14-11
-
-the sound of your harps.
-
-Maggots are the couch beneath you,
-
-worms your blanket.”
-
-12 How you have fallen from the heavens, ^isaiah-14-12
-
-O Morning Star, son of the dawn!
-
-How you have been cut down to the earth,
-
-you who conquered nations!
-
-13 In your heart you said: ^isaiah-14-13
-
-“I will scale the heavens;
-
-Above the stars of God
-
-I will set up my throne;
-
-I will take my seat on the Mount of Assembly,
-
-on the heights of Zaphon.
-
-14 I will ascend above the tops of the clouds; ^isaiah-14-14
-
-I will be like the Most High!”
-
-15 No! Down to Sheol you will be brought ^isaiah-14-15
-
-to the depths of the pit!
-
-16 When they see you they will stare, ^isaiah-14-16
-
-pondering over you:
-
-“Is this the man who made the earth tremble,
-
-who shook kingdoms?
-
-17 Who made the world a wilderness, ^isaiah-14-17
-
-razed its cities,
-
-and gave captives no release?”
-
-18 All the kings of the nations lie in glory, ^isaiah-14-18
-
-each in his own tomb;
-
-19 But you are cast forth without burial, ^isaiah-14-19
-
-like loathsome carrion,
-
-Covered with the slain, with those struck by the sword,
-
-a trampled corpse,
-
-Going down to the very stones of the pit.
-
-20 You will never be together with them in the grave, ^isaiah-14-20
-
-For you have ruined your land,
-
-you have slain your people!
-
-Let him never be named,
-
-that offshoot of evil!
-
-21 Make ready to slaughter his sons ^isaiah-14-21
-
-for the guilt of their fathers;
-
-Lest they rise and possess the earth,
-
-and fill the breadth of the world with cities.
+21 Make ready to slaughter his sons<br>for the guilt of their fathers;<br>Lest they rise and possess the earth,<br>and fill the breadth of the world with cities. ^isaiah-14-21
 
 22 I will rise up against them, says the LORD of hosts, and cut off from Babylon name and remnant, progeny and offspring, says the LORD. ^isaiah-14-22
 
@@ -168,69 +72,25 @@ and fill the breadth of the world with cities.
 
 ### God’s Plan for Assyria
 
-24 The LORD of hosts has sworn: ^isaiah-14-24
+24 The LORD of hosts has sworn:<br>As I have resolved,<br>so shall it be;<br>As I have planned,<br>so shall it stand: ^isaiah-14-24
 
-As I have resolved,
+25 To break the Assyrian in my land<br>and trample him on my mountains;<br>Then his yoke shall be removed from them,<br>and his burden from their shoulder. ^isaiah-14-25
 
-so shall it be;
+26 This is the plan proposed for the whole earth,<br>and this the hand outstretched over all the nations. ^isaiah-14-26
 
-As I have planned,
-
-so shall it stand:
-
-25 To break the Assyrian in my land ^isaiah-14-25
-
-and trample him on my mountains;
-
-Then his yoke shall be removed from them,
-
-and his burden from their shoulder.
-
-26 This is the plan proposed for the whole earth, ^isaiah-14-26
-
-and this the hand outstretched over all the nations.
-
-27 The LORD of hosts has planned; ^isaiah-14-27
-
-who can thwart him?
-
-His hand is stretched out;
-
-who can turn it back?
+27 The LORD of hosts has planned;<br>who can thwart him?<br>His hand is stretched out;<br>who can turn it back? ^isaiah-14-27
 
 **Philistia.**
 
 28 In the year that King Ahaz died, there came this oracle: ^isaiah-14-28
 
-29 Do not rejoice, Philistia, not one of you, ^isaiah-14-29
+29 Do not rejoice, Philistia, not one of you,<br>that the rod which struck you is broken;<br>For out of the serpent’s root shall come an adder,<br>its offspring shall be a flying saraph. ^isaiah-14-29
 
-that the rod which struck you is broken;
+30 In my pastures the poor shall graze,<br>and the needy lie down in safety;<br>But I will kill your root with famine<br>that shall slay even your remnant. ^isaiah-14-30
 
-For out of the serpent’s root shall come an adder,
+31 Howl, O gate; cry out, O city!<br>Philistia, all of you melts away!<br>For there comes a smoke from the north,<br>without a straggler in its ranks. ^isaiah-14-31
 
-its offspring shall be a flying saraph.
-
-30 In my pastures the poor shall graze, ^isaiah-14-30
-
-and the needy lie down in safety;
-
-But I will kill your root with famine
-
-that shall slay even your remnant.
-
-31 Howl, O gate; cry out, O city! ^isaiah-14-31
-
-Philistia, all of you melts away!
-
-For there comes a smoke from the north,
-
-without a straggler in its ranks.
-
-32 What will one answer the messengers of the nations? ^isaiah-14-32
-
-“The LORD has established Zion,
-
-and in her the afflicted of his people find refuge.”
+32 What will one answer the messengers of the nations?<br>“The LORD has established Zion,<br>and in her the afflicted of his people find refuge.” ^isaiah-14-32
 
 \* (14:2) Possess them: Israel will make slaves of the nations who escort it back to its land.
 

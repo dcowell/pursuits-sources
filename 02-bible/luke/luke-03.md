@@ -28,21 +28,9 @@ description: Luke, Chapter 3
 
 3 He went throughout \[the\] whole region of the Jordan, proclaiming a baptism of repentance for the forgiveness of sins, ^luke-03-3
 
-4 as it is written in the book of the words of the prophet Isaiah: ^luke-03-4
+4 as it is written in the book of the words of the prophet Isaiah:<br>“A voice of one crying out in the desert:<br>‘Prepare the way of the Lord,<br>make straight his paths. ^luke-03-4
 
-“A voice of one crying out in the desert:
-
-‘Prepare the way of the Lord,
-
-make straight his paths.
-
-5 Every valley shall be filled ^luke-03-5
-
-and every mountain and hill shall be made low.
-
-The winding roads shall be made straight,
-
-and the rough ways made smooth,
+5 Every valley shall be filled<br>and every mountain and hill shall be made low.<br>The winding roads shall be made straight,<br>and the rough ways made smooth, ^luke-03-5
 
 6 and all flesh shall see the salvation of God.’” ^luke-03-6
 

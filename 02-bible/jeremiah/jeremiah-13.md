@@ -54,109 +54,35 @@ description: Jeremiah, Chapter 13
 
 ### A Last Warning
 
-15 Listen and give ear, do not be arrogant, ^jeremiah-13-15
+15 Listen and give ear, do not be arrogant,<br>for the LORD speaks. ^jeremiah-13-15
 
-for the LORD speaks.
+16 Give glory to the LORD, your God,<br>before he brings darkness;<br>Before your feet stumble<br>on mountains at twilight;<br>Before the light you look for turns to darkness,<br>changes into black clouds. ^jeremiah-13-16
 
-16 Give glory to the LORD, your God, ^jeremiah-13-16
-
-before he brings darkness;
-
-Before your feet stumble
-
-on mountains at twilight;
-
-Before the light you look for turns to darkness,
-
-changes into black clouds.
-
-17 If you do not listen to this in your pride, ^jeremiah-13-17
-
-I will weep many tears in secret;
-
-My eyes will run with tears
-
-for the LORD’s flock, led away to exile.
+17 If you do not listen to this in your pride,<br>I will weep many tears in secret;<br>My eyes will run with tears<br>for the LORD’s flock, led away to exile. ^jeremiah-13-17
 
 ### Exile
 
-18 Say to the king and to the queen mother: ^jeremiah-13-18
+18 Say to the king and to the queen mother:<br>come down from your throne;<br>From your heads<br>your splendid crowns will fall. ^jeremiah-13-18
 
-come down from your throne;
-
-From your heads
-
-your splendid crowns will fall.
-
-19 The cities of the Negeb are besieged, ^jeremiah-13-19
-
-with no one to relieve them;
-
-Judah is taken into exile—all of it—
-
-in total exile.
+19 The cities of the Negeb are besieged,<br>with no one to relieve them;<br>Judah is taken into exile—all of it—<br>in total exile. ^jeremiah-13-19
 
 ### Jerusalem’s Disgrace
 
-20 Lift up your eyes and see ^jeremiah-13-20
+20 Lift up your eyes and see<br>those coming in from the north.<br>Where is the flock entrusted to you,<br>your splendid sheep? ^jeremiah-13-20
 
-those coming in from the north.
+21 What will you say when rulers are appointed over you,<br>those you taught to be allies?<br>Will not pains seize you<br>like those of a woman giving birth? ^jeremiah-13-21
 
-Where is the flock entrusted to you,
+22 If you say to yourself:<br>“Why have these things happened to me?”<br>For your great guilt your skirts are stripped away<br>and you are violated. ^jeremiah-13-22
 
-your splendid sheep?
+23 Can Ethiopians change their skin,<br>leopards their spots?<br>As easily would you be able to do good,<br>accustomed to evil as you are. ^jeremiah-13-23
 
-21 What will you say when rulers are appointed over you, ^jeremiah-13-21
+24 I will scatter them like chaff that flies<br>on the desert wind. ^jeremiah-13-24
 
-those you taught to be allies?
+25 This is your lot, the portion I have measured out to you—<br>oracle of the LORD.<br>Because you have forgotten me,<br>and trusted in deception, ^jeremiah-13-25
 
-Will not pains seize you
+26 I now will strip away your skirts,<br>so that your shame is visible. ^jeremiah-13-26
 
-like those of a woman giving birth?
-
-22 If you say to yourself: ^jeremiah-13-22
-
-“Why have these things happened to me?”
-
-For your great guilt your skirts are stripped away
-
-and you are violated.
-
-23 Can Ethiopians change their skin, ^jeremiah-13-23
-
-leopards their spots?
-
-As easily would you be able to do good,
-
-accustomed to evil as you are.
-
-24 I will scatter them like chaff that flies ^jeremiah-13-24
-
-on the desert wind.
-
-25 This is your lot, the portion I have measured out to you— ^jeremiah-13-25
-
-oracle of the LORD.
-
-Because you have forgotten me,
-
-and trusted in deception,
-
-26 I now will strip away your skirts, ^jeremiah-13-26
-
-so that your shame is visible.
-
-27 Your adulteries, your neighings, ^jeremiah-13-27
-
-your shameless prostitutions:
-
-On the hills, in the fields
-
-I see your detestable crimes.
-
-Woe to you, Jerusalem! How long will it be
-
-before you are clean?
+27 Your adulteries, your neighings,<br>your shameless prostitutions:<br>On the hills, in the fields<br>I see your detestable crimes.<br>Woe to you, Jerusalem! How long will it be<br>before you are clean? ^jeremiah-13-27
 
 \* (13:1] – [11) In this symbolic action, Jeremiah probably went to the village and spring of Parah, two and a half miles northeast of Anathoth, whose name closely resembled the Hebrew name of the river Euphrates (*Perath*), in order to dramatize the religious corruption of Judah at the hands of the Babylonians.
 

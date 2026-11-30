@@ -84,89 +84,35 @@ description: Daniel, Chapter 3
 
 30 Your commandments we have not heeded or observed, nor have we done as you ordered us for our good. ^daniel-03-30
 
-31 Therefore all you have brought upon us, ^daniel-03-31
+31 Therefore all you have brought upon us,<br>all you have done to us,<br>you have done by a proper judgment. ^daniel-03-31
 
-all you have done to us,
+32 You have handed us over to our enemies,<br>lawless and hateful rebels;<br>to an unjust king, the worst in all the world. ^daniel-03-32
 
-you have done by a proper judgment.
+33 Now we cannot open our mouths;<br>shame and reproach have come upon us,<br>your servants, who revere you. ^daniel-03-33
 
-32 You have handed us over to our enemies, ^daniel-03-32
+34 For your name’s sake, do not deliver us up forever,<br>or make void your covenant. ^daniel-03-34
 
-lawless and hateful rebels;
+35 Do not take away your mercy from us,<br>for the sake of [[abraham|Abraham]], your beloved,<br>Isaac your servant, and Israel your holy one, ^daniel-03-35
 
-to an unjust king, the worst in all the world.
+36 To whom you promised to multiply their offspring<br>like the stars of heaven,<br>or the sand on the shore of the sea. ^daniel-03-36
 
-33 Now we cannot open our mouths; ^daniel-03-33
+37 For we are reduced, O Lord, beyond any other nation,<br>brought low everywhere in the world this day<br>because of our sins. ^daniel-03-37
 
-shame and reproach have come upon us,
+38 We have in our day no prince, prophet, or leader,<br>no burnt offering, sacrifice, oblation, or incense,<br>no place to offer first fruits, to find favor with you. ^daniel-03-38
 
-your servants, who revere you.
+39 But with contrite heart and humble spirit<br>let us be received;<br>As though it were burnt offerings of rams and bulls,<br>or tens of thousands of fat lambs, ^daniel-03-39
 
-34 For your name’s sake, do not deliver us up forever, ^daniel-03-34
+40 So let our sacrifice be in your presence today<br>and find favor before you;<br>for those who trust in you cannot be put to shame. ^daniel-03-40
 
-or make void your covenant.
-
-35 Do not take away your mercy from us, ^daniel-03-35
-
-for the sake of [[abraham|Abraham]], your beloved,
-
-Isaac your servant, and Israel your holy one,
-
-36 To whom you promised to multiply their offspring ^daniel-03-36
-
-like the stars of heaven,
-
-or the sand on the shore of the sea.
-
-37 For we are reduced, O Lord, beyond any other nation, ^daniel-03-37
-
-brought low everywhere in the world this day
-
-because of our sins.
-
-38 We have in our day no prince, prophet, or leader, ^daniel-03-38
-
-no burnt offering, sacrifice, oblation, or incense,
-
-no place to offer first fruits, to find favor with you.
-
-39 But with contrite heart and humble spirit ^daniel-03-39
-
-let us be received;
-
-As though it were burnt offerings of rams and bulls,
-
-or tens of thousands of fat lambs,
-
-40 So let our sacrifice be in your presence today ^daniel-03-40
-
-and find favor before you;
-
-for those who trust in you cannot be put to shame.
-
-41 And now we follow you with our whole heart, ^daniel-03-41
-
-we fear you and we seek your face.
-
-Do not put us to shame,
+41 And now we follow you with our whole heart,<br>we fear you and we seek your face.<br>Do not put us to shame, ^daniel-03-41
 
 42 but deal with us in your kindness and great mercy. ^daniel-03-42
 
-43 Deliver us in accord with your wonders, ^daniel-03-43
+43 Deliver us in accord with your wonders,<br>and bring glory to your name, O Lord: ^daniel-03-43
 
-and bring glory to your name, O Lord:
+44 Let all those be put to shame<br>who inflict evils on your servants;<br>Let them be shamed and powerless,<br>and their strength broken; ^daniel-03-44
 
-44 Let all those be put to shame ^daniel-03-44
-
-who inflict evils on your servants;
-
-Let them be shamed and powerless,
-
-and their strength broken;
-
-45 Let them know that you alone are the Lord God, ^daniel-03-45
-
-glorious over the whole world.”
+45 Let them know that you alone are the Lord God,<br>glorious over the whole world.” ^daniel-03-45
 
 46 Now the king’s servants who had thrown them in continued to stoke the furnace with naphtha, pitch, tow, and brush. ^daniel-03-46
 
@@ -180,177 +126,83 @@ glorious over the whole world.”
 
 51 Then these three in the furnace with one voice sang, glorifying and blessing God: ^daniel-03-51
 
-52 “Blessed are you, O Lord, the God of our ancestors, ^daniel-03-52
+52 “Blessed are you, O Lord, the God of our ancestors,<br>praiseworthy and exalted above all forever;<br>And blessed is your holy and glorious name,<br>praiseworthy and exalted above all for all ages. ^daniel-03-52
 
-praiseworthy and exalted above all forever;
+53 Blessed are you in the temple of your holy glory,<br>praiseworthy and glorious above all forever. ^daniel-03-53
 
-And blessed is your holy and glorious name,
+54 Blessed are you on the throne of your kingdom,<br>praiseworthy and exalted above all forever. ^daniel-03-54
 
-praiseworthy and exalted above all for all ages.
+55 Blessed are you who look into the depths<br>from your throne upon the cherubim,<br>praiseworthy and exalted above all forever. ^daniel-03-55
 
-53 Blessed are you in the temple of your holy glory, ^daniel-03-53
+56 Blessed are you in the firmament of heaven,<br>praiseworthy and glorious forever. ^daniel-03-56
 
-praiseworthy and glorious above all forever.
+57 Bless the Lord, all you works of the Lord,<br>praise and exalt him above all forever. ^daniel-03-57
 
-54 Blessed are you on the throne of your kingdom, ^daniel-03-54
+58 Angels of the Lord, bless the Lord,<br>praise and exalt him above all forever. ^daniel-03-58
 
-praiseworthy and exalted above all forever.
+59 You heavens, bless the Lord,<br>praise and exalt him above all forever. ^daniel-03-59
 
-55 Blessed are you who look into the depths ^daniel-03-55
+60 All you waters above the heavens, bless the Lord,<br>praise and exalt him above all forever. ^daniel-03-60
 
-from your throne upon the cherubim,
+61 All you powers, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-61
 
-praiseworthy and exalted above all forever.
+62 Sun and moon, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-62
 
-56 Blessed are you in the firmament of heaven, ^daniel-03-56
+63 Stars of heaven, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-63
 
-praiseworthy and glorious forever.
+64 Every shower and dew, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-64
 
-57 Bless the Lord, all you works of the Lord, ^daniel-03-57
+65 All you winds, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-65
 
-praise and exalt him above all forever.
+66 Fire and heat, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-66
 
-58 Angels of the Lord, bless the Lord, ^daniel-03-58
+67 Cold and chill, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-67
 
-praise and exalt him above all forever.
+68 Dew and rain, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-68
 
-59 You heavens, bless the Lord, ^daniel-03-59
+69 Frost and chill, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-69
 
-praise and exalt him above all forever.
+70 Hoarfrost and snow, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-70
 
-60 All you waters above the heavens, bless the Lord, ^daniel-03-60
+71 Nights and days, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-71
 
-praise and exalt him above all forever.
+72 Light and darkness, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-72
 
-61 All you powers, bless the Lord; ^daniel-03-61
+73 Lightnings and clouds, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-73
 
-praise and exalt him above all forever.
+74 Let the earth bless the Lord,<br>praise and exalt him above all forever. ^daniel-03-74
 
-62 Sun and moon, bless the Lord; ^daniel-03-62
+75 Mountains and hills, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-75
 
-praise and exalt him above all forever.
+76 Everything growing on earth, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-76
 
-63 Stars of heaven, bless the Lord; ^daniel-03-63
+77 You springs, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-77
 
-praise and exalt him above all forever.
+78 Seas and rivers, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-78
 
-64 Every shower and dew, bless the Lord; ^daniel-03-64
+79 You sea monsters and all water creatures, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-79
 
-praise and exalt him above all forever.
+80 All you birds of the air, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-80
 
-65 All you winds, bless the Lord; ^daniel-03-65
+81 All you beasts, wild and tame, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-81
 
-praise and exalt him above all forever.
+82 All you mortals, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-82
 
-66 Fire and heat, bless the Lord; ^daniel-03-66
+83 O Israel, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-83
 
-praise and exalt him above all forever.
+84 Priests of the Lord, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-84
 
-67 Cold and chill, bless the Lord; ^daniel-03-67
+85 Servants of the Lord, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-85
 
-praise and exalt him above all forever.
+86 Spirits and souls of the just, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-86
 
-68 Dew and rain, bless the Lord; ^daniel-03-68
+87 Holy and humble of heart, bless the Lord;<br>praise and exalt him above all forever. ^daniel-03-87
 
-praise and exalt him above all forever.
+88 Hananiah, Azariah, Mishael, bless the Lord;<br>praise and exalt him above all forever.<br>For he has delivered us from Sheol,<br>and saved us from the power of death;<br>He has freed us from the raging flame<br>and delivered us from the fire. ^daniel-03-88
 
-69 Frost and chill, bless the Lord; ^daniel-03-69
+89 Give thanks to the Lord, who is good,<br>whose mercy endures forever. ^daniel-03-89
 
-praise and exalt him above all forever.
-
-70 Hoarfrost and snow, bless the Lord; ^daniel-03-70
-
-praise and exalt him above all forever.
-
-71 Nights and days, bless the Lord; ^daniel-03-71
-
-praise and exalt him above all forever.
-
-72 Light and darkness, bless the Lord; ^daniel-03-72
-
-praise and exalt him above all forever.
-
-73 Lightnings and clouds, bless the Lord; ^daniel-03-73
-
-praise and exalt him above all forever.
-
-74 Let the earth bless the Lord, ^daniel-03-74
-
-praise and exalt him above all forever.
-
-75 Mountains and hills, bless the Lord; ^daniel-03-75
-
-praise and exalt him above all forever.
-
-76 Everything growing on earth, bless the Lord; ^daniel-03-76
-
-praise and exalt him above all forever.
-
-77 You springs, bless the Lord; ^daniel-03-77
-
-praise and exalt him above all forever.
-
-78 Seas and rivers, bless the Lord; ^daniel-03-78
-
-praise and exalt him above all forever.
-
-79 You sea monsters and all water creatures, bless the Lord; ^daniel-03-79
-
-praise and exalt him above all forever.
-
-80 All you birds of the air, bless the Lord; ^daniel-03-80
-
-praise and exalt him above all forever.
-
-81 All you beasts, wild and tame, bless the Lord; ^daniel-03-81
-
-praise and exalt him above all forever.
-
-82 All you mortals, bless the Lord; ^daniel-03-82
-
-praise and exalt him above all forever.
-
-83 O Israel, bless the Lord; ^daniel-03-83
-
-praise and exalt him above all forever.
-
-84 Priests of the Lord, bless the Lord; ^daniel-03-84
-
-praise and exalt him above all forever.
-
-85 Servants of the Lord, bless the Lord; ^daniel-03-85
-
-praise and exalt him above all forever.
-
-86 Spirits and souls of the just, bless the Lord; ^daniel-03-86
-
-praise and exalt him above all forever.
-
-87 Holy and humble of heart, bless the Lord; ^daniel-03-87
-
-praise and exalt him above all forever.
-
-88 Hananiah, Azariah, Mishael, bless the Lord; ^daniel-03-88
-
-praise and exalt him above all forever.
-
-For he has delivered us from Sheol,
-
-and saved us from the power of death;
-
-He has freed us from the raging flame
-
-and delivered us from the fire.
-
-89 Give thanks to the Lord, who is good, ^daniel-03-89
-
-whose mercy endures forever.
-
-90 Bless the God of gods, all you who fear the Lord; ^daniel-03-90
-
-praise and give thanks,
-
-for his mercy endures forever.”
+90 Bless the God of gods, all you who fear the Lord;<br>praise and give thanks,<br>for his mercy endures forever.” ^daniel-03-90
 
 **Deliverance from the Furnace.**
 
@@ -372,11 +224,7 @@ for his mercy endures forever.”
 
 99 It has seemed good to me to publish the signs and wonders which the Most High God has accomplished in my regard. ^daniel-03-99
 
-100 How great are his signs, how mighty his wonders; ^daniel-03-100
-
-his kingship is an everlasting kingship,
-
-and his dominion endures through all generations.
+100 How great are his signs, how mighty his wonders;<br>his kingship is an everlasting kingship,<br>and his dominion endures through all generations. ^daniel-03-100
 
 \* (3:1) Dura: several places in Babylonia bore this name. Probably the present reference is to one located close to Babylon. Giant statues of the type mentioned here were not uncommon in antiquity; a cubit was about a foot and a half. The unrealistic proportions of this statue suggest a comic effect.
 

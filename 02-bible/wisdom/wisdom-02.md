@@ -20,133 +20,53 @@ description: Wisdom, Chapter 2
 
 ## Chapter 2
 
-1 For, not thinking rightly, they said among themselves: ^wisdom-02-1
+1 For, not thinking rightly, they said among themselves:<br>“Brief and troubled is our lifetime;<br>there is no remedy for our dying,<br>nor is anyone known to have come back from Hades. ^wisdom-02-1
 
-“Brief and troubled is our lifetime;
+2 For by mere chance were we born,<br>and hereafter we shall be as though we had not been;<br>Because the breath in our nostrils is smoke,<br>and reason a spark from the beating of our hearts, ^wisdom-02-2
 
-there is no remedy for our dying,
+3 And when this is quenched, our body will be ashes<br>and our spirit will be poured abroad like empty air. ^wisdom-02-3
 
-nor is anyone known to have come back from Hades.
+4 Even our name will be forgotten in time,<br>and no one will recall our deeds.<br>So our life will pass away like the traces of a cloud,<br>and will be dispersed like a mist<br>Pursued by the sun’s rays<br>and overpowered by its heat. ^wisdom-02-4
 
-2 For by mere chance were we born, ^wisdom-02-2
+5 For our lifetime is the passing of a shadow;<br>and our dying cannot be deferred<br>because it is fixed with a seal; and no one returns. ^wisdom-02-5
 
-and hereafter we shall be as though we had not been;
+6 Come, therefore, let us enjoy the good things that are here,<br>and make use of creation with youthful zest. ^wisdom-02-6
 
-Because the breath in our nostrils is smoke,
-
-and reason a spark from the beating of our hearts,
-
-3 And when this is quenched, our body will be ashes ^wisdom-02-3
-
-and our spirit will be poured abroad like empty air.
-
-4 Even our name will be forgotten in time, ^wisdom-02-4
-
-and no one will recall our deeds.
-
-So our life will pass away like the traces of a cloud,
-
-and will be dispersed like a mist
-
-Pursued by the sun’s rays
-
-and overpowered by its heat.
-
-5 For our lifetime is the passing of a shadow; ^wisdom-02-5
-
-and our dying cannot be deferred
-
-because it is fixed with a seal; and no one returns.
-
-6 Come, therefore, let us enjoy the good things that are here, ^wisdom-02-6
-
-and make use of creation with youthful zest.
-
-7 Let us have our fill of costly wine and perfumes, ^wisdom-02-7
-
-and let no springtime blossom pass us by;
+7 Let us have our fill of costly wine and perfumes,<br>and let no springtime blossom pass us by; ^wisdom-02-7
 
 8 let us crown ourselves with rosebuds before they wither. ^wisdom-02-8
 
-9 Let no meadow be free from our wantonness; ^wisdom-02-9
+9 Let no meadow be free from our wantonness;<br>everywhere let us leave tokens of our merriment,<br>for this is our portion, and this our lot. ^wisdom-02-9
 
-everywhere let us leave tokens of our merriment,
+10 Let us oppress the righteous poor;<br>let us neither spare the widow<br>nor revere the aged for hair grown white with time. ^wisdom-02-10
 
-for this is our portion, and this our lot.
+11 But let our strength be our norm of righteousness;<br>for weakness proves itself useless. ^wisdom-02-11
 
-10 Let us oppress the righteous poor; ^wisdom-02-10
+12 Let us lie in wait for the righteous one, because he is annoying to us;<br>he opposes our actions,<br>Reproaches us for transgressions of the law<br>and charges us with violations of our training. ^wisdom-02-12
 
-let us neither spare the widow
+13 He professes to have knowledge of God<br>and styles himself a child of the LORD. ^wisdom-02-13
 
-nor revere the aged for hair grown white with time.
+14 To us he is the censure of our thoughts;<br>merely to see him is a hardship for us, ^wisdom-02-14
 
-11 But let our strength be our norm of righteousness; ^wisdom-02-11
+15 Because his life is not like that of others,<br>and different are his ways. ^wisdom-02-15
 
-for weakness proves itself useless.
+16 He judges us debased;<br>he holds aloof from our paths as from things impure.<br>He calls blest the destiny of the righteous<br>and boasts that God is his Father. ^wisdom-02-16
 
-12 Let us lie in wait for the righteous one, because he is annoying to us; ^wisdom-02-12
+17 Let us see whether his words be true;<br>let us find out what will happen to him in the end. ^wisdom-02-17
 
-he opposes our actions,
+18 For if the righteous one is the son of God, God will help him<br>and deliver him from the hand of his foes. ^wisdom-02-18
 
-Reproaches us for transgressions of the law
+19 With violence and torture let us put him to the test<br>that we may have proof of his gentleness<br>and try his patience. ^wisdom-02-19
 
-and charges us with violations of our training.
+20 Let us condemn him to a shameful death;<br>for according to his own words, God will take care of him.” ^wisdom-02-20
 
-13 He professes to have knowledge of God ^wisdom-02-13
+21 These were their thoughts, but they erred;<br>for their wickedness blinded them, ^wisdom-02-21
 
-and styles himself a child of the LORD.
+22 And they did not know the hidden counsels of God;<br>neither did they count on a recompense for holiness<br>nor discern the innocent souls’ reward. ^wisdom-02-22
 
-14 To us he is the censure of our thoughts; ^wisdom-02-14
+23 For God formed us to be imperishable;<br>the image of his own nature he made us. ^wisdom-02-23
 
-merely to see him is a hardship for us,
-
-15 Because his life is not like that of others, ^wisdom-02-15
-
-and different are his ways.
-
-16 He judges us debased; ^wisdom-02-16
-
-he holds aloof from our paths as from things impure.
-
-He calls blest the destiny of the righteous
-
-and boasts that God is his Father.
-
-17 Let us see whether his words be true; ^wisdom-02-17
-
-let us find out what will happen to him in the end.
-
-18 For if the righteous one is the son of God, God will help him ^wisdom-02-18
-
-and deliver him from the hand of his foes.
-
-19 With violence and torture let us put him to the test ^wisdom-02-19
-
-that we may have proof of his gentleness
-
-and try his patience.
-
-20 Let us condemn him to a shameful death; ^wisdom-02-20
-
-for according to his own words, God will take care of him.”
-
-21 These were their thoughts, but they erred; ^wisdom-02-21
-
-for their wickedness blinded them,
-
-22 And they did not know the hidden counsels of God; ^wisdom-02-22
-
-neither did they count on a recompense for holiness
-
-nor discern the innocent souls’ reward.
-
-23 For God formed us to be imperishable; ^wisdom-02-23
-
-the image of his own nature he made us.
-
-24 But by the envy of the devil, death entered the world, ^wisdom-02-24
-
-and they who are allied with him experience it.
+24 But by the envy of the devil, death entered the world,<br>and they who are allied with him experience it. ^wisdom-02-24
 
 \* (2:1] – [20) In this speech the wicked deny survival after death and indeed invite death by their evil deeds.
 

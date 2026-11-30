@@ -42,35 +42,13 @@ description: 1 Chronicles, Chapter 29
 
 **David’s Prayer.**
 
-10 Then David blessed the LORD in the sight of the whole assembly. David said: ^1-chronicles-29-10
+10 Then David blessed the LORD in the sight of the whole assembly. David said:<br>“Blessed are you, LORD,<br>God of Israel our father,<br>from eternity to eternity. ^1-chronicles-29-10
 
-“Blessed are you, LORD,
+11 Yours, LORD, are greatness and might,<br>majesty, victory, and splendor.<br>For all in heaven and on earth is yours;<br>yours, LORD, is kingship;<br>you are exalted as head over all. ^1-chronicles-29-11
 
-God of Israel our father,
+12 Riches and glory are from you,<br>and you have dominion over all.<br>In your hand are power and might;<br>it is yours to give greatness and strength to all. ^1-chronicles-29-12
 
-from eternity to eternity.
-
-11 Yours, LORD, are greatness and might, ^1-chronicles-29-11
-
-majesty, victory, and splendor.
-
-For all in heaven and on earth is yours;
-
-yours, LORD, is kingship;
-
-you are exalted as head over all.
-
-12 Riches and glory are from you, ^1-chronicles-29-12
-
-and you have dominion over all.
-
-In your hand are power and might;
-
-it is yours to give greatness and strength to all.
-
-13 Therefore, our God, we give you thanks ^1-chronicles-29-13
-
-and we praise the majesty of your name.
+13 Therefore, our God, we give you thanks<br>and we praise the majesty of your name. ^1-chronicles-29-13
 
 14 “But who am I, and who are my people, that we should have the means to contribute so freely? For everything is from you, and what we give is what we have from you. ^1-chronicles-29-14
 

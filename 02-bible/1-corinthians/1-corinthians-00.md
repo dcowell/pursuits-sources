@@ -38,22 +38,12 @@ Paul’s authorship of 1 Corinthians, apart from a few verses that some regard a
 
 The principal divisions of the First Letter to the Corinthians are the following:
 
-1. Address ([1:1] – [9])
-2. Disorders in the Corinthian Community ([1:10] – [6:20])
-	1. Divisions in the Church ([1:10] – [4:21])
-	2. Moral Disorders ([5:1] – [6:20])
-3. Answers to the Corinthians’ Questions ([7:1] – [11:1])
-	1. Marriage and Virginity ([7:1] – [40])
-	2. Offerings to Idols ([8:1] – [11:1])
-4. Problems in Liturgical Assemblies ([11:2] – [14:40])
-	1. Women’s Headdresses ([11:3] – [16])
-	2. The Lord’s Supper ([11:17] – [34])
-	3. Spiritual Gifts ([12:1] – [14:40])
-5. The Resurrection ([15:1] – [58])
-	1. The Resurrection of Christ ([15:1] – [11])
-	2. The Resurrection of the Dead ([15:12] – [34])
-	3. The Manner of the Resurrection ([15:35] – [58])
-6. Conclusion ([16:1] – [24])
+1 Address ([1:1] – [9]) ^1-corinthians-00-1
+2 Disorders in the Corinthian Community ([1:10] – [6:20])<br>	1. Divisions in the Church ([1:10] – [4:21])<br>	2. Moral Disorders ([5:1] – [6:20]) ^1-corinthians-00-2
+3 Answers to the Corinthians’ Questions ([7:1] – [11:1])<br>	1. Marriage and Virginity ([7:1] – [40])<br>	2. Offerings to Idols ([8:1] – [11:1]) ^1-corinthians-00-3
+4 Problems in Liturgical Assemblies ([11:2] – [14:40])<br>	1. Women’s Headdresses ([11:3] – [16])<br>	2. The Lord’s Supper ([11:17] – [34])<br>	3. Spiritual Gifts ([12:1] – [14:40]) ^1-corinthians-00-4
+5 The Resurrection ([15:1] – [58])<br>	1. The Resurrection of Christ ([15:1] – [11])<br>	2. The Resurrection of the Dead ([15:12] – [34])<br>	3. The Manner of the Resurrection ([15:35] – [58]) ^1-corinthians-00-5
+6 Conclusion ([16:1] – [24]) ^1-corinthians-00-6
 
 ---
 

@@ -20,125 +20,35 @@ description: Nahum, Chapter 2
 
 ## Chapter 2
 
-1 At this moment on the mountains ^nahum-02-1
-
-the footsteps of one bearing good news,
-
-of one announcing peace!
-
-Celebrate your feasts, Judah,
-
-fulfill your vows!
-
-For never again will destroyers invade you;
-
-they are completely cut off.
+1 At this moment on the mountains<br>the footsteps of one bearing good news,<br>of one announcing peace!<br>Celebrate your feasts, Judah,<br>fulfill your vows!<br>For never again will destroyers invade you;<br>they are completely cut off. ^nahum-02-1
 
 ### The Attack on Nineveh
 
-2 One who scatters has come up against you; ^nahum-02-2
+2 One who scatters has come up against you;<br>guard the rampart,<br>Watch the road, brace yourselves,<br>marshal all your strength! ^nahum-02-2
 
-guard the rampart,
+3 The LORD will restore the vine of Jacob,<br>the honor of Israel,<br>Because ravagers have ravaged them<br>and ruined their branches. ^nahum-02-3
 
-Watch the road, brace yourselves,
+4 The shields of his warriors are crimsoned,<br>the soldiers clad in scarlet;<br>Like fire are the trappings of the chariots<br>on the day he prepares for war;<br>the cavalry is agitated! ^nahum-02-4
 
-marshal all your strength!
+5 The chariots dash madly through the streets<br>and wheel in the squares,<br>Looking like torches,<br>bolting like lightning. ^nahum-02-5
 
-3 The LORD will restore the vine of Jacob, ^nahum-02-3
+6 His picked troops are called,<br>ranks break at their charge;<br>To the wall they rush,<br>their screen is set up. ^nahum-02-6
 
-the honor of Israel,
+7 The river gates are opened,<br>the palace is washed away. ^nahum-02-7
 
-Because ravagers have ravaged them
+8 The mistress is led forth captive,<br>and her maidservants led away,<br>Moaning like doves,<br>beating their breasts. ^nahum-02-8
 
-and ruined their branches.
+9 Nineveh is like a pool<br>whose waters escape;<br>“Stop! Stop!”<br>but none turns back. ^nahum-02-9
 
-4 The shields of his warriors are crimsoned, ^nahum-02-4
+10 “Plunder the silver, plunder the gold!”<br>There is no end to the treasure,<br>to wealth in every precious thing! ^nahum-02-10
 
-the soldiers clad in scarlet;
+11 Emptiness, desolation, waste;<br>melting hearts and trembling knees,<br>Churning in every stomach,<br>every face turning pale! ^nahum-02-11
 
-Like fire are the trappings of the chariots
+12 Where is the lionesses’ den,<br>the young lions’ cave,<br>Where the lion went in and out,<br>and the cub, with no one to disturb them? ^nahum-02-12
 
-on the day he prepares for war;
+13 The lion tore apart enough for his cubs,<br>and strangled for his lionesses;<br>He filled his lairs with prey,<br>and his dens with torn flesh. ^nahum-02-13
 
-the cavalry is agitated!
-
-5 The chariots dash madly through the streets ^nahum-02-5
-
-and wheel in the squares,
-
-Looking like torches,
-
-bolting like lightning.
-
-6 His picked troops are called, ^nahum-02-6
-
-ranks break at their charge;
-
-To the wall they rush,
-
-their screen is set up.
-
-7 The river gates are opened, ^nahum-02-7
-
-the palace is washed away.
-
-8 The mistress is led forth captive, ^nahum-02-8
-
-and her maidservants led away,
-
-Moaning like doves,
-
-beating their breasts.
-
-9 Nineveh is like a pool ^nahum-02-9
-
-whose waters escape;
-
-“Stop! Stop!”
-
-but none turns back.
-
-10 “Plunder the silver, plunder the gold!” ^nahum-02-10
-
-There is no end to the treasure,
-
-to wealth in every precious thing!
-
-11 Emptiness, desolation, waste; ^nahum-02-11
-
-melting hearts and trembling knees,
-
-Churning in every stomach,
-
-every face turning pale!
-
-12 Where is the lionesses’ den, ^nahum-02-12
-
-the young lions’ cave,
-
-Where the lion went in and out,
-
-and the cub, with no one to disturb them?
-
-13 The lion tore apart enough for his cubs, ^nahum-02-13
-
-and strangled for his lionesses;
-
-He filled his lairs with prey,
-
-and his dens with torn flesh.
-
-14 I now come against you— ^nahum-02-14
-
-oracle of the LORD of hosts—
-
-I will consume your chariots in smoke,
-
-and the sword will devour your young lions;
-
-Your preying on the land I will bring to an end,
-
-the cry of your lionesses will be heard no more.
+14 I now come against you—<br>oracle of the LORD of hosts—<br>I will consume your chariots in smoke,<br>and the sword will devour your young lions;<br>Your preying on the land I will bring to an end,<br>the cry of your lionesses will be heard no more. ^nahum-02-14
 
 \* (2:1) For never again will destroyers invade you: prophets are not always absolutely accurate in the things they foresee. Nineveh was destroyed, as Nahum expected, but Judah was later invaded by the Babylonians and (much later) by the Romans. The prophets were convinced that Israel held a key place in God’s plan and looked for the people to survive all catastrophes, always blessed by the Lord, though the manner was not always as they expected; the “fallen hut of David” was not rebuilt as [Am 9:11] suggests, except in the coming of Jesus, and in a way far different than the prophet expected. Often the prophet speaks in hyperbole, as when Second Isaiah speaks of the restored Jerusalem being built with precious stones ([Is 54:12]) as a way of indicating a glorious future.
 

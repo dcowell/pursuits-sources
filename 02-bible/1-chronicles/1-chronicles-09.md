@@ -20,9 +20,7 @@ description: 1 Chronicles, Chapter 9
 
 ## Chapter 9
 
-1 Thus all Israel was listed in family lists, and these are recorded in the book of the kings of Israel. ^1-chronicles-09-1
-
-Now Judah had been exiled to Babylon because of its treachery.
+1 Thus all Israel was listed in family lists, and these are recorded in the book of the kings of Israel.<br>Now Judah had been exiled to Babylon because of its treachery. ^1-chronicles-09-1
 
 2 The first to settle again in their cities and dwell there were certain Israelites, the priests, the Levites, and the temple servants. ^1-chronicles-09-2
 

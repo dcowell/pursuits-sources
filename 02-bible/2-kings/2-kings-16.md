@@ -24,9 +24,7 @@ description: 2 Kings, Chapter 16
 
 1 In the seventeenth year of Pekah, son of Remaliah, Ahaz, son of Jotham, king of Judah, became king. ^2-kings-16-1
 
-2 Ahaz was twenty years old when he became king, and he reigned sixteen years in Jerusalem. ^2-kings-16-2
-
-He did not do what was right in the sight of the LORD his God, as David his father had done.
+2 Ahaz was twenty years old when he became king, and he reigned sixteen years in Jerusalem.<br>He did not do what was right in the sight of the LORD his God, as David his father had done. ^2-kings-16-2
 
 3 He walked in the way of the kings of Israel; he even immolated his child by fire, in accordance with the abominable practices of the nations whom the LORD had dispossessed before the Israelites. ^2-kings-16-3
 

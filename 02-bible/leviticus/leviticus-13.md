@@ -23,9 +23,7 @@ description: Leviticus, Chapter 13
 **Scaly Infection.**
 1 The LORD said to Moses and Aaron: ^leviticus-13-1
 
-2 a When someone has on the skin a mark, lesion, or blotch which appears to develop into a scaly infection, the person shall be brought to  ^leviticus-13-2
-
-Aaron, the priest, or to one of the priests among his sons.
+2 a When someone has on the skin a mark, lesion, or blotch which appears to develop into a scaly infection, the person shall be brought to<br>Aaron, the priest, or to one of the priests among his sons. ^leviticus-13-2
 
 3 If the priest, upon examination of the skin’s infection, finds that the hair on the infection has turned white and the infection itself appears to be deeper than the skin,* it is indeed a scaly infection; the priest, on seeing this, shall declare the person unclean. ^leviticus-13-3
 
@@ -61,8 +59,7 @@ Aaron, the priest, or to one of the priests among his sons.
 
 19 should now in the place of the boil a white mark or a reddish white blotch develop, the person shall be examined by the priest. ^leviticus-13-19
 
-20 If the latter, upon examination, finds that it is deeper than the skin and that the hair has turned white, he shall declare the person  ^leviticus-13-20
-unclean; it is a scaly infection that has broken out in the boil.
+20 If the latter, upon examination, finds that it is deeper than the skin and that the hair has turned white, he shall declare the person<br>unclean; it is a scaly infection that has broken out in the boil. ^leviticus-13-20
 
 21 But if the priest, upon examination, finds that there is no white hair in it and that it is not deeper than the skin and is faded, the priest shall quarantine the person for seven days. ^leviticus-13-21
 
@@ -77,9 +74,6 @@ unclean; it is a scaly infection that has broken out in the boil.
 26 But if the priest, upon examination, finds that there is no white hair in the blotch and that this is not deeper than the skin and is faded, the priest shall quarantine the person for seven days. ^leviticus-13-26
 
 27 Should the priest, upon examination on the seventh day, find that it has spread at all on the skin, he shall declare the person unclean; it is a scaly infection. ^leviticus-13-27
-
-28 But if the blotch remains the same without spreading on the skin and is faded, it is merely the spot of the burn; the priest shall therefore declare the person clean, since it is only the scar of the burn. ^leviticus-13-28
- 
 29 When a man or a woman has an infection on the head or in the beard, ^leviticus-13-29
 
 30 should the priest, upon examination, find that the infection appears to be deeper than the skin and that there is fine yellow hair in it, the priest shall declare the person unclean; it is a scall. It is a scaly infection of the head or beard. ^leviticus-13-30

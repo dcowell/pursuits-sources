@@ -28,10 +28,10 @@ The second part of the letter ([1 Thes 4:1] – [5:25]) is specifically hortator
 
 The principal divisions of the First Letter to the Thessalonians are the following:
 
-1. Address ([1:1] – [10])
-2. Previous Relations with the Thessalonians ([2:1] – [3:13])
-3. Specific Exhortations ([4:1] – [5:25])
-4. Final Greeting ([5:26] – [28])
+1 Address ([1:1] – [10]) ^1-thessalonians-00-1
+2 Previous Relations with the Thessalonians ([2:1] – [3:13]) ^1-thessalonians-00-2
+3 Specific Exhortations ([4:1] – [5:25]) ^1-thessalonians-00-3
+4 Final Greeting ([5:26] – [28]) ^1-thessalonians-00-4
 
 # 1 Thessalonians – Chapter Index
 

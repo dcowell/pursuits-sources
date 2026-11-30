@@ -32,37 +32,15 @@ description: 1 Peter, Chapter 2
 
 5 and, like living stones, let yourselves be built into a spiritual house to be a holy priesthood to offer spiritual sacrifices acceptable to God through Jesus Christ. ^1-peter-02-5
 
-6 For it says in scripture: ^1-peter-02-6
+6 For it says in scripture:<br>“Behold, I am laying a stone in Zion,<br>a cornerstone, chosen and precious,<br>and whoever believes in it shall not be put to shame.” ^1-peter-02-6
 
-“Behold, I am laying a stone in Zion,
+7 Therefore, its value is for you who have faith, but for those without faith:<br>“The stone which the builders rejected<br>has become the cornerstone,” ^1-peter-02-7
 
-a cornerstone, chosen and precious,
-
-and whoever believes in it shall not be put to shame.”
-
-7 Therefore, its value is for you who have faith, but for those without faith: ^1-peter-02-7
-
-“The stone which the builders rejected
-
-has become the cornerstone,”
-
-8 and ^1-peter-02-8
-
-“A stone that will make people stumble,
-
-and a rock that will make them fall.”
-
-They stumble by disobeying the word, as is their destiny.
+8 and<br>“A stone that will make people stumble,<br>and a rock that will make them fall.”<br>They stumble by disobeying the word, as is their destiny. ^1-peter-02-8
 
 9 But you are “a chosen race, a royal priesthood, a holy nation, a people of his own, so that you may announce the praises” of him who called you out of darkness into his wonderful light. ^1-peter-02-9
 
-10 Once you were “no people” ^1-peter-02-10
-
-but now you are God’s people;
-
-you “had not received mercy”
-
-but now you have received mercy.
+10 Once you were “no people”<br>but now you are God’s people;<br>you “had not received mercy”<br>but now you have received mercy. ^1-peter-02-10
 
 # Iii. the Christian in a Hostile World
 
@@ -94,9 +72,7 @@ but now you have received mercy.
 
 21 For to this you have been called, because Christ also suffered for you, leaving you an example that you should follow in his footsteps. ^1-peter-02-21
 
-22 “He committed no sin, ^1-peter-02-22
-
-and no deceit was found in his mouth.”
+22 “He committed no sin,<br>and no deceit was found in his mouth.” ^1-peter-02-22
 
 23 When he was insulted, he returned no insult; when he suffered, he did not threaten; instead, he handed himself over to the one who judges justly. ^1-peter-02-23
 

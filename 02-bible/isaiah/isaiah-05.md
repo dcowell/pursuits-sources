@@ -22,227 +22,69 @@ description: Isaiah, Chapter 5
 
 ### The Song of the Vineyard
 
-1 Now let me sing of my friend, ^isaiah-05-1
+1 Now let me sing of my friend,<br>my beloved’s song about his vineyard.<br>My friend had a vineyard<br>on a fertile hillside; ^isaiah-05-1
 
-my beloved’s song about his vineyard.
+2 He spaded it, cleared it of stones,<br>and planted the choicest vines;<br>Within it he built a watchtower,<br>and hewed out a wine press.<br>Then he waited for the crop of grapes,<br>but it yielded rotten grapes. ^isaiah-05-2
 
-My friend had a vineyard
+3 Now, inhabitants of Jerusalem, people of Judah,<br>judge between me and my vineyard: ^isaiah-05-3
 
-on a fertile hillside;
+4 What more could be done for my vineyard<br>that I did not do?<br>Why, when I waited for the crop of grapes,<br>did it yield rotten grapes? ^isaiah-05-4
 
-2 He spaded it, cleared it of stones, ^isaiah-05-2
+5 Now, I will let you know<br>what I am going to do to my vineyard:<br>Take away its hedge, give it to grazing,<br>break through its wall, let it be trampled! ^isaiah-05-5
 
-and planted the choicest vines;
+6 Yes, I will make it a ruin:<br>it shall not be pruned or hoed,<br>but will be overgrown with thorns and briers;<br>I will command the clouds<br>not to rain upon it. ^isaiah-05-6
 
-Within it he built a watchtower,
-
-and hewed out a wine press.
-
-Then he waited for the crop of grapes,
-
-but it yielded rotten grapes.
-
-3 Now, inhabitants of Jerusalem, people of Judah, ^isaiah-05-3
-
-judge between me and my vineyard:
-
-4 What more could be done for my vineyard ^isaiah-05-4
-
-that I did not do?
-
-Why, when I waited for the crop of grapes,
-
-did it yield rotten grapes?
-
-5 Now, I will let you know ^isaiah-05-5
-
-what I am going to do to my vineyard:
-
-Take away its hedge, give it to grazing,
-
-break through its wall, let it be trampled!
-
-6 Yes, I will make it a ruin: ^isaiah-05-6
-
-it shall not be pruned or hoed,
-
-but will be overgrown with thorns and briers;
-
-I will command the clouds
-
-not to rain upon it.
-
-7 The vineyard of the LORD of hosts is the house of Israel, ^isaiah-05-7
-
-the people of Judah, his cherished plant;
-
-He waited for judgment, but see, bloodshed!
-
-for justice, but hark, the outcry!
+7 The vineyard of the LORD of hosts is the house of Israel,<br>the people of Judah, his cherished plant;<br>He waited for judgment, but see, bloodshed!<br>for justice, but hark, the outcry! ^isaiah-05-7
 
 ### Oracles of Reproach
 
-8 Ah! Those who join house to house, ^isaiah-05-8
+8 Ah! Those who join house to house,<br>who connect field with field,<br>Until no space remains, and you alone dwell<br>in the midst of the land! ^isaiah-05-8
 
-who connect field with field,
+9 In my hearing the LORD of hosts has sworn:<br>Many houses shall be in ruins,<br>houses large and fine, with nobody living there. ^isaiah-05-9
 
-Until no space remains, and you alone dwell
+10 Ten acres of vineyard<br>shall yield but one bath,<br>And a homer of seed<br>shall yield but an ephah. ^isaiah-05-10
 
-in the midst of the land!
+11 Ah! Those who rise early in the morning<br>in pursuit of strong drink,<br>lingering late<br>inflamed by wine, ^isaiah-05-11
 
-9 In my hearing the LORD of hosts has sworn: ^isaiah-05-9
+12 Banqueting on wine with harp and lyre,<br>timbrel and flute,<br>But the deed of the LORD they do not regard,<br>the work of his hands they do not see! ^isaiah-05-12
 
-Many houses shall be in ruins,
+13 Therefore my people go into exile<br>for lack of understanding,<br>Its nobles starving,<br>its masses parched with thirst. ^isaiah-05-13
 
-houses large and fine, with nobody living there.
+14 Therefore Sheol enlarges its throat<br>and opens its mouth beyond measure;<br>Down into it go nobility and masses,<br>tumult and revelry. ^isaiah-05-14
 
-10 Ten acres of vineyard ^isaiah-05-10
+15 All shall be abased, each one brought low,<br>and the eyes of the haughty lowered, ^isaiah-05-15
 
-shall yield but one bath,
+16 But the LORD of hosts shall be exalted by judgment,<br>by justice the Holy God shown holy. ^isaiah-05-16
 
-And a homer of seed
+17 Lambs shall graze as at pasture,<br>young goats shall eat in the ruins of the rich. ^isaiah-05-17
 
-shall yield but an ephah.
+18 Ah! Those who tug at guilt with cords of perversity,<br>and at sin as if with cart ropes! ^isaiah-05-18
 
-11 Ah! Those who rise early in the morning ^isaiah-05-11
+19 Who say, “Let him make haste,<br>let him speed his work, that we may see it;<br>On with the plan of the Holy One of Israel!<br>let it come to pass, that we may know it!” ^isaiah-05-19
 
-in pursuit of strong drink,
+20 Ah! Those who call evil good, and good evil,<br>who change darkness to light, and light into darkness,<br>who change bitter to sweet, and sweet into bitter! ^isaiah-05-20
 
-lingering late
+21 Ah! Those who are wise in their own eyes,<br>prudent in their own view! ^isaiah-05-21
 
-inflamed by wine,
+22 Ah! Those who are champions at drinking wine,<br>masters at mixing drink! ^isaiah-05-22
 
-12 Banqueting on wine with harp and lyre, ^isaiah-05-12
+23 Those who acquit the guilty for bribes,<br>and deprive the innocent of justice! ^isaiah-05-23
 
-timbrel and flute,
+24 Therefore, as the tongue of fire licks up stubble,<br>as dry grass shrivels in the flame,<br>Their root shall rot<br>and their blossom scatter like dust;<br>For they have rejected the instruction of the LORD of hosts,<br>and scorned the word of the Holy One of Israel. ^isaiah-05-24
 
-But the deed of the LORD they do not regard,
-
-the work of his hands they do not see!
-
-13 Therefore my people go into exile ^isaiah-05-13
-
-for lack of understanding,
-
-Its nobles starving,
-
-its masses parched with thirst.
-
-14 Therefore Sheol enlarges its throat ^isaiah-05-14
-
-and opens its mouth beyond measure;
-
-Down into it go nobility and masses,
-
-tumult and revelry.
-
-15 All shall be abased, each one brought low, ^isaiah-05-15
-
-and the eyes of the haughty lowered,
-
-16 But the LORD of hosts shall be exalted by judgment, ^isaiah-05-16
-
-by justice the Holy God shown holy.
-
-17 Lambs shall graze as at pasture, ^isaiah-05-17
-
-young goats shall eat in the ruins of the rich.
-
-18 Ah! Those who tug at guilt with cords of perversity, ^isaiah-05-18
-
-and at sin as if with cart ropes!
-
-19 Who say, “Let him make haste, ^isaiah-05-19
-
-let him speed his work, that we may see it;
-
-On with the plan of the Holy One of Israel!
-
-let it come to pass, that we may know it!”
-
-20 Ah! Those who call evil good, and good evil, ^isaiah-05-20
-
-who change darkness to light, and light into darkness,
-
-who change bitter to sweet, and sweet into bitter!
-
-21 Ah! Those who are wise in their own eyes, ^isaiah-05-21
-
-prudent in their own view!
-
-22 Ah! Those who are champions at drinking wine, ^isaiah-05-22
-
-masters at mixing drink!
-
-23 Those who acquit the guilty for bribes, ^isaiah-05-23
-
-and deprive the innocent of justice!
-
-24 Therefore, as the tongue of fire licks up stubble, ^isaiah-05-24
-
-as dry grass shrivels in the flame,
-
-Their root shall rot
-
-and their blossom scatter like dust;
-
-For they have rejected the instruction of the LORD of hosts,
-
-and scorned the word of the Holy One of Israel.
-
-25 Therefore the wrath of the LORD blazes against his people, ^isaiah-05-25
-
-he stretches out his hand to strike them;
-
-The mountains quake,
-
-their corpses shall be like refuse in the streets.
-
-For all this, his wrath is not turned back,
-
-his hand is still outstretched.
+25 Therefore the wrath of the LORD blazes against his people,<br>he stretches out his hand to strike them;<br>The mountains quake,<br>their corpses shall be like refuse in the streets.<br>For all this, his wrath is not turned back,<br>his hand is still outstretched. ^isaiah-05-25
 
 ### Invasion
 
-26 He will raise a signal to a far-off nation, ^isaiah-05-26
+26 He will raise a signal to a far-off nation,<br>and whistle for it from the ends of the earth.<br>Then speedily and promptly they will come. ^isaiah-05-26
 
-and whistle for it from the ends of the earth.
+27 None among them is weary, none stumbles,<br>none will slumber, none will sleep.<br>None with waist belt loose,<br>none with sandal thong broken. ^isaiah-05-27
 
-Then speedily and promptly they will come.
+28 Their arrows are sharp,<br>and all their bows are bent,<br>The hooves of their horses like flint,<br>and their chariot wheels like the whirlwind. ^isaiah-05-28
 
-27 None among them is weary, none stumbles, ^isaiah-05-27
+29 They roar like the lion,<br>like young lions, they roar;<br>They growl and seize the prey,<br>they carry it off and none can rescue. ^isaiah-05-29
 
-none will slumber, none will sleep.
-
-None with waist belt loose,
-
-none with sandal thong broken.
-
-28 Their arrows are sharp, ^isaiah-05-28
-
-and all their bows are bent,
-
-The hooves of their horses like flint,
-
-and their chariot wheels like the whirlwind.
-
-29 They roar like the lion, ^isaiah-05-29
-
-like young lions, they roar;
-
-They growl and seize the prey,
-
-they carry it off and none can rescue.
-
-30 They will growl over it, on that day, ^isaiah-05-30
-
-like the growling of the sea,
-
-Look to the land—
-
-darkness closing in,
-
-the light dark with clouds!
+30 They will growl over it, on that day,<br>like the growling of the sea,<br>Look to the land—<br>darkness closing in,<br>the light dark with clouds! ^isaiah-05-30
 
 \* (5:1] – [7) Vineyard: although the term is sometimes used in an erotic context ([Sg 1:6]; [8:12]), “vineyard” or “vine” is used more frequently as a metaphor for God’s people ([27:2]; [Ps 80:9], [14], [15]; [Jer 2:21]; [12:10]; [[ezekiel-17|Ez 17]]:7; [[hosea-10|Hos 10]]:1; [Na 2:2]). The terms translated “friend” (*yadid*) and “beloved” (*dod*) suggest the Lord’s favor ([Dt 33:12]; [2 Sm 12:25]; [Ps 127:2]) and familial background rather than introducing the piece as a “love song,” as is sometimes suggested. The prophet disguises the real theme (the people’s infidelity) so that the hearers will participate in the unfavorable judgment called for (vv. [3] – [4]). Cf. the reversal of this parable in [27:2] – [6].
 

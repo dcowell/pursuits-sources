@@ -34,107 +34,29 @@ description: Jeremiah, Chapter 20
 
 ### Jeremiah’s Interior Crisis
 
-7 You seduced me, LORD, and I let myself be seduced; ^jeremiah-20-7
+7 You seduced me, LORD, and I let myself be seduced;<br>you were too strong for me, and you prevailed.<br>All day long I am an object of laughter;<br>everyone mocks me. ^jeremiah-20-7
 
-you were too strong for me, and you prevailed.
+8 Whenever I speak, I must cry out,<br>violence and outrage I proclaim;<br>The word of the LORD has brought me<br>reproach and derision all day long. ^jeremiah-20-8
 
-All day long I am an object of laughter;
+9 I say I will not mention him,<br>I will no longer speak in his name.<br>But then it is as if fire is burning in my heart,<br>imprisoned in my bones;<br>I grow weary holding back,<br>I cannot! ^jeremiah-20-9
 
-everyone mocks me.
+10 Yes, I hear the whisperings of many:<br>“Terror on every side!<br>Denounce! let us denounce him!”<br>All those who were my friends<br>are on the watch for any misstep of mine.<br>“Perhaps he can be tricked; then we will prevail,<br>and take our revenge on him.” ^jeremiah-20-10
 
-8 Whenever I speak, I must cry out, ^jeremiah-20-8
+11 But the LORD is with me, like a mighty champion:<br>my persecutors will stumble, they will not prevail.<br>In their failure they will be put to utter shame,<br>to lasting, unforgettable confusion. ^jeremiah-20-11
 
-violence and outrage I proclaim;
+12 LORD of hosts, you test the just,<br>you see mind and heart,<br>Let me see the vengeance you take on them,<br>for to you I have entrusted my cause. ^jeremiah-20-12
 
-The word of the LORD has brought me
+13 Sing to the LORD,<br>praise the LORD,<br>For he has rescued the life of the poor<br>from the power of the evildoers! ^jeremiah-20-13
 
-reproach and derision all day long.
+14 Cursed be the day<br>on which I was born!<br>May the day my mother gave me birth<br>never be blessed! ^jeremiah-20-14
 
-9 I say I will not mention him, ^jeremiah-20-9
+15 Cursed be the one who brought the news<br>to my father,<br>“A child, a son, has been born to you!”<br>filling him with great joy. ^jeremiah-20-15
 
-I will no longer speak in his name.
+16 Let that man be like the cities<br>which the LORD relentlessly overthrew;<br>Let him hear war cries in the morning,<br>battle alarms at noonday, ^jeremiah-20-16
 
-But then it is as if fire is burning in my heart,
+17 because he did not kill me in the womb!<br>Then my mother would have been my grave,<br>her womb confining me forever. ^jeremiah-20-17
 
-imprisoned in my bones;
-
-I grow weary holding back,
-
-I cannot!
-
-10 Yes, I hear the whisperings of many: ^jeremiah-20-10
-
-“Terror on every side!
-
-Denounce! let us denounce him!”
-
-All those who were my friends
-
-are on the watch for any misstep of mine.
-
-“Perhaps he can be tricked; then we will prevail,
-
-and take our revenge on him.”
-
-11 But the LORD is with me, like a mighty champion: ^jeremiah-20-11
-
-my persecutors will stumble, they will not prevail.
-
-In their failure they will be put to utter shame,
-
-to lasting, unforgettable confusion.
-
-12 LORD of hosts, you test the just, ^jeremiah-20-12
-
-you see mind and heart,
-
-Let me see the vengeance you take on them,
-
-for to you I have entrusted my cause.
-
-13 Sing to the LORD, ^jeremiah-20-13
-
-praise the LORD,
-
-For he has rescued the life of the poor
-
-from the power of the evildoers!
-
-14 Cursed be the day ^jeremiah-20-14
-
-on which I was born!
-
-May the day my mother gave me birth
-
-never be blessed!
-
-15 Cursed be the one who brought the news ^jeremiah-20-15
-
-to my father,
-
-“A child, a son, has been born to you!”
-
-filling him with great joy.
-
-16 Let that man be like the cities ^jeremiah-20-16
-
-which the LORD relentlessly overthrew;
-
-Let him hear war cries in the morning,
-
-battle alarms at noonday,
-
-17 because he did not kill me in the womb! ^jeremiah-20-17
-
-Then my mother would have been my grave,
-
-her womb confining me forever.
-
-18 Why did I come forth from the womb, ^jeremiah-20-18
-
-to see sorrow and pain,
-
-to end my days in shame?
+18 Why did I come forth from the womb,<br>to see sorrow and pain,<br>to end my days in shame? ^jeremiah-20-18
 
 \* (20:1) Chief officer in the house of the LORD: head of the Temple police; cf. [29:26]. By entering the Temple court ([19:14]), Jeremiah had put himself under Pashhur’s jurisdiction.
 

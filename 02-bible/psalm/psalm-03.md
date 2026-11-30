@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 3
 url: https://bible.usccb.org/bible/psalms/3
 aliases:
- - Psalm 3
- - psalm-03
+  - Psalm 3
+  - psalm-03
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,33 +20,33 @@ description: Psalms, Psalm 3
 
 ## Threatened but Trusting
 
-1. A psalm of David, when he fled from his son Absalom. ^psalm-03-1
+1 A psalm of David, when he fled from his son Absalom. ^psalm-03-1
 
 ### I
 
-2. How many are my foes, LORD!<br>How many rise against me! ^psalm-03-2
+2 How many are my foes, LORD!<br>How many rise against me! ^psalm-03-2
 
-3. How many say of me,<br>“There is no salvation for him in God.” ^psalm-03-3
+3 How many say of me,<br>“There is no salvation for him in God.” ^psalm-03-3
 
 *Selah*
 
-4. But you, LORD, are a shield around me;<br>my glory, you keep my head high. ^psalm-03-4
+4 But you, LORD, are a shield around me;<br>my glory, you keep my head high. ^psalm-03-4
 
 ### II
 
-5. With my own voice I will call out to the LORD,<br>and he will answer me from his holy mountain. ^psalm-03-5
+5 With my own voice I will call out to the LORD,<br>and he will answer me from his holy mountain. ^psalm-03-5
 
 *Selah*
 
-6. I lie down and I fall asleep,<br>[and] I will wake up, for the LORD sustains me. ^psalm-03-6
+6 I lie down and I fall asleep,<br>[and] I will wake up, for the LORD sustains me. ^psalm-03-6
 
-7. I do not fear, then, thousands of people<br>arrayed against me on every side. ^psalm-03-7
+7 I do not fear, then, thousands of people<br>arrayed against me on every side. ^psalm-03-7
 
 ### III
 
-8. Arise, LORD! Save me, my God!<br>For you strike the cheekbone of all my foes;<br>you break the teeth of the wicked. ^psalm-03-8
+8 Arise, LORD! Save me, my God!<br>For you strike the cheekbone of all my foes;<br>you break the teeth of the wicked. ^psalm-03-8
 
-9. Salvation is from the LORD!<br>May your blessing be upon your people! ^psalm-03-9
+9 Salvation is from the LORD!<br>May your blessing be upon your people! ^psalm-03-9
 
 *Selah*
 

@@ -96,19 +96,7 @@ description: 2 Maccabees, Chapter
 
 35 after being humbled through the Lord’s help by those whom he had thought of no account, laid aside his fine clothes and fled alone across country like a runaway slave, until he reached Antioch. He was eminently successful in destroying his own army. ^2-maccabees-08-35
 
-36 So he who had promised to provide tribute for the Romans by the capture of the people of Jerusalem proclaimed that the Jews had a champion, and that because they followed the laws laid down by him, they were unharmed. ^2-maccabees-08-36
-
-. (8:8]–[29], [34]–[35]] This account of the campaign of Nicanor and Gorgias against Judas is paralleled, with certain differences, in [1 Mc 3:38]–[4:24].
-
-. (8:10]] Tribute owed by the king to the Romans: the payment imposed on Antiochus III in 188 B.C. by the treaty of Apamea.
-
-. (8:11]] Ninety slaves for a talent: a low price for so many slaves, thus expressing the opponents’ contempt for the Jews.
-
-. (8:20]] Galatians: a mercenary force, defeated by Jews and Macedonians in Babylon. Nothing else is known about this battle.
-
-. (8:22]] Joseph: called John in [1 Mc 2:2]; [9:36], [38]. This paragraph interrupts the story of Nicanor’s defeat, which is resumed in v. [34]. The purpose of the author apparently is to group together the defeats suffered by the Syrians on various occasions. Battles against Timothy are recounted in [1 Mc 5:37]–[44] and [2 Mc 12:10]–[25]; against Bacchides, in [1 Mc 7:8]–[20].
-
-. (8:23]] Eleazar: this parenthetical reference notes the existence of a fifth brother; cf. [1 Mc 2:5].
+36 So he who had promised to provide tribute for the Romans by the capture of the people of Jerusalem proclaimed that the Jews had a champion, and that because they followed the laws laid down by him, they were unharmed.<br>. (8:8]–[29], [34]–[35]] This account of the campaign of Nicanor and Gorgias against Judas is paralleled, with certain differences, in [1 Mc 3:38]–[4:24].<br>. (8:10]] Tribute owed by the king to the Romans: the payment imposed on Antiochus III in 188 B.C. by the treaty of Apamea.<br>. (8:11]] Ninety slaves for a talent: a low price for so many slaves, thus expressing the opponents’ contempt for the Jews.<br>. (8:20]] Galatians: a mercenary force, defeated by Jews and Macedonians in Babylon. Nothing else is known about this battle.<br>. (8:22]] Joseph: called John in [1 Mc 2:2]; [9:36], [38]. This paragraph interrupts the story of Nicanor’s defeat, which is resumed in v. [34]. The purpose of the author apparently is to group together the defeats suffered by the Syrians on various occasions. Battles against Timothy are recounted in [1 Mc 5:37]–[44] and [2 Mc 12:10]–[25]; against Bacchides, in [1 Mc 7:8]–[20].<br>. (8:23]] Eleazar: this parenthetical reference notes the existence of a fifth brother; cf. [1 Mc 2:5]. ^2-maccabees-08-36
 
 a. (8:1]–[7]] [2 Mc 5:27]; [1 Mc 3:10]–[26].
 

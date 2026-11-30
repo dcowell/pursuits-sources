@@ -44,9 +44,7 @@ description: Ezra, Chapter 4
 
 10 and the other peoples whom the great and illustrious Osnappar transported and settled in the city of Samaria and elsewhere in the province West-of-Euphrates, as follows….” ^ezra-04-10
 
-11 This is a copy of the letter that they sent to him: ^ezra-04-11
-
-“To King Artaxerxes, your servants, the men of West-of-Euphrates, as follows:
+11 This is a copy of the letter that they sent to him:<br>“To King Artaxerxes, your servants, the men of West-of-Euphrates, as follows: ^ezra-04-11
 
 12 Let it be known to the king that the Jews who came up from you to us have arrived at Jerusalem and are now rebuilding this rebellious and evil city. They are completing its walls, and the foundations have already been laid. ^ezra-04-12
 

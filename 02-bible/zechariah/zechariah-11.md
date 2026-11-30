@@ -22,27 +22,11 @@ description: Zechariah, Chapter 11
 
 ### The Cry of Trees, Shepherds, and Lions
 
-1 Open your doors, Lebanon, ^zechariah-11-1
+1 Open your doors, Lebanon,<br>that fire may devour your cedars! ^zechariah-11-1
 
-that fire may devour your cedars!
+2 Wail, cypress trees,<br>for the cedars are fallen,<br>the mighty are destroyed!<br>Wail, oaks of Bashan,<br>for the dense forest is cut down! ^zechariah-11-2
 
-2 Wail, cypress trees, ^zechariah-11-2
-
-for the cedars are fallen,
-
-the mighty are destroyed!
-
-Wail, oaks of Bashan,
-
-for the dense forest is cut down!
-
-3 Listen! the wailing of shepherds, ^zechariah-11-3
-
-their glory has been destroyed.
-
-Listen! the roaring of young lions,
-
-the thickets of the Jordan are destroyed.
+3 Listen! the wailing of shepherds,<br>their glory has been destroyed.<br>Listen! the roaring of young lions,<br>the thickets of the Jordan are destroyed. ^zechariah-11-3
 
 **The Shepherd Narrative.**
 
@@ -74,17 +58,7 @@ the thickets of the Jordan are destroyed.
 
 ### Oracle to the Worthless Shepherd
 
-17 Ah! my worthless shepherd ^zechariah-11-17
-
-who forsakes the flock!
-
-May the sword fall upon his arm
-
-and upon his right eye;
-
-His arm will surely wither,
-
-and his right eye surely go blind!
+17 Ah! my worthless shepherd<br>who forsakes the flock!<br>May the sword fall upon his arm<br>and upon his right eye;<br>His arm will surely wither,<br>and his right eye surely go blind! ^zechariah-11-17
 
 \* (11:4] – [17) This narrative has features of an allegory, a parable, and a commissioning narrative. The use of a symbolic action (vv. [7], [10], [14]), however, places this text squarely in the tradition of classical prophecy. For example, the staff “Delight” signifies the Mosaic covenant, and the staff “Union” signifies the union of Israel and Judah. Breaking the staffs signifies the breaking of the Mosaic covenant (resulting in the destruction of Jerusalem and the exile) and the historical schism between north and south. In this narrative the prophet is the “shepherd” of God’s flock, which is to be slaughtered. The “three shepherds” of v. [8] represent either leaders responsible for the decay in Israelite society or false prophets (cf. vv. [15], [17] and [13:2] – [6]). The service of the good shepherd is contemptuously valued at thirty pieces of silver, the legal indemnity for a gored slave (([[exodus-21|Ex 21]]:32]). The prophet throws the money into the Temple treasury, showing how poorly God’s love is requited (cf. ([[matthew-26|Mt 26]]:14] – [16]; [27:5]). With great rhetorical irony, payment is rejected. The entire wage-payment scenario may be regarded as another symbolic action, embedded within the primary action.
 

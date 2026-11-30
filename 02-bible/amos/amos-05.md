@@ -22,199 +22,65 @@ description: Amos, Chapter 5
 
 ### Third Summons
 
-1 Hear this word which I utter concerning you, ^amos-05-1
+1 Hear this word which I utter concerning you,<br>this dirge, house of Israel: ^amos-05-1
 
-this dirge, house of Israel:
+2 She is fallen, to rise no more,<br>virgin Israel;<br>She lies abandoned on her land,<br>with no one to raise her up. ^amos-05-2
 
-2 She is fallen, to rise no more, ^amos-05-2
+3 For thus says the Lord G OD<br>to the house of Israel:<br>The city that marched out with a thousand<br>shall be left with a hundred,<br>Another that marched out with a hundred<br>shall be left with ten. ^amos-05-3
 
-virgin Israel;
+4 For thus says the LORD<br>to the house of Israel:<br>Seek me, that you may live, ^amos-05-4
 
-She lies abandoned on her land,
+5 but do not seek Bethel;<br>Do not come to Gilgal,<br>and do not cross over to Beer-sheba;<br>For Gilgal shall be led into exile<br>and Bethel shall be no more. ^amos-05-5
 
-with no one to raise her up.
+6 Seek the LORD, that you may live,<br>lest he flare up against the house of Joseph like a fire<br>that shall consume the house of Israel, with no one to quench it. ^amos-05-6
 
-3 For thus says the Lord G OD ^amos-05-3
+8 The one who made the Pleiades and Orion,<br>who turns darkness into dawn,<br>and darkens day into night;<br>Who summons the waters of the sea,<br>and pours them out on the surface of the earth; ^amos-05-8
 
-to the house of Israel:
-
-The city that marched out with a thousand
-
-shall be left with a hundred,
-
-Another that marched out with a hundred
-
-shall be left with ten.
-
-4 For thus says the LORD ^amos-05-4
-
-to the house of Israel:
-
-Seek me, that you may live,
-
-5 but do not seek Bethel; ^amos-05-5
-
-Do not come to Gilgal,
-
-and do not cross over to Beer-sheba;
-
-For Gilgal shall be led into exile
-
-and Bethel shall be no more.
-
-6 Seek the LORD, that you may live, ^amos-05-6
-
-lest he flare up against the house of Joseph like a fire
-
-that shall consume the house of Israel, with no one to quench it.
-
-8 The one who made the Pleiades and Orion, ^amos-05-8
-
-who turns darkness into dawn,
-
-and darkens day into night;
-
-Who summons the waters of the sea,
-
-and pours them out on the surface of the earth;
-
-9 Who makes destruction fall suddenly upon the stronghold ^amos-05-9
-
-and brings ruin upon the fortress,
-
-the LORD is his name.
+9 Who makes destruction fall suddenly upon the stronghold<br>and brings ruin upon the fortress,<br>the LORD is his name. ^amos-05-9
 
 # Iv. Three Woes
 
 ## First Woe
 
-7 Woe to those who turn justice into wormwood ^amos-05-7
+7 Woe to those who turn justice into wormwood<br>and cast righteousness to the ground, ^amos-05-7
 
-and cast righteousness to the ground,
+10 They hate those who reprove at the gate<br>and abhor those who speak with integrity; ^amos-05-10
 
-10 They hate those who reprove at the gate ^amos-05-10
+11 Therefore, because you tax the destitute<br>and exact from them levies of grain,<br>Though you have built houses of hewn stone,<br>you shall not live in them;<br>Though you have planted choice vineyards,<br>you shall not drink their wine. ^amos-05-11
 
-and abhor those who speak with integrity;
+12 Yes, I know how many are your crimes,<br>how grievous your sins:<br>Oppressing the just, accepting bribes,<br>turning away the needy at the gate. ^amos-05-12
 
-11 Therefore, because you tax the destitute ^amos-05-11
+13 (Therefore at this time the wise are struck dumb<br>for it is an evil time.) ^amos-05-13
 
-and exact from them levies of grain,
+14 Seek good and not evil,<br>that you may live;<br>Then truly the LORD, the God of hosts,<br>will be with you as you claim. ^amos-05-14
 
-Though you have built houses of hewn stone,
+15 Hate evil and love good,<br>and let justice prevail at the gate;<br>Then it may be that the LORD, the God of hosts,<br>will have pity on the remnant of Joseph. ^amos-05-15
 
-you shall not live in them;
+16 Therefore, thus says the LORD,<br>the God of hosts, the Lord:<br>In every square there shall be lamentation,<br>and in every street they shall cry, “Oh, no!”<br>They shall summon the farmers to wail<br>and the professional mourners to lament. ^amos-05-16
 
-Though you have planted choice vineyards,
-
-you shall not drink their wine.
-
-12 Yes, I know how many are your crimes, ^amos-05-12
-
-how grievous your sins:
-
-Oppressing the just, accepting bribes,
-
-turning away the needy at the gate.
-
-13 (Therefore at this time the wise are struck dumb ^amos-05-13
-
-for it is an evil time.)
-
-14 Seek good and not evil, ^amos-05-14
-
-that you may live;
-
-Then truly the LORD, the God of hosts,
-
-will be with you as you claim.
-
-15 Hate evil and love good, ^amos-05-15
-
-and let justice prevail at the gate;
-
-Then it may be that the LORD, the God of hosts,
-
-will have pity on the remnant of Joseph.
-
-16 Therefore, thus says the LORD, ^amos-05-16
-
-the God of hosts, the Lord:
-
-In every square there shall be lamentation,
-
-and in every street they shall cry, “Oh, no!”
-
-They shall summon the farmers to wail
-
-and the professional mourners to lament.
-
-17 And in every vineyard there shall be lamentation ^amos-05-17
-
-when I pass through your midst, says the LORD.
+17 And in every vineyard there shall be lamentation<br>when I pass through your midst, says the LORD. ^amos-05-17
 
 ## Second Woe
 
-18 Woe to those who yearn ^amos-05-18
+18 Woe to those who yearn<br>for the day of the LORD!<br>What will the day of the LORD mean for you?<br>It will be darkness, not light! ^amos-05-18
 
-for the day of the LORD!
+19 As if someone fled from a lion<br>and a bear met him;<br>Or as if on entering the house<br>he rested his hand against the wall,<br>and a snake bit it. ^amos-05-19
 
-What will the day of the LORD mean for you?
+20 Truly, the day of the LORD will be darkness, not light,<br>gloom without any brightness! ^amos-05-20
 
-It will be darkness, not light!
+21 I hate, I despise your feasts,<br>I take no pleasure in your solemnities. ^amos-05-21
 
-19 As if someone fled from a lion ^amos-05-19
+22 Even though you bring me your burnt offerings and grain offerings<br>I will not accept them;<br>Your stall-fed communion offerings,<br>I will not look upon them. ^amos-05-22
 
-and a bear met him;
+23 Take away from me<br>your noisy songs;<br>The melodies of your harps,<br>I will not listen to them. ^amos-05-23
 
-Or as if on entering the house
+24 Rather let justice surge like waters,<br>and righteousness like an unfailing stream. ^amos-05-24
 
-he rested his hand against the wall,
+25 Did you bring me sacrifices and grain offerings<br>for forty years in the desert, O house of Israel? ^amos-05-25
 
-and a snake bit it.
+26 Yet you will carry away Sukuth, your king,<br>and Kaiwan, your star-image,<br>your gods that you have made for yourselves, ^amos-05-26
 
-20 Truly, the day of the LORD will be darkness, not light, ^amos-05-20
-
-gloom without any brightness!
-
-21 I hate, I despise your feasts, ^amos-05-21
-
-I take no pleasure in your solemnities.
-
-22 Even though you bring me your burnt offerings and grain offerings ^amos-05-22
-
-I will not accept them;
-
-Your stall-fed communion offerings,
-
-I will not look upon them.
-
-23 Take away from me ^amos-05-23
-
-your noisy songs;
-
-The melodies of your harps,
-
-I will not listen to them.
-
-24 Rather let justice surge like waters, ^amos-05-24
-
-and righteousness like an unfailing stream.
-
-25 Did you bring me sacrifices and grain offerings ^amos-05-25
-
-for forty years in the desert, O house of Israel?
-
-26 Yet you will carry away Sukuth, your king, ^amos-05-26
-
-and Kaiwan, your star-image,
-
-your gods that you have made for yourselves,
-
-27 As I exile you beyond Damascus, ^amos-05-27
-
-says the LORD,
-
-whose name is the God of hosts.
+27 As I exile you beyond Damascus,<br>says the LORD,<br>whose name is the God of hosts. ^amos-05-27
 
 \* (5:1] – [17) These verses form a chiastic section beginning and ending with a lament over Israel (vv. [2], [16] – [17]) and containing a double appeal to “seek” the Lord (vv. [4], [14]). This editorial arrangement gives the whole section a negative cast, in effect nullifying the only hopeful verse in Amos (v. [15]). Israel is as good as dead.
 

@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 52
 url: https://bible.usccb.org/bible/psalms/52
 aliases:
- - Psalm 52
- - psalm-52
+  - Psalm 52
+  - psalm-52
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,37 +20,37 @@ description: Psalms, Psalm 52
 
 ## The Deceitful Tongue
 
-1. For the leader. A *maskil* of David, ^psalm-52-1
+1 For the leader. A *maskil* of David, ^psalm-52-1
 
-2. when Doeg the Edomite entered and reported to Saul, saying to him: “David has entered the house of Ahimelech.” ^psalm-52-2
+2 when Doeg the Edomite entered and reported to Saul, saying to him: “David has entered the house of Ahimelech.” ^psalm-52-2
 
 ### I
 
-3. Why do you glory in what is evil, you who are mighty by the mercy of God?<br>All day long ^psalm-52-3
+3 Why do you glory in what is evil, you who are mighty by the mercy of God?<br>All day long ^psalm-52-3
 
-4. you are thinking up intrigues;<br>your tongue is like a sharpened razor,<br>you worker of deceit. ^psalm-52-4
+4 you are thinking up intrigues;<br>your tongue is like a sharpened razor,<br>you worker of deceit. ^psalm-52-4
 
-5. You love evil more than good,<br>lying rather than saying what is right. ^psalm-52-5
+5 You love evil more than good,<br>lying rather than saying what is right. ^psalm-52-5
 
 *Selah*
 
-6. You love all the words that create confusion,<br>you deceitful tongue. ^psalm-52-6
+6 You love all the words that create confusion,<br>you deceitful tongue. ^psalm-52-6
 
 ### II
 
-7. God too will strike you down forever,<br>he will lay hold of you and pluck you from your tent,<br>uproot you from the land of the living. ^psalm-52-7
+7 God too will strike you down forever,<br>he will lay hold of you and pluck you from your tent,<br>uproot you from the land of the living. ^psalm-52-7
 
 *Selah*
 
-8. The righteous will see and they will fear;<br>but they will laugh at him: ^psalm-52-8
+8 The righteous will see and they will fear;<br>but they will laugh at him: ^psalm-52-8
 
-9. “Behold the man! He did not take God as his refuge,<br>but he trusted in the abundance of his wealth,<br>and grew powerful through his wickedness.” ^psalm-52-9
+9 “Behold the man! He did not take God as his refuge,<br>but he trusted in the abundance of his wealth,<br>and grew powerful through his wickedness.” ^psalm-52-9
 
 ### III
 
-10. But I, like an olive tree flourishing in the house of God,<br>I trust in God’s mercy forever and ever. ^psalm-52-10
+10 But I, like an olive tree flourishing in the house of God,<br>I trust in God’s mercy forever and ever. ^psalm-52-10
 
-11. I will thank you forever<br>for what you have done.<br>I will put my hope in your name—for it is good,<br>—in the presence of those devoted to you. ^psalm-52-11
+11 I will thank you forever<br>for what you have done.<br>I will put my hope in your name—for it is good,<br>—in the presence of those devoted to you. ^psalm-52-11
 
 \* (Psalm 52) A condemnation of the powerful and arrogant ([Ps 52:3] – [6]), who bring down upon themselves God’s judgment ([Ps 52:7]). The just, those who trust in God alone, are gladdened and strengthened by the downfall of their traditional enemies ([Ps 52:8] – [9]).
 

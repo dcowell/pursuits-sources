@@ -50,23 +50,9 @@ description: Matthew, Chapter 13
 
 13 This is why I speak to them in parables, because ‘they look but do not see and hear but do not listen or understand.’ ^matthew-13-13
 
-14 Isaiah’s prophecy is fulfilled in them, which says: ^matthew-13-14
+14 Isaiah’s prophecy is fulfilled in them, which says:<br>‘You shall indeed hear but not understand,<br>you shall indeed look but never see. ^matthew-13-14
 
-‘You shall indeed hear but not understand,
-
-you shall indeed look but never see.
-
-15 Gross is the heart of this people, ^matthew-13-15
-
-they will hardly hear with their ears, they have closed their eyes,
-
-lest they see with their eyes
-
-and hear with their ears
-
-and understand with their heart and be converted,
-
-and I heal them.’
+15 Gross is the heart of this people,<br>they will hardly hear with their ears, they have closed their eyes,<br>lest they see with their eyes<br>and hear with their ears<br>and understand with their heart and be converted,<br>and I heal them.’ ^matthew-13-15
 
 **The Privilege of Discipleship.**
 
@@ -118,11 +104,7 @@ and I heal them.’
 
 34 All these things Jesus spoke to the crowds in parables. He spoke to them only in parables, ^matthew-13-34
 
-35 to fulfill what had been said through the prophet: ^matthew-13-35
-
-“I will open my mouth in parables,
-
-I will announce what has lain hidden from the foundation \[of the world\].”
+35 to fulfill what had been said through the prophet:<br>“I will open my mouth in parables,<br>I will announce what has lain hidden from the foundation \[of the world\].” ^matthew-13-35
 
 **The Explanation of the Parable of the Weeds.**
 

@@ -38,8 +38,6 @@ description: 1 Chronicles, Chapter 12
 
 8 Joelah and Zebadiah, sons of Jeroham, from Gedor. ^1-chronicles-12-8
 
-<br>
-
 9 Some of the Gadites also went over to David when he was at the stronghold in the wilderness. They were valiant warriors, experienced soldiers equipped with shield and spear, fearsome as lions, swift as gazelles on the mountains. ^1-chronicles-12-9
 
 10 Ezer was their chief, Obadiah was second, Eliab third, ^1-chronicles-12-10
@@ -56,23 +54,11 @@ description: 1 Chronicles, Chapter 12
 
 16 It was they who crossed over the Jordan in the first month, when it was overflowing both its banks, and chased away all who were in the valleys to the east and to the west. ^1-chronicles-12-16
 
-<br>
-
 17 Some Benjaminites and Judahites also came to David at the stronghold. ^1-chronicles-12-17
 
-18 David went out to meet them and addressed them in these words: “If you come peacefully, to help me, I am of a mind to have you join me. But if you have come to betray me to my enemies though my hands have done no wrong, may the God of our ancestors see and punish you.” ^1-chronicles-12-18
+18 David went out to meet them and addressed them in these words: “If you come peacefully, to help me, I am of a mind to have you join me. But if you have come to betray me to my enemies though my hands have done no wrong, may the God of our ancestors see and punish you.”<br><br> ^1-chronicles-12-18
 
-<br>
-
-19 Then a spirit clothed Amasai, the chief of the Thirty, and he answered David: ^1-chronicles-12-19
-“We are yours, O David,
-we are with you, son of Jesse.
-Peace, peace to you,
-and peace to him who helps you;
-may your God be your helper!”<br>
-So David received them and placed them among the leaders of his troops.
-
-<br>
+19 Then a spirit clothed Amasai, the chief of the Thirty, and he answered David:<br>“We are yours, O David,<br>we are with you, son of Jesse.<br>Peace, peace to you,<br>and peace to him who helps you;<br>may your God be your helper!”<br><br>So David received them and placed them among the leaders of his troops. ^1-chronicles-12-19
 
 20 Men from Manasseh also deserted to David when he came with the Philistines to battle against Saul. However, he did not help the Philistines, for their lords took counsel and sent him home, saying, “At the cost of our heads he will desert to his master Saul.” ^1-chronicles-12-20
 
@@ -115,14 +101,11 @@ So David received them and placed them among the leaders of his troops.
 
 38 From the other side of the Jordan, of the Reubenites, Gadites, and the half-tribe of Manasseh, men equipped with every kind of weapon of war: one hundred and twenty thousand. ^1-chronicles-12-38
 
-<br>
-
 39 All these soldiers, drawn up in battle order, came to Hebron with the resolute intention of making David king over all Israel. The rest of Israel was likewise of one mind to make David king. ^1-chronicles-12-39
 
 40 They remained with David for three days, eating and drinking, for their relatives had prepared for them. ^1-chronicles-12-40
 
-41 Moreover, their neighbors from as far as Issachar, Zebulun, and Naphtali came bringing food on donkeys, camels, mules, and oxen—provisions in great quantity of meal, pressed figs, raisins, wine, oil, oxen, and sheep. For there was  ^1-chronicles-12-41
-rejoicing in Israel.
+41 Moreover, their neighbors from as far as Issachar, Zebulun, and Naphtali came bringing food on donkeys, camels, mules, and oxen—provisions in great quantity of meal, pressed figs, raisins, wine, oil, oxen, and sheep. For there was<br>rejoicing in Israel. ^1-chronicles-12-41
 
 \* \[[12:21]\] See note on [27:1] – [15].
 

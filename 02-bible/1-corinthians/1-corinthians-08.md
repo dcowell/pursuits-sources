@@ -32,15 +32,7 @@ description: 1 Corinthians, Chapter 8
 
 5 Indeed, even though there are so-called gods in heaven and on earth (there are, to be sure, many “gods” and many “lords”), ^1-corinthians-08-5
 
-6 yet for us there is ^1-corinthians-08-6
-
-one God, the Father,
-
-from whom all things are and for whom we exist,
-
-and one Lord, Jesus Christ,
-
-through whom all things are and through whom we exist.
+6 yet for us there is<br>one God, the Father,<br>from whom all things are and for whom we exist,<br>and one Lord, Jesus Christ,<br>through whom all things are and through whom we exist. ^1-corinthians-08-6
 
 **Practical Rules.**
 

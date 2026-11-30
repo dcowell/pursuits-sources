@@ -30,27 +30,9 @@ description: 2 Kings, Chapter 20
 
 4 Before Isaiah had left the central courtyard, the word of the LORD came to him: ^2-kings-20-4
 
-5 Go back and tell Hezekiah, the leader of my people: “Thus says the LORD, the God of David your father: ^2-kings-20-5
+5 Go back and tell Hezekiah, the leader of my people: “Thus says the LORD, the God of David your father:<br>I have heard your prayer;<br>I have seen your tears.<br>Now I am healing you.<br>On the third day you shall go up<br>to the house of the LORD. ^2-kings-20-5
 
-I have heard your prayer;
-
-I have seen your tears.
-
-Now I am healing you.
-
-On the third day you shall go up
-
-to the house of the LORD.
-
-6 I will add to your life fifteen years. ^2-kings-20-6
-
-I will rescue you and this city
-
-from the hand of the king of Assyria;
-
-I will be a shield to this city
-
-for my own sake and the sake of David my servant.”
+6 I will add to your life fifteen years.<br>I will rescue you and this city<br>from the hand of the king of Assyria;<br>I will be a shield to this city<br>for my own sake and the sake of David my servant.” ^2-kings-20-6
 
 7 Then Isaiah said, “Bring a poultice of figs and apply it to the boil for his recovery.” ^2-kings-20-7
 

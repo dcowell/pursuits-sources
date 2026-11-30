@@ -42,25 +42,11 @@ description: 2 Timothy, Chapter 2
 
 10 Therefore, I bear with everything for the sake of those who are chosen, so that they too may obtain the salvation that is in Christ Jesus, together with eternal glory. ^2-timothy-02-10
 
-11 This saying is trustworthy: ^2-timothy-02-11
+11 This saying is trustworthy:<br>If we have died with him<br>we shall also live with him; ^2-timothy-02-11
 
-If we have died with him
+12 if we persevere<br>we shall also reign with him.<br>But if we deny him<br>he will deny us. ^2-timothy-02-12
 
-we shall also live with him;
-
-12 if we persevere ^2-timothy-02-12
-
-we shall also reign with him.
-
-But if we deny him
-
-he will deny us.
-
-13 If we are unfaithful ^2-timothy-02-13
-
-he remains faithful,
-
-for he cannot deny himself.
+13 If we are unfaithful<br>he remains faithful,<br>for he cannot deny himself. ^2-timothy-02-13
 
 # Iii. Instructions Concerning False Teaching
 

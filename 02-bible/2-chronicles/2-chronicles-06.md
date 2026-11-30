@@ -20,13 +20,9 @@ description: 2 Chronicles, Chapter 6
 
 ## Chapter 6
 
-1 Then Solomon said: ^2-chronicles-06-1
+1 Then Solomon said:<br>“The LORD intends to dwell in the dark cloud; ^2-chronicles-06-1
 
-“The LORD intends to dwell in the dark cloud;
-
-2 I have built you a princely house, ^2-chronicles-06-2
-
-the base for your enthronement forever.”
+2 I have built you a princely house,<br>the base for your enthronement forever.” ^2-chronicles-06-2
 
 3 The king turned and blessed the whole assembly of Israel, while the whole assembly of Israel stood. ^2-chronicles-06-3
 
@@ -106,19 +102,9 @@ the base for your enthronement forever.”
 
 40 Now, my God, may your eyes be open and your ears be attentive to the prayer of this place. ^2-chronicles-06-40
 
-41 And now: ^2-chronicles-06-41
+41 And now:<br>“Arise, LORD God, come to your resting place,<br>you and your majestic ark.<br>Your priests, LORD God, will be clothed with salvation,<br>your faithful ones rejoice in good things. ^2-chronicles-06-41
 
-“Arise, LORD God, come to your resting place,
-
-you and your majestic ark.
-
-Your priests, LORD God, will be clothed with salvation,
-
-your faithful ones rejoice in good things.
-
-42 LORD God, do not reject the plea of your anointed, ^2-chronicles-06-42
-
-remember the devotion of David, your servant.”
+42 LORD God, do not reject the plea of your anointed,<br>remember the devotion of David, your servant.” ^2-chronicles-06-42
 
 \* (6:6) Jerusalem…David: [Ps 132:11], [13] puts in parallel the Lord’s choice of David and Zion, the royal house of David and the mountain in Jerusalem as the site for the Lord’s house.
 

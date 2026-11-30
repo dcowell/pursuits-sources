@@ -50,9 +50,7 @@ description: Judith, Chapter 8
 
 13 And now it is the Lord Almighty you are putting to the test, but you will never understand anything! ^judith-08-13
 
-14 You cannot plumb the depths of the human heart or grasp the workings of the human mind; how then can you fathom God, who has made all these things, or discern his mind, or understand his plan? ^judith-08-14
-
-“No, my brothers, do not anger the Lord our God.
+14 You cannot plumb the depths of the human heart or grasp the workings of the human mind; how then can you fathom God, who has made all these things, or discern his mind, or understand his plan?<br>“No, my brothers, do not anger the Lord our God. ^judith-08-14
 
 15 For if he does not plan to come to our aid within the five days, he has it equally within his power to protect us at such time as he pleases, or to destroy us in the sight of our enemies. ^judith-08-15
 

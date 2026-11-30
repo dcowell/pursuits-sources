@@ -34,11 +34,7 @@ description: romans-chapter 10
 
 7 or ‘Who will go down into the abyss?’ (that is, to bring Christ up from the dead).” ^romans-10-7
 
-8 But what does it say? ^romans-10-8
-
-“The word is near you,
-
-in your mouth and in your heart”
+8 But what does it say?<br>“The word is near you,<br>in your mouth and in your heart” ^romans-10-8
 
 (that is, the word of faith that we preach),
 
@@ -60,23 +56,11 @@ in your mouth and in your heart”
 
 17 Thus faith comes from what is heard, and what is heard comes through the word of Christ. ^romans-10-17
 
-18 But I ask, did they not hear? Certainly they did; for ^romans-10-18
+18 But I ask, did they not hear? Certainly they did; for<br>“Their voice has gone forth to all the earth,<br>and their words to the ends of the world.” ^romans-10-18
 
-“Their voice has gone forth to all the earth,
+19 But I ask, did not Israel understand? First Moses says:<br>“I will make you jealous of those who are not a nation;<br>with a senseless nation I will make you angry.” ^romans-10-19
 
-and their words to the ends of the world.”
-
-19 But I ask, did not Israel understand? First Moses says: ^romans-10-19
-
-“I will make you jealous of those who are not a nation;
-
-with a senseless nation I will make you angry.”
-
-20 Then Isaiah speaks boldly and says: ^romans-10-20
-
-“I was found \[by\] those who were not seeking me;
-
-I revealed myself to those who were not asking for me.”
+20 Then Isaiah speaks boldly and says:<br>“I was found \[by\] those who were not seeking me;<br>I revealed myself to those who were not asking for me.” ^romans-10-20
 
 21 But regarding Israel he says, “All day long I stretched out my hands to a disobedient and contentious people.” ^romans-10-21
 

@@ -24,11 +24,7 @@ description: Ezekiel, Chapter 18
 
 1 The word of the LORD came to me: Son of man, ^ezekiel-18-1
 
-2 what is the meaning of this proverb you recite in the land of Israel: ^ezekiel-18-2
-
-“Parents eat sour grapes,
-
-but the children’s teeth are set on edge”?
+2 what is the meaning of this proverb you recite in the land of Israel:<br>“Parents eat sour grapes,<br>but the children’s teeth are set on edge”? ^ezekiel-18-2
 
 3 As I live—oracle of the Lord G OD: I swear that none of you will ever repeat this proverb in Israel. ^ezekiel-18-3
 

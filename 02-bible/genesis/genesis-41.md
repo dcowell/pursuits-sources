@@ -109,17 +109,13 @@ bible_chapter: "41"
 
 42 With that, Pharaoh took off his signet ring and put it on Joseph’s finger. He dressed him in robes of fine linen and put a gold chain around his neck. ^genesis-41-42
 
-43 He then had him ride in his second chariot, and they shouted “Abrek!” before him. ^genesis-41-43
-
-Thus was Joseph installed over the whole land of Egypt.
+43 He then had him ride in his second chariot, and they shouted “Abrek!” before him.<br>Thus was Joseph installed over the whole land of Egypt. ^genesis-41-43
 
 44 “I am Pharaoh,” he told Joseph, “but without your approval no one shall lift hand or foot in all the land of Egypt.” ^genesis-41-44
 
 45 Pharaoh also bestowed the name of Zaphenath-paneah on Joseph, and he gave him in marriage Asenath, the daughter of Potiphera, priest of Heliopolis. And Joseph went out over the land of Egypt. ^genesis-41-45
 
-46 Joseph was thirty years old when he entered the service of Pharaoh, king of Egypt. ^genesis-41-46
-
-After Joseph left Pharaoh, he went throughout the land of Egypt.
+46 Joseph was thirty years old when he entered the service of Pharaoh, king of Egypt.<br>After Joseph left Pharaoh, he went throughout the land of Egypt. ^genesis-41-46
 
 47 During the seven years of plenty, when the land produced abundant crops, ^genesis-41-47
 

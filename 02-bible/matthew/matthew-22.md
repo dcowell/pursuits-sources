@@ -116,11 +116,7 @@ description: Matthew, Chapter 22
 
 43 He said to them, “How, then, does David, inspired by the Spirit, call him ‘lord,’ saying: ^matthew-22-43
 
-44 ‘The Lord said to my lord, ^matthew-22-44
-
-“Sit at my right hand
-
-until I place your enemies under your feet”’?
+44 ‘The Lord said to my lord,<br>“Sit at my right hand<br>until I place your enemies under your feet”’? ^matthew-22-44
 
 45 If David calls him ‘lord,’ how can he be his son?” ^matthew-22-45
 

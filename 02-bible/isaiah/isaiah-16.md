@@ -20,115 +20,29 @@ description: Isaiah, Chapter 16
 
 ## Chapter 16
 
-1 Send them forth, hugging the earth like reptiles, ^isaiah-16-1
+1 Send them forth, hugging the earth like reptiles,<br>from Sela across the desert,<br>to the mount of daughter Zion. ^isaiah-16-1
 
-from Sela across the desert,
+2 Like flushed birds,<br>like scattered nestlings,<br>Are the daughters of Moab<br>at the fords of the Arnon. ^isaiah-16-2
 
-to the mount of daughter Zion.
+3 Offer counsel, take their part;<br>at high noon make your shade like the night;<br>Hide the outcasts,<br>do not betray the fugitives. ^isaiah-16-3
 
-2 Like flushed birds, ^isaiah-16-2
+4 Let the outcasts of Moab live with you,<br>be their shelter from the destroyer.<br>When there is an end to the oppressor,<br>when destruction has ceased,<br>and the marauders have vanished from the land, ^isaiah-16-4
 
-like scattered nestlings,
+5 A throne shall be set up in mercy,<br>and on it shall sit in fidelity,<br>in David’s tent,<br>A judge upholding right,<br>prompt to do justice. ^isaiah-16-5
 
-Are the daughters of Moab
+6 We have heard of the pride of Moab,<br>how very proud he is,<br>Of his haughtiness, pride, and arrogance<br>that his empty words do not match. ^isaiah-16-6
 
-at the fords of the Arnon.
+7 Therefore let Moab wail,<br>let everyone wail for Moab;<br>For the raisin cakes of Kir-hareseth<br>let them sigh, stricken with grief. ^isaiah-16-7
 
-3 Offer counsel, take their part; ^isaiah-16-3
+8 The terraced slopes of Heshbon languish,<br>the vines of Sibmah,<br>Whose clusters once overpowered<br>the lords of nations,<br>Reaching as far as Jazer<br>winding through the wilderness,<br>Whose branches spread forth,<br>crossing over the sea. ^isaiah-16-8
 
-at high noon make your shade like the night;
+9 Therefore I weep with Jazer<br>for the vines of Sibmah;<br>I drench you with my tears,<br>Heshbon and Elealeh;<br>For on your summer fruits and harvests<br>the battle cry has fallen. ^isaiah-16-9
 
-Hide the outcasts,
+10 From the orchards are taken away<br>joy and gladness,<br>In the vineyards there is no singing,<br>no shout of joy;<br>In the wine presses no one treads grapes,<br>the vintage shout is stilled. ^isaiah-16-10
 
-do not betray the fugitives.
+11 Therefore for Moab<br>my heart moans like a lyre,<br>my inmost being for Kir-hareseth. ^isaiah-16-11
 
-4 Let the outcasts of Moab live with you, ^isaiah-16-4
-
-be their shelter from the destroyer.
-
-When there is an end to the oppressor,
-
-when destruction has ceased,
-
-and the marauders have vanished from the land,
-
-5 A throne shall be set up in mercy, ^isaiah-16-5
-
-and on it shall sit in fidelity,
-
-in David’s tent,
-
-A judge upholding right,
-
-prompt to do justice.
-
-6 We have heard of the pride of Moab, ^isaiah-16-6
-
-how very proud he is,
-
-Of his haughtiness, pride, and arrogance
-
-that his empty words do not match.
-
-7 Therefore let Moab wail, ^isaiah-16-7
-
-let everyone wail for Moab;
-
-For the raisin cakes of Kir-hareseth
-
-let them sigh, stricken with grief.
-
-8 The terraced slopes of Heshbon languish, ^isaiah-16-8
-
-the vines of Sibmah,
-
-Whose clusters once overpowered
-
-the lords of nations,
-
-Reaching as far as Jazer
-
-winding through the wilderness,
-
-Whose branches spread forth,
-
-crossing over the sea.
-
-9 Therefore I weep with Jazer ^isaiah-16-9
-
-for the vines of Sibmah;
-
-I drench you with my tears,
-
-Heshbon and Elealeh;
-
-For on your summer fruits and harvests
-
-the battle cry has fallen.
-
-10 From the orchards are taken away ^isaiah-16-10
-
-joy and gladness,
-
-In the vineyards there is no singing,
-
-no shout of joy;
-
-In the wine presses no one treads grapes,
-
-the vintage shout is stilled.
-
-11 Therefore for Moab ^isaiah-16-11
-
-my heart moans like a lyre,
-
-my inmost being for Kir-hareseth.
-
-12 When Moab wears himself out on the high places, ^isaiah-16-12
-
-and enters his sanctuary to pray,
-
-it shall avail him nothing.
+12 When Moab wears himself out on the high places,<br>and enters his sanctuary to pray,<br>it shall avail him nothing. ^isaiah-16-12
 
 13 That is the word the LORD spoke against Moab in times past. ^isaiah-16-13
 

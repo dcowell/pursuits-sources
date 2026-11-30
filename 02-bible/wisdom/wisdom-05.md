@@ -20,135 +20,51 @@ description: Wisdom, Chapter 5
 
 ## Chapter 5
 
-1 Then shall the righteous one with great assurance confront ^wisdom-05-1
+1 Then shall the righteous one with great assurance confront<br>his oppressors who set at nought his labors. ^wisdom-05-1
 
-his oppressors who set at nought his labors.
+2 Seeing this, the wicked shall be shaken with dreadful fear,<br>and be amazed at the unexpected salvation. ^wisdom-05-2
 
-2 Seeing this, the wicked shall be shaken with dreadful fear, ^wisdom-05-2
+3 They shall say among themselves, rueful<br>and groaning through anguish of spirit:<br>“This is the one whom once we held as a laughingstock<br>and as a type for mockery, ^wisdom-05-3
 
-and be amazed at the unexpected salvation.
+4 fools that we were!<br>His life we accounted madness,<br>and death dishonored. ^wisdom-05-4
 
-3 They shall say among themselves, rueful ^wisdom-05-3
+5 See how he is accounted among the heavenly beings;<br>how his lot is with the holy ones! ^wisdom-05-5
 
-and groaning through anguish of spirit:
+6 We, then, have strayed from the way of truth,<br>and the light of righteousness did not shine for us,<br>and the sun did not rise for us. ^wisdom-05-6
 
-“This is the one whom once we held as a laughingstock
+7 We were entangled in the thorns of mischief and of ruin;<br>we journeyed through trackless deserts,<br>but the way of the LORD we never knew. ^wisdom-05-7
 
-and as a type for mockery,
+8 What did our pride avail us?<br>What have wealth and its boastfulness afforded us? ^wisdom-05-8
 
-4 fools that we were! ^wisdom-05-4
+9 All of them passed like a shadow<br>and like a fleeting rumor; ^wisdom-05-9
 
-His life we accounted madness,
+10 Like a ship traversing the heaving water:<br>when it has passed, no trace can be found,<br>no path of its keel in the waves. ^wisdom-05-10
 
-and death dishonored.
+11 Or like a bird flying through the air;<br>no evidence of its course is to be found—<br>But the fluid air, lashed by the beating of pinions,<br>and cleft by the rushing force<br>Of speeding wings, is traversed;<br>and afterward no mark of passage can be found in it. ^wisdom-05-11
 
-5 See how he is accounted among the heavenly beings; ^wisdom-05-5
+12 Or as, when an arrow has been shot at a mark,<br>the parted air straightway flows together again<br>so that none discerns the way it went— ^wisdom-05-12
 
-how his lot is with the holy ones!
+13 Even so, once born, we abruptly came to nought<br>and held no sign of virtue to display,<br>but were consumed in our wickedness.” ^wisdom-05-13
 
-6 We, then, have strayed from the way of truth, ^wisdom-05-6
+14 Yes, the hope of the wicked is like chaff borne by the wind,<br>and like fine, storm-driven snow;<br>Like smoke scattered by the wind,<br>and like the passing memory of the nomad camping for a single day. ^wisdom-05-14
 
-and the light of righteousness did not shine for us,
+15 But the righteous live forever,<br>and in the LORD is their recompense,<br>and the thought of them is with the Most High. ^wisdom-05-15
 
-and the sun did not rise for us.
+16 Therefore shall they receive the splendid crown,<br>the beautiful diadem, from the hand of the LORD,<br>For he will shelter them with his right hand,<br>and protect them with his arm. ^wisdom-05-16
 
-7 We were entangled in the thorns of mischief and of ruin; ^wisdom-05-7
+17 He shall take his zeal for armor<br>and arm creation to requite the enemy, ^wisdom-05-17
 
-we journeyed through trackless deserts,
-
-but the way of the LORD we never knew.
-
-8 What did our pride avail us? ^wisdom-05-8
-
-What have wealth and its boastfulness afforded us?
-
-9 All of them passed like a shadow ^wisdom-05-9
-
-and like a fleeting rumor;
-
-10 Like a ship traversing the heaving water: ^wisdom-05-10
-
-when it has passed, no trace can be found,
-
-no path of its keel in the waves.
-
-11 Or like a bird flying through the air; ^wisdom-05-11
-
-no evidence of its course is to be found—
-
-But the fluid air, lashed by the beating of pinions,
-
-and cleft by the rushing force
-
-Of speeding wings, is traversed;
-
-and afterward no mark of passage can be found in it.
-
-12 Or as, when an arrow has been shot at a mark, ^wisdom-05-12
-
-the parted air straightway flows together again
-
-so that none discerns the way it went—
-
-13 Even so, once born, we abruptly came to nought ^wisdom-05-13
-
-and held no sign of virtue to display,
-
-but were consumed in our wickedness.”
-
-14 Yes, the hope of the wicked is like chaff borne by the wind, ^wisdom-05-14
-
-and like fine, storm-driven snow;
-
-Like smoke scattered by the wind,
-
-and like the passing memory of the nomad camping for a single day.
-
-15 But the righteous live forever, ^wisdom-05-15
-
-and in the LORD is their recompense,
-
-and the thought of them is with the Most High.
-
-16 Therefore shall they receive the splendid crown, ^wisdom-05-16
-
-the beautiful diadem, from the hand of the LORD,
-
-For he will shelter them with his right hand,
-
-and protect them with his arm.
-
-17 He shall take his zeal for armor ^wisdom-05-17
-
-and arm creation to requite the enemy,
-
-18 Shall put on righteousness for a breastplate, ^wisdom-05-18
-
-wear sure judgment for a helmet,
+18 Shall put on righteousness for a breastplate,<br>wear sure judgment for a helmet, ^wisdom-05-18
 
 19 Shall take invincible holiness for a shield, ^wisdom-05-19
 
-20 and sharpen his sudden anger for a sword. ^wisdom-05-20
+20 and sharpen his sudden anger for a sword.<br>The universe will war with him against the foolhardy; ^wisdom-05-20
 
-The universe will war with him against the foolhardy;
+21 Well-aimed bolts of lightning will go forth<br>and from the clouds will leap to the mark as from a well-drawn bow; ^wisdom-05-21
 
-21 Well-aimed bolts of lightning will go forth ^wisdom-05-21
+22 and as from a sling, wrathful hailstones shall be hurled.<br>The waters of the sea will be enraged<br>and flooding rivers will overwhelm them; ^wisdom-05-22
 
-and from the clouds will leap to the mark as from a well-drawn bow;
-
-22 and as from a sling, wrathful hailstones shall be hurled. ^wisdom-05-22
-
-The waters of the sea will be enraged
-
-and flooding rivers will overwhelm them;
-
-23 A mighty wind will confront them ^wisdom-05-23
-
-and winnow them like a tempest;
-
-Thus lawlessness will lay waste the whole earth
-
-and evildoing overturn the thrones of the mighty.
+23 A mighty wind will confront them<br>and winnow them like a tempest;<br>Thus lawlessness will lay waste the whole earth<br>and evildoing overturn the thrones of the mighty. ^wisdom-05-23
 
 \* (5:1] – [13) In contrast to their speech in chap. [2] the wicked now regret their assessment of life and righteousness.
 

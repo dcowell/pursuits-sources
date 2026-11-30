@@ -68,15 +68,7 @@ description: Job, Chapter 1
 
 20 Then Job arose and tore his cloak and cut off his hair. He fell to the ground and worshiped. ^job-01-20
 
-21 He said, ^job-01-21
-
-“Naked I came forth from my mother’s womb,
-
-and naked shall I go back there.
-
-The LORD gave and the LORD has taken away;
-
-blessed be the name of the LORD!”
+21 He said,<br>“Naked I came forth from my mother’s womb,<br>and naked shall I go back there.<br>The LORD gave and the LORD has taken away;<br>blessed be the name of the LORD!” ^job-01-21
 
 22 In all this Job did not sin, nor did he charge God with wrong. ^job-01-22
 

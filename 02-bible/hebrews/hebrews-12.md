@@ -30,15 +30,9 @@ description: Hebrews, Chapter 12
 
 4 In your struggle against sin you have not yet resisted to the point of shedding blood. ^hebrews-12-4
 
-5 You have also forgotten the exhortation addressed to you as sons: ^hebrews-12-5
+5 You have also forgotten the exhortation addressed to you as sons:<br>“My son, do not disdain the discipline of the Lord<br>or lose heart when reproved by him; ^hebrews-12-5
 
-“My son, do not disdain the discipline of the Lord
-
-or lose heart when reproved by him;
-
-6 for whom the Lord loves, he disciplines; ^hebrews-12-6
-
-he scourges every son he acknowledges.”
+6 for whom the Lord loves, he disciplines;<br>he scourges every son he acknowledges.” ^hebrews-12-6
 
 7 Endure your trials as “discipline”; God treats you as sons. For what “son” is there whom his father does not discipline? ^hebrews-12-7
 

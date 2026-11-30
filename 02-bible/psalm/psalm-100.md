@@ -1,13 +1,13 @@
-﻿---
+---
 type: bible
 title: Psalm 100
 url: https://bible.usccb.org/bible/psalms/100
 aliases:
- - Psalm 100
- - psalm-100
+  - Psalm 100
+  - psalm-100
 tags:
- - bible/psalms
- - graph/bible-ccc
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -18,15 +18,15 @@ description: Psalms, Psalm 100
 
 ## Processional Hymn
 
-1. A psalm of thanksgiving.<br>Shout joyfully to the LORD, all you lands; ^psalm-100-1
+1 A psalm of thanksgiving.<br>Shout joyfully to the LORD, all you lands; ^psalm-100-1
 
-2. serve the LORD with gladness;<br>come before him with joyful song. ^psalm-100-2
+2 serve the LORD with gladness;<br>come before him with joyful song. ^psalm-100-2
 
-3. Know that the LORD is God,<br>he made us, we belong to him,<br>we are his people, the flock he shepherds. ^psalm-100-3
+3 Know that the LORD is God,<br>he made us, we belong to him,<br>we are his people, the flock he shepherds. ^psalm-100-3
 
-4. Enter his gates with thanksgiving,<br>his courts with praise.<br>Give thanks to him, bless his name; ^psalm-100-4
+4 Enter his gates with thanksgiving,<br>his courts with praise.<br>Give thanks to him, bless his name; ^psalm-100-4
 
-5. good indeed is the LORD,<br>His mercy endures forever,<br>his faithfulness lasts through every generation. ^psalm-100-5
+5 good indeed is the LORD,<br>His mercy endures forever,<br>his faithfulness lasts through every generation. ^psalm-100-5
 
 \* (Psalm 100) A hymn inviting the people to enter the Temple courts with thank offerings for the God who created them.
 

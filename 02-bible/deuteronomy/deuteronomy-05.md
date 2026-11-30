@@ -64,9 +64,7 @@ description: Deuteronomy, Chapter 5
 
 20 You shall not bear dishonest witness against your neighbor. ^deuteronomy-05-20
 
-21 You shall not covet your neighbor’s wife. ^deuteronomy-05-21
-
-You shall not desire your neighbor’s house or field, his male or female slave, his ox or donkey, or anything that belongs to your neighbor.
+21 You shall not covet your neighbor’s wife.<br>You shall not desire your neighbor’s house or field, his male or female slave, his ox or donkey, or anything that belongs to your neighbor. ^deuteronomy-05-21
 
 **Moses as Mediator.**
 

@@ -126,63 +126,33 @@ description: 1 Maccabees, Chapter 2
 
 50 Therefore, my children, be zealous for the law and give your lives for the covenant of our ancestors. ^1-maccabees-02-50
 
-51 “Remember the deeds that our ancestors did in their times, ^1-maccabees-02-51
+51 “Remember the deeds that our ancestors did in their times,<br>and you shall win great honor and an everlasting name. ^1-maccabees-02-51
 
-and you shall win great honor and an everlasting name.
+52 Was not [[abraham|Abraham]] found faithful in trial,<br>and it was credited to him as righteousness? ^1-maccabees-02-52
 
-52 Was not [[abraham|Abraham]] found faithful in trial, ^1-maccabees-02-52
+53 Joseph, when in distress, kept the commandment,<br>and he became master of Egypt. ^1-maccabees-02-53
 
-and it was credited to him as righteousness?
+54 Phinehas our ancestor, for his burning zeal,<br>received the covenant of an everlasting priesthood. ^1-maccabees-02-54
 
-53 Joseph, when in distress, kept the commandment, ^1-maccabees-02-53
+55 Joshua, for executing his commission,<br>became a judge in Israel. ^1-maccabees-02-55
 
-and he became master of Egypt.
+56 Caleb, for bearing witness before the assembly,<br>received an inheritance in the land. ^1-maccabees-02-56
 
-54 Phinehas our ancestor, for his burning zeal, ^1-maccabees-02-54
+57 David, for his loyalty,<br>received as a heritage a throne of eternal kingship. ^1-maccabees-02-57
 
-received the covenant of an everlasting priesthood.
+58 Elijah, for his burning zeal for the law,<br>was taken up to heaven. ^1-maccabees-02-58
 
-55 Joshua, for executing his commission, ^1-maccabees-02-55
+59 Hananiah, Azariah and Mishael, for their faith,<br>were saved from the fire. ^1-maccabees-02-59
 
-became a judge in Israel.
+60 Daniel, for his innocence,<br>was delivered from the mouths of lions. ^1-maccabees-02-60
 
-56 Caleb, for bearing witness before the assembly, ^1-maccabees-02-56
+61 And so, consider this from generation to generation,<br>that none who hope in Heaven shall fail in strength. ^1-maccabees-02-61
 
-received an inheritance in the land.
+62 Do not fear the words of sinners,<br>for their glory ends in corruption and worms. ^1-maccabees-02-62
 
-57 David, for his loyalty, ^1-maccabees-02-57
+63 Today exalted, tomorrow not to be found,<br>they have returned to dust,<br>their schemes have perished. ^1-maccabees-02-63
 
-received as a heritage a throne of eternal kingship.
-
-58 Elijah, for his burning zeal for the law, ^1-maccabees-02-58
-
-was taken up to heaven.
-
-59 Hananiah, Azariah and Mishael, for their faith, ^1-maccabees-02-59
-
-were saved from the fire.
-
-60 Daniel, for his innocence, ^1-maccabees-02-60
-
-was delivered from the mouths of lions.
-
-61 And so, consider this from generation to generation, ^1-maccabees-02-61
-
-that none who hope in Heaven shall fail in strength.
-
-62 Do not fear the words of sinners, ^1-maccabees-02-62
-
-for their glory ends in corruption and worms.
-
-63 Today exalted, tomorrow not to be found, ^1-maccabees-02-63
-
-they have returned to dust,
-
-their schemes have perished.
-
-64 Children! be courageous and strong in keeping the law, ^1-maccabees-02-64
-
-for by it you shall be honored.
+64 Children! be courageous and strong in keeping the law,<br>for by it you shall be honored. ^1-maccabees-02-64
 
 65 “Here is your brother Simeon who I know is a wise counselor; listen to him always, and he will be a father to you. ^1-maccabees-02-65
 

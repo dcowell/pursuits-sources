@@ -22,195 +22,59 @@ description: Malachi, Chapter 3
 
 ### V. the Messenger of the Covenant
 
-1 Now I am sending my messenger— ^malachi-03-1
+1 Now I am sending my messenger—<br>he will prepare the way before me;<br>And the lord whom you seek will come suddenly to his temple;<br>The messenger of the covenant whom you desire—<br>see, he is coming! says the LORD of hosts. ^malachi-03-1
 
-he will prepare the way before me;
+2 But who can endure the day of his coming?<br>Who can stand firm when he appears?<br>For he will be like a refiner’s fire,<br>like fullers’ lye. ^malachi-03-2
 
-And the lord whom you seek will come suddenly to his temple;
+3 He will sit refining and purifying silver,<br>and he will purify the Levites,<br>Refining them like gold or silver,<br>that they may bring offerings to the LORD in righteousness. ^malachi-03-3
 
-The messenger of the covenant whom you desire—
+4 Then the offering of Judah and Jerusalem<br>will please the LORD,<br>as in ancient days, as in years gone by. ^malachi-03-4
 
-see, he is coming! says the LORD of hosts.
-
-2 But who can endure the day of his coming? ^malachi-03-2
-
-Who can stand firm when he appears?
-
-For he will be like a refiner’s fire,
-
-like fullers’ lye.
-
-3 He will sit refining and purifying silver, ^malachi-03-3
-
-and he will purify the Levites,
-
-Refining them like gold or silver,
-
-that they may bring offerings to the LORD in righteousness.
-
-4 Then the offering of Judah and Jerusalem ^malachi-03-4
-
-will please the LORD,
-
-as in ancient days, as in years gone by.
-
-5 I will draw near to you for judgment, ^malachi-03-5
-
-and I will be swift to bear witness
-
-Against sorcerers, adulterers, and perjurers,
-
-those who deprive a laborer of wages,
-
-Oppress a widow or an orphan,
-
-or turn aside a resident alien,
-
-without fearing me, says the LORD of hosts.
+5 I will draw near to you for judgment,<br>and I will be swift to bear witness<br>Against sorcerers, adulterers, and perjurers,<br>those who deprive a laborer of wages,<br>Oppress a widow or an orphan,<br>or turn aside a resident alien,<br>without fearing me, says the LORD of hosts. ^malachi-03-5
 
 ### Vi. Gifts for God, Blessings for the People
 
-6 For I, the LORD, do not change, ^malachi-03-6
+6 For I, the LORD, do not change,<br>and you, sons of Jacob, do not cease to be. ^malachi-03-6
 
-and you, sons of Jacob, do not cease to be.
+7 Since the days of your ancestors you have turned aside<br>from my statutes and have not kept them.<br>Return to me, that I may return to you,<br>says the LORD of hosts.<br>But you say, “Why should we return?” ^malachi-03-7
 
-7 Since the days of your ancestors you have turned aside ^malachi-03-7
+8 Can anyone rob God? But you are robbing me!<br>And you say, “How have we robbed you?”<br>Of tithes and contributions! ^malachi-03-8
 
-from my statutes and have not kept them.
+9 You are indeed accursed,<br>for you, the whole nation, rob me. ^malachi-03-9
 
-Return to me, that I may return to you,
+10 Bring the whole tithe<br>into the storehouse,<br>That there may be food in my house.<br>Put me to the test, says the LORD of hosts,<br>And see if I do not open the floodgates of heaven for you,<br>and pour down upon you blessing without measure! ^malachi-03-10
 
-says the LORD of hosts.
+11 I will rebuke the locust for you<br>so that it will not destroy your crops,<br>And the vine in the field will not be barren,<br>says the LORD of hosts. ^malachi-03-11
 
-But you say, “Why should we return?”
-
-8 Can anyone rob God? But you are robbing me! ^malachi-03-8
-
-And you say, “How have we robbed you?”
-
-Of tithes and contributions!
-
-9 You are indeed accursed, ^malachi-03-9
-
-for you, the whole nation, rob me.
-
-10 Bring the whole tithe ^malachi-03-10
-
-into the storehouse,
-
-That there may be food in my house.
-
-Put me to the test, says the LORD of hosts,
-
-And see if I do not open the floodgates of heaven for you,
-
-and pour down upon you blessing without measure!
-
-11 I will rebuke the locust for you ^malachi-03-11
-
-so that it will not destroy your crops,
-
-And the vine in the field will not be barren,
-
-says the LORD of hosts.
-
-12 All the nations will call you blessed, ^malachi-03-12
-
-for you will be a delightful land,
-
-says the LORD of hosts.
+12 All the nations will call you blessed,<br>for you will be a delightful land,<br>says the LORD of hosts. ^malachi-03-12
 
 ### Vii. the Need to Serve God
 
-13 Your words are too much for me, says the LORD. ^malachi-03-13
+13 Your words are too much for me, says the LORD.<br>You ask, “What have we spoken against you?” ^malachi-03-13
 
-You ask, “What have we spoken against you?”
+14 You have said, “It is useless to serve God;<br>what do we gain by observing God’s requirements,<br>And by going about as mourners<br>before the LORD of hosts? ^malachi-03-14
 
-14 You have said, “It is useless to serve God; ^malachi-03-14
+15 But we call the arrogant blessed;<br>for evildoers not only prosper<br>but even test God and escape.” ^malachi-03-15
 
-what do we gain by observing God’s requirements,
+16 Then those who fear the LORD spoke with one another,<br>and the LORD listened attentively;<br>A record book was written before him<br>of those who fear the LORD and esteem his name. ^malachi-03-16
 
-And by going about as mourners
+17 They shall be mine, says the LORD of hosts,<br>my own special possession, on the day when I take action.<br>And I will have compassion on them,<br>as a man has compassion on his son who serves him. ^malachi-03-17
 
-before the LORD of hosts?
+18 Then you will again distinguish<br>between the just and the wicked,<br>Between the person who serves God,<br>and the one who does not. ^malachi-03-18
 
-15 But we call the arrogant blessed; ^malachi-03-15
+19 For the day is coming, blazing like an oven,<br>when all the arrogant and all evildoers will be stubble,<br>And the day that is coming will set them on fire,<br>leaving them neither root nor branch,<br>says the LORD of hosts. ^malachi-03-19
 
-for evildoers not only prosper
+20 But for you who fear my name, the sun of justice<br>will arise with healing in its wings;<br>And you will go out leaping like calves from the stall ^malachi-03-20
 
-but even test God and escape.”
-
-16 Then those who fear the LORD spoke with one another, ^malachi-03-16
-
-and the LORD listened attentively;
-
-A record book was written before him
-
-of those who fear the LORD and esteem his name.
-
-17 They shall be mine, says the LORD of hosts, ^malachi-03-17
-
-my own special possession, on the day when I take action.
-
-And I will have compassion on them,
-
-as a man has compassion on his son who serves him.
-
-18 Then you will again distinguish ^malachi-03-18
-
-between the just and the wicked,
-
-Between the person who serves God,
-
-and the one who does not.
-
-19 For the day is coming, blazing like an oven, ^malachi-03-19
-
-when all the arrogant and all evildoers will be stubble,
-
-And the day that is coming will set them on fire,
-
-leaving them neither root nor branch,
-
-says the LORD of hosts.
-
-20 But for you who fear my name, the sun of justice ^malachi-03-20
-
-will arise with healing in its wings;
-
-And you will go out leaping like calves from the stall
-
-21 and tread down the wicked; ^malachi-03-21
-
-They will become dust under the soles of your feet,
-
-on the day when I take action, says the LORD of hosts.
+21 and tread down the wicked;<br>They will become dust under the soles of your feet,<br>on the day when I take action, says the LORD of hosts. ^malachi-03-21
 
 ### Viii. Moses and Elijah
 
-22 Remember the law of Moses my servant, ^malachi-03-22
+22 Remember the law of Moses my servant,<br>whom I charged at Horeb<br>With statutes and ordinances<br>for all Israel. ^malachi-03-22
 
-whom I charged at Horeb
+23 Now I am sending to you<br>Elijah the prophet,<br>Before the day of the LORD comes,<br>the great and terrible day; ^malachi-03-23
 
-With statutes and ordinances
-
-for all Israel.
-
-23 Now I am sending to you ^malachi-03-23
-
-Elijah the prophet,
-
-Before the day of the LORD comes,
-
-the great and terrible day;
-
-24 He will turn the heart of fathers to their sons, ^malachi-03-24
-
-and the heart of sons to their fathers,
-
-Lest I come and strike
-
-the land with utter destruction.
+24 He will turn the heart of fathers to their sons,<br>and the heart of sons to their fathers,<br>Lest I come and strike<br>the land with utter destruction. ^malachi-03-24
 
 \* (3:1) My messenger…before me: ([[matthew-11|Mt 11]]:10] applies these words to John the Baptist; ([[matthew-11|Mt 11]]:14] further identifies John as Elijah (see [Mal 3:23]). Some take God’s messenger in v. [1a] to be a person distinct from “the lord” and “the messenger of the covenant” in v. [1b]; others hold that they are one and the same person. Some consider “the lord” and “the messenger of the covenant” to be divine, while others hold that in the text’s literal sense he is a messianic earthly ruler.
 

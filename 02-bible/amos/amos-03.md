@@ -22,117 +22,35 @@ description: Amos, Chapter 3
 
 ### First Summons
 
-1 Hear this word, Israelites, that the LORD speaks concerning you, ^amos-03-1
+1 Hear this word, Israelites, that the LORD speaks concerning you,<br>concerning the whole family I brought up from the land of Egypt: ^amos-03-1
 
-concerning the whole family I brought up from the land of Egypt:
+2 You alone I have known,<br>among all the families of the earth;<br>Therefore I will punish you<br>for all your iniquities. ^amos-03-2
 
-2 You alone I have known, ^amos-03-2
+3 Do two journey together<br>unless they have agreed? ^amos-03-3
 
-among all the families of the earth;
+4 Does a lion roar in the forest<br>when it has no prey?<br>Does a young lion cry out from its den<br>unless it has seized something? ^amos-03-4
 
-Therefore I will punish you
+5 Does a bird swoop down on a trap on the ground<br>when there is no lure for it?<br>Does a snare spring up from the ground<br>without catching anything? ^amos-03-5
 
-for all your iniquities.
-
-3 Do two journey together ^amos-03-3
-
-unless they have agreed?
-
-4 Does a lion roar in the forest ^amos-03-4
-
-when it has no prey?
-
-Does a young lion cry out from its den
-
-unless it has seized something?
-
-5 Does a bird swoop down on a trap on the ground ^amos-03-5
-
-when there is no lure for it?
-
-Does a snare spring up from the ground
-
-without catching anything?
-
-6 Does the ram’s horn sound in a city ^amos-03-6
-
-without the people becoming frightened?
-
-Does disaster befall a city
-
-unless the LORD has caused it?
+6 Does the ram’s horn sound in a city<br>without the people becoming frightened?<br>Does disaster befall a city<br>unless the LORD has caused it? ^amos-03-6
 
 7 (Indeed, the Lord G OD does nothing without revealing his plan to his servants the prophets.) ^amos-03-7
 
-8 The lion has roared, ^amos-03-8
+8 The lion has roared,<br>who would not fear?<br>The Lord G OD has spoken,<br>who would not prophesy? ^amos-03-8
 
-who would not fear?
+9 Proclaim this in the strongholds of Assyria,<br>in the strongholds of the land of Egypt:<br>“Gather on the mount of Samaria,<br>and see the great disorders within it,<br>the oppressions within its midst.” ^amos-03-9
 
-The Lord G OD has spoken,
+10 They do not know how to do what is right—<br>oracle of the LORD —<br>Storing up in their strongholds<br>violence and destruction. ^amos-03-10
 
-who would not prophesy?
+11 Therefore thus says the Lord G OD:<br>An enemy shall surround the land,<br>tear down your fortresses,<br>and pillage your strongholds. ^amos-03-11
 
-9 Proclaim this in the strongholds of Assyria, ^amos-03-9
+12 Thus says the LORD:<br>As the shepherd rescues from the mouth of the lion<br>a pair of sheep’s legs or the tip of an ear,<br>So shall the Israelites escape,<br>those who dwell in Samaria,<br>With the corner of a couch<br>or a piece of a cot. ^amos-03-12
 
-in the strongholds of the land of Egypt:
+13 Hear and bear witness against the house of Jacob—<br>an oracle of the Lord G OD, the God of hosts: ^amos-03-13
 
-“Gather on the mount of Samaria,
+14 On the day when I punish Israel for its crimes,<br>I will also punish the altars of Bethel;<br>The horns of the altar shall be broken off<br>and fall to the ground. ^amos-03-14
 
-and see the great disorders within it,
-
-the oppressions within its midst.”
-
-10 They do not know how to do what is right— ^amos-03-10
-
-oracle of the LORD —
-
-Storing up in their strongholds
-
-violence and destruction.
-
-11 Therefore thus says the Lord G OD: ^amos-03-11
-
-An enemy shall surround the land,
-
-tear down your fortresses,
-
-and pillage your strongholds.
-
-12 Thus says the LORD: ^amos-03-12
-
-As the shepherd rescues from the mouth of the lion
-
-a pair of sheep’s legs or the tip of an ear,
-
-So shall the Israelites escape,
-
-those who dwell in Samaria,
-
-With the corner of a couch
-
-or a piece of a cot.
-
-13 Hear and bear witness against the house of Jacob— ^amos-03-13
-
-an oracle of the Lord G OD, the God of hosts:
-
-14 On the day when I punish Israel for its crimes, ^amos-03-14
-
-I will also punish the altars of Bethel;
-
-The horns of the altar shall be broken off
-
-and fall to the ground.
-
-15 I will strike the winter house ^amos-03-15
-
-and the summer house;
-
-The houses of ivory shall lie in ruin,
-
-and their many rooms shall be no more—
-
-oracle of the LORD.
+15 I will strike the winter house<br>and the summer house;<br>The houses of ivory shall lie in ruin,<br>and their many rooms shall be no more—<br>oracle of the LORD. ^amos-03-15
 
 \* (3:2) You alone I have known: precisely because Israel enjoyed a special status among the nations of the world in the eyes of the Lord (but see [9:7]) it was called to a high degree of fidelity to God. Because Israel has failed in this expectation, it must experience God’s punishment.
 

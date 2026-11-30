@@ -36,12 +36,12 @@ In his vigorous emphasis on the absolute preeminence of Christ and his cross as 
 
 The principal divisions of the Letter to the Galatians are the following:
 
-1. Address ([1:1] – [5])
-2. Loyalty to the Gospel ([1:6] – [10])
-3. Paul’s Defense of His Gospel and His Authority ([1:11] – [2:21])
-4. Faith and Liberty ([3:1] – [4:31])
-5. Exhortation to Christian Living ([5:1] – [6:10])
-6. Conclusion ([6:11] – [18])
+1 Address ([1:1] – [5]) ^galatians-00-1
+2 Loyalty to the Gospel ([1:6] – [10]) ^galatians-00-2
+3 Paul’s Defense of His Gospel and His Authority ([1:11] – [2:21]) ^galatians-00-3
+4 Faith and Liberty ([3:1] – [4:31]) ^galatians-00-4
+5 Exhortation to Christian Living ([5:1] – [6:10]) ^galatians-00-5
+6 Conclusion ([6:11] – [18]) ^galatians-00-6
 
 # Galatians – Chapter Index
 

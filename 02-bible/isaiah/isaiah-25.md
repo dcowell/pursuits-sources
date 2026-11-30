@@ -22,93 +22,31 @@ description: Isaiah, Chapter 25
 
 ### Praise for God’s Deliverance and the Celebration in Zion
 
-1 O LORD, you are my God, ^isaiah-25-1
+1 O LORD, you are my God,<br>I extol you, I praise your name;<br>For you have carried out your wonderful plans of old,<br>faithful and true. ^isaiah-25-1
 
-I extol you, I praise your name;
+2 For you have made the city a heap,<br>the fortified city a ruin,<br>The castle of the insolent, a city no more,<br>not ever to be rebuilt. ^isaiah-25-2
 
-For you have carried out your wonderful plans of old,
+3 Therefore a strong people will honor you,<br>ruthless nations will fear you. ^isaiah-25-3
 
-faithful and true.
+4 For you have been a refuge to the poor,<br>a refuge to the needy in their distress;<br>Shelter from the rain,<br>shade from the heat.<br>When the blast of the ruthless was like a winter rain, ^isaiah-25-4
 
-2 For you have made the city a heap, ^isaiah-25-2
+5 the roar of strangers like heat in the desert,<br>You subdued the heat with the shade of a cloud,<br>the rain of the tyrants was vanquished. ^isaiah-25-5
 
-the fortified city a ruin,
+6 On this mountain the LORD of hosts<br>will provide for all peoples<br>A feast of rich food and choice wines,<br>juicy, rich food and pure, choice wines. ^isaiah-25-6
 
-The castle of the insolent, a city no more,
+7 On this mountain he will destroy<br>the veil that veils all peoples,<br>The web that is woven over all nations. ^isaiah-25-7
 
-not ever to be rebuilt.
+8 He will destroy death forever.<br>The Lord G OD will wipe away<br>the tears from all faces;<br>The reproach of his people he will remove<br>from the whole earth; for the LORD has spoken. ^isaiah-25-8
 
-3 Therefore a strong people will honor you, ^isaiah-25-3
-
-ruthless nations will fear you.
-
-4 For you have been a refuge to the poor, ^isaiah-25-4
-
-a refuge to the needy in their distress;
-
-Shelter from the rain,
-
-shade from the heat.
-
-When the blast of the ruthless was like a winter rain,
-
-5 the roar of strangers like heat in the desert, ^isaiah-25-5
-
-You subdued the heat with the shade of a cloud,
-
-the rain of the tyrants was vanquished.
-
-6 On this mountain the LORD of hosts ^isaiah-25-6
-
-will provide for all peoples
-
-A feast of rich food and choice wines,
-
-juicy, rich food and pure, choice wines.
-
-7 On this mountain he will destroy ^isaiah-25-7
-
-the veil that veils all peoples,
-
-The web that is woven over all nations.
-
-8 He will destroy death forever. ^isaiah-25-8
-
-The Lord G OD will wipe away
-
-the tears from all faces;
-
-The reproach of his people he will remove
-
-from the whole earth; for the LORD has spoken.
-
-9 On that day it will be said: ^isaiah-25-9
-
-“Indeed, this is our God; we looked to him, and he saved us!
-
-This is the LORD to whom we looked;
-
-let us rejoice and be glad that he has saved us!”
+9 On that day it will be said:<br>“Indeed, this is our God; we looked to him, and he saved us!<br>This is the LORD to whom we looked;<br>let us rejoice and be glad that he has saved us!” ^isaiah-25-9
 
 ### Judgment on Moab
 
-10 For the hand of the LORD will rest on this mountain, ^isaiah-25-10
+10 For the hand of the LORD will rest on this mountain,<br>but Moab will be trodden down<br>as straw is trodden down in the mire. ^isaiah-25-10
 
-but Moab will be trodden down
+11 He will spread out his hands in its midst,<br>as a swimmer spreads out his hands to swim;<br>His pride will be brought low<br>despite his strokes. ^isaiah-25-11
 
-as straw is trodden down in the mire.
-
-11 He will spread out his hands in its midst, ^isaiah-25-11
-
-as a swimmer spreads out his hands to swim;
-
-His pride will be brought low
-
-despite his strokes.
-
-12 The high-walled fortress he will raze, ^isaiah-25-12
-
-bringing it low, leveling it to the ground, to the very dust.
+12 The high-walled fortress he will raze,<br>bringing it low, leveling it to the ground, to the very dust. ^isaiah-25-12
 
 \* (25:1] – [9) These verses praise God for carrying out his plan to destroy the enemy and to save the poor of his people in Zion ([14:32]), and they announce the victory banquet to be celebrated in the Lord’s city.
 

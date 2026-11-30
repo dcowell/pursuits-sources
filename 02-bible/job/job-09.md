@@ -24,145 +24,73 @@ description: Job, Chapter 9
 
 1 Then Job answered and said: ^job-09-1
 
-2 I know well that it is so; ^job-09-2
+2 I know well that it is so;<br>but how can anyone be in the right before God? ^job-09-2
 
-but how can anyone be in the right before God?
+3 Should one wish to contend with him,<br>he could not answer him once in a thousand times. ^job-09-3
 
-3 Should one wish to contend with him, ^job-09-3
+4 God is wise in heart and mighty in strength;<br>who has withstood him and remained whole? ^job-09-4
 
-he could not answer him once in a thousand times.
+5 He removes the mountains before they know it;<br>he overturns them in his anger. ^job-09-5
 
-4 God is wise in heart and mighty in strength; ^job-09-4
+6 He shakes the earth out of its place,<br>and the pillars beneath it tremble. ^job-09-6
 
-who has withstood him and remained whole?
+7 He commands the sun, and it does not rise;<br>he seals up the stars. ^job-09-7
 
-5 He removes the mountains before they know it; ^job-09-5
+8 He alone stretches out the heavens<br>and treads upon the back of the sea. ^job-09-8
 
-he overturns them in his anger.
+9 He made the Bear and Orion,<br>the Pleiades and the constellations of the south; ^job-09-9
 
-6 He shakes the earth out of its place, ^job-09-6
+10 He does things great and unsearchable,<br>things marvelous and innumerable. ^job-09-10
 
-and the pillars beneath it tremble.
+11 Should he come near me, I do not see him;<br>should he pass by, I am not aware of him; ^job-09-11
 
-7 He commands the sun, and it does not rise; ^job-09-7
+12 Should he seize me forcibly, who can resist?<br>Who can say to him, “What are you doing?” ^job-09-12
 
-he seals up the stars.
+13 He is God and he does not relent;<br>the helpers of Rahab bow beneath him. ^job-09-13
 
-8 He alone stretches out the heavens ^job-09-8
+14 How then could I give him any answer,<br>or choose out arguments against him! ^job-09-14
 
-and treads upon the back of the sea.
+15 Even though I were right, I could not answer,<br>but should rather beg for what was due me. ^job-09-15
 
-9 He made the Bear and Orion, ^job-09-9
+16 If I appealed to him and he answered me,<br>I could not believe that he would listen to me; ^job-09-16
 
-the Pleiades and the constellations of the south;
+17 With a storm he might overwhelm me,<br>and multiply my wounds for nothing; ^job-09-17
 
-10 He does things great and unsearchable, ^job-09-10
+18 He would not allow me to draw breath,<br>but might fill me with bitter griefs. ^job-09-18
 
-things marvelous and innumerable.
+19 If it be a question of strength, he is mighty;<br>or of judgment, who will call him to account? ^job-09-19
 
-11 Should he come near me, I do not see him; ^job-09-11
+20 Though I were right, my own mouth might condemn me;<br>were I innocent, it might put me in the wrong. ^job-09-20
 
-should he pass by, I am not aware of him;
+21 I am innocent, but I cannot know it;<br>I despise my life. ^job-09-21
 
-12 Should he seize me forcibly, who can resist? ^job-09-12
+22 It is all one! therefore I say:<br>Both the innocent and the wicked he destroys. ^job-09-22
 
-Who can say to him, “What are you doing?”
+23 When the scourge slays suddenly,<br>he scoffs at the despair of the innocent. ^job-09-23
 
-13 He is God and he does not relent; ^job-09-13
+24 The earth is given into the hands of the wicked;<br>he covers the faces of its judges.<br>If it is not he, who then is it? ^job-09-24
 
-the helpers of Rahab bow beneath him.
+25 My days are swifter than a runner,<br>they flee away; they see no happiness; ^job-09-25
 
-14 How then could I give him any answer, ^job-09-14
+26 They shoot by like skiffs of reed,<br>like an eagle swooping upon its prey. ^job-09-26
 
-or choose out arguments against him!
+27 If I say: I will forget my complaining,<br>I will lay aside my sadness and be of good cheer, ^job-09-27
 
-15 Even though I were right, I could not answer, ^job-09-15
+28 Then I am in dread of all my pains;<br>I know that you will not hold me innocent. ^job-09-28
 
-but should rather beg for what was due me.
+29 It is I who will be accounted guilty;<br>why then should I strive in vain? ^job-09-29
 
-16 If I appealed to him and he answered me, ^job-09-16
+30 If I should wash myself with soap<br>and cleanse my hands with lye, ^job-09-30
 
-I could not believe that he would listen to me;
+31 Yet you would plunge me in the ditch,<br>so that my garments would abhor me. ^job-09-31
 
-17 With a storm he might overwhelm me, ^job-09-17
+32 For he is not a man like myself, that I should answer him,<br>that we should come together in judgment. ^job-09-32
 
-and multiply my wounds for nothing;
+33 Would that there were an arbiter between us,<br>who could lay his hand upon us both ^job-09-33
 
-18 He would not allow me to draw breath, ^job-09-18
+34 and withdraw his rod from me,<br>So that his terrors did not frighten me; ^job-09-34
 
-but might fill me with bitter griefs.
-
-19 If it be a question of strength, he is mighty; ^job-09-19
-
-or of judgment, who will call him to account?
-
-20 Though I were right, my own mouth might condemn me; ^job-09-20
-
-were I innocent, it might put me in the wrong.
-
-21 I am innocent, but I cannot know it; ^job-09-21
-
-I despise my life.
-
-22 It is all one! therefore I say: ^job-09-22
-
-Both the innocent and the wicked he destroys.
-
-23 When the scourge slays suddenly, ^job-09-23
-
-he scoffs at the despair of the innocent.
-
-24 The earth is given into the hands of the wicked; ^job-09-24
-
-he covers the faces of its judges.
-
-If it is not he, who then is it?
-
-25 My days are swifter than a runner, ^job-09-25
-
-they flee away; they see no happiness;
-
-26 They shoot by like skiffs of reed, ^job-09-26
-
-like an eagle swooping upon its prey.
-
-27 If I say: I will forget my complaining, ^job-09-27
-
-I will lay aside my sadness and be of good cheer,
-
-28 Then I am in dread of all my pains; ^job-09-28
-
-I know that you will not hold me innocent.
-
-29 It is I who will be accounted guilty; ^job-09-29
-
-why then should I strive in vain?
-
-30 If I should wash myself with soap ^job-09-30
-
-and cleanse my hands with lye,
-
-31 Yet you would plunge me in the ditch, ^job-09-31
-
-so that my garments would abhor me.
-
-32 For he is not a man like myself, that I should answer him, ^job-09-32
-
-that we should come together in judgment.
-
-33 Would that there were an arbiter between us, ^job-09-33
-
-who could lay his hand upon us both
-
-34 and withdraw his rod from me, ^job-09-34
-
-So that his terrors did not frighten me;
-
-35 that I might speak without being afraid of him. ^job-09-35
-
-Since this is not the case with me,
-
-10:1 I loathe my life.
+35 that I might speak without being afraid of him.<br>Since this is not the case with me,<br>10:1 I loathe my life. ^job-09-35
 
 \* (9:3) Job begins to explore the possibility of challenging God in a lawsuit, a theme that will recur ([10:2]), but he knows the odds are against him (vv. [12] – [20]).
 

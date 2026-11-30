@@ -24,13 +24,7 @@ description: Amos, Chapter 7
 
 1 This is what the Lord G OD showed me: He was forming a locust swarm when the late growth began to come up (the late growth after the king’s mowing). ^amos-07-1
 
-2 When they had finished eating the grass in the land, I said: ^amos-07-2
-
-Forgive, O Lord G OD!
-
-Who will raise up Jacob?
-
-He is so small!
+2 When they had finished eating the grass in the land, I said:<br>Forgive, O Lord G OD!<br>Who will raise up Jacob?<br>He is so small! ^amos-07-2
 
 3 The LORD relented concerning this. “This shall not be,” said the Lord G OD. ^amos-07-3
 
@@ -38,13 +32,7 @@ He is so small!
 
 4 This is what the Lord G OD showed me: He was summoning a rain of fire. It had devoured the great abyss and was consuming the fields. ^amos-07-4
 
-5 Then I said: ^amos-07-5
-
-Cease, O Lord G OD!
-
-Who will raise up Jacob?
-
-He is so small!
+5 Then I said:<br>Cease, O Lord G OD!<br>Who will raise up Jacob?<br>He is so small! ^amos-07-5
 
 6 The LORD relented concerning this. “This also shall not be,” said the Lord G OD. ^amos-07-6
 
@@ -52,29 +40,15 @@ He is so small!
 
 7 This is what the Lord G OD showed me: He was standing, plummet in hand, by a wall built with a plummet. ^amos-07-7
 
-8 The Lord G OD asked me, “What do you see, Amos?” And I answered, “A plummet.” Then the LORD said: ^amos-07-8
+8 The Lord G OD asked me, “What do you see, Amos?” And I answered, “A plummet.” Then the LORD said:<br>See, I am laying the plummet<br>in the midst of my people Israel;<br>I will forgive them no longer. ^amos-07-8
 
-See, I am laying the plummet
-
-in the midst of my people Israel;
-
-I will forgive them no longer.
-
-9 The high places of Isaac shall be laid waste, ^amos-07-9
-
-and the sanctuaries of Israel made desolate;
-
-and I will attack the house of Jeroboam with the sword.
+9 The high places of Isaac shall be laid waste,<br>and the sanctuaries of Israel made desolate;<br>and I will attack the house of Jeroboam with the sword. ^amos-07-9
 
 ### Biographical Interlude: Amos and Amaziah
 
 10 Amaziah, the priest of Bethel, sent word to Jeroboam, king of Israel: “Amos has conspired against you within the house of Israel; the country cannot endure all his words. ^amos-07-10
 
-11 For this is what Amos says: ^amos-07-11
-
-‘Jeroboam shall die by the sword,
-
-and Israel shall surely be exiled from its land.’”
+11 For this is what Amos says:<br>‘Jeroboam shall die by the sword,<br>and Israel shall surely be exiled from its land.’” ^amos-07-11
 
 12 To Amos, Amaziah said: “Off with you, seer, flee to the land of Judah and there earn your bread by prophesying! ^amos-07-12
 
@@ -84,23 +58,9 @@ and Israel shall surely be exiled from its land.’”
 
 15 but the LORD took me from following the flock, and the LORD said to me, ‘Go, prophesy to my people Israel.’ ^amos-07-15
 
-16 Now hear the word of the LORD: ^amos-07-16
+16 Now hear the word of the LORD:<br>You say: ‘Do not prophesy against Israel,<br>do not preach against the house of Isaac.’ ^amos-07-16
 
-You say: ‘Do not prophesy against Israel,
-
-do not preach against the house of Isaac.’
-
-17 Therefore thus says the LORD: ^amos-07-17
-
-Your wife shall become a prostitute in the city,
-
-and your sons and daughters shall fall by the sword.
-
-Your land shall be parcelled out by measuring line,
-
-and you yourself shall die in an unclean land;
-
-and Israel shall be exiled from its land.”
+17 Therefore thus says the LORD:<br>Your wife shall become a prostitute in the city,<br>and your sons and daughters shall fall by the sword.<br>Your land shall be parcelled out by measuring line,<br>and you yourself shall die in an unclean land;<br>and Israel shall be exiled from its land.” ^amos-07-17
 
 \* (7:1) The king’s mowing: the first harvesting of the crops apparently belonged to the king as a kind of tax.
 

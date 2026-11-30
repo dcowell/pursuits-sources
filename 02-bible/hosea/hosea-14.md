@@ -20,87 +20,29 @@ description: Hosea, Chapter 14
 
 ## Chapter 14
 
-1 Samaria has become guilty, ^hosea-14-1
-
-for she has rebelled against her God.
-
-They shall fall by the sword,
-
-their infants shall be dashed to pieces,
-
-their pregnant women shall be ripped open.
+1 Samaria has become guilty,<br>for she has rebelled against her God.<br>They shall fall by the sword,<br>their infants shall be dashed to pieces,<br>their pregnant women shall be ripped open. ^hosea-14-1
 
 ### Sincere Conversion and New Life
 
-2 Return, Israel, to the LORD, your God; ^hosea-14-2
+2 Return, Israel, to the LORD, your God;<br>you have stumbled because of your iniquity. ^hosea-14-2
 
-you have stumbled because of your iniquity.
+3 Take with you words,<br>and return to the LORD;<br>Say to him, “Forgive all iniquity,<br>and take what is good.<br>Let us offer the fruit of our lips. ^hosea-14-3
 
-3 Take with you words, ^hosea-14-3
+4 Assyria will not save us,<br>nor will we mount horses;<br>We will never again say, ‘Our god,’<br>to the work of our hands;<br>for in you the orphan finds compassion.” ^hosea-14-4
 
-and return to the LORD;
+5 I will heal their [[apostasy]],<br>I will love them freely;<br>for my anger is turned away from them. ^hosea-14-5
 
-Say to him, “Forgive all iniquity,
+6 I will be like the dew for Israel:<br>he will blossom like the lily;<br>He will strike root like the Lebanon cedar, ^hosea-14-6
 
-and take what is good.
+7 and his shoots will go forth.<br>His splendor will be like the olive tree<br>and his fragrance like Lebanon cedar. ^hosea-14-7
 
-Let us offer the fruit of our lips.
+8 Again they will live in his shade;<br>they will raise grain,<br>They will blossom like the vine,<br>and his renown will be like the wine of Lebanon. ^hosea-14-8
 
-4 Assyria will not save us, ^hosea-14-4
-
-nor will we mount horses;
-
-We will never again say, ‘Our god,’
-
-to the work of our hands;
-
-for in you the orphan finds compassion.”
-
-5 I will heal their [[apostasy]], ^hosea-14-5
-
-I will love them freely;
-
-for my anger is turned away from them.
-
-6 I will be like the dew for Israel: ^hosea-14-6
-
-he will blossom like the lily;
-
-He will strike root like the Lebanon cedar,
-
-7 and his shoots will go forth. ^hosea-14-7
-
-His splendor will be like the olive tree
-
-and his fragrance like Lebanon cedar.
-
-8 Again they will live in his shade; ^hosea-14-8
-
-they will raise grain,
-
-They will blossom like the vine,
-
-and his renown will be like the wine of Lebanon.
-
-9 Ephraim! What more have I to do with idols? ^hosea-14-9
-
-I have humbled him, but I will take note of him.
-
-I am like a verdant cypress tree.
-
-From me fruit will be found for you!
+9 Ephraim! What more have I to do with idols?<br>I have humbled him, but I will take note of him.<br>I am like a verdant cypress tree.<br>From me fruit will be found for you! ^hosea-14-9
 
 ### Epilogue
 
-10 Who is wise enough to understand these things? ^hosea-14-10
-
-Who is intelligent enough to know them?
-
-Straight are the paths of the LORD,
-
-the just walk in them,
-
-but sinners stumble in them.
+10 Who is wise enough to understand these things?<br>Who is intelligent enough to know them?<br>Straight are the paths of the LORD,<br>the just walk in them,<br>but sinners stumble in them. ^hosea-14-10
 
 \* (14:1) Samaria: the capital of the Northern Kingdom will fall; this is the punishment predicted for Ephraim, the Northern Kingdom.
 

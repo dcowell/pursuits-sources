@@ -84,29 +84,11 @@ description: Ezekiel, Chapter 23
 
 31 Because you followed your sister’s path, I will put her cup into your hand. ^ezekiel-23-31
 
-32 Thus says the Lord G OD: ^ezekiel-23-32
+32 Thus says the Lord G OD:<br>The cup of your sister you shall drink,<br>deep and wide;<br>It brings ridicule and mockery,<br>it holds so much; ^ezekiel-23-32
 
-The cup of your sister you shall drink,
+33 You will be filled with drunkenness and grief—<br>A cup of horror and devastation,<br>the cup of your sister Samaria; ^ezekiel-23-33
 
-deep and wide;
-
-It brings ridicule and mockery,
-
-it holds so much;
-
-33 You will be filled with drunkenness and grief— ^ezekiel-23-33
-
-A cup of horror and devastation,
-
-the cup of your sister Samaria;
-
-34 You shall drink it dry, ^ezekiel-23-34
-
-its very sherds you will gnaw;
-
-And you shall tear out your breasts;
-
-for I have spoken—oracle of the Lord G OD.
+34 You shall drink it dry,<br>its very sherds you will gnaw;<br>And you shall tear out your breasts;<br>for I have spoken—oracle of the Lord G OD. ^ezekiel-23-34
 
 35 Therefore thus says the Lord G OD: You have forgotten me and cast me behind your back; now suffer for your depravity and prostitution. ^ezekiel-23-35
 

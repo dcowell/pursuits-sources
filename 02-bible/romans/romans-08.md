@@ -98,11 +98,7 @@ description: romans-chapter 8
 
 35 What will separate us from the love of Christ? Will anguish, or distress, or persecution, or famine, or nakedness, or peril, or the sword? ^romans-08-35
 
-36 As it is written: ^romans-08-36
-
-“For your sake we are being slain all the day;
-
-we are looked upon as sheep to be slaughtered.”
+36 As it is written:<br>“For your sake we are being slain all the day;<br>we are looked upon as sheep to be slaughtered.” ^romans-08-36
 
 37 No, in all these things we conquer overwhelmingly through him who loved us. ^romans-08-37
 

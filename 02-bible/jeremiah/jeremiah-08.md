@@ -28,181 +28,51 @@ description: Jeremiah, Chapter 8
 
 ### Israel’s Conduct Incomprehensible
 
-4 Tell them: Thus says the LORD: ^jeremiah-08-4
+4 Tell them: Thus says the LORD:<br>When someone falls, do they not rise again?<br>if they turn away, do they not turn back? ^jeremiah-08-4
 
-When someone falls, do they not rise again?
+5 Why then do these people resist<br>with persistent rebellion?<br>Why do they cling to deception,<br>refuse to turn back? ^jeremiah-08-5
 
-if they turn away, do they not turn back?
+6 I have listened closely:<br>they speak what is not true;<br>No one regrets wickedness,<br>saying, “What have I done?”<br>Everyone keeps on running their course,<br>like a horse dashing into battle. ^jeremiah-08-6
 
-5 Why then do these people resist ^jeremiah-08-5
+7 Even the stork in the sky<br>knows its seasons;<br>Turtledove, swift, and thrush<br>observe the time of their return,<br>But my people do not know<br>the order of the LORD. ^jeremiah-08-7
 
-with persistent rebellion?
+8 How can you say, “We are wise,<br>we have the law of the LORD”?<br>See, that has been changed into falsehood<br>by the lying pen of the scribes! ^jeremiah-08-8
 
-Why do they cling to deception,
-
-refuse to turn back?
-
-6 I have listened closely: ^jeremiah-08-6
-
-they speak what is not true;
-
-No one regrets wickedness,
-
-saying, “What have I done?”
-
-Everyone keeps on running their course,
-
-like a horse dashing into battle.
-
-7 Even the stork in the sky ^jeremiah-08-7
-
-knows its seasons;
-
-Turtledove, swift, and thrush
-
-observe the time of their return,
-
-But my people do not know
-
-the order of the LORD.
-
-8 How can you say, “We are wise, ^jeremiah-08-8
-
-we have the law of the LORD”?
-
-See, that has been changed into falsehood
-
-by the lying pen of the scribes!
-
-9 The wise are put to shame, ^jeremiah-08-9
-
-terrified, and trapped;
-
-Since they have rejected the word of the LORD,
-
-what sort of wisdom do they have?
+9 The wise are put to shame,<br>terrified, and trapped;<br>Since they have rejected the word of the LORD,<br>what sort of wisdom do they have? ^jeremiah-08-9
 
 ### Shameless in Their Crimes
 
-10 Therefore, I will give their wives to other men, ^jeremiah-08-10
+10 Therefore, I will give their wives to other men,<br>their fields to new owners.<br>Small and great alike, all are greedy for gain,<br>prophet and priest, all practice fraud. ^jeremiah-08-10
 
-their fields to new owners.
+11 They have treated lightly<br>the injury to the daughter of my people:<br>“Peace, peace!” they say,<br>though there is no peace. ^jeremiah-08-11
 
-Small and great alike, all are greedy for gain,
-
-prophet and priest, all practice fraud.
-
-11 They have treated lightly ^jeremiah-08-11
-
-the injury to the daughter of my people:
-
-“Peace, peace!” they say,
-
-though there is no peace.
-
-12 They have acted shamefully; they have done abominable things, ^jeremiah-08-12
-
-yet they are not at all ashamed,
-
-they do not know how to blush.
-
-Hence they shall be among those who fall;
-
-in their time of punishment they shall stumble,
-
-says the LORD.
+12 They have acted shamefully; they have done abominable things,<br>yet they are not at all ashamed,<br>they do not know how to blush.<br>Hence they shall be among those who fall;<br>in their time of punishment they shall stumble,<br>says the LORD. ^jeremiah-08-12
 
 ### Threats of Punishment
 
-13 I will gather them all in—oracle of the LORD: ^jeremiah-08-13
+13 I will gather them all in—oracle of the LORD:<br>no grapes on the vine,<br>No figs on the fig trees,<br>foliage withered!<br>Whatever I have given them is gone. ^jeremiah-08-13
 
-no grapes on the vine,
+14 Why do we remain here?<br>Let us assemble and flee to the fortified cities,<br>where we will meet our doom;<br>For the LORD our God has doomed us,<br>he has given us poisoned water to drink,<br>because we have sinned against the LORD. ^jeremiah-08-14
 
-No figs on the fig trees,
+15 We wait for peace to no avail;<br>for a time of healing, but terror comes instead. ^jeremiah-08-15
 
-foliage withered!
+16 From Dan is heard<br>the snorting of horses;<br>The neighing of stallions<br>shakes the whole land.<br>They come to devour the land and everything in it,<br>the city and its inhabitants. ^jeremiah-08-16
 
-Whatever I have given them is gone.
-
-14 Why do we remain here? ^jeremiah-08-14
-
-Let us assemble and flee to the fortified cities,
-
-where we will meet our doom;
-
-For the LORD our God has doomed us,
-
-he has given us poisoned water to drink,
-
-because we have sinned against the LORD.
-
-15 We wait for peace to no avail; ^jeremiah-08-15
-
-for a time of healing, but terror comes instead.
-
-16 From Dan is heard ^jeremiah-08-16
-
-the snorting of horses;
-
-The neighing of stallions
-
-shakes the whole land.
-
-They come to devour the land and everything in it,
-
-the city and its inhabitants.
-
-17 Yes, I will send against you ^jeremiah-08-17
-
-poisonous snakes.
-
-Against them no charm will work
-
-when they bite you—oracle of the LORD.
+17 Yes, I will send against you<br>poisonous snakes.<br>Against them no charm will work<br>when they bite you—oracle of the LORD. ^jeremiah-08-17
 
 ### The Prophet’s Grief over the People’s Suffering
 
-18 My joy is gone, ^jeremiah-08-18
+18 My joy is gone,<br>grief is upon me,<br>my heart is sick. ^jeremiah-08-18
 
-grief is upon me,
+19 Listen! the cry of the daughter of my people,<br>far and wide in the land!<br>“Is the LORD no longer in Zion,<br>is her King no longer in her midst?”<br>Why do they provoke me with their idols,<br>with their foreign nonentities? ^jeremiah-08-19
 
-my heart is sick.
+20 “The harvest is over, the summer ended,<br>but we have not yet been saved!” ^jeremiah-08-20
 
-19 Listen! the cry of the daughter of my people, ^jeremiah-08-19
+21 I am broken by the injury of the daughter of my people.<br>I am in mourning; horror has seized me. ^jeremiah-08-21
 
-far and wide in the land!
+22 Is there no balm in Gilead,<br>no healer there?<br>Why does new flesh not grow<br>over the wound of the daughter of my people? ^jeremiah-08-22
 
-“Is the LORD no longer in Zion,
-
-is her King no longer in her midst?”
-
-Why do they provoke me with their idols,
-
-with their foreign nonentities?
-
-20 “The harvest is over, the summer ended, ^jeremiah-08-20
-
-but we have not yet been saved!”
-
-21 I am broken by the injury of the daughter of my people. ^jeremiah-08-21
-
-I am in mourning; horror has seized me.
-
-22 Is there no balm in Gilead, ^jeremiah-08-22
-
-no healer there?
-
-Why does new flesh not grow
-
-over the wound of the daughter of my people?
-
-23 Oh, that my head were a spring of water, ^jeremiah-08-23
-
-my eyes a fountain of tears,
-
-That I might weep day and night
-
-over the slain from the daughter of my people!
+23 Oh, that my head were a spring of water,<br>my eyes a fountain of tears,<br>That I might weep day and night<br>over the slain from the daughter of my people! ^jeremiah-08-23
 
 \* (8:2) Host of heaven: the stars, worshiped by other nations and even by the inhabitants of Jerusalem, particularly during the reigns of Manasseh and Amon.
 

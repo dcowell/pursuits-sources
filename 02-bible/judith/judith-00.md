@@ -30,11 +30,11 @@ Inner-biblical references are noteworthy: as God acted through Moses’ hand (([
 
 The book can be divided into five parts:
 
-1. Assyrian Threat ([1:1] – [3:10])
-2. Siege of Bethulia ([4:1] – [7:32])
-3. Judith, Instrument of the Lord ([8:1] – [10:10])
-4. Judith Goes Out to War ([10:11] – [13:20])
-5. Victory and Thanksgiving ([14:1] – [16:25])
+1 Assyrian Threat ([1:1] – [3:10]) ^judith-00-1
+2 Siege of Bethulia ([4:1] – [7:32]) ^judith-00-2
+3 Judith, Instrument of the Lord ([8:1] – [10:10]) ^judith-00-3
+4 Judith Goes Out to War ([10:11] – [13:20]) ^judith-00-4
+5 Victory and Thanksgiving ([14:1] – [16:25]) ^judith-00-5
 
 ---
 

@@ -22,75 +22,35 @@ description: sirach-chapter 5
 
 ### Against Presumption
 
-1 Do not rely on your wealth, ^sirach-05-1
+1 Do not rely on your wealth,<br>or say, “I have the power.” ^sirach-05-1
 
-or say, “I have the power.”
+2 Do not rely on your strength<br>in following the desires of your heart. ^sirach-05-2
 
-2 Do not rely on your strength ^sirach-05-2
+3 Do not say, “Who can prevail against me?”<br>for the LORD will exact punishment. ^sirach-05-3
 
-in following the desires of your heart.
+4 Do not say, “I have sinned, yet what has happened to me?”<br>for the LORD is slow to anger! ^sirach-05-4
 
-3 Do not say, “Who can prevail against me?” ^sirach-05-3
+5 Do not be so confident of forgiveness<br>that you add sin upon sin. ^sirach-05-5
 
-for the LORD will exact punishment.
+6 Do not say, “His mercy is great;<br>my many sins he will forgive.”<br>For mercy and anger alike are with him;<br>his wrath comes to rest on the wicked. ^sirach-05-6
 
-4 Do not say, “I have sinned, yet what has happened to me?” ^sirach-05-4
+7 Do not delay turning back to the LORD,<br>do not put it off day after day.<br>For suddenly his wrath will come forth;<br>at the time of vengeance, you will perish. ^sirach-05-7
 
-for the LORD is slow to anger!
-
-5 Do not be so confident of forgiveness ^sirach-05-5
-
-that you add sin upon sin.
-
-6 Do not say, “His mercy is great; ^sirach-05-6
-
-my many sins he will forgive.”
-
-For mercy and anger alike are with him;
-
-his wrath comes to rest on the wicked.
-
-7 Do not delay turning back to the LORD, ^sirach-05-7
-
-do not put it off day after day.
-
-For suddenly his wrath will come forth;
-
-at the time of vengeance, you will perish.
-
-8 Do not rely on deceitful wealth, ^sirach-05-8
-
-for it will be no help on the day of wrath.
+8 Do not rely on deceitful wealth,<br>for it will be no help on the day of wrath. ^sirach-05-8
 
 ### Use and Abuse of the Tongue
 
-9 Do not winnow in every wind, ^sirach-05-9
+9 Do not winnow in every wind,<br>nor walk in every path. ^sirach-05-9
 
-nor walk in every path.
+10 Be steadfast regarding your knowledge,<br>and let your speech be consistent. ^sirach-05-10
 
-10 Be steadfast regarding your knowledge, ^sirach-05-10
+11 Be swift to hear,<br>but slow to answer. ^sirach-05-11
 
-and let your speech be consistent.
+12 If you can, answer your neighbor;<br>if not, place your hand over your mouth! ^sirach-05-12
 
-11 Be swift to hear, ^sirach-05-11
+13 Honor and dishonor through speaking!<br>The tongue can be your downfall. ^sirach-05-13
 
-but slow to answer.
-
-12 If you can, answer your neighbor; ^sirach-05-12
-
-if not, place your hand over your mouth!
-
-13 Honor and dishonor through speaking! ^sirach-05-13
-
-The tongue can be your downfall.
-
-14 Do not be called double-tongued; ^sirach-05-14
-
-and with your tongue do not slander a neighbor.
-
-For shame has been created for the thief,
-
-and sore disgrace for the double-tongued.
+14 Do not be called double-tongued;<br>and with your tongue do not slander a neighbor.<br>For shame has been created for the thief,<br>and sore disgrace for the double-tongued. ^sirach-05-14
 
 15 In little or in much, do not act corruptly; ^sirach-05-15
 

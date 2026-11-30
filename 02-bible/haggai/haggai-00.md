@@ -26,8 +26,8 @@ Six date formulas ([1:1], [15]; [2:1], [10], [18], [20]) are an important featur
 
 The prophecies of Haggai can be divided into two major parts:
 
-1. The Restoration of the Temple ([1:1] – [15])
-2. Oracles of Encouragement ([2:1] – [23])
+1 The Restoration of the Temple ([1:1] – [15]) ^haggai-00-1
+2 Oracles of Encouragement ([2:1] – [23]) ^haggai-00-2
 
 # Haggai – Chapter Index
 

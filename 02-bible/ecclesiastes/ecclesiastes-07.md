@@ -22,53 +22,27 @@ description: Ecclesiastes, Chapter 7
 
 ### Critique of Sages on the Day of Adversity
 
-1 A good name is better than good ointment, ^ecclesiastes-07-1
+1 A good name is better than good ointment,<br>and the day of death than the day of birth. ^ecclesiastes-07-1
 
-and the day of death than the day of birth.
+2 It is better to go to the house of mourning<br>than to the house of feasting,<br>For that is the end of every mortal,<br>and the living should take it to heart. ^ecclesiastes-07-2
 
-2 It is better to go to the house of mourning ^ecclesiastes-07-2
+3 Sorrow is better than laughter;<br>when the face is sad, the heart grows wise. ^ecclesiastes-07-3
 
-than to the house of feasting,
+4 The heart of the wise is in the house of mourning,<br>but the heart of fools is in the house of merriment. ^ecclesiastes-07-4
 
-For that is the end of every mortal,
+5 It is better to listen to the rebuke of the wise<br>than to listen to the song of fools; ^ecclesiastes-07-5
 
-and the living should take it to heart.
+6 For as the crackling of thorns under a pot,<br>so is the fool’s laughter.<br>This also is vanity. ^ecclesiastes-07-6
 
-3 Sorrow is better than laughter; ^ecclesiastes-07-3
+7 Extortion can make a fool out of the wise,<br>and a bribe corrupts the heart. ^ecclesiastes-07-7
 
-when the face is sad, the heart grows wise.
+8 Better is the end of a thing than its beginning;<br>better is a patient spirit than a lofty one. ^ecclesiastes-07-8
 
-4 The heart of the wise is in the house of mourning, ^ecclesiastes-07-4
-
-but the heart of fools is in the house of merriment.
-
-5 It is better to listen to the rebuke of the wise ^ecclesiastes-07-5
-
-than to listen to the song of fools;
-
-6 For as the crackling of thorns under a pot, ^ecclesiastes-07-6
-
-so is the fool’s laughter.
-
-This also is vanity.
-
-7 Extortion can make a fool out of the wise, ^ecclesiastes-07-7
-
-and a bribe corrupts the heart.
-
-8 Better is the end of a thing than its beginning; ^ecclesiastes-07-8
-
-better is a patient spirit than a lofty one.
-
-9 Do not let anger upset your spirit, ^ecclesiastes-07-9
-
-for anger lodges in the bosom of a fool.
+9 Do not let anger upset your spirit,<br>for anger lodges in the bosom of a fool. ^ecclesiastes-07-9
 
 10 Do not say: How is it that former times were better than these? For it is not out of wisdom that you ask about this. ^ecclesiastes-07-10
 
-11 Wisdom is as good as an inheritance ^ecclesiastes-07-11
-
-and profitable to those who see the sun.
+11 Wisdom is as good as an inheritance<br>and profitable to those who see the sun. ^ecclesiastes-07-11
 
 12 For the protection of wisdom is as the protection of money; and knowledge is profitable because wisdom gives life to those who possess it. ^ecclesiastes-07-12
 

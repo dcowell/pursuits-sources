@@ -32,15 +32,9 @@ description: Mark, Chapter 7
 
 5 So the Pharisees and scribes questioned him, “Why do your disciples not follow the tradition of the elders but instead eat a meal with unclean hands?” ^mark-07-5
 
-6 He responded, “Well did Isaiah prophesy about you hypocrites, as it is written: ^mark-07-6
+6 He responded, “Well did Isaiah prophesy about you hypocrites, as it is written:<br>‘This people honors me with their lips,<br>but their hearts are far from me; ^mark-07-6
 
-‘This people honors me with their lips,
-
-but their hearts are far from me;
-
-7 In vain do they worship me, ^mark-07-7
-
-teaching as doctrines human precepts.’
+7 In vain do they worship me,<br>teaching as doctrines human precepts.’ ^mark-07-7
 
 8 You disregard God’s commandment but cling to human tradition.” ^mark-07-8
 

@@ -20,59 +20,19 @@ description: Isaiah, Chapter 4
 
 ## Chapter 4
 
-1 Seven women will take hold of one man ^isaiah-04-1
-
-on that day, saying:
-
-“We will eat our own food
-
-and wear our own clothing;
-
-Only let your name be given us,
-
-put an end to our disgrace!”
+1 Seven women will take hold of one man<br>on that day, saying:<br>“We will eat our own food<br>and wear our own clothing;<br>Only let your name be given us,<br>put an end to our disgrace!” ^isaiah-04-1
 
 ### Jerusalem Purified
 
-2 On that day, ^isaiah-04-2
+2 On that day,<br>The branch of the LORD will be beauty and glory,<br>and the fruit of the land will be honor and splendor<br>for the survivors of Israel. ^isaiah-04-2
 
-The branch of the LORD will be beauty and glory,
+3 Everyone who remains in Zion,<br>everyone left in Jerusalem<br>Will be called holy:<br>everyone inscribed for life in Jerusalem. ^isaiah-04-3
 
-and the fruit of the land will be honor and splendor
+4 When the Lord washes away<br>the filth of the daughters of Zion,<br>And purges Jerusalem’s blood from her midst<br>with a blast of judgment, a searing blast, ^isaiah-04-4
 
-for the survivors of Israel.
+5 Then will the LORD create,<br>over the whole site of Mount Zion<br>and over her place of assembly,<br>A smoking cloud by day<br>and a light of flaming fire by night. ^isaiah-04-5
 
-3 Everyone who remains in Zion, ^isaiah-04-3
-
-everyone left in Jerusalem
-
-Will be called holy:
-
-everyone inscribed for life in Jerusalem.
-
-4 When the Lord washes away ^isaiah-04-4
-
-the filth of the daughters of Zion,
-
-And purges Jerusalem’s blood from her midst
-
-with a blast of judgment, a searing blast,
-
-5 Then will the LORD create, ^isaiah-04-5
-
-over the whole site of Mount Zion
-
-and over her place of assembly,
-
-A smoking cloud by day
-
-and a light of flaming fire by night.
-
-6 For over all, his glory will be shelter and protection: ^isaiah-04-6
-
-shade from the parching heat of day,
-
-refuge and cover from storm and rain.
+6 For over all, his glory will be shelter and protection:<br>shade from the parching heat of day,<br>refuge and cover from storm and rain. ^isaiah-04-6
 
 \* (4:1) Seven women…one man: deportation (cf. note on [3:1] – [12]) would result in a disproportion of the sexes and leave the female population without enough male partners. The women are willing to marry, not for support, but to avoid disgrace.
 

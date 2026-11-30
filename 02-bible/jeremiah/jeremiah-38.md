@@ -64,15 +64,7 @@ description: Jeremiah, Chapter 38
 
 21 But if you refuse to surrender, this is what the LORD has shown: ^jeremiah-38-21
 
-22 I see all the women who remain in the house of Judah’s king being brought out to the princes of Babylon’s king, and they are crying: ^jeremiah-38-22
-
-‘They betrayed you, outdid you,
-
-your good friends!
-
-Now that your feet are sunk in mud,
-
-they slink away.’
+22 I see all the women who remain in the house of Judah’s king being brought out to the princes of Babylon’s king, and they are crying:<br>‘They betrayed you, outdid you,<br>your good friends!<br>Now that your feet are sunk in mud,<br>they slink away.’ ^jeremiah-38-22
 
 23 All your wives and children shall be brought out to the Chaldeans, and you shall not escape their hands; you shall be handed over to the king of Babylon, and this city shall be destroyed by fire.” ^jeremiah-38-23
 

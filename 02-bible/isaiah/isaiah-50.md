@@ -22,115 +22,27 @@ description: Isaiah, Chapter 50
 
 ### Salvation Through the Lord’s Servant
 
-1 Thus says the LORD: ^isaiah-50-1
+1 Thus says the LORD:<br>Where is the bill of divorce<br>with which I dismissed your mother?<br>Or to which of my creditors<br>have I sold you?<br>It was for your sins you were sold,<br>for your rebellions your mother was dismissed. ^isaiah-50-1
 
-Where is the bill of divorce
+2 Why was no one there when I came?<br>Why did no one answer when I called?<br>Is my hand too short to ransom?<br>Have I not the strength to deliver?<br>See, with my rebuke I dry up the sea,<br>I turn rivers into wilderness;<br>Their fish rot for lack of water,<br>and die of thirst. ^isaiah-50-2
 
-with which I dismissed your mother?
+3 I clothe the heavens in black,<br>and make sackcloth their covering. ^isaiah-50-3
 
-Or to which of my creditors
+4 The Lord G OD has given me<br>a well-trained tongue,<br>That I might know how to answer the weary<br>a word that will waken them.<br>Morning after morning<br>he wakens my ear to hear as disciples do; ^isaiah-50-4
 
-have I sold you?
+5 The Lord G OD opened my ear;<br>I did not refuse,<br>did not turn away. ^isaiah-50-5
 
-It was for your sins you were sold,
+6 I gave my back to those who beat me,<br>my cheeks to those who tore out my beard;<br>My face I did not hide<br>from insults and spitting. ^isaiah-50-6
 
-for your rebellions your mother was dismissed.
+7 The Lord G OD is my help,<br>therefore I am not disgraced;<br>Therefore I have set my face like flint,<br>knowing that I shall not be put to shame. ^isaiah-50-7
 
-2 Why was no one there when I came? ^isaiah-50-2
+8 He who declares my innocence is near.<br>Who will oppose me?<br>Let us appear together.<br>Who will dispute my right?<br>Let them confront me. ^isaiah-50-8
 
-Why did no one answer when I called?
+9 See, the Lord G OD is my help;<br>who will declare me guilty?<br>See, they will all wear out like a garment,<br>consumed by moths. ^isaiah-50-9
 
-Is my hand too short to ransom?
+10 Who among you fears the LORD,<br>heeds his servant’s voice?<br>Whoever walk in darkness,<br>without any light,<br>Yet trust in the name of the LORD<br>and rely upon their God! ^isaiah-50-10
 
-Have I not the strength to deliver?
-
-See, with my rebuke I dry up the sea,
-
-I turn rivers into wilderness;
-
-Their fish rot for lack of water,
-
-and die of thirst.
-
-3 I clothe the heavens in black, ^isaiah-50-3
-
-and make sackcloth their covering.
-
-4 The Lord G OD has given me ^isaiah-50-4
-
-a well-trained tongue,
-
-That I might know how to answer the weary
-
-a word that will waken them.
-
-Morning after morning
-
-he wakens my ear to hear as disciples do;
-
-5 The Lord G OD opened my ear; ^isaiah-50-5
-
-I did not refuse,
-
-did not turn away.
-
-6 I gave my back to those who beat me, ^isaiah-50-6
-
-my cheeks to those who tore out my beard;
-
-My face I did not hide
-
-from insults and spitting.
-
-7 The Lord G OD is my help, ^isaiah-50-7
-
-therefore I am not disgraced;
-
-Therefore I have set my face like flint,
-
-knowing that I shall not be put to shame.
-
-8 He who declares my innocence is near. ^isaiah-50-8
-
-Who will oppose me?
-
-Let us appear together.
-
-Who will dispute my right?
-
-Let them confront me.
-
-9 See, the Lord G OD is my help; ^isaiah-50-9
-
-who will declare me guilty?
-
-See, they will all wear out like a garment,
-
-consumed by moths.
-
-10 Who among you fears the LORD, ^isaiah-50-10
-
-heeds his servant’s voice?
-
-Whoever walk in darkness,
-
-without any light,
-
-Yet trust in the name of the LORD
-
-and rely upon their God!
-
-11 All you who kindle flames ^isaiah-50-11
-
-and set flares alight,
-
-Walk by the light of your own fire
-
-and by the flares you have burnt!
-
-This is your fate from my hand:
-
-you shall lie down in a place of torment.
+11 All you who kindle flames<br>and set flares alight,<br>Walk by the light of your own fire<br>and by the flares you have burnt!<br>This is your fate from my hand:<br>you shall lie down in a place of torment. ^isaiah-50-11
 
 \* (50:1) Responding to the people’s complaint of utter abandonment by God, the prophet asserts that their sins were responsible for their banishment. Since there was no bill of divorce, the bond between the Lord and his people still exists and he has the power to deliver them (v. [2]).
 

@@ -24,91 +24,47 @@ description: Job, Chapter 8
 
 1 Bildad the Shuhite answered and said: ^job-08-1
 
-2 How long will you utter such things? ^job-08-2
+2 How long will you utter such things?<br>The words from your mouth are a mighty wind! ^job-08-2
 
-The words from your mouth are a mighty wind!
+3 Does God pervert judgment,<br>does the Almighty pervert justice? ^job-08-3
 
-3 Does God pervert judgment, ^job-08-3
+4 If your children have sinned against him<br>and he has left them in the grip of their guilt, ^job-08-4
 
-does the Almighty pervert justice?
+5 Still, if you yourself have recourse to God<br>and make supplication to the Almighty, ^job-08-5
 
-4 If your children have sinned against him ^job-08-4
+6 Should you be blameless and upright,<br>surely now he will rouse himself for you<br>and restore your rightful home. ^job-08-6
 
-and he has left them in the grip of their guilt,
+7 Though your beginning was small,<br>your future will flourish indeed. ^job-08-7
 
-5 Still, if you yourself have recourse to God ^job-08-5
+8 Inquire of the former generations,<br>pay attention to the experience of their ancestors— ^job-08-8
 
-and make supplication to the Almighty,
+9 As we are but of yesterday and have no knowledge,<br>because our days on earth are but a shadow— ^job-08-9
 
-6 Should you be blameless and upright, ^job-08-6
+10 Will they not teach you and tell you<br>and utter their words of understanding? ^job-08-10
 
-surely now he will rouse himself for you
+11 Can the papyrus grow up without mire?<br>Can the reed grass flourish without water? ^job-08-11
 
-and restore your rightful home.
+12 While it is yet green and uncut,<br>it withers quicker than any grass. ^job-08-12
 
-7 Though your beginning was small, ^job-08-7
+13 So is the end of everyone who forgets God,<br>and so shall the hope of the godless perish. ^job-08-13
 
-your future will flourish indeed.
+14 His confidence is but a gossamer thread,<br>his trust is a spider’s house. ^job-08-14
 
-8 Inquire of the former generations, ^job-08-8
+15 He shall lean upon his house, but it shall not stand;<br>he shall cling to it, but it shall not endure. ^job-08-15
 
-pay attention to the experience of their ancestors—
+16 He thrives in full sun,<br>and over his garden his shoots go forth; ^job-08-16
 
-9 As we are but of yesterday and have no knowledge, ^job-08-9
+17 About a heap of stones his roots are entwined;<br>among the rocks he takes hold. ^job-08-17
 
-because our days on earth are but a shadow—
+18 Yet if one tears him from his place,<br>it will disown him: “I have never seen you!” ^job-08-18
 
-10 Will they not teach you and tell you ^job-08-10
+19 There he lies rotting beside the road,<br>and out of the soil another sprouts. ^job-08-19
 
-and utter their words of understanding?
+20 Behold, God will not cast away the upright;<br>neither will he take the hand of the wicked. ^job-08-20
 
-11 Can the papyrus grow up without mire? ^job-08-11
+21 Once more will he fill your mouth with laughter<br>and your lips with rejoicing. ^job-08-21
 
-Can the reed grass flourish without water?
-
-12 While it is yet green and uncut, ^job-08-12
-
-it withers quicker than any grass.
-
-13 So is the end of everyone who forgets God, ^job-08-13
-
-and so shall the hope of the godless perish.
-
-14 His confidence is but a gossamer thread, ^job-08-14
-
-his trust is a spider’s house.
-
-15 He shall lean upon his house, but it shall not stand; ^job-08-15
-
-he shall cling to it, but it shall not endure.
-
-16 He thrives in full sun, ^job-08-16
-
-and over his garden his shoots go forth;
-
-17 About a heap of stones his roots are entwined; ^job-08-17
-
-among the rocks he takes hold.
-
-18 Yet if one tears him from his place, ^job-08-18
-
-it will disown him: “I have never seen you!”
-
-19 There he lies rotting beside the road, ^job-08-19
-
-and out of the soil another sprouts.
-
-20 Behold, God will not cast away the upright; ^job-08-20
-
-neither will he take the hand of the wicked.
-
-21 Once more will he fill your mouth with laughter ^job-08-21
-
-and your lips with rejoicing.
-
-22 Those who hate you shall be clothed with shame, ^job-08-22
-
-and the tent of the wicked shall be no more.
+22 Those who hate you shall be clothed with shame,<br>and the tent of the wicked shall be no more. ^job-08-22
 
 \* (8:11] – [13) As marsh plants need water, so human beings need God. These verses may be a quotation from the teaching of the ancestors; cf. v. [10].
 

@@ -36,29 +36,15 @@ description: Hebrews, Chapter 3
 
 **Israel’s Infidelity a Warning.**
 
-7 Therefore, as the holy Spirit says: ^hebrews-03-7
+7 Therefore, as the holy Spirit says:<br>“Oh, that today you would hear his voice, ^hebrews-03-7
 
-“Oh, that today you would hear his voice,
+8 ‘Harden not your hearts as at the rebellion<br>in the day of testing in the desert, ^hebrews-03-8
 
-8 ‘Harden not your hearts as at the rebellion ^hebrews-03-8
+9 where your ancestors tested and tried me<br>and saw my works ^hebrews-03-9
 
-in the day of testing in the desert,
+10 for forty years.<br>Because of this I was provoked with that generation<br>and I said, “They have always been of erring heart,<br>and they do not know my ways.” ^hebrews-03-10
 
-9 where your ancestors tested and tried me ^hebrews-03-9
-
-and saw my works
-
-10 for forty years. ^hebrews-03-10
-
-Because of this I was provoked with that generation
-
-and I said, “They have always been of erring heart,
-
-and they do not know my ways.”
-
-11 As I swore in my wrath, ^hebrews-03-11
-
-“They shall not enter into my rest.”’”
+11 As I swore in my wrath,<br>“They shall not enter into my rest.”’” ^hebrews-03-11
 
 12 Take care, brothers, that none of you may have an evil and unfaithful heart, so as to forsake the living God. ^hebrews-03-12
 
@@ -66,11 +52,7 @@ and they do not know my ways.”
 
 14 We have become partners of Christ if only we hold the beginning of the reality firm until the end, ^hebrews-03-14
 
-15 for it is said: ^hebrews-03-15
-
-“Oh, that today you would hear his voice:
-
-‘Harden not your hearts as at the rebellion.’”
+15 for it is said:<br>“Oh, that today you would hear his voice:<br>‘Harden not your hearts as at the rebellion.’” ^hebrews-03-15
 
 16 Who were those who rebelled when they heard? Was it not all those who came out of Egypt under Moses? ^hebrews-03-16
 

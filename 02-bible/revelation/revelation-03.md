@@ -22,9 +22,7 @@ description: Revelation, Chapter 3
 
 **To Sardis.**
 
-1 “To the angel of the church in Sardis, write this: ^revelation-03-1
-
-“‘The one who has the seven spirits of God and the seven stars says this: “I know your works, that you have the reputation of being alive, but you are dead.
+1 “To the angel of the church in Sardis, write this:<br>“‘The one who has the seven spirits of God and the seven stars says this: “I know your works, that you have the reputation of being alive, but you are dead. ^revelation-03-1
 
 2 Be watchful and strengthen what is left, which is going to die, for I have not found your works complete in the sight of my God. ^revelation-03-2
 
@@ -38,17 +36,7 @@ description: Revelation, Chapter 3
 
 **To Philadelphia.**
 
-7 “To the angel of the church in Philadelphia, write this: ^revelation-03-7
-
-“‘The holy one, the true,
-
-who holds the key of David,
-
-who opens and no one shall close,
-
-who closes and no one shall open,
-
-says this:
+7 “To the angel of the church in Philadelphia, write this:<br>“‘The holy one, the true,<br>who holds the key of David,<br>who opens and no one shall close,<br>who closes and no one shall open,<br>says this: ^revelation-03-7
 
 8 “‘“I know your works (behold, I have left an open door before you, which no one can close). You have limited strength, and yet you have kept my word and have not denied my name. ^revelation-03-8
 
@@ -64,9 +52,7 @@ says this:
 
 **To Laodicea.**
 
-14 “To the angel of the church in Laodicea, write this: ^revelation-03-14
-
-“‘The Amen, the faithful and true witness, the source of God’s creation, says this:
+14 “To the angel of the church in Laodicea, write this:<br>“‘The Amen, the faithful and true witness, the source of God’s creation, says this: ^revelation-03-14
 
 15 “I know your works; I know that you are neither cold nor hot. I wish you were either cold or hot. ^revelation-03-15
 

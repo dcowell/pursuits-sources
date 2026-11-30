@@ -52,35 +52,13 @@ description: Zechariah, Chapter 1
 
 **Oracular Response.**
 
-14 The angel who spoke with me then said to me, Proclaim: Thus says the LORD of hosts: ^zechariah-01-14
+14 The angel who spoke with me then said to me, Proclaim: Thus says the LORD of hosts:<br>I am jealous for Jerusalem<br>and for Zion intensely jealous. ^zechariah-01-14
 
-I am jealous for Jerusalem
+15 I am consumed with anger<br>toward the complacent nations;<br>When I was only a little angry,<br>they compounded the disaster. ^zechariah-01-15
 
-and for Zion intensely jealous.
+16 Therefore, thus says the LORD:<br>I return to Jerusalem in mercy;<br>my house will be rebuilt there—oracle of the LORD of hosts—<br>and a measuring line will be stretched over Jerusalem. ^zechariah-01-16
 
-15 I am consumed with anger ^zechariah-01-15
-
-toward the complacent nations;
-
-When I was only a little angry,
-
-they compounded the disaster.
-
-16 Therefore, thus says the LORD: ^zechariah-01-16
-
-I return to Jerusalem in mercy;
-
-my house will be rebuilt there—oracle of the LORD of hosts—
-
-and a measuring line will be stretched over Jerusalem.
-
-17 Proclaim further: Thus says the LORD of hosts: ^zechariah-01-17
-
-My cities will again overflow with prosperity;
-
-the LORD will again comfort Zion,
-
-and will again choose Jerusalem.
+17 Proclaim further: Thus says the LORD of hosts:<br>My cities will again overflow with prosperity;<br>the LORD will again comfort Zion,<br>and will again choose Jerusalem. ^zechariah-01-17
 
 \* (1:1) Darius: Darius I, emperor of Persia from 522 to 486 B.C. The second year…eighth month: October/November 520 B.C., i.e., prior to the latest date in Haggai (Dec. 18, 520 B.C., [Hg 2:10]). Unlike other prophets, Haggai and [Zechariah 1] – [8] contain specific chronological information, probably because they were sensitive to the imminent end of the expected seventy years of exile. See note on [Zec 1:12].
 

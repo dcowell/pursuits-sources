@@ -20,69 +20,37 @@ description: Job, Chapter 17
 
 ## Chapter 17
 
-1 My spirit is broken, my days finished, ^job-17-1
+1 My spirit is broken, my days finished,<br>my burial at hand. ^job-17-1
 
-my burial at hand.
+2 Surely mockers surround me,<br>at their provocation, my eyes grow dim. ^job-17-2
 
-2 Surely mockers surround me, ^job-17-2
+3 Put up a pledge for me with you:<br>who is there to give surety for me? ^job-17-3
 
-at their provocation, my eyes grow dim.
+4 You darken their minds to knowledge;<br>therefore you will not exalt them. ^job-17-4
 
-3 Put up a pledge for me with you: ^job-17-3
+5 For a share of property he informs on friends,<br>while the eyes of his children grow dim. ^job-17-5
 
-who is there to give surety for me?
+6 I am made a byword of the people;<br>I am one at whom people spit. ^job-17-6
 
-4 You darken their minds to knowledge; ^job-17-4
+7 My eyes are blind with anguish,<br>and my whole frame is like a shadow. ^job-17-7
 
-therefore you will not exalt them.
+8 The upright are astonished at this,<br>the innocent aroused against the wicked. ^job-17-8
 
-5 For a share of property he informs on friends, ^job-17-5
+9 The righteous holds to his way,<br>the one with clean hands increases in strength. ^job-17-9
 
-while the eyes of his children grow dim.
+10 But turn now, and come on again;<br>I do not find a wise man among you! ^job-17-10
 
-6 I am made a byword of the people; ^job-17-6
+11 My days pass by, my plans are at an end,<br>the yearning of my heart. ^job-17-11
 
-I am one at whom people spit.
+12 They would change the night into day;<br>where there is darkness they talk of approaching light. ^job-17-12
 
-7 My eyes are blind with anguish, ^job-17-7
+13 If my only hope is dwelling in Sheol,<br>and spreading my couch in darkness, ^job-17-13
 
-and my whole frame is like a shadow.
+14 If I am to say to the pit, “You are my father,”<br>and to the worm “my mother,” “my sister,” ^job-17-14
 
-8 The upright are astonished at this, ^job-17-8
+15 Where then is my hope,<br>my happiness, who can see it? ^job-17-15
 
-the innocent aroused against the wicked.
-
-9 The righteous holds to his way, ^job-17-9
-
-the one with clean hands increases in strength.
-
-10 But turn now, and come on again; ^job-17-10
-
-I do not find a wise man among you!
-
-11 My days pass by, my plans are at an end, ^job-17-11
-
-the yearning of my heart.
-
-12 They would change the night into day; ^job-17-12
-
-where there is darkness they talk of approaching light.
-
-13 If my only hope is dwelling in Sheol, ^job-17-13
-
-and spreading my couch in darkness,
-
-14 If I am to say to the pit, “You are my father,” ^job-17-14
-
-and to the worm “my mother,” “my sister,”
-
-15 Where then is my hope, ^job-17-15
-
-my happiness, who can see it?
-
-16 Will they descend with me into Sheol? ^job-17-16
-
-Shall we go down together into the dust?
+16 Will they descend with me into Sheol?<br>Shall we go down together into the dust? ^job-17-16
 
 \* (17:3) Addressed to God; v. [10] to Job’s friends.
 

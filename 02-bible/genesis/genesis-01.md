@@ -79,11 +79,7 @@ bible_chapter: "01"
 
 26 Then God said: Let us make human beings in our image, after our likeness. Let them have dominion over the fish of the sea, the birds of the air, the tame animals, all the wild animals, and all the creatures that crawl on the earth. ^genesis-01-26
 
-27 God created mankind in his image; ^genesis-01-27
-
-in the image of God he created them;
-
-male and female he created them.
+27 God created mankind in his image;<br>in the image of God he created them;<br>male and female he created them. ^genesis-01-27
 
 28 God blessed them and God said to them: Be fertile and multiply; fill the earth and subdue it. Have dominion over the fish of the sea, the birds of the air, and all the living things that crawl on the earth. ^genesis-01-28
 
@@ -99,7 +95,7 @@ male and female he created them.
 | --- | --- | --- | --- | --- |
 | 2. | arrangement of water | \= | 5. | fish + birds from waters |
 | 3. | a) dry land | \= | 6. | a) animals |
-|  | b) vegetation |  |  | b) human beings: male/female |
+| | b) vegetation | | | b) human beings: male/female |
 
 The seventh day, on which God rests, the climax of the account, falls outside the six-day structure.
 

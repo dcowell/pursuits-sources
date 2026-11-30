@@ -36,15 +36,7 @@ description: Revelation, Chapter 1
 
 6 who has made us into a kingdom, priests for his God and Father, to him be glory and power forever \[and ever\]. Amen. ^revelation-01-6
 
-7 Behold, he is coming amid the clouds, ^revelation-01-7
-
-and every eye will see him,
-
-even those who pierced him.
-
-All the peoples of the earth will lament him.
-
-Yes. Amen.
+7 Behold, he is coming amid the clouds,<br>and every eye will see him,<br>even those who pierced him.<br>All the peoples of the earth will lament him.<br>Yes. Amen. ^revelation-01-7
 
 8 “I am the Alpha and the Omega,” says the Lord God, “the one who is and who was and who is to come, the almighty.” ^revelation-01-8
 

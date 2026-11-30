@@ -30,151 +30,41 @@ description: Jeremiah, Chapter 15
 
 ### Scene of Tragedy
 
-5 Who will pity you, Jerusalem, ^jeremiah-15-5
+5 Who will pity you, Jerusalem,<br>who will grieve for you?<br>Who will stop to ask<br>about your welfare? ^jeremiah-15-5
 
-who will grieve for you?
+6 It is you who have disowned me—oracle of the LORD —<br>turned your back upon me;<br>I stretched out my hand to destroy you,<br>because I was weary of relenting. ^jeremiah-15-6
 
-Who will stop to ask
+7 I winnowed them with a winnowing fork<br>at the gates of the land;<br>I have bereaved, destroyed my people;<br>they have not turned from their evil ways. ^jeremiah-15-7
 
-about your welfare?
+8 Their widows were more numerous before me<br>than the sands of the sea.<br>I brought against the mother of youths<br>the destroyer at midday;<br>Suddenly I struck her<br>with anguish and terror. ^jeremiah-15-8
 
-6 It is you who have disowned me—oracle of the LORD — ^jeremiah-15-6
-
-turned your back upon me;
-
-I stretched out my hand to destroy you,
-
-because I was weary of relenting.
-
-7 I winnowed them with a winnowing fork ^jeremiah-15-7
-
-at the gates of the land;
-
-I have bereaved, destroyed my people;
-
-they have not turned from their evil ways.
-
-8 Their widows were more numerous before me ^jeremiah-15-8
-
-than the sands of the sea.
-
-I brought against the mother of youths
-
-the destroyer at midday;
-
-Suddenly I struck her
-
-with anguish and terror.
-
-9 The mother of seven faints away, ^jeremiah-15-9
-
-breathing out her life;
-
-Her sun sets in full day,
-
-she is ashamed, abashed.
-
-Their survivors I will give to the sword
-
-in the presence of their enemies—oracle of the LORD.
+9 The mother of seven faints away,<br>breathing out her life;<br>Her sun sets in full day,<br>she is ashamed, abashed.<br>Their survivors I will give to the sword<br>in the presence of their enemies—oracle of the LORD. ^jeremiah-15-9
 
 ### Jeremiah’s Complaint
 
-10 Woe to me, my mother, that you gave me birth! ^jeremiah-15-10
+10 Woe to me, my mother, that you gave me birth!<br>a man of strife and contention to all the land!<br>I neither borrow nor lend,<br>yet everyone curses me. ^jeremiah-15-10
 
-a man of strife and contention to all the land!
+11 Tell me, LORD, have I not served you for their good?<br>Have I not interceded with you<br>in time of misfortune and anguish? ^jeremiah-15-11
 
-I neither borrow nor lend,
+12 Can one break iron,<br>iron from the north, and bronze? ^jeremiah-15-12
 
-yet everyone curses me.
+13 Your wealth and your treasures<br>I give as plunder, demanding no payment,<br>because of all your sins, throughout all your territory. ^jeremiah-15-13
 
-11 Tell me, LORD, have I not served you for their good? ^jeremiah-15-11
+14 And I shall enslave you to your enemies<br>in a land you do not know,<br>For fire has broken out from my anger,<br>it is kindled against you. ^jeremiah-15-14
 
-Have I not interceded with you
+15 You know, LORD:<br>Remember me and take care of me,<br>avenge me on my persecutors.<br>Because you are slow to anger, do not banish me;<br>know that for you I have borne insult. ^jeremiah-15-15
 
-in time of misfortune and anguish?
+16 When I found your words, I devoured them;<br>your words were my joy, the happiness of my heart,<br>Because I bear your name,<br>LORD, God of hosts. ^jeremiah-15-16
 
-12 Can one break iron, ^jeremiah-15-12
+17 I did not sit celebrating<br>in the circle of merrymakers;<br>Under the weight of your hand I sat alone<br>because you filled me with rage. ^jeremiah-15-17
 
-iron from the north, and bronze?
+18 Why is my pain continuous,<br>my wound incurable, refusing to be healed?<br>To me you are like a deceptive brook,<br>waters that cannot be relied on! ^jeremiah-15-18
 
-13 Your wealth and your treasures ^jeremiah-15-13
+19 Thus the LORD answered me:<br>If you come back and I take you back,<br>in my presence you shall stand;<br>If you utter what is precious and not what is worthless,<br>you shall be my mouth.<br>Then they will be the ones who turn to you,<br>not you who turn to them. ^jeremiah-15-19
 
-I give as plunder, demanding no payment,
+20 And I will make you toward this people<br>a fortified wall of bronze.<br>Though they fight against you,<br>they shall not prevail,<br>For I am with you,<br>to save and rescue you—oracle of the LORD. ^jeremiah-15-20
 
-because of all your sins, throughout all your territory.
-
-14 And I shall enslave you to your enemies ^jeremiah-15-14
-
-in a land you do not know,
-
-For fire has broken out from my anger,
-
-it is kindled against you.
-
-15 You know, LORD: ^jeremiah-15-15
-
-Remember me and take care of me,
-
-avenge me on my persecutors.
-
-Because you are slow to anger, do not banish me;
-
-know that for you I have borne insult.
-
-16 When I found your words, I devoured them; ^jeremiah-15-16
-
-your words were my joy, the happiness of my heart,
-
-Because I bear your name,
-
-LORD, God of hosts.
-
-17 I did not sit celebrating ^jeremiah-15-17
-
-in the circle of merrymakers;
-
-Under the weight of your hand I sat alone
-
-because you filled me with rage.
-
-18 Why is my pain continuous, ^jeremiah-15-18
-
-my wound incurable, refusing to be healed?
-
-To me you are like a deceptive brook,
-
-waters that cannot be relied on!
-
-19 Thus the LORD answered me: ^jeremiah-15-19
-
-If you come back and I take you back,
-
-in my presence you shall stand;
-
-If you utter what is precious and not what is worthless,
-
-you shall be my mouth.
-
-Then they will be the ones who turn to you,
-
-not you who turn to them.
-
-20 And I will make you toward this people ^jeremiah-15-20
-
-a fortified wall of bronze.
-
-Though they fight against you,
-
-they shall not prevail,
-
-For I am with you,
-
-to save and rescue you—oracle of the LORD.
-
-21 I will rescue you from the hand of the wicked, ^jeremiah-15-21
-
-and ransom you from the power of the violent.
+21 I will rescue you from the hand of the wicked,<br>and ransom you from the power of the violent. ^jeremiah-15-21
 
 \* (15:13] – [14) Though the wording of these verses is close to that in [17:3] – [4], the present passage is evidently God’s word to Jeremiah, whereas [17:3] – [4] is evidently a word of judgment on Judah. It is noteworthy that the references to “you” in the present passage are singular, until a shift to plural in “against you” in the last line; this “you” is then doubtless a reference to both the prophet and his enemies.
 

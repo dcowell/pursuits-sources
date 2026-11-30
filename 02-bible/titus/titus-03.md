@@ -26,25 +26,13 @@ description: Titus, Chapter 3
 
 3 For we ourselves were once foolish, disobedient, deluded, slaves to various desires and pleasures, living in malice and envy, hateful ourselves and hating one another. ^titus-03-3
 
-4 But when the kindness and generous love ^titus-03-4
+4 But when the kindness and generous love<br>of God our savior appeared, ^titus-03-4
 
-of God our savior appeared,
+5 not because of any righteous deeds we had done<br>but because of his mercy,<br>he saved us through the bath of rebirth<br>and renewal by the holy Spirit, ^titus-03-5
 
-5 not because of any righteous deeds we had done ^titus-03-5
+6 whom he richly poured out on us<br>through Jesus Christ our savior, ^titus-03-6
 
-but because of his mercy,
-
-he saved us through the bath of rebirth
-
-and renewal by the holy Spirit,
-
-6 whom he richly poured out on us ^titus-03-6
-
-through Jesus Christ our savior,
-
-7 so that we might be justified by his grace ^titus-03-7
-
-and become heirs in hope of eternal life.
+7 so that we might be justified by his grace<br>and become heirs in hope of eternal life. ^titus-03-7
 
 8 This saying is trustworthy. ^titus-03-8
 
@@ -64,9 +52,7 @@ and become heirs in hope of eternal life.
 
 14 But let our people, too, learn to devote themselves to good works to supply urgent needs, so that they may not be unproductive. ^titus-03-14
 
-15 All who are with me send you greetings. Greet those who love us in the faith. ^titus-03-15
-
-Grace be with all of you.
+15 All who are with me send you greetings. Greet those who love us in the faith.<br>Grace be with all of you. ^titus-03-15
 
 \* (3:1] – [8) The list of Christian duties continues from [Ti 2:9] – [10], undergirded again as in [Ti 2:11] – [13] by appeal to what God in Christ has done ([Ti 2:4] – [7]; cf. [Ti 2:11] – [14]). The spiritual renewal of the Cretans, signified in God’s merciful gift of baptism ([Ti 3:4] – [7]), should be reflected in their improved attitude toward civil authority and in their Christian relationship with all ([Ti 3:1] – [3]).
 

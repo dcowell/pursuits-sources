@@ -34,9 +34,7 @@ description: Ezra, Chapter 5
 
 6 A copy of the letter which Tattenai, governor of West-of-Euphrates, along with Shethar-bozenai and their fellow officials from West-of-Euphrates, sent to King Darius; ^ezra-05-6
 
-7 they sent him a report in which was written the following: ^ezra-05-7
-
-“To King Darius, all good wishes!
+7 they sent him a report in which was written the following:<br>“To King Darius, all good wishes! ^ezra-05-7
 
 8 Let it be known to the king that we have visited the province of Judah and the house of the great God: it is being rebuilt of cut stone and the walls are being reinforced with timber; the work is being carried out diligently, prospering under their hands. ^ezra-05-8
 

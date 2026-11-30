@@ -48,19 +48,13 @@ description: John, Chapter 12
 
 12 On the next day, when the great crowd that had come to the feast heard that Jesus was coming to Jerusalem, ^john-12-12
 
-13 they took palm branches and went out to meet him, and cried out: ^john-12-13
-
-“Hosanna!
-
-Blessed is he who comes in the name of the Lord,
+13 they took palm branches and went out to meet him, and cried out:<br>“Hosanna!<br>Blessed is he who comes in the name of the Lord, ^john-12-13
 
 \[even\] the king of Israel.”
 
 14 Jesus found an ass and sat upon it, as is written: ^john-12-14
 
-15 “Fear no more, O daughter Zion; ^john-12-15
-
-see, your king comes, seated upon an ass’s colt.”
+15 “Fear no more, O daughter Zion;<br>see, your king comes, seated upon an ass’s colt.” ^john-12-15
 
 16 His disciples did not understand this at first, but when Jesus had been glorified they remembered that these things were written about him and that they had done this for him. ^john-12-16
 
@@ -110,23 +104,11 @@ see, your king comes, seated upon an ass’s colt.”
 
 37 Although he had performed so many signs in their presence they did not believe in him, ^john-12-37
 
-38 in order that the word which Isaiah the prophet spoke might be fulfilled: ^john-12-38
-
-“Lord, who has believed our preaching,
-
-to whom has the might of the Lord been revealed?”
+38 in order that the word which Isaiah the prophet spoke might be fulfilled:<br>“Lord, who has believed our preaching,<br>to whom has the might of the Lord been revealed?” ^john-12-38
 
 39 For this reason they could not believe, because again Isaiah said: ^john-12-39
 
-40 “He blinded their eyes ^john-12-40
-
-and hardened their heart,
-
-so that they might not see with their eyes
-
-and understand with their heart and be converted,
-
-and I would heal them.”
+40 “He blinded their eyes<br>and hardened their heart,<br>so that they might not see with their eyes<br>and understand with their heart and be converted,<br>and I would heal them.” ^john-12-40
 
 41 Isaiah said this because he saw his glory and spoke about him. ^john-12-41
 

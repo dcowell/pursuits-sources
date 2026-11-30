@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 42
 url: https://bible.usccb.org/bible/psalms/42
 aliases:
- - Psalm 42
- - psalm-42
+  - Psalm 42
+  - psalm-42
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,33 +20,33 @@ description: Psalms, Psalm 42
 
 ## Longing for God’s Presence in the Temple
 
-1. For the leader. A *maskil* of the Korahites. ^psalm-42-1
+1 For the leader. A *maskil* of the Korahites. ^psalm-42-1
 
 ### I
 
-2. As the deer longs for streams of water,<br>so my soul longs for you, O God. ^psalm-42-2
+2 As the deer longs for streams of water,<br>so my soul longs for you, O God. ^psalm-42-2
 
-3. My soul thirsts for God, the living God.<br>When can I enter and see the face of God? ^psalm-42-3
+3 My soul thirsts for God, the living God.<br>When can I enter and see the face of God? ^psalm-42-3
 
-4. My tears have been my bread day and night,<br>as they ask me every day, “Where is your God?” ^psalm-42-4
+4 My tears have been my bread day and night,<br>as they ask me every day, “Where is your God?” ^psalm-42-4
 
-5. Those times I recall<br>as I pour out my soul,<br>When I would cross over to the shrine of the Mighty One,<br>to the house of God,<br>Amid loud cries of thanksgiving,<br>with the multitude keeping festival. ^psalm-42-5
+5 Those times I recall<br>as I pour out my soul,<br>When I would cross over to the shrine of the Mighty One,<br>to the house of God,<br>Amid loud cries of thanksgiving,<br>with the multitude keeping festival. ^psalm-42-5
 
-6. Why are you downcast, my soul;<br>why do you groan within me?<br>Wait for God, for I shall again praise him,<br>my savior and my God. ^psalm-42-6
+6 Why are you downcast, my soul;<br>why do you groan within me?<br>Wait for God, for I shall again praise him,<br>my savior and my God. ^psalm-42-6
 
 ### II
 
-7. My soul is downcast within me;<br>therefore I remember you<br>From the land of the Jordan and Hermon,<br>from Mount Mizar, ^psalm-42-7
+7 My soul is downcast within me;<br>therefore I remember you<br>From the land of the Jordan and Hermon,<br>from Mount Mizar, ^psalm-42-7
 
-8. Deep calls to deep<br>in the roar of your torrents,<br>and all your waves and breakers<br>sweep over me. ^psalm-42-8
+8 Deep calls to deep<br>in the roar of your torrents,<br>and all your waves and breakers<br>sweep over me. ^psalm-42-8
 
-9. By day may the LORD send his mercy,<br>and by night may his righteousness be with me!<br>I will pray to the God of my life, ^psalm-42-9
+9 By day may the LORD send his mercy,<br>and by night may his righteousness be with me!<br>I will pray to the God of my life, ^psalm-42-9
 
-10. I will say to God, my rock:<br>“Why do you forget me?<br>Why must I go about mourning<br>with the enemy oppressing me?” ^psalm-42-10
+10 I will say to God, my rock:<br>“Why do you forget me?<br>Why must I go about mourning<br>with the enemy oppressing me?” ^psalm-42-10
 
-11. It shatters my bones, when my adversaries reproach me,<br>when they say to me every day: “Where is your God?” ^psalm-42-11
+11 It shatters my bones, when my adversaries reproach me,<br>when they say to me every day: “Where is your God?” ^psalm-42-11
 
-12. Why are you downcast, my soul,<br>why do you groan within me?<br>Wait for God, for I shall again praise him,<br>my savior and my God. ^psalm-42-12
+12 Why are you downcast, my soul,<br>why do you groan within me?<br>Wait for God, for I shall again praise him,<br>my savior and my God. ^psalm-42-12
 
 \* (Psalms 42] – [43) [Ps 42] – [43] form a single lament of three sections, each section ending in an identical refrain ([Ps 42:6], [12]; [43:5]). The psalmist is far from Jerusalem, and longs for the divine presence that Israel experienced in the Temple liturgy. Despite sadness, the psalmist hopes once again to join the worshiping crowds.
 

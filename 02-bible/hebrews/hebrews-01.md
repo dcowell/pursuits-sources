@@ -24,75 +24,31 @@ description: Hebrews, Chapter 1
 
 2 in these last days, he spoke to us through a son, whom he made heir of all things and through whom he created the universe, ^hebrews-01-2
 
-3 who is the refulgence of his glory, ^hebrews-01-3
+3 who is the refulgence of his glory,<br>the very imprint of his being,<br>and who sustains all things by his mighty word.<br>When he had accomplished purification from sins,<br>he took his seat at the right hand of the Majesty on high, ^hebrews-01-3
 
-the very imprint of his being,
-
-and who sustains all things by his mighty word.
-
-When he had accomplished purification from sins,
-
-he took his seat at the right hand of the Majesty on high,
-
-4 as far superior to the angels ^hebrews-01-4
-
-as the name he has inherited is more excellent than theirs.
+4 as far superior to the angels<br>as the name he has inherited is more excellent than theirs. ^hebrews-01-4
 
 # Ii. the Son Higher than the Angels
 
 **Messianic Enthronement.**
 
-5 For to which of the angels did God ever say: ^hebrews-01-5
+5 For to which of the angels did God ever say:<br>“You are my son; this day I have begotten you”?<br>Or again:<br>“I will be a father to him, and he shall be a son to me”? ^hebrews-01-5
 
-“You are my son; this day I have begotten you”?
+6 And again, when he leads the first-born into the world, he says:<br>“Let all the angels of God worship him.” ^hebrews-01-6
 
-Or again:
+7 of the angels he says:<br>“He makes his angels winds<br>and his ministers a fiery flame”; ^hebrews-01-7
 
-“I will be a father to him, and he shall be a son to me”?
+8 but of the Son:<br>“Your throne, O God, stands forever and ever;<br>and a righteous scepter is the scepter of your kingdom. ^hebrews-01-8
 
-6 And again, when he leads the first-born into the world, he says: ^hebrews-01-6
+9 You loved justice and hated wickedness;<br>therefore God, your God, anointed you<br>with the oil of gladness above your companions”; ^hebrews-01-9
 
-“Let all the angels of God worship him.”
+10 and:<br>“At the beginning, O Lord, you established the earth,<br>and the heavens are the works of your hands. ^hebrews-01-10
 
-7 of the angels he says: ^hebrews-01-7
+11 They will perish, but you remain;<br>and they will all grow old like a garment. ^hebrews-01-11
 
-“He makes his angels winds
+12 You will roll them up like a cloak,<br>and like a garment they will be changed.<br>But you are the same, and your years will have no end.” ^hebrews-01-12
 
-and his ministers a fiery flame”;
-
-8 but of the Son: ^hebrews-01-8
-
-“Your throne, O God, stands forever and ever;
-
-and a righteous scepter is the scepter of your kingdom.
-
-9 You loved justice and hated wickedness; ^hebrews-01-9
-
-therefore God, your God, anointed you
-
-with the oil of gladness above your companions”;
-
-10 and: ^hebrews-01-10
-
-“At the beginning, O Lord, you established the earth,
-
-and the heavens are the works of your hands.
-
-11 They will perish, but you remain; ^hebrews-01-11
-
-and they will all grow old like a garment.
-
-12 You will roll them up like a cloak, ^hebrews-01-12
-
-and like a garment they will be changed.
-
-But you are the same, and your years will have no end.”
-
-13 But to which of the angels has he ever said: ^hebrews-01-13
-
-“Sit at my right hand
-
-until I make your enemies your footstool”?
+13 But to which of the angels has he ever said:<br>“Sit at my right hand<br>until I make your enemies your footstool”? ^hebrews-01-13
 
 14 Are they not all ministering spirits sent to serve, for the sake of those who are to inherit salvation? ^hebrews-01-14
 

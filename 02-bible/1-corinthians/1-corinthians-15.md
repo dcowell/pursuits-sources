@@ -92,15 +92,9 @@ description: 1 Corinthians, Chapter 15
 
 31 Every day I face death; I swear it by the pride in you \[brothers\] that I have in Christ Jesus our Lord. ^1-corinthians-15-31
 
-32 If at Ephesus I fought with beasts, so to speak, what benefit was it to me? If the dead are not raised: ^1-corinthians-15-32
+32 If at Ephesus I fought with beasts, so to speak, what benefit was it to me? If the dead are not raised:<br>“Let us eat and drink,<br>for tomorrow we die.” ^1-corinthians-15-32
 
-“Let us eat and drink,
-
-for tomorrow we die.”
-
-33 Do not be led astray: ^1-corinthians-15-33
-
-“Bad company corrupts good morals.”
+33 Do not be led astray:<br>“Bad company corrupts good morals.” ^1-corinthians-15-33
 
 34 Become sober as you ought and stop sinning. For some have no knowledge of God; I say this to your shame. ^1-corinthians-15-34
 
@@ -148,13 +142,9 @@ for tomorrow we die.”
 
 53 For that which is corruptible must clothe itself with incorruptibility, and that which is mortal must clothe itself with immortality. ^1-corinthians-15-53
 
-54 And when this which is corruptible clothes itself with incorruptibility and this which is mortal clothes itself with immortality, then the word that is written shall come about: ^1-corinthians-15-54
+54 And when this which is corruptible clothes itself with incorruptibility and this which is mortal clothes itself with immortality, then the word that is written shall come about:<br>“Death is swallowed up in victory. ^1-corinthians-15-54
 
-“Death is swallowed up in victory.
-
-55 Where, O death, is your victory? ^1-corinthians-15-55
-
-Where, O death, is your sting?”
+55 Where, O death, is your victory?<br>Where, O death, is your sting?” ^1-corinthians-15-55
 
 56 The sting of death is sin, and the power of sin is the law. ^1-corinthians-15-56
 

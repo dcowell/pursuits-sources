@@ -22,7 +22,7 @@ description: 2 Maccabees, Chapter
 
 **Defeat of Lysias.**
 
-1 Very soon afterward, Lysias, guardian and kinsman of the king and head of the government, being greatly displeased at what had happened,  ^2-maccabees-11-1
+1 Very soon afterward, Lysias, guardian and kinsman of the king and head of the government, being greatly displeased at what had happened, ^2-maccabees-11-1
 
 2 mustered about eighty thousand infantry and all his cavalry and marched against the Jews. His plan was to make their city a Greek settlement; ^2-maccabees-11-2
 

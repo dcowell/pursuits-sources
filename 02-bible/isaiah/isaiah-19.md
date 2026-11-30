@@ -22,105 +22,35 @@ description: Isaiah, Chapter 19
 
 ### Egypt
 
-1 Oracle on Egypt: ^isaiah-19-1
+1 Oracle on Egypt:<br>See, the LORD is riding on a swift cloud<br>on his way to Egypt;<br>The idols of Egypt tremble before him,<br>the hearts of the Egyptians melt within them. ^isaiah-19-1
 
-See, the LORD is riding on a swift cloud
+2 I will stir up Egypt against Egypt:<br>brother will war against brother,<br>Neighbor against neighbor,<br>city against city, kingdom against kingdom. ^isaiah-19-2
 
-on his way to Egypt;
+3 The courage of the Egyptians shall ebb away within them,<br>and I will bring their counsel to nought;<br>They shall consult idols and charmers, ghosts and clairvoyants. ^isaiah-19-3
 
-The idols of Egypt tremble before him,
+4 I will deliver Egypt<br>into the power of a cruel master,<br>A harsh king who shall rule over them—<br>oracle of the Lord, the LORD of hosts. ^isaiah-19-4
 
-the hearts of the Egyptians melt within them.
+5 The waters shall be drained from the sea,<br>the river shall parch and dry up; ^isaiah-19-5
 
-2 I will stir up Egypt against Egypt: ^isaiah-19-2
+6 Its streams shall become foul,<br>and the canals of Egypt shall dwindle and parch.<br>Reeds and rushes shall wither away, ^isaiah-19-6
 
-brother will war against brother,
+7 and bulrushes on the bank of the Nile;<br>All the sown land along the Nile<br>shall dry up and blow away, and be no more. ^isaiah-19-7
 
-Neighbor against neighbor,
+8 The fishermen shall mourn and lament,<br>all who cast hook in the Nile;<br>Those who spread their nets in the water<br>shall pine away. ^isaiah-19-8
 
-city against city, kingdom against kingdom.
+9 The linen-workers shall be disappointed,<br>the combers and weavers shall turn pale; ^isaiah-19-9
 
-3 The courage of the Egyptians shall ebb away within them, ^isaiah-19-3
+10 The spinners shall be crushed,<br>all the hired laborers shall be despondent. ^isaiah-19-10
 
-and I will bring their counsel to nought;
+11 Utter fools are the princes of Zoan!<br>the wisest of Pharaoh’s advisers give stupid counsel.<br>How can you say to Pharaoh,<br>“I am a descendant of wise men, of ancient kings”? ^isaiah-19-11
 
-They shall consult idols and charmers, ghosts and clairvoyants.
+12 Where then are your wise men?<br>Let them tell you and make known<br>What the LORD of hosts has planned<br>against Egypt. ^isaiah-19-12
 
-4 I will deliver Egypt ^isaiah-19-4
+13 The princes of Zoan have become fools,<br>the princes of Memphis have been deceived.<br>The chiefs of its tribes<br>have led Egypt astray. ^isaiah-19-13
 
-into the power of a cruel master,
+14 The LORD has prepared among them<br>a spirit of dizziness,<br>And they have made Egypt stagger in whatever she does,<br>as a drunkard staggers in his vomit. ^isaiah-19-14
 
-A harsh king who shall rule over them—
-
-oracle of the Lord, the LORD of hosts.
-
-5 The waters shall be drained from the sea, ^isaiah-19-5
-
-the river shall parch and dry up;
-
-6 Its streams shall become foul, ^isaiah-19-6
-
-and the canals of Egypt shall dwindle and parch.
-
-Reeds and rushes shall wither away,
-
-7 and bulrushes on the bank of the Nile; ^isaiah-19-7
-
-All the sown land along the Nile
-
-shall dry up and blow away, and be no more.
-
-8 The fishermen shall mourn and lament, ^isaiah-19-8
-
-all who cast hook in the Nile;
-
-Those who spread their nets in the water
-
-shall pine away.
-
-9 The linen-workers shall be disappointed, ^isaiah-19-9
-
-the combers and weavers shall turn pale;
-
-10 The spinners shall be crushed, ^isaiah-19-10
-
-all the hired laborers shall be despondent.
-
-11 Utter fools are the princes of Zoan! ^isaiah-19-11
-
-the wisest of Pharaoh’s advisers give stupid counsel.
-
-How can you say to Pharaoh,
-
-“I am a descendant of wise men, of ancient kings”?
-
-12 Where then are your wise men? ^isaiah-19-12
-
-Let them tell you and make known
-
-What the LORD of hosts has planned
-
-against Egypt.
-
-13 The princes of Zoan have become fools, ^isaiah-19-13
-
-the princes of Memphis have been deceived.
-
-The chiefs of its tribes
-
-have led Egypt astray.
-
-14 The LORD has prepared among them ^isaiah-19-14
-
-a spirit of dizziness,
-
-And they have made Egypt stagger in whatever she does,
-
-as a drunkard staggers in his vomit.
-
-15 Egypt shall accomplish nothing— ^isaiah-19-15
-
-neither head nor tail, palm branch nor reed, shall accomplish anything.
+15 Egypt shall accomplish nothing—<br>neither head nor tail, palm branch nor reed, shall accomplish anything. ^isaiah-19-15
 
 16 On that day the Egyptians shall be like women, trembling with fear, because of the LORD of hosts shaking his fist at them. ^isaiah-19-16
 

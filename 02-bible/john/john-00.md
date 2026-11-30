@@ -42,10 +42,10 @@ The final editing of the gospel and arrangement in its present form probably dat
 
 The principal divisions of the Gospel according to John are the following:
 
-1. Prologue ([1:1] – [18])
-2. The Book of Signs ([1:19] – [12:50])
-3. The Book of Glory ([13:1] – [20:31])
-4. Epilogue: The Resurrection Appearance in Galilee ([21:1] – [25])
+1 Prologue ([1:1] – [18]) ^john-00-1
+2 The Book of Signs ([1:19] – [12:50]) ^john-00-2
+3 The Book of Glory ([13:1] – [20:31]) ^john-00-3
+4 Epilogue: The Resurrection Appearance in Galilee ([21:1] – [25]) ^john-00-4
 
 # John – Chapter Index
 

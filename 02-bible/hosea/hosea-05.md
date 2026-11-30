@@ -22,121 +22,39 @@ description: Hosea, Chapter 5
 
 ### Guilt of the Religious and Political Leaders
 
-1 Hear this, priests, ^hosea-05-1
+1 Hear this, priests,<br>Pay attention, house of Israel,<br>Household of the king, give ear!<br>For you are responsible for judgment.<br>But you have been a snare at Mizpah,<br>a net spread upon Tabor, ^hosea-05-1
 
-Pay attention, house of Israel,
+2 a pit dug deep in Shittim.<br>Now I will discipline them all. ^hosea-05-2
 
-Household of the king, give ear!
+3 I know Ephraim,<br>and Israel is not hidden from me:<br>Now, Ephraim, you have practiced prostitution,<br>Israel is defiled. ^hosea-05-3
 
-For you are responsible for judgment.
+4 Their deeds do not allow them<br>to return to their God;<br>For the spirit of prostitution is in them,<br>and they do not know the LORD. ^hosea-05-4
 
-But you have been a snare at Mizpah,
+5 The arrogance of Israel bears witness against him;<br>Israel and Ephraim stumble because of their iniquity,<br>and Judah stumbles with them. ^hosea-05-5
 
-a net spread upon Tabor,
+6 With their flocks and herds they will go<br>to seek the LORD, but will not find him;<br>he has withdrawn from them. ^hosea-05-6
 
-2 a pit dug deep in Shittim. ^hosea-05-2
-
-Now I will discipline them all.
-
-3 I know Ephraim, ^hosea-05-3
-
-and Israel is not hidden from me:
-
-Now, Ephraim, you have practiced prostitution,
-
-Israel is defiled.
-
-4 Their deeds do not allow them ^hosea-05-4
-
-to return to their God;
-
-For the spirit of prostitution is in them,
-
-and they do not know the LORD.
-
-5 The arrogance of Israel bears witness against him; ^hosea-05-5
-
-Israel and Ephraim stumble because of their iniquity,
-
-and Judah stumbles with them.
-
-6 With their flocks and herds they will go ^hosea-05-6
-
-to seek the LORD, but will not find him;
-
-he has withdrawn from them.
-
-7 They have betrayed the LORD, ^hosea-05-7
-
-for they have borne illegitimate children;
-
-Now the new moon will devour them
-
-together with their fields.
+7 They have betrayed the LORD,<br>for they have borne illegitimate children;<br>Now the new moon will devour them<br>together with their fields. ^hosea-05-7
 
 ### Political Upheavals
 
-8 Blow the ram’s horn in Gibeah, ^hosea-05-8
+8 Blow the ram’s horn in Gibeah,<br>the trumpet in Ramah!<br>Sound the alarm in Beth-aven:<br>“Look behind you, Benjamin!” ^hosea-05-8
 
-the trumpet in Ramah!
+9 Ephraim shall become a wasteland<br>on the day of punishment:<br>Among the tribes of Israel<br>I announce what is sure to be. ^hosea-05-9
 
-Sound the alarm in Beth-aven:
+10 The princes of Judah have become<br>like those who move a boundary line;<br>Upon them I will pour out<br>my wrath like water. ^hosea-05-10
 
-“Look behind you, Benjamin!”
+11 Ephraim is oppressed, crushed by judgment,<br>for he has willingly gone after filth! ^hosea-05-11
 
-9 Ephraim shall become a wasteland ^hosea-05-9
+12 I am like a moth for Ephraim,<br>like rot for the house of Judah. ^hosea-05-12
 
-on the day of punishment:
+13 When Ephraim saw his infirmity,<br>and Judah his sore,<br>Ephraim went to Assyria,<br>and sent to the great king.<br>But he cannot heal you,<br>nor take away your sore. ^hosea-05-13
 
-Among the tribes of Israel
-
-I announce what is sure to be.
-
-10 The princes of Judah have become ^hosea-05-10
-
-like those who move a boundary line;
-
-Upon them I will pour out
-
-my wrath like water.
-
-11 Ephraim is oppressed, crushed by judgment, ^hosea-05-11
-
-for he has willingly gone after filth!
-
-12 I am like a moth for Ephraim, ^hosea-05-12
-
-like rot for the house of Judah.
-
-13 When Ephraim saw his infirmity, ^hosea-05-13
-
-and Judah his sore,
-
-Ephraim went to Assyria,
-
-and sent to the great king.
-
-But he cannot heal you,
-
-nor take away your sore.
-
-14 For I am like a lion to Ephraim, ^hosea-05-14
-
-like a young lion to the house of Judah;
-
-It is I who tear the prey and depart,
-
-I carry it away and no one can save it.
+14 For I am like a lion to Ephraim,<br>like a young lion to the house of Judah;<br>It is I who tear the prey and depart,<br>I carry it away and no one can save it. ^hosea-05-14
 
 ### Insincere Conversion
 
-15 I will go back to my place ^hosea-05-15
-
-until they make reparation
-
-and seek my presence.
-
-In their affliction, they shall look for me.
+15 I will go back to my place<br>until they make reparation<br>and seek my presence.<br>In their affliction, they shall look for me. ^hosea-05-15
 
 \* (5:1) For you…judgment: possibly “for you are called to judgment.”
 

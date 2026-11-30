@@ -42,41 +42,21 @@ description: Revelation, Chapter 7
 
 9 After this I had a vision of a great multitude, which no one could count, from every nation, race, people, and tongue. They stood before the throne and before the Lamb, wearing white robes and holding palm branches in their hands. ^revelation-07-9
 
-10 They cried out in a loud voice: ^revelation-07-10
-
-“Salvation comes from our God, who is seated on the throne,
-
-and from the Lamb.”
+10 They cried out in a loud voice:<br>“Salvation comes from our God, who is seated on the throne,<br>and from the Lamb.” ^revelation-07-10
 
 11 All the angels stood around the throne and around the elders and the four living creatures. They prostrated themselves before the throne, worshiped God, ^revelation-07-11
 
-12 and exclaimed: ^revelation-07-12
-
-“Amen. Blessing and glory, wisdom and thanksgiving,
-
-honor, power, and might
-
-be to our God forever and ever. Amen.”
+12 and exclaimed:<br>“Amen. Blessing and glory, wisdom and thanksgiving,<br>honor, power, and might<br>be to our God forever and ever. Amen.” ^revelation-07-12
 
 13 Then one of the elders spoke up and said to me, “Who are these wearing white robes, and where did they come from?” ^revelation-07-13
 
 14 I said to him, “My lord, you are the one who knows.” He said to me, “These are the ones who have survived the time of great distress; they have washed their robes and made them white in the blood of the Lamb. ^revelation-07-14
 
-15 “For this reason they stand before God’s throne ^revelation-07-15
+15 “For this reason they stand before God’s throne<br>and worship him day and night in his temple.<br>The one who sits on the throne will shelter them. ^revelation-07-15
 
-and worship him day and night in his temple.
+16 They will not hunger or thirst anymore,<br>nor will the sun or any heat strike them. ^revelation-07-16
 
-The one who sits on the throne will shelter them.
-
-16 They will not hunger or thirst anymore, ^revelation-07-16
-
-nor will the sun or any heat strike them.
-
-17 For the Lamb who is in the center of the throne will shepherd them ^revelation-07-17
-
-and lead them to springs of life-giving water,
-
-and God will wipe away every tear from their eyes.”
+17 For the Lamb who is in the center of the throne will shepherd them<br>and lead them to springs of life-giving water,<br>and God will wipe away every tear from their eyes.” ^revelation-07-17
 
 \* (7:1] – [17) An interlude of two visions precedes the breaking of the seventh seal, just as two more will separate the sixth and seventh trumpets ([Rv 10]). In the first vision (([[revelation-07|Rv 7]]:1] – [8]), the elect receive the seal of the living God as protection against the coming cataclysm; cf. [Rv 14:1]; ([[ezekiel-09|Ez 9]]:4] – [6]; ([[2-corinthians-01|2 Cor 1]]:22]; [Eph 1:13]; [4:30]. The second vision (([[revelation-07|Rv 7]]:9] – [17]) portrays the faithful Christians before God’s throne to encourage those on earth to persevere to the end, even to death.
 

@@ -84,15 +84,7 @@ description: Matthew, Chapter 24
 
 **The Coming of the Son of Man.**
 
-29 “Immediately after the tribulation of those days, ^matthew-24-29
-
-the sun will be darkened,
-
-and the moon will not give its light,
-
-and the stars will fall from the sky,
-
-and the powers of the heavens will be shaken.
+29 “Immediately after the tribulation of those days,<br>the sun will be darkened,<br>and the moon will not give its light,<br>and the stars will fall from the sky,<br>and the powers of the heavens will be shaken. ^matthew-24-29
 
 30 And then the sign of the Son of Man will appear in heaven, and all the tribes of the earth will mourn, and they will see the Son of Man coming upon the clouds of heaven with power and great glory. ^matthew-24-30
 

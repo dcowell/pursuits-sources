@@ -36,131 +36,63 @@ description: 1 Chronicles, Chapter 16
 
 7 On that same day, David appointed Asaph and his brothers to sing for the first time these praises of the LORD: ^1-chronicles-16-7
 
-8 Give thanks to the LORD, invoke his name; ^1-chronicles-16-8
+8 Give thanks to the LORD, invoke his name;<br>make known among the peoples his deeds. ^1-chronicles-16-8
 
-make known among the peoples his deeds.
+9 Sing praise, play music;<br>proclaim all his wondrous deeds. ^1-chronicles-16-9
 
-9 Sing praise, play music; ^1-chronicles-16-9
+10 Glory in his holy name;<br>rejoice, O hearts that seek the LORD! ^1-chronicles-16-10
 
-proclaim all his wondrous deeds.
+11 Rely on the mighty LORD;<br>constantly seek his face. ^1-chronicles-16-11
 
-10 Glory in his holy name; ^1-chronicles-16-10
+12 Recall the wondrous deeds he has done,<br>his signs, and his words of judgment, ^1-chronicles-16-12
 
-rejoice, O hearts that seek the LORD!
+13 You sons of Israel, his servants,<br>offspring of Jacob, the chosen ones! ^1-chronicles-16-13
 
-11 Rely on the mighty LORD; ^1-chronicles-16-11
+14 The LORD is our God;<br>who rules the whole earth. ^1-chronicles-16-14
 
-constantly seek his face.
+15 He remembers forever his covenant<br>the pact imposed for a thousand generations— ^1-chronicles-16-15
 
-12 Recall the wondrous deeds he has done, ^1-chronicles-16-12
+16 Which was made with [[abraham|Abraham]],<br>confirmed by oath to Isaac, ^1-chronicles-16-16
 
-his signs, and his words of judgment,
+17 And ratified as binding for Jacob,<br>an everlasting covenant for Israel: ^1-chronicles-16-17
 
-13 You sons of Israel, his servants, ^1-chronicles-16-13
+18 “To you will I give the land of Canaan,<br>your own allotted heritage.” ^1-chronicles-16-18
 
-offspring of Jacob, the chosen ones!
+19 When they were few in number,<br>a handful, and strangers there, ^1-chronicles-16-19
 
-14 The LORD is our God; ^1-chronicles-16-14
+20 Wandering from nation to nation,<br>from one kingdom to another, ^1-chronicles-16-20
 
-who rules the whole earth.
+21 He let no one oppress them;<br>for their sake he rebuked kings: ^1-chronicles-16-21
 
-15 He remembers forever his covenant ^1-chronicles-16-15
+22 “Do not touch my anointed,<br>to my prophets do no harm.” ^1-chronicles-16-22
 
-the pact imposed for a thousand generations—
+23 Sing to the LORD, all the earth,<br>announce his salvation, day after day. ^1-chronicles-16-23
 
-16 Which was made with [[abraham|Abraham]], ^1-chronicles-16-16
+24 Tell his glory among the nations;<br>among all peoples, his wondrous deeds. ^1-chronicles-16-24
 
-confirmed by oath to Isaac,
+25 For great is the LORD and highly to be praised;<br>to be feared above all gods. ^1-chronicles-16-25
 
-17 And ratified as binding for Jacob, ^1-chronicles-16-17
+26 For the gods of the nations all do nothing,<br>but the LORD made the heavens. ^1-chronicles-16-26
 
-an everlasting covenant for Israel:
+27 Splendor and majesty go before him;<br>power and rejoicing are in his holy place. ^1-chronicles-16-27
 
-18 “To you will I give the land of Canaan, ^1-chronicles-16-18
+28 Give to the LORD, you families of nations,<br>give to the LORD glory and might; ^1-chronicles-16-28
 
-your own allotted heritage.”
+29 Give to the LORD the glory due his name!<br>Bring gifts, and come before him;<br>bow down to the LORD, splendid in holiness. ^1-chronicles-16-29
 
-19 When they were few in number, ^1-chronicles-16-19
+30 Tremble before him, all the earth;<br>the world will surely stand fast, never to be moved. ^1-chronicles-16-30
 
-a handful, and strangers there,
+31 Let the heavens be glad and the earth rejoice;<br>let them say among the nations: The LORD is king. ^1-chronicles-16-31
 
-20 Wandering from nation to nation, ^1-chronicles-16-20
+32 Let the sea and what fills it resound;<br>let the plains be joyful and all that is in them! ^1-chronicles-16-32
 
-from one kingdom to another,
+33 Then let all the trees of the forest exult<br>before the LORD, who comes,<br>who comes to rule the earth. ^1-chronicles-16-33
 
-21 He let no one oppress them; ^1-chronicles-16-21
+34 Give thanks to the LORD, who is good,<br>whose love endures forever; ^1-chronicles-16-34
 
-for their sake he rebuked kings:
+35 And say, “Save us, O God, our savior,<br>gather us and deliver us from among the nations,<br>That we may give thanks to your holy name<br>and glory in praising you.” ^1-chronicles-16-35
 
-22 “Do not touch my anointed, ^1-chronicles-16-22
-
-to my prophets do no harm.”
-
-23 Sing to the LORD, all the earth, ^1-chronicles-16-23
-
-announce his salvation, day after day.
-
-24 Tell his glory among the nations; ^1-chronicles-16-24
-
-among all peoples, his wondrous deeds.
-
-25 For great is the LORD and highly to be praised; ^1-chronicles-16-25
-
-to be feared above all gods.
-
-26 For the gods of the nations all do nothing, ^1-chronicles-16-26
-
-but the LORD made the heavens.
-
-27 Splendor and majesty go before him; ^1-chronicles-16-27
-
-power and rejoicing are in his holy place.
-
-28 Give to the LORD, you families of nations, ^1-chronicles-16-28
-
-give to the LORD glory and might;
-
-29 Give to the LORD the glory due his name! ^1-chronicles-16-29
-
-Bring gifts, and come before him;
-
-bow down to the LORD, splendid in holiness.
-
-30 Tremble before him, all the earth; ^1-chronicles-16-30
-
-the world will surely stand fast, never to be moved.
-
-31 Let the heavens be glad and the earth rejoice; ^1-chronicles-16-31
-
-let them say among the nations: The LORD is king.
-
-32 Let the sea and what fills it resound; ^1-chronicles-16-32
-
-let the plains be joyful and all that is in them!
-
-33 Then let all the trees of the forest exult ^1-chronicles-16-33
-
-before the LORD, who comes,
-
-who comes to rule the earth.
-
-34 Give thanks to the LORD, who is good, ^1-chronicles-16-34
-
-whose love endures forever;
-
-35 And say, “Save us, O God, our savior, ^1-chronicles-16-35
-
-gather us and deliver us from among the nations,
-
-That we may give thanks to your holy name
-
-and glory in praising you.”
-
-36 Blessed be the LORD, the God of Israel, ^1-chronicles-16-36
-
-from everlasting to everlasting!
-
-Let all the people say, Amen! Hallelujah.
+36 Blessed be the LORD, the God of Israel,<br>from everlasting to everlasting!<br>Let all the people say, Amen! Hallelujah. ^1-chronicles-16-36
 
 37 Then David left Asaph and his brothers there before the ark of the covenant of the LORD to minister before the ark regularly according to the daily ritual; ^1-chronicles-16-37
 

@@ -36,11 +36,7 @@ description: 2 Kings, Chapter 9
 
 7 You shall destroy the house of Ahab your master; thus will I avenge the blood of my servants the prophets, and the blood of all the other servants of the LORD shed by Jezebel. ^2-kings-09-7
 
-8 The whole house of Ahab shall perish: ^2-kings-09-8
-
-I will cut off from Ahab’s line every male,
-
-whether bond or free in Israel.
+8 The whole house of Ahab shall perish:<br>I will cut off from Ahab’s line every male,<br>whether bond or free in Israel. ^2-kings-09-8
 
 9 I will make the house of Ahab like that of Jeroboam, son of Nebat, and like that of Baasha, son of Ahijah. ^2-kings-09-9
 
@@ -58,9 +54,7 @@ whether bond or free in Israel.
 
 14 Jehu, son of Jehoshaphat, son of Nimshi, formed a conspiracy against Joram. (Joram, with all Israel, had been besieging Ramoth-gilead against Hazael, king of Aram, ^2-kings-09-14
 
-15 but had returned to Jezreel to be healed of the wounds the Arameans had inflicted on him in the battle against Hazael, king of Aram.) ^2-kings-09-15
-
-Jehu said to them, “If this is what you really want, see that no one escapes from the city to report in Jezreel.”
+15 but had returned to Jezreel to be healed of the wounds the Arameans had inflicted on him in the battle against Hazael, king of Aram.)<br>Jehu said to them, “If this is what you really want, see that no one escapes from the city to report in Jezreel.” ^2-kings-09-15
 
 16 Then Jehu mounted his chariot and drove to Jezreel, where Joram lay ill and Ahaziah, king of Judah, had come to visit him. ^2-kings-09-16
 

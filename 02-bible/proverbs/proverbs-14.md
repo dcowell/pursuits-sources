@@ -20,145 +20,75 @@ description: Proverbs, Chapter 14
 
 ## Chapter 14
 
-1 Wisdom builds her house, ^proverbs-14-1
+1 Wisdom builds her house,<br>but Folly tears hers down with her own hands. ^proverbs-14-1
 
-but Folly tears hers down with her own hands.
+2 Those who walk uprightly fear the LORD,<br>but those who are devious in their ways spurn him. ^proverbs-14-2
 
-2 Those who walk uprightly fear the LORD, ^proverbs-14-2
+3 In the mouth of the fool is a rod for pride,<br>but the lips of the wise preserve them. ^proverbs-14-3
 
-but those who are devious in their ways spurn him.
+4 Where there are no oxen, the crib is clean;<br>but abundant crops come through the strength of the bull. ^proverbs-14-4
 
-3 In the mouth of the fool is a rod for pride, ^proverbs-14-3
+5 A trustworthy witness does not lie,<br>but one who spouts lies makes a lying witness. ^proverbs-14-5
 
-but the lips of the wise preserve them.
+6 The scoffer seeks wisdom in vain,<br>but knowledge is easy for the intelligent. ^proverbs-14-6
 
-4 Where there are no oxen, the crib is clean; ^proverbs-14-4
+7 Go from the face of the fool;<br>you get no knowledge from such lips. ^proverbs-14-7
 
-but abundant crops come through the strength of the bull.
+8 The wisdom of the shrewd enlightens their way,<br>but the folly of fools is deceit. ^proverbs-14-8
 
-5 A trustworthy witness does not lie, ^proverbs-14-5
+9 The wicked scorn a guilt offering,<br>but the upright find acceptance. ^proverbs-14-9
 
-but one who spouts lies makes a lying witness.
+10 The heart knows its own bitterness,<br>and its joy no stranger shares. ^proverbs-14-10
 
-6 The scoffer seeks wisdom in vain, ^proverbs-14-6
+11 The house of the wicked will be destroyed,<br>but the tent of the upright will flourish. ^proverbs-14-11
 
-but knowledge is easy for the intelligent.
+12 Sometimes a way seems right,<br>but the end of it leads to death! ^proverbs-14-12
 
-7 Go from the face of the fool; ^proverbs-14-7
+13 Even in laughter the heart may be sad,<br>and the end of joy may be sorrow. ^proverbs-14-13
 
-you get no knowledge from such lips.
+14 From their own ways turncoats are sated,<br>from their own actions, the loyal. ^proverbs-14-14
 
-8 The wisdom of the shrewd enlightens their way, ^proverbs-14-8
+15 The naive believe everything,<br>but the shrewd watch their steps. ^proverbs-14-15
 
-but the folly of fools is deceit.
+16 The wise person is cautious and turns from evil;<br>the fool is reckless and gets embroiled. ^proverbs-14-16
 
-9 The wicked scorn a guilt offering, ^proverbs-14-9
+17 The quick-tempered make fools of themselves,<br>and schemers are hated. ^proverbs-14-17
 
-but the upright find acceptance.
+18 The simple have folly as an adornment,<br>but the shrewd wear knowledge as a crown. ^proverbs-14-18
 
-10 The heart knows its own bitterness, ^proverbs-14-10
+19 The malicious bow down before the good,<br>and the wicked, at the gates of the just. ^proverbs-14-19
 
-and its joy no stranger shares.
+20 Even by their neighbors the poor are despised,<br>but a rich person’s friends are many. ^proverbs-14-20
 
-11 The house of the wicked will be destroyed, ^proverbs-14-11
+21 Whoever despises the hungry comes up short,<br>but happy the one who is kind to the poor! ^proverbs-14-21
 
-but the tent of the upright will flourish.
+22 Do not those who plan evil go astray?<br>But those who plan good win steadfast loyalty. ^proverbs-14-22
 
-12 Sometimes a way seems right, ^proverbs-14-12
+23 In all labor there is profit,<br>but mere talk tends only to loss. ^proverbs-14-23
 
-but the end of it leads to death!
+24 The crown of the wise is wealth;<br>the diadem of fools is folly. ^proverbs-14-24
 
-13 Even in laughter the heart may be sad, ^proverbs-14-13
+25 The truthful witness saves lives,<br>but whoever utters lies is a betrayer. ^proverbs-14-25
 
-and the end of joy may be sorrow.
+26 The fear of the LORD is a strong defense,<br>a refuge even for one’s children. ^proverbs-14-26
 
-14 From their own ways turncoats are sated, ^proverbs-14-14
+27 The fear of the LORD is a fountain of life,<br>turning one from the snares of death. ^proverbs-14-27
 
-from their own actions, the loyal.
+28 A multitude of subjects is the glory of the king;<br>but if his people are few, a prince is ruined. ^proverbs-14-28
 
-15 The naive believe everything, ^proverbs-14-15
+29 Long-suffering results in great wisdom;<br>a short temper raises folly high. ^proverbs-14-29
 
-but the shrewd watch their steps.
+30 A tranquil mind gives life to the body,<br>but jealousy rots the bones. ^proverbs-14-30
 
-16 The wise person is cautious and turns from evil; ^proverbs-14-16
+31 Those who oppress the poor revile their Maker,<br>but those who are kind to the needy honor him. ^proverbs-14-31
 
-the fool is reckless and gets embroiled.
+32 The wicked are overthrown by their wickedness,<br>but the just find a refuge in their integrity. ^proverbs-14-32
 
-17 The quick-tempered make fools of themselves, ^proverbs-14-17
+33 Wisdom can remain silent in the discerning heart,<br>but among fools she must make herself known. ^proverbs-14-33
 
-and schemers are hated.
+34 Justice exalts a nation,<br>but sin is a people’s disgrace. ^proverbs-14-34
 
-18 The simple have folly as an adornment, ^proverbs-14-18
-
-but the shrewd wear knowledge as a crown.
-
-19 The malicious bow down before the good, ^proverbs-14-19
-
-and the wicked, at the gates of the just.
-
-20 Even by their neighbors the poor are despised, ^proverbs-14-20
-
-but a rich person’s friends are many.
-
-21 Whoever despises the hungry comes up short, ^proverbs-14-21
-
-but happy the one who is kind to the poor!
-
-22 Do not those who plan evil go astray? ^proverbs-14-22
-
-But those who plan good win steadfast loyalty.
-
-23 In all labor there is profit, ^proverbs-14-23
-
-but mere talk tends only to loss.
-
-24 The crown of the wise is wealth; ^proverbs-14-24
-
-the diadem of fools is folly.
-
-25 The truthful witness saves lives, ^proverbs-14-25
-
-but whoever utters lies is a betrayer.
-
-26 The fear of the LORD is a strong defense, ^proverbs-14-26
-
-a refuge even for one’s children.
-
-27 The fear of the LORD is a fountain of life, ^proverbs-14-27
-
-turning one from the snares of death.
-
-28 A multitude of subjects is the glory of the king; ^proverbs-14-28
-
-but if his people are few, a prince is ruined.
-
-29 Long-suffering results in great wisdom; ^proverbs-14-29
-
-a short temper raises folly high.
-
-30 A tranquil mind gives life to the body, ^proverbs-14-30
-
-but jealousy rots the bones.
-
-31 Those who oppress the poor revile their Maker, ^proverbs-14-31
-
-but those who are kind to the needy honor him.
-
-32 The wicked are overthrown by their wickedness, ^proverbs-14-32
-
-but the just find a refuge in their integrity.
-
-33 Wisdom can remain silent in the discerning heart, ^proverbs-14-33
-
-but among fools she must make herself known.
-
-34 Justice exalts a nation, ^proverbs-14-34
-
-but sin is a people’s disgrace.
-
-35 The king favors the skillful servant, ^proverbs-14-35
-
-but the shameless one incurs his wrath.
+35 The king favors the skillful servant,<br>but the shameless one incurs his wrath. ^proverbs-14-35
 
 \* (14:1) The relationship between Wisdom, personified as a woman, and building a house is a constant theme. As elsewhere, the book here warns against the wrong woman and praises the right woman.
 

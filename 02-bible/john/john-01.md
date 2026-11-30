@@ -20,27 +20,15 @@ description: John, Chapter 1
 
 ## Chapter 1
 
-1 In the beginning was the Word, ^john-01-1
-
-and the Word was with God,
-
-and the Word was God.
+1 In the beginning was the Word,<br>and the Word was with God,<br>and the Word was God. ^john-01-1
 
 2 He was in the beginning with God. ^john-01-2
 
-3 All things came to be through him, ^john-01-3
+3 All things came to be through him,<br>and without him nothing came to be.<br>What came to be ^john-01-3
 
-and without him nothing came to be.
+4 through him was life,<br>and this life was the light of the human race; ^john-01-4
 
-What came to be
-
-4 through him was life, ^john-01-4
-
-and this life was the light of the human race;
-
-5 the light shines in the darkness, ^john-01-5
-
-and the darkness has not overcome it.
+5 the light shines in the darkness,<br>and the darkness has not overcome it. ^john-01-5
 
 6 A man named John was sent from God. ^john-01-6
 
@@ -50,29 +38,15 @@ and the darkness has not overcome it.
 
 9 The true light, which enlightens everyone, was coming into the world. ^john-01-9
 
-10 He was in the world, ^john-01-10
+10 He was in the world,<br>and the world came to be through him,<br>but the world did not know him. ^john-01-10
 
-and the world came to be through him,
-
-but the world did not know him.
-
-11 He came to what was his own, ^john-01-11
-
-but his own people did not accept him.
+11 He came to what was his own,<br>but his own people did not accept him. ^john-01-11
 
 12 But to those who did accept him he gave power to become children of God, to those who believe in his name, ^john-01-12
 
 13 who were born not by natural generation nor by human choice nor by a man’s decision but of God. ^john-01-13
 
-14 And the Word became flesh ^john-01-14
-
-and made his dwelling among us,
-
-and we saw his glory,
-
-the glory as of the Father’s only Son,
-
-full of grace and truth.
+14 And the Word became flesh<br>and made his dwelling among us,<br>and we saw his glory,<br>the glory as of the Father’s only Son,<br>full of grace and truth. ^john-01-14
 
 15 John testified to him and cried out, saying, “This was he of whom I said, ‘The one who is coming after me ranks ahead of me because he existed before me.’” ^john-01-15
 
@@ -94,13 +68,7 @@ full of grace and truth.
 
 22 So they said to him, “Who are you, so we can give an answer to those who sent us? What do you have to say for yourself?” ^john-01-22
 
-23 He said: ^john-01-23
-
-“I am ‘the voice of one crying out in the desert,
-
-“Make straight the way of the Lord,”’
-
-as Isaiah the prophet said.”
+23 He said:<br>“I am ‘the voice of one crying out in the desert,<br>“Make straight the way of the Lord,”’<br>as Isaiah the prophet said.” ^john-01-23
 
 24 Some Pharisees were also sent. ^john-01-24
 

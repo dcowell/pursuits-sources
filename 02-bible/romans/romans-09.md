@@ -48,19 +48,11 @@ description: romans-chapter 9
 
 12 not by works but by his call—she was told, “The older shall serve the younger.” ^romans-09-12
 
-13 As it is written: ^romans-09-13
-
-“I loved Jacob
-
-but hated Esau.”
+13 As it is written:<br>“I loved Jacob<br>but hated Esau.” ^romans-09-13
 
 14 What then are we to say? Is there injustice on the part of God? Of course not! ^romans-09-14
 
-15 For he says to Moses: ^romans-09-15
-
-“I will show mercy to whom I will,
-
-I will take pity on whom I will.”
+15 For he says to Moses:<br>“I will show mercy to whom I will,<br>I will take pity on whom I will.” ^romans-09-15
 
 16 So it depends not upon a person’s will or exertion, but upon God, who shows mercy. ^romans-09-16
 
@@ -82,27 +74,15 @@ I will take pity on whom I will.”
 
 **Witness of the Prophets.**
 
-25 As indeed he says in Hosea: ^romans-09-25
+25 As indeed he says in Hosea:<br>“Those who were not my people I will call ‘my people,’<br>and her who was not beloved I will call ‘beloved.’ ^romans-09-25
 
-“Those who were not my people I will call ‘my people,’
-
-and her who was not beloved I will call ‘beloved.’
-
-26 And in the very place where it was said to them, ‘You are not my people,’ ^romans-09-26
-
-there they shall be called children of the living God.”
+26 And in the very place where it was said to them, ‘You are not my people,’<br>there they shall be called children of the living God.” ^romans-09-26
 
 27 And Isaiah cries out concerning Israel, “Though the number of the Israelites were like the sand of the sea, only a remnant will be saved; ^romans-09-27
 
 28 for decisively and quickly will the Lord execute sentence upon the earth.” ^romans-09-28
 
-29 And as Isaiah predicted: ^romans-09-29
-
-“Unless the Lord of hosts had left us descendants,
-
-we would have become like Sodom
-
-and have been made like Gomorrah.”
+29 And as Isaiah predicted:<br>“Unless the Lord of hosts had left us descendants,<br>we would have become like Sodom<br>and have been made like Gomorrah.” ^romans-09-29
 
 **Righteousness Based on Faith.**
 
@@ -112,15 +92,7 @@ and have been made like Gomorrah.”
 
 32 Why not? Because they did it not by faith, but as if it could be done by works. They stumbled over the stone that causes stumbling, ^romans-09-32
 
-33 as it is written: ^romans-09-33
-
-“Behold, I am laying a stone in Zion
-
-that will make people stumble
-
-and a rock that will make them fall,
-
-and whoever believes in him shall not be put to shame.”
+33 as it is written:<br>“Behold, I am laying a stone in Zion<br>that will make people stumble<br>and a rock that will make them fall,<br>and whoever believes in him shall not be put to shame.” ^romans-09-33
 
 \* (9:1] – [11:36) Israel’s unbelief and its rejection of Jesus as savior astonished and puzzled Christians. It constituted a serious problem for them in view of God’s specific preparation of Israel for the advent of the Messiah. Paul addresses himself here to the essential question of how the divine plan could be frustrated by Israel’s unbelief. At the same time, he discourages both complacency and anxiety on the part of Gentiles. To those who might boast of their superior advantage over Jews, he warns that their enjoyment of the blessings assigned to Israel can be terminated. To those who might anxiously ask, “How can we be sure that Israel’s fate will not be ours?” he replies that only unbelief can deprive one of salvation.
 

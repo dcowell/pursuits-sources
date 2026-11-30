@@ -68,13 +68,7 @@ description: John, Chapter 19
 
 23 When the soldiers had crucified Jesus, they took his clothes and divided them into four shares, a share for each soldier.l They also took his tunic, but the tunic was seamless, woven in one piece from the top down. ^john-19-23
 
-24 So they said to one another, “Let’s not tear it, but cast lots for it to see whose it will be,” in order that the passage of scripture might be fulfilled \[that says\]: ^john-19-24
-
-“They divided my garments among them,
-
-and for my vesture they cast lots.”
-
-This is what the soldiers did.
+24 So they said to one another, “Let’s not tear it, but cast lots for it to see whose it will be,” in order that the passage of scripture might be fulfilled \[that says\]:<br>“They divided my garments among them,<br>and for my vesture they cast lots.”<br>This is what the soldiers did. ^john-19-24
 
 25 Standing by the cross of Jesus were his mother and his mother’s sister, Mary the wife of Clopas, and Mary of Magdala. ^john-19-25
 
@@ -100,13 +94,9 @@ This is what the soldiers did.
 
 35 An eyewitness has testified, and his testimony is true; he knows that he is speaking the truth, so that you also may \[come to\] believe. ^john-19-35
 
-36 For this happened so that the scripture passage might be fulfilled: ^john-19-36
+36 For this happened so that the scripture passage might be fulfilled:<br>“Not a bone of it will be broken.” ^john-19-36
 
-“Not a bone of it will be broken.”
-
-37 And again another passage says: ^john-19-37
-
-“They will look upon him whom they have pierced.”
+37 And again another passage says:<br>“They will look upon him whom they have pierced.” ^john-19-37
 
 **The Burial of Jesus.**
 

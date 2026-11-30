@@ -56,13 +56,7 @@ description: exodus-chapter 32
 
 17 Now, when Joshua heard the noise of the people shouting, he said to Moses, “That sounds like a battle in the camp.” ^exodus-32-17
 
-18 But Moses answered, ^exodus-32-18
-
-“It is not the noise of victory,
-
-it is not the noise of defeat;
-
-the sound I hear is singing.”
+18 But Moses answered,<br>“It is not the noise of victory,<br>it is not the noise of defeat;<br>the sound I hear is singing.” ^exodus-32-18
 
 19 As he drew near the camp, he saw the calf and the dancing. Then Moses’ anger burned, and he threw the tablets down and broke them on the base of the mountain. ^exodus-32-19
 

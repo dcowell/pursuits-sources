@@ -53,27 +53,9 @@ bible_chapter: "48"
 
 14 But Israel, crossing his hands, put out his right hand and laid it on the head of Ephraim, although he was the younger, and his left hand on the head of Manasseh, although he was the firstborn. ^genesis-48-14
 
-15 Then he blessed them with these words: ^genesis-48-15
+15 Then he blessed them with these words:<br>“May the God in whose presence<br>my fathers [[abraham|Abraham]] and Isaac walked,<br>The God who has been my shepherd<br>from my birth to this day, ^genesis-48-15
 
-“May the God in whose presence
-
-my fathers [[abraham|Abraham]] and Isaac walked,
-
-The God who has been my shepherd
-
-from my birth to this day,
-
-16 The angel who has delivered me from all harm, ^genesis-48-16
-
-bless these boys
-
-That in them my name be recalled,
-
-and the names of my fathers, [[abraham|Abraham]] and Isaac,
-
-And they may become teeming multitudes
-
-upon the earth!”
+16 The angel who has delivered me from all harm,<br>bless these boys<br>That in them my name be recalled,<br>and the names of my fathers, [[abraham|Abraham]] and Isaac,<br>And they may become teeming multitudes<br>upon the earth!” ^genesis-48-16
 
 17 When Joseph saw that his father had laid his right hand on Ephraim’s head, this seemed wrong to him; so he took hold of his father’s hand, to remove it from Ephraim’s head to Manasseh’s, ^genesis-48-17
 

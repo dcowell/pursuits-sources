@@ -22,115 +22,57 @@ description: sirach-chapter 30
 
 ### The Training of Children
 
-1 Whoever loves a son will chastise him often, ^sirach-30-1
+1 Whoever loves a son will chastise him often,<br>that he may be his joy when he grows up. ^sirach-30-1
 
-that he may be his joy when he grows up.
+2 Whoever disciplines a son will benefit from him,<br>and boast of him among acquaintances. ^sirach-30-2
 
-2 Whoever disciplines a son will benefit from him, ^sirach-30-2
+3 Whoever educates a son will make his enemy jealous,<br>and rejoice in him among his friends. ^sirach-30-3
 
-and boast of him among acquaintances.
+4 At the father’s death, he will seem not dead,<br>for he leaves after him one like himself, ^sirach-30-4
 
-3 Whoever educates a son will make his enemy jealous, ^sirach-30-3
+5 Whom he looked upon through life with joy,<br>and in death, without regret. ^sirach-30-5
 
-and rejoice in him among his friends.
+6 Against his enemies he has left an avenger,<br>and one to repay his friends with kindness. ^sirach-30-6
 
-4 At the father’s death, he will seem not dead, ^sirach-30-4
+7 Whoever spoils a son will have wounds to bandage,<br>and will suffer heartache at every cry. ^sirach-30-7
 
-for he leaves after him one like himself,
+8 An untamed horse turns out stubborn;<br>and a son left to himself grows up unruly. ^sirach-30-8
 
-5 Whom he looked upon through life with joy, ^sirach-30-5
+9 Pamper a child and he will be a terror for you,<br>indulge him, and he will bring you grief. ^sirach-30-9
 
-and in death, without regret.
+10 Do not laugh with him lest you share sorrow with him,<br>and in the end you will gnash your teeth. ^sirach-30-10
 
-6 Against his enemies he has left an avenger, ^sirach-30-6
+11 Do not give him his own way in his youth,<br>and do not ignore his follies. ^sirach-30-11
 
-and one to repay his friends with kindness.
+12 Bow down his head in his youth,<br>beat his sides while he is still young,<br>Lest he become stubborn and disobey you,<br>and leave you disconsolate. ^sirach-30-12
 
-7 Whoever spoils a son will have wounds to bandage, ^sirach-30-7
-
-and will suffer heartache at every cry.
-
-8 An untamed horse turns out stubborn; ^sirach-30-8
-
-and a son left to himself grows up unruly.
-
-9 Pamper a child and he will be a terror for you, ^sirach-30-9
-
-indulge him, and he will bring you grief.
-
-10 Do not laugh with him lest you share sorrow with him, ^sirach-30-10
-
-and in the end you will gnash your teeth.
-
-11 Do not give him his own way in his youth, ^sirach-30-11
-
-and do not ignore his follies.
-
-12 Bow down his head in his youth, ^sirach-30-12
-
-beat his sides while he is still young,
-
-Lest he become stubborn and disobey you,
-
-and leave you disconsolate.
-
-13 Discipline your son and make heavy his yoke, ^sirach-30-13
-
-lest you be offended by his shamelessness.
+13 Discipline your son and make heavy his yoke,<br>lest you be offended by his shamelessness. ^sirach-30-13
 
 ### Health and Cheerfulness
 
-14 Better the poor in vigorous health ^sirach-30-14
+14 Better the poor in vigorous health<br>than the rich with bodily ills. ^sirach-30-14
 
-than the rich with bodily ills.
+15 I would rather have bodily health than any gold,<br>and contentment of spirit than pearls. ^sirach-30-15
 
-15 I would rather have bodily health than any gold, ^sirach-30-15
+16 No riches are greater than a healthy body;<br>and no happiness than a joyful heart. ^sirach-30-16
 
-and contentment of spirit than pearls.
+17 Better is death than a wretched life,<br>everlasting sleep than constant illness. ^sirach-30-17
 
-16 No riches are greater than a healthy body; ^sirach-30-16
+18 Good things set before one who cannot eat<br>are like food offerings placed before a tomb. ^sirach-30-18
 
-and no happiness than a joyful heart.
-
-17 Better is death than a wretched life, ^sirach-30-17
-
-everlasting sleep than constant illness.
-
-18 Good things set before one who cannot eat ^sirach-30-18
-
-are like food offerings placed before a tomb.
-
-19 What good is an offering to an idol ^sirach-30-19
-
-that can neither eat nor smell?
-
-So it is with the one being punished by the Lord,
+19 What good is an offering to an idol<br>that can neither eat nor smell?<br>So it is with the one being punished by the Lord, ^sirach-30-19
 
 20 who groans at what his eyes behold. ^sirach-30-20
 
-21 Do not give in to sadness, ^sirach-30-21
+21 Do not give in to sadness,<br>or torment yourself deliberately. ^sirach-30-21
 
-or torment yourself deliberately.
+22 Gladness of heart is the very life of a person,<br>and cheerfulness prolongs his days. ^sirach-30-22
 
-22 Gladness of heart is the very life of a person, ^sirach-30-22
+23 Distract yourself and renew your courage,<br>drive resentment far away from you;<br>For grief has killed many,<br>and nothing is to be gained from resentment. ^sirach-30-23
 
-and cheerfulness prolongs his days.
+24 Envy and anger shorten one’s days,<br>and anxiety brings on premature old age. ^sirach-30-24
 
-23 Distract yourself and renew your courage, ^sirach-30-23
-
-drive resentment far away from you;
-
-For grief has killed many,
-
-and nothing is to be gained from resentment.
-
-24 Envy and anger shorten one’s days, ^sirach-30-24
-
-and anxiety brings on premature old age.
-
-25 Those who are cheerful and merry at table ^sirach-30-25
-
-benefit from their food.
+25 Those who are cheerful and merry at table<br>benefit from their food. ^sirach-30-25
 
 \* (30:1] – [13) Sound discipline (which would include physical beating) and careful education of children correct self-indulgence and stubbornness, prevent remorse and humiliation, and bring to parents lasting joy and delight, prestige among friends, jealousy of enemies, perpetuation and vindication of themselves through their offspring (vv. [1] – [6]). Lack of discipline and overindulgence of children bring sorrow and disappointment, terror and grief (vv. [7] – [13]).
 

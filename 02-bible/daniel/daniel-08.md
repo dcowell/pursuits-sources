@@ -66,41 +66,13 @@ description: Daniel, Chapter 8
 
 22 The four that rose in its place when it was shattered are four kingdoms that will issue from his nation, but without his strength. ^daniel-08-22
 
-23 “At the end of their reign, ^daniel-08-23
+23 “At the end of their reign,<br>when sinners have reached their measure,<br>There shall arise a king,<br>impudent, and skilled in intrigue. ^daniel-08-23
 
-when sinners have reached their measure,
+24 He shall be strong and powerful,<br>bring about fearful ruin,<br>and succeed in his undertaking.<br>He shall destroy powerful peoples; ^daniel-08-24
 
-There shall arise a king,
+25 his cunning shall be against the holy ones,<br>his treacherous conduct shall succeed.<br>He shall be proud of heart<br>and destroy many by stealth.<br>But when he rises against the Prince of princes,<br>he shall be broken without a hand being raised. ^daniel-08-25
 
-impudent, and skilled in intrigue.
-
-24 He shall be strong and powerful, ^daniel-08-24
-
-bring about fearful ruin,
-
-and succeed in his undertaking.
-
-He shall destroy powerful peoples;
-
-25 his cunning shall be against the holy ones, ^daniel-08-25
-
-his treacherous conduct shall succeed.
-
-He shall be proud of heart
-
-and destroy many by stealth.
-
-But when he rises against the Prince of princes,
-
-he shall be broken without a hand being raised.
-
-26 As for the vision of the evenings and the mornings, ^daniel-08-26
-
-what was spoken is true.
-
-But you, keep this vision secret:
-
-it is for the distant future.”
+26 As for the vision of the evenings and the mornings,<br>what was spoken is true.<br>But you, keep this vision secret:<br>it is for the distant future.” ^daniel-08-26
 
 27 I, Daniel, was weak and ill for some days; then I arose and took care of the king’s affairs. But the vision left me desolate, without understanding. ^daniel-08-27
 

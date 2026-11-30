@@ -28,8 +28,6 @@ description: 1 Chronicles, Chapter 10
 
 3 the fury of the battle converged on Saul. Then the archers hit him, and he was severely wounded. ^1-chronicles-10-3
 
-<br>
-
 4 Saul said to his armor-bearer, “Draw your sword and run me through; otherwise these uncircumcised will come and abuse me.” But the armor-bearer, badly frightened, refused, so Saul took his own sword and fell upon it. ^1-chronicles-10-4
 
 5 When the armor-bearer saw that Saul was dead, he too fell upon his sword and died. ^1-chronicles-10-5

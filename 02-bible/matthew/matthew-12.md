@@ -60,23 +60,11 @@ description: Matthew, Chapter 12
 
 17 This was to fulfill what had been spoken through Isaiah the prophet: ^matthew-12-17
 
-18 “Behold, my servant whom I have chosen, ^matthew-12-18
+18 “Behold, my servant whom I have chosen,<br>my beloved in whom I delight;<br>I shall place my spirit upon him,<br>and he will proclaim justice to the Gentiles. ^matthew-12-18
 
-my beloved in whom I delight;
+19 He will not contend or cry out,<br>nor will anyone hear his voice in the streets. ^matthew-12-19
 
-I shall place my spirit upon him,
-
-and he will proclaim justice to the Gentiles.
-
-19 He will not contend or cry out, ^matthew-12-19
-
-nor will anyone hear his voice in the streets.
-
-20 A bruised reed he will not break, ^matthew-12-20
-
-a smoldering wick he will not quench,
-
-until he brings justice to victory.
+20 A bruised reed he will not break,<br>a smoldering wick he will not quench,<br>until he brings justice to victory. ^matthew-12-20
 
 21 And in his name the Gentiles will hope.” ^matthew-12-21
 

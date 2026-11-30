@@ -40,29 +40,13 @@ description: romans-chapter 15
 
 8 For I say that Christ became a minister of the circumcised to show God’s truthfulness, to confirm the promises to the patriarchs, ^romans-15-8
 
-9 but so that the Gentiles might glorify God for his mercy. As it is written: ^romans-15-9
+9 but so that the Gentiles might glorify God for his mercy. As it is written:<br>“Therefore, I will praise you among the Gentiles<br>and sing praises to your name.” ^romans-15-9
 
-“Therefore, I will praise you among the Gentiles
+10 And again it says:<br>“Rejoice, O Gentiles, with his people.” ^romans-15-10
 
-and sing praises to your name.”
+11 And again:<br>“Praise the Lord, all you Gentiles,<br>and let all the peoples praise him.” ^romans-15-11
 
-10 And again it says: ^romans-15-10
-
-“Rejoice, O Gentiles, with his people.”
-
-11 And again: ^romans-15-11
-
-“Praise the Lord, all you Gentiles,
-
-and let all the peoples praise him.”
-
-12 And again Isaiah says: ^romans-15-12
-
-“The root of Jesse shall come,
-
-raised up to rule the Gentiles;
-
-in him shall the Gentiles hope.”
+12 And again Isaiah says:<br>“The root of Jesse shall come,<br>raised up to rule the Gentiles;<br>in him shall the Gentiles hope.” ^romans-15-12
 
 13 May the God of hope fill you with all joy and peace in believing, so that you may abound in hope by the power of the holy Spirit. ^romans-15-13
 
@@ -84,11 +68,7 @@ in him shall the Gentiles hope.”
 
 20 Thus I aspire to proclaim the gospel not where Christ has already been named, so that I do not build on another’s foundation, ^romans-15-20
 
-21 but as it is written: ^romans-15-21
-
-“Those who have never been told of him shall see,
-
-and those who have never heard of him shall understand.”
+21 but as it is written:<br>“Those who have never been told of him shall see,<br>and those who have never heard of him shall understand.” ^romans-15-21
 
 **Paul’s Plans; Need for Prayers.**
 

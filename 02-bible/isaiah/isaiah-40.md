@@ -22,223 +22,69 @@ description: Isaiah, Chapter 40
 
 ### Promise of Salvation
 
-1 Comfort, give comfort to my people, ^isaiah-40-1
+1 Comfort, give comfort to my people,<br>says your God. ^isaiah-40-1
 
-says your God.
+2 Speak to the heart of Jerusalem, and proclaim to her<br>that her service has ended,<br>that her guilt is expiated,<br>That she has received from the hand of the LORD<br>double for all her sins. ^isaiah-40-2
 
-2 Speak to the heart of Jerusalem, and proclaim to her ^isaiah-40-2
+3 A voice proclaims:<br>In the wilderness prepare the way of the LORD!<br>Make straight in the wasteland a highway for our God! ^isaiah-40-3
 
-that her service has ended,
+4 Every valley shall be lifted up,<br>every mountain and hill made low;<br>The rugged land shall be a plain,<br>the rough country, a broad valley. ^isaiah-40-4
 
-that her guilt is expiated,
+5 Then the glory of the LORD shall be revealed,<br>and all flesh shall see it together;<br>for the mouth of the LORD has spoken. ^isaiah-40-5
 
-That she has received from the hand of the LORD
+6 A voice says, “Proclaim!”<br>I answer, “What shall I proclaim?”<br>“All flesh is grass,<br>and all their loyalty like the flower of the field. ^isaiah-40-6
 
-double for all her sins.
+7 The grass withers, the flower wilts,<br>when the breath of the LORD blows upon it.”<br>“Yes, the people is grass! ^isaiah-40-7
 
-3 A voice proclaims: ^isaiah-40-3
+8 The grass withers, the flower wilts,<br>but the word of our God stands forever.” ^isaiah-40-8
 
-In the wilderness prepare the way of the LORD!
+9 Go up onto a high mountain,<br>Zion, herald of good news!<br>Cry out at the top of your voice,<br>Jerusalem, herald of good news!<br>Cry out, do not fear!<br>Say to the cities of Judah:<br>Here is your God! ^isaiah-40-9
 
-Make straight in the wasteland a highway for our God!
+10 Here comes with power<br>the Lord G OD,<br>who rules by his strong arm;<br>Here is his reward with him,<br>his recompense before him. ^isaiah-40-10
 
-4 Every valley shall be lifted up, ^isaiah-40-4
-
-every mountain and hill made low;
-
-The rugged land shall be a plain,
-
-the rough country, a broad valley.
-
-5 Then the glory of the LORD shall be revealed, ^isaiah-40-5
-
-and all flesh shall see it together;
-
-for the mouth of the LORD has spoken.
-
-6 A voice says, “Proclaim!” ^isaiah-40-6
-
-I answer, “What shall I proclaim?”
-
-“All flesh is grass,
-
-and all their loyalty like the flower of the field.
-
-7 The grass withers, the flower wilts, ^isaiah-40-7
-
-when the breath of the LORD blows upon it.”
-
-“Yes, the people is grass!
-
-8 The grass withers, the flower wilts, ^isaiah-40-8
-
-but the word of our God stands forever.”
-
-9 Go up onto a high mountain, ^isaiah-40-9
-
-Zion, herald of good news!
-
-Cry out at the top of your voice,
-
-Jerusalem, herald of good news!
-
-Cry out, do not fear!
-
-Say to the cities of Judah:
-
-Here is your God!
-
-10 Here comes with power ^isaiah-40-10
-
-the Lord G OD,
-
-who rules by his strong arm;
-
-Here is his reward with him,
-
-his recompense before him.
-
-11 Like a shepherd he feeds his flock; ^isaiah-40-11
-
-in his arms he gathers the lambs,
-
-Carrying them in his bosom,
-
-leading the ewes with care.
+11 Like a shepherd he feeds his flock;<br>in his arms he gathers the lambs,<br>Carrying them in his bosom,<br>leading the ewes with care. ^isaiah-40-11
 
 ### Power of God and the Vanity of Idols
 
-12 Who has measured with his palm the waters, ^isaiah-40-12
+12 Who has measured with his palm the waters,<br>marked off the heavens with a span,<br>held in his fingers the dust of the earth,<br>weighed the mountains in scales<br>and the hills in a balance? ^isaiah-40-12
 
-marked off the heavens with a span,
+13 Who has directed the spirit of the LORD,<br>or instructed him as his counselor? ^isaiah-40-13
 
-held in his fingers the dust of the earth,
+14 Whom did he consult to gain knowledge?<br>Who taught him the path of judgment,<br>or showed him the way of understanding? ^isaiah-40-14
 
-weighed the mountains in scales
+15 See, the nations count as a drop in the bucket,<br>as a wisp of cloud on the scales;<br>the coastlands weigh no more than a speck. ^isaiah-40-15
 
-and the hills in a balance?
+16 Lebanon would not suffice for fuel,<br>nor its animals be enough for burnt offerings. ^isaiah-40-16
 
-13 Who has directed the spirit of the LORD, ^isaiah-40-13
+17 Before him all the nations are as nought,<br>as nothing and void he counts them. ^isaiah-40-17
 
-or instructed him as his counselor?
+18 To whom can you liken God?<br>With what likeness can you confront him? ^isaiah-40-18
 
-14 Whom did he consult to gain knowledge? ^isaiah-40-14
+19 An idol? An artisan casts it,<br>the smith plates it with gold,<br>fits it with silver chains. ^isaiah-40-19
 
-Who taught him the path of judgment,
+20 Is mulberry wood the offering?<br>A skilled artisan picks out<br>a wood that will not rot,<br>Seeks to set up for himself<br>an idol that will not totter. ^isaiah-40-20
 
-or showed him the way of understanding?
+21 Do you not know? Have you not heard?<br>Was it not told you from the beginning?<br>Have you not understood from the founding of the earth? ^isaiah-40-21
 
-15 See, the nations count as a drop in the bucket, ^isaiah-40-15
+22 The one who is enthroned above the vault of the earth,<br>its inhabitants like grasshoppers,<br>Who stretches out the heavens like a veil<br>and spreads them out like a tent to dwell in, ^isaiah-40-22
 
-as a wisp of cloud on the scales;
+23 Who brings princes to nought<br>and makes the rulers of the earth as nothing. ^isaiah-40-23
 
-the coastlands weigh no more than a speck.
+24 Scarcely are they planted, scarcely sown,<br>scarcely their stem rooted in the earth,<br>When he breathes upon them and they wither,<br>and the stormwind carries them away like straw. ^isaiah-40-24
 
-16 Lebanon would not suffice for fuel, ^isaiah-40-16
+25 To whom can you liken me as an equal?<br>says the Holy One. ^isaiah-40-25
 
-nor its animals be enough for burnt offerings.
+26 Lift up your eyes on high<br>and see who created these:<br>He leads out their army and numbers them,<br>calling them all by name.<br>By his great might and the strength of his power<br>not one of them is missing! ^isaiah-40-26
 
-17 Before him all the nations are as nought, ^isaiah-40-17
+27 Why, O Jacob, do you say,<br>and declare, O Israel,<br>“My way is hidden from the LORD,<br>and my right is disregarded by my God”? ^isaiah-40-27
 
-as nothing and void he counts them.
+28 Do you not know?<br>Have you not heard?<br>The LORD is God from of old,<br>creator of the ends of the earth.<br>He does not faint or grow weary,<br>and his knowledge is beyond scrutiny. ^isaiah-40-28
 
-18 To whom can you liken God? ^isaiah-40-18
+29 He gives power to the faint,<br>abundant strength to the weak. ^isaiah-40-29
 
-With what likeness can you confront him?
+30 Though young men faint and grow weary,<br>and youths stagger and fall, ^isaiah-40-30
 
-19 An idol? An artisan casts it, ^isaiah-40-19
-
-the smith plates it with gold,
-
-fits it with silver chains.
-
-20 Is mulberry wood the offering? ^isaiah-40-20
-
-A skilled artisan picks out
-
-a wood that will not rot,
-
-Seeks to set up for himself
-
-an idol that will not totter.
-
-21 Do you not know? Have you not heard? ^isaiah-40-21
-
-Was it not told you from the beginning?
-
-Have you not understood from the founding of the earth?
-
-22 The one who is enthroned above the vault of the earth, ^isaiah-40-22
-
-its inhabitants like grasshoppers,
-
-Who stretches out the heavens like a veil
-
-and spreads them out like a tent to dwell in,
-
-23 Who brings princes to nought ^isaiah-40-23
-
-and makes the rulers of the earth as nothing.
-
-24 Scarcely are they planted, scarcely sown, ^isaiah-40-24
-
-scarcely their stem rooted in the earth,
-
-When he breathes upon them and they wither,
-
-and the stormwind carries them away like straw.
-
-25 To whom can you liken me as an equal? ^isaiah-40-25
-
-says the Holy One.
-
-26 Lift up your eyes on high ^isaiah-40-26
-
-and see who created these:
-
-He leads out their army and numbers them,
-
-calling them all by name.
-
-By his great might and the strength of his power
-
-not one of them is missing!
-
-27 Why, O Jacob, do you say, ^isaiah-40-27
-
-and declare, O Israel,
-
-“My way is hidden from the LORD,
-
-and my right is disregarded by my God”?
-
-28 Do you not know? ^isaiah-40-28
-
-Have you not heard?
-
-The LORD is God from of old,
-
-creator of the ends of the earth.
-
-He does not faint or grow weary,
-
-and his knowledge is beyond scrutiny.
-
-29 He gives power to the faint, ^isaiah-40-29
-
-abundant strength to the weak.
-
-30 Though young men faint and grow weary, ^isaiah-40-30
-
-and youths stagger and fall,
-
-31 They that hope in the LORD will renew their strength, ^isaiah-40-31
-
-they will soar on eagles’ wings;
-
-They will run and not grow weary,
-
-walk and not grow faint.
+31 They that hope in the LORD will renew their strength,<br>they will soar on eagles’ wings;<br>They will run and not grow weary,<br>walk and not grow faint. ^isaiah-40-31
 
 \* (40:1] – [55:13) Chapters [40] – [55] are usually designated Second Isaiah (or Deutero-Isaiah) and are believed to have been written by an anonymous prophet toward the end of the Babylonian exile. Isaiah, who is named frequently in chaps. [1] – [39], does not appear here; the Assyrians, the great threat during the eighth century, hardly appear; the Judeans are in Babylon, having been taken there by the victorious Babylonians; Cyrus, the Persian king, is named; he will defeat Babylon and release the captives. Second Isaiah, who sees this not as a happy circumstance but as part of God’s age-old plan, exhorts the Judeans to resist the temptations of Babylonian religion and stirs up hopes of an imminent return to Judah, where the Lord will again be acknowledged as King ([52:7]). Because the prophet proclaimed the triumph of Persia over Babylon, his message would have been considered seditious, and it is very likely for this reason that the collection would have circulated anonymously. At some point it was appended to [Is 1] – [39] and consequently was long considered the work of Isaiah of Jerusalem of the eighth century. But the fact that it is addressed to Judean exiles in Babylon indicates a sixth-century date. Nevertheless, this eloquent prophet in many ways works within the tradition of Isaiah and develops themes found in the earlier chapters, such as the holiness of the Lord (cf. note on [1:4]) and his lordship of history. Second Isaiah also develops other Old Testament themes, such as the Lord as Israel’s redeemer or deliverer (cf. ([[exodus-03|Ex 3]]:8]; [6:6]; [15:13]; [18:8]).
 

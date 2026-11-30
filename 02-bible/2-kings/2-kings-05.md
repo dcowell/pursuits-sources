@@ -58,9 +58,7 @@ description: 2 Kings, Chapter 5
 
 18 But may the LORD forgive your servant this: when my master enters the temple of Rimmon to bow down there, as he leans upon my arm, I too must bow down in the temple of Rimmon. When I bow down in the temple of Rimmon, may the LORD please forgive your servant this.” ^2-kings-05-18
 
-19 Elisha said to him, “Go in peace.” ^2-kings-05-19
-
-Naaman had gone some distance
+19 Elisha said to him, “Go in peace.”<br>Naaman had gone some distance ^2-kings-05-19
 
 20 when Gehazi, the servant of Elisha, the man of God, thought to himself: “My master was too easy on this Aramean Naaman, not accepting what he brought. As the LORD lives, I will run after him and get something out of him.” ^2-kings-05-20
 

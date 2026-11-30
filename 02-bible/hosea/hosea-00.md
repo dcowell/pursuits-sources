@@ -30,8 +30,8 @@ The Hebrew of the Book of Hosea is challenging to translate, possibly because th
 
 The book, which opens with a superscription ([1:1]) and ends with a final challenge ([14:10]), is divided into two major parts:
 
-1. The Prophet’s Marriage and Its Symbolism ([1:2] – [3:5])
-2. Israel’s Guilt, Punishment, and Restoration ([4:1] – [14:9])
+1 The Prophet’s Marriage and Its Symbolism ([1:2] – [3:5]) ^hosea-00-1
+2 Israel’s Guilt, Punishment, and Restoration ([4:1] – [14:9]) ^hosea-00-2
 
 ---
 

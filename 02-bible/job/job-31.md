@@ -20,173 +20,85 @@ description: Job, Chapter 31
 
 ## Chapter 31
 
-1 I made a covenant with my eyes ^job-31-1
+1 I made a covenant with my eyes<br>not to gaze upon a virgin. ^job-31-1
 
-not to gaze upon a virgin.
+2 What portion comes from God above,<br>what heritage from the Almighty on high? ^job-31-2
 
-2 What portion comes from God above, ^job-31-2
+3 Is it not calamity for the unrighteous,<br>and woe for evildoers? ^job-31-3
 
-what heritage from the Almighty on high?
+4 Does he not see my ways,<br>and number all my steps? ^job-31-4
 
-3 Is it not calamity for the unrighteous, ^job-31-3
+5 If I have walked in falsehood<br>and my foot has hastened to deceit, ^job-31-5
 
-and woe for evildoers?
+6 Let God weigh me in the scales of justice;<br>thus will he know my innocence! ^job-31-6
 
-4 Does he not see my ways, ^job-31-4
+7 If my steps have turned out of the way,<br>and my heart has followed my eyes,<br>or any stain clings to my hands, ^job-31-7
 
-and number all my steps?
+8 Then may I sow, but another eat,<br>and may my produce be rooted up! ^job-31-8
 
-5 If I have walked in falsehood ^job-31-5
+9 If my heart has been enticed toward a woman,<br>and I have lain in wait at my neighbor’s door; ^job-31-9
 
-and my foot has hastened to deceit,
+10 Then may my wife grind for another,<br>and may others kneel over her! ^job-31-10
 
-6 Let God weigh me in the scales of justice; ^job-31-6
+11 For that would be heinous,<br>a crime to be condemned, ^job-31-11
 
-thus will he know my innocence!
+12 A fire that would consume down to Abaddon<br>till it uprooted all my crops. ^job-31-12
 
-7 If my steps have turned out of the way, ^job-31-7
+13 Had I refused justice to my manservant<br>or to my maidservant, when they had a complaint against me, ^job-31-13
 
-and my heart has followed my eyes,
+14 What then should I do when God rises up?<br>What could I answer when he demands an account? ^job-31-14
 
-or any stain clings to my hands,
+15 Did not he who made me in the belly make him?<br>Did not the same One fashion us in the womb? ^job-31-15
 
-8 Then may I sow, but another eat, ^job-31-8
+16 If I have denied anything that the poor desired,<br>or allowed the eyes of the widow to languish ^job-31-16
 
-and may my produce be rooted up!
+17 While I ate my portion alone,<br>with no share in it for the fatherless, ^job-31-17
 
-9 If my heart has been enticed toward a woman, ^job-31-9
+18 Though like a father he has reared me from my youth,<br>guiding me even from my mother’s womb— ^job-31-18
 
-and I have lain in wait at my neighbor’s door;
+19 If I have seen a wanderer without clothing,<br>or a poor man without covering, ^job-31-19
 
-10 Then may my wife grind for another, ^job-31-10
+20 Whose limbs have not blessed me<br>when warmed with the fleece of my sheep; ^job-31-20
 
-and may others kneel over her!
+21 If I have raised my hand against the innocent<br>because I saw that I had supporters at the gate— ^job-31-21
 
-11 For that would be heinous, ^job-31-11
+22 Then may my arm fall from the shoulder,<br>my forearm be broken at the elbow! ^job-31-22
 
-a crime to be condemned,
+23 For I dread calamity from God,<br>and his majesty will overpower me. ^job-31-23
 
-12 A fire that would consume down to Abaddon ^job-31-12
+24 Had I put my trust in gold<br>or called fine gold my security; ^job-31-24
 
-till it uprooted all my crops.
+25 Or had I rejoiced that my wealth was great,<br>or that my hand had acquired abundance— ^job-31-25
 
-13 Had I refused justice to my manservant ^job-31-13
+26 Had I looked upon the light as it shone,<br>or the moon in the splendor of its progress, ^job-31-26
 
-or to my maidservant, when they had a complaint against me,
+27 And had my heart been secretly enticed<br>to blow them a kiss with my hand, ^job-31-27
 
-14 What then should I do when God rises up? ^job-31-14
+28 This too would be a crime for condemnation,<br>for I should have denied God above. ^job-31-28
 
-What could I answer when he demands an account?
+29 Had I rejoiced at the destruction of my enemy<br>or exulted when evil came upon him, ^job-31-29
 
-15 Did not he who made me in the belly make him? ^job-31-15
+30 Even though I had not allowed my mouth to sin<br>by invoking a curse against his life— ^job-31-30
 
-Did not the same One fashion us in the womb?
+31 Had not the men of my tent exclaimed,<br>“Who has not been filled with his meat!” ^job-31-31
 
-16 If I have denied anything that the poor desired, ^job-31-16
+32 No stranger lodged in the street,<br>for I opened my door to wayfarers— ^job-31-32
 
-or allowed the eyes of the widow to languish
+33 Had I, all too human, hidden my sins<br>and buried my guilt in my bosom ^job-31-33
 
-17 While I ate my portion alone, ^job-31-17
+34 Because I feared the great multitude<br>and the scorn of the clans terrified me—<br>then I should have remained silent, and not come out of doors! ^job-31-34
 
-with no share in it for the fatherless,
+35 Oh, that I had one to hear my case:<br>here is my signature: let the Almighty answer me!<br>Let my accuser write out his indictment! ^job-31-35
 
-18 Though like a father he has reared me from my youth, ^job-31-18
+36 Surely, I should wear it on my shoulder<br>or put it on me like a diadem; ^job-31-36
 
-guiding me even from my mother’s womb—
+37 Of all my steps I should give him an account;<br>like a prince I should present myself before him. ^job-31-37
 
-19 If I have seen a wanderer without clothing, ^job-31-19
+38 If my land has cried out against me<br>till its furrows wept together; ^job-31-38
 
-or a poor man without covering,
+39 If I have eaten its strength without payment<br>and grieved the hearts of its tenants; ^job-31-39
 
-20 Whose limbs have not blessed me ^job-31-20
-
-when warmed with the fleece of my sheep;
-
-21 If I have raised my hand against the innocent ^job-31-21
-
-because I saw that I had supporters at the gate—
-
-22 Then may my arm fall from the shoulder, ^job-31-22
-
-my forearm be broken at the elbow!
-
-23 For I dread calamity from God, ^job-31-23
-
-and his majesty will overpower me.
-
-24 Had I put my trust in gold ^job-31-24
-
-or called fine gold my security;
-
-25 Or had I rejoiced that my wealth was great, ^job-31-25
-
-or that my hand had acquired abundance—
-
-26 Had I looked upon the light as it shone, ^job-31-26
-
-or the moon in the splendor of its progress,
-
-27 And had my heart been secretly enticed ^job-31-27
-
-to blow them a kiss with my hand,
-
-28 This too would be a crime for condemnation, ^job-31-28
-
-for I should have denied God above.
-
-29 Had I rejoiced at the destruction of my enemy ^job-31-29
-
-or exulted when evil came upon him,
-
-30 Even though I had not allowed my mouth to sin ^job-31-30
-
-by invoking a curse against his life—
-
-31 Had not the men of my tent exclaimed, ^job-31-31
-
-“Who has not been filled with his meat!”
-
-32 No stranger lodged in the street, ^job-31-32
-
-for I opened my door to wayfarers—
-
-33 Had I, all too human, hidden my sins ^job-31-33
-
-and buried my guilt in my bosom
-
-34 Because I feared the great multitude ^job-31-34
-
-and the scorn of the clans terrified me—
-
-then I should have remained silent, and not come out of doors!
-
-35 Oh, that I had one to hear my case: ^job-31-35
-
-here is my signature: let the Almighty answer me!
-
-Let my accuser write out his indictment!
-
-36 Surely, I should wear it on my shoulder ^job-31-36
-
-or put it on me like a diadem;
-
-37 Of all my steps I should give him an account; ^job-31-37
-
-like a prince I should present myself before him.
-
-38 If my land has cried out against me ^job-31-38
-
-till its furrows wept together;
-
-39 If I have eaten its strength without payment ^job-31-39
-
-and grieved the hearts of its tenants;
-
-40 Then let the thorns grow instead of wheat ^job-31-40
-
-and stinkweed instead of barley!
-
-The words of Job are ended.
+40 Then let the thorns grow instead of wheat<br>and stinkweed instead of barley!<br>The words of Job are ended. ^job-31-40
 
 \* (31:5] – [34) In a series of purificatory oaths, Job protests his innocence.
 

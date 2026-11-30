@@ -22,93 +22,39 @@ description: Wisdom, Chapter 1
 
 ### Exhortation to Righteousness, the Key to Life
 
-1 Love righteousness, you who judge the earth; ^wisdom-01-1
+1 Love righteousness, you who judge the earth;<br>think of the LORD in goodness,<br>and seek him in integrity of heart; ^wisdom-01-1
 
-think of the LORD in goodness,
+2 Because he is found by those who do not test him,<br>and manifests himself to those who do not disbelieve him. ^wisdom-01-2
 
-and seek him in integrity of heart;
+3 For perverse counsels separate people from God,<br>and his power, put to the proof, rebukes the foolhardy; ^wisdom-01-3
 
-2 Because he is found by those who do not test him, ^wisdom-01-2
+4 Because into a soul that plots evil wisdom does not enter,<br>nor does she dwell in a body under debt of sin. ^wisdom-01-4
 
-and manifests himself to those who do not disbelieve him.
+5 For the holy spirit of discipline flees deceit<br>and withdraws from senseless counsels<br>and is rebuked when unrighteousness occurs. ^wisdom-01-5
 
-3 For perverse counsels separate people from God, ^wisdom-01-3
+6 For wisdom is a kindly spirit,<br>yet she does not acquit blasphemous lips;<br>Because God is the witness of the inmost self<br>and the sure observer of the heart<br>and the listener to the tongue. ^wisdom-01-6
 
-and his power, put to the proof, rebukes the foolhardy;
+7 For the spirit of the LORD fills the world,<br>is all-embracing, and knows whatever is said. ^wisdom-01-7
 
-4 Because into a soul that plots evil wisdom does not enter, ^wisdom-01-4
+8 Therefore those who utter wicked things will not go unnoticed,<br>nor will chastising condemnation pass them by. ^wisdom-01-8
 
-nor does she dwell in a body under debt of sin.
+9 For the devices of the wicked shall be scrutinized,<br>and the sound of their words shall reach the LORD,<br>for the chastisement of their transgressions; ^wisdom-01-9
 
-5 For the holy spirit of discipline flees deceit ^wisdom-01-5
+10 Because a jealous ear hearkens to everything,<br>and discordant grumblings are not secret. ^wisdom-01-10
 
-and withdraws from senseless counsels
+11 Therefore guard against profitless grumbling,<br>and from calumny withhold your tongues;<br>For a stealthy utterance will not go unpunished,<br>and a lying mouth destroys the soul. ^wisdom-01-11
 
-and is rebuked when unrighteousness occurs.
+12 Do not court death by your erring way of life,<br>nor draw to yourselves destruction by the works of your hands. ^wisdom-01-12
 
-6 For wisdom is a kindly spirit, ^wisdom-01-6
+13 Because God did not make death,<br>nor does he rejoice in the destruction of the living. ^wisdom-01-13
 
-yet she does not acquit blasphemous lips;
-
-Because God is the witness of the inmost self
-
-and the sure observer of the heart
-
-and the listener to the tongue.
-
-7 For the spirit of the LORD fills the world, ^wisdom-01-7
-
-is all-embracing, and knows whatever is said.
-
-8 Therefore those who utter wicked things will not go unnoticed, ^wisdom-01-8
-
-nor will chastising condemnation pass them by.
-
-9 For the devices of the wicked shall be scrutinized, ^wisdom-01-9
-
-and the sound of their words shall reach the LORD,
-
-for the chastisement of their transgressions;
-
-10 Because a jealous ear hearkens to everything, ^wisdom-01-10
-
-and discordant grumblings are not secret.
-
-11 Therefore guard against profitless grumbling, ^wisdom-01-11
-
-and from calumny withhold your tongues;
-
-For a stealthy utterance will not go unpunished,
-
-and a lying mouth destroys the soul.
-
-12 Do not court death by your erring way of life, ^wisdom-01-12
-
-nor draw to yourselves destruction by the works of your hands.
-
-13 Because God did not make death, ^wisdom-01-13
-
-nor does he rejoice in the destruction of the living.
-
-14 For he fashioned all things that they might have being, ^wisdom-01-14
-
-and the creatures of the world are wholesome;
-
-There is not a destructive drug among them
-
-nor any domain of Hades on earth,
+14 For he fashioned all things that they might have being,<br>and the creatures of the world are wholesome;<br>There is not a destructive drug among them<br>nor any domain of Hades on earth, ^wisdom-01-14
 
 15 For righteousness is undying. ^wisdom-01-15
 
 ### The Wicked Reject Immortality and Righteousness Alike
 
-16 It was the wicked who with hands and words invited death, ^wisdom-01-16
-
-considered it a friend, and pined for it,
-
-and made a covenant with it,
-
-Because they deserve to be allied with it.
+16 It was the wicked who with hands and words invited death,<br>considered it a friend, and pined for it,<br>and made a covenant with it,<br>Because they deserve to be allied with it. ^wisdom-01-16
 
 \* (1:1] – [6:21) The reward is the gift of immortality, to the righteous ([1:15]; [3:1] – [3]), but not to the wicked ([5:1] – [13]). Contrasts between these two groups dominate chaps. [1] – [5]. The philosophy of the wicked and their persecution of the righteous are dramatically presented in [1:16] – [2:24]. New light is shed on the suffering of the righteous ([3:1] – [9]), childlessness ([3:13] – [15]), and premature death ([4:7] – [16])—in contrast to the fate of the wicked ([3:10] – [12], [16] – [19]; [4:3] – [6], [17] – [20]).
 

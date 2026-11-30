@@ -24,9 +24,7 @@ description: 1 Maccabees, Chapter 15
 
 1 Antiochus, son of King Demetrius, sent a letter from the islands of the sea to Simon, the priest and ethnarch of the Jews, and to all the nation, ^1-maccabees-15-1
 
-2 which read as follows: ^1-maccabees-15-2
-
-“King Antiochus sends greetings to Simon, the high priest and ethnarch, and to the Jewish nation.
+2 which read as follows:<br>“King Antiochus sends greetings to Simon, the high priest and ethnarch, and to the Jewish nation. ^1-maccabees-15-2
 
 3 Whereas certain villains have gained control of the kingdom of our ancestors, I intend to reclaim it, that I may restore it to its former state. I have recruited a large number of mercenary troops and equipped warships. ^1-maccabees-15-3
 

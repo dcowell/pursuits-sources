@@ -66,45 +66,19 @@ description: Luke, Chapter 6
 
 **Sermon on the Plain.**
 
-20 And raising his eyes toward his disciples he said: ^luke-06-20
+20 And raising his eyes toward his disciples he said:<br>“Blessed are you who are poor,<br>for the kingdom of God is yours. ^luke-06-20
 
-“Blessed are you who are poor,
+21 Blessed are you who are now hungry,<br>for you will be satisfied.<br>Blessed are you who are now weeping,<br>for you will laugh. ^luke-06-21
 
-for the kingdom of God is yours.
-
-21 Blessed are you who are now hungry, ^luke-06-21
-
-for you will be satisfied.
-
-Blessed are you who are now weeping,
-
-for you will laugh.
-
-22 Blessed are you when people hate you, ^luke-06-22
-
-and when they exclude and insult you,
-
-and denounce your name as evil
-
-on account of the Son of Man.
+22 Blessed are you when people hate you,<br>and when they exclude and insult you,<br>and denounce your name as evil<br>on account of the Son of Man. ^luke-06-22
 
 23 Rejoice and leap for joy on that day! Behold, your reward will be great in heaven. For their ancestors treated the prophets in the same way. ^luke-06-23
 
-24 But woe to you who are rich, ^luke-06-24
+24 But woe to you who are rich,<br>for you have received your consolation. ^luke-06-24
 
-for you have received your consolation.
+25 But woe to you who are filled now,<br>for you will be hungry.<br>Woe to you who laugh now,<br>for you will grieve and weep. ^luke-06-25
 
-25 But woe to you who are filled now, ^luke-06-25
-
-for you will be hungry.
-
-Woe to you who laugh now,
-
-for you will grieve and weep.
-
-26 Woe to you when all speak well of you, ^luke-06-26
-
-for their ancestors treated the false prophets in this way.
+26 Woe to you when all speak well of you,<br>for their ancestors treated the false prophets in this way. ^luke-06-26
 
 **Love of Enemies.**
 
@@ -182,7 +156,7 @@ for their ancestors treated the false prophets in this way.
 
 \* (6:20] – [49) Luke’s “Sermon on the Plain” is the counterpart to Matthew’s “Sermon on the Mount” (([[matthew-05|Mt 5]]:1] – [7:27]). It is addressed to the disciples of Jesus, and, like the sermon in Matthew, it begins with beatitudes (([[luke-06||Lk 6]]:20] – [22]) and ends with the parable of the two houses (([[luke-06||Lk 6]]:46] – [49]). Almost all the words of Jesus reported by Luke are found in Matthew’s version, but because Matthew includes sayings that were related to specifically Jewish Christian problems (e.g., ([[matthew-05|Mt 5]]:17] – [20]; [6:1] – [8], [16] – [18]) that Luke did not find appropriate for his predominantly Gentile Christian audience, the “Sermon on the Mount” is considerably longer. Luke’s sermon may be outlined as follows: an introduction consisting of blessings and woes (([[luke-06||Lk 6]]:20] – [26]); the love of one’s enemies (([[luke-06||Lk 6]]:27] – [36]); the demands of loving one’s neighbor (([[luke-06||Lk 6]]:37] – [42]); good deeds as proof of one’s goodness (([[luke-06||Lk 6]]:43] – [45]); a parable illustrating the result of listening to and acting on the words of Jesus (([[luke-06||Lk 6]]:46] – [49]). At the core of the sermon is Jesus’ teaching on the love of one’s enemies (([[luke-06||Lk 6]]:27] – [36]) that has as its source of motivation God’s graciousness and compassion for all humanity (([[luke-06||Lk 6]]:35] – [36]) and Jesus’ teaching on the love of one’s neighbor (([[luke-06||Lk 6]]:37] – [42]) that is characterized by forgiveness and generosity.
 
-\* (6:20] – [26) The introductory portion of the sermon consists of blessings and woes that address the real economic and social conditions of humanity (the poor—the rich; the hungry—the satisfied; those grieving—those laughing; the outcast—the socially acceptable). By contrast, Matthew emphasizes the religious and spiritual values of disciples in the kingdom inaugurated by Jesus (“poor in spirit,” ([[matthew-05|Mt 5]]:3]; “hunger and thirst for righteousness,” ([[matthew-05|Mt 5]]:6]). In the sermon, blessed extols the fortunate condition of persons who are favored with the blessings of God; the woes, addressed as they are to the disciples of Jesus, threaten God’s profound displeasure on those so blinded by their present fortunate situation that they do not recognize and appreciate the real values of God’s kingdom. In all the blessings and woes, the present condition of the persons addressed will be reversed in the future. ^0f9add
+\* (6:20] – [26) The introductory portion of the sermon consists of blessings and woes that address the real economic and social conditions of humanity (the poor—the rich; the hungry—the satisfied; those grieving—those laughing; the outcast—the socially acceptable). By contrast, Matthew emphasizes the religious and spiritual values of disciples in the kingdom inaugurated by Jesus (“poor in spirit,” ([[matthew-05|Mt 5]]:3]; “hunger and thirst for righteousness,” ([[matthew-05|Mt 5]]:6]). In the sermon, blessed extols the fortunate condition of persons who are favored with the blessings of God; the woes, addressed as they are to the disciples of Jesus, threaten God’s profound displeasure on those so blinded by their present fortunate situation that they do not recognize and appreciate the real values of God’s kingdom. In all the blessings and woes, the present condition of the persons addressed will be reversed in the future.
 
 \* (6:27] – [36) See notes on ([[matthew-05|Mt 5]]:43] – [48] and ([[matthew-05|Mt 5]]:48].
 

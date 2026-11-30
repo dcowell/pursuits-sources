@@ -24,151 +24,41 @@ description: Ezekiel, Chapter 28
 
 1 The word of the LORD came to me: ^ezekiel-28-1
 
-2 Son of man, say to the prince of Tyre: Thus says the Lord G OD: ^ezekiel-28-2
+2 Son of man, say to the prince of Tyre: Thus says the Lord G OD:<br>Because you are haughty of heart,<br>you say, “I am a god!<br>I sit on a god’s throne<br>in the heart of the sea!”<br>But you are a man, not a god;<br>yet you pretend<br>you are a god at heart! ^ezekiel-28-2
 
-Because you are haughty of heart,
+3 Oh yes, you are wiser than Daniel,<br>nothing secret is too obscure for you! ^ezekiel-28-3
 
-you say, “I am a god!
+4 By your wisdom and intelligence<br>you made yourself rich,<br>filling your treasuries with gold and silver. ^ezekiel-28-4
 
-I sit on a god’s throne
+5 Through your great wisdom in trading<br>you heaped up riches for yourself—<br>your heart is haughty because of your riches. ^ezekiel-28-5
 
-in the heart of the sea!”
+6 Therefore thus says the Lord G OD:<br>Because you pretend you are a god at heart, ^ezekiel-28-6
 
-But you are a man, not a god;
+7 Therefore, I will bring against you<br>strangers, the most bloodthirsty of nations.<br>They shall draw their swords<br>against your splendid wisdom,<br>and violate your radiance. ^ezekiel-28-7
 
-yet you pretend
+8 They shall thrust you down into the pit:<br>you shall die a violent death<br>in the heart of the sea. ^ezekiel-28-8
 
-you are a god at heart!
+9 Then, face to face with your killers,<br>will you still say, “I am a god”?<br>No, you are a man, not a god,<br>handed over to those who slay you. ^ezekiel-28-9
 
-3 Oh yes, you are wiser than Daniel, ^ezekiel-28-3
-
-nothing secret is too obscure for you!
-
-4 By your wisdom and intelligence ^ezekiel-28-4
-
-you made yourself rich,
-
-filling your treasuries with gold and silver.
-
-5 Through your great wisdom in trading ^ezekiel-28-5
-
-you heaped up riches for yourself—
-
-your heart is haughty because of your riches.
-
-6 Therefore thus says the Lord G OD: ^ezekiel-28-6
-
-Because you pretend you are a god at heart,
-
-7 Therefore, I will bring against you ^ezekiel-28-7
-
-strangers, the most bloodthirsty of nations.
-
-They shall draw their swords
-
-against your splendid wisdom,
-
-and violate your radiance.
-
-8 They shall thrust you down into the pit: ^ezekiel-28-8
-
-you shall die a violent death
-
-in the heart of the sea.
-
-9 Then, face to face with your killers, ^ezekiel-28-9
-
-will you still say, “I am a god”?
-
-No, you are a man, not a god,
-
-handed over to those who slay you.
-
-10 You shall die the death of the uncircumcised ^ezekiel-28-10
-
-handed over to strangers,
-
-for I have spoken—oracle of the Lord G OD.
+10 You shall die the death of the uncircumcised<br>handed over to strangers,<br>for I have spoken—oracle of the Lord G OD. ^ezekiel-28-10
 
 11 The word of the LORD came to me: ^ezekiel-28-11
 
-12 Son of man, raise a lament over the king of Tyre, and say to him: Thus says the Lord G OD: ^ezekiel-28-12
+12 Son of man, raise a lament over the king of Tyre, and say to him: Thus says the Lord G OD:<br>You were a seal of perfection,<br>full of wisdom, perfect in beauty. ^ezekiel-28-12
 
-You were a seal of perfection,
+13 In Eden, the garden of God, you lived;<br>precious stones of every kind were your covering:<br>Carnelian, topaz, and beryl,<br>chrysolite, onyx, and jasper,<br>sapphire, garnet, and emerald.<br>Their mounts and settings<br>were wrought in gold,<br>fashioned for you the day you were created. ^ezekiel-28-13
 
-full of wisdom, perfect in beauty.
+14 With a cherub I placed you;<br>I put you on the holy mountain of God,<br>where you walked among fiery stones. ^ezekiel-28-14
 
-13 In Eden, the garden of God, you lived; ^ezekiel-28-13
+15 Blameless were you in your ways<br>from the day you were created,<br>Until evil was found in you. ^ezekiel-28-15
 
-precious stones of every kind were your covering:
+16 Your commerce was full of lawlessness, and you sinned.<br>Therefore I banished you from the mountain of God;<br>the cherub drove you out<br>from among the fiery stones. ^ezekiel-28-16
 
-Carnelian, topaz, and beryl,
+17 Your heart had grown haughty<br>because of your beauty;<br>You corrupted your wisdom<br>because of your splendor.<br>I cast you to the ground,<br>I made you a spectacle<br>in the sight of kings. ^ezekiel-28-17
 
-chrysolite, onyx, and jasper,
+18 Because of the enormity of your guilt,<br>and the perversity of your trade,<br>you defiled your sanctuary.<br>I brought fire out of you;<br>it devoured you;<br>I made you ashes on the ground<br>in the eyes of all who see you. ^ezekiel-28-18
 
-sapphire, garnet, and emerald.
-
-Their mounts and settings
-
-were wrought in gold,
-
-fashioned for you the day you were created.
-
-14 With a cherub I placed you; ^ezekiel-28-14
-
-I put you on the holy mountain of God,
-
-where you walked among fiery stones.
-
-15 Blameless were you in your ways ^ezekiel-28-15
-
-from the day you were created,
-
-Until evil was found in you.
-
-16 Your commerce was full of lawlessness, and you sinned. ^ezekiel-28-16
-
-Therefore I banished you from the mountain of God;
-
-the cherub drove you out
-
-from among the fiery stones.
-
-17 Your heart had grown haughty ^ezekiel-28-17
-
-because of your beauty;
-
-You corrupted your wisdom
-
-because of your splendor.
-
-I cast you to the ground,
-
-I made you a spectacle
-
-in the sight of kings.
-
-18 Because of the enormity of your guilt, ^ezekiel-28-18
-
-and the perversity of your trade,
-
-you defiled your sanctuary.
-
-I brought fire out of you;
-
-it devoured you;
-
-I made you ashes on the ground
-
-in the eyes of all who see you.
-
-19 All the nations who knew you ^ezekiel-28-19
-
-are appalled on account of you;
-
-You have become a horror,
-
-never to be again.
+19 All the nations who knew you<br>are appalled on account of you;<br>You have become a horror,<br>never to be again. ^ezekiel-28-19
 
 **Against Sidon.**
 
@@ -176,39 +66,11 @@ never to be again.
 
 21 Son of man, turn your face toward Sidon and prophesy against it. ^ezekiel-28-21
 
-22 Thus says the Lord G OD: ^ezekiel-28-22
+22 Thus says the Lord G OD:<br>Watch out! I am against you, Sidon;<br>I will win glory for myself in your midst.<br>They shall know that I am the LORD,<br>when I deliver judgment upon it<br>and manifest my holiness in it. ^ezekiel-28-22
 
-Watch out! I am against you, Sidon;
+23 I will send disease into it;<br>blood will fill its streets,<br>Within it shall fall<br>those slain by the sword<br>raised against it on every side.<br>Then they shall know that I am the LORD. ^ezekiel-28-23
 
-I will win glory for myself in your midst.
-
-They shall know that I am the LORD,
-
-when I deliver judgment upon it
-
-and manifest my holiness in it.
-
-23 I will send disease into it; ^ezekiel-28-23
-
-blood will fill its streets,
-
-Within it shall fall
-
-those slain by the sword
-
-raised against it on every side.
-
-Then they shall know that I am the LORD.
-
-24 No longer will there be a thorn that tears ^ezekiel-28-24
-
-or a brier that scratches for the house of Israel
-
-From the surrounding neighbors
-
-who despise them;
-
-thus they shall know that I am the LORD.
+24 No longer will there be a thorn that tears<br>or a brier that scratches for the house of Israel<br>From the surrounding neighbors<br>who despise them;<br>thus they shall know that I am the LORD. ^ezekiel-28-24
 
 25 Thus says the Lord G OD: When I gather the house of Israel from the peoples among whom they are scattered, and I manifest my holiness through them in the sight of the nations, then they shall live on the land I gave my servant Jacob. ^ezekiel-28-25
 

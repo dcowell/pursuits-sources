@@ -104,19 +104,9 @@ description: Acts of the Apostles, Chapter 7
 
 41 So they made a calf in those days, offered sacrifice to the idol, and reveled in the works of their hands. ^acts-of-the-apostles-07-41
 
-42 Then God turned and handed them over to worship the host of heaven, as it is written in the book of the prophets: ^acts-of-the-apostles-07-42
+42 Then God turned and handed them over to worship the host of heaven, as it is written in the book of the prophets:<br>‘Did you bring me sacrifices and offerings<br>for forty years in the desert, O house of Israel? ^acts-of-the-apostles-07-42
 
-‘Did you bring me sacrifices and offerings
-
-for forty years in the desert, O house of Israel?
-
-43 No, you took up the tent of Moloch ^acts-of-the-apostles-07-43
-
-and the star of (your) god Rephan,
-
-the images that you made to worship.
-
-So I shall take you into exile beyond Babylon.’
+43 No, you took up the tent of Moloch<br>and the star of (your) god Rephan,<br>the images that you made to worship.<br>So I shall take you into exile beyond Babylon.’ ^acts-of-the-apostles-07-43
 
 44 Our ancestors had the tent of testimony in the desert just as the One who spoke to Moses directed him to make it according to the pattern he had seen. ^acts-of-the-apostles-07-44
 
@@ -128,15 +118,7 @@ So I shall take you into exile beyond Babylon.’
 
 48 Yet the Most High does not dwell in houses made by human hands. As the prophet says: ^acts-of-the-apostles-07-48
 
-49 ‘The heavens are my throne, ^acts-of-the-apostles-07-49
-
-the earth is my footstool.
-
-What kind of house can you build for me?
-
-says the Lord,
-
-or what is to be my resting place?
+49 ‘The heavens are my throne,<br>the earth is my footstool.<br>What kind of house can you build for me?<br>says the Lord,<br>or what is to be my resting place? ^acts-of-the-apostles-07-49
 
 50 Did not my hand make all these things?’ ^acts-of-the-apostles-07-50
 

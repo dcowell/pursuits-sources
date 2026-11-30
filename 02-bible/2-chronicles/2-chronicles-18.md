@@ -54,13 +54,7 @@ description: 2 Chronicles, Chapter 18
 
 15 But the king answered him, “How many times must I adjure you to tell me nothing but the truth in the name of the LORD?” ^2-chronicles-18-15
 
-16 So Micaiah said:  ^2-chronicles-18-16
-“I see all Israel
-scattered on the mountains,
-like sheep without a shepherd,
-And the LORD saying,
-These have no masters!
-Let each of them go back home in peace.” ^2-chronicles-18-16
+16 So Micaiah said:<br>“I see all Israel<br>scattered on the mountains,<br>like sheep without a shepherd,<br>And the LORD saying,<br>These have no masters!<br>Let each of them go back home in peace.” ^2-chronicles-18-16
 
 17 The king of Israel said to Jehoshaphat, “Did I not tell you, he does not prophesy good about me, but only evil?” ^2-chronicles-18-17
 

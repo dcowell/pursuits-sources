@@ -28,15 +28,15 @@ The author or authors of the book are unknown; it was probably composed some tim
 
 The Book of Job can be divided as follows:
 
-1. Prologue ([1:1] – [2:13])
-2. First Cycle of Speeches ([3:1] – [14:22])
-3. Second Cycle of Speeches ([15:1] – [21:34])
-4. Third Cycle of Speeches ([22:1] – [27:21])
-5. The Poem on Wisdom ([28:1] – [28])
-6. Job’s Final Summary of His Cause ([29:1] – [31:37])
-7. Elihu’s Speeches ([32:1] – [37:24])
-8. The Lord and Job Meet ([38:1] – [42:6])
-9. Epilogue ([42:7] – [17])
+1 Prologue ([1:1] – [2:13]) ^job-00-1
+2 First Cycle of Speeches ([3:1] – [14:22]) ^job-00-2
+3 Second Cycle of Speeches ([15:1] – [21:34]) ^job-00-3
+4 Third Cycle of Speeches ([22:1] – [27:21]) ^job-00-4
+5 The Poem on Wisdom ([28:1] – [28]) ^job-00-5
+6 Job’s Final Summary of His Cause ([29:1] – [31:37]) ^job-00-6
+7 Elihu’s Speeches ([32:1] – [37:24]) ^job-00-7
+8 The Lord and Job Meet ([38:1] – [42:6]) ^job-00-8
+9 Epilogue ([42:7] – [17]) ^job-00-9
 
 # Job – Chapter Index
 

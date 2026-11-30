@@ -20,105 +20,49 @@ description: Job, Chapter 14
 
 ## Chapter 14
 
-1 Man born of woman ^job-14-1
+1 Man born of woman<br>is short-lived and full of trouble, ^job-14-1
 
-is short-lived and full of trouble,
+2 Like a flower that springs up and fades,<br>swift as a shadow that does not abide. ^job-14-2
 
-2 Like a flower that springs up and fades, ^job-14-2
+3 Upon such a one will you set your eyes,<br>bringing me into judgment before you? ^job-14-3
 
-swift as a shadow that does not abide.
+4 Can anyone make the unclean clean?<br>No one can. ^job-14-4
 
-3 Upon such a one will you set your eyes, ^job-14-3
+5 Since his days are determined—<br>you know the number of his months;<br>you have fixed the limit which he cannot pass— ^job-14-5
 
-bringing me into judgment before you?
+6 Look away from him and let him be,<br>while, like a hireling, he completes his day. ^job-14-6
 
-4 Can anyone make the unclean clean? ^job-14-4
+7 For a tree there is hope;<br>if it is cut down, it will sprout again,<br>its tender shoots will not cease. ^job-14-7
 
-No one can.
+8 Even though its root grow old in the earth<br>and its stump die in the dust, ^job-14-8
 
-5 Since his days are determined— ^job-14-5
+9 Yet at the first whiff of water it sprouts<br>and puts forth branches like a young plant. ^job-14-9
 
-you know the number of his months;
+10 But when a man dies, all vigor leaves him;<br>when a mortal expires, where then is he? ^job-14-10
 
-you have fixed the limit which he cannot pass—
+11 As when the waters of a lake fail,<br>or a stream shrivels and dries up, ^job-14-11
 
-6 Look away from him and let him be, ^job-14-6
+12 So mortals lie down, never to rise.<br>Until the heavens are no more, they shall not awake,<br>nor be roused out of their sleep. ^job-14-12
 
-while, like a hireling, he completes his day.
+13 Oh, that you would hide me in Sheol,<br>shelter me till your wrath is past,<br>fix a time to remember me! ^job-14-13
 
-7 For a tree there is hope; ^job-14-7
+14 If a man were to die, and live again,<br>all the days of my drudgery I would wait<br>for my relief to come. ^job-14-14
 
-if it is cut down, it will sprout again,
+15 You would call, and I would answer you;<br>you would long for the work of your hands. ^job-14-15
 
-its tender shoots will not cease.
+16 Surely then you would count my steps,<br>and not keep watch for sin in me. ^job-14-16
 
-8 Even though its root grow old in the earth ^job-14-8
+17 My misdeeds would be sealed up in a pouch,<br>and you would cover over my guilt. ^job-14-17
 
-and its stump die in the dust,
+18 Mountains fall and crumble,<br>rocks move from their place, ^job-14-18
 
-9 Yet at the first whiff of water it sprouts ^job-14-9
+19 And water wears away stone,<br>and floods wash away the soil of the land—<br>so you destroy the hope of mortals! ^job-14-19
 
-and puts forth branches like a young plant.
+20 You prevail once for all against them and they pass on;<br>you dismiss them with changed appearance. ^job-14-20
 
-10 But when a man dies, all vigor leaves him; ^job-14-10
+21 If their children are honored, they are not aware of it;<br>or if disgraced, they do not know about them. ^job-14-21
 
-when a mortal expires, where then is he?
-
-11 As when the waters of a lake fail, ^job-14-11
-
-or a stream shrivels and dries up,
-
-12 So mortals lie down, never to rise. ^job-14-12
-
-Until the heavens are no more, they shall not awake,
-
-nor be roused out of their sleep.
-
-13 Oh, that you would hide me in Sheol, ^job-14-13
-
-shelter me till your wrath is past,
-
-fix a time to remember me!
-
-14 If a man were to die, and live again, ^job-14-14
-
-all the days of my drudgery I would wait
-
-for my relief to come.
-
-15 You would call, and I would answer you; ^job-14-15
-
-you would long for the work of your hands.
-
-16 Surely then you would count my steps, ^job-14-16
-
-and not keep watch for sin in me.
-
-17 My misdeeds would be sealed up in a pouch, ^job-14-17
-
-and you would cover over my guilt.
-
-18 Mountains fall and crumble, ^job-14-18
-
-rocks move from their place,
-
-19 And water wears away stone, ^job-14-19
-
-and floods wash away the soil of the land—
-
-so you destroy the hope of mortals!
-
-20 You prevail once for all against them and they pass on; ^job-14-20
-
-you dismiss them with changed appearance.
-
-21 If their children are honored, they are not aware of it; ^job-14-21
-
-or if disgraced, they do not know about them.
-
-22 Only for themselves, their pain; ^job-14-22
-
-only for themselves, their mourning.
+22 Only for themselves, their pain;<br>only for themselves, their mourning. ^job-14-22
 
 \* (14:1) The sorrowful lament of Job is that God should relent in view of the limited life of human beings. When compared to plant life, which dies but can revive, the death of human beings is final. Job’s wild and “unthinkable” wish in vv. [13] – [17] is a bold stroke of imagination and desire: if only in Sheol he were protected till God would remember him! Were he to live again (v. [14]), things would be different, but alas, God destroys “the hope of mortals” (v. [19]).
 

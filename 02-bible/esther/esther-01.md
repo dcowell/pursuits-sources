@@ -22,41 +22,41 @@ description: esther-chapter 1
 
 **Dream of Mordecai.**
 
-1a. In the second year of the reign of Ahasuerus the great, on the first day of Nisan, Mordecai, son of Jair, son of Shimei, son of Kish, of the tribe of Benjamin, had a dream. ^esther-01-1a
+1a. In the second year of the reign of Ahasuerus the great, on the first day of Nisan, Mordecai, son of Jair, son of Shimei, son of Kish, of the tribe of Benjamin, had a dream.
 
-1b. He was a Jew residing in the city of Susa, a prominent man who served at the king’s court, ^esther-01-1b
+1b. He was a Jew residing in the city of Susa, a prominent man who served at the king’s court,
 
-1c. and one of the captives whom Nebuchadnezzar, king of Babylon, had taken from Jerusalem with Jeconiah, king of Judah. ^esther-01-1c
+1c. and one of the captives whom Nebuchadnezzar, king of Babylon, had taken from Jerusalem with Jeconiah, king of Judah.
 
-1d. This was his dream. There was noise and tumult, thunder and earthquake—confusion upon the earth. ^esther-01-1d
+1d. This was his dream. There was noise and tumult, thunder and earthquake—confusion upon the earth.
 
-1e. Two great dragons advanced, both poised for combat. They uttered a mighty cry, ^esther-01-1e
+1e. Two great dragons advanced, both poised for combat. They uttered a mighty cry,
 
-1f. and at their cry every nation prepared for war, to fight against the nation of the just. ^esther-01-1f
+1f. and at their cry every nation prepared for war, to fight against the nation of the just.
 
-1g. It was a dark and gloomy day. Tribulation and distress, evil and great confusion, lay upon the earth. ^esther-01-1g
+1g. It was a dark and gloomy day. Tribulation and distress, evil and great confusion, lay upon the earth.
 
-1h. The whole nation of the just was shaken with fear at the evils to come upon them, and they expected to perish. ^esther-01-1h
+1h. The whole nation of the just was shaken with fear at the evils to come upon them, and they expected to perish.
 
-1i. Then they cried out to God, and from their crying there arose, as though from a tiny spring, a mighty river, a flood of water. ^esther-01-1i
+1i. Then they cried out to God, and from their crying there arose, as though from a tiny spring, a mighty river, a flood of water.
 
-1k. The light of the sun broke forth; the lowly were exalted and they devoured the boastful. ^esther-01-1k
+1k. The light of the sun broke forth; the lowly were exalted and they devoured the boastful.
 
-1l. Having seen this dream and what God intended to do, Mordecai awoke. He kept it in mind, and tried in every way, until night, to understand its meaning. ^esther-01-1l
+1l. Having seen this dream and what God intended to do, Mordecai awoke. He kept it in mind, and tried in every way, until night, to understand its meaning.
 
 **Mordecai Thwarts an Assassination.**
 
-1m. Mordecai lodged in the courtyard with Bigthan and Teresh, two eunuchs of the king who guarded the courtyard. ^esther-01-1m
+1m. Mordecai lodged in the courtyard with Bigthan and Teresh, two eunuchs of the king who guarded the courtyard.
 
-1n. He overheard them plotting, investigated their plans, and discovered that they were preparing to assassinate King Ahasuerus. So he informed the king about them. ^esther-01-1n
+1n. He overheard them plotting, investigated their plans, and discovered that they were preparing to assassinate King Ahasuerus. So he informed the king about them.
 
-1o. The king had the two eunuchs questioned and, upon their confession, put to death. ^esther-01-1o
+1o. The king had the two eunuchs questioned and, upon their confession, put to death.
 
-1p. Then the king had these things recorded; Mordecai, too, put them into writing. ^esther-01-1p
+1p. Then the king had these things recorded; Mordecai, too, put them into writing.
 
-1q. The king also appointed Mordecai to serve at the court, and rewarded him for his actions. ^esther-01-1q
+1q. The king also appointed Mordecai to serve at the court, and rewarded him for his actions.
 
-1r. Haman, however, son of Hammedatha, a Bougean, who was held in high honor by the king, sought to harm Mordecai and his people because of the two eunuchs of the king. ^esther-01-1r
+1r. Haman, however, son of Hammedatha, a Bougean, who was held in high honor by the king, sought to harm Mordecai and his people because of the two eunuchs of the king.
 
 \* (1:1a) The genealogy of Mordecai is designed to reflect opposition to Israel’s enemy Haman, an Agagite (v. [17]). In [1 Sm 15:1] – [9], Saul (whose father’s name was Kish, of the tribe of Benjamin) conquered Agag the Amalekite.
 

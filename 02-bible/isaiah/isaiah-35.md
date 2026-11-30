@@ -22,85 +22,25 @@ description: Isaiah, Chapter 35
 
 ### Israel’s Deliverance
 
-1 The wilderness and the parched land will exult; ^isaiah-35-1
+1 The wilderness and the parched land will exult;<br>the Arabah will rejoice and bloom; ^isaiah-35-1
 
-the Arabah will rejoice and bloom;
+2 Like the crocus it shall bloom abundantly,<br>and rejoice with joyful song.<br>The glory of Lebanon will be given to it,<br>the splendor of Carmel and Sharon;<br>They will see the glory of the LORD,<br>the splendor of our God. ^isaiah-35-2
 
-2 Like the crocus it shall bloom abundantly, ^isaiah-35-2
+3 Strengthen hands that are feeble,<br>make firm knees that are weak, ^isaiah-35-3
 
-and rejoice with joyful song.
+4 Say to the fearful of heart:<br>Be strong, do not fear!<br>Here is your God,<br>he comes with vindication;<br>With divine recompense<br>he comes to save you. ^isaiah-35-4
 
-The glory of Lebanon will be given to it,
+5 Then the eyes of the blind shall see,<br>and the ears of the deaf be opened; ^isaiah-35-5
 
-the splendor of Carmel and Sharon;
+6 Then the lame shall leap like a stag,<br>and the mute tongue sing for joy.<br>For waters will burst forth in the wilderness,<br>and streams in the Arabah. ^isaiah-35-6
 
-They will see the glory of the LORD,
+7 The burning sands will become pools,<br>and the thirsty ground, springs of water;<br>The abode where jackals crouch<br>will be a marsh for the reed and papyrus. ^isaiah-35-7
 
-the splendor of our God.
+8 A highway will be there,<br>called the holy way;<br>No one unclean may pass over it,<br>but it will be for his people;<br>no traveler, not even fools, shall go astray on it. ^isaiah-35-8
 
-3 Strengthen hands that are feeble, ^isaiah-35-3
+9 No lion shall be there,<br>nor any beast of prey approach,<br>nor be found.<br>But there the redeemed shall walk, ^isaiah-35-9
 
-make firm knees that are weak,
-
-4 Say to the fearful of heart: ^isaiah-35-4
-
-Be strong, do not fear!
-
-Here is your God,
-
-he comes with vindication;
-
-With divine recompense
-
-he comes to save you.
-
-5 Then the eyes of the blind shall see, ^isaiah-35-5
-
-and the ears of the deaf be opened;
-
-6 Then the lame shall leap like a stag, ^isaiah-35-6
-
-and the mute tongue sing for joy.
-
-For waters will burst forth in the wilderness,
-
-and streams in the Arabah.
-
-7 The burning sands will become pools, ^isaiah-35-7
-
-and the thirsty ground, springs of water;
-
-The abode where jackals crouch
-
-will be a marsh for the reed and papyrus.
-
-8 A highway will be there, ^isaiah-35-8
-
-called the holy way;
-
-No one unclean may pass over it,
-
-but it will be for his people;
-
-no traveler, not even fools, shall go astray on it.
-
-9 No lion shall be there, ^isaiah-35-9
-
-nor any beast of prey approach,
-
-nor be found.
-
-But there the redeemed shall walk,
-
-10 And the ransomed of the LORD shall return, ^isaiah-35-10
-
-and enter Zion singing,
-
-crowned with everlasting joy;
-
-They meet with joy and gladness,
-
-sorrow and mourning flee away.
+10 And the ransomed of the LORD shall return,<br>and enter Zion singing,<br>crowned with everlasting joy;<br>They meet with joy and gladness,<br>sorrow and mourning flee away. ^isaiah-35-10
 
 \* (35:1] – [10) This chapter contains a number of themes similar to those in Deutero-Isaiah (chaps. [40] – [55]), for example, the blossoming of the wilderness (vv. [1] – [2]; cf. [41:18] – [19]), which is now well-irrigated (v. [7]; cf. [43:19] – [20]); sight to the blind (vv. [5] – [6]; cf. [42:7], [16]); a highway in the wilderness (v. [8]; cf. [41:3]); and the return of the redeemed/ransomed to Zion (vv. [9] – [10]; cf. [51:11]). Nevertheless, it forms a unit with chap. [34] (see note on [34:1] – [35:10]) and reflects, along with that chapter, themes found in chaps. [1] – [33].
 

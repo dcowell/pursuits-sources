@@ -22,109 +22,33 @@ description: Hosea, Chapter 8
 
 ### Corruption of Cult, Domestic and Foreign Politics
 
-1 Put the trumpet to your lips! ^hosea-08-1
+1 Put the trumpet to your lips!<br>One like an eagle is over the house of the LORD!<br>Because they have violated my covenant,<br>and rebelled against my law, ^hosea-08-1
 
-One like an eagle is over the house of the LORD!
+2 They cry out to me,<br>“My God! We know you!” ^hosea-08-2
 
-Because they have violated my covenant,
+3 But Israel has rejected what is good;<br>the enemy shall pursue him. ^hosea-08-3
 
-and rebelled against my law,
+4 They made kings, but not by my authority;<br>they established princes, but without my knowledge.<br>With their silver and gold<br>they made idols for themselves,<br>to their own destruction. ^hosea-08-4
 
-2 They cry out to me, ^hosea-08-2
+5 He has rejected your calf, Samaria!<br>My wrath is kindled against them;<br>How long will they be incapable of innocence<br>in Israel? ^hosea-08-5
 
-“My God! We know you!”
+6 An artisan made it,<br>it is no god at all.<br>The calf of Samaria<br>will be dashed to pieces. ^hosea-08-6
 
-3 But Israel has rejected what is good; ^hosea-08-3
+7 When they sow the wind,<br>they will reap the whirlwind;<br>The stalk of grain that forms no head<br>can yield no flour;<br>Even if it could,<br>strangers would swallow it. ^hosea-08-7
 
-the enemy shall pursue him.
+8 Israel is swallowed up;<br>now they are among the nations,<br>like a useless vessel. ^hosea-08-8
 
-4 They made kings, but not by my authority; ^hosea-08-4
+9 For they went up to Assyria—<br>a wild ass off on its own—<br>Ephraim bargained for lovers. ^hosea-08-9
 
-they established princes, but without my knowledge.
+10 Even though they bargain with the nations,<br>I will now gather them together;<br>They will soon succumb<br>under the burden of king and princes. ^hosea-08-10
 
-With their silver and gold
+11 When Ephraim made many altars to expiate sin,<br>they became altars for sinning. ^hosea-08-11
 
-they made idols for themselves,
+12 Though I write for him my many instructions,<br>they are considered like a stranger’s. ^hosea-08-12
 
-to their own destruction.
+13 They love sacrifice,<br>they sacrifice meat and eat it,<br>but the LORD is not pleased with them.<br>Now he will remember their guilt<br>and punish their sins;<br>they shall return to Egypt. ^hosea-08-13
 
-5 He has rejected your calf, Samaria! ^hosea-08-5
-
-My wrath is kindled against them;
-
-How long will they be incapable of innocence
-
-in Israel?
-
-6 An artisan made it, ^hosea-08-6
-
-it is no god at all.
-
-The calf of Samaria
-
-will be dashed to pieces.
-
-7 When they sow the wind, ^hosea-08-7
-
-they will reap the whirlwind;
-
-The stalk of grain that forms no head
-
-can yield no flour;
-
-Even if it could,
-
-strangers would swallow it.
-
-8 Israel is swallowed up; ^hosea-08-8
-
-now they are among the nations,
-
-like a useless vessel.
-
-9 For they went up to Assyria— ^hosea-08-9
-
-a wild ass off on its own—
-
-Ephraim bargained for lovers.
-
-10 Even though they bargain with the nations, ^hosea-08-10
-
-I will now gather them together;
-
-They will soon succumb
-
-under the burden of king and princes.
-
-11 When Ephraim made many altars to expiate sin, ^hosea-08-11
-
-they became altars for sinning.
-
-12 Though I write for him my many instructions, ^hosea-08-12
-
-they are considered like a stranger’s.
-
-13 They love sacrifice, ^hosea-08-13
-
-they sacrifice meat and eat it,
-
-but the LORD is not pleased with them.
-
-Now he will remember their guilt
-
-and punish their sins;
-
-they shall return to Egypt.
-
-14 Israel has forgotten his maker ^hosea-08-14
-
-and has built palaces.
-
-Judah, too, has fortified many cities,
-
-but I will send fire upon his cities,
-
-to devour their strongholds.
+14 Israel has forgotten his maker<br>and has built palaces.<br>Judah, too, has fortified many cities,<br>but I will send fire upon his cities,<br>to devour their strongholds. ^hosea-08-14
 
 \* (8:1) Eagle: perhaps an image for Tiglath-pileser III of Assyria, who overran the land of Israel in 733 B.C. ([Jer 48:40]; [49:22]; [[ezekiel-17|Ez 17]]:3).
 

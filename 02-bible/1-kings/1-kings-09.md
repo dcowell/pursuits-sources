@@ -72,9 +72,7 @@ description: 1 Kings, Chapter 9
 
 24 As soon as Pharaoh’s daughter went up from the City of David to her house, which he had built for her, Solomon built Millo. ^1-kings-09-24
 
-25 Three times a year Solomon used to offer burnt offerings and communion offerings on the altar which he had built to the LORD, and to burn incense before the LORD. ^1-kings-09-25
-
-Thus he completed the temple.
+25 Three times a year Solomon used to offer burnt offerings and communion offerings on the altar which he had built to the LORD, and to burn incense before the LORD.<br>Thus he completed the temple. ^1-kings-09-25
 
 **Solomon’s Gifts.**
 

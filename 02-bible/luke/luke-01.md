@@ -120,43 +120,25 @@ description: Luke, Chapter 1
 
 **The Canticle of Mary.**
 
-46 And Mary said: ^luke-01-46
-
-“My soul proclaims the greatness of the Lord;
+46 And Mary said:<br>“My soul proclaims the greatness of the Lord; ^luke-01-46
 
 47 my spirit rejoices in God my savior. ^luke-01-47
 
-48 For he has looked upon his handmaid’s lowliness; ^luke-01-48
+48 For he has looked upon his handmaid’s lowliness;<br>behold, from now on will all ages call me blessed. ^luke-01-48
 
-behold, from now on will all ages call me blessed.
+49 The Mighty One has done great things for me,<br>and holy is his name. ^luke-01-49
 
-49 The Mighty One has done great things for me, ^luke-01-49
+50 His mercy is from age to age<br>to those who fear him. ^luke-01-50
 
-and holy is his name.
+51 He has shown might with his arm,<br>dispersed the arrogant of mind and heart. ^luke-01-51
 
-50 His mercy is from age to age ^luke-01-50
+52 He has thrown down the rulers from their thrones<br>but lifted up the lowly. ^luke-01-52
 
-to those who fear him.
+53 The hungry he has filled with good things;<br>the rich he has sent away empty. ^luke-01-53
 
-51 He has shown might with his arm, ^luke-01-51
+54 He has helped Israel his servant,<br>remembering his mercy, ^luke-01-54
 
-dispersed the arrogant of mind and heart.
-
-52 He has thrown down the rulers from their thrones ^luke-01-52
-
-but lifted up the lowly.
-
-53 The hungry he has filled with good things; ^luke-01-53
-
-the rich he has sent away empty.
-
-54 He has helped Israel his servant, ^luke-01-54
-
-remembering his mercy,
-
-55 according to his promise to our fathers, ^luke-01-55
-
-to [[abraham|Abraham]] and to his descendants forever.”
+55 according to his promise to our fathers,<br>to [[abraham|Abraham]] and to his descendants forever.” ^luke-01-55
 
 56 Mary remained with her about three months and then returned to her home. ^luke-01-56
 
@@ -186,49 +168,29 @@ to [[abraham|Abraham]] and to his descendants forever.”
 
 67 Then Zechariah his father, filled with the holy Spirit, prophesied, saying: ^luke-01-67
 
-68 “Blessed be the Lord, the God of Israel, ^luke-01-68
+68 “Blessed be the Lord, the God of Israel,<br>for he has visited and brought redemption to his people. ^luke-01-68
 
-for he has visited and brought redemption to his people.
-
-69 He has raised up a horn for our salvation ^luke-01-69
-
-within the house of David his servant,
+69 He has raised up a horn for our salvation<br>within the house of David his servant, ^luke-01-69
 
 70 even as he promised through the mouth of his holy prophets from of old: ^luke-01-70
 
 71 salvation from our enemies and from the hand of all who hate us, ^luke-01-71
 
-72 to show mercy to our fathers ^luke-01-72
+72 to show mercy to our fathers<br>and to be mindful of his holy covenant ^luke-01-72
 
-and to be mindful of his holy covenant
+73 and of the oath he swore to [[abraham|Abraham]] our father,<br>and to grant us that, ^luke-01-73
 
-73 and of the oath he swore to [[abraham|Abraham]] our father, ^luke-01-73
+74 rescued from the hand of enemies,<br>without fear we might worship him ^luke-01-74
 
-and to grant us that,
+75 in holiness and righteousness<br>before him all our days. ^luke-01-75
 
-74 rescued from the hand of enemies, ^luke-01-74
+76 And you, child, will be called prophet of the Most High,<br>for you will go before the Lord to prepare his ways, ^luke-01-76
 
-without fear we might worship him
+77 to give his people knowledge of salvation<br>through the forgiveness of their sins, ^luke-01-77
 
-75 in holiness and righteousness ^luke-01-75
+78 because of the tender mercy of our God<br>by which the daybreak from on high will visit us ^luke-01-78
 
-before him all our days.
-
-76 And you, child, will be called prophet of the Most High, ^luke-01-76
-
-for you will go before the Lord to prepare his ways,
-
-77 to give his people knowledge of salvation ^luke-01-77
-
-through the forgiveness of their sins,
-
-78 because of the tender mercy of our God ^luke-01-78
-
-by which the daybreak from on high will visit us
-
-79 to shine on those who sit in darkness and death’s shadow, ^luke-01-79
-
-to guide our feet into the path of peace.”
+79 to shine on those who sit in darkness and death’s shadow,<br>to guide our feet into the path of peace.” ^luke-01-79
 
 80 The child grew and became strong in spirit, and he was in the desert until the day of his manifestation to Israel. ^luke-01-80
 

@@ -22,101 +22,45 @@ description: sirach-chapter 9
 
 ### Advice Concerning Women
 
-1 Do not be jealous of the wife of your bosom, ^sirach-09-1
+1 Do not be jealous of the wife of your bosom,<br>lest you teach her to do evil against you. ^sirach-09-1
 
-lest you teach her to do evil against you.
+2 Do not give a woman power over you<br>to trample on your dignity. ^sirach-09-2
 
-2 Do not give a woman power over you ^sirach-09-2
+3 Do not go near a strange woman,<br>lest you fall into her snares. ^sirach-09-3
 
-to trample on your dignity.
+4 Do not dally with a singer,<br>lest you be captivated by her charms. ^sirach-09-4
 
-3 Do not go near a strange woman, ^sirach-09-3
+5 Do not entertain any thoughts about a virgin,<br>lest you be enmeshed in damages for her. ^sirach-09-5
 
-lest you fall into her snares.
+6 Do not give yourself to a prostitute<br>lest you lose your inheritance. ^sirach-09-6
 
-4 Do not dally with a singer, ^sirach-09-4
+7 Do not look around the streets of the city<br>or wander through its squares. ^sirach-09-7
 
-lest you be captivated by her charms.
+8 Avert your eyes from a shapely woman;<br>do not gaze upon beauty that is not yours;<br>Through woman’s beauty many have been ruined,<br>for love of it burns like fire. ^sirach-09-8
 
-5 Do not entertain any thoughts about a virgin, ^sirach-09-5
-
-lest you be enmeshed in damages for her.
-
-6 Do not give yourself to a prostitute ^sirach-09-6
-
-lest you lose your inheritance.
-
-7 Do not look around the streets of the city ^sirach-09-7
-
-or wander through its squares.
-
-8 Avert your eyes from a shapely woman; ^sirach-09-8
-
-do not gaze upon beauty that is not yours;
-
-Through woman’s beauty many have been ruined,
-
-for love of it burns like fire.
-
-9 Never recline at table with a married woman, ^sirach-09-9
-
-or drink intoxicants with her,
-
-Lest your heart be drawn to her
-
-and you go down in blood to the grave.
+9 Never recline at table with a married woman,<br>or drink intoxicants with her,<br>Lest your heart be drawn to her<br>and you go down in blood to the grave. ^sirach-09-9
 
 ### Choice of Friends
 
-10 Do not abandon old friends; ^sirach-09-10
+10 Do not abandon old friends;<br>new ones cannot equal them.<br>A new friend is like new wine—<br>when it has aged, you drink it with pleasure. ^sirach-09-10
 
-new ones cannot equal them.
+11 Do not envy the wicked<br>for you do not know when their day will come. ^sirach-09-11
 
-A new friend is like new wine—
+12 Do not delight in the pleasures of the ungodly;<br>remember, they will not die unpunished. ^sirach-09-12
 
-when it has aged, you drink it with pleasure.
+13 Keep away from those who have power to kill,<br>and you will not be filled with the dread of death.<br>But if you come near them, do not offend them,<br>lest they take away your life.<br>Know that you are stepping among snares<br>and walking over a net. ^sirach-09-13
 
-11 Do not envy the wicked ^sirach-09-11
+14 As best you can, answer your neighbor,<br>and associate with the wise. ^sirach-09-14
 
-for you do not know when their day will come.
+15 With the learned exchange ideas;<br>and let all your conversation be about the law of the Most High. ^sirach-09-15
 
-12 Do not delight in the pleasures of the ungodly; ^sirach-09-12
-
-remember, they will not die unpunished.
-
-13 Keep away from those who have power to kill, ^sirach-09-13
-
-and you will not be filled with the dread of death.
-
-But if you come near them, do not offend them,
-
-lest they take away your life.
-
-Know that you are stepping among snares
-
-and walking over a net.
-
-14 As best you can, answer your neighbor, ^sirach-09-14
-
-and associate with the wise.
-
-15 With the learned exchange ideas; ^sirach-09-15
-
-and let all your conversation be about the law of the Most High.
-
-16 Take the righteous for your table companions; ^sirach-09-16
-
-and let your glory be in the fear of God.
+16 Take the righteous for your table companions;<br>and let your glory be in the fear of God. ^sirach-09-16
 
 ### Concerning Rulers
 
-17 Work by skilled hands will earn praise; ^sirach-09-17
+17 Work by skilled hands will earn praise;<br>but the people’s leader is proved wise by his words. ^sirach-09-17
 
-but the people’s leader is proved wise by his words.
-
-18 Loud mouths are feared in their city, ^sirach-09-18
-
-and whoever is reckless in speech is hated.
+18 Loud mouths are feared in their city,<br>and whoever is reckless in speech is hated. ^sirach-09-18
 
 \* (9:1] – [9) Ben Sira writes about women only from the androcentric viewpoint of his culture. Cf. [25:13] – [26:27].
 

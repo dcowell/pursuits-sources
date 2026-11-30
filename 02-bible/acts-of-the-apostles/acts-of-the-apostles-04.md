@@ -72,17 +72,9 @@ description: Acts of the Apostles, Chapter 4
 
 24 And when they heard it, they raised their voices to God with one accord and said, “Sovereign Lord, maker of heaven and earth and the sea and all that is in them, ^acts-of-the-apostles-04-24
 
-25 you said by the holy Spirit through the mouth of our father David, your servant: ^acts-of-the-apostles-04-25
+25 you said by the holy Spirit through the mouth of our father David, your servant:<br>‘Why did the Gentiles rage<br>and the peoples entertain folly? ^acts-of-the-apostles-04-25
 
-‘Why did the Gentiles rage
-
-and the peoples entertain folly?
-
-26 The kings of the earth took their stand ^acts-of-the-apostles-04-26
-
-and the princes gathered together
-
-against the Lord and against his anointed.’
+26 The kings of the earth took their stand<br>and the princes gathered together<br>against the Lord and against his anointed.’ ^acts-of-the-apostles-04-26
 
 27 Indeed they gathered in this city against your holy servant Jesus whom you anointed, Herod and Pontius Pilate, together with the Gentiles and the peoples of Israel, ^acts-of-the-apostles-04-27
 

@@ -20,87 +20,47 @@ description: sirach-chapter 15
 
 ## Chapter 15
 
-1 Whoever fears the LORD will do this; ^sirach-15-1
+1 Whoever fears the LORD will do this;<br>whoever is practiced in the Law will come to Wisdom. ^sirach-15-1
 
-whoever is practiced in the Law will come to Wisdom.
+2 She will meet him like a mother;<br>like a young bride she will receive him, ^sirach-15-2
 
-2 She will meet him like a mother; ^sirach-15-2
+3 She will feed him with the bread of learning,<br>and give him the water of understanding to drink. ^sirach-15-3
 
-like a young bride she will receive him,
+4 He will lean upon her and not fall;<br>he will trust in her and not be put to shame. ^sirach-15-4
 
-3 She will feed him with the bread of learning, ^sirach-15-3
+5 She will exalt him above his neighbors,<br>and in the assembly she will make him eloquent. ^sirach-15-5
 
-and give him the water of understanding to drink.
+6 Joy and gladness he will find,<br>and an everlasting name he will inherit. ^sirach-15-6
 
-4 He will lean upon her and not fall; ^sirach-15-4
+7 The worthless will not attain her,<br>and the haughty will not behold her. ^sirach-15-7
 
-he will trust in her and not be put to shame.
+8 She is far from the impious;<br>liars never think of her. ^sirach-15-8
 
-5 She will exalt him above his neighbors, ^sirach-15-5
+9 Praise is unseemly on the lips of sinners,<br>for it has not been allotted to them by God. ^sirach-15-9
 
-and in the assembly she will make him eloquent.
-
-6 Joy and gladness he will find, ^sirach-15-6
-
-and an everlasting name he will inherit.
-
-7 The worthless will not attain her, ^sirach-15-7
-
-and the haughty will not behold her.
-
-8 She is far from the impious; ^sirach-15-8
-
-liars never think of her.
-
-9 Praise is unseemly on the lips of sinners, ^sirach-15-9
-
-for it has not been allotted to them by God.
-
-10 But praise is uttered by the mouth of the wise, ^sirach-15-10
-
-and its rightful owner teaches it.
+10 But praise is uttered by the mouth of the wise,<br>and its rightful owner teaches it. ^sirach-15-10
 
 ### Free Will
 
-11 Do not say: “It was God’s doing that I fell away,” ^sirach-15-11
+11 Do not say: “It was God’s doing that I fell away,”<br>for what he hates he does not do. ^sirach-15-11
 
-for what he hates he does not do.
+12 Do not say: “He himself has led me astray,”<br>for he has no need of the wicked. ^sirach-15-12
 
-12 Do not say: “He himself has led me astray,” ^sirach-15-12
+13 Abominable wickedness the LORD hates<br>and he does not let it happen to those who fear him. ^sirach-15-13
 
-for he has no need of the wicked.
+14 God in the beginning created human beings<br>and made them subject to their own free choice. ^sirach-15-14
 
-13 Abominable wickedness the LORD hates ^sirach-15-13
+15 If you choose, you can keep the commandments;<br>loyalty is doing the will of God. ^sirach-15-15
 
-and he does not let it happen to those who fear him.
+16 Set before you are fire and water;<br>to whatever you choose, stretch out your hand. ^sirach-15-16
 
-14 God in the beginning created human beings ^sirach-15-14
+17 Before everyone are life and death,<br>whichever they choose will be given them. ^sirach-15-17
 
-and made them subject to their own free choice.
+18 Immense is the wisdom of the LORD;<br>mighty in power, he sees all things. ^sirach-15-18
 
-15 If you choose, you can keep the commandments; ^sirach-15-15
+19 The eyes of God behold his works,<br>and he understands every human deed. ^sirach-15-19
 
-loyalty is doing the will of God.
-
-16 Set before you are fire and water; ^sirach-15-16
-
-to whatever you choose, stretch out your hand.
-
-17 Before everyone are life and death, ^sirach-15-17
-
-whichever they choose will be given them.
-
-18 Immense is the wisdom of the LORD; ^sirach-15-18
-
-mighty in power, he sees all things.
-
-19 The eyes of God behold his works, ^sirach-15-19
-
-and he understands every human deed.
-
-20 He never commands anyone to sin, ^sirach-15-20
-
-nor shows leniency toward deceivers.
+20 He never commands anyone to sin,<br>nor shows leniency toward deceivers. ^sirach-15-20
 
 \* (15:3] – [6) In this role reversal Woman Wisdom teaches, nourishes, supports, and protects the vulnerable man. For similar imagery cf. [Prv 8:4] – [21], [34] – [35]; [9:1] – [5]; [31:10] – [31].
 

@@ -26,13 +26,7 @@ description: Leviticus, Chapter 10
 
 2 Fire therefore came forth from the LORD’s presence and consumed them, so that they died in the LORD’s presence. ^leviticus-10-2
 
-3 Moses then said to Aaron, “This is as the LORD said: ^leviticus-10-3
-
-Through those near to me I will be sanctified;
-
-in the sight of all the people I will obtain glory.”
-
-But Aaron said nothing.
+3 Moses then said to Aaron, “This is as the LORD said:<br>Through those near to me I will be sanctified;<br>in the sight of all the people I will obtain glory.”<br>But Aaron said nothing. ^leviticus-10-3
 
 4 Then Moses summoned Mishael and Elzaphan, the sons of Aaron’s uncle Uzziel, with the order, “Come, carry your kinsmen from before the sanctuary to a place outside the camp.” ^leviticus-10-4
 

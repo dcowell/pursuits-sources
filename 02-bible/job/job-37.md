@@ -20,109 +20,53 @@ description: Job, Chapter 37
 
 ## Chapter 37
 
-1 At this my heart trembles ^job-37-1
+1 At this my heart trembles<br>and leaps out of its place. ^job-37-1
 
-and leaps out of its place.
+2 Listen to his angry voice<br>and the rumble that comes forth from his mouth! ^job-37-2
 
-2 Listen to his angry voice ^job-37-2
+3 Everywhere under the heavens he sends it,<br>with his light, to the ends of the earth. ^job-37-3
 
-and the rumble that comes forth from his mouth!
+4 Again his voice roars,<br>his majestic voice thunders;<br>he does not restrain them when his voice is heard. ^job-37-4
 
-3 Everywhere under the heavens he sends it, ^job-37-3
+5 God thunders forth marvels with his voice;<br>he does great things beyond our knowing. ^job-37-5
 
-with his light, to the ends of the earth.
+6 He says to the snow, “Fall to the earth”;<br>likewise to his heavy, drenching rain. ^job-37-6
 
-4 Again his voice roars, ^job-37-4
+7 He shuts up all humankind indoors,<br>so that all people may know his work. ^job-37-7
 
-his majestic voice thunders;
+8 The wild beasts take to cover<br>and remain quiet in their dens. ^job-37-8
 
-he does not restrain them when his voice is heard.
+9 Out of its chamber the tempest comes forth;<br>from the north winds, the cold. ^job-37-9
 
-5 God thunders forth marvels with his voice; ^job-37-5
+10 With his breath God brings the frost,<br>and the broad waters congeal. ^job-37-10
 
-he does great things beyond our knowing.
+11 The clouds too are laden with moisture,<br>the storm-cloud scatters its light. ^job-37-11
 
-6 He says to the snow, “Fall to the earth”; ^job-37-6
+12 He it is who changes their rounds, according to his plans,<br>to do all that he commands them<br>across the inhabited world. ^job-37-12
 
-likewise to his heavy, drenching rain.
+13 Whether for punishment or mercy,<br>he makes it happen. ^job-37-13
 
-7 He shuts up all humankind indoors, ^job-37-7
+14 Listen to this, Job!<br>Stand and consider the marvels of God! ^job-37-14
 
-so that all people may know his work.
+15 Do you know how God lays his command upon them,<br>and makes the light shine forth from his clouds? ^job-37-15
 
-8 The wild beasts take to cover ^job-37-8
+16 Do you know how the clouds are banked,<br>the marvels of him who is perfect in knowledge? ^job-37-16
 
-and remain quiet in their dens.
+17 You, who swelter in your clothes<br>when calm lies over the land from the south, ^job-37-17
 
-9 Out of its chamber the tempest comes forth; ^job-37-9
+18 Can you with him spread out the firmament of the skies,<br>hard as a molten mirror? ^job-37-18
 
-from the north winds, the cold.
+19 Teach us then what we shall say to him;<br>we cannot, for the darkness, make our plea. ^job-37-19
 
-10 With his breath God brings the frost, ^job-37-10
+20 Will he be told about it when I speak?<br>Can anyone talk when he is being destroyed? ^job-37-20
 
-and the broad waters congeal.
+21 Rather, it is as the light that cannot be seen<br>while it is obscured by the clouds,<br>till the wind comes by and sweeps them away. ^job-37-21
 
-11 The clouds too are laden with moisture, ^job-37-11
+22 From Zaphon the golden splendor comes,<br>surrounding God’s awesome majesty! ^job-37-22
 
-the storm-cloud scatters its light.
+23 The Almighty! We cannot find him,<br>preeminent in power and judgment,<br>abundant in justice, who never oppresses. ^job-37-23
 
-12 He it is who changes their rounds, according to his plans, ^job-37-12
-
-to do all that he commands them
-
-across the inhabited world.
-
-13 Whether for punishment or mercy, ^job-37-13
-
-he makes it happen.
-
-14 Listen to this, Job! ^job-37-14
-
-Stand and consider the marvels of God!
-
-15 Do you know how God lays his command upon them, ^job-37-15
-
-and makes the light shine forth from his clouds?
-
-16 Do you know how the clouds are banked, ^job-37-16
-
-the marvels of him who is perfect in knowledge?
-
-17 You, who swelter in your clothes ^job-37-17
-
-when calm lies over the land from the south,
-
-18 Can you with him spread out the firmament of the skies, ^job-37-18
-
-hard as a molten mirror?
-
-19 Teach us then what we shall say to him; ^job-37-19
-
-we cannot, for the darkness, make our plea.
-
-20 Will he be told about it when I speak? ^job-37-20
-
-Can anyone talk when he is being destroyed?
-
-21 Rather, it is as the light that cannot be seen ^job-37-21
-
-while it is obscured by the clouds,
-
-till the wind comes by and sweeps them away.
-
-22 From Zaphon the golden splendor comes, ^job-37-22
-
-surrounding God’s awesome majesty!
-
-23 The Almighty! We cannot find him, ^job-37-23
-
-preeminent in power and judgment,
-
-abundant in justice, who never oppresses.
-
-24 Therefore people fear him; ^job-37-24
-
-none can see him, however wise their hearts.
+24 Therefore people fear him;<br>none can see him, however wise their hearts. ^job-37-24
 
 \* (37:2) Voice: the thunder.
 

@@ -24,155 +24,39 @@ description: Zephaniah, Chapter 1
 
 ### I. the Day of the Lord: Judgment on Judah
 
-2 I will completely sweep away all things ^zephaniah-01-2
+2 I will completely sweep away all things<br>from the face of the land—oracle of the LORD. ^zephaniah-01-2
 
-from the face of the land—oracle of the LORD.
+3 I will sweep away human being and beast alike,<br>I will sweep away the birds of the sky,<br>and the fish of the sea.<br>I will make the wicked stumble;<br>I will eliminate the people<br>from the face of the land—oracle of the LORD. ^zephaniah-01-3
 
-3 I will sweep away human being and beast alike, ^zephaniah-01-3
+4 I will stretch out my hand against Judah,<br>and against all the inhabitants of Jerusalem;<br>I will eliminate from this place<br>the last vestige of Baal,<br>the name of the idolatrous priests. ^zephaniah-01-4
 
-I will sweep away the birds of the sky,
+5 And those who bow down on the roofs<br>to the host of heaven,<br>And those who bow down to the LORD<br>but swear by Milcom; ^zephaniah-01-5
 
-and the fish of the sea.
+6 And those who have turned away from the LORD,<br>and those who have not sought the LORD,<br>who have not inquired of him. ^zephaniah-01-6
 
-I will make the wicked stumble;
+7 Silence in the presence of the Lord G OD!<br>for near is the day of the LORD,<br>Yes, the LORD has prepared a sacrifice,<br>he has consecrated his guests. ^zephaniah-01-7
 
-I will eliminate the people
+8 On the day of the LORD’s sacrifice<br>I will punish the officials and the king’s sons,<br>and all who dress in foreign apparel. ^zephaniah-01-8
 
-from the face of the land—oracle of the LORD.
+9 I will punish, on that day,<br>all who leap over the threshold,<br>Who fill the house of their master<br>with violence and deceit. ^zephaniah-01-9
 
-4 I will stretch out my hand against Judah, ^zephaniah-01-4
+10 On that day—oracle of the LORD —<br>A cry will be heard from the Fish Gate,<br>a wail from the Second Quarter,<br>loud crashing from the hills. ^zephaniah-01-10
 
-and against all the inhabitants of Jerusalem;
+11 Wail, O inhabitants of Maktesh!<br>for all the merchants are destroyed,<br>all who weigh out silver, done away with. ^zephaniah-01-11
 
-I will eliminate from this place
+12 At that time,<br>I will search Jerusalem with lamps,<br>I will punish the people<br>who settle like dregs in wine,<br>Who say in their hearts,<br>“The Lord will not do good,<br>nor will he do harm.” ^zephaniah-01-12
 
-the last vestige of Baal,
+13 Their wealth shall be given to plunder<br>and their houses to devastation;<br>They will build houses,<br>but not dwell in them;<br>They will plant vineyards,<br>but not drink their wine. ^zephaniah-01-13
 
-the name of the idolatrous priests.
+14 Near is the great day of the LORD,<br>near and very swiftly coming.<br>The sound of the day of the LORD! Piercing—<br>there a warrior shrieks! ^zephaniah-01-14
 
-5 And those who bow down on the roofs ^zephaniah-01-5
+15 A day of wrath is that day,<br>a day of distress and anguish,<br>a day of ruin and desolation,<br>A day of darkness and gloom,<br>a day of thick black clouds, ^zephaniah-01-15
 
-to the host of heaven,
+16 A day of trumpet blasts and battle cries<br>against fortified cities,<br>against lofty battlements. ^zephaniah-01-16
 
-And those who bow down to the LORD
+17 I will hem the people in<br>till they walk like the blind,<br>because they have sinned against the LORD;<br>And their blood shall be poured out like dust,<br>and their bowels like dung. ^zephaniah-01-17
 
-but swear by Milcom;
-
-6 And those who have turned away from the LORD, ^zephaniah-01-6
-
-and those who have not sought the LORD,
-
-who have not inquired of him.
-
-7 Silence in the presence of the Lord G OD! ^zephaniah-01-7
-
-for near is the day of the LORD,
-
-Yes, the LORD has prepared a sacrifice,
-
-he has consecrated his guests.
-
-8 On the day of the LORD’s sacrifice ^zephaniah-01-8
-
-I will punish the officials and the king’s sons,
-
-and all who dress in foreign apparel.
-
-9 I will punish, on that day, ^zephaniah-01-9
-
-all who leap over the threshold,
-
-Who fill the house of their master
-
-with violence and deceit.
-
-10 On that day—oracle of the LORD — ^zephaniah-01-10
-
-A cry will be heard from the Fish Gate,
-
-a wail from the Second Quarter,
-
-loud crashing from the hills.
-
-11 Wail, O inhabitants of Maktesh! ^zephaniah-01-11
-
-for all the merchants are destroyed,
-
-all who weigh out silver, done away with.
-
-12 At that time, ^zephaniah-01-12
-
-I will search Jerusalem with lamps,
-
-I will punish the people
-
-who settle like dregs in wine,
-
-Who say in their hearts,
-
-“The Lord will not do good,
-
-nor will he do harm.”
-
-13 Their wealth shall be given to plunder ^zephaniah-01-13
-
-and their houses to devastation;
-
-They will build houses,
-
-but not dwell in them;
-
-They will plant vineyards,
-
-but not drink their wine.
-
-14 Near is the great day of the LORD, ^zephaniah-01-14
-
-near and very swiftly coming.
-
-The sound of the day of the LORD! Piercing—
-
-there a warrior shrieks!
-
-15 A day of wrath is that day, ^zephaniah-01-15
-
-a day of distress and anguish,
-
-a day of ruin and desolation,
-
-A day of darkness and gloom,
-
-a day of thick black clouds,
-
-16 A day of trumpet blasts and battle cries ^zephaniah-01-16
-
-against fortified cities,
-
-against lofty battlements.
-
-17 I will hem the people in ^zephaniah-01-17
-
-till they walk like the blind,
-
-because they have sinned against the LORD;
-
-And their blood shall be poured out like dust,
-
-and their bowels like dung.
-
-18 Neither their silver nor their gold ^zephaniah-01-18
-
-will be able to save them.
-
-On the day of the LORD’s wrath,
-
-in the fire of his passion,
-
-all the earth will be consumed.
-
-For he will make an end, yes, a sudden end,
-
-of all who live on the earth.
+18 Neither their silver nor their gold<br>will be able to save them.<br>On the day of the LORD’s wrath,<br>in the fire of his passion,<br>all the earth will be consumed.<br>For he will make an end, yes, a sudden end,<br>of all who live on the earth. ^zephaniah-01-18
 
 \* (1:1) Hezekiah: it is possible, but not certain, that Zephaniah’s ancestor was King Hezekiah who reigned in Judah from 715 to 687 B.C. ([2 Kgs 18] – [20]).
 

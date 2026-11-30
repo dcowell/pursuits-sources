@@ -20,9 +20,7 @@ description: Ezekiel, Chapter 48
 
 ## Chapter 48
 
-1 These are the names of the tribes: ^ezekiel-48-1
-
-At the northern end, along the side of the way to Hethlon, Lebo-hamath, and Hazar-enon, the border of Damascus, and northward up to the frontier with Hamath, from the eastern border to the western: Dan, one portion.
+1 These are the names of the tribes:<br>At the northern end, along the side of the way to Hethlon, Lebo-hamath, and Hazar-enon, the border of Damascus, and northward up to the frontier with Hamath, from the eastern border to the western: Dan, one portion. ^ezekiel-48-1
 
 2 Along the territory of Dan from the eastern border to the western border: Asher, one portion. ^ezekiel-48-2
 
@@ -70,9 +68,7 @@ At the northern end, along the side of the way to Hethlon, Lebo-hamath, and Haza
 
 **The Southern Portions.**
 
-23 These are the remaining tribes: ^ezekiel-48-23
-
-From the eastern border to the western border: Benjamin, one portion.
+23 These are the remaining tribes:<br>From the eastern border to the western border: Benjamin, one portion. ^ezekiel-48-23
 
 24 Along the territory of Benjamin from the eastern border to the western border: Simeon, one portion. ^ezekiel-48-24
 

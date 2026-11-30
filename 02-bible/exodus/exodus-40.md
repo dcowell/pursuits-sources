@@ -86,9 +86,7 @@ description: exodus-chapter 40
 
 32 for they washed themselves whenever they went into the tent of meeting or approached the altar, as the LORD had commanded Moses. ^exodus-40-32
 
-33 Finally, he set up the court around the tabernacle and the altar and hung the curtain at the gate of the court. ^exodus-40-33
-
-Thus Moses finished all the work.
+33 Finally, he set up the court around the tabernacle and the altar and hung the curtain at the gate of the court.<br>Thus Moses finished all the work. ^exodus-40-33
 
 **God’s Presence in the Tabernacle.**
 

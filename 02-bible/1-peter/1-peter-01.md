@@ -78,19 +78,9 @@ description: 1 Peter, Chapter 1
 
 23 You have been born anew, not from perishable but from imperishable seed, through the living and abiding word of God, ^1-peter-01-23
 
-24 for: ^1-peter-01-24
+24 for:<br>“All flesh is like grass,<br>and all its glory like the flower of the field;<br>the grass withers,<br>and the flower wilts; ^1-peter-01-24
 
-“All flesh is like grass,
-
-and all its glory like the flower of the field;
-
-the grass withers,
-
-and the flower wilts;
-
-25 but the word of the Lord remains forever.” ^1-peter-01-25
-
-This is the word that has been proclaimed to you.
+25 but the word of the Lord remains forever.”<br>This is the word that has been proclaimed to you. ^1-peter-01-25
 
 \* (1:1] – [2) The introductory formula names Peter as the writer (but see Introduction). In his comments to the presbyters ([1 Pt 5:1]), the author calls himself a “fellow presbyter.” He addresses himself to the Gentile converts of Asia Minor. Their privileged status as a chosen and sanctified people makes them worthy of God’s grace and peace. In contrast is their actual existence as aliens and sojourners, scattered among pagans, far from their true country.
 

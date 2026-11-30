@@ -20,131 +20,67 @@ description: sirach-chapter 27
 
 ## Chapter 27
 
-1 For the sake of profit many sin, ^sirach-27-1
+1 For the sake of profit many sin,<br>and the struggle for wealth blinds the eyes. ^sirach-27-1
 
-and the struggle for wealth blinds the eyes.
+2 A stake will be driven between fitted stones—<br>sin will be wedged in between buying and selling. ^sirach-27-2
 
-2 A stake will be driven between fitted stones— ^sirach-27-2
+3 Unless one holds fast to the fear of the Lord,<br>with sudden swiftness will one’s house be thrown down. ^sirach-27-3
 
-sin will be wedged in between buying and selling.
+4 When a sieve is shaken, the husks appear;<br>so do people’s faults when they speak. ^sirach-27-4
 
-3 Unless one holds fast to the fear of the Lord, ^sirach-27-3
+5 The furnace tests the potter’s vessels;<br>the test of a person is in conversation. ^sirach-27-5
 
-with sudden swiftness will one’s house be thrown down.
+6 The fruit of a tree shows the care it has had;<br>so speech discloses the bent of a person’s heart. ^sirach-27-6
 
-4 When a sieve is shaken, the husks appear; ^sirach-27-4
+7 Praise no one before he speaks,<br>for it is then that people are tested. ^sirach-27-7
 
-so do people’s faults when they speak.
+8 If you strive after justice, you will attain it,<br>and wear it like a splendid robe. ^sirach-27-8
 
-5 The furnace tests the potter’s vessels; ^sirach-27-5
+9 Birds nest with their own kind,<br>and honesty comes to those who work at it. ^sirach-27-9
 
-the test of a person is in conversation.
+10 A lion lies in wait for prey,<br>so does sin for evildoers. ^sirach-27-10
 
-6 The fruit of a tree shows the care it has had; ^sirach-27-6
+11 The conversation of the godly is always wisdom,<br>but the fool changes like the moon. ^sirach-27-11
 
-so speech discloses the bent of a person’s heart.
+12 Limit the time you spend among the stupid,<br>but frequent the company of the thoughtful. ^sirach-27-12
 
-7 Praise no one before he speaks, ^sirach-27-7
+13 The conversation of fools is offensive,<br>and their laughter is wanton sin. ^sirach-27-13
 
-for it is then that people are tested.
+14 Their oath-filled talk makes the hair stand on end,<br>and their brawls make one stop the ears. ^sirach-27-14
 
-8 If you strive after justice, you will attain it, ^sirach-27-8
+15 The wrangling of the proud ends in bloodshed,<br>and their cursing is painful to hear. ^sirach-27-15
 
-and wear it like a splendid robe.
+16 Whoever betrays a secret destroys confidence,<br>and will never find a congenial friend. ^sirach-27-16
 
-9 Birds nest with their own kind, ^sirach-27-9
+17 Cherish your friend, keep faith with him;<br>but if you betray his secrets, do not go after him; ^sirach-27-17
 
-and honesty comes to those who work at it.
+18 For as one might kill another,<br>you have killed your neighbor’s friendship. ^sirach-27-18
 
-10 A lion lies in wait for prey, ^sirach-27-10
+19 Like a bird released from your hand,<br>you have let your friend go and cannot recapture him. ^sirach-27-19
 
-so does sin for evildoers.
+20 Do not go after him, for he is far away,<br>and has escaped like a gazelle from a snare. ^sirach-27-20
 
-11 The conversation of the godly is always wisdom, ^sirach-27-11
-
-but the fool changes like the moon.
-
-12 Limit the time you spend among the stupid, ^sirach-27-12
-
-but frequent the company of the thoughtful.
-
-13 The conversation of fools is offensive, ^sirach-27-13
-
-and their laughter is wanton sin.
-
-14 Their oath-filled talk makes the hair stand on end, ^sirach-27-14
-
-and their brawls make one stop the ears.
-
-15 The wrangling of the proud ends in bloodshed, ^sirach-27-15
-
-and their cursing is painful to hear.
-
-16 Whoever betrays a secret destroys confidence, ^sirach-27-16
-
-and will never find a congenial friend.
-
-17 Cherish your friend, keep faith with him; ^sirach-27-17
-
-but if you betray his secrets, do not go after him;
-
-18 For as one might kill another, ^sirach-27-18
-
-you have killed your neighbor’s friendship.
-
-19 Like a bird released from your hand, ^sirach-27-19
-
-you have let your friend go and cannot recapture him.
-
-20 Do not go after him, for he is far away, ^sirach-27-20
-
-and has escaped like a gazelle from a snare.
-
-21 For a wound can be bandaged, and an insult forgiven, ^sirach-27-21
-
-but whoever betrays secrets does hopeless damage.
+21 For a wound can be bandaged, and an insult forgiven,<br>but whoever betrays secrets does hopeless damage. ^sirach-27-21
 
 ### Malice, Anger and Vengeance
 
-22 Whoever has shifty eyes plots mischief ^sirach-27-22
+22 Whoever has shifty eyes plots mischief<br>and those who know him will keep their distance; ^sirach-27-22
 
-and those who know him will keep their distance;
+23 In your presence he uses honeyed talk,<br>and admires your words,<br>But later he changes his tone<br>and twists the words to your ruin. ^sirach-27-23
 
-23 In your presence he uses honeyed talk, ^sirach-27-23
+24 I have hated many things but not as much as him,<br>and the Lord hates him as well. ^sirach-27-24
 
-and admires your words,
+25 A stone falls back on the head of the one who throws it high,<br>and a treacherous blow causes many wounds. ^sirach-27-25
 
-But later he changes his tone
+26 Whoever digs a pit falls into it,<br>and whoever lays a snare is caught in it. ^sirach-27-26
 
-and twists the words to your ruin.
+27 The evil anyone does will recoil on him<br>without knowing how it came upon him. ^sirach-27-27
 
-24 I have hated many things but not as much as him, ^sirach-27-24
+28 Mockery and abuse will befall the arrogant,<br>and vengeance lies in wait for them like a lion. ^sirach-27-28
 
-and the Lord hates him as well.
+29 Those who rejoice in the downfall of the godly will be caught in a snare,<br>and pain will consume them before they die. ^sirach-27-29
 
-25 A stone falls back on the head of the one who throws it high, ^sirach-27-25
-
-and a treacherous blow causes many wounds.
-
-26 Whoever digs a pit falls into it, ^sirach-27-26
-
-and whoever lays a snare is caught in it.
-
-27 The evil anyone does will recoil on him ^sirach-27-27
-
-without knowing how it came upon him.
-
-28 Mockery and abuse will befall the arrogant, ^sirach-27-28
-
-and vengeance lies in wait for them like a lion.
-
-29 Those who rejoice in the downfall of the godly will be caught in a snare, ^sirach-27-29
-
-and pain will consume them before they die.
-
-30 Wrath and anger, these also are abominations, ^sirach-27-30
-
-yet a sinner holds on to them.
+30 Wrath and anger, these also are abominations,<br>yet a sinner holds on to them. ^sirach-27-30
 
 \* (27:4] – [7], [11] – [15) The importance of effective speech is a favorite wisdom topic; e.g., cf. [20:1] – [8], [18] – [20]; [22:27] – [23:15].
 

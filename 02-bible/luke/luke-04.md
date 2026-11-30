@@ -36,25 +36,13 @@ description: Luke, Chapter 4
 
 7 All this will be yours, if you worship me.” ^luke-04-7
 
-8 Jesus said to him in reply, “It is written: ^luke-04-8
-
-‘You shall worship the Lord, your God,
-
-and him alone shall you serve.’”
+8 Jesus said to him in reply, “It is written:<br>‘You shall worship the Lord, your God,<br>and him alone shall you serve.’” ^luke-04-8
 
 9 Then he led him to Jerusalem, made him stand on the parapet of the temple, and said to him, “If you are the Son of God, throw yourself down from here, ^luke-04-9
 
-10 for it is written: ^luke-04-10
+10 for it is written:<br>‘He will command his angels concerning you,<br>to guard you,’ ^luke-04-10
 
-‘He will command his angels concerning you,
-
-to guard you,’
-
-11 and: ^luke-04-11
-
-‘With their hands they will support you,
-
-lest you dash your foot against a stone.’”
+11 and:<br>‘With their hands they will support you,<br>lest you dash your foot against a stone.’” ^luke-04-11
 
 12 Jesus said to him in reply, “It also says, ‘You shall not put the Lord, your God, to the test.’” ^luke-04-12
 
@@ -74,17 +62,7 @@ lest you dash your foot against a stone.’”
 
 17 and was handed a scroll of the prophet Isaiah. He unrolled the scroll and found the passage where it was written: ^luke-04-17
 
-18 “The Spirit of the Lord is upon me, ^luke-04-18
-
-because he has anointed me
-
-to bring glad tidings to the poor.
-
-He has sent me to proclaim liberty to captives
-
-and recovery of sight to the blind,
-
-to let the oppressed go free,
+18 “The Spirit of the Lord is upon me,<br>because he has anointed me<br>to bring glad tidings to the poor.<br>He has sent me to proclaim liberty to captives<br>and recovery of sight to the blind,<br>to let the oppressed go free, ^luke-04-18
 
 19 and to proclaim a year acceptable to the Lord.” ^luke-04-19
 

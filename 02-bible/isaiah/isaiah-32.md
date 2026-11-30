@@ -22,125 +22,47 @@ description: Isaiah, Chapter 32
 
 ### The Kingdom of Justice
 
-1 See, a king will reign justly ^isaiah-32-1
+1 See, a king will reign justly<br>and princes will rule rightly. ^isaiah-32-1
 
-and princes will rule rightly.
+2 Each of them will be like a shelter from the wind,<br>a refuge from the rain.<br>They will be like streams of water in a dry country,<br>like the shade of a great rock in a parched land. ^isaiah-32-2
 
-2 Each of them will be like a shelter from the wind, ^isaiah-32-2
+3 The eyes of those who see will not be closed;<br>the ears of those who hear will be attentive. ^isaiah-32-3
 
-a refuge from the rain.
+4 The hasty of heart shall take thought to know,<br>and tongues of stutterers shall speak readily and clearly. ^isaiah-32-4
 
-They will be like streams of water in a dry country,
+5 No more will the fool be called noble,<br>nor the deceiver be considered honorable. ^isaiah-32-5
 
-like the shade of a great rock in a parched land.
+6 For the fool speaks folly,<br>his heart plans evil:<br>Godless actions,<br>perverse speech against the LORD,<br>Letting the hungry go empty<br>and the thirsty without drink. ^isaiah-32-6
 
-3 The eyes of those who see will not be closed; ^isaiah-32-3
+7 The deceits of the deceiver are evil,<br>he plans devious schemes:<br>To ruin the poor with lies,<br>and the needy when they plead their case. ^isaiah-32-7
 
-the ears of those who hear will be attentive.
-
-4 The hasty of heart shall take thought to know, ^isaiah-32-4
-
-and tongues of stutterers shall speak readily and clearly.
-
-5 No more will the fool be called noble, ^isaiah-32-5
-
-nor the deceiver be considered honorable.
-
-6 For the fool speaks folly, ^isaiah-32-6
-
-his heart plans evil:
-
-Godless actions,
-
-perverse speech against the LORD,
-
-Letting the hungry go empty
-
-and the thirsty without drink.
-
-7 The deceits of the deceiver are evil, ^isaiah-32-7
-
-he plans devious schemes:
-
-To ruin the poor with lies,
-
-and the needy when they plead their case.
-
-8 But the noble plan noble deeds, ^isaiah-32-8
-
-and in noble deeds they persist.
+8 But the noble plan noble deeds,<br>and in noble deeds they persist. ^isaiah-32-8
 
 ### The Women of Jerusalem
 
-9 You women so complacent, rise up and hear my voice, ^isaiah-32-9
+9 You women so complacent, rise up and hear my voice,<br>daughters so confident, give heed to my words. ^isaiah-32-9
 
-daughters so confident, give heed to my words.
+10 In a little more than a year<br>your confidence will be shaken;<br>For the vintage will fail,<br>no fruit harvest will come in. ^isaiah-32-10
 
-10 In a little more than a year ^isaiah-32-10
+11 Tremble, you who are so complacent!<br>Shudder, you who are so confident!<br>Strip yourselves bare,<br>with only a loincloth for cover. ^isaiah-32-11
 
-your confidence will be shaken;
+12 Beat your breasts<br>for the pleasant fields,<br>for the fruitful vine; ^isaiah-32-12
 
-For the vintage will fail,
+13 For the soil of my people,<br>overgrown with thorns and briers;<br>For all the joyful houses,<br>the exultant city. ^isaiah-32-13
 
-no fruit harvest will come in.
+14 The castle will be forsaken,<br>the noisy city deserted;<br>Citadel and tower will become wasteland forever,<br>the joy of wild donkeys, the pasture of flocks; ^isaiah-32-14
 
-11 Tremble, you who are so complacent! ^isaiah-32-11
+15 Until the spirit from on high<br>is poured out on us.<br>And the wilderness becomes a garden land<br>and the garden land seems as common as forest. ^isaiah-32-15
 
-Shudder, you who are so confident!
+16 Then judgment will dwell in the wilderness<br>and justice abide in the garden land. ^isaiah-32-16
 
-Strip yourselves bare,
+17 The work of justice will be peace;<br>the effect of justice, calm and security forever. ^isaiah-32-17
 
-with only a loincloth for cover.
+18 My people will live in peaceful country,<br>in secure dwellings and quiet resting places. ^isaiah-32-18
 
-12 Beat your breasts ^isaiah-32-12
+19 And the forest will come down completely,<br>the city will be utterly laid low. ^isaiah-32-19
 
-for the pleasant fields,
-
-for the fruitful vine;
-
-13 For the soil of my people, ^isaiah-32-13
-
-overgrown with thorns and briers;
-
-For all the joyful houses,
-
-the exultant city.
-
-14 The castle will be forsaken, ^isaiah-32-14
-
-the noisy city deserted;
-
-Citadel and tower will become wasteland forever,
-
-the joy of wild donkeys, the pasture of flocks;
-
-15 Until the spirit from on high ^isaiah-32-15
-
-is poured out on us.
-
-And the wilderness becomes a garden land
-
-and the garden land seems as common as forest.
-
-16 Then judgment will dwell in the wilderness ^isaiah-32-16
-
-and justice abide in the garden land.
-
-17 The work of justice will be peace; ^isaiah-32-17
-
-the effect of justice, calm and security forever.
-
-18 My people will live in peaceful country, ^isaiah-32-18
-
-in secure dwellings and quiet resting places.
-
-19 And the forest will come down completely, ^isaiah-32-19
-
-the city will be utterly laid low.
-
-20 Happy are you who sow beside every stream, ^isaiah-32-20
-
-and let the ox and the donkey go freely!
+20 Happy are you who sow beside every stream,<br>and let the ox and the donkey go freely! ^isaiah-32-20
 
 \* (32:14) The castle: the fortified royal palace in Jerusalem. Citadel: Ophel, the fortified hill, with its stronghold called “the great projecting tower” ([Neh 3:27]).
 

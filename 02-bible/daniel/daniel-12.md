@@ -22,35 +22,11 @@ description: Daniel, Chapter 12
 
 ### The Resurrection
 
-1 “At that time there shall arise Michael, ^daniel-12-1
+1 “At that time there shall arise Michael,<br>the great prince,<br>guardian of your people;<br>It shall be a time unsurpassed in distress<br>since the nation began until that time.<br>At that time your people shall escape,<br>everyone who is found written in the book. ^daniel-12-1
 
-the great prince,
+2 Many of those who sleep<br>in the dust of the earth shall awake;<br>Some to everlasting life,<br>others to reproach and everlasting disgrace. ^daniel-12-2
 
-guardian of your people;
-
-It shall be a time unsurpassed in distress
-
-since the nation began until that time.
-
-At that time your people shall escape,
-
-everyone who is found written in the book.
-
-2 Many of those who sleep ^daniel-12-2
-
-in the dust of the earth shall awake;
-
-Some to everlasting life,
-
-others to reproach and everlasting disgrace.
-
-3 But those with insight shall shine brightly ^daniel-12-3
-
-like the splendor of the firmament,
-
-And those who lead the many to justice
-
-shall be like the stars forever.
+3 But those with insight shall shine brightly<br>like the splendor of the firmament,<br>And those who lead the many to justice<br>shall be like the stars forever. ^daniel-12-3
 
 4 “As for you, Daniel, keep secret the message and seal the book until the end time; many shall wander aimlessly and evil shall increase.” ^daniel-12-4
 

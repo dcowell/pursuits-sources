@@ -22,295 +22,91 @@ description: Jeremiah, Chapter 49
 
 **Against the Ammonites.**
 
-1 Concerning the Ammonites. Thus says the LORD: ^jeremiah-49-1
+1 Concerning the Ammonites. Thus says the LORD:<br>Has Israel no sons?<br>none to inherit?<br>Why has Milcom disinherited Gad,<br>why are his people living in its cities? ^jeremiah-49-1
 
-Has Israel no sons?
+2 Therefore the days are coming—oracle of the LORD —<br>when I will sound the battle alarm<br>against Rabbah of the Ammonites;<br>It shall become a mound of ruins,<br>and its villages destroyed by fire.<br>Israel shall then inherit those who disinherited it—<br>oracle of the LORD. ^jeremiah-49-2
 
-none to inherit?
+3 Wail, Heshbon, “The ruin is destroyed!”<br>shriek, villages of Rabbah!<br>Put on sackcloth and lament!<br>Run back and forth in the sheepfolds.<br>For Milcom is going into exile,<br>taking priest and prince with him. ^jeremiah-49-3
 
-Why has Milcom disinherited Gad,
+4 Why boast in your strength,<br>your ebbing strength, rebellious daughter?<br>Why trust in your treasures, saying,<br>“Who would dare attack me?” ^jeremiah-49-4
 
-why are his people living in its cities?
+5 See, I am bringing terror upon you—<br>oracle of the Lord G OD of hosts—<br>from all around you;<br>You shall be scattered, each in headlong flight,<br>with no one to gather the fugitives. ^jeremiah-49-5
 
-2 Therefore the days are coming—oracle of the LORD — ^jeremiah-49-2
-
-when I will sound the battle alarm
-
-against Rabbah of the Ammonites;
-
-It shall become a mound of ruins,
-
-and its villages destroyed by fire.
-
-Israel shall then inherit those who disinherited it—
-
-oracle of the LORD.
-
-3 Wail, Heshbon, “The ruin is destroyed!” ^jeremiah-49-3
-
-shriek, villages of Rabbah!
-
-Put on sackcloth and lament!
-
-Run back and forth in the sheepfolds.
-
-For Milcom is going into exile,
-
-taking priest and prince with him.
-
-4 Why boast in your strength, ^jeremiah-49-4
-
-your ebbing strength, rebellious daughter?
-
-Why trust in your treasures, saying,
-
-“Who would dare attack me?”
-
-5 See, I am bringing terror upon you— ^jeremiah-49-5
-
-oracle of the Lord G OD of hosts—
-
-from all around you;
-
-You shall be scattered, each in headlong flight,
-
-with no one to gather the fugitives.
-
-6 But afterward I will restore the fortunes ^jeremiah-49-6
-
-of the Ammonites—oracle of the LORD.
+6 But afterward I will restore the fortunes<br>of the Ammonites—oracle of the LORD. ^jeremiah-49-6
 
 **Against Edom.**
 
-7 Concerning Edom. Thus says the LORD of hosts: ^jeremiah-49-7
+7 Concerning Edom. Thus says the LORD of hosts:<br>Is there no more wisdom in Teman,<br>has counsel perished from the prudent,<br>is their wisdom gone? ^jeremiah-49-7
 
-Is there no more wisdom in Teman,
+8 Flee, retreat, hide deep for lodging,<br>inhabitants of Dedan:<br>For I bring disaster upon Esau<br>when I come to punish them. ^jeremiah-49-8
 
-has counsel perished from the prudent,
+9 If vintagers came upon you,<br>they would leave no gleanings;<br>If thieves by night,<br>they would destroy as they pleased. ^jeremiah-49-9
 
-is their wisdom gone?
+10 So I myself will strip Esau;<br>I will uncover his lairs so he cannot hide.<br>Offspring and family are destroyed,<br>neighbors, too; he is no more. ^jeremiah-49-10
 
-8 Flee, retreat, hide deep for lodging, ^jeremiah-49-8
-
-inhabitants of Dedan:
-
-For I bring disaster upon Esau
-
-when I come to punish them.
-
-9 If vintagers came upon you, ^jeremiah-49-9
-
-they would leave no gleanings;
-
-If thieves by night,
-
-they would destroy as they pleased.
-
-10 So I myself will strip Esau; ^jeremiah-49-10
-
-I will uncover his lairs so he cannot hide.
-
-Offspring and family are destroyed,
-
-neighbors, too; he is no more.
-
-11 Leave your orphans behind, I will keep them alive; ^jeremiah-49-11
-
-your widows, let them trust in me.
+11 Leave your orphans behind, I will keep them alive;<br>your widows, let them trust in me. ^jeremiah-49-11
 
 12 For thus says the LORD: Look, even those not sentenced to drink the cup must drink it! Shall you then go unpunished? You shall not! You shall drink every bit of it! ^jeremiah-49-12
 
 13 By myself I have sworn—oracle of the LORD —Bozrah shall become an object of horror, a disgrace, a desolation, and a curse. Bozrah and all its cities shall become ruins forever. ^jeremiah-49-13
 
-14 I have heard a report from the LORD, ^jeremiah-49-14
+14 I have heard a report from the LORD,<br>a herald has been sent among the nations:<br>“Gather together, move against it,<br>get ready for battle!” ^jeremiah-49-14
 
-a herald has been sent among the nations:
+15 I will make you the least among the nations,<br>despised by all people! ^jeremiah-49-15
 
-“Gather together, move against it,
-
-get ready for battle!”
-
-15 I will make you the least among the nations, ^jeremiah-49-15
-
-despised by all people!
-
-16 The terror you spread, ^jeremiah-49-16
-
-the pride of your heart, beguiled you.
-
-You denizens of rocks and crevices,
-
-occupying towering peaks:
-
-Though you build your nest high as the eagle,
-
-from there I will bring you down—oracle of the LORD.
+16 The terror you spread,<br>the pride of your heart, beguiled you.<br>You denizens of rocks and crevices,<br>occupying towering peaks:<br>Though you build your nest high as the eagle,<br>from there I will bring you down—oracle of the LORD. ^jeremiah-49-16
 
 17 Edom shall become an object of horror. Passersby recoil in terror, hissing at all its wounds. ^jeremiah-49-17
 
 18 As when Sodom, Gomorrah, and their neighbors were overthrown—oracle of the LORD —no one shall live in it, nor anyone settle there. ^jeremiah-49-18
 
-19 As when a lion comes up from a thicket of the Jordan ^jeremiah-49-19
+19 As when a lion comes up from a thicket of the Jordan<br>to a permanent pasture,<br>So in an instant, I will chase them off;<br>I will establish there whomever I choose.<br>For who is like me? Who holds me accountable?<br>What shepherd can stand against me? ^jeremiah-49-19
 
-to a permanent pasture,
+20 Therefore, listen to the strategy<br>the LORD devised for Edom;<br>The plans he has drawn up<br>against the inhabitants of Teman:<br>They shall be dragged away, even the smallest of the flock;<br>their pasture shall be aghast because of them. ^jeremiah-49-20
 
-So in an instant, I will chase them off;
+21 With the din of their collapse the earth quakes,<br>to the Red Sea the outcry is heard! ^jeremiah-49-21
 
-I will establish there whomever I choose.
-
-For who is like me? Who holds me accountable?
-
-What shepherd can stand against me?
-
-20 Therefore, listen to the strategy ^jeremiah-49-20
-
-the LORD devised for Edom;
-
-The plans he has drawn up
-
-against the inhabitants of Teman:
-
-They shall be dragged away, even the smallest of the flock;
-
-their pasture shall be aghast because of them.
-
-21 With the din of their collapse the earth quakes, ^jeremiah-49-21
-
-to the Red Sea the outcry is heard!
-
-22 Look! like an eagle he soars aloft, ^jeremiah-49-22
-
-and spreads his wings over Bozrah;
-
-On that day the hearts of Edom’s warriors become
-
-like the heart of a woman in labor.
+22 Look! like an eagle he soars aloft,<br>and spreads his wings over Bozrah;<br>On that day the hearts of Edom’s warriors become<br>like the heart of a woman in labor. ^jeremiah-49-22
 
 **Against Damascus.**
 
-23 Concerning Damascus. ^jeremiah-49-23
+23 Concerning Damascus.<br>Hamath and Arpad are shamed,<br>for they have heard bad news;<br>Anxious, they surge like the sea<br>which cannot calm down. ^jeremiah-49-23
 
-Hamath and Arpad are shamed,
+24 Damascus loses heart, turns to flee;<br>panic has seized it.<br>Distress and pangs take hold,<br>like the pain of a woman in labor. ^jeremiah-49-24
 
-for they have heard bad news;
+25 How can the glorious city be abandoned,<br>the town of joy! ^jeremiah-49-25
 
-Anxious, they surge like the sea
+26 But now its young men shall fall in its squares,<br>all the warriors destroyed on that day—<br>oracle of the LORD of hosts. ^jeremiah-49-26
 
-which cannot calm down.
-
-24 Damascus loses heart, turns to flee; ^jeremiah-49-24
-
-panic has seized it.
-
-Distress and pangs take hold,
-
-like the pain of a woman in labor.
-
-25 How can the glorious city be abandoned, ^jeremiah-49-25
-
-the town of joy!
-
-26 But now its young men shall fall in its squares, ^jeremiah-49-26
-
-all the warriors destroyed on that day—
-
-oracle of the LORD of hosts.
-
-27 I will set fire to the wall of Damascus; ^jeremiah-49-27
-
-it shall devour the palaces of Ben-hadad.
+27 I will set fire to the wall of Damascus;<br>it shall devour the palaces of Ben-hadad. ^jeremiah-49-27
 
 **Against Arabia.**
 
-28 About Kedar and the kingdoms of Hazor, which Nebuchadnezzar, king of Babylon, defeated. ^jeremiah-49-28
+28 About Kedar and the kingdoms of Hazor, which Nebuchadnezzar, king of Babylon, defeated.<br>Thus says the LORD:<br>Rise up, attack Kedar,<br>destroy the people from the east. ^jeremiah-49-28
 
-Thus says the LORD:
+29 Their tents and flocks shall be taken away,<br>their tent curtains and all their goods;<br>Their camels they carry off,<br>they shout over them, “Terror on every side!” ^jeremiah-49-29
 
-Rise up, attack Kedar,
+30 Flee! wander about, hide deep for lodging,<br>inhabitants of Hazor—oracle of the LORD;<br>For Nebuchadnezzar, king of Babylon, has devised a strategy against you,<br>drawn up a plan against you, ^jeremiah-49-30
 
-destroy the people from the east.
+31 Get up! set out against a tranquil nation,<br>living in security—oracle of the LORD —<br>Without gates or bars,<br>dwelling alone. ^jeremiah-49-31
 
-29 Their tents and flocks shall be taken away, ^jeremiah-49-29
+32 Their camels shall become spoils,<br>their hordes of cattle, plunder;<br>I will scatter to the winds those who shave their temples;<br>from every side I will bring their ruin—<br>oracle of the LORD. ^jeremiah-49-32
 
-their tent curtains and all their goods;
-
-Their camels they carry off,
-
-they shout over them, “Terror on every side!”
-
-30 Flee! wander about, hide deep for lodging, ^jeremiah-49-30
-
-inhabitants of Hazor—oracle of the LORD;
-
-For Nebuchadnezzar, king of Babylon, has devised a strategy against you,
-
-drawn up a plan against you,
-
-31 Get up! set out against a tranquil nation, ^jeremiah-49-31
-
-living in security—oracle of the LORD —
-
-Without gates or bars,
-
-dwelling alone.
-
-32 Their camels shall become spoils, ^jeremiah-49-32
-
-their hordes of cattle, plunder;
-
-I will scatter to the winds those who shave their temples;
-
-from every side I will bring their ruin—
-
-oracle of the LORD.
-
-33 Hazor shall become a haunt for jackals, ^jeremiah-49-33
-
-a wasteland forever,
-
-Where no one lives,
-
-no mortal stays.
+33 Hazor shall become a haunt for jackals,<br>a wasteland forever,<br>Where no one lives,<br>no mortal stays. ^jeremiah-49-33
 
 **Against Elam.**
 
 34 The word of the LORD that came to Jeremiah the prophet concerning Elam at the beginning of the reign of Zedekiah, king of Judah: ^jeremiah-49-34
 
-35 Thus says the LORD of hosts: ^jeremiah-49-35
+35 Thus says the LORD of hosts:<br>Look! I will break the bow of Elam,<br>the mainstay of their might. ^jeremiah-49-35
 
-Look! I will break the bow of Elam,
+36 I will bring upon Elam the four winds<br>from the four ends of the heavens:<br>I will scatter them to all these winds, until there is no nation<br>to which the outcasts of Elam have not gone. ^jeremiah-49-36
 
-the mainstay of their might.
+37 I will terrify Elam before their foes,<br>those seeking their life;<br>I will bring evil upon them,<br>my burning wrath—oracle of the LORD.<br>I will send sword after them<br>until I have finished them off; ^jeremiah-49-37
 
-36 I will bring upon Elam the four winds ^jeremiah-49-36
+38 I will set up my throne in Elam<br>and destroy from there king and princes—<br>oracle of the LORD. ^jeremiah-49-38
 
-from the four ends of the heavens:
-
-I will scatter them to all these winds, until there is no nation
-
-to which the outcasts of Elam have not gone.
-
-37 I will terrify Elam before their foes, ^jeremiah-49-37
-
-those seeking their life;
-
-I will bring evil upon them,
-
-my burning wrath—oracle of the LORD.
-
-I will send sword after them
-
-until I have finished them off;
-
-38 I will set up my throne in Elam ^jeremiah-49-38
-
-and destroy from there king and princes—
-
-oracle of the LORD.
-
-39 But at the end of days I will restore ^jeremiah-49-39
-
-the fortunes of Elam—oracle of the LORD.
+39 But at the end of days I will restore<br>the fortunes of Elam—oracle of the LORD. ^jeremiah-49-39
 
 \* (49:1) Milcom: chief god of the Ammonites (cf. [[1-kings-11|1 Kgs 11]]:5). The Ammonites shared a border with Gad, an Israelite tribe in Transjordan ([Jos 13:8] – [10]); the Ammonites occupied its territory after the collapse of the Northern Kingdom.
 

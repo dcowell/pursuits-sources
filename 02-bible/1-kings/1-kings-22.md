@@ -56,19 +56,7 @@ description: 1 Kings, Chapter 22
 
 16 But the king answered him, “How many times must I adjure you to tell me nothing but the truth in the name of the LORD?” ^1-kings-22-16
 
-17 So Micaiah said: ^1-kings-22-17
-
-“I see all Israel
-
-scattered on the mountains,
-
-like sheep without a shepherd,
-
-And the LORD saying,
-
-These have no master!
-
-Let each of them go back home in peace.”
+17 So Micaiah said:<br>“I see all Israel<br>scattered on the mountains,<br>like sheep without a shepherd,<br>And the LORD saying,<br>These have no master!<br>Let each of them go back home in peace.” ^1-kings-22-17
 
 18 The king of Israel said to Jehoshaphat, “Did I not tell you, he does not prophesy good about me, but only evil?” ^1-kings-22-18
 

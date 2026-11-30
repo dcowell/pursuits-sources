@@ -20,121 +20,63 @@ description: sirach-chapter 14
 
 ## Chapter 14
 
-1 Happy those whose mouth causes them no grief, ^sirach-14-1
+1 Happy those whose mouth causes them no grief,<br>those who are not stung by remorse for sin. ^sirach-14-1
 
-those who are not stung by remorse for sin.
-
-2 Happy are those whose conscience does not reproach them, ^sirach-14-2
-
-those who have not lost hope.
+2 Happy are those whose conscience does not reproach them,<br>those who have not lost hope. ^sirach-14-2
 
 ### The Use of Wealth
 
-3 Wealth is not appropriate for the mean-spirited; ^sirach-14-3
+3 Wealth is not appropriate for the mean-spirited;<br>to misers, what use is gold? ^sirach-14-3
 
-to misers, what use is gold?
+4 What they deny themselves they collect for someone else,<br>and strangers will live sumptuously on their possessions. ^sirach-14-4
 
-4 What they deny themselves they collect for someone else, ^sirach-14-4
+5 To whom will they be generous that are stingy with themselves<br>and do not enjoy what is their own? ^sirach-14-5
 
-and strangers will live sumptuously on their possessions.
+6 None are worse than those who are stingy with themselves;<br>they punish their own avarice. ^sirach-14-6
 
-5 To whom will they be generous that are stingy with themselves ^sirach-14-5
+7 If ever they do good, it is by mistake;<br>in the end they reveal their meanness. ^sirach-14-7
 
-and do not enjoy what is their own?
+8 Misers are evil people,<br>they turn away and disregard others. ^sirach-14-8
 
-6 None are worse than those who are stingy with themselves; ^sirach-14-6
+9 The greedy see their share as not enough;<br>greedy injustice dries up the soul. ^sirach-14-9
 
-they punish their own avarice.
+10 The eye of the miserly is rapacious for food,<br>but there is none of it on their own table. ^sirach-14-10
 
-7 If ever they do good, it is by mistake; ^sirach-14-7
+11 My son, if you have the means, treat yourself well,<br>and enjoy life as best you can. ^sirach-14-11
 
-in the end they reveal their meanness.
+12 Remember that death does not delay,<br>and you have not been told the grave’s appointed time. ^sirach-14-12
 
-8 Misers are evil people, ^sirach-14-8
+13 Before you die, be good to your friends;<br>give them a share in what you possess. ^sirach-14-13
 
-they turn away and disregard others.
+14 Do not deprive yourself of good things now<br>or let a choice portion escape you. ^sirach-14-14
 
-9 The greedy see their share as not enough; ^sirach-14-9
+15 Will you not leave your riches to others,<br>and your earnings to be divided by lot? ^sirach-14-15
 
-greedy injustice dries up the soul.
+16 Give and take, treat yourself well,<br>for in Sheol there are no joys to seek. ^sirach-14-16
 
-10 The eye of the miserly is rapacious for food, ^sirach-14-10
+17 All flesh grows old like a garment;<br>the age-old law is: everyone must die. ^sirach-14-17
 
-but there is none of it on their own table.
+18 As with the leaves growing on a luxuriant tree—<br>one falls off and another sprouts—<br>So with the generations of flesh and blood:<br>one dies and another flourishes. ^sirach-14-18
 
-11 My son, if you have the means, treat yourself well, ^sirach-14-11
-
-and enjoy life as best you can.
-
-12 Remember that death does not delay, ^sirach-14-12
-
-and you have not been told the grave’s appointed time.
-
-13 Before you die, be good to your friends; ^sirach-14-13
-
-give them a share in what you possess.
-
-14 Do not deprive yourself of good things now ^sirach-14-14
-
-or let a choice portion escape you.
-
-15 Will you not leave your riches to others, ^sirach-14-15
-
-and your earnings to be divided by lot?
-
-16 Give and take, treat yourself well, ^sirach-14-16
-
-for in Sheol there are no joys to seek.
-
-17 All flesh grows old like a garment; ^sirach-14-17
-
-the age-old law is: everyone must die.
-
-18 As with the leaves growing on a luxuriant tree— ^sirach-14-18
-
-one falls off and another sprouts—
-
-So with the generations of flesh and blood:
-
-one dies and another flourishes.
-
-19 All human deeds surely perish; ^sirach-14-19
-
-the works they do follow after them.
+19 All human deeds surely perish;<br>the works they do follow after them. ^sirach-14-19
 
 ### The Search for Wisdom and Her Blessings
 
-20 Happy those who meditate on Wisdom, ^sirach-14-20
+20 Happy those who meditate on Wisdom,<br>and fix their gaze on knowledge; ^sirach-14-20
 
-and fix their gaze on knowledge;
+21 Who ponder her ways in their heart,<br>and understand her paths; ^sirach-14-21
 
-21 Who ponder her ways in their heart, ^sirach-14-21
+22 Who pursue her like a scout,<br>and watch at her entry way; ^sirach-14-22
 
-and understand her paths;
+23 Who peep through her windows,<br>and listen at her doors; ^sirach-14-23
 
-22 Who pursue her like a scout, ^sirach-14-22
+24 Who encamp near her house<br>and fasten their tent pegs next to her walls; ^sirach-14-24
 
-and watch at her entry way;
+25 Who pitch their tent beside her,<br>and dwell in a good place; ^sirach-14-25
 
-23 Who peep through her windows, ^sirach-14-23
+26 Who build their nest in her leaves,<br>and lodge in her branches; ^sirach-14-26
 
-and listen at her doors;
-
-24 Who encamp near her house ^sirach-14-24
-
-and fasten their tent pegs next to her walls;
-
-25 Who pitch their tent beside her, ^sirach-14-25
-
-and dwell in a good place;
-
-26 Who build their nest in her leaves, ^sirach-14-26
-
-and lodge in her branches;
-
-27 Who take refuge from the heat in her shade ^sirach-14-27
-
-and dwell in her home.
+27 Who take refuge from the heat in her shade<br>and dwell in her home. ^sirach-14-27
 
 \* (14:1] – [2) A clear conscience, the result of honoring personal commitments and responsibilities, brings contentment and peace.
 

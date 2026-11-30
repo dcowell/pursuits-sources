@@ -58,13 +58,9 @@ description: 1 Corinthians, Chapter 3
 
 18 Let no one deceive himself. If any one among you considers himself wise in this age, let him become a fool so as to become wise. ^1-corinthians-03-18
 
-19 For the wisdom of this world is foolishness in the eyes of God, for it is written: ^1-corinthians-03-19
+19 For the wisdom of this world is foolishness in the eyes of God, for it is written:<br>“He catches the wise in their own ruses,” ^1-corinthians-03-19
 
-“He catches the wise in their own ruses,”
-
-20 and again: ^1-corinthians-03-20
-
-“The Lord knows the thoughts of the wise, that they are vain.”
+20 and again:<br>“The Lord knows the thoughts of the wise, that they are vain.” ^1-corinthians-03-20
 
 21 So let no one boast about human beings, for everything belongs to you, ^1-corinthians-03-21
 

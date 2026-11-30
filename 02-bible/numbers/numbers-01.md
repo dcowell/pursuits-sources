@@ -88,9 +88,7 @@ description: Numbers, Chapter 1
 
 31 those enrolled from the tribe of Zebulun were fifty-seven thousand four hundred. ^numbers-01-31
 
-32 Of the descendants of Joseph: ^numbers-01-32
-
-Of the descendants of Ephraim, registered by name and lineage according to their clans and ancestral houses, every male of twenty years or more, everyone fit for military service:
+32 Of the descendants of Joseph:<br>Of the descendants of Ephraim, registered by name and lineage according to their clans and ancestral houses, every male of twenty years or more, everyone fit for military service: ^numbers-01-32
 
 33 those enrolled from the tribe of Ephraim were forty thousand five hundred. ^numbers-01-33
 

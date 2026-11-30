@@ -22,9 +22,7 @@ description: Nehemiah, Chapter 1
 
 **Nehemiah Hears Bad News.**
 
-1 The words of Nehemiah, son of Hacaliah. ^nehemiah-01-1
-
-In the month Kislev of the twentieth year, I was in the citadel of Susa
+1 The words of Nehemiah, son of Hacaliah.<br>In the month Kislev of the twentieth year, I was in the citadel of Susa ^nehemiah-01-1
 
 2 when Hanani, one of my brothers, came with other men from Judah. I asked them about the Jews, the remnant preserved after the captivity, and about Jerusalem. ^nehemiah-01-2
 

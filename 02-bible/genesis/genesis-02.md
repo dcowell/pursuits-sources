@@ -73,15 +73,7 @@ bible_chapter: "02"
 
 22 The LORD God then built the rib that he had taken from the man into a woman. When he brought her to the man, ^genesis-02-22
 
-23 the man said: ^genesis-02-23
-
-“This one, at last, is bone of my bones
-
-and flesh of my flesh;
-
-This one shall be called ‘woman,’
-
-for out of man this one has been taken.”
+23 the man said:<br>“This one, at last, is bone of my bones<br>and flesh of my flesh;<br>This one shall be called ‘woman,’<br>for out of man this one has been taken.” ^genesis-02-23
 
 24 That is why a man leaves his father and mother and clings to his wife, and the two of them become one body. ^genesis-02-24
 

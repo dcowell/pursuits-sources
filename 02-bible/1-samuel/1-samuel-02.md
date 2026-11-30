@@ -20,75 +20,25 @@ description: 1 Samuel, Chapter 2
 
 ## Chapter 2
 
-1 And Hannah prayed: ^1-samuel-02-1
+1 And Hannah prayed:<br>“My heart exults in the LORD,<br>my horn is exalted by my God.<br>I have swallowed up my enemies;<br>I rejoice in your victory. ^1-samuel-02-1
 
-“My heart exults in the LORD,
+2 There is no Holy One like the LORD;<br>there is no Rock like our God. ^1-samuel-02-2
 
-my horn is exalted by my God.
+3 Speak boastfully no longer,<br>Do not let arrogance issue from your mouths.<br>For an all-knowing God is the LORD,<br>a God who weighs actions. ^1-samuel-02-3
 
-I have swallowed up my enemies;
+4 “The bows of the mighty are broken,<br>while the tottering gird on strength. ^1-samuel-02-4
 
-I rejoice in your victory.
+5 The well-fed hire themselves out for bread,<br>while the hungry no longer have to toil.<br>The barren wife bears seven sons,<br>while the mother of many languishes. ^1-samuel-02-5
 
-2 There is no Holy One like the LORD; ^1-samuel-02-2
+6 “The LORD puts to death and gives life,<br>casts down to Sheol and brings up again. ^1-samuel-02-6
 
-there is no Rock like our God.
+7 The LORD makes poor and makes rich,<br>humbles, and also exalts. ^1-samuel-02-7
 
-3 Speak boastfully no longer, ^1-samuel-02-3
+8 He raises the needy from the dust;<br>from the ash heap lifts up the poor,<br>To seat them with nobles<br>and make a glorious throne their heritage.<br>“For the pillars of the earth are the LORD’s,<br>and he has set the world upon them. ^1-samuel-02-8
 
-Do not let arrogance issue from your mouths.
+9 He guards the footsteps of his faithful ones,<br>but the wicked shall perish in the darkness;<br>for not by strength does one prevail. ^1-samuel-02-9
 
-For an all-knowing God is the LORD,
-
-a God who weighs actions.
-
-4 “The bows of the mighty are broken, ^1-samuel-02-4
-
-while the tottering gird on strength.
-
-5 The well-fed hire themselves out for bread, ^1-samuel-02-5
-
-while the hungry no longer have to toil.
-
-The barren wife bears seven sons,
-
-while the mother of many languishes.
-
-6 “The LORD puts to death and gives life, ^1-samuel-02-6
-
-casts down to Sheol and brings up again.
-
-7 The LORD makes poor and makes rich, ^1-samuel-02-7
-
-humbles, and also exalts.
-
-8 He raises the needy from the dust; ^1-samuel-02-8
-
-from the ash heap lifts up the poor,
-
-To seat them with nobles
-
-and make a glorious throne their heritage.
-
-“For the pillars of the earth are the LORD’s,
-
-and he has set the world upon them.
-
-9 He guards the footsteps of his faithful ones, ^1-samuel-02-9
-
-but the wicked shall perish in the darkness;
-
-for not by strength does one prevail.
-
-10 The LORD’s foes shall be shattered; ^1-samuel-02-10
-
-the Most High in heaven thunders;
-
-the LORD judges the ends of the earth.
-
-May he give strength to his king,
-
-and exalt the horn of his anointed!”
+10 The LORD’s foes shall be shattered;<br>the Most High in heaven thunders;<br>the LORD judges the ends of the earth.<br>May he give strength to his king,<br>and exalt the horn of his anointed!” ^1-samuel-02-10
 
 11 When Elkanah returned home to Ramah, the child remained in the service of the LORD under the priest Eli. ^1-samuel-02-11
 

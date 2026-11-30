@@ -20,129 +20,59 @@ description: sirach-chapter 28
 
 ## Chapter 28
 
-1 The vengeful will face the Lord’s vengeance; ^sirach-28-1
+1 The vengeful will face the Lord’s vengeance;<br>indeed he remembers their sins in detail. ^sirach-28-1
 
-indeed he remembers their sins in detail.
+2 Forgive your neighbor the wrong done to you;<br>then when you pray, your own sins will be forgiven. ^sirach-28-2
 
-2 Forgive your neighbor the wrong done to you; ^sirach-28-2
+3 Does anyone nourish anger against another<br>and expect healing from the LORD? ^sirach-28-3
 
-then when you pray, your own sins will be forgiven.
+4 Can one refuse mercy to a sinner like oneself,<br>yet seek pardon for one’s own sins? ^sirach-28-4
 
-3 Does anyone nourish anger against another ^sirach-28-3
+5 If a mere mortal cherishes wrath,<br>who will forgive his sins? ^sirach-28-5
 
-and expect healing from the LORD?
+6 Remember your last days and set enmity aside;<br>remember death and decay, and cease from sin! ^sirach-28-6
 
-4 Can one refuse mercy to a sinner like oneself, ^sirach-28-4
+7 Remember the commandments and do not be angry with your neighbor;<br>remember the covenant of the Most High, and overlook faults. ^sirach-28-7
 
-yet seek pardon for one’s own sins?
+8 Avoid strife and your sins will be fewer,<br>for the hot-tempered kindle strife; ^sirach-28-8
 
-5 If a mere mortal cherishes wrath, ^sirach-28-5
+9 The sinner disrupts friendships<br>and sows discord among those who are at peace. ^sirach-28-9
 
-who will forgive his sins?
+10 The more the wood, the greater the fire,<br>the more the cruelty, the fiercer the strife;<br>The greater the strength, the sterner the anger,<br>the greater the wealth, the greater the wrath. ^sirach-28-10
 
-6 Remember your last days and set enmity aside; ^sirach-28-6
-
-remember death and decay, and cease from sin!
-
-7 Remember the commandments and do not be angry with your neighbor; ^sirach-28-7
-
-remember the covenant of the Most High, and overlook faults.
-
-8 Avoid strife and your sins will be fewer, ^sirach-28-8
-
-for the hot-tempered kindle strife;
-
-9 The sinner disrupts friendships ^sirach-28-9
-
-and sows discord among those who are at peace.
-
-10 The more the wood, the greater the fire, ^sirach-28-10
-
-the more the cruelty, the fiercer the strife;
-
-The greater the strength, the sterner the anger,
-
-the greater the wealth, the greater the wrath.
-
-11 Pitch and resin make fire flare up, ^sirach-28-11
-
-and a hasty quarrel provokes bloodshed.
+11 Pitch and resin make fire flare up,<br>and a hasty quarrel provokes bloodshed. ^sirach-28-11
 
 ### The Evil Tongue
 
-12 If you blow on a spark, it turns into flame, ^sirach-28-12
+12 If you blow on a spark, it turns into flame,<br>if you spit on it, it dies out;<br>yet both you do with your mouth! ^sirach-28-12
 
-if you spit on it, it dies out;
+13 Cursed be gossips and the double-tongued,<br>for they destroy the peace of many. ^sirach-28-13
 
-yet both you do with your mouth!
+14 A meddlesome tongue subverts many,<br>and makes them refugees among peoples.<br>It destroys strong cities,<br>and overthrows the houses of the great. ^sirach-28-14
 
-13 Cursed be gossips and the double-tongued, ^sirach-28-13
+15 A meddlesome tongue drives virtuous women from their homes,<br>and robs them of the fruit of their toil. ^sirach-28-15
 
-for they destroy the peace of many.
+16 Whoever heed it will find no rest,<br>nor will they dwell in peace. ^sirach-28-16
 
-14 A meddlesome tongue subverts many, ^sirach-28-14
+17 A blow from a whip raises a welt,<br>but a blow from the tongue will break bones. ^sirach-28-17
 
-and makes them refugees among peoples.
+18 Many have fallen by the edge of the sword,<br>but not as many as by the tongue. ^sirach-28-18
 
-It destroys strong cities,
+19 Happy the one who is sheltered from it,<br>and has not endured its wrath;<br>Who has not borne its yoke<br>nor been bound with its chains. ^sirach-28-19
 
-and overthrows the houses of the great.
+20 For its yoke is a yoke of iron,<br>and its chains are chains of bronze; ^sirach-28-20
 
-15 A meddlesome tongue drives virtuous women from their homes, ^sirach-28-15
+21 The death it inflicts is an evil death,<br>even Sheol is preferable to it. ^sirach-28-21
 
-and robs them of the fruit of their toil.
+22 It will have no power over the godly,<br>nor will they be burned in its flame. ^sirach-28-22
 
-16 Whoever heed it will find no rest, ^sirach-28-16
+23 But those who forsake the Lord will fall victim to it,<br>as it burns among them unquenchably;<br>It will hurl itself against them like a lion,<br>and like a leopard, it will tear them to pieces. ^sirach-28-23
 
-nor will they dwell in peace.
+24 As you fence in your property with thorns,<br>so make a door and a bolt for your mouth. ^sirach-28-24
 
-17 A blow from a whip raises a welt, ^sirach-28-17
+25 As you lock up your silver and gold,<br>so make balances and scales for your words. ^sirach-28-25
 
-but a blow from the tongue will break bones.
-
-18 Many have fallen by the edge of the sword, ^sirach-28-18
-
-but not as many as by the tongue.
-
-19 Happy the one who is sheltered from it, ^sirach-28-19
-
-and has not endured its wrath;
-
-Who has not borne its yoke
-
-nor been bound with its chains.
-
-20 For its yoke is a yoke of iron, ^sirach-28-20
-
-and its chains are chains of bronze;
-
-21 The death it inflicts is an evil death, ^sirach-28-21
-
-even Sheol is preferable to it.
-
-22 It will have no power over the godly, ^sirach-28-22
-
-nor will they be burned in its flame.
-
-23 But those who forsake the Lord will fall victim to it, ^sirach-28-23
-
-as it burns among them unquenchably;
-
-It will hurl itself against them like a lion,
-
-and like a leopard, it will tear them to pieces.
-
-24 As you fence in your property with thorns, ^sirach-28-24
-
-so make a door and a bolt for your mouth.
-
-25 As you lock up your silver and gold, ^sirach-28-25
-
-so make balances and scales for your words.
-
-26 Take care not to slip by your tongue ^sirach-28-26
-
-and fall victim to one lying in ambush.
+26 Take care not to slip by your tongue<br>and fall victim to one lying in ambush. ^sirach-28-26
 
 \* (28:12] – [26) Further treatment of sins of the tongue and the havoc that results; cf. [5:9] – [6:1]; [19:5] – [17]; [20:18] – [26]; [23:7] – [15]. Gossips and the double-tongued destroy domestic peace (vv. [12] – [16]). The whip, the sword, chains, even Sheol, are not so cruel as the suffering inflicted by an evil tongue (vv. [17] – [21]). Not the godly but those who forsake the Lord are victims of their evil tongues (vv. [22] – [23]). Therefore, guard your mouth and tongue as you would guard treasure against an enemy (vv. [24] – [26]).
 

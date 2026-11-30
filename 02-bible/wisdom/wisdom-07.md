@@ -22,97 +22,49 @@ description: Wisdom, Chapter 7
 
 ### Solomon Is Like All Others
 
-1 I too am a mortal, the same as all the rest, ^wisdom-07-1
+1 I too am a mortal, the same as all the rest,<br>and a descendant of the first one formed of earth.<br>And in my mother’s womb I was molded into flesh ^wisdom-07-1
 
-and a descendant of the first one formed of earth.
+2 in a ten-month period—body and blood,<br>from the seed of a man, and the pleasure that accompanies marriage. ^wisdom-07-2
 
-And in my mother’s womb I was molded into flesh
-
-2 in a ten-month period—body and blood, ^wisdom-07-2
-
-from the seed of a man, and the pleasure that accompanies marriage.
-
-3 And I too, when born, inhaled the common air, ^wisdom-07-3
-
-and fell upon the kindred earth;
-
-wailing, I uttered that first sound common to all.
+3 And I too, when born, inhaled the common air,<br>and fell upon the kindred earth;<br>wailing, I uttered that first sound common to all. ^wisdom-07-3
 
 4 In swaddling clothes and with constant care I was nurtured. ^wisdom-07-4
 
 5 For no king has any different origin or birth; ^wisdom-07-5
 
-6 one is the entry into life for all, ^wisdom-07-6
-
-and in one same way they leave it.
+6 one is the entry into life for all,<br>and in one same way they leave it. ^wisdom-07-6
 
 ### Solomon Prayed and Wisdom and Riches Came to Him
 
-7 Therefore I prayed, and prudence was given me; ^wisdom-07-7
+7 Therefore I prayed, and prudence was given me;<br>I pleaded and the spirit of Wisdom came to me. ^wisdom-07-7
 
-I pleaded and the spirit of Wisdom came to me.
+8 I preferred her to scepter and throne,<br>And deemed riches nothing in comparison with her, ^wisdom-07-8
 
-8 I preferred her to scepter and throne, ^wisdom-07-8
+9 nor did I liken any priceless gem to her;<br>Because all gold, in view of her, is a bit of sand,<br>and before her, silver is to be accounted mire. ^wisdom-07-9
 
-And deemed riches nothing in comparison with her,
+10 Beyond health and beauty I loved her,<br>And I chose to have her rather than the light,<br>because her radiance never ceases. ^wisdom-07-10
 
-9 nor did I liken any priceless gem to her; ^wisdom-07-9
+11 Yet all good things together came to me with her,<br>and countless riches at her hands; ^wisdom-07-11
 
-Because all gold, in view of her, is a bit of sand,
-
-and before her, silver is to be accounted mire.
-
-10 Beyond health and beauty I loved her, ^wisdom-07-10
-
-And I chose to have her rather than the light,
-
-because her radiance never ceases.
-
-11 Yet all good things together came to me with her, ^wisdom-07-11
-
-and countless riches at her hands;
-
-12 I rejoiced in them all, because Wisdom is their leader, ^wisdom-07-12
-
-though I had not known that she is their mother.
+12 I rejoiced in them all, because Wisdom is their leader,<br>though I had not known that she is their mother. ^wisdom-07-12
 
 ### Solomon Prays for Help to Speak Worthily of Wisdom
 
 13 Sincerely I learned about her, and ungrudgingly do I share— her riches I do not hide away; ^wisdom-07-13
 
-14 For she is an unfailing treasure; ^wisdom-07-14
+14 For she is an unfailing treasure;<br>those who gain this treasure win the friendship of God,<br>being commended by the gifts that come from her discipline. ^wisdom-07-14
 
-those who gain this treasure win the friendship of God,
+15 Now God grant I speak suitably<br>and value these endowments at their worth:<br>For he is the guide of Wisdom<br>and the director of the wise. ^wisdom-07-15
 
-being commended by the gifts that come from her discipline.
+16 For both we and our words are in his hand,<br>as well as all prudence and knowledge of crafts. ^wisdom-07-16
 
-15 Now God grant I speak suitably ^wisdom-07-15
+17 For he gave me sound knowledge of what exists,<br>that I might know the structure of the universe and the force of its elements, ^wisdom-07-17
 
-and value these endowments at their worth:
-
-For he is the guide of Wisdom
-
-and the director of the wise.
-
-16 For both we and our words are in his hand, ^wisdom-07-16
-
-as well as all prudence and knowledge of crafts.
-
-17 For he gave me sound knowledge of what exists, ^wisdom-07-17
-
-that I might know the structure of the universe and the force of its elements,
-
-18 The beginning and the end and the midpoint of times, ^wisdom-07-18
-
-the changes in the sun’s course and the variations of the seasons,
+18 The beginning and the end and the midpoint of times,<br>the changes in the sun’s course and the variations of the seasons, ^wisdom-07-18
 
 19 Cycles of years, positions of stars, ^wisdom-07-19
 
-20 natures of living things, tempers of beasts, ^wisdom-07-20
-
-Powers of the winds and thoughts of human beings,
-
-uses of plants and virtues of roots—
+20 natures of living things, tempers of beasts,<br>Powers of the winds and thoughts of human beings,<br>uses of plants and virtues of roots— ^wisdom-07-20
 
 21 Whatever is hidden or plain I learned, ^wisdom-07-21
 
@@ -130,51 +82,21 @@ clear, unstained, certain,
 
 Never harmful, loving the good, keen,
 
-23 unhampered, beneficent, kindly, ^wisdom-07-23
+23 unhampered, beneficent, kindly,<br>Firm, secure, tranquil,<br>all-powerful, all-seeing,<br>And pervading all spirits,<br>though they be intelligent, pure and very subtle. ^wisdom-07-23
 
-Firm, secure, tranquil,
+24 For Wisdom is mobile beyond all motion,<br>and she penetrates and pervades all things by reason of her purity. ^wisdom-07-24
 
-all-powerful, all-seeing,
+25 For she is a breath of the might of God<br>and a pure emanation of the glory of the Almighty;<br>therefore nothing defiled can enter into her. ^wisdom-07-25
 
-And pervading all spirits,
+26 For she is the reflection of eternal light,<br>the spotless mirror of the power of God,<br>the image of his goodness. ^wisdom-07-26
 
-though they be intelligent, pure and very subtle.
-
-24 For Wisdom is mobile beyond all motion, ^wisdom-07-24
-
-and she penetrates and pervades all things by reason of her purity.
-
-25 For she is a breath of the might of God ^wisdom-07-25
-
-and a pure emanation of the glory of the Almighty;
-
-therefore nothing defiled can enter into her.
-
-26 For she is the reflection of eternal light, ^wisdom-07-26
-
-the spotless mirror of the power of God,
-
-the image of his goodness.
-
-27 Although she is one, she can do all things, ^wisdom-07-27
-
-and she renews everything while herself perduring;
-
-Passing into holy souls from age to age,
-
-she produces friends of God and prophets.
+27 Although she is one, she can do all things,<br>and she renews everything while herself perduring;<br>Passing into holy souls from age to age,<br>she produces friends of God and prophets. ^wisdom-07-27
 
 28 For God loves nothing so much as the one who dwells with Wisdom. ^wisdom-07-28
 
-29 For she is fairer than the sun ^wisdom-07-29
+29 For she is fairer than the sun<br>and surpasses every constellation of the stars.<br>Compared to light, she is found more radiant; ^wisdom-07-29
 
-and surpasses every constellation of the stars.
-
-Compared to light, she is found more radiant;
-
-30 though night supplants light, ^wisdom-07-30
-
-wickedness does not prevail over Wisdom.
+30 though night supplants light,<br>wickedness does not prevail over Wisdom. ^wisdom-07-30
 
 \* (7:1) First one formed of earth: Adam. The author omits throughout the book the proper names of the characters in sacred history of whom he speaks; see especially chap. [10].
 

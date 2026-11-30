@@ -22,55 +22,17 @@ description: Isaiah, Chapter 18
 
 ### Ethiopia
 
-1 Ah! Land of buzzing insects, ^isaiah-18-1
+1 Ah! Land of buzzing insects,<br>beyond the rivers of Ethiopia, ^isaiah-18-1
 
-beyond the rivers of Ethiopia,
+2 Sending ambassadors by sea,<br>in papyrus boats on the waters!<br>Go, swift messengers,<br>to a nation tall and bronzed,<br>To a people dreaded near and far,<br>a nation strong and conquering,<br>whose land is washed by rivers. ^isaiah-18-2
 
-2 Sending ambassadors by sea, ^isaiah-18-2
+3 All you who inhabit the world,<br>who dwell on earth,<br>When the signal is raised on the mountain, look!<br>When the trumpet blows, listen! ^isaiah-18-3
 
-in papyrus boats on the waters!
+4 For thus says the LORD to me:<br>I will be quiet, looking on from where I dwell,<br>Like the shimmering heat in sunshine,<br>like a cloud of dew at harvest time. ^isaiah-18-4
 
-Go, swift messengers,
+5 Before the vintage, when the flowering has ended,<br>and the blooms are succeeded by ripening grapes,<br>Then comes the cutting of branches with pruning hooks,<br>and the discarding of the lopped-off shoots. ^isaiah-18-5
 
-to a nation tall and bronzed,
-
-To a people dreaded near and far,
-
-a nation strong and conquering,
-
-whose land is washed by rivers.
-
-3 All you who inhabit the world, ^isaiah-18-3
-
-who dwell on earth,
-
-When the signal is raised on the mountain, look!
-
-When the trumpet blows, listen!
-
-4 For thus says the LORD to me: ^isaiah-18-4
-
-I will be quiet, looking on from where I dwell,
-
-Like the shimmering heat in sunshine,
-
-like a cloud of dew at harvest time.
-
-5 Before the vintage, when the flowering has ended, ^isaiah-18-5
-
-and the blooms are succeeded by ripening grapes,
-
-Then comes the cutting of branches with pruning hooks,
-
-and the discarding of the lopped-off shoots.
-
-6 They shall all be left to the mountain vultures ^isaiah-18-6
-
-and to the beasts of the earth;
-
-The vultures shall summer on them,
-
-all the beasts of the earth shall winter on them.
+6 They shall all be left to the mountain vultures<br>and to the beasts of the earth;<br>The vultures shall summer on them,<br>all the beasts of the earth shall winter on them. ^isaiah-18-6
 
 7 Then will gifts be brought to the LORD of hosts—to the place of the name of the LORD of hosts, Mount Zion—from a people tall and bronzed, from a people dreaded near and far, a nation strong and conquering, whose land is washed by rivers. ^isaiah-18-7
 

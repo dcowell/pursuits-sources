@@ -28,9 +28,7 @@ description: Numbers, Chapter 26
 
 3 So on the plains of Moab along the Jordan at Jericho, Moses and Eleazar the priest enrolled them, ^numbers-26-3
 
-4 those of twenty years or more, as the LORD had commanded Moses. ^numbers-26-4
-
-The Israelites who came out of the land of Egypt were as follows:
+4 those of twenty years or more, as the LORD had commanded Moses.<br>The Israelites who came out of the land of Egypt were as follows: ^numbers-26-4
 
 5 Reuben, the firstborn of Israel. The descendants of Reuben by their clans were: through Hanoch, the clan of the Hanochites; through Pallu, the clan of the Palluites; ^numbers-26-5
 
@@ -96,9 +94,7 @@ The Israelites who came out of the land of Egypt were as follows:
 
 36 These were the descendants of Shuthelah: through Eran, the clan of the Eranites. ^numbers-26-36
 
-37 These were the clans of the Ephraimites, of whom there were enrolled thirty-two thousand five hundred. ^numbers-26-37
-
-These were the descendants of Joseph by their clans.
+37 These were the clans of the Ephraimites, of whom there were enrolled thirty-two thousand five hundred.<br>These were the descendants of Joseph by their clans. ^numbers-26-37
 
 38 The descendants of Benjamin by their clans were: through Bela, the clan of the Belaites; through Ashbel, the clan of the Ashbelites; through Ahiram, the clan of the Ahiramites; ^numbers-26-38
 
@@ -144,9 +140,7 @@ These were the descendants of Joseph by their clans.
 
 57 These were the Levites enrolled by clans: through Gershon, the clan of the Gershonites; through Kohath, the clan of the Kohathites; through Merari, the clan of the Merarites. ^numbers-26-57
 
-58 These were clans of Levi: the clan of the Libnites, the clan of the Hebronites, the clan of the Mahlites, the clan of the Mushites, the clan of the Korahites. ^numbers-26-58
-
-Now Kohath begot Amram,
+58 These were clans of Levi: the clan of the Libnites, the clan of the Hebronites, the clan of the Mahlites, the clan of the Mushites, the clan of the Korahites.<br>Now Kohath begot Amram, ^numbers-26-58
 
 59 whose wife was named Jochebed. She was the daughter of Levi, born to Levi in Egypt. To Amram she bore Aaron and Moses and Miriam their sister. ^numbers-26-59
 

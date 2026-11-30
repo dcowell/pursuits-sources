@@ -40,18 +40,11 @@ Chapters [40] – [55] (Second Isaiah, or Deutero-Isaiah) are generally attribut
 
 The principal divisions of the Book of Isaiah are the following:
 
-1. [Isaiah 1] – [39]
-1. Indictment of Israel and Judah ([1:1] – [5:30])
-	2. The Book of Emmanuel ([6:1] – [12:6])
-	3. Oracles Against the Foreign Nations ([13:1] – [23:18])
-	4. Apocalypse of Isaiah ([24:1] – [27:13])
-	5. The Lord Alone, Israel’s and Judah’s Salvation ([28:1] – [33:24])
-	6. The Lord, Zion’s Avenger ([34:1] – [35:10])
-	7. Historical Appendix ([36:1] – [39:8])
-3. [Isaiah 40] – [55]
-1. The Lord’s Glory in Israel’s Liberation ([40:1] – [48:22])
-	2. Expiation of Sin, Spiritual Liberation of Israel ([49:1] – [55:13])
-5. [Isaiah 56] – [66]
+1 [Isaiah 1] – [39] ^isaiah-00-1
+1 Indictment of Israel and Judah ([1:1] – [5:30])<br>	2. The Book of Emmanuel ([6:1] – [12:6])<br>	3. Oracles Against the Foreign Nations ([13:1] – [23:18])<br>	4. Apocalypse of Isaiah ([24:1] – [27:13])<br>	5. The Lord Alone, Israel’s and Judah’s Salvation ([28:1] – [33:24])<br>	6. The Lord, Zion’s Avenger ([34:1] – [35:10])<br>	7. Historical Appendix ([36:1] – [39:8]) ^isaiah-00-1
+3 [Isaiah 40] – [55] ^isaiah-00-3
+1 The Lord’s Glory in Israel’s Liberation ([40:1] – [48:22])<br>	2. Expiation of Sin, Spiritual Liberation of Israel ([49:1] – [55:13]) ^isaiah-00-1
+5 [Isaiah 56] – [66] ^isaiah-00-5
 
 # Isaiah – Chapter Index
 

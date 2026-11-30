@@ -24,19 +24,11 @@ description: luke-chapter 11
 
 1 He was praying in a certain place, and when he had finished, one of his disciples said to him, “Lord, teach us to pray just as John taught his disciples.” ^luke-11-1
 
-2 He said to them, “When you pray, say: ^luke-11-2
-
-Father, hallowed be your name,
-
-your kingdom come.
+2 He said to them, “When you pray, say:<br>Father, hallowed be your name,<br>your kingdom come. ^luke-11-2
 
 3 Give us each day our daily bread ^luke-11-3
 
-4 and forgive us our sins ^luke-11-4
-
-for we ourselves forgive everyone in debt to us,
-
-and do not subject us to the final test.”
+4 and forgive us our sins<br>for we ourselves forgive everyone in debt to us,<br>and do not subject us to the final test.” ^luke-11-4
 
 **Further Teachings on Prayer.**
 

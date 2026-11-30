@@ -38,11 +38,11 @@ Yet it is unlikely that Peter addressed a letter to the Gentile churches of Asia
 
 The principal divisions of the First Letter of Peter are the following:
 
-1. Address ([1:1] – [2])
-2. The Gift and Call of God in Baptism ([1:3] – [2:10])
-3. The Christian in a Hostile World ([2:11] – [4:11])
-4. Advice to the Persecuted ([4:12] – [5:11])
-5. Conclusion ([5:12] – [14])
+1 Address ([1:1] – [2]) ^1-peter-00-1
+2 The Gift and Call of God in Baptism ([1:3] – [2:10]) ^1-peter-00-2
+3 The Christian in a Hostile World ([2:11] – [4:11]) ^1-peter-00-3
+4 Advice to the Persecuted ([4:12] – [5:11]) ^1-peter-00-4
+5 Conclusion ([5:12] – [14]) ^1-peter-00-5
 
 ---
 

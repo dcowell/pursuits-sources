@@ -34,9 +34,7 @@ description: romans-chapter 4
 
 6 So also David declares the blessedness of the person to whom God credits righteousness apart from works: ^romans-04-6
 
-7 “Blessed are they whose iniquities are forgiven ^romans-04-7
-
-and whose sins are covered.
+7 “Blessed are they whose iniquities are forgiven<br>and whose sins are covered. ^romans-04-7
 
 8 Blessed is the man whose sin the Lord does not record.” ^romans-04-8
 

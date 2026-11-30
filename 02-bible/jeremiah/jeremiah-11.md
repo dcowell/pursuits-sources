@@ -46,37 +46,15 @@ description: Jeremiah, Chapter 11
 
 12 Then the cities of Judah and the inhabitants of Jerusalem will go and cry out to the gods to whom they have been offering incense. But these gods will give them no help whatever in the time of their disaster. ^jeremiah-11-12
 
-13 For as many as your cities ^jeremiah-11-13
-
-are your gods, O Judah!
-
-As many as the streets of Jerusalem
-
-are the altars for sacrifice to Baal.
+13 For as many as your cities<br>are your gods, O Judah!<br>As many as the streets of Jerusalem<br>are the altars for sacrifice to Baal. ^jeremiah-11-13
 
 14 Now, you must not intercede for this people; do not raise on their behalf a cry or prayer! I will not listen when they call to me in the time of their disaster. ^jeremiah-11-14
 
 ### Sacrifices of No Avail
 
-15 What right has my beloved in my house, ^jeremiah-11-15
+15 What right has my beloved in my house,<br>while she devises her plots?<br>Can vows and sacred meat turn away<br>your disaster from you?<br>Will you still be jubilant ^jeremiah-11-15
 
-while she devises her plots?
-
-Can vows and sacred meat turn away
-
-your disaster from you?
-
-Will you still be jubilant
-
-16 when you hear the great tumult? ^jeremiah-11-16
-
-The LORD has named you
-
-“a spreading olive tree, a pleasure to behold”;
-
-Now he sets fire to it,
-
-its branches burn.
+16 when you hear the great tumult?<br>The LORD has named you<br>“a spreading olive tree, a pleasure to behold”;<br>Now he sets fire to it,<br>its branches burn. ^jeremiah-11-16
 
 17 The LORD of hosts who planted you has decreed disaster for you because of the evil done by the house of Israel and by the house of Judah, who provoked me by sacrificing to Baal. ^jeremiah-11-17
 
@@ -86,13 +64,7 @@ its branches burn.
 
 19 Yet I was like a trusting lamb led to slaughter, not knowing that they were hatching plots against me: “Let us destroy the tree in its vigor; let us cut him off from the land of the living, so that his name will no longer be remembered.” ^jeremiah-11-19
 
-20 But, you, LORD of hosts, just Judge, ^jeremiah-11-20
-
-searcher of mind and heart,
-
-Let me witness the vengeance you take on them,
-
-for to you I have entrusted my cause!
+20 But, you, LORD of hosts, just Judge,<br>searcher of mind and heart,<br>Let me witness the vengeance you take on them,<br>for to you I have entrusted my cause! ^jeremiah-11-20
 
 21 Therefore, thus says the LORD concerning the men of Anathoth who seek your life and say, “Do not prophesy in the name of the LORD; otherwise you shall die by our hand.” ^jeremiah-11-21
 

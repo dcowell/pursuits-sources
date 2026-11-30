@@ -34,11 +34,11 @@ The Christians to whom the letter is addressed are not identified, though it may
 
 The principal divisions of the Second Letter of Peter are the following:
 
-1. Address ([1:1–2])
-2. Exhortation to Christian Virtue ([1:3–21])
-3. Condemnation of the False Teachers ([2:1–22])
-4. The Delay of the Second Coming ([3:1–16])
-5. Final Exhortation and Doxology ([3:17–18])
+1 Address ([1:1–2]) ^2-peter-00-1
+2 Exhortation to Christian Virtue ([1:3–21]) ^2-peter-00-2
+3 Condemnation of the False Teachers ([2:1–22]) ^2-peter-00-3
+4 The Delay of the Second Coming ([3:1–16]) ^2-peter-00-4
+5 Final Exhortation and Doxology ([3:17–18]) ^2-peter-00-5
 
 # 2 Peter – Chapter Index
 

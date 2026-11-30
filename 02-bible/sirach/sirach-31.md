@@ -22,155 +22,69 @@ description: sirach-chapter 31
 
 ### The Proper Attitude Toward Riches
 
-1 Wakefulness over wealth wastes away the flesh, ^sirach-31-1
+1 Wakefulness over wealth wastes away the flesh,<br>and anxiety over it drives away sleep. ^sirach-31-1
 
-and anxiety over it drives away sleep.
+2 Wakeful anxiety banishes slumber;<br>more than a serious illness it disturbs repose. ^sirach-31-2
 
-2 Wakeful anxiety banishes slumber; ^sirach-31-2
+3 The rich labor to pile up wealth,<br>and if they rest, it is to enjoy pleasure; ^sirach-31-3
 
-more than a serious illness it disturbs repose.
+4 The poor labor for a meager living,<br>and if they ever rest, they become needy. ^sirach-31-4
 
-3 The rich labor to pile up wealth, ^sirach-31-3
+5 The lover of gold will not be free from sin;<br>whoever pursues money will be led astray by it. ^sirach-31-5
 
-and if they rest, it is to enjoy pleasure;
+6 Many have come to ruin for the sake of gold,<br>yet destruction lay before their very eyes; ^sirach-31-6
 
-4 The poor labor for a meager living, ^sirach-31-4
+7 It is a stumbling block for fools;<br>any simpleton will be ensnared by it. ^sirach-31-7
 
-and if they ever rest, they become needy.
+8 Happy the rich person found without fault,<br>who does not turn aside after wealth. ^sirach-31-8
 
-5 The lover of gold will not be free from sin; ^sirach-31-5
+9 Who is he, that we may praise him?<br>For he has done wonders among his people. ^sirach-31-9
 
-whoever pursues money will be led astray by it.
+10 Who has been tested by gold and been found perfect?<br>Let it be for him his glory;<br>Who could have sinned but did not,<br>and could have done evil but did not? ^sirach-31-10
 
-6 Many have come to ruin for the sake of gold, ^sirach-31-6
-
-yet destruction lay before their very eyes;
-
-7 It is a stumbling block for fools; ^sirach-31-7
-
-any simpleton will be ensnared by it.
-
-8 Happy the rich person found without fault, ^sirach-31-8
-
-who does not turn aside after wealth.
-
-9 Who is he, that we may praise him? ^sirach-31-9
-
-For he has done wonders among his people.
-
-10 Who has been tested by gold and been found perfect? ^sirach-31-10
-
-Let it be for him his glory;
-
-Who could have sinned but did not,
-
-and could have done evil but did not?
-
-11 So his good fortune is secure, ^sirach-31-11
-
-and the assembly will recount his praises.
+11 So his good fortune is secure,<br>and the assembly will recount his praises. ^sirach-31-11
 
 ### Table Etiquette
 
-12 Are you seated at the table of the great? ^sirach-31-12
+12 Are you seated at the table of the great?<br>Bring to it no greedy gullet,<br>Nor say, “How much food there is here!” ^sirach-31-12
 
-Bring to it no greedy gullet,
+13 Remember that the greedy eye is evil.<br>What has been created more greedy than the eye?<br>Therefore, it weeps for any cause. ^sirach-31-13
 
-Nor say, “How much food there is here!”
+15 Recognize that your neighbor feels as you do,<br>and keep in mind everything you dislike. ^sirach-31-15
 
-13 Remember that the greedy eye is evil. ^sirach-31-13
+14 Toward what he looks at, do not put out a hand;<br>nor reach for the same dish when he does. ^sirach-31-14
 
-What has been created more greedy than the eye?
+16 Eat, like anyone else, what is set before you,<br>but do not eat greedily, lest you be despised. ^sirach-31-16
 
-Therefore, it weeps for any cause.
+17 Be the first to stop, as befits good manners;<br>and do not gorge yourself, lest you give offense. ^sirach-31-17
 
-15 Recognize that your neighbor feels as you do, ^sirach-31-15
+18 If there are many with you at table,<br>do not be the first to stretch out your hand. ^sirach-31-18
 
-and keep in mind everything you dislike.
+19 Does not a little suffice for a well-bred person?<br>When he lies down, he does not wheeze. ^sirach-31-19
 
-14 Toward what he looks at, do not put out a hand; ^sirach-31-14
+20 Moderate eating ensures sound slumber<br>and a clear mind on rising the next day.<br>The distress of sleeplessness and of nausea<br>and colic are with the glutton! ^sirach-31-20
 
-nor reach for the same dish when he does.
+21 Should you have eaten too much,<br>get up to vomit and you will have relief. ^sirach-31-21
 
-16 Eat, like anyone else, what is set before you, ^sirach-31-16
+22 Listen to me, my child, and do not scorn me;<br>later you will find my advice good.<br>In whatever you do, be moderate,<br>and no sickness will befall you. ^sirach-31-22
 
-but do not eat greedily, lest you be despised.
+23 People bless one who is generous with food,<br>and this testimony to his goodness is lasting. ^sirach-31-23
 
-17 Be the first to stop, as befits good manners; ^sirach-31-17
+24 The city complains about one who is stingy with food,<br>and this testimony to his stinginess is lasting. ^sirach-31-24
 
-and do not gorge yourself, lest you give offense.
+25 Let not wine be the proof of your strength,<br>for wine has been the ruin of many. ^sirach-31-25
 
-18 If there are many with you at table, ^sirach-31-18
+26 As the furnace tests the work of the smith,<br>so does wine the hearts of the insolent. ^sirach-31-26
 
-do not be the first to stretch out your hand.
+27 Wine is very life to anyone,<br>if taken in moderation.<br>Does anyone really live who lacks the wine<br>which from the beginning was created for joy? ^sirach-31-27
 
-19 Does not a little suffice for a well-bred person? ^sirach-31-19
+28 Joy of heart, good cheer, and delight<br>is wine enough, drunk at the proper time. ^sirach-31-28
 
-When he lies down, he does not wheeze.
+29 Headache, bitterness, and disgrace<br>is wine drunk amid anger and strife. ^sirach-31-29
 
-20 Moderate eating ensures sound slumber ^sirach-31-20
+30 Wine in excess is a snare for the fool;<br>it lessens strength and multiplies wounds. ^sirach-31-30
 
-and a clear mind on rising the next day.
-
-The distress of sleeplessness and of nausea
-
-and colic are with the glutton!
-
-21 Should you have eaten too much, ^sirach-31-21
-
-get up to vomit and you will have relief.
-
-22 Listen to me, my child, and do not scorn me; ^sirach-31-22
-
-later you will find my advice good.
-
-In whatever you do, be moderate,
-
-and no sickness will befall you.
-
-23 People bless one who is generous with food, ^sirach-31-23
-
-and this testimony to his goodness is lasting.
-
-24 The city complains about one who is stingy with food, ^sirach-31-24
-
-and this testimony to his stinginess is lasting.
-
-25 Let not wine be the proof of your strength, ^sirach-31-25
-
-for wine has been the ruin of many.
-
-26 As the furnace tests the work of the smith, ^sirach-31-26
-
-so does wine the hearts of the insolent.
-
-27 Wine is very life to anyone, ^sirach-31-27
-
-if taken in moderation.
-
-Does anyone really live who lacks the wine
-
-which from the beginning was created for joy?
-
-28 Joy of heart, good cheer, and delight ^sirach-31-28
-
-is wine enough, drunk at the proper time.
-
-29 Headache, bitterness, and disgrace ^sirach-31-29
-
-is wine drunk amid anger and strife.
-
-30 Wine in excess is a snare for the fool; ^sirach-31-30
-
-it lessens strength and multiplies wounds.
-
-31 Do not wrangle with your neighbor when wine is served, ^sirach-31-31
-
-nor despise him while he is having a good time;
-
-Say no harsh words to him
-
-nor distress him by making demands.
+31 Do not wrangle with your neighbor when wine is served,<br>nor despise him while he is having a good time;<br>Say no harsh words to him<br>nor distress him by making demands. ^sirach-31-31
 
 \* (31:1] – [11) Solicitude for acquiring wealth and anxiety over preserving it disturb repose and easily lead to sin and ruin (vv. [1] – [7]). Cf. ([[matthew-06|Mt 6]]:25] – [34]. The rich who have not sinned or been seduced by wealth are worthy of highest praise (vv. [8] – [11]).
 

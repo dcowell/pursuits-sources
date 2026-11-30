@@ -82,9 +82,7 @@ description: 1 Chronicles, Chapter 24
 
 29 and Jerahmeel, of the sons of Kish. ^1-chronicles-24-29
 
-30 The sons of Mushi were Mahli, Eder, and Jerimoth. ^1-chronicles-24-30
-
-These were the sons of the Levites according to their ancestral houses.
+30 The sons of Mushi were Mahli, Eder, and Jerimoth.<br>These were the sons of the Levites according to their ancestral houses. ^1-chronicles-24-30
 
 31 They too, in the same manner as their kinsmen, the sons of Aaron, cast lots in the presence of King David, Zadok, Ahimelech, and the heads of the priestly and levitical families; the more important family did so in the same way as the less important one. ^1-chronicles-24-31
 

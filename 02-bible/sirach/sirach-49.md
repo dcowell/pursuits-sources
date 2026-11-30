@@ -22,97 +22,41 @@ description: sirach-chapter 49
 
 ### Josiah and the Prophets
 
-1 The name J OSIAH is like blended incense, ^sirach-49-1
+1 The name J OSIAH is like blended incense,<br>made lasting by a skilled perfumer.<br>Precious is his memory, like honey to the taste,<br>like music at a banquet. ^sirach-49-1
 
-made lasting by a skilled perfumer.
+2 For he grieved over our betrayals,<br>and destroyed the abominable idols. ^sirach-49-2
 
-Precious is his memory, like honey to the taste,
+3 He kept his heart fixed on God,<br>and in times of lawlessness practiced virtue. ^sirach-49-3
 
-like music at a banquet.
+4 Except for David, Hezekiah, and Josiah,<br>they all were wicked;<br>They abandoned the Law of the Most High,<br>these kings of Judah, right to the very end. ^sirach-49-4
 
-2 For he grieved over our betrayals, ^sirach-49-2
+5 So he gave over their power to others,<br>their glory to a foreign nation ^sirach-49-5
 
-and destroyed the abominable idols.
+6 Who burned the holy city<br>and left its streets desolate, ^sirach-49-6
 
-3 He kept his heart fixed on God, ^sirach-49-3
+7 As foretold by J EREMIAH. They mistreated him<br>who even in the womb had been made a prophet,<br>To root out, pull down, and destroy,<br>and then to build and to plant. ^sirach-49-7
 
-and in times of lawlessness practiced virtue.
+8 E ZEKIEL beheld a vision<br>and described the different creatures of the chariot; ^sirach-49-8
 
-4 Except for David, Hezekiah, and Josiah, ^sirach-49-4
+9 He also referred to J OB,<br>who always persevered in the right path. ^sirach-49-9
 
-they all were wicked;
-
-They abandoned the Law of the Most High,
-
-these kings of Judah, right to the very end.
-
-5 So he gave over their power to others, ^sirach-49-5
-
-their glory to a foreign nation
-
-6 Who burned the holy city ^sirach-49-6
-
-and left its streets desolate,
-
-7 As foretold by J EREMIAH. They mistreated him ^sirach-49-7
-
-who even in the womb had been made a prophet,
-
-To root out, pull down, and destroy,
-
-and then to build and to plant.
-
-8 E ZEKIEL beheld a vision ^sirach-49-8
-
-and described the different creatures of the chariot;
-
-9 He also referred to J OB, ^sirach-49-9
-
-who always persevered in the right path.
-
-10 Then, too, the T WELVE P ROPHETS — ^sirach-49-10
-
-may their bones flourish with new life where they lie!—
-
-They gave new strength to Jacob
-
-and saved him with steadfast hope.
+10 Then, too, the T WELVE P ROPHETS —<br>may their bones flourish with new life where they lie!—<br>They gave new strength to Jacob<br>and saved him with steadfast hope. ^sirach-49-10
 
 ### The Heroes After the Exile
 
-11 How to extol Z ERUBBABEL? ^sirach-49-11
+11 How to extol Z ERUBBABEL?<br>He was like a signet ring on the right hand, ^sirach-49-11
 
-He was like a signet ring on the right hand,
+12 And J ESHUA, Jozadak’s son?<br>In their time they rebuilt the altar<br>And erected the holy temple,<br>destined for everlasting glory. ^sirach-49-12
 
-12 And J ESHUA, Jozadak’s son? ^sirach-49-12
-
-In their time they rebuilt the altar
-
-And erected the holy temple,
-
-destined for everlasting glory.
-
-13 Exalted be the memory of N EHEMIAH! ^sirach-49-13
-
-He rebuilt our ruined walls,
-
-Restored our shattered defenses,
-
-and set up gates and bars.
+13 Exalted be the memory of N EHEMIAH!<br>He rebuilt our ruined walls,<br>Restored our shattered defenses,<br>and set up gates and bars. ^sirach-49-13
 
 ### The Earliest Patriarchs
 
-14 Few on earth have been created like E NOCH; ^sirach-49-14
+14 Few on earth have been created like E NOCH;<br>he also was taken up bodily. ^sirach-49-14
 
-he also was taken up bodily.
+15 Was ever a man born like J OSEPH?<br>Even his dead body was provided for. ^sirach-49-15
 
-15 Was ever a man born like J OSEPH? ^sirach-49-15
-
-Even his dead body was provided for.
-
-16 Glorious, too, were S HEM and S ETH and E NOSH; ^sirach-49-16
-
-but beyond that of any living being was the splendor of A DAM.
+16 Glorious, too, were S HEM and S ETH and E NOSH;<br>but beyond that of any living being was the splendor of A DAM. ^sirach-49-16
 
 \* (49:1] – [10) Ben Sira’s praise of King Josiah (vv. [1] – [3]) and of the prophets Jeremiah and Ezekiel and the minor prophets (vv. [7] – [10]) derives from their spirit of fidelity to the Lord and his Law (vv. [4] – [6], [10]).
 

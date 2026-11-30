@@ -20,221 +20,59 @@ description: Isaiah, Chapter 65
 
 ## Chapter 65
 
-1 I was ready to respond to those who did not ask, ^isaiah-65-1
+1 I was ready to respond to those who did not ask,<br>to be found by those who did not seek me.<br>I said: Here I am! Here I am!<br>To a nation that did not invoke my name. ^isaiah-65-1
 
-to be found by those who did not seek me.
+2 I have stretched out my hands all day<br>to a rebellious people,<br>Who walk in a way that is not good,<br>following their own designs; ^isaiah-65-2
 
-I said: Here I am! Here I am!
+3 A people who provoke me<br>continually to my face,<br>Offering sacrifices in gardens<br>and burning incense on bricks, ^isaiah-65-3
 
-To a nation that did not invoke my name.
+4 Sitting in tombs<br>and spending the night in caves,<br>Eating the flesh of pigs,<br>with broth of unclean meat in their dishes; ^isaiah-65-4
 
-2 I have stretched out my hands all day ^isaiah-65-2
+5 Crying out, “Hold back,<br>do not come near me, lest I render you holy!”<br>These things are smoke in my nostrils,<br>a fire that burns all the day. ^isaiah-65-5
 
-to a rebellious people,
+6 See, it stands written before me;<br>I will not remain quiet until I have repaid in full ^isaiah-65-6
 
-Who walk in a way that is not good,
-
-following their own designs;
-
-3 A people who provoke me ^isaiah-65-3
-
-continually to my face,
-
-Offering sacrifices in gardens
-
-and burning incense on bricks,
-
-4 Sitting in tombs ^isaiah-65-4
-
-and spending the night in caves,
-
-Eating the flesh of pigs,
-
-with broth of unclean meat in their dishes;
-
-5 Crying out, “Hold back, ^isaiah-65-5
-
-do not come near me, lest I render you holy!”
-
-These things are smoke in my nostrils,
-
-a fire that burns all the day.
-
-6 See, it stands written before me; ^isaiah-65-6
-
-I will not remain quiet until I have repaid in full
-
-7 Your crimes and the crimes of your ancestors as well, ^isaiah-65-7
-
-says the LORD.
-
-Since they burned incense on the mountains,
-
-and insulted me on the hills,
-
-I will at once pour out in full measure
-
-their recompense into their laps.
+7 Your crimes and the crimes of your ancestors as well,<br>says the LORD.<br>Since they burned incense on the mountains,<br>and insulted me on the hills,<br>I will at once pour out in full measure<br>their recompense into their laps. ^isaiah-65-7
 
 ### Fate of the Just and Unjust in Israel
 
-8 Thus says the LORD: ^isaiah-65-8
+8 Thus says the LORD:<br>As when the juice is pressed from a cluster,<br>and someone says, “Do not destroy it,<br>for there is still good in it,”<br>So will I do for the sake of my servants:<br>I will not destroy them all. ^isaiah-65-8
 
-As when the juice is pressed from a cluster,
+9 From Jacob I will bring forth offspring,<br>from Judah, those who are to possess my mountains;<br>My chosen ones shall possess the land,<br>my servants shall dwell there. ^isaiah-65-9
 
-and someone says, “Do not destroy it,
+10 Sharon shall become a pasture for the flocks,<br>the Valley of Anchor a resting place for the cattle,<br>for my people who have sought me. ^isaiah-65-10
 
-for there is still good in it,”
+11 But you who forsake the LORD,<br>who forget my holy mountain,<br>Who spread a table for Fortune<br>and fill cups of mixed wine for Destiny, ^isaiah-65-11
 
-So will I do for the sake of my servants:
+12 You I will destine for the sword;<br>you shall all bow down for slaughter;<br>Because I called and you did not answer,<br>I spoke and you did not listen,<br>But did what is evil in my sight<br>and things I do not delight in, you chose, ^isaiah-65-12
 
-I will not destroy them all.
+13 therefore thus says the Lord G OD:<br>My servants shall eat,<br>but you shall go hungry;<br>My servants shall drink,<br>but you shall be thirsty;<br>My servants shall rejoice,<br>but you shall be put to shame; ^isaiah-65-13
 
-9 From Jacob I will bring forth offspring, ^isaiah-65-9
+14 My servants shall shout<br>for joy of heart,<br>But you shall cry out for grief of heart,<br>and howl for anguish of spirit. ^isaiah-65-14
 
-from Judah, those who are to possess my mountains;
+15 You will leave your name for a curse to my chosen ones<br>when the Lord G OD slays you,<br>and calls his servants by another name. ^isaiah-65-15
 
-My chosen ones shall possess the land,
-
-my servants shall dwell there.
-
-10 Sharon shall become a pasture for the flocks, ^isaiah-65-10
-
-the Valley of Anchor a resting place for the cattle,
-
-for my people who have sought me.
-
-11 But you who forsake the LORD, ^isaiah-65-11
-
-who forget my holy mountain,
-
-Who spread a table for Fortune
-
-and fill cups of mixed wine for Destiny,
-
-12 You I will destine for the sword; ^isaiah-65-12
-
-you shall all bow down for slaughter;
-
-Because I called and you did not answer,
-
-I spoke and you did not listen,
-
-But did what is evil in my sight
-
-and things I do not delight in, you chose,
-
-13 therefore thus says the Lord G OD: ^isaiah-65-13
-
-My servants shall eat,
-
-but you shall go hungry;
-
-My servants shall drink,
-
-but you shall be thirsty;
-
-My servants shall rejoice,
-
-but you shall be put to shame;
-
-14 My servants shall shout ^isaiah-65-14
-
-for joy of heart,
-
-But you shall cry out for grief of heart,
-
-and howl for anguish of spirit.
-
-15 You will leave your name for a curse to my chosen ones ^isaiah-65-15
-
-when the Lord G OD slays you,
-
-and calls his servants by another name.
-
-16 Whoever invokes a blessing in the land ^isaiah-65-16
-
-shall bless by the God of truth;
-
-Whoever takes an oath in the land
-
-shall swear by the God of truth;
-
-For the hardships of the past shall be forgotten
-
-and hidden from my eyes.
+16 Whoever invokes a blessing in the land<br>shall bless by the God of truth;<br>Whoever takes an oath in the land<br>shall swear by the God of truth;<br>For the hardships of the past shall be forgotten<br>and hidden from my eyes. ^isaiah-65-16
 
 ### A World Renewed
 
-17 See, I am creating new heavens ^isaiah-65-17
+17 See, I am creating new heavens<br>and a new earth;<br>The former things shall not be remembered<br>nor come to mind. ^isaiah-65-17
 
-and a new earth;
+18 Instead, shout for joy and be glad forever<br>in what I am creating.<br>Indeed, I am creating Jerusalem to be a joy<br>and its people to be a delight; ^isaiah-65-18
 
-The former things shall not be remembered
+19 I will rejoice in Jerusalem<br>and exult in my people.<br>No longer shall the sound of weeping be heard there,<br>or the sound of crying; ^isaiah-65-19
 
-nor come to mind.
+20 No longer shall there be in it<br>an infant who lives but a few days,<br>nor anyone who does not live a full lifetime;<br>One who dies at a hundred years shall be considered a youth,<br>and one who falls short of a hundred shall be thought accursed. ^isaiah-65-20
 
-18 Instead, shout for joy and be glad forever ^isaiah-65-18
+21 They shall build houses and live in them,<br>they shall plant vineyards and eat their fruit; ^isaiah-65-21
 
-in what I am creating.
+22 They shall not build and others live there;<br>they shall not plant and others eat.<br>As the years of a tree, so the years of my people;<br>and my chosen ones shall long enjoy<br>the work of their hands. ^isaiah-65-22
 
-Indeed, I am creating Jerusalem to be a joy
+23 They shall not toil in vain,<br>nor beget children for sudden destruction;<br>For they shall be a people blessed by the LORD<br>and their descendants with them. ^isaiah-65-23
 
-and its people to be a delight;
+24 Before they call, I will answer;<br>while they are yet speaking, I will hear. ^isaiah-65-24
 
-19 I will rejoice in Jerusalem ^isaiah-65-19
-
-and exult in my people.
-
-No longer shall the sound of weeping be heard there,
-
-or the sound of crying;
-
-20 No longer shall there be in it ^isaiah-65-20
-
-an infant who lives but a few days,
-
-nor anyone who does not live a full lifetime;
-
-One who dies at a hundred years shall be considered a youth,
-
-and one who falls short of a hundred shall be thought accursed.
-
-21 They shall build houses and live in them, ^isaiah-65-21
-
-they shall plant vineyards and eat their fruit;
-
-22 They shall not build and others live there; ^isaiah-65-22
-
-they shall not plant and others eat.
-
-As the years of a tree, so the years of my people;
-
-and my chosen ones shall long enjoy
-
-the work of their hands.
-
-23 They shall not toil in vain, ^isaiah-65-23
-
-nor beget children for sudden destruction;
-
-For they shall be a people blessed by the LORD
-
-and their descendants with them.
-
-24 Before they call, I will answer; ^isaiah-65-24
-
-while they are yet speaking, I will hear.
-
-25 The wolf and the lamb shall pasture together, ^isaiah-65-25
-
-and the lion shall eat hay like the ox—
-
-but the serpent’s food shall be dust.
-
-None shall harm or destroy
-
-on all my holy mountain, says the LORD.
+25 The wolf and the lamb shall pasture together,<br>and the lion shall eat hay like the ox—<br>but the serpent’s food shall be dust.<br>None shall harm or destroy<br>on all my holy mountain, says the LORD. ^isaiah-65-25
 
 \* (65:1] – [7) These verses serve as a response to the preceding questions about God’s inaction ([64:6], [11]). It is not God who has been absent, but the people who have walked away from God by idolatrous acts and rituals (vv. [3] – [4]). That is the reason for their punishment (vv. [6] – [7]).
 

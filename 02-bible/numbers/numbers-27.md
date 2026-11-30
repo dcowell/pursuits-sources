@@ -44,9 +44,7 @@ description: Numbers, Chapter 27
 
 10 if he has no brothers, you shall give his heritage to his father’s brothers; ^numbers-27-10
 
-11 if his father had no brothers, you shall give his heritage to his nearest relative in his clan, who shall then take possession of it. ^numbers-27-11
-
-This will be the statutory procedure for the Israelites, as the LORD commanded Moses.
+11 if his father had no brothers, you shall give his heritage to his nearest relative in his clan, who shall then take possession of it.<br>This will be the statutory procedure for the Israelites, as the LORD commanded Moses. ^numbers-27-11
 
 **Joshua to Succeed Moses.**
 

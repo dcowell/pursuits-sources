@@ -22,143 +22,45 @@ description: Hosea, Chapter 4
 
 ### Indictment of Israel
 
-1 Hear the word of the LORD, Israelites, ^hosea-04-1
+1 Hear the word of the LORD, Israelites,<br>for the LORD has a dispute<br>with the inhabitants of the land:<br>There is no fidelity, no loyalty,<br>no knowledge of God in the land. ^hosea-04-1
 
-for the LORD has a dispute
+2 Swearing, lying, murder,<br>stealing and [[adultery]] break out;<br>bloodshed follows bloodshed. ^hosea-04-2
 
-with the inhabitants of the land:
-
-There is no fidelity, no loyalty,
-
-no knowledge of God in the land.
-
-2 Swearing, lying, murder, ^hosea-04-2
-
-stealing and [[adultery]] break out;
-
-bloodshed follows bloodshed.
-
-3 Therefore the land dries up, ^hosea-04-3
-
-and everything that dwells in it languishes:
-
-The beasts of the field,
-
-the birds of the air,
-
-and even the fish of the sea perish.
+3 Therefore the land dries up,<br>and everything that dwells in it languishes:<br>The beasts of the field,<br>the birds of the air,<br>and even the fish of the sea perish. ^hosea-04-3
 
 ### Guilt of Priest and of People
 
-4 But let no one accuse, let no one rebuke; ^hosea-04-4
+4 But let no one accuse, let no one rebuke;<br>with you is my dispute, priest! ^hosea-04-4
 
-with you is my dispute, priest!
+5 You will stumble in the day,<br>and the prophet will stumble with you at night;<br>I will make an end of your mother. ^hosea-04-5
 
-5 You will stumble in the day, ^hosea-04-5
+6 My people are ruined for lack of knowledge!<br>Since you have rejected knowledge,<br>I will reject you from serving as my priest;<br>Since you have forgotten the law of your God,<br>I will also forget your children. ^hosea-04-6
 
-and the prophet will stumble with you at night;
+7 The more they multiplied, the more they sinned against me,<br>I will change their glory into shame. ^hosea-04-7
 
-I will make an end of your mother.
+8 They feed on the sin of my people,<br>and are greedy for their iniquity. ^hosea-04-8
 
-6 My people are ruined for lack of knowledge! ^hosea-04-6
+9 Like people, like priest:<br>I will punish them for their ways,<br>and repay them for their deeds. ^hosea-04-9
 
-Since you have rejected knowledge,
+10 They will eat but not be satisfied,<br>they will promote prostitution but not increase,<br>Because they have abandoned the LORD,<br>devoting themselves ^hosea-04-10
 
-I will reject you from serving as my priest;
+11 to prostitution.<br>Aged wine and new wine<br>take away understanding. ^hosea-04-11
 
-Since you have forgotten the law of your God,
+12 My people consult their piece of wood,<br>and their wand makes pronouncements for them,<br>For the spirit of prostitution has led them astray;<br>they prostitute themselves, forsaking their God. ^hosea-04-12
 
-I will also forget your children.
+13 On the mountaintops they offer sacrifice<br>and on the hills they burn incense,<br>Beneath oak and poplar and terebinth,<br>because of their pleasant shade.<br>Therefore your daughters prostitute themselves,<br>and your daughters-in-law commit [[adultery]]. ^hosea-04-13
 
-7 The more they multiplied, the more they sinned against me, ^hosea-04-7
+14 I will not punish your daughters for their prostitution,<br>nor your daughters-in-law for their [[adultery]],<br>Because the men themselves consort with prostitutes,<br>and with temple women they offer sacrifice!<br>Thus a people without understanding comes to ruin. ^hosea-04-14
 
-I will change their glory into shame.
+15 Though you prostitute yourself, Israel,<br>do not let Judah become guilty!<br>Do not come to Gilgal,<br>do not go up to Beth-aven,<br>do not swear, “As the Lord lives!” ^hosea-04-15
 
-8 They feed on the sin of my people, ^hosea-04-8
+16 For like a stubborn cow,<br>Israel is stubborn;<br>Will the LORD now pasture them,<br>like lambs in a broad meadow? ^hosea-04-16
 
-and are greedy for their iniquity.
+17 Ephraim is bound to idols,<br>let him alone! ^hosea-04-17
 
-9 Like people, like priest: ^hosea-04-9
+18 When their drinking is over,<br>they give themselves to prostitution;<br>they love shame more than their honor. ^hosea-04-18
 
-I will punish them for their ways,
-
-and repay them for their deeds.
-
-10 They will eat but not be satisfied, ^hosea-04-10
-
-they will promote prostitution but not increase,
-
-Because they have abandoned the LORD,
-
-devoting themselves
-
-11 to prostitution. ^hosea-04-11
-
-Aged wine and new wine
-
-take away understanding.
-
-12 My people consult their piece of wood, ^hosea-04-12
-
-and their wand makes pronouncements for them,
-
-For the spirit of prostitution has led them astray;
-
-they prostitute themselves, forsaking their God.
-
-13 On the mountaintops they offer sacrifice ^hosea-04-13
-
-and on the hills they burn incense,
-
-Beneath oak and poplar and terebinth,
-
-because of their pleasant shade.
-
-Therefore your daughters prostitute themselves,
-
-and your daughters-in-law commit [[adultery]].
-
-14 I will not punish your daughters for their prostitution, ^hosea-04-14
-
-nor your daughters-in-law for their [[adultery]],
-
-Because the men themselves consort with prostitutes,
-
-and with temple women they offer sacrifice!
-
-Thus a people without understanding comes to ruin.
-
-15 Though you prostitute yourself, Israel, ^hosea-04-15
-
-do not let Judah become guilty!
-
-Do not come to Gilgal,
-
-do not go up to Beth-aven,
-
-do not swear, “As the Lord lives!”
-
-16 For like a stubborn cow, ^hosea-04-16
-
-Israel is stubborn;
-
-Will the LORD now pasture them,
-
-like lambs in a broad meadow?
-
-17 Ephraim is bound to idols, ^hosea-04-17
-
-let him alone!
-
-18 When their drinking is over, ^hosea-04-18
-
-they give themselves to prostitution;
-
-they love shame more than their honor.
-
-19 A wind has bound them up in its wings; ^hosea-04-19
-
-they shall be ashamed because of their altars.
+19 A wind has bound them up in its wings;<br>they shall be ashamed because of their altars. ^hosea-04-19
 
 \* (4:1] – [3) The introduction to the oracles (chaps. [4] – [11]) which begin with “Hear the word of the Lord” ([4:1]) and end with “oracle of the Lord” ([11:11]).
 

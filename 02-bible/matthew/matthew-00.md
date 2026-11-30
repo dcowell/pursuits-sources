@@ -72,13 +72,13 @@ As for the place where the gospel was composed, a plausible suggestion is that i
 
 The principal divisions of the Gospel according to Matthew are the following:
 
-1. The Infancy Narrative ([1:1] – [2:23])
-2. The Proclamation of the Kingdom ([3:1] – [7:29])
-3. Ministry and Mission in Galilee ([8:1] – [11:1])
-4. Opposition from Israel ([11:2] – [13:53])
-5. Jesus, the Kingdom, and the Church ([13:54] – [18:35])
-6. Ministry in Judea and Jerusalem ([19:1] – [25:46])
-7. The Passion and Resurrection ([26:1] – [28:20])
+1 The Infancy Narrative ([1:1] – [2:23]) ^matthew-00-1
+2 The Proclamation of the Kingdom ([3:1] – [7:29]) ^matthew-00-2
+3 Ministry and Mission in Galilee ([8:1] – [11:1]) ^matthew-00-3
+4 Opposition from Israel ([11:2] – [13:53]) ^matthew-00-4
+5 Jesus, the Kingdom, and the Church ([13:54] – [18:35]) ^matthew-00-5
+6 Ministry in Judea and Jerusalem ([19:1] – [25:46]) ^matthew-00-6
+7 The Passion and Resurrection ([26:1] – [28:20]) ^matthew-00-7
 
 ---
 

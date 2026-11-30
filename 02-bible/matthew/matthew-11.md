@@ -44,11 +44,7 @@ description: Matthew, Chapter 11
 
 9 Then why did you go out? To see a prophet? Yes, I tell you, and more than a prophet. ^matthew-11-9
 
-10 This is the one about whom it is written: ^matthew-11-10
-
-‘Behold, I am sending my messenger ahead of you;
-
-he will prepare your way before you.’
+10 This is the one about whom it is written:<br>‘Behold, I am sending my messenger ahead of you;<br>he will prepare your way before you.’ ^matthew-11-10
 
 11 Amen, I say to you, among those born of women there has been none greater than John the Baptist; yet the least in the kingdom of heaven is greater than he. ^matthew-11-11
 
@@ -76,13 +72,7 @@ he will prepare your way before you.’
 
 22 But I tell you, it will be more tolerable for Tyre and Sidon on the day of judgment than for you. ^matthew-11-22
 
-23 And as for you, Capernaum: ^matthew-11-23
-
-‘Will you be exalted to heaven?
-
-You will go down to the netherworld.’
-
-For if the mighty deeds done in your midst had been done in Sodom, it would have remained until this day.
+23 And as for you, Capernaum:<br>‘Will you be exalted to heaven?<br>You will go down to the netherworld.’<br>For if the mighty deeds done in your midst had been done in Sodom, it would have remained until this day. ^matthew-11-23
 
 24 But I tell you, it will be more tolerable for the land of Sodom on the day of judgment than for you.” ^matthew-11-24
 

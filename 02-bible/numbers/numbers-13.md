@@ -28,9 +28,7 @@ description: Numbers, Chapter 13
 
 3 So Moses sent them from the wilderness of Paran, at the direction of the LORD. All of them were leaders among the Israelites. ^numbers-13-3
 
-4 These were their names: ^numbers-13-4
-
-from the tribe of Reuben, Shammua, son of Zaccur;
+4 These were their names:<br>from the tribe of Reuben, Shammua, son of Zaccur; ^numbers-13-4
 
 5 from the tribe of Simeon, Shaphat, son of Hori; ^numbers-13-5
 

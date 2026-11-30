@@ -32,12 +32,12 @@ If Paul is considered the more immediate author, the Pastorals are to be dated b
 
 The principal divisions of the First Letter to Timothy are the following:
 
-1. Address ([1:1] – [2])
-2. Sound Teaching ([1:3] – [20])
-3. Problems of Discipline ([2:1] – [4:16])
-4. Duties toward Others ([5:1] – [6:2a])
-5. False Teaching and True Wealth ([6:2b] – [19])
-6. Final Recommendation and Warning ([6:20] – [21])
+1 Address ([1:1] – [2]) ^1-timothy-00-1
+2 Sound Teaching ([1:3] – [20]) ^1-timothy-00-2
+3 Problems of Discipline ([2:1] – [4:16]) ^1-timothy-00-3
+4 Duties toward Others ([5:1] – [6:2a]) ^1-timothy-00-4
+5 False Teaching and True Wealth ([6:2b] – [19]) ^1-timothy-00-5
+6 Final Recommendation and Warning ([6:20] – [21]) ^1-timothy-00-6
 
 # 1 Timothy – Chapter Index
 

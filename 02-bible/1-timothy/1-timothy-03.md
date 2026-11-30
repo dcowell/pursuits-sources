@@ -54,19 +54,7 @@ description: 1 Timothy, Chapter 3
 
 15 But if I should be delayed, you should know how to behave in the household of God, which is the church of the living God, the pillar and foundation of truth. ^1-timothy-03-15
 
-16 Undeniably great is the mystery of devotion, ^1-timothy-03-16
-
-Who was manifested in the flesh,
-
-vindicated in the spirit,
-
-seen by angels,
-
-proclaimed to the Gentiles,
-
-believed in throughout the world,
-
-taken up in glory.
+16 Undeniably great is the mystery of devotion,<br>Who was manifested in the flesh,<br>vindicated in the spirit,<br>seen by angels,<br>proclaimed to the Gentiles,<br>believed in throughout the world,<br>taken up in glory. ^1-timothy-03-16
 
 \* (3:1] – [7) The passage begins by commending those who aspire to the office of bishop (*episkopos*; see note on [Phil 1:1]) within the community, but this first sentence ([1 Tm 3:1]) may also imply a warning about the great responsibilities involved. The writer proceeds to list the qualifications required: personal stability and graciousness; talent for teaching ([1 Tm 3:2]); moderation in habits and temperament ([1 Tm 3:3]); managerial ability ([1 Tm 3:4]); and experience in Christian living ([1 Tm 3:5] – [6]). Moreover, the candidate’s previous life should provide no grounds for the charge that he did not previously practice what he now preaches. No list of qualifications for presbyters appears in 1 Timothy. The presbyter-bishops here and in Titus (see note on [Ti 1:5] – [9]) lack certain functions reserved here for Paul and Timothy.
 

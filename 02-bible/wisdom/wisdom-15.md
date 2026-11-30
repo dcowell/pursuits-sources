@@ -20,123 +20,47 @@ description: Wisdom, Chapter 15
 
 ## Chapter 15
 
-1 But you, our God, are good and true, ^wisdom-15-1
+1 But you, our God, are good and true,<br>slow to anger, and governing all with mercy. ^wisdom-15-1
 
-slow to anger, and governing all with mercy.
+2 For even if we sin, we are yours, and know your might;<br>but we will not sin, knowing that we belong to you. ^wisdom-15-2
 
-2 For even if we sin, we are yours, and know your might; ^wisdom-15-2
+3 For to know you well is complete righteousness,<br>and to know your might is the root of immortality. ^wisdom-15-3
 
-but we will not sin, knowing that we belong to you.
+4 For the evil creation of human fancy did not deceive us,<br>nor the fruitless labor of painters,<br>A form smeared with varied colors, ^wisdom-15-4
 
-3 For to know you well is complete righteousness, ^wisdom-15-3
+5 the sight of which arouses yearning in a fool,<br>till he longs for the inanimate form of a dead image. ^wisdom-15-5
 
-and to know your might is the root of immortality.
-
-4 For the evil creation of human fancy did not deceive us, ^wisdom-15-4
-
-nor the fruitless labor of painters,
-
-A form smeared with varied colors,
-
-5 the sight of which arouses yearning in a fool, ^wisdom-15-5
-
-till he longs for the inanimate form of a dead image.
-
-6 Lovers of evil things, and worthy of such hopes ^wisdom-15-6
-
-are they who make them and long for them and worship them.
+6 Lovers of evil things, and worthy of such hopes<br>are they who make them and long for them and worship them. ^wisdom-15-6
 
 ### The Potter’s Clay Idols
 
-7 For the potter, laboriously working the soft earth, ^wisdom-15-7
+7 For the potter, laboriously working the soft earth,<br>molds for our service each single article:<br>He fashions out of the same clay<br>both the vessels that serve for clean purposes<br>and their opposites, all alike;<br>As to what shall be the use of each vessel of either class<br>the worker in clay is the judge. ^wisdom-15-7
 
-molds for our service each single article:
+8 With misspent toil he molds a meaningless god from the selfsame clay,<br>though he himself shortly before was made from the earth,<br>And is soon to go whence he was taken,<br>when the life that was lent him is demanded back. ^wisdom-15-8
 
-He fashions out of the same clay
+9 But his concern is not that he is to die<br>nor that his span of life is brief;<br>Rather, he vies with goldsmiths and silversmiths<br>and emulates molders of bronze,<br>and takes pride in fashioning counterfeits. ^wisdom-15-9
 
-both the vessels that serve for clean purposes
+10 Ashes his heart is! more worthless than earth is his hope,<br>more ignoble than clay his life; ^wisdom-15-10
 
-and their opposites, all alike;
+11 Because he knew not the one who fashioned him,<br>and breathed into him a quickening soul,<br>and infused a vital spirit. ^wisdom-15-11
 
-As to what shall be the use of each vessel of either class
+12 Instead, he esteemed our life a mere game,<br>and our span of life a holiday for gain;<br>“For one must,” says he, “make a profit in every way, be it even from evil.” ^wisdom-15-12
 
-the worker in clay is the judge.
+13 For more than anyone else he knows that he is sinning,<br>when out of earthen stuff he creates fragile vessels and idols alike. ^wisdom-15-13
 
-8 With misspent toil he molds a meaningless god from the selfsame clay, ^wisdom-15-8
+14 But most stupid of all and worse than senseless in mind,<br>are the enemies of your people who enslaved them. ^wisdom-15-14
 
-though he himself shortly before was made from the earth,
+15 For they esteemed all the idols of the nations as gods,<br>which cannot use their eyes to see,<br>nor nostrils to breathe the air,<br>Nor ears to hear,<br>nor fingers on their hands for feeling;<br>even their feet are useless to walk with. ^wisdom-15-15
 
-And is soon to go whence he was taken,
+16 For it was a mere human being who made them;<br>one living on borrowed breath who fashioned them.<br>For no one is able to fashion a god like himself; ^wisdom-15-16
 
-when the life that was lent him is demanded back.
-
-9 But his concern is not that he is to die ^wisdom-15-9
-
-nor that his span of life is brief;
-
-Rather, he vies with goldsmiths and silversmiths
-
-and emulates molders of bronze,
-
-and takes pride in fashioning counterfeits.
-
-10 Ashes his heart is! more worthless than earth is his hope, ^wisdom-15-10
-
-more ignoble than clay his life;
-
-11 Because he knew not the one who fashioned him, ^wisdom-15-11
-
-and breathed into him a quickening soul,
-
-and infused a vital spirit.
-
-12 Instead, he esteemed our life a mere game, ^wisdom-15-12
-
-and our span of life a holiday for gain;
-
-“For one must,” says he, “make a profit in every way, be it even from evil.”
-
-13 For more than anyone else he knows that he is sinning, ^wisdom-15-13
-
-when out of earthen stuff he creates fragile vessels and idols alike.
-
-14 But most stupid of all and worse than senseless in mind, ^wisdom-15-14
-
-are the enemies of your people who enslaved them.
-
-15 For they esteemed all the idols of the nations as gods, ^wisdom-15-15
-
-which cannot use their eyes to see,
-
-nor nostrils to breathe the air,
-
-Nor ears to hear,
-
-nor fingers on their hands for feeling;
-
-even their feet are useless to walk with.
-
-16 For it was a mere human being who made them; ^wisdom-15-16
-
-one living on borrowed breath who fashioned them.
-
-For no one is able to fashion a god like himself;
-
-17 he is mortal, and what he makes with lawless hands is dead. ^wisdom-15-17
-
-For he is better than the things he worships;
-
-he at least lives, but never his idols.
+17 he is mortal, and what he makes with lawless hands is dead.<br>For he is better than the things he worships;<br>he at least lives, but never his idols. ^wisdom-15-17
 
 ### Second Example Resumed
 
-18 Besides, they worship the most loathsome beasts— ^wisdom-15-18
+18 Besides, they worship the most loathsome beasts—<br>as regards stupidity, these are worse than the rest, ^wisdom-15-18
 
-as regards stupidity, these are worse than the rest,
-
-19 For beasts are neither good-looking nor desirable; ^wisdom-15-19
-
-they have escaped both the approval of God and his blessing.
+19 For beasts are neither good-looking nor desirable;<br>they have escaped both the approval of God and his blessing. ^wisdom-15-19
 
 \* (15:1] – [3) As often before ([11:26]; [12:2]; [14:3] – [6]), the author addresses God directly, so that chaps. [11] – [19] can be conceived as a more or less continuous prayer (cf. [11:7] and [19:22]). This is the living God who is in stark contrast to the deadness of the idols that have been discussed. The merciful God (cf. [Ex 34:6]) is the source of immortality ([1:15]) for the community.
 

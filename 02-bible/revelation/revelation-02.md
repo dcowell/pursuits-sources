@@ -22,9 +22,7 @@ description: Revelation, Chapter 2
 
 **To Ephesus.**
 
-1 “To the angel of the church in Ephesus, write this: ^revelation-02-1
-
-“‘The one who holds the seven stars in his right hand and walks in the midst of the seven gold lampstands says this:
+1 “To the angel of the church in Ephesus, write this:<br>“‘The one who holds the seven stars in his right hand and walks in the midst of the seven gold lampstands says this: ^revelation-02-1
 
 2 “I know your works, your labor, and your endurance, and that you cannot tolerate the wicked; you have tested those who call themselves apostles but are not, and discovered that they are impostors. ^revelation-02-2
 
@@ -40,9 +38,7 @@ description: Revelation, Chapter 2
 
 **To Smyrna.**
 
-8 “To the angel of the church in Smyrna, write this: ^revelation-02-8
-
-“‘The first and the last, who once died but came to life, says this:
+8 “To the angel of the church in Smyrna, write this:<br>“‘The first and the last, who once died but came to life, says this: ^revelation-02-8
 
 9 “I know your tribulation and poverty, but you are rich. I know the slander of those who claim to be Jews and are not, but rather are members of the assembly of Satan. ^revelation-02-9
 
@@ -52,9 +48,7 @@ description: Revelation, Chapter 2
 
 **To Pergamum.**
 
-12 “To the angel of the church in Pergamum, write this: ^revelation-02-12
-
-“‘The one with the sharp two-edged sword says this:
+12 “To the angel of the church in Pergamum, write this:<br>“‘The one with the sharp two-edged sword says this: ^revelation-02-12
 
 13 “I know that you live where Satan’s throne is, and yet you hold fast to my name and have not denied your faith in me, not even in the days of Antipas, my faithful witness, who was martyred among you, where Satan lives. ^revelation-02-13
 
@@ -68,9 +62,7 @@ description: Revelation, Chapter 2
 
 **To Thyatira.**
 
-18 “To the angel of the church in Thyatira, write this: ^revelation-02-18
-
-“‘The Son of God, whose eyes are like a fiery flame and whose feet are like polished brass, says this:
+18 “To the angel of the church in Thyatira, write this:<br>“‘The Son of God, whose eyes are like a fiery flame and whose feet are like polished brass, says this: ^revelation-02-18
 
 19 “I know your works, your love, faith, service, and endurance, and that your last works are greater than the first. ^revelation-02-19
 
@@ -86,13 +78,9 @@ description: Revelation, Chapter 2
 
 25 except that you must hold fast to what you have until I come. ^revelation-02-25
 
-26 “‘“To the victor, who keeps to my ways until the end, ^revelation-02-26
+26 “‘“To the victor, who keeps to my ways until the end,<br>I will give authority over the nations. ^revelation-02-26
 
-I will give authority over the nations.
-
-27 He will rule them with an iron rod. ^revelation-02-27
-
-Like clay vessels will they be smashed,
+27 He will rule them with an iron rod.<br>Like clay vessels will they be smashed, ^revelation-02-27
 
 28 just as I received authority from my Father. And to him I will give the morning star. ^revelation-02-28
 

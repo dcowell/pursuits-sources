@@ -22,139 +22,37 @@ description: Amos, Chapter 9
 
 ### Fifth Vision: the Destruction of the Sanctuary
 
-1 I saw the Lord standing beside the altar. And he said: ^amos-09-1
+1 I saw the Lord standing beside the altar. And he said:<br>Strike the capitals<br>so that the threshold shakes!<br>Break them off on the heads of them all!<br>Those who are left I will slay with the sword.<br>Not one shall get away,<br>no survivor shall escape. ^amos-09-1
 
-Strike the capitals
+2 Though they dig down to Sheol,<br>even from there my hand shall take them;<br>Though they climb to the heavens,<br>even from there I shall bring them down. ^amos-09-2
 
-so that the threshold shakes!
+3 Though they hide on the summit of Carmel,<br>there too I will hunt them down and take them;<br>Though they hide from my gaze at the bottom of the sea,<br>there I will command the serpent to bite them. ^amos-09-3
 
-Break them off on the heads of them all!
+4 Though they go into captivity before their enemies,<br>there I will command the sword to slay them.<br>I will fix my gaze upon them<br>for evil and not for good. ^amos-09-4
 
-Those who are left I will slay with the sword.
+5 The Lord G OD of hosts,<br>Who melts the earth with his touch,<br>so that all who dwell on it mourn,<br>So that it will all rise up like the Nile,<br>and subside like the river of Egypt; ^amos-09-5
 
-Not one shall get away,
+6 Who has built his upper chamber in heaven,<br>and established his vault over the earth;<br>Who summons the waters of the sea<br>and pours them upon the surface of the earth—<br>the LORD is his name. ^amos-09-6
 
-no survivor shall escape.
+7 Are you not like the Ethiopians to me,<br>O Israelites?—oracle of the LORD —<br>Did I not bring the Israelites from the land of Egypt<br>as I brought the Philistines from Caphtor<br>and the Arameans from Kir? ^amos-09-7
 
-2 Though they dig down to Sheol, ^amos-09-2
+8 See, the eyes of the Lord G OD are on this sinful kingdom,<br>and I will destroy it from the face of the earth—<br>But I will not destroy the house of Jacob completely—<br>oracle of the LORD. ^amos-09-8
 
-even from there my hand shall take them;
+9 For see, I have given the command<br>to sift the house of Israel among all the nations,<br>As one sifts with a sieve,<br>letting no pebble fall to the ground. ^amos-09-9
 
-Though they climb to the heavens,
-
-even from there I shall bring them down.
-
-3 Though they hide on the summit of Carmel, ^amos-09-3
-
-there too I will hunt them down and take them;
-
-Though they hide from my gaze at the bottom of the sea,
-
-there I will command the serpent to bite them.
-
-4 Though they go into captivity before their enemies, ^amos-09-4
-
-there I will command the sword to slay them.
-
-I will fix my gaze upon them
-
-for evil and not for good.
-
-5 The Lord G OD of hosts, ^amos-09-5
-
-Who melts the earth with his touch,
-
-so that all who dwell on it mourn,
-
-So that it will all rise up like the Nile,
-
-and subside like the river of Egypt;
-
-6 Who has built his upper chamber in heaven, ^amos-09-6
-
-and established his vault over the earth;
-
-Who summons the waters of the sea
-
-and pours them upon the surface of the earth—
-
-the LORD is his name.
-
-7 Are you not like the Ethiopians to me, ^amos-09-7
-
-O Israelites?—oracle of the LORD —
-
-Did I not bring the Israelites from the land of Egypt
-
-as I brought the Philistines from Caphtor
-
-and the Arameans from Kir?
-
-8 See, the eyes of the Lord G OD are on this sinful kingdom, ^amos-09-8
-
-and I will destroy it from the face of the earth—
-
-But I will not destroy the house of Jacob completely—
-
-oracle of the LORD.
-
-9 For see, I have given the command ^amos-09-9
-
-to sift the house of Israel among all the nations,
-
-As one sifts with a sieve,
-
-letting no pebble fall to the ground.
-
-10 All sinners among my people shall die by the sword, ^amos-09-10
-
-those who say, “Disaster will not reach or overtake us.”
+10 All sinners among my people shall die by the sword,<br>those who say, “Disaster will not reach or overtake us.” ^amos-09-10
 
 # Vi. Epilogue: Restoration Under a Davidic King
 
-11 On that day I will raise up ^amos-09-11
+11 On that day I will raise up<br>the fallen hut of David;<br>I will wall up its breaches,<br>raise up its ruins,<br>and rebuild it as in the days of old, ^amos-09-11
 
-the fallen hut of David;
+12 That they may possess the remnant of Edom,<br>and all nations claimed in my name—<br>oracle of the LORD, the one who does this. ^amos-09-12
 
-I will wall up its breaches,
+13 Yes, days are coming—<br>oracle of the LORD —<br>When the one who plows shall overtake the one who reaps<br>and the vintager, the sower of the seed;<br>The mountains shall drip with the juice of grapes,<br>and all the hills shall run with it. ^amos-09-13
 
-raise up its ruins,
+14 I will restore my people Israel,<br>they shall rebuild and inhabit their ruined cities,<br>Plant vineyards and drink the wine,<br>set out gardens and eat the fruits. ^amos-09-14
 
-and rebuild it as in the days of old,
-
-12 That they may possess the remnant of Edom, ^amos-09-12
-
-and all nations claimed in my name—
-
-oracle of the LORD, the one who does this.
-
-13 Yes, days are coming— ^amos-09-13
-
-oracle of the LORD —
-
-When the one who plows shall overtake the one who reaps
-
-and the vintager, the sower of the seed;
-
-The mountains shall drip with the juice of grapes,
-
-and all the hills shall run with it.
-
-14 I will restore my people Israel, ^amos-09-14
-
-they shall rebuild and inhabit their ruined cities,
-
-Plant vineyards and drink the wine,
-
-set out gardens and eat the fruits.
-
-15 I will plant them upon their own ground; ^amos-09-15
-
-never again shall they be plucked
-
-From the land I have given them—
-
-the LORD, your God, has spoken.
+15 I will plant them upon their own ground;<br>never again shall they be plucked<br>From the land I have given them—<br>the LORD, your God, has spoken. ^amos-09-15
 
 \* (9:1) This vision may describe the destruction of the temple at Bethel and the fulfillment of the oracle in [3:14], linking God’s judgment upon Israel with the “punishment” of the altars of Bethel. This dramatic event (perhaps to be identified with the earthquake mentioned in [1:1]) symbolizes the end of the Northern Kingdom as the Lord’s people, the consequence of their steadfast refusal to heed the prophetic word and return to the God of Israel.
 

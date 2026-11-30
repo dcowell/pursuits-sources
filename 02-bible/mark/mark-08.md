@@ -38,9 +38,7 @@ description: Mark, Chapter 8
 
 8 They ate and were satisfied. They picked up the fragments left over—seven baskets. ^mark-08-8
 
-9 There were about four thousand people. ^mark-08-9
-
-He dismissed them
+9 There were about four thousand people.<br>He dismissed them ^mark-08-9
 
 10 and got into the boat with his disciples and came to the region of Dalmanutha. ^mark-08-10
 

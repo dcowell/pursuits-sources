@@ -60,11 +60,7 @@ description: Matthew, Chapter 8
 
 16 When it was evening, they brought him many who were possessed by demons, and he drove out the spirits by a word and cured all the sick, ^matthew-08-16
 
-17 to fulfill what had been said by Isaiah the prophet: ^matthew-08-17
-
-“He took away our infirmities
-
-and bore our diseases.”
+17 to fulfill what had been said by Isaiah the prophet:<br>“He took away our infirmities<br>and bore our diseases.” ^matthew-08-17
 
 **The Would-be Followers of Jesus.**
 

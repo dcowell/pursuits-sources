@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 9
 url: https://bible.usccb.org/bible/psalms/9
 aliases:
- - Psalm 9
- - psalm-09
+  - Psalm 9
+  - psalm-09
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,63 +20,63 @@ description: Psalms, Psalm 9
 
 ## Thanksgiving for Victory and Prayer for Justice
 
-1. For the leader; according to *Muth Labben*. A psalm of David. ^psalm-09-1
+1 For the leader; according to *Muth Labben*. A psalm of David. ^psalm-09-1
 
 ### I
 
-2. I will praise you, LORD, with all my heart;<br>I will declare all your wondrous deeds. ^psalm-09-2
+2 I will praise you, LORD, with all my heart;<br>I will declare all your wondrous deeds. ^psalm-09-2
 
-3. I will delight and rejoice in you;<br>I will sing hymns to your name, Most High. ^psalm-09-3
+3 I will delight and rejoice in you;<br>I will sing hymns to your name, Most High. ^psalm-09-3
 
-4. When my enemies turn back,<br>they stumble and perish before you. ^psalm-09-4
+4 When my enemies turn back,<br>they stumble and perish before you. ^psalm-09-4
 
 ### II
 
-5. For you upheld my right and my cause,<br>seated on your throne, judging justly. ^psalm-09-5
+5 For you upheld my right and my cause,<br>seated on your throne, judging justly. ^psalm-09-5
 
-6. You rebuked the nations, you destroyed the wicked;<br>their name you blotted out for all time. ^psalm-09-6
+6 You rebuked the nations, you destroyed the wicked;<br>their name you blotted out for all time. ^psalm-09-6
 
-7. The enemies have been ruined forever;<br>you destroyed their cities;<br>their memory has perished. ^psalm-09-7
+7 The enemies have been ruined forever;<br>you destroyed their cities;<br>their memory has perished. ^psalm-09-7
 
 ### III
 
-8. The LORD rules forever,<br>has set up his throne for judgment. ^psalm-09-8
+8 The LORD rules forever,<br>has set up his throne for judgment. ^psalm-09-8
 
-9. It is he who judges the world with justice,<br>who judges the peoples with fairness. ^psalm-09-9
+9 It is he who judges the world with justice,<br>who judges the peoples with fairness. ^psalm-09-9
 
-10. The LORD is a stronghold for the oppressed,<br>a stronghold in times of trouble. ^psalm-09-10
+10 The LORD is a stronghold for the oppressed,<br>a stronghold in times of trouble. ^psalm-09-10
 
-11. Those who know your name trust in you;<br>you never forsake those who seek you, LORD. ^psalm-09-11
+11 Those who know your name trust in you;<br>you never forsake those who seek you, LORD. ^psalm-09-11
 
 ### IV
 
-12. Sing hymns to the LORD enthroned on Zion;<br>proclaim his deeds among the nations! ^psalm-09-12
+12 Sing hymns to the LORD enthroned on Zion;<br>proclaim his deeds among the nations! ^psalm-09-12
 
-13. For the avenger of bloodshed remembers,<br>does not forget the cry of the afflicted. ^psalm-09-13
+13 For the avenger of bloodshed remembers,<br>does not forget the cry of the afflicted. ^psalm-09-13
 
 ### V
 
-14. Be gracious to me, LORD;<br>see how my foes afflict me!<br>You alone can raise me from the gates of death. ^psalm-09-14
+14 Be gracious to me, LORD;<br>see how my foes afflict me!<br>You alone can raise me from the gates of death. ^psalm-09-14
 
-15. Then I will declare all your praises,<br>sing joyously of your salvation<br>in the gates of daughter Zion. ^psalm-09-15
+15 Then I will declare all your praises,<br>sing joyously of your salvation<br>in the gates of daughter Zion. ^psalm-09-15
 
 ### VI
 
-16. The nations fall into the pit they dig;<br>in the snare they hide, their own foot is caught. ^psalm-09-16
+16 The nations fall into the pit they dig;<br>in the snare they hide, their own foot is caught. ^psalm-09-16
 
-17. The LORD is revealed in making judgments:<br>by the deeds they do the wicked are trapped. ^psalm-09-17
+17 The LORD is revealed in making judgments:<br>by the deeds they do the wicked are trapped. ^psalm-09-17
 
 *Higgaion. Selah*
 
 ### VII
 
-18. To Sheol the wicked will depart,<br>all the nations that forget God. ^psalm-09-18
+18 To Sheol the wicked will depart,<br>all the nations that forget God. ^psalm-09-18
 
-19. For the needy will never be forgotten,<br>nor will the hope of the afflicted ever fade. ^psalm-09-19
+19 For the needy will never be forgotten,<br>nor will the hope of the afflicted ever fade. ^psalm-09-19
 
-20. Arise, LORD, let no mortal prevail;<br>let the nations be judged in your presence. ^psalm-09-20
+20 Arise, LORD, let no mortal prevail;<br>let the nations be judged in your presence. ^psalm-09-20
 
-21. Strike them with terror, LORD;<br>show the nations they are only human. ^psalm-09-21
+21 Strike them with terror, LORD;<br>show the nations they are only human. ^psalm-09-21
 
 *Selah*
 

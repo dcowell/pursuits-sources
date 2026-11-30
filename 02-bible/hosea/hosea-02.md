@@ -20,201 +20,57 @@ description: Hosea, Chapter 2
 
 ## Chapter 2
 
-1 The number of the Israelites ^hosea-02-1
+1 The number of the Israelites<br>will be like the sand of the sea,<br>which can be neither measured nor counted.<br>Instead of being told,<br>“You are Not-My-People,”<br>They will be called,<br>“Children of the living God.” ^hosea-02-1
 
-will be like the sand of the sea,
+2 Then the people of Judah and of Israel<br>will gather together;<br>They will appoint for themselves one head<br>and rise up from the land;<br>great indeed shall be the day of Jezreel! ^hosea-02-2
 
-which can be neither measured nor counted.
-
-Instead of being told,
-
-“You are Not-My-People,”
-
-They will be called,
-
-“Children of the living God.”
-
-2 Then the people of Judah and of Israel ^hosea-02-2
-
-will gather together;
-
-They will appoint for themselves one head
-
-and rise up from the land;
-
-great indeed shall be the day of Jezreel!
-
-3 Say to your brothers, “My People,” ^hosea-02-3
-
-and to your sisters, “Pitied.”
+3 Say to your brothers, “My People,”<br>and to your sisters, “Pitied.” ^hosea-02-3
 
 ### The Lord and Israel His Spouse
 
-4 Accuse your mother, accuse! ^hosea-02-4
+4 Accuse your mother, accuse!<br>for she is not my wife,<br>and I am not her husband.<br>Let her remove her prostitution from her face.<br>her [[adultery]] from between her breasts, ^hosea-02-4
 
-for she is not my wife,
+5 Or I will strip her naked,<br>leaving her as on the day of her birth;<br>I will make her like the wilderness,<br>make her like an arid land,<br>and let her die of thirst. ^hosea-02-5
 
-and I am not her husband.
+6 I will have no pity on her children,<br>for they are children of prostitution. ^hosea-02-6
 
-Let her remove her prostitution from her face.
+7 Yes, their mother has prostituted herself;<br>she who conceived them has acted shamefully.<br>For she said, “I will go after my lovers,<br>who give me my bread and my water,<br>my wool and my flax, my oil and my drink.” ^hosea-02-7
 
-her [[adultery]] from between her breasts,
+8 Therefore, I will hedge in her way with thorns<br>and erect a wall against her,<br>so that she cannot find her paths. ^hosea-02-8
 
-5 Or I will strip her naked, ^hosea-02-5
+9 If she runs after her lovers, she will not overtake them;<br>if she seeks them she will not find them.<br>Then she will say,<br>“I will go back to my first husband,<br>for I was better off then than now.” ^hosea-02-9
 
-leaving her as on the day of her birth;
+10 She did not know<br>that it was I who gave her<br>the grain, the wine, and the oil,<br>I who lavished upon her silver,<br>and gold, which they used for Baal, ^hosea-02-10
 
-I will make her like the wilderness,
+11 Therefore I will take back my grain in its time,<br>and my wine in its season;<br>I will snatch away my wool and my flax,<br>which were to cover her nakedness. ^hosea-02-11
 
-make her like an arid land,
+12 Now I will lay bare her shame<br>in full view of her lovers,<br>and no one can deliver her out of my hand. ^hosea-02-12
 
-and let her die of thirst.
+13 I will put an end to all her joy,<br>her festivals, her new moons, her sabbaths—<br>all her seasonal feasts. ^hosea-02-13
 
-6 I will have no pity on her children, ^hosea-02-6
+14 I will lay waste her vines and fig trees,<br>of which she said, “These are the fees<br>my lovers have given me”;<br>I will turn them into rank growth<br>and wild animals shall devour them. ^hosea-02-14
 
-for they are children of prostitution.
+15 I will punish her for the days of the Baals,<br>for whom she burnt incense,<br>When she decked herself out with her rings and her jewelry,<br>and went after her lovers—<br>but me she forgot—oracle of the LORD. ^hosea-02-15
 
-7 Yes, their mother has prostituted herself; ^hosea-02-7
+16 Therefore, I will allure her now;<br>I will lead her into the wilderness<br>and speak persuasively to her. ^hosea-02-16
 
-she who conceived them has acted shamefully.
+17 Then I will give her the vineyards she had,<br>and the valley of Anchor as a door of hope.<br>There she will respond as in the days of her youth,<br>as on the day when she came up from the land of Egypt. ^hosea-02-17
 
-For she said, “I will go after my lovers,
+18 On that day—oracle of the LORD —<br>You shall call me “My husband,”<br>and you shall never again call me “My baal.” ^hosea-02-18
 
-who give me my bread and my water,
+19 I will remove from her mouth the names of the Baals;<br>they shall no longer be mentioned by their name. ^hosea-02-19
 
-my wool and my flax, my oil and my drink.”
+20 I will make a covenant for them on that day,<br>with the wild animals,<br>With the birds of the air,<br>and with the things that crawl on the ground.<br>Bow and sword and warfare<br>I will destroy from the land,<br>and I will give them rest in safety. ^hosea-02-20
 
-8 Therefore, I will hedge in her way with thorns ^hosea-02-8
+21 I will betroth you to me forever:<br>I will betroth you to me with justice and with judgment,<br>with loyalty and with compassion; ^hosea-02-21
 
-and erect a wall against her,
+22 I will betroth you to me with fidelity,<br>and you shall know the LORD. ^hosea-02-22
 
-so that she cannot find her paths.
+23 On that day I will respond—oracle of the LORD —<br>I will respond to the heavens,<br>and they will respond to the earth; ^hosea-02-23
 
-9 If she runs after her lovers, she will not overtake them; ^hosea-02-9
+24 The earth will respond to the grain, and wine, and oil,<br>and these will respond to Jezreel. ^hosea-02-24
 
-if she seeks them she will not find them.
-
-Then she will say,
-
-“I will go back to my first husband,
-
-for I was better off then than now.”
-
-10 She did not know ^hosea-02-10
-
-that it was I who gave her
-
-the grain, the wine, and the oil,
-
-I who lavished upon her silver,
-
-and gold, which they used for Baal,
-
-11 Therefore I will take back my grain in its time, ^hosea-02-11
-
-and my wine in its season;
-
-I will snatch away my wool and my flax,
-
-which were to cover her nakedness.
-
-12 Now I will lay bare her shame ^hosea-02-12
-
-in full view of her lovers,
-
-and no one can deliver her out of my hand.
-
-13 I will put an end to all her joy, ^hosea-02-13
-
-her festivals, her new moons, her sabbaths—
-
-all her seasonal feasts.
-
-14 I will lay waste her vines and fig trees, ^hosea-02-14
-
-of which she said, “These are the fees
-
-my lovers have given me”;
-
-I will turn them into rank growth
-
-and wild animals shall devour them.
-
-15 I will punish her for the days of the Baals, ^hosea-02-15
-
-for whom she burnt incense,
-
-When she decked herself out with her rings and her jewelry,
-
-and went after her lovers—
-
-but me she forgot—oracle of the LORD.
-
-16 Therefore, I will allure her now; ^hosea-02-16
-
-I will lead her into the wilderness
-
-and speak persuasively to her.
-
-17 Then I will give her the vineyards she had, ^hosea-02-17
-
-and the valley of Anchor as a door of hope.
-
-There she will respond as in the days of her youth,
-
-as on the day when she came up from the land of Egypt.
-
-18 On that day—oracle of the LORD — ^hosea-02-18
-
-You shall call me “My husband,”
-
-and you shall never again call me “My baal.”
-
-19 I will remove from her mouth the names of the Baals; ^hosea-02-19
-
-they shall no longer be mentioned by their name.
-
-20 I will make a covenant for them on that day, ^hosea-02-20
-
-with the wild animals,
-
-With the birds of the air,
-
-and with the things that crawl on the ground.
-
-Bow and sword and warfare
-
-I will destroy from the land,
-
-and I will give them rest in safety.
-
-21 I will betroth you to me forever: ^hosea-02-21
-
-I will betroth you to me with justice and with judgment,
-
-with loyalty and with compassion;
-
-22 I will betroth you to me with fidelity, ^hosea-02-22
-
-and you shall know the LORD.
-
-23 On that day I will respond—oracle of the LORD — ^hosea-02-23
-
-I will respond to the heavens,
-
-and they will respond to the earth;
-
-24 The earth will respond to the grain, and wine, and oil, ^hosea-02-24
-
-and these will respond to Jezreel.
-
-25 I will sow her for myself in the land, ^hosea-02-25
-
-and I will have pity on Not-Pitied.
-
-I will say to Not-My-People, “You are my people,”
-
-and he will say, “My God!”
+25 I will sow her for myself in the land,<br>and I will have pity on Not-Pitied.<br>I will say to Not-My-People, “You are my people,”<br>and he will say, “My God!” ^hosea-02-25
 
 \* (2:1] – [3) These verses abruptly reverse the tone of the judgments of [1:2] – [9] with words of hope for the covenant people: the name Jezreel is given a positive interpretation in contrast to its negative meaning in [1:4]; the child named “Not-Pitied” in [1:6] is renamed “Pitied” in [2:3]; the child named “Not-My-People” is renamed “My People.” The reversal of these names occurs again in [2:25].
 

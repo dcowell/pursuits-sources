@@ -22,43 +22,15 @@ description: Joel, Chapter 3
 
 ### The Day of the Lord
 
-1 It shall come to pass ^joel-03-1
+1 It shall come to pass<br>I will pour out my spirit upon all flesh.<br>Your sons and daughters will prophesy,<br>your old men will dream dreams,<br>your young men will see visions. ^joel-03-1
 
-I will pour out my spirit upon all flesh.
+2 Even upon your male and female servants,<br>in those days, I will pour out my spirit. ^joel-03-2
 
-Your sons and daughters will prophesy,
+3 I will set signs in the heavens and on the earth,<br>blood, fire, and columns of smoke; ^joel-03-3
 
-your old men will dream dreams,
+4 The sun will darken,<br>the moon turn blood-red,<br>Before the day of the LORD arrives,<br>that great and terrible day. ^joel-03-4
 
-your young men will see visions.
-
-2 Even upon your male and female servants, ^joel-03-2
-
-in those days, I will pour out my spirit.
-
-3 I will set signs in the heavens and on the earth, ^joel-03-3
-
-blood, fire, and columns of smoke;
-
-4 The sun will darken, ^joel-03-4
-
-the moon turn blood-red,
-
-Before the day of the LORD arrives,
-
-that great and terrible day.
-
-5 Then everyone who calls upon the name of the LORD ^joel-03-5
-
-will escape harm.
-
-For on Mount Zion there will be a remnant,
-
-as the LORD has said,
-
-And in Jerusalem survivors
-
-whom the LORD will summon.
+5 Then everyone who calls upon the name of the LORD<br>will escape harm.<br>For on Mount Zion there will be a remnant,<br>as the LORD has said,<br>And in Jerusalem survivors<br>whom the LORD will summon. ^joel-03-5
 
 \* (3:1] – [5) In many places in the Old Testament, Hebrew *ruah* is God’s power, or spirit, bestowed on chosen individuals. The word can also mean “breath” or “wind.” In this summary introduction to his second speech, Joel anticipates that the Lord will someday renew faithful Judahites with the divine spirit. In ([[acts-of-the-apostles-02|Acts 2]]:17] – [21] the author has Peter cite Joel’s words to suggest that the newly constituted Christian community, filled with divine life and power, inaugurates the Lord’s Day, understood as salvation for all who believe that Jesus of Nazareth is the Christ.
 

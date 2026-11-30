@@ -80,27 +80,13 @@ description: Galatians, Chapter 4
 
 26 But the Jerusalem above is freeborn, and she is our mother. ^galatians-04-26
 
-27 For it is written: ^galatians-04-27
-
-“Rejoice, you barren one who bore no children;
-
-break forth and shout, you who were not in labor;
-
-for more numerous are the children of the deserted one
-
-than of her who has a husband.”
+27 For it is written:<br>“Rejoice, you barren one who bore no children;<br>break forth and shout, you who were not in labor;<br>for more numerous are the children of the deserted one<br>than of her who has a husband.” ^galatians-04-27
 
 28 Now you, brothers, like Isaac, are children of the promise. ^galatians-04-28
 
 29 But just as then the child of the flesh persecuted the child of the spirit, it is the same now. ^galatians-04-29
 
-30 But what does the scripture say? ^galatians-04-30
-
-“Drive out the slave woman and her son!
-
-For the son of the slave woman shall not share the inheritance with the son”
-
-of the freeborn.
+30 But what does the scripture say?<br>“Drive out the slave woman and her son!<br>For the son of the slave woman shall not share the inheritance with the son”<br>of the freeborn. ^galatians-04-30
 
 31 Therefore, brothers, we are children not of the slave woman but of the freeborn woman. ^galatians-04-31
 

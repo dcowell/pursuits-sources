@@ -22,129 +22,39 @@ description: Isaiah, Chapter 54
 
 ### The New Zion
 
-1 Raise a glad cry, you barren one who never bore a child, ^isaiah-54-1
+1 Raise a glad cry, you barren one who never bore a child,<br>break forth in jubilant song, you who have never been in labor,<br>For more numerous are the children of the deserted wife<br>than the children of her who has a husband,<br>says the LORD. ^isaiah-54-1
 
-break forth in jubilant song, you who have never been in labor,
+2 Enlarge the space for your tent,<br>spread out your tent cloths unsparingly;<br>lengthen your ropes and make firm your pegs. ^isaiah-54-2
 
-For more numerous are the children of the deserted wife
+3 For you shall spread abroad to the right and left;<br>your descendants shall dispossess the nations<br>and shall people the deserted cities. ^isaiah-54-3
 
-than the children of her who has a husband,
+4 Do not fear, you shall not be put to shame;<br>do not be discouraged, you shall not be disgraced.<br>For the shame of your youth you shall forget,<br>the reproach of your widowhood no longer remember. ^isaiah-54-4
 
-says the LORD.
+5 For your husband is your Maker;<br>the LORD of hosts is his name,<br>Your redeemer, the Holy One of Israel,<br>called God of all the earth. ^isaiah-54-5
 
-2 Enlarge the space for your tent, ^isaiah-54-2
+6 The LORD calls you back,<br>like a wife forsaken and grieved in spirit,<br>A wife married in youth and then cast off,<br>says your God. ^isaiah-54-6
 
-spread out your tent cloths unsparingly;
+7 For a brief moment I abandoned you,<br>but with great tenderness I will take you back. ^isaiah-54-7
 
-lengthen your ropes and make firm your pegs.
+8 In an outburst of wrath, for a moment<br>I hid my face from you;<br>But with enduring love I take pity on you,<br>says the LORD, your redeemer. ^isaiah-54-8
 
-3 For you shall spread abroad to the right and left; ^isaiah-54-3
+9 This is for me like the days of Noah:<br>As I swore then that the waters of Noah<br>should never again flood the earth,<br>So I have sworn now not to be angry with you,<br>or to rebuke you. ^isaiah-54-9
 
-your descendants shall dispossess the nations
+10 Though the mountains fall away<br>and the hills be shaken,<br>My love shall never fall away from you<br>nor my covenant of peace be shaken,<br>says the LORD, who has mercy on you. ^isaiah-54-10
 
-and shall people the deserted cities.
+11 O afflicted one, storm-battered and unconsoled,<br>I lay your pavements in carnelians,<br>your foundations in sapphires; ^isaiah-54-11
 
-4 Do not fear, you shall not be put to shame; ^isaiah-54-4
+12 I will make your battlements of rubies,<br>your gates of jewels,<br>and all your walls of precious stones. ^isaiah-54-12
 
-do not be discouraged, you shall not be disgraced.
+13 All your children shall be taught by the LORD;<br>great shall be the peace of your children. ^isaiah-54-13
 
-For the shame of your youth you shall forget,
+14 In justice shall you be established,<br>far from oppression, you shall not fear,<br>from destruction, it cannot come near. ^isaiah-54-14
 
-the reproach of your widowhood no longer remember.
+15 If there be an attack, it is not my doing;<br>whoever attacks shall fall before you. ^isaiah-54-15
 
-5 For your husband is your Maker; ^isaiah-54-5
+16 See, I have created the smith<br>who blows on the burning coals<br>and forges weapons as his work;<br>It is I also who have created<br>the destroyer to work havoc. ^isaiah-54-16
 
-the LORD of hosts is his name,
-
-Your redeemer, the Holy One of Israel,
-
-called God of all the earth.
-
-6 The LORD calls you back, ^isaiah-54-6
-
-like a wife forsaken and grieved in spirit,
-
-A wife married in youth and then cast off,
-
-says your God.
-
-7 For a brief moment I abandoned you, ^isaiah-54-7
-
-but with great tenderness I will take you back.
-
-8 In an outburst of wrath, for a moment ^isaiah-54-8
-
-I hid my face from you;
-
-But with enduring love I take pity on you,
-
-says the LORD, your redeemer.
-
-9 This is for me like the days of Noah: ^isaiah-54-9
-
-As I swore then that the waters of Noah
-
-should never again flood the earth,
-
-So I have sworn now not to be angry with you,
-
-or to rebuke you.
-
-10 Though the mountains fall away ^isaiah-54-10
-
-and the hills be shaken,
-
-My love shall never fall away from you
-
-nor my covenant of peace be shaken,
-
-says the LORD, who has mercy on you.
-
-11 O afflicted one, storm-battered and unconsoled, ^isaiah-54-11
-
-I lay your pavements in carnelians,
-
-your foundations in sapphires;
-
-12 I will make your battlements of rubies, ^isaiah-54-12
-
-your gates of jewels,
-
-and all your walls of precious stones.
-
-13 All your children shall be taught by the LORD; ^isaiah-54-13
-
-great shall be the peace of your children.
-
-14 In justice shall you be established, ^isaiah-54-14
-
-far from oppression, you shall not fear,
-
-from destruction, it cannot come near.
-
-15 If there be an attack, it is not my doing; ^isaiah-54-15
-
-whoever attacks shall fall before you.
-
-16 See, I have created the smith ^isaiah-54-16
-
-who blows on the burning coals
-
-and forges weapons as his work;
-
-It is I also who have created
-
-the destroyer to work havoc.
-
-17 Every weapon fashioned against you shall fail; ^isaiah-54-17
-
-every tongue that brings you to trial
-
-you shall prove false.
-
-This is the lot of the servants of the LORD,
-
-their vindication from me—oracle of the LORD.
+17 Every weapon fashioned against you shall fail;<br>every tongue that brings you to trial<br>you shall prove false.<br>This is the lot of the servants of the LORD,<br>their vindication from me—oracle of the LORD. ^isaiah-54-17
 
 \* (54:1) Jerusalem, pictured as a wife who had been barren and deserted, now suddenly finds herself with innumerable children (the returning exiles); cf. [Gal 4:27] for an application to a new context.
 

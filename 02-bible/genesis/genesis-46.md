@@ -41,9 +41,7 @@ bible_chapter: "46"
 
 7 His sons and his grandsons, his daughters and his granddaughters—all his descendants—he took with him to Egypt. ^genesis-46-7
 
-8 These are the names of the Israelites, Jacob and his children, who came to Egypt. ^genesis-46-8
-
-Reuben, Jacob’s firstborn,
+8 These are the names of the Israelites, Jacob and his children, who came to Egypt.<br>Reuben, Jacob’s firstborn, ^genesis-46-8
 
 9 and the sons of Reuben: Hanoch, Pallu, Hezron, and Carmi. ^genesis-46-9
 

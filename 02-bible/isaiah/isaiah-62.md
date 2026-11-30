@@ -22,113 +22,31 @@ description: Isaiah, Chapter 62
 
 ### A New Name for Zion
 
-1 For Zion’s sake I will not be silent, ^isaiah-62-1
+1 For Zion’s sake I will not be silent,<br>for Jerusalem’s sake I will not keep still,<br>Until her vindication shines forth like the dawn<br>and her salvation like a burning torch. ^isaiah-62-1
 
-for Jerusalem’s sake I will not keep still,
+2 Nations shall behold your vindication,<br>and all kings your glory;<br>You shall be called by a new name<br>bestowed by the mouth of the LORD. ^isaiah-62-2
 
-Until her vindication shines forth like the dawn
+3 You shall be a glorious crown in the hand of the LORD,<br>a royal diadem in the hand of your God. ^isaiah-62-3
 
-and her salvation like a burning torch.
+4 No more shall you be called “Forsaken,”<br>nor your land called “Desolate,”<br>But you shall be called “My Delight is in her,”<br>and your land “Espoused.”<br>For the LORD delights in you,<br>and your land shall be espoused. ^isaiah-62-4
 
-2 Nations shall behold your vindication, ^isaiah-62-2
+5 For as a young man marries a virgin,<br>your Builder shall marry you;<br>And as a bridegroom rejoices in his bride<br>so shall your God rejoice in you. ^isaiah-62-5
 
-and all kings your glory;
+6 Upon your walls, Jerusalem,<br>I have stationed sentinels;<br>By day and by night,<br>they shall never be silent.<br>You who are to remind the LORD,<br>take no rest, ^isaiah-62-6
 
-You shall be called by a new name
-
-bestowed by the mouth of the LORD.
-
-3 You shall be a glorious crown in the hand of the LORD, ^isaiah-62-3
-
-a royal diadem in the hand of your God.
-
-4 No more shall you be called “Forsaken,” ^isaiah-62-4
-
-nor your land called “Desolate,”
-
-But you shall be called “My Delight is in her,”
-
-and your land “Espoused.”
-
-For the LORD delights in you,
-
-and your land shall be espoused.
-
-5 For as a young man marries a virgin, ^isaiah-62-5
-
-your Builder shall marry you;
-
-And as a bridegroom rejoices in his bride
-
-so shall your God rejoice in you.
-
-6 Upon your walls, Jerusalem, ^isaiah-62-6
-
-I have stationed sentinels;
-
-By day and by night,
-
-they shall never be silent.
-
-You who are to remind the LORD,
-
-take no rest,
-
-7 And give him no rest, ^isaiah-62-7
-
-until he re-establishes Jerusalem
-
-And makes it the praise of the earth.
+7 And give him no rest,<br>until he re-establishes Jerusalem<br>And makes it the praise of the earth. ^isaiah-62-7
 
 ### The Blessings of Salvation for God’s People
 
-8 The LORD has sworn by his right hand ^isaiah-62-8
+8 The LORD has sworn by his right hand<br>and by his mighty arm:<br>No more will I give your grain<br>as food to your enemies;<br>Nor shall foreigners drink the wine,<br>for which you toiled. ^isaiah-62-8
 
-and by his mighty arm:
+9 But those who harvest shall eat,<br>and praise the LORD;<br>Those who gather shall drink<br>in my holy courts. ^isaiah-62-9
 
-No more will I give your grain
+10 Pass through, pass through the gates,<br>prepare a way for the people;<br>Build up, build up the highway, clear it of stones,<br>raise up a standard over the nations. ^isaiah-62-10
 
-as food to your enemies;
+11 The LORD has proclaimed<br>to the ends of the earth:<br>Say to daughter Zion,<br>“See, your savior comes!<br>See, his reward is with him,<br>his recompense before him.” ^isaiah-62-11
 
-Nor shall foreigners drink the wine,
-
-for which you toiled.
-
-9 But those who harvest shall eat, ^isaiah-62-9
-
-and praise the LORD;
-
-Those who gather shall drink
-
-in my holy courts.
-
-10 Pass through, pass through the gates, ^isaiah-62-10
-
-prepare a way for the people;
-
-Build up, build up the highway, clear it of stones,
-
-raise up a standard over the nations.
-
-11 The LORD has proclaimed ^isaiah-62-11
-
-to the ends of the earth:
-
-Say to daughter Zion,
-
-“See, your savior comes!
-
-See, his reward is with him,
-
-his recompense before him.”
-
-12 They shall be called “The Holy People,” ^isaiah-62-12
-
-“The Redeemed of the LORD.”
-
-And you shall be called “Cared For,”
-
-“A City Not Forsaken.”
+12 They shall be called “The Holy People,”<br>“The Redeemed of the LORD.”<br>And you shall be called “Cared For,”<br>“A City Not Forsaken.” ^isaiah-62-12
 
 \* (62:1] – [12) As in chap. [60], the prophet addresses Zion, announcing the reversal of her fortune. Several motifs reappear: light and glory ([60:1] – [3], [19] – [20]), tribute of nations ([60:11]), and especially the marriage ([61:10]; cf. also [54:5] – [8]).
 

@@ -62,9 +62,7 @@ description: 2 Kings, Chapter 24
 
 19 He did what was evil in the sight of the LORD, just as Jehoiakim had done. ^2-kings-24-19
 
-20 This befell Jerusalem and Judah because the LORD was so angry that he cast them out of his sight. ^2-kings-24-20
-
-Zedekiah rebelled against the king of Babylon.
+20 This befell Jerusalem and Judah because the LORD was so angry that he cast them out of his sight.<br>Zedekiah rebelled against the king of Babylon. ^2-kings-24-20
 
 \* (24:12) The eighth year of his reign: that is, of Nebuchadnezzar’s reign, not Jehoiachin’s. The year was 597 B.C.
 

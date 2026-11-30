@@ -32,11 +32,7 @@ description: James, Chapter 4
 
 5 Or do you suppose that the scripture speaks without meaning when it says, “The spirit that he has made to dwell in us tends toward jealousy”? ^james-04-5
 
-6 But he bestows a greater grace; therefore, it says: ^james-04-6
-
-“God resists the proud,
-
-but gives grace to the humble.”
+6 But he bestows a greater grace; therefore, it says:<br>“God resists the proud,<br>but gives grace to the humble.” ^james-04-6
 
 7 So submit yourselves to God. Resist the devil, and he will flee from you. ^james-04-7
 

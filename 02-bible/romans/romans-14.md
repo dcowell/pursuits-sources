@@ -42,11 +42,7 @@ description: romans-chapter 14
 
 10 Why then do you judge your brother? Or you, why do you look down on your brother? For we shall all stand before the judgment seat of God; ^romans-14-10
 
-11 for it is written: ^romans-14-11
-
-“As I live, says the Lord, every knee shall bend before me,
-
-and every tongue shall give praise to God.”
+11 for it is written:<br>“As I live, says the Lord, every knee shall bend before me,<br>and every tongue shall give praise to God.” ^romans-14-11
 
 12 So \[then\] each of us shall give an account of himself \[to God\]. ^romans-14-12
 

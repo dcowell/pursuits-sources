@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 20
 url: https://bible.usccb.org/bible/psalms/20
 aliases:
- - Psalm 20
- - psalm-20
+  - Psalm 20
+  - psalm-20
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,31 +20,31 @@ description: Psalms, Psalm 20
 
 ## Prayer for the King in Time of War
 
-1. For the leader. A psalm of David. ^psalm-20-1
+1 For the leader. A psalm of David. ^psalm-20-1
 
 ### I
 
-2. The LORD answer you in time of distress;<br>the name of the God of Jacob defend you! ^psalm-20-2
+2 The LORD answer you in time of distress;<br>the name of the God of Jacob defend you! ^psalm-20-2
 
-3. May he send you help from the sanctuary,<br>from Zion be your support. ^psalm-20-3
+3 May he send you help from the sanctuary,<br>from Zion be your support. ^psalm-20-3
 
-4. May he remember your every offering,<br>graciously accept your burnt offering, ^psalm-20-4
+4 May he remember your every offering,<br>graciously accept your burnt offering, ^psalm-20-4
 
 *Selah*
 
-5. Grant what is in your heart,<br>fulfill your every plan. ^psalm-20-5
+5 Grant what is in your heart,<br>fulfill your every plan. ^psalm-20-5
 
-6. May we shout for joy at your victory,<br>raise the banners in the name of our God.<br>The LORD grant your every petition! ^psalm-20-6
+6 May we shout for joy at your victory,<br>raise the banners in the name of our God.<br>The LORD grant your every petition! ^psalm-20-6
 
 ### II
 
-7. Now I know the LORD gives victory<br>to his anointed.<br>He will answer him from the holy heavens<br>with a strong arm that brings victory. ^psalm-20-7
+7 Now I know the LORD gives victory<br>to his anointed.<br>He will answer him from the holy heavens<br>with a strong arm that brings victory. ^psalm-20-7
 
-8. Some rely on chariots, others on horses,<br>but we on the name of the LORD our God. ^psalm-20-8
+8 Some rely on chariots, others on horses,<br>but we on the name of the LORD our God. ^psalm-20-8
 
-9. They collapse and fall,<br>but we stand strong and firm. ^psalm-20-9
+9 They collapse and fall,<br>but we stand strong and firm. ^psalm-20-9
 
-10. LORD, grant victory to the king;<br>answer when we call upon you. ^psalm-20-10
+10 LORD, grant victory to the king;<br>answer when we call upon you. ^psalm-20-10
 
 \* (Psalm 20) The people pray for the king before battle. The people ask for divine help (([[psalm-20|Ps 20]]:2] – [6]) and express confidence that such help will be given (([[psalm-20|Ps 20]]:7] – [10]). A solemn assurance of divine help may well have been given between the two sections in the liturgy, something like the promises of ([[psalm-12|Ps 12]]:6]; [21:9] – [13]. The final verse (([[psalm-20|Ps 20]]:10]) echoes the opening verse.
 

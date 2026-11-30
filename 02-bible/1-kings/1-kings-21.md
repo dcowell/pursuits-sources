@@ -70,13 +70,7 @@ description: 1 Kings, Chapter 21
 
 23 Against Jezebel, too, the LORD declared: The dogs shall devour Jezebel in the confines of Jezreel. ^1-kings-21-23
 
-24 Anyone of Ahab’s line who dies in the city, ^1-kings-21-24
-
-dogs will devour;
-
-Anyone who dies in the field,
-
-the birds of the sky will devour.
+24 Anyone of Ahab’s line who dies in the city,<br>dogs will devour;<br>Anyone who dies in the field,<br>the birds of the sky will devour. ^1-kings-21-24
 
 25 Indeed, no one gave himself up to the doing of evil in the sight of the LORD as did Ahab, urged on by his wife Jezebel. ^1-kings-21-25
 

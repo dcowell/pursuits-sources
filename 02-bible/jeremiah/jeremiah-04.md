@@ -20,255 +20,69 @@ description: Jeremiah, Chapter 4
 
 ## Chapter 4
 
-1 If you return, Israel—oracle of the LORD — ^jeremiah-04-1
+1 If you return, Israel—oracle of the LORD —<br>return to me.<br>If you put your detestable things out of my sight,<br>and do not stray, ^jeremiah-04-1
 
-return to me.
+2 And swear, “As the LORD lives,”<br>in truth, in judgment, and in justice,<br>Then the nations shall bless themselves in him<br>and in him glory. ^jeremiah-04-2
 
-If you put your detestable things out of my sight,
+3 For to the people of Judah and Jerusalem, thus says the LORD:<br>Till your untilled ground,<br>and do not sow among thorns. ^jeremiah-04-3
 
-and do not stray,
-
-2 And swear, “As the LORD lives,” ^jeremiah-04-2
-
-in truth, in judgment, and in justice,
-
-Then the nations shall bless themselves in him
-
-and in him glory.
-
-3 For to the people of Judah and Jerusalem, thus says the LORD: ^jeremiah-04-3
-
-Till your untilled ground,
-
-and do not sow among thorns.
-
-4 Be circumcised for the LORD, ^jeremiah-04-4
-
-remove the foreskins of your hearts,
-
-people of Judah and inhabitants of Jerusalem;
-
-Or else my anger will break out like fire,
-
-and burn so that no one can quench it,
-
-because of your evil deeds.
+4 Be circumcised for the LORD,<br>remove the foreskins of your hearts,<br>people of Judah and inhabitants of Jerusalem;<br>Or else my anger will break out like fire,<br>and burn so that no one can quench it,<br>because of your evil deeds. ^jeremiah-04-4
 
 ### The Invasion from the North
 
-5 Proclaim it in Judah, ^jeremiah-04-5
+5 Proclaim it in Judah,<br>in Jerusalem announce it;<br>Blow the trumpet throughout the land,<br>call out, “Fill the ranks!”<br>Say, “Assemble, let us march<br>to the fortified cities.” ^jeremiah-04-5
 
-in Jerusalem announce it;
+6 Raise the signal—to Zion!<br>Seek refuge! Don’t stand there!<br>Disaster I bring from the north,<br>and great destruction. ^jeremiah-04-6
 
-Blow the trumpet throughout the land,
+7 Up comes the lion from its lair,<br>the destroyer of nations has set out,<br>has left its place,<br>To turn your land into a desolation,<br>your cities into an uninhabited waste. ^jeremiah-04-7
 
-call out, “Fill the ranks!”
+8 So put on sackcloth,<br>mourn and wail:<br>“The blazing anger of the LORD<br>has not turned away from us.” ^jeremiah-04-8
 
-Say, “Assemble, let us march
+9 In that day—oracle of the LORD —<br>The king will lose heart, and the princes;<br>the priests will be horrified,<br>and the prophets stunned. ^jeremiah-04-9
 
-to the fortified cities.”
+10 “Ah! Lord G OD,” they will say,<br>“You really did deceive us<br>When you said: You shall have peace,<br>while the sword was at our very throats.” ^jeremiah-04-10
 
-6 Raise the signal—to Zion! ^jeremiah-04-6
+11 At that time it will be said<br>to this people and to Jerusalem,<br>A scorching wind from the bare heights comes<br>through the wilderness toward my daughter, the people.<br>Not to winnow, not to cleanse, ^jeremiah-04-11
 
-Seek refuge! Don’t stand there!
+12 a strong wind from there comes at my bidding.<br>Now I too pronounce<br>sentence upon them. ^jeremiah-04-12
 
-Disaster I bring from the north,
+13 See! like storm clouds he advances,<br>like a whirlwind, his chariots;<br>Swifter than eagles, his horses:<br>“Woe to us! we are ruined.” ^jeremiah-04-13
 
-and great destruction.
+14 Cleanse your heart of evil, Jerusalem,<br>that you may be saved.<br>How long will you entertain<br>wicked schemes? ^jeremiah-04-14
 
-7 Up comes the lion from its lair, ^jeremiah-04-7
+15 A voice proclaims it from Dan,<br>announces wickedness from Mount Ephraim: ^jeremiah-04-15
 
-the destroyer of nations has set out,
+16 “Make this known to the nations,<br>announce it against Jerusalem:<br>Besiegers are coming from the distant land,<br>shouting their war cry against the cities of Judah.” ^jeremiah-04-16
 
-has left its place,
+17 Like watchers in the fields they surround her,<br>for she has rebelled against me—oracle of the LORD. ^jeremiah-04-17
 
-To turn your land into a desolation,
+18 Your conduct, your deeds, have done this to you;<br>how bitter is this evil of yours,<br>how it reaches to your very heart! ^jeremiah-04-18
 
-your cities into an uninhabited waste.
+19 My body! my body! how I writhe!<br>The walls of my heart!<br>My heart beats wildly,<br>I cannot be still;<br>For I myself have heard the blast of the horn,<br>the battle cry. ^jeremiah-04-19
 
-8 So put on sackcloth, ^jeremiah-04-8
+20 Ruin upon ruin is reported;<br>the whole land is laid waste.<br>In an instant my tents are ravaged;<br>in a flash, my shelters. ^jeremiah-04-20
 
-mourn and wail:
+21 How long must I see the signal,<br>hear the blast of the horn! ^jeremiah-04-21
 
-“The blazing anger of the LORD
+22 My people are fools,<br>they do not know me;<br>They are senseless children,<br>without understanding;<br>They are wise at evil,<br>but they do not know how to do good. ^jeremiah-04-22
 
-has not turned away from us.”
+23 I looked at the earth—it was waste and void;<br>at the heavens—their light had gone out! ^jeremiah-04-23
 
-9 In that day—oracle of the LORD — ^jeremiah-04-9
+24 I looked at the mountains—they were quaking!<br>All the hills were crumbling! ^jeremiah-04-24
 
-The king will lose heart, and the princes;
+25 I looked—there was no one;<br>even the birds of the air had flown away! ^jeremiah-04-25
 
-the priests will be horrified,
+26 I looked—the garden land was a wilderness,<br>with all its cities destroyed<br>before the LORD, before his blazing anger. ^jeremiah-04-26
 
-and the prophets stunned.
+27 For thus says the LORD:<br>The whole earth shall be waste,<br>but I will not wholly destroy it. ^jeremiah-04-27
 
-10 “Ah! Lord G OD,” they will say, ^jeremiah-04-10
+28 Because of this the earth shall mourn,<br>the heavens above shall darken;<br>I have spoken, I will not change my mind,<br>I have decided, I will not turn back. ^jeremiah-04-28
 
-“You really did deceive us
+29 At the shout of rider and archer<br>each city takes to flight;<br>They shrink into the thickets,<br>they scale the rocks:<br>All the cities are abandoned,<br>no one lives in them. ^jeremiah-04-29
 
-When you said: You shall have peace,
+30 You now who are doomed, what are you doing<br>dressing in purple,<br>bedecking yourself with gold,<br>Enlarging your eyes with kohl?<br>You beautify yourself in vain!<br>Your lovers reject you,<br>they seek your life. ^jeremiah-04-30
 
-while the sword was at our very throats.”
-
-11 At that time it will be said ^jeremiah-04-11
-
-to this people and to Jerusalem,
-
-A scorching wind from the bare heights comes
-
-through the wilderness toward my daughter, the people.
-
-Not to winnow, not to cleanse,
-
-12 a strong wind from there comes at my bidding. ^jeremiah-04-12
-
-Now I too pronounce
-
-sentence upon them.
-
-13 See! like storm clouds he advances, ^jeremiah-04-13
-
-like a whirlwind, his chariots;
-
-Swifter than eagles, his horses:
-
-“Woe to us! we are ruined.”
-
-14 Cleanse your heart of evil, Jerusalem, ^jeremiah-04-14
-
-that you may be saved.
-
-How long will you entertain
-
-wicked schemes?
-
-15 A voice proclaims it from Dan, ^jeremiah-04-15
-
-announces wickedness from Mount Ephraim:
-
-16 “Make this known to the nations, ^jeremiah-04-16
-
-announce it against Jerusalem:
-
-Besiegers are coming from the distant land,
-
-shouting their war cry against the cities of Judah.”
-
-17 Like watchers in the fields they surround her, ^jeremiah-04-17
-
-for she has rebelled against me—oracle of the LORD.
-
-18 Your conduct, your deeds, have done this to you; ^jeremiah-04-18
-
-how bitter is this evil of yours,
-
-how it reaches to your very heart!
-
-19 My body! my body! how I writhe! ^jeremiah-04-19
-
-The walls of my heart!
-
-My heart beats wildly,
-
-I cannot be still;
-
-For I myself have heard the blast of the horn,
-
-the battle cry.
-
-20 Ruin upon ruin is reported; ^jeremiah-04-20
-
-the whole land is laid waste.
-
-In an instant my tents are ravaged;
-
-in a flash, my shelters.
-
-21 How long must I see the signal, ^jeremiah-04-21
-
-hear the blast of the horn!
-
-22 My people are fools, ^jeremiah-04-22
-
-they do not know me;
-
-They are senseless children,
-
-without understanding;
-
-They are wise at evil,
-
-but they do not know how to do good.
-
-23 I looked at the earth—it was waste and void; ^jeremiah-04-23
-
-at the heavens—their light had gone out!
-
-24 I looked at the mountains—they were quaking! ^jeremiah-04-24
-
-All the hills were crumbling!
-
-25 I looked—there was no one; ^jeremiah-04-25
-
-even the birds of the air had flown away!
-
-26 I looked—the garden land was a wilderness, ^jeremiah-04-26
-
-with all its cities destroyed
-
-before the LORD, before his blazing anger.
-
-27 For thus says the LORD: ^jeremiah-04-27
-
-The whole earth shall be waste,
-
-but I will not wholly destroy it.
-
-28 Because of this the earth shall mourn, ^jeremiah-04-28
-
-the heavens above shall darken;
-
-I have spoken, I will not change my mind,
-
-I have decided, I will not turn back.
-
-29 At the shout of rider and archer ^jeremiah-04-29
-
-each city takes to flight;
-
-They shrink into the thickets,
-
-they scale the rocks:
-
-All the cities are abandoned,
-
-no one lives in them.
-
-30 You now who are doomed, what are you doing ^jeremiah-04-30
-
-dressing in purple,
-
-bedecking yourself with gold,
-
-Enlarging your eyes with kohl?
-
-You beautify yourself in vain!
-
-Your lovers reject you,
-
-they seek your life.
-
-31 Yes, I hear the cry, like that of a woman in labor, ^jeremiah-04-31
-
-like the anguish of a mother bearing her first child—
-
-The cry of daughter Zion gasping,
-
-as she stretches out her hands:
-
-“Ah, woe is me! I sink exhausted
-
-before my killers!”
+31 Yes, I hear the cry, like that of a woman in labor,<br>like the anguish of a mother bearing her first child—<br>The cry of daughter Zion gasping,<br>as she stretches out her hands:<br>“Ah, woe is me! I sink exhausted<br>before my killers!” ^jeremiah-04-31
 
 \* (4:2) As the LORD lives: this oath, made sincerely, implies Israel’s return and loyal adherence to God. Thus the ancient promises are fulfilled; cf. [[genesis-12|Gen 12]]:3; [18:18]; [22:18]; [26:4]; [Ps 72:17].
 

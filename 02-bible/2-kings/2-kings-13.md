@@ -58,21 +58,13 @@ description: 2 Kings, Chapter 13
 
 16 Elisha said to the king of Israel, “Rest your hand on the bow,” and he rested his hand on it. Elisha placed his hands over the king’s hands ^2-kings-13-16
 
-17 and said, “Open the window toward the east.” He opened it. Elisha said, “Shoot,” and he shot. He said, ^2-kings-13-17
-
-“An arrow of victory for the LORD!
-
-An arrow of victory over Aram!
-
-You will beat Aram at Aphek and finish him!”
+17 and said, “Open the window toward the east.” He opened it. Elisha said, “Shoot,” and he shot. He said,<br>“An arrow of victory for the LORD!<br>An arrow of victory over Aram!<br>You will beat Aram at Aphek and finish him!” ^2-kings-13-17
 
 18 Then he said to the king of Israel, “Take the arrows,” which he did. Elisha said to the king of Israel, “Beat the ground!” He beat the ground three times and stopped. ^2-kings-13-18
 
 19 The man of God became angry with him and said, “You should have beat five or six times. You would have beaten Aram and finished him. Now you will beat Aram only three times.” ^2-kings-13-19
 
-20 And so Elisha died and was buried. ^2-kings-13-20
-
-At that time of year, bands of Moabites used to raid the land.
+20 And so Elisha died and was buried.<br>At that time of year, bands of Moabites used to raid the land. ^2-kings-13-20
 
 21 Once some people were burying a man, when suddenly they saw such a raiding band. So they cast the man into the grave of Elisha, and everyone went off. But when the man came in contact with the bones of Elisha, he came back to life and got to his feet. ^2-kings-13-21
 

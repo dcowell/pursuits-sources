@@ -46,19 +46,9 @@ description: Joshua, Chapter 10
 
 11 While they fled before Israel along the descent of Beth-horon, the LORD hurled great stones from the heavens above them all the way to Azekah, killing many. More died from these hailstones than the Israelites killed with the sword. ^joshua-10-11
 
-12 It was then, when the LORD delivered up the Amorites to the Israelites, that Joshua prayed to the LORD, and said in the presence of Israel: ^joshua-10-12
+12 It was then, when the LORD delivered up the Amorites to the Israelites, that Joshua prayed to the LORD, and said in the presence of Israel:<br>Sun, stand still at Gibeon,<br>Moon, in the valley of Aijalon! ^joshua-10-12
 
-Sun, stand still at Gibeon,
-
-Moon, in the valley of Aijalon!
-
-13 The sun stood still, ^joshua-10-13
-
-the moon stayed,
-
-while the nation took vengeance on its foes.
-
-This is recorded in the Book of Jashar. The sun halted halfway across the heavens; not for an entire day did it press on.
+13 The sun stood still,<br>the moon stayed,<br>while the nation took vengeance on its foes.<br>This is recorded in the Book of Jashar. The sun halted halfway across the heavens; not for an entire day did it press on. ^joshua-10-13
 
 14 Never before or since was there a day like this, when the LORD obeyed the voice of a man; for the LORD fought for Israel. ^joshua-10-14
 

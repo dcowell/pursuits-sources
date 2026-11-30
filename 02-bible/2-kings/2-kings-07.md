@@ -50,9 +50,7 @@ description: 2 Kings, Chapter 7
 
 15 They followed the Arameans as far as the Jordan, and the whole route was strewn with garments and other objects that the Arameans had thrown away in their haste. The messengers returned and told the king. ^2-kings-07-15
 
-16 The people went out and plundered the camp of the Arameans. ^2-kings-07-16
-
-Then a seah of fine flour sold for a shekel and two seahs of barley for a shekel, according to the word of the LORD.
+16 The people went out and plundered the camp of the Arameans.<br>Then a seah of fine flour sold for a shekel and two seahs of barley for a shekel, according to the word of the LORD. ^2-kings-07-16
 
 17 The king had put in charge of the gate the officer upon whose arm he leaned; but the people trampled him to death at the gate, just as the man of God had predicted when the messenger came down to him. ^2-kings-07-17
 

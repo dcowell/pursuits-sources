@@ -33,9 +33,7 @@ bible_chapter: "40"
 
 3 and he put them in custody in the house of the chief steward, the same jail where Joseph was confined. ^genesis-40-3
 
-4 The chief steward assigned Joseph to them, and he became their attendant. ^genesis-40-4
-
-After they had been in custody for some time,
+4 The chief steward assigned Joseph to them, and he became their attendant.<br>After they had been in custody for some time, ^genesis-40-4
 
 5 the cupbearer and the baker of the king of Egypt who were confined in the jail both had dreams on the same night, each his own dream and each dream with its own meaning. ^genesis-40-5
 

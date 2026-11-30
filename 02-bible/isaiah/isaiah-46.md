@@ -22,95 +22,31 @@ description: Isaiah, Chapter 46
 
 ### The Gods of Babylon
 
-1 Bel bows down, Nebo stoops, ^isaiah-46-1
+1 Bel bows down, Nebo stoops,<br>their idols set upon beasts and cattle;<br>They must be borne upon shoulders,<br>a load for weary animals. ^isaiah-46-1
 
-their idols set upon beasts and cattle;
+2 They stoop and bow down together;<br>unable to deliver those who bear them,<br>they too go into captivity. ^isaiah-46-2
 
-They must be borne upon shoulders,
+3 Hear me, O house of Jacob,<br>all the remnant of the house of Israel,<br>My burden from the womb,<br>whom I have carried since birth. ^isaiah-46-3
 
-a load for weary animals.
+4 Even to your old age I am he,<br>even when your hair is gray I will carry you;<br>I have done this, and I will lift you up,<br>I will carry you to safety. ^isaiah-46-4
 
-2 They stoop and bow down together; ^isaiah-46-2
+5 To whom would you liken me as an equal,<br>compare me, as though we were alike? ^isaiah-46-5
 
-unable to deliver those who bear them,
+6 There are those who pour out gold from a purse<br>and weigh out silver on the scales;<br>They hire a goldsmith to make it into a god<br>before which they bow down in worship. ^isaiah-46-6
 
-they too go into captivity.
+7 They lift it to their shoulders to carry;<br>when they set it down, it stays,<br>and does not move from the place.<br>They cry out to it, but it cannot answer;<br>it delivers no one from distress. ^isaiah-46-7
 
-3 Hear me, O house of Jacob, ^isaiah-46-3
+8 Remember this and be firm,<br>take it to heart, you rebels; ^isaiah-46-8
 
-all the remnant of the house of Israel,
+9 remember the former things, those long ago:<br>I am God, there is no other;<br>I am God, there is none like me. ^isaiah-46-9
 
-My burden from the womb,
+10 At the beginning I declare the outcome;<br>from of old, things not yet done.<br>I say that my plan shall stand,<br>I accomplish my every desire. ^isaiah-46-10
 
-whom I have carried since birth.
+11 I summon from the east a bird of prey,<br>from a distant land, one to carry out my plan.<br>Yes, I have spoken, I will accomplish it;<br>I have planned it, and I will do it. ^isaiah-46-11
 
-4 Even to your old age I am he, ^isaiah-46-4
+12 Listen to me, you fainthearted,<br>far from the victory of justice: ^isaiah-46-12
 
-even when your hair is gray I will carry you;
-
-I have done this, and I will lift you up,
-
-I will carry you to safety.
-
-5 To whom would you liken me as an equal, ^isaiah-46-5
-
-compare me, as though we were alike?
-
-6 There are those who pour out gold from a purse ^isaiah-46-6
-
-and weigh out silver on the scales;
-
-They hire a goldsmith to make it into a god
-
-before which they bow down in worship.
-
-7 They lift it to their shoulders to carry; ^isaiah-46-7
-
-when they set it down, it stays,
-
-and does not move from the place.
-
-They cry out to it, but it cannot answer;
-
-it delivers no one from distress.
-
-8 Remember this and be firm, ^isaiah-46-8
-
-take it to heart, you rebels;
-
-9 remember the former things, those long ago: ^isaiah-46-9
-
-I am God, there is no other;
-
-I am God, there is none like me.
-
-10 At the beginning I declare the outcome; ^isaiah-46-10
-
-from of old, things not yet done.
-
-I say that my plan shall stand,
-
-I accomplish my every desire.
-
-11 I summon from the east a bird of prey, ^isaiah-46-11
-
-from a distant land, one to carry out my plan.
-
-Yes, I have spoken, I will accomplish it;
-
-I have planned it, and I will do it.
-
-12 Listen to me, you fainthearted, ^isaiah-46-12
-
-far from the victory of justice:
-
-13 I am bringing on that victory, it is not far off, ^isaiah-46-13
-
-my salvation shall not tarry;
-
-I will put salvation within Zion,
-
-give to Israel my glory.
+13 I am bringing on that victory, it is not far off,<br>my salvation shall not tarry;<br>I will put salvation within Zion,<br>give to Israel my glory. ^isaiah-46-13
 
 \* (46:1] – [4) Bel…Nebo: gods of Babylon; their complete helplessness is here contrasted with God’s omnipotence; whereas they must be carried about, the Lord carries Israel as a parent does a child.
 

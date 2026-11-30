@@ -54,9 +54,7 @@ description: Tobit, Chapter 5
 
 16 I will even add a bonus to your wages!” The young man replied: “I will go with him. Do not fear. In good health we will leave you, and in good health we will return to you, for the way is safe.” ^tobit-05-16
 
-17 Tobit said, “Blessing be upon you, brother.” Then he called his son and said to him: “Son, prepare whatever you need for the journey, and set out with your kinsman. May God in heaven protect you on the way and bring you back to me safe and sound; may his angel accompany you for your safety, son.” ^tobit-05-17
-
-Tobiah left to set out on his journey, and he kissed his father and mother. Tobit said to him, “Have a safe journey.”
+17 Tobit said, “Blessing be upon you, brother.” Then he called his son and said to him: “Son, prepare whatever you need for the journey, and set out with your kinsman. May God in heaven protect you on the way and bring you back to me safe and sound; may his angel accompany you for your safety, son.”<br>Tobiah left to set out on his journey, and he kissed his father and mother. Tobit said to him, “Have a safe journey.” ^tobit-05-17
 
 18 But his mother began to weep and she said to Tobit: “Why have you sent my child away? Is he not the staff of our hands, as he goes in and out before us? ^tobit-05-18
 
@@ -66,9 +64,7 @@ Tobiah left to set out on his journey, and he kissed his father and mother. Tobi
 
 21 Tobit reassured her: “Do not worry! Our son will leave in good health and come back to us in good health. Your own eyes will see the day when he returns to you safe and sound. So, do not worry; do not fear for them, my sister. ^tobit-05-21
 
-22 For a good angel will go with him, his journey will be successful, and he will return in good health.” ^tobit-05-22
-
-Then she stopped weeping.
+22 For a good angel will go with him, his journey will be successful, and he will return in good health.”<br>Then she stopped weeping. ^tobit-05-22
 
 \* (5:3) Bond: a document called in Greek *cheirographon*. In the Middle Ages, notably in England, a deed and its duplicate were written on one piece of parchment, with the Latin word *chirographum* inscribed across the top of the sheet or between the two copies of the text. The document was then cut in two in either a straight or a wavy line, the parts being given to the persons concerned. Perhaps this procedure was derived from the present verse of Tobit. Duplicate documents, usually one part open and the other sealed, are well known from the ancient Near East.
 

@@ -24,19 +24,9 @@ description: Habakkuk, Chapter 3
 
 1 Prayer of Habakkuk, the prophet. According to Shigyonot. ^habakkuk-03-1
 
-2 O LORD, I have heard your renown, ^habakkuk-03-2
+2 O LORD, I have heard your renown,<br>and am in awe, O LORD, of your work.<br>In the course of years revive it,<br>in the course of years make yourself known;<br>in your wrath remember compassion! ^habakkuk-03-2
 
-and am in awe, O LORD, of your work.
-
-In the course of years revive it,
-
-in the course of years make yourself known;
-
-in your wrath remember compassion!
-
-3 God came from Teman, ^habakkuk-03-3
-
-the Holy One from Mount Paran.
+3 God came from Teman,<br>the Holy One from Mount Paran. ^habakkuk-03-3
 
 *Selah*
 
@@ -44,121 +34,43 @@ His glory covered the heavens,
 
 and his praise filled the earth;
 
-4 his splendor spread like the light. ^habakkuk-03-4
+4 his splendor spread like the light.<br>He raised his horns high,<br>he rejoiced on the day of his strength. ^habakkuk-03-4
 
-He raised his horns high,
+5 Before him went pestilence,<br>and plague followed in his steps. ^habakkuk-03-5
 
-he rejoiced on the day of his strength.
+6 He stood and shook the earth;<br>he looked and made the nations tremble.<br>Ancient mountains were shattered,<br>the age-old hills bowed low,<br>age-old orbits collapsed. ^habakkuk-03-6
 
-5 Before him went pestilence, ^habakkuk-03-5
+7 The tents of Cushan trembled,<br>the pavilions of the land of Midian. ^habakkuk-03-7
 
-and plague followed in his steps.
+8 Was your anger against the rivers, O LORD?<br>your wrath against the rivers,<br>your rage against the sea,<br>That you mounted your steeds,<br>your victorious chariot? ^habakkuk-03-8
 
-6 He stood and shook the earth; ^habakkuk-03-6
-
-he looked and made the nations tremble.
-
-Ancient mountains were shattered,
-
-the age-old hills bowed low,
-
-age-old orbits collapsed.
-
-7 The tents of Cushan trembled, ^habakkuk-03-7
-
-the pavilions of the land of Midian.
-
-8 Was your anger against the rivers, O LORD? ^habakkuk-03-8
-
-your wrath against the rivers,
-
-your rage against the sea,
-
-That you mounted your steeds,
-
-your victorious chariot?
-
-9 You readied your bow, ^habakkuk-03-9
-
-you filled your bowstring with arrows.
+9 You readied your bow,<br>you filled your bowstring with arrows. ^habakkuk-03-9
 
 *Selah*
 
 You split the earth with rivers;
 
-10 at the sight of you the mountains writhed. ^habakkuk-03-10
+10 at the sight of you the mountains writhed.<br>The clouds poured down water;<br>the deep roared loudly.<br>The sun forgot to rise, ^habakkuk-03-10
 
-The clouds poured down water;
+11 the moon left its lofty station,<br>At the light of your flying arrows,<br>at the gleam of your flashing spear. ^habakkuk-03-11
 
-the deep roared loudly.
+12 In wrath you marched on the earth,<br>in fury you trampled the nations. ^habakkuk-03-12
 
-The sun forgot to rise,
-
-11 the moon left its lofty station, ^habakkuk-03-11
-
-At the light of your flying arrows,
-
-at the gleam of your flashing spear.
-
-12 In wrath you marched on the earth, ^habakkuk-03-12
-
-in fury you trampled the nations.
-
-13 You came forth to save your people, ^habakkuk-03-13
-
-to save your anointed one.
-
-You crushed the back of the wicked,
-
-you laid him bare, bottom to neck.
+13 You came forth to save your people,<br>to save your anointed one.<br>You crushed the back of the wicked,<br>you laid him bare, bottom to neck. ^habakkuk-03-13
 
 *Selah*
 
-14 You pierced his head with your shafts; ^habakkuk-03-14
+14 You pierced his head with your shafts;<br>his princes you scattered with your stormwind,<br>as food for the poor in unknown places. ^habakkuk-03-14
 
-his princes you scattered with your stormwind,
+15 You trampled the sea with your horses<br>amid the churning of the deep waters. ^habakkuk-03-15
 
-as food for the poor in unknown places.
+16 I hear, and my body trembles;<br>at the sound, my lips quiver.<br>Decay invades my bones,<br>my legs tremble beneath me.<br>I await the day of distress<br>that will come upon the people who attack us. ^habakkuk-03-16
 
-15 You trampled the sea with your horses ^habakkuk-03-15
+17 For though the fig tree does not blossom,<br>and no fruit appears on the vine,<br>Though the yield of the olive fails<br>and the terraces produce no nourishment,<br>Though the flocks disappear from the fold<br>and there is no herd in the stalls, ^habakkuk-03-17
 
-amid the churning of the deep waters.
+18 Yet I will rejoice in the LORD<br>and exult in my saving God. ^habakkuk-03-18
 
-16 I hear, and my body trembles; ^habakkuk-03-16
-
-at the sound, my lips quiver.
-
-Decay invades my bones,
-
-my legs tremble beneath me.
-
-I await the day of distress
-
-that will come upon the people who attack us.
-
-17 For though the fig tree does not blossom, ^habakkuk-03-17
-
-and no fruit appears on the vine,
-
-Though the yield of the olive fails
-
-and the terraces produce no nourishment,
-
-Though the flocks disappear from the fold
-
-and there is no herd in the stalls,
-
-18 Yet I will rejoice in the LORD ^habakkuk-03-18
-
-and exult in my saving God.
-
-19 G OD, my Lord, is my strength; ^habakkuk-03-19
-
-he makes my feet swift as those of deer
-
-and enables me to tread upon the heights.
-
-For the leader; with stringed instruments.
+19 G OD, my Lord, is my strength;<br>he makes my feet swift as those of deer<br>and enables me to tread upon the heights.<br>For the leader; with stringed instruments. ^habakkuk-03-19
 
 \* (3:1) Shigyonot: a Hebrew technical term no longer understood, but probably a musical notation regarding the following hymn. This term, the references to the leader and stringed instruments at the end of the hymn (v. [19]), and the use of the term *selah* in vv. [3], [9], and [13] are found elsewhere in the Bible only in the Psalter, and they indicate that, like the psalms, this poem was once used in worship.
 

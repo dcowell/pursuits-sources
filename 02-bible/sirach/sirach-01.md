@@ -22,133 +22,67 @@ description: sirach-chapter 1
 
 ### God’s Gift of Wisdom
 
-1 All wisdom is from the Lord ^sirach-01-1
+1 All wisdom is from the Lord<br>and remains with him forever. ^sirach-01-1
 
-and remains with him forever.
+2 The sands of the sea, the drops of rain,<br>the days of eternity—who can count them? ^sirach-01-2
 
-2 The sands of the sea, the drops of rain, ^sirach-01-2
+3 Heaven’s height, earth’s extent,<br>the abyss and wisdom—who can explore them? ^sirach-01-3
 
-the days of eternity—who can count them?
-
-3 Heaven’s height, earth’s extent, ^sirach-01-3
-
-the abyss and wisdom—who can explore them?
-
-4 Before all other things wisdom was created; ^sirach-01-4
-
-and prudent understanding, from eternity.
+4 Before all other things wisdom was created;<br>and prudent understanding, from eternity. ^sirach-01-4
 
 5 * ^sirach-01-5
 
-6 The root of wisdom—to whom has it been revealed? ^sirach-01-6
-
-Her subtleties—who knows them?
+6 The root of wisdom—to whom has it been revealed?<br>Her subtleties—who knows them? ^sirach-01-6
 
 7 * ^sirach-01-7
 
-8 There is but one, wise and truly awesome, ^sirach-01-8
+8 There is but one, wise and truly awesome,<br>seated upon his throne—the Lord. ^sirach-01-8
 
-seated upon his throne—the Lord.
+9 It is he who created her,<br>saw her and measured her,<br>Poured her forth upon all his works, ^sirach-01-9
 
-9 It is he who created her, ^sirach-01-9
-
-saw her and measured her,
-
-Poured her forth upon all his works,
-
-10 upon every living thing according to his bounty, ^sirach-01-10
-
-lavished her upon those who love him.
+10 upon every living thing according to his bounty,<br>lavished her upon those who love him. ^sirach-01-10
 
 ### Fear of the Lord Is Wisdom
 
-11 The fear of the Lord is glory and exultation, ^sirach-01-11
+11 The fear of the Lord is glory and exultation,<br>gladness and a festive crown. ^sirach-01-11
 
-gladness and a festive crown.
+12 The fear of the Lord rejoices the heart,<br>giving gladness, joy, and long life. ^sirach-01-12
 
-12 The fear of the Lord rejoices the heart, ^sirach-01-12
+13 Those who fear the Lord will be happy at the end,<br>even on the day of death they will be blessed. ^sirach-01-13
 
-giving gladness, joy, and long life.
+14 The beginning of wisdom is to fear the Lord;<br>she is created with the faithful in the womb. ^sirach-01-14
 
-13 Those who fear the Lord will be happy at the end, ^sirach-01-13
+15 With the godly she was created from of old,<br>and with their descendants she will keep faith. ^sirach-01-15
 
-even on the day of death they will be blessed.
+16 The fullness of wisdom is to fear the Lord;<br>she inebriates them with her fruits. ^sirach-01-16
 
-14 The beginning of wisdom is to fear the Lord; ^sirach-01-14
+17 Their entire house she fills with choice foods,<br>their granaries with her produce. ^sirach-01-17
 
-she is created with the faithful in the womb.
+18 The crown of wisdom is the fear of the Lord,<br>flowering with peace and perfect health. ^sirach-01-18
 
-15 With the godly she was created from of old, ^sirach-01-15
+19 Knowledge and full understanding she rains down;<br>she heightens the glory of those who possess her. ^sirach-01-19
 
-and with their descendants she will keep faith.
+20 The root of wisdom is to fear the Lord;<br>her branches are long life. ^sirach-01-20
 
-16 The fullness of wisdom is to fear the Lord; ^sirach-01-16
+21 The fear of the Lord drives away sins;<br>where it abides it turns back all anger. ^sirach-01-21
 
-she inebriates them with her fruits.
+22 Unjust anger can never be justified;<br>anger pulls a person to utter ruin. ^sirach-01-22
 
-17 Their entire house she fills with choice foods, ^sirach-01-17
+23 Until the right time, the patient remain calm,<br>then cheerfulness comes back to them. ^sirach-01-23
 
-their granaries with her produce.
+24 Until the right time they hold back their words;<br>then the lips of many will tell of their good sense. ^sirach-01-24
 
-18 The crown of wisdom is the fear of the Lord, ^sirach-01-18
+25 Among wisdom’s treasures is the model for knowledge;<br>but godliness is an abomination to the sinner. ^sirach-01-25
 
-flowering with peace and perfect health.
+26 If you desire wisdom, keep the commandments,<br>and the Lord will bestow her upon you; ^sirach-01-26
 
-19 Knowledge and full understanding she rains down; ^sirach-01-19
+27 For the fear of the Lord is wisdom and discipline;<br>faithfulness and humility are his delight. ^sirach-01-27
 
-she heightens the glory of those who possess her.
+28 Do not disobey the fear of the Lord,<br>do not approach it with duplicity of heart. ^sirach-01-28
 
-20 The root of wisdom is to fear the Lord; ^sirach-01-20
+29 Do not be a hypocrite before others;<br>over your lips keep watch. ^sirach-01-29
 
-her branches are long life.
-
-21 The fear of the Lord drives away sins; ^sirach-01-21
-
-where it abides it turns back all anger.
-
-22 Unjust anger can never be justified; ^sirach-01-22
-
-anger pulls a person to utter ruin.
-
-23 Until the right time, the patient remain calm, ^sirach-01-23
-
-then cheerfulness comes back to them.
-
-24 Until the right time they hold back their words; ^sirach-01-24
-
-then the lips of many will tell of their good sense.
-
-25 Among wisdom’s treasures is the model for knowledge; ^sirach-01-25
-
-but godliness is an abomination to the sinner.
-
-26 If you desire wisdom, keep the commandments, ^sirach-01-26
-
-and the Lord will bestow her upon you;
-
-27 For the fear of the Lord is wisdom and discipline; ^sirach-01-27
-
-faithfulness and humility are his delight.
-
-28 Do not disobey the fear of the Lord, ^sirach-01-28
-
-do not approach it with duplicity of heart.
-
-29 Do not be a hypocrite before others; ^sirach-01-29
-
-over your lips keep watch.
-
-30 Do not exalt yourself lest you fall ^sirach-01-30
-
-and bring dishonor upon yourself;
-
-For then the Lord will reveal your secrets
-
-and cast you down in the midst of the assembly.
-
-Because you did not approach the fear of the Lord,
-
-and your heart was full of deceit.
+30 Do not exalt yourself lest you fall<br>and bring dishonor upon yourself;<br>For then the Lord will reveal your secrets<br>and cast you down in the midst of the assembly.<br>Because you did not approach the fear of the Lord,<br>and your heart was full of deceit. ^sirach-01-30
 
 \* (1:1] – [10) This brief poem serves as an introduction to the book. The Lord is the source and preserver of all wisdom, which he pours out upon all. See [Jb 28:20] – [28]; [Prv 2:6]; [8:22] – [31]; ([[wisdom-07|Wis 7]]:25] – [27].
 

@@ -34,73 +34,27 @@ description: Isaiah, Chapter 8
 
 5 Again the LORD spoke to me: ^isaiah-08-5
 
-6 Because this people has rejected ^isaiah-08-6
+6 Because this people has rejected<br>the waters of Shiloah that flow gently,<br>And melts with fear at the display of Rezin and Remaliah’s son, ^isaiah-08-6
 
-the waters of Shiloah that flow gently,
+7 Therefore the Lord is bringing up against them<br>the waters of the River, great and mighty,<br>the king of Assyria and all his glory.<br>It shall rise above all its channels,<br>and overflow all its banks. ^isaiah-08-7
 
-And melts with fear at the display of Rezin and Remaliah’s son,
+8 It shall roll on into Judah,<br>it shall rage and pass on—<br>up to the neck it shall reach.<br>But his outspread wings will fill<br>the width of your land, Emmanuel! ^isaiah-08-8
 
-7 Therefore the Lord is bringing up against them ^isaiah-08-7
+9 Band together, O peoples, but be shattered!<br>Give ear, all you distant lands!<br>Arm yourselves, but be shattered! Arm yourselves, but be shattered! ^isaiah-08-9
 
-the waters of the River, great and mighty,
-
-the king of Assyria and all his glory.
-
-It shall rise above all its channels,
-
-and overflow all its banks.
-
-8 It shall roll on into Judah, ^isaiah-08-8
-
-it shall rage and pass on—
-
-up to the neck it shall reach.
-
-But his outspread wings will fill
-
-the width of your land, Emmanuel!
-
-9 Band together, O peoples, but be shattered! ^isaiah-08-9
-
-Give ear, all you distant lands!
-
-Arm yourselves, but be shattered! Arm yourselves, but be shattered!
-
-10 Form a plan, it shall be thwarted; ^isaiah-08-10
-
-make a resolve, it shall not be carried out,
-
-for “With us is God!”
+10 Form a plan, it shall be thwarted;<br>make a resolve, it shall not be carried out,<br>for “With us is God!” ^isaiah-08-10
 
 **Disciples of Isaiah.**
 
 11 For thus said the LORD —his hand strong upon me—warning me not to walk in the way of this people: ^isaiah-08-11
 
-12 Do not call conspiracy what this people calls conspiracy, ^isaiah-08-12
+12 Do not call conspiracy what this people calls conspiracy,<br>nor fear what they fear, nor feel dread. ^isaiah-08-12
 
-nor fear what they fear, nor feel dread.
+13 But conspire with the LORD of hosts;<br>he shall be your fear, he shall be your dread. ^isaiah-08-13
 
-13 But conspire with the LORD of hosts; ^isaiah-08-13
+14 He shall be a snare,<br>a stone for injury,<br>A rock for stumbling<br>to both the houses of Israel,<br>A trap and a snare<br>to those who dwell in Jerusalem; ^isaiah-08-14
 
-he shall be your fear, he shall be your dread.
-
-14 He shall be a snare, ^isaiah-08-14
-
-a stone for injury,
-
-A rock for stumbling
-
-to both the houses of Israel,
-
-A trap and a snare
-
-to those who dwell in Jerusalem;
-
-15 And many among them shall stumble; ^isaiah-08-15
-
-fallen and broken;
-
-snared and captured.
+15 And many among them shall stumble;<br>fallen and broken;<br>snared and captured. ^isaiah-08-15
 
 16 Bind up my testimony, seal the instruction with my disciples. ^isaiah-08-16
 
@@ -112,21 +66,9 @@ snared and captured.
 
 20 for instruction and testimony?” Surely, those who speak like this are the ones for whom there is no dawn. ^isaiah-08-20
 
-21 He will pass through it hard-pressed and hungry, ^isaiah-08-21
+21 He will pass through it hard-pressed and hungry,<br>and when hungry, shall become enraged,<br>and curse king and gods.<br>He will look upward, ^isaiah-08-21
 
-and when hungry, shall become enraged,
-
-and curse king and gods.
-
-He will look upward,
-
-22 and will gaze at the earth, ^isaiah-08-22
-
-But will see only distress and darkness,
-
-oppressive gloom,
-
-murky, without light.
+22 and will gaze at the earth,<br>But will see only distress and darkness,<br>oppressive gloom,<br>murky, without light. ^isaiah-08-22
 
 **The Promise of Salvation Under a New Davidic King.**
 

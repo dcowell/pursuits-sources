@@ -42,41 +42,13 @@ description: Daniel, Chapter 4
 
 10 In the vision I saw while in bed, a holy watcher came down from heaven ^daniel-04-10
 
-11 and cried aloud in these words: ^daniel-04-11
+11 and cried aloud in these words:<br>‘Cut down the tree and lop off its branches,<br>strip off its leaves and scatter its fruit;<br>Let the beasts flee from beneath it, and the birds from its branches, ^daniel-04-11
 
-‘Cut down the tree and lop off its branches,
+12 but leave its stump in the earth.<br>Bound with iron and bronze,<br>let him be fed with the grass of the field<br>and bathed with the dew of heaven;<br>let his lot be with the beasts in the grass of the earth. ^daniel-04-12
 
-strip off its leaves and scatter its fruit;
+13 Let his mind be changed from a human one;<br>let the mind of a beast be given him,<br>till seven years pass over him. ^daniel-04-13
 
-Let the beasts flee from beneath it, and the birds from its branches,
-
-12 but leave its stump in the earth. ^daniel-04-12
-
-Bound with iron and bronze,
-
-let him be fed with the grass of the field
-
-and bathed with the dew of heaven;
-
-let his lot be with the beasts in the grass of the earth.
-
-13 Let his mind be changed from a human one; ^daniel-04-13
-
-let the mind of a beast be given him,
-
-till seven years pass over him.
-
-14 By decree of the watchers is this proclamation, ^daniel-04-14
-
-by order of the holy ones, this sentence;
-
-That all who live may know
-
-that the Most High is sovereign over human kingship,
-
-Giving it to whom he wills,
-
-and setting it over the lowliest of mortals.’
+14 By decree of the watchers is this proclamation,<br>by order of the holy ones, this sentence;<br>That all who live may know<br>that the Most High is sovereign over human kingship,<br>Giving it to whom he wills,<br>and setting it over the lowliest of mortals.’ ^daniel-04-14
 
 15 “This is the dream that I, King Nebuchadnezzar, had. Now, Belteshazzar, tell me its meaning. None of the wise men in my kingdom can tell me the meaning, but you can, because the spirit of the holy gods is in you.” ^daniel-04-15
 
@@ -110,21 +82,9 @@ and setting it over the lowliest of mortals.’
 
 30 At once this was fulfilled. Nebuchadnezzar was cast out from human society, he ate grass like an ox, and his body was bathed with the dew of heaven, until his hair grew like the feathers of an eagle, and his nails like the claws of a bird. ^daniel-04-30
 
-31 When this period was over, I, Nebuchadnezzar, raised my eyes to heaven; my reason was restored to me, and I blessed the Most High, I praised and glorified the One who lives forever, ^daniel-04-31
+31 When this period was over, I, Nebuchadnezzar, raised my eyes to heaven; my reason was restored to me, and I blessed the Most High, I praised and glorified the One who lives forever,<br>Whose dominion is an everlasting dominion,<br>and whose kingdom endures through all generations. ^daniel-04-31
 
-Whose dominion is an everlasting dominion,
-
-and whose kingdom endures through all generations.
-
-32 All who live on the earth are counted as nothing; ^daniel-04-32
-
-he does as he wills with the powers of heaven
-
-and with those who live on the earth.
-
-There is no one who can stay his hand
-
-or say to him, “What have you done?”
+32 All who live on the earth are counted as nothing;<br>he does as he wills with the powers of heaven<br>and with those who live on the earth.<br>There is no one who can stay his hand<br>or say to him, “What have you done?” ^daniel-04-32
 
 33 At the same time my reason returned to me, and for the glory of my kingdom, my majesty and my splendor returned to me. My counselors and nobles sought me out; I was restored to my kingdom and became much greater than before. ^daniel-04-33
 

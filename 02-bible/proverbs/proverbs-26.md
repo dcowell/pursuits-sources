@@ -20,117 +20,61 @@ description: Proverbs, Chapter 26
 
 ## Chapter 26
 
-1 Like snow in summer, like rain in harvest, ^proverbs-26-1
+1 Like snow in summer, like rain in harvest,<br>honor for a fool is out of place. ^proverbs-26-1
 
-honor for a fool is out of place.
+2 Like the sparrow in its flitting, like the swallow in its flight,<br>a curse uncalled-for never lands. ^proverbs-26-2
 
-2 Like the sparrow in its flitting, like the swallow in its flight, ^proverbs-26-2
+3 The whip for the horse, the bridle for the ass,<br>and the rod for the back of fools. ^proverbs-26-3
 
-a curse uncalled-for never lands.
+4 Do not answer fools according to their folly,<br>lest you too become like them. ^proverbs-26-4
 
-3 The whip for the horse, the bridle for the ass, ^proverbs-26-3
+5 Answer fools according to their folly,<br>lest they become wise in their own eyes. ^proverbs-26-5
 
-and the rod for the back of fools.
+6 Those who send messages by a fool<br>cut off their feet; they drink down violence. ^proverbs-26-6
 
-4 Do not answer fools according to their folly, ^proverbs-26-4
+7 A proverb in the mouth of a fool<br>hangs limp, like crippled legs. ^proverbs-26-7
 
-lest you too become like them.
+8 Giving honor to a fool<br>is like entangling a stone in the sling. ^proverbs-26-8
 
-5 Answer fools according to their folly, ^proverbs-26-5
+9 A thorn stuck in the hand of a drunkard<br>is a proverb in the mouth of fools. ^proverbs-26-9
 
-lest they become wise in their own eyes.
+10 An archer wounding all who pass by<br>is anyone who hires a drunken fool. ^proverbs-26-10
 
-6 Those who send messages by a fool ^proverbs-26-6
+11 As dogs return to their vomit,<br>so fools repeat their folly. ^proverbs-26-11
 
-cut off their feet; they drink down violence.
+12 You see those who are wise in their own eyes?<br>There is more hope for fools than for them. ^proverbs-26-12
 
-7 A proverb in the mouth of a fool ^proverbs-26-7
+13 The sluggard says, “There is a lion in the street,<br>a lion in the middle of the square!” ^proverbs-26-13
 
-hangs limp, like crippled legs.
+14 The door turns on its hinges<br>and sluggards, on their beds. ^proverbs-26-14
 
-8 Giving honor to a fool ^proverbs-26-8
+15 The sluggard buries a hand in the dish,<br>too weary to lift it to the mouth. ^proverbs-26-15
 
-is like entangling a stone in the sling.
+16 In their own eyes sluggards are wiser<br>than seven who answer with good judgment. ^proverbs-26-16
 
-9 A thorn stuck in the hand of a drunkard ^proverbs-26-9
+17 Whoever meddles in the quarrel of another<br>is one who grabs a passing dog by the ears. ^proverbs-26-17
 
-is a proverb in the mouth of fools.
+18 Like a crazed archer<br>scattering firebrands and deadly arrows, ^proverbs-26-18
 
-10 An archer wounding all who pass by ^proverbs-26-10
+19 Such are those who deceive their neighbor,<br>and then say, “I was only joking.” ^proverbs-26-19
 
-is anyone who hires a drunken fool.
+20 Without wood the fire dies out;<br>without a talebearer strife subsides. ^proverbs-26-20
 
-11 As dogs return to their vomit, ^proverbs-26-11
+21 Charcoal for coals, wood for fire—<br>such are the quarrelsome, enkindling strife. ^proverbs-26-21
 
-so fools repeat their folly.
+22 The words of a talebearer are like dainty morsels:<br>they sink into one’s inmost being. ^proverbs-26-22
 
-12 You see those who are wise in their own eyes? ^proverbs-26-12
+23 Like a glazed finish on earthenware<br>are smooth lips and a wicked heart. ^proverbs-26-23
 
-There is more hope for fools than for them.
+24 With their lips enemies pretend,<br>but inwardly they maintain deceit; ^proverbs-26-24
 
-13 The sluggard says, “There is a lion in the street, ^proverbs-26-13
+25 When they speak graciously, do not trust them,<br>for seven abominations are in their hearts. ^proverbs-26-25
 
-a lion in the middle of the square!”
+26 Hatred can be concealed by pretense,<br>but malice will be revealed in the assembly. ^proverbs-26-26
 
-14 The door turns on its hinges ^proverbs-26-14
+27 Whoever digs a pit falls into it;<br>and a stone comes back upon the one who rolls it. ^proverbs-26-27
 
-and sluggards, on their beds.
-
-15 The sluggard buries a hand in the dish, ^proverbs-26-15
-
-too weary to lift it to the mouth.
-
-16 In their own eyes sluggards are wiser ^proverbs-26-16
-
-than seven who answer with good judgment.
-
-17 Whoever meddles in the quarrel of another ^proverbs-26-17
-
-is one who grabs a passing dog by the ears.
-
-18 Like a crazed archer ^proverbs-26-18
-
-scattering firebrands and deadly arrows,
-
-19 Such are those who deceive their neighbor, ^proverbs-26-19
-
-and then say, “I was only joking.”
-
-20 Without wood the fire dies out; ^proverbs-26-20
-
-without a talebearer strife subsides.
-
-21 Charcoal for coals, wood for fire— ^proverbs-26-21
-
-such are the quarrelsome, enkindling strife.
-
-22 The words of a talebearer are like dainty morsels: ^proverbs-26-22
-
-they sink into one’s inmost being.
-
-23 Like a glazed finish on earthenware ^proverbs-26-23
-
-are smooth lips and a wicked heart.
-
-24 With their lips enemies pretend, ^proverbs-26-24
-
-but inwardly they maintain deceit;
-
-25 When they speak graciously, do not trust them, ^proverbs-26-25
-
-for seven abominations are in their hearts.
-
-26 Hatred can be concealed by pretense, ^proverbs-26-26
-
-but malice will be revealed in the assembly.
-
-27 Whoever digs a pit falls into it; ^proverbs-26-27
-
-and a stone comes back upon the one who rolls it.
-
-28 The lying tongue is its owner’s enemy, ^proverbs-26-28
-
-and the flattering mouth works ruin.
+28 The lying tongue is its owner’s enemy,<br>and the flattering mouth works ruin. ^proverbs-26-28
 
 \* (26:1] – [28) Concrete images describe the vices of fools (vv. [1] – [12]), of sluggards (vv. [13] – [16]), of meddlers (vv. [17] – [19]), of talebearers (vv. [20] – [22]), and of flatterers (vv. [23] – [28]).
 

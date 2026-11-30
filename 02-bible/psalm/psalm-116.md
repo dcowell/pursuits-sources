@@ -1,13 +1,13 @@
-﻿---
+---
 type: bible
 title: Psalm 116
 url: https://bible.usccb.org/bible/psalms/116
 aliases:
- - Psalm 116
- - psalm-116
+  - Psalm 116
+  - psalm-116
 tags:
- - bible/psalms
- - graph/bible-ccc
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,47 +20,47 @@ description: Psalms, Psalm 116
 
 ### I
 
-1. I love the LORD, who listened<br>to my voice in supplication, ^psalm-116-1
+1 I love the LORD, who listened<br>to my voice in supplication, ^psalm-116-1
 
-2. Who turned an ear to me<br>on the day I called. ^psalm-116-2
+2 Who turned an ear to me<br>on the day I called. ^psalm-116-2
 
-3. I was caught by the cords of death;<br>the snares of Sheol had seized me;<br>I felt agony and dread. ^psalm-116-3
+3 I was caught by the cords of death;<br>the snares of Sheol had seized me;<br>I felt agony and dread. ^psalm-116-3
 
-4. Then I called on the name of the LORD,<br>“O LORD, save my life!” ^psalm-116-4
+4 Then I called on the name of the LORD,<br>“O LORD, save my life!” ^psalm-116-4
 
 ### II
 
-5. Gracious is the LORD and righteous;<br>yes, our God is merciful. ^psalm-116-5
+5 Gracious is the LORD and righteous;<br>yes, our God is merciful. ^psalm-116-5
 
-6. The LORD protects the simple;<br>I was helpless, but he saved me. ^psalm-116-6
+6 The LORD protects the simple;<br>I was helpless, but he saved me. ^psalm-116-6
 
-7. Return, my soul, to your rest;<br>the LORD has been very good to you. ^psalm-116-7
+7 Return, my soul, to your rest;<br>the LORD has been very good to you. ^psalm-116-7
 
-8. For my soul has been freed from death,<br>my eyes from tears, my feet from stumbling. ^psalm-116-8
+8 For my soul has been freed from death,<br>my eyes from tears, my feet from stumbling. ^psalm-116-8
 
-9. I shall walk before the LORD<br>in the land of the living. ^psalm-116-9
+9 I shall walk before the LORD<br>in the land of the living. ^psalm-116-9
 
 ### III
 
-10. I kept faith, even when I said,<br>“I am greatly afflicted!” ^psalm-116-10
+10 I kept faith, even when I said,<br>“I am greatly afflicted!” ^psalm-116-10
 
-11. I said in my alarm,<br>“All men are liars!” ^psalm-116-11
+11 I said in my alarm,<br>“All men are liars!” ^psalm-116-11
 
-12. How can I repay the LORD<br>for all the great good done for me? ^psalm-116-12
+12 How can I repay the LORD<br>for all the great good done for me? ^psalm-116-12
 
-13. I will raise the cup of salvation<br>and call on the name of the LORD. ^psalm-116-13
+13 I will raise the cup of salvation<br>and call on the name of the LORD. ^psalm-116-13
 
-14. I will pay my vows to the LORD<br>in the presence of all his people. ^psalm-116-14
+14 I will pay my vows to the LORD<br>in the presence of all his people. ^psalm-116-14
 
-15. Dear in the eyes of the LORD<br>is the death of his devoted. ^psalm-116-15
+15 Dear in the eyes of the LORD<br>is the death of his devoted. ^psalm-116-15
 
-16. LORD, I am your servant,<br>your servant, the child of your maidservant;<br>you have loosed my bonds. ^psalm-116-16
+16 LORD, I am your servant,<br>your servant, the child of your maidservant;<br>you have loosed my bonds. ^psalm-116-16
 
-17. I will offer a sacrifice of praise<br>and call on the name of the LORD. ^psalm-116-17
+17 I will offer a sacrifice of praise<br>and call on the name of the LORD. ^psalm-116-17
 
-18. I will pay my vows to the LORD<br>in the presence of all his people, ^psalm-116-18
+18 I will pay my vows to the LORD<br>in the presence of all his people, ^psalm-116-18
 
-19. In the courts of the house of the LORD,<br>in your midst, O Jerusalem.<br>Hallelujah! ^psalm-116-19
+19 In the courts of the house of the LORD,<br>in your midst, O Jerusalem.<br>Hallelujah! ^psalm-116-19
 
 \* (Psalm 116) A thanksgiving in which the psalmist responds to divine rescue from mortal danger ([Ps 116:3] – [4]) and from near despair ([Ps 116:10] – [11]) with vows and Temple sacrifices ([Ps 116:13] – [14], [17] – [19]). The Greek and Latin versions divide the Psalm into two parts: [Ps 116:1] – [9] and [Ps 116:10] – [19], corresponding to its two major divisions.
 

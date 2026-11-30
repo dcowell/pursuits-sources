@@ -46,13 +46,7 @@ description: Mark, Chapter 4
 
 11 He answered them, “The mystery of the kingdom of God has been granted to you. But to those outside everything comes in parables, ^mark-04-11
 
-12 so that ^mark-04-12
-
-‘they may look and see but not perceive,
-
-and hear and listen but not understand,
-
-in order that they may not be converted and be forgiven.’”
+12 so that<br>‘they may look and see but not perceive,<br>and hear and listen but not understand,<br>in order that they may not be converted and be forgiven.’” ^mark-04-12
 
 13 Jesus said to them, “Do you not understand this parable? Then how will you understand any of the parables? ^mark-04-13
 

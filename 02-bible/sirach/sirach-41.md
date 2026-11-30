@@ -20,133 +20,51 @@ description: sirach-chapter 41
 
 ## Chapter 41
 
-1 O death! How bitter is the thought of you ^sirach-41-1
+1 O death! How bitter is the thought of you<br>for the one at peace in his home,<br>For the one who is serene and always successful,<br>who can still enjoy life’s pleasures. ^sirach-41-1
 
-for the one at peace in his home,
+2 O death! How welcome is your sentence<br>to the weak, failing in strength,<br>Stumbling and tripping on everything,<br>with sight gone and hope lost. ^sirach-41-2
 
-For the one who is serene and always successful,
+3 Do not fear death’s decree for you;<br>remember, it embraces those before you and those to come. ^sirach-41-3
 
-who can still enjoy life’s pleasures.
+4 This decree for all flesh is from God;<br>why then should you reject a law of the Most High?<br>Whether one has lived a thousand years, a hundred, or ten,<br>in Sheol there are no arguments about life. ^sirach-41-4
 
-2 O death! How welcome is your sentence ^sirach-41-2
+5 The children of sinners are a reprobate line,<br>and witless offspring are in the homes of the wicked. ^sirach-41-5
 
-to the weak, failing in strength,
+6 The inheritance of children of sinners will perish,<br>and on their offspring will be perpetual disgrace. ^sirach-41-6
 
-Stumbling and tripping on everything,
+7 Children curse their wicked father,<br>for they suffer disgrace because of him. ^sirach-41-7
 
-with sight gone and hope lost.
+8 Woe to you, O wicked people,<br>who forsake the Law of the Most High. ^sirach-41-8
 
-3 Do not fear death’s decree for you; ^sirach-41-3
+9 If you have children, calamity will be theirs;<br>and if you beget them, it will be only for groaning.<br>When you stumble, there is lasting joy;<br>and when you die, you become a curse. ^sirach-41-9
 
-remember, it embraces those before you and those to come.
+10 All that is nought returns to nought,<br>so too the godless—from void to void. ^sirach-41-10
 
-4 This decree for all flesh is from God; ^sirach-41-4
+11 The human body is a fleeting thing,<br>but a virtuous name will never be annihilated. ^sirach-41-11
 
-why then should you reject a law of the Most High?
+12 Have respect for your name, for it will stand by you<br>more than thousands of precious treasures. ^sirach-41-12
 
-Whether one has lived a thousand years, a hundred, or ten,
-
-in Sheol there are no arguments about life.
-
-5 The children of sinners are a reprobate line, ^sirach-41-5
-
-and witless offspring are in the homes of the wicked.
-
-6 The inheritance of children of sinners will perish, ^sirach-41-6
-
-and on their offspring will be perpetual disgrace.
-
-7 Children curse their wicked father, ^sirach-41-7
-
-for they suffer disgrace because of him.
-
-8 Woe to you, O wicked people, ^sirach-41-8
-
-who forsake the Law of the Most High.
-
-9 If you have children, calamity will be theirs; ^sirach-41-9
-
-and if you beget them, it will be only for groaning.
-
-When you stumble, there is lasting joy;
-
-and when you die, you become a curse.
-
-10 All that is nought returns to nought, ^sirach-41-10
-
-so too the godless—from void to void.
-
-11 The human body is a fleeting thing, ^sirach-41-11
-
-but a virtuous name will never be annihilated.
-
-12 Have respect for your name, for it will stand by you ^sirach-41-12
-
-more than thousands of precious treasures.
-
-13 The good things of life last a number of days, ^sirach-41-13
-
-but a good name, for days without number.
+13 The good things of life last a number of days,<br>but a good name, for days without number. ^sirach-41-13
 
 ### True and False Shame
 
-14 * ^sirach-41-14
+14 *<br>14b. Hidden wisdom and concealed treasure,<br>of what value is either? ^sirach-41-14
 
-14b. Hidden wisdom and concealed treasure,
+15 Better is the person who hides his folly<br>than the one who hides his wisdom.<br>14a. My children, listen to instruction about shame; ^sirach-41-15
 
-of what value is either?
+16 *<br>16a. judge of disgrace according to my rules,<br>16b. Not every kind of shame is shameful,<br>nor is every kind of disgrace to be recognized. ^sirach-41-16
 
-15 Better is the person who hides his folly ^sirach-41-15
+17 Before father and mother be ashamed of immorality,<br>before prince and ruler, of falsehood; ^sirach-41-17
 
-than the one who hides his wisdom.
+18 Before master and mistress, of deceit;<br>before the public assembly, of crime;<br>Before associate and friend, of disloyalty, ^sirach-41-18
 
-14a. My children, listen to instruction about shame;
-
-16 * ^sirach-41-16
-
-16a. judge of disgrace according to my rules,
-
-16b. Not every kind of shame is shameful,
-
-nor is every kind of disgrace to be recognized.
-
-17 Before father and mother be ashamed of immorality, ^sirach-41-17
-
-before prince and ruler, of falsehood;
-
-18 Before master and mistress, of deceit; ^sirach-41-18
-
-before the public assembly, of crime;
-
-Before associate and friend, of disloyalty,
-
-19 and in the place where you settle, of theft. ^sirach-41-19
-
-Be ashamed of breaking an oath or a covenant,
-
-and of stretching your elbow at dinner;
-
-Of refusing to give when asked,
+19 and in the place where you settle, of theft.<br>Be ashamed of breaking an oath or a covenant,<br>and of stretching your elbow at dinner;<br>Of refusing to give when asked, ^sirach-41-19
 
 20 * ^sirach-41-20
 
-21 of rebuffing your own relatives; ^sirach-41-21
+21 of rebuffing your own relatives;<br>Of defrauding another of his appointed share,<br>20a. of failing to return a greeting;<br>21c. Of gazing at a man’s wife,<br>20b. of entertaining thoughts about another woman; ^sirach-41-21
 
-Of defrauding another of his appointed share,
-
-20a. of failing to return a greeting;
-
-21c. Of gazing at a man’s wife,
-
-20b. of entertaining thoughts about another woman;
-
-22 Of trifling with a servant girl you have, ^sirach-41-22
-
-of violating her bed;
-
-Of using harsh words with friends,
-
-of following up your gifts with insults;
+22 Of trifling with a servant girl you have,<br>of violating her bed;<br>Of using harsh words with friends,<br>of following up your gifts with insults; ^sirach-41-22
 
 \* (41:1] – [13) Whether death seems bitter to one who enjoys peace, success, and pleasure, or welcome to one who is weak and in despair, it comes to all and must be accepted as the will of God (vv. [1] – [4]). The human body passes away (v. [11]). Sinners as well as their offspring pass away as if they had never been (vv. [5] – [10]). Only the good name of the virtuous endures (vv. [11] – [13]).
 

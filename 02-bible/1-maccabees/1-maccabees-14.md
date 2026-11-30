@@ -30,69 +30,29 @@ description: 1 Maccabees, Chapter 14
 
 ### Praise of Simon
 
-4 The land was at rest all the days of Simon, ^1-maccabees-14-4
+4 The land was at rest all the days of Simon,<br>who sought the good of his nation.<br>His rule delighted his people<br>and his glory all his days. ^1-maccabees-14-4
 
-who sought the good of his nation.
+5 As his crowning glory he took Joppa for a port<br>and made it a gateway to the isles of the sea. ^1-maccabees-14-5
 
-His rule delighted his people
+6 He enlarged the borders of his nation<br>and gained control of the country. ^1-maccabees-14-6
 
-and his glory all his days.
+7 He took many prisoners of war<br>and made himself master of Gazara, Beth-zur, and the citadel.<br>He cleansed the citadel of its impurities;<br>there was no one to withstand him. ^1-maccabees-14-7
 
-5 As his crowning glory he took Joppa for a port ^1-maccabees-14-5
+8 The people cultivated their land in peace;<br>the land yielded its produce,<br>the trees of the field their fruit. ^1-maccabees-14-8
 
-and made it a gateway to the isles of the sea.
+9 Old men sat in the squares,<br>all talking about the good times,<br>while the young men put on the glorious raiment of war. ^1-maccabees-14-9
 
-6 He enlarged the borders of his nation ^1-maccabees-14-6
+10 He supplied the cities with food<br>and equipped them with means of defense,<br>till his glorious name reached the ends of the earth. ^1-maccabees-14-10
 
-and gained control of the country.
+11 He brought peace to the land,<br>and Israel was filled with great joy. ^1-maccabees-14-11
 
-7 He took many prisoners of war ^1-maccabees-14-7
+12 Every one sat under his vine and fig tree,<br>with no one to disturb them. ^1-maccabees-14-12
 
-and made himself master of Gazara, Beth-zur, and the citadel.
+13 No attacker was left in the land;<br>the kings in those days were crushed. ^1-maccabees-14-13
 
-He cleansed the citadel of its impurities;
+14 He strengthened all the lowly among his people<br>and was zealous for the law;<br>he destroyed the lawless and the wicked. ^1-maccabees-14-14
 
-there was no one to withstand him.
-
-8 The people cultivated their land in peace; ^1-maccabees-14-8
-
-the land yielded its produce,
-
-the trees of the field their fruit.
-
-9 Old men sat in the squares, ^1-maccabees-14-9
-
-all talking about the good times,
-
-while the young men put on the glorious raiment of war.
-
-10 He supplied the cities with food ^1-maccabees-14-10
-
-and equipped them with means of defense,
-
-till his glorious name reached the ends of the earth.
-
-11 He brought peace to the land, ^1-maccabees-14-11
-
-and Israel was filled with great joy.
-
-12 Every one sat under his vine and fig tree, ^1-maccabees-14-12
-
-with no one to disturb them.
-
-13 No attacker was left in the land; ^1-maccabees-14-13
-
-the kings in those days were crushed.
-
-14 He strengthened all the lowly among his people ^1-maccabees-14-14
-
-and was zealous for the law;
-
-he destroyed the lawless and the wicked.
-
-15 The sanctuary he made splendid ^1-maccabees-14-15
-
-and multiplied its furnishings.
+15 The sanctuary he made splendid<br>and multiplied its furnishings. ^1-maccabees-14-15
 
 **Alliance with Rome and Sparta.**
 

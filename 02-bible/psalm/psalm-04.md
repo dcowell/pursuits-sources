@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 4
 url: https://bible.usccb.org/bible/psalms/4
 aliases:
- - Psalm 4
- - psalm-04
+  - Psalm 4
+  - psalm-04
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,33 +20,33 @@ description: Psalms, Psalm 4
 
 ## Trust in God
 
-1. For the leader; with stringed instruments. A psalm of David. ^psalm-04-1
+1 For the leader; with stringed instruments. A psalm of David. ^psalm-04-1
 
 ### I
 
-2. Answer me when I call, my saving God.<br>When troubles hem me in, set me free;<br>take pity on me, hear my prayer. ^psalm-04-2
+2 Answer me when I call, my saving God.<br>When troubles hem me in, set me free;<br>take pity on me, hear my prayer. ^psalm-04-2
 
 ### II
 
-3. How long, O people, will you be hard of heart?<br>Why do you love what is worthless, chase after lies? ^psalm-04-3
+3 How long, O people, will you be hard of heart?<br>Why do you love what is worthless, chase after lies? ^psalm-04-3
 
 *Selah*
 
-4. Know that the LORD works wonders for his faithful one;<br>the LORD hears when I call out to him. ^psalm-04-4
+4 Know that the LORD works wonders for his faithful one;<br>the LORD hears when I call out to him. ^psalm-04-4
 
-5. Tremble and sin no more;<br>weep bitterly within your hearts,<br>wail upon your beds, ^psalm-04-5
+5 Tremble and sin no more;<br>weep bitterly within your hearts,<br>wail upon your beds, ^psalm-04-5
 
-6. Offer fitting sacrifices<br>and trust in the LORD. ^psalm-04-6
+6 Offer fitting sacrifices<br>and trust in the LORD. ^psalm-04-6
 
 ### III
 
-7. Many say, “May we see better times!<br>LORD, show us the light of your face!” ^psalm-04-7
+7 Many say, “May we see better times!<br>LORD, show us the light of your face!” ^psalm-04-7
 
 *Selah*
 
-8. But you have given my heart more joy<br>than they have when grain and wine abound. ^psalm-04-8
+8 But you have given my heart more joy<br>than they have when grain and wine abound. ^psalm-04-8
 
-9. In peace I will lie down and fall asleep,<br>for you alone, LORD, make me secure. ^psalm-04-9
+9 In peace I will lie down and fall asleep,<br>for you alone, LORD, make me secure. ^psalm-04-9
 
 \* (Psalm 4) An individual lament emphasizing trust in God. The petition is based upon the psalmist’s vivid experience of God as savior (([[psalm-04|Ps 4]]:2]). That experience of God is the basis for the warning to the wicked: revere God who intervenes on the side of the faithful (([[psalm-04|Ps 4]]:3] – [6]). The faithful psalmist exemplifies the blessings given to the just (([[psalm-04|Ps 4]]:7] – [8]).
 

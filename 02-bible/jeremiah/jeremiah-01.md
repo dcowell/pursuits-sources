@@ -30,41 +30,17 @@ description: Jeremiah, Chapter 1
 
 4 The word of the LORD came to me: ^jeremiah-01-4
 
-5 Before I formed you in the womb I knew you, ^jeremiah-01-5
+5 Before I formed you in the womb I knew you,<br>before you were born I dedicated you,<br>a prophet to the nations I appointed you. ^jeremiah-01-5
 
-before you were born I dedicated you,
+6 “Ah, Lord G OD!” I said,<br>“I do not know how to speak. I am too young!” ^jeremiah-01-6
 
-a prophet to the nations I appointed you.
+7 But the LORD answered me,<br>Do not say, “I am too young.”<br>To whomever I send you, you shall go;<br>whatever I command you, you shall speak. ^jeremiah-01-7
 
-6 “Ah, Lord G OD!” I said, ^jeremiah-01-6
+8 Do not be afraid of them,<br>for I am with you to deliver you—oracle of the LORD. ^jeremiah-01-8
 
-“I do not know how to speak. I am too young!”
+9 Then the LORD extended his hand and touched my mouth, saying to me,<br>See, I place my words in your mouth! ^jeremiah-01-9
 
-7 But the LORD answered me, ^jeremiah-01-7
-
-Do not say, “I am too young.”
-
-To whomever I send you, you shall go;
-
-whatever I command you, you shall speak.
-
-8 Do not be afraid of them, ^jeremiah-01-8
-
-for I am with you to deliver you—oracle of the LORD.
-
-9 Then the LORD extended his hand and touched my mouth, saying to me, ^jeremiah-01-9
-
-See, I place my words in your mouth!
-
-10 Today I appoint you ^jeremiah-01-10
-
-over nations and over kingdoms,
-
-To uproot and to tear down,
-
-to destroy and to demolish,
-
-to build and to plant.
+10 Today I appoint you<br>over nations and over kingdoms,<br>To uproot and to tear down,<br>to destroy and to demolish,<br>to build and to plant. ^jeremiah-01-10
 
 11 The word of the LORD came to me: What do you see, Jeremiah? “I see a branch of the almond tree,” I replied. ^jeremiah-01-11
 
@@ -74,51 +50,15 @@ to build and to plant.
 
 14 The LORD said to me, And from the north evil will pour out over all who dwell in the land. ^jeremiah-01-14
 
-15 Look, I am summoning ^jeremiah-01-15
+15 Look, I am summoning<br>all the kingdoms of the north—oracle of the LORD —<br>Each king shall come and set up his throne<br>in the gateways of Jerusalem,<br>Against all its surrounding walls<br>and against all the cities of Judah. ^jeremiah-01-15
 
-all the kingdoms of the north—oracle of the LORD —
+16 I will pronounce my sentence against them<br>for all their wickedness in forsaking me,<br>In burning incense to other gods,<br>in bowing down to the works of their hands. ^jeremiah-01-16
 
-Each king shall come and set up his throne
+17 But you, prepare yourself;<br>stand up and tell them<br>all that I command you.<br>Do not be terrified on account of them,<br>or I will terrify you before them; ^jeremiah-01-17
 
-in the gateways of Jerusalem,
+18 For I am the one who today<br>makes you a fortified city,<br>A pillar of iron, a wall of bronze,<br>against the whole land:<br>Against Judah’s kings and princes,<br>its priests and the people of the land. ^jeremiah-01-18
 
-Against all its surrounding walls
-
-and against all the cities of Judah.
-
-16 I will pronounce my sentence against them ^jeremiah-01-16
-
-for all their wickedness in forsaking me,
-
-In burning incense to other gods,
-
-in bowing down to the works of their hands.
-
-17 But you, prepare yourself; ^jeremiah-01-17
-
-stand up and tell them
-
-all that I command you.
-
-Do not be terrified on account of them,
-
-or I will terrify you before them;
-
-18 For I am the one who today ^jeremiah-01-18
-
-makes you a fortified city,
-
-A pillar of iron, a wall of bronze,
-
-against the whole land:
-
-Against Judah’s kings and princes,
-
-its priests and the people of the land.
-
-19 They will fight against you, but not prevail over you, ^jeremiah-01-19
-
-for I am with you to deliver you—oracle of the LORD.
+19 They will fight against you, but not prevail over you,<br>for I am with you to deliver you—oracle of the LORD. ^jeremiah-01-19
 
 \* (1:1) Anathoth: a village about three miles northeast of Jerusalem, to which Solomon had exiled Abiathar the priest ([1 Kgs 2:26] – [27]); it is likely that Jeremiah belonged to that priestly family.
 

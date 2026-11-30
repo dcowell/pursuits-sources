@@ -35,9 +35,7 @@ bible_chapter: "10"
 
 4 The descendants of Javan: Elishah, Tarshish, the Kittim and the Rodanim. ^genesis-10-4
 
-5 From these branched out the maritime nations. ^genesis-10-5
-
-These are the descendants of Japheth by their lands, each with its own language, according to their clans, by their nations.
+5 From these branched out the maritime nations.<br>These are the descendants of Japheth by their lands, each with its own language, according to their clans, by their nations. ^genesis-10-5
 
 6 The descendants of Ham: Cush, Mizraim, Put and Canaan. ^genesis-10-6
 

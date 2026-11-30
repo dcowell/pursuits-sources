@@ -29,163 +29,57 @@ bible_chapter: "49"
 
 1 Jacob called his sons and said: “Gather around, that I may tell you what is to happen to you in days to come. ^genesis-49-1
 
-2 “Assemble and listen, sons of Jacob, ^genesis-49-2
+2 “Assemble and listen, sons of Jacob,<br>listen to Israel, your father. ^genesis-49-2
 
-listen to Israel, your father.
+3 “You, Reuben, my firstborn,<br>my strength and the first fruit of my vigor,<br>excelling in rank and excelling in power! ^genesis-49-3
 
-3 “You, Reuben, my firstborn, ^genesis-49-3
+4 Turbulent as water, you shall no longer excel,<br>for you climbed into your father’s bed<br>and defiled my couch to my sorrow. ^genesis-49-4
 
-my strength and the first fruit of my vigor,
+5 “Simeon and Levi, brothers indeed,<br>weapons of violence are their knives. ^genesis-49-5
 
-excelling in rank and excelling in power!
+6 Let not my person enter their council,<br>or my honor be joined with their company;<br>For in their fury they killed men,<br>at their whim they maimed oxen. ^genesis-49-6
 
-4 Turbulent as water, you shall no longer excel, ^genesis-49-4
+7 Cursed be their fury so fierce,<br>and their rage so cruel!<br>I will scatter them in Jacob,<br>disperse them throughout Israel. ^genesis-49-7
 
-for you climbed into your father’s bed
+8 “You, Judah, shall your brothers praise<br>—your hand on the neck of your enemies;<br>the sons of your father shall bow down to you. ^genesis-49-8
 
-and defiled my couch to my sorrow.
+9 Judah is a lion’s cub,<br>you have grown up on prey, my son.<br>He crouches, lies down like a lion,<br>like a lioness—who would dare rouse him? ^genesis-49-9
 
-5 “Simeon and Levi, brothers indeed, ^genesis-49-5
+10 The scepter shall never depart from Judah,<br>or the mace from between his feet,<br>Until tribute comes to him,<br>and he receives the people’s obedience. ^genesis-49-10
 
-weapons of violence are their knives.
+11 He tethers his donkey to the vine,<br>his donkey’s foal to the choicest stem.<br>In wine he washes his garments,<br>his robe in the blood of grapes. ^genesis-49-11
 
-6 Let not my person enter their council, ^genesis-49-6
+12 His eyes are darker than wine,<br>and his teeth are whiter than milk. ^genesis-49-12
 
-or my honor be joined with their company;
+13 “Zebulun shall dwell by the seashore;<br>he will be a haven for ships,<br>and his flank shall rest on Sidon. ^genesis-49-13
 
-For in their fury they killed men,
+14 “Issachar is a rawboned donkey,<br>crouching between the saddlebags. ^genesis-49-14
 
-at their whim they maimed oxen.
+15 When he saw how good a settled life was,<br>and how pleasant the land,<br>He bent his shoulder to the burden<br>and became a toiling serf. ^genesis-49-15
 
-7 Cursed be their fury so fierce, ^genesis-49-7
+16 “Dan shall achieve justice for his people<br>as one of the tribes of Israel. ^genesis-49-16
 
-and their rage so cruel!
-
-I will scatter them in Jacob,
-
-disperse them throughout Israel.
-
-8 “You, Judah, shall your brothers praise ^genesis-49-8
-
-—your hand on the neck of your enemies;
-
-the sons of your father shall bow down to you.
-
-9 Judah is a lion’s cub, ^genesis-49-9
-
-you have grown up on prey, my son.
-
-He crouches, lies down like a lion,
-
-like a lioness—who would dare rouse him?
-
-10 The scepter shall never depart from Judah, ^genesis-49-10
-
-or the mace from between his feet,
-
-Until tribute comes to him,
-
-and he receives the people’s obedience.
-
-11 He tethers his donkey to the vine, ^genesis-49-11
-
-his donkey’s foal to the choicest stem.
-
-In wine he washes his garments,
-
-his robe in the blood of grapes.
-
-12 His eyes are darker than wine, ^genesis-49-12
-
-and his teeth are whiter than milk.
-
-13 “Zebulun shall dwell by the seashore; ^genesis-49-13
-
-he will be a haven for ships,
-
-and his flank shall rest on Sidon.
-
-14 “Issachar is a rawboned donkey, ^genesis-49-14
-
-crouching between the saddlebags.
-
-15 When he saw how good a settled life was, ^genesis-49-15
-
-and how pleasant the land,
-
-He bent his shoulder to the burden
-
-and became a toiling serf.
-
-16 “Dan shall achieve justice for his people ^genesis-49-16
-
-as one of the tribes of Israel.
-
-17 Let Dan be a serpent by the roadside, ^genesis-49-17
-
-a horned viper by the path,
-
-That bites the horse’s heel,
-
-so that the rider tumbles backward.
+17 Let Dan be a serpent by the roadside,<br>a horned viper by the path,<br>That bites the horse’s heel,<br>so that the rider tumbles backward. ^genesis-49-17
 
 18 “I long for your deliverance, O LORD! ^genesis-49-18
 
-19 “Gad shall be raided by raiders, ^genesis-49-19
+19 “Gad shall be raided by raiders,<br>but he shall raid at their heels. ^genesis-49-19
 
-but he shall raid at their heels.
+20 “Asher’s produce is rich,<br>and he shall furnish delicacies for kings. ^genesis-49-20
 
-20 “Asher’s produce is rich, ^genesis-49-20
+21 “Naphtali is a hind let loose,<br>which brings forth lovely fawns. ^genesis-49-21
 
-and he shall furnish delicacies for kings.
+22 “Joseph is a wild colt,<br>a wild colt by a spring,<br>wild colts on a hillside. ^genesis-49-22
 
-21 “Naphtali is a hind let loose, ^genesis-49-21
+23 Harrying him and shooting,<br>the archers opposed him; ^genesis-49-23
 
-which brings forth lovely fawns.
+24 But his bow remained taut,<br>and his arms were nimble,<br>By the power of the Mighty One of Jacob,<br>because of the Shepherd, the Rock of Israel, ^genesis-49-24
 
-22 “Joseph is a wild colt, ^genesis-49-22
+25 The God of your father, who helps you,<br>God Almighty, who blesses you,<br>With the blessings of the heavens above,<br>the blessings of the abyss that crouches below,<br>The blessings of breasts and womb, ^genesis-49-25
 
-a wild colt by a spring,
+26 the blessings of fresh grain and blossoms,<br>the blessings of the everlasting mountains,<br>the delights of the eternal hills.<br>May they rest on the head of Joseph,<br>on the brow of the prince among his brothers. ^genesis-49-26
 
-wild colts on a hillside.
-
-23 Harrying him and shooting, ^genesis-49-23
-
-the archers opposed him;
-
-24 But his bow remained taut, ^genesis-49-24
-
-and his arms were nimble,
-
-By the power of the Mighty One of Jacob,
-
-because of the Shepherd, the Rock of Israel,
-
-25 The God of your father, who helps you, ^genesis-49-25
-
-God Almighty, who blesses you,
-
-With the blessings of the heavens above,
-
-the blessings of the abyss that crouches below,
-
-The blessings of breasts and womb,
-
-26 the blessings of fresh grain and blossoms, ^genesis-49-26
-
-the blessings of the everlasting mountains,
-
-the delights of the eternal hills.
-
-May they rest on the head of Joseph,
-
-on the brow of the prince among his brothers.
-
-27 “Benjamin is a ravenous wolf; ^genesis-49-27
-
-mornings he devours the prey,
-
-and evenings he distributes the spoils.”
+27 “Benjamin is a ravenous wolf;<br>mornings he devours the prey,<br>and evenings he distributes the spoils.” ^genesis-49-27
 
 **Farewell and Death.**
 

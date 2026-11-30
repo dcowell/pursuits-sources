@@ -1,15 +1,15 @@
-﻿---
+---
 type: bible
 title: Psalm 49
 url: https://bible.usccb.org/bible/psalms/49
 aliases:
- - Psalm 49
- - psalm-49
+  - Psalm 49
+  - psalm-49
 tags:
- - bible/chapter
- - bible/old-testament
- - bible/psalms
- - graph/bible-ccc
+  - bible/chapter
+  - bible/old-testament
+  - bible/psalms
+  - graph/bible-ccc
 created: 2025-07-30
 modified: 2026-04-12
 publish: true
@@ -20,55 +20,55 @@ description: Psalms, Psalm 49
 
 ## Confidence in God Rather than in Riches
 
-1. For the leader. A psalm of the Korahites. ^psalm-49-1
+1 For the leader. A psalm of the Korahites. ^psalm-49-1
 
-2. Hear this, all you peoples!<br>Give ear, all who inhabit the world, ^psalm-49-2
+2 Hear this, all you peoples!<br>Give ear, all who inhabit the world, ^psalm-49-2
 
-3. You of lowly birth or high estate,<br>rich and poor together. ^psalm-49-3
+3 You of lowly birth or high estate,<br>rich and poor together. ^psalm-49-3
 
-4. My mouth shall speak words of wisdom,<br>my heart shall offer insights. ^psalm-49-4
+4 My mouth shall speak words of wisdom,<br>my heart shall offer insights. ^psalm-49-4
 
-5. I will turn my ear to a riddle,<br>expound my question on a lyre. ^psalm-49-5
+5 I will turn my ear to a riddle,<br>expound my question on a lyre. ^psalm-49-5
 
 ### I
 
-6. Why should I fear in evil days,<br>with the iniquity of my assailants surrounding me, ^psalm-49-6
+6 Why should I fear in evil days,<br>with the iniquity of my assailants surrounding me, ^psalm-49-6
 
-7. Of those who trust in their wealth<br>and boast of their abundant riches? ^psalm-49-7
+7 Of those who trust in their wealth<br>and boast of their abundant riches? ^psalm-49-7
 
-8. No man can ransom even a brother,<br>or pay to God his own ransom. ^psalm-49-8
+8 No man can ransom even a brother,<br>or pay to God his own ransom. ^psalm-49-8
 
-9. The redemption of his soul is costly;<br>and he will pass away forever. ^psalm-49-9
+9 The redemption of his soul is costly;<br>and he will pass away forever. ^psalm-49-9
 
-10. Will he live on forever, then,<br>and never see the Pit of Corruption? ^psalm-49-10
+10 Will he live on forever, then,<br>and never see the Pit of Corruption? ^psalm-49-10
 
-11. Indeed, he will see that the wise die,<br>and the fool will perish together with the senseless,<br>and they leave their wealth to others. ^psalm-49-11
+11 Indeed, he will see that the wise die,<br>and the fool will perish together with the senseless,<br>and they leave their wealth to others. ^psalm-49-11
 
-12. Their tombs are their homes forever,<br>their dwellings through all generations,<br>“They named countries after themselves” ^psalm-49-12
+12 Their tombs are their homes forever,<br>their dwellings through all generations,<br>“They named countries after themselves” ^psalm-49-12
 
-13. —but man does not abide in splendor.<br>He is like the beasts—they perish. ^psalm-49-13
+13 —but man does not abide in splendor.<br>He is like the beasts—they perish. ^psalm-49-13
 
 ### II
 
-14. This is the way of those who trust in themselves,<br>and the end of those who take pleasure in their own mouth. ^psalm-49-14
+14 This is the way of those who trust in themselves,<br>and the end of those who take pleasure in their own mouth. ^psalm-49-14
 
 *Selah*
 
-15. Like a herd of sheep they will be put into Sheol,<br>and Death will shepherd them.<br>Straight to the grave they descend,<br>where their form will waste away,<br>Sheol will be their palace. ^psalm-49-15
+15 Like a herd of sheep they will be put into Sheol,<br>and Death will shepherd them.<br>Straight to the grave they descend,<br>where their form will waste away,<br>Sheol will be their palace. ^psalm-49-15
 
-16. But God will redeem my life,<br>will take me from the hand of Sheol. ^psalm-49-16
+16 But God will redeem my life,<br>will take me from the hand of Sheol. ^psalm-49-16
 
 *Selah*
 
-17. Do not fear when a man becomes rich,<br>when the wealth of his house grows great. ^psalm-49-17
+17 Do not fear when a man becomes rich,<br>when the wealth of his house grows great. ^psalm-49-17
 
-18. At his death he will not take along anything,<br>his glory will not go down after him. ^psalm-49-18
+18 At his death he will not take along anything,<br>his glory will not go down after him. ^psalm-49-18
 
-19. During his life his soul uttered blessings;<br>“They will praise you, for you do well for yourself.” ^psalm-49-19
+19 During his life his soul uttered blessings;<br>“They will praise you, for you do well for yourself.” ^psalm-49-19
 
-20. But he will join the company of his fathers,<br>never again to see the light. ^psalm-49-20
+20 But he will join the company of his fathers,<br>never again to see the light. ^psalm-49-20
 
-21. In his prime, man does not understand.<br>He is like the beasts—they perish. ^psalm-49-21
+21 In his prime, man does not understand.<br>He is like the beasts—they perish. ^psalm-49-21
 
 \* (Psalm 49) The Psalm affirms confidence in God (cf. [Ps 23]; [27:1] – [6]; [62]) in the face of the apparent good fortune of the unjust rich, cf. [Ps 37]; [73]. Reliance on wealth is misplaced ([Ps 49:8] – [10]) for it is of no avail in the face of death ([Ps 49:18] – [20]). After inviting all to listen to this axiom of faith ([Ps 49:2] – [5]), the psalmist depicts the self-delusion of the ungodly ([Ps 49:6] – [13]), whose destiny is to die like ignorant beasts ([Ps 49:13], [18]; cf. [Prv 7:21] – [23]). Their wealth should occasion no alarm, for they will come to nought, whereas God will save the just ([Ps 49:14] – [20]).
 

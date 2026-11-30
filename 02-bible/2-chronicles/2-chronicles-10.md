@@ -52,17 +52,7 @@ description: 2 Chronicles, Chapter 10
 
 15 The king did not listen to the people, for this turn of events was from God: the LORD fulfilled the word he had spoken through Ahijah the Shilonite to Jeroboam, the son of Nebat. ^2-chronicles-10-15
 
-16 When all Israel saw that the king did not listen to them, the people answered the king: ^2-chronicles-10-16
-
-“What share have we in David?
-
-We have no heritage in the son of Jesse.
-
-Everyone to your tents, Israel!
-
-Now look to your own house, David!”
-
-So all Israel went off to their tents,
+16 When all Israel saw that the king did not listen to them, the people answered the king:<br>“What share have we in David?<br>We have no heritage in the son of Jesse.<br>Everyone to your tents, Israel!<br>Now look to your own house, David!”<br>So all Israel went off to their tents, ^2-chronicles-10-16
 
 17 but the Israelites who lived in the cities of Judah had Rehoboam as their king. ^2-chronicles-10-17
 

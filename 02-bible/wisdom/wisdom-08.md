@@ -20,125 +20,53 @@ description: Wisdom, Chapter 8
 
 ## Chapter 8
 
-1 Indeed, she spans the world from end to end mightily ^wisdom-08-1
-
-and governs all things well.
+1 Indeed, she spans the world from end to end mightily<br>and governs all things well. ^wisdom-08-1
 
 ### Wisdom, the Source of Blessings
 
-2 Her I loved and sought after from my youth; ^wisdom-08-2
+2 Her I loved and sought after from my youth;<br>I sought to take her for my bride<br>and was enamored of her beauty. ^wisdom-08-2
 
-I sought to take her for my bride
+3 She adds to nobility the splendor of companionship with God;<br>even the Ruler of all loved her. ^wisdom-08-3
 
-and was enamored of her beauty.
+4 For she leads into the understanding of God,<br>and chooses his works. ^wisdom-08-4
 
-3 She adds to nobility the splendor of companionship with God; ^wisdom-08-3
+5 If riches are desirable in life,<br>what is richer than Wisdom, who produces all things? ^wisdom-08-5
 
-even the Ruler of all loved her.
+6 And if prudence is at work,<br>who in the world is a better artisan than she? ^wisdom-08-6
 
-4 For she leads into the understanding of God, ^wisdom-08-4
+7 Or if one loves righteousness,<br>whose works are virtues,<br>She teaches moderation and prudence,<br>righteousness and fortitude,<br>and nothing in life is more useful than these. ^wisdom-08-7
 
-and chooses his works.
-
-5 If riches are desirable in life, ^wisdom-08-5
-
-what is richer than Wisdom, who produces all things?
-
-6 And if prudence is at work, ^wisdom-08-6
-
-who in the world is a better artisan than she?
-
-7 Or if one loves righteousness, ^wisdom-08-7
-
-whose works are virtues,
-
-She teaches moderation and prudence,
-
-righteousness and fortitude,
-
-and nothing in life is more useful than these.
-
-8 Or again, if one yearns for wide experience, ^wisdom-08-8
-
-she knows the things of old, and infers the things to come.
-
-She understands the turns of phrases and the solutions of riddles;
-
-signs and wonders she knows in advance
-
-and the outcome of times and ages.
+8 Or again, if one yearns for wide experience,<br>she knows the things of old, and infers the things to come.<br>She understands the turns of phrases and the solutions of riddles;<br>signs and wonders she knows in advance<br>and the outcome of times and ages. ^wisdom-08-8
 
 ### Wisdom as Solomon’s Counselor and Comfort
 
-9 So I determined to take her to live with me, ^wisdom-08-9
+9 So I determined to take her to live with me,<br>knowing that she would be my counselor while all was well,<br>and my comfort in care and grief. ^wisdom-08-9
 
-knowing that she would be my counselor while all was well,
+10 Because of her I have glory among the multitudes,<br>and esteem from the elders, though I am but a youth. ^wisdom-08-10
 
-and my comfort in care and grief.
+11 I shall become keen in judgment,<br>and shall be a marvel before rulers. ^wisdom-08-11
 
-10 Because of her I have glory among the multitudes, ^wisdom-08-10
+12 They will wait while I am silent and listen when I speak;<br>and when I shall speak the more,<br>they will put their hands upon their mouths. ^wisdom-08-12
 
-and esteem from the elders, though I am but a youth.
-
-11 I shall become keen in judgment, ^wisdom-08-11
-
-and shall be a marvel before rulers.
-
-12 They will wait while I am silent and listen when I speak; ^wisdom-08-12
-
-and when I shall speak the more,
-
-they will put their hands upon their mouths.
-
-13 Because of her I shall have immortality ^wisdom-08-13
-
-and leave to those after me an everlasting memory.
+13 Because of her I shall have immortality<br>and leave to those after me an everlasting memory. ^wisdom-08-13
 
 14 I shall govern peoples, and nations will be my subjects— ^wisdom-08-14
 
-15 tyrannical princes, hearing of me, will be afraid; ^wisdom-08-15
+15 tyrannical princes, hearing of me, will be afraid;<br>in the assembly I shall appear noble, and in war courageous. ^wisdom-08-15
 
-in the assembly I shall appear noble, and in war courageous.
-
-16 Entering my house, I shall take my repose beside her; ^wisdom-08-16
-
-For association with her involves no bitterness
-
-and living with her no grief,
-
-but rather joy and gladness.
+16 Entering my house, I shall take my repose beside her;<br>For association with her involves no bitterness<br>and living with her no grief,<br>but rather joy and gladness. ^wisdom-08-16
 
 ### Wisdom Is a Gift of God
 
-17 Reflecting on these things, ^wisdom-08-17
+17 Reflecting on these things,<br>and considering in my heart<br>That immortality lies in kinship with Wisdom, ^wisdom-08-17
 
-and considering in my heart
+18 great delight in love of her,<br>and unfailing riches in the works of her hands;<br>And that in associating with her there is prudence,<br>and fair renown in sharing her discourses,<br>I went about seeking to take her for my own. ^wisdom-08-18
 
-That immortality lies in kinship with Wisdom,
-
-18 great delight in love of her, ^wisdom-08-18
-
-and unfailing riches in the works of her hands;
-
-And that in associating with her there is prudence,
-
-and fair renown in sharing her discourses,
-
-I went about seeking to take her for my own.
-
-19 Now, I was a well-favored child, ^wisdom-08-19
-
-and I came by a noble nature;
+19 Now, I was a well-favored child,<br>and I came by a noble nature; ^wisdom-08-19
 
 20 or rather, being noble, I attained an unblemished body. ^wisdom-08-20
 
-21 And knowing that I could not otherwise possess her unless God gave it— ^wisdom-08-21
-
-and this, too, was prudence, to know whose gift she is—
-
-I went to the LORD and besought him,
-
-and said with all my heart:
+21 And knowing that I could not otherwise possess her unless God gave it—<br>and this, too, was prudence, to know whose gift she is—<br>I went to the LORD and besought him,<br>and said with all my heart: ^wisdom-08-21
 
 \* (8:2) I loved…my bride: the erotic quality in the pursuit of and living with Woman Wisdom, who is the Lord’s consort ([9:4]) and loved by him, continues throughout this chapter (vv. [16], [18]). It is reflected already in [Prv 4:5] – [9]; [7:4] – [5]. See also [[sirach-15|Sir 15]]:2 – [5]; [51:13] – [21].
 

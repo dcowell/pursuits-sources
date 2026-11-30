@@ -30,9 +30,7 @@ description: James, Chapter 3
 
 4 It is the same with ships: even though they are so large and driven by fierce winds, they are steered by a very small rudder wherever the pilot’s inclination wishes. ^james-03-4
 
-5 In the same way the tongue is a small member and yet has great pretensions. ^james-03-5
-
-Consider how small a fire can set a huge forest ablaze.
+5 In the same way the tongue is a small member and yet has great pretensions.<br>Consider how small a fire can set a huge forest ablaze. ^james-03-5
 
 6 The tongue is also a fire. It exists among our members as a world of malice, defiling the whole body and setting the entire course of our lives on fire, itself set on fire by Gehenna. ^james-03-6
 

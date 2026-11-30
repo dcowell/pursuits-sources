@@ -26,151 +26,75 @@ description: sirach-chapter 7
 
 2 avoid wickedness, and it will turn away from you. ^sirach-07-2
 
-3 Do not sow in the furrows of injustice, ^sirach-07-3
+3 Do not sow in the furrows of injustice,<br>lest you harvest it sevenfold. ^sirach-07-3
 
-lest you harvest it sevenfold.
+4 Do not seek from God authority<br>or from the king a place of honor. ^sirach-07-4
 
-4 Do not seek from God authority ^sirach-07-4
+5 Do not parade your righteousness before the LORD,<br>and before the king do not flaunt your wisdom. ^sirach-07-5
 
-or from the king a place of honor.
+6 Do not seek to become a judge<br>if you do not have the strength to root out crime,<br>Lest you show fear in the presence of the prominent<br>and mar your integrity. ^sirach-07-6
 
-5 Do not parade your righteousness before the LORD, ^sirach-07-5
+7 Do not be guilty of any evil before the city court<br>or disgrace yourself before the assembly. ^sirach-07-7
 
-and before the king do not flaunt your wisdom.
+8 Do not plot to repeat a sin;<br>even for one, you will not go unpunished. ^sirach-07-8
 
-6 Do not seek to become a judge ^sirach-07-6
+9 Do not say, “He will appreciate my many gifts;<br>the Most High God will accept my offerings.” ^sirach-07-9
 
-if you do not have the strength to root out crime,
+10 Do not be impatient in prayer<br>or neglect [[almsgiving]]. ^sirach-07-10
 
-Lest you show fear in the presence of the prominent
+11 Do not ridicule the embittered;<br>Remember: there is One who exalts and humbles. ^sirach-07-11
 
-and mar your integrity.
+12 Do not plot mischief against your relative<br>or against your friend and companion. ^sirach-07-12
 
-7 Do not be guilty of any evil before the city court ^sirach-07-7
+13 Refuse to tell lie after lie,<br>for it never results in good. ^sirach-07-13
 
-or disgrace yourself before the assembly.
+14 Do not babble in the assembly of the elders<br>or repeat the words of your prayer. ^sirach-07-14
 
-8 Do not plot to repeat a sin; ^sirach-07-8
+15 Do not hate hard work;<br>work was assigned by God. ^sirach-07-15
 
-even for one, you will not go unpunished.
+16 Do not esteem yourself more than your compatriots;<br>remember, his wrath will not delay. ^sirach-07-16
 
-9 Do not say, “He will appreciate my many gifts; ^sirach-07-9
-
-the Most High God will accept my offerings.”
-
-10 Do not be impatient in prayer ^sirach-07-10
-
-or neglect [[almsgiving]].
-
-11 Do not ridicule the embittered; ^sirach-07-11
-
-Remember: there is One who exalts and humbles.
-
-12 Do not plot mischief against your relative ^sirach-07-12
-
-or against your friend and companion.
-
-13 Refuse to tell lie after lie, ^sirach-07-13
-
-for it never results in good.
-
-14 Do not babble in the assembly of the elders ^sirach-07-14
-
-or repeat the words of your prayer.
-
-15 Do not hate hard work; ^sirach-07-15
-
-work was assigned by God.
-
-16 Do not esteem yourself more than your compatriots; ^sirach-07-16
-
-remember, his wrath will not delay.
-
-17 More and more, humble your pride; ^sirach-07-17
-
-what awaits mortals is worms.
+17 More and more, humble your pride;<br>what awaits mortals is worms. ^sirach-07-17
 
 ### Duties of Family Life, Religion and Charity
 
-18 Do not barter a friend for money, ^sirach-07-18
+18 Do not barter a friend for money,<br>or a true brother for the gold of Ophir. ^sirach-07-18
 
-or a true brother for the gold of Ophir.
+19 Do not reject a sensible wife;<br>a gracious wife is more precious than pearls. ^sirach-07-19
 
-19 Do not reject a sensible wife; ^sirach-07-19
+20 Do not mistreat a servant who works faithfully,<br>or laborers who devote themselves to their task. ^sirach-07-20
 
-a gracious wife is more precious than pearls.
+21 Love wise servants as yourself;<br>do not refuse them freedom. ^sirach-07-21
 
-20 Do not mistreat a servant who works faithfully, ^sirach-07-20
+22 Do you have livestock? Look after them;<br>if they are dependable, keep them. ^sirach-07-22
 
-or laborers who devote themselves to their task.
+23 Do you have sons? Correct them<br>and cure their stubbornness in their early youth. ^sirach-07-23
 
-21 Love wise servants as yourself; ^sirach-07-21
+24 Do you have daughters? Keep them chaste,<br>and do not be indulgent to them. ^sirach-07-24
 
-do not refuse them freedom.
+25 Give your daughter in marriage, and a worry comes to an end;<br>but give her to a sensible man. ^sirach-07-25
 
-22 Do you have livestock? Look after them; ^sirach-07-22
+26 Do you have a wife? Do not mistreat her,<br>but do not trust the wife you hate. ^sirach-07-26
 
-if they are dependable, keep them.
+27 With your whole heart honor your father;<br>your mother’s birth pangs do not forget. ^sirach-07-27
 
-23 Do you have sons? Correct them ^sirach-07-23
+28 Remember, of these parents you were born;<br>what can you give them for all they gave you? ^sirach-07-28
 
-and cure their stubbornness in their early youth.
+29 With all your soul fear God<br>and revere his priests. ^sirach-07-29
 
-24 Do you have daughters? Keep them chaste, ^sirach-07-24
+30 With all your strength love your Maker<br>and do not neglect his ministers. ^sirach-07-30
 
-and do not be indulgent to them.
+31 Honor God and respect the priest;<br>give him his portion as you have been commanded:<br>First fruits and contributions,<br>his portion of victims and holy offerings. ^sirach-07-31
 
-25 Give your daughter in marriage, and a worry comes to an end; ^sirach-07-25
+32 To the poor also extend your hand,<br>that your blessing may be complete. ^sirach-07-32
 
-but give her to a sensible man.
+33 Give your gift to all the living,<br>and do not withhold your kindness from the dead. ^sirach-07-33
 
-26 Do you have a wife? Do not mistreat her, ^sirach-07-26
+34 Do not avoid those who weep,<br>but mourn with those who mourn. ^sirach-07-34
 
-but do not trust the wife you hate.
+35 Do not hesitate to visit the sick,<br>because for such things you will be loved. ^sirach-07-35
 
-27 With your whole heart honor your father; ^sirach-07-27
-
-your mother’s birth pangs do not forget.
-
-28 Remember, of these parents you were born; ^sirach-07-28
-
-what can you give them for all they gave you?
-
-29 With all your soul fear God ^sirach-07-29
-
-and revere his priests.
-
-30 With all your strength love your Maker ^sirach-07-30
-
-and do not neglect his ministers.
-
-31 Honor God and respect the priest; ^sirach-07-31
-
-give him his portion as you have been commanded:
-
-First fruits and contributions,
-
-his portion of victims and holy offerings.
-
-32 To the poor also extend your hand, ^sirach-07-32
-
-that your blessing may be complete.
-
-33 Give your gift to all the living, ^sirach-07-33
-
-and do not withhold your kindness from the dead.
-
-34 Do not avoid those who weep, ^sirach-07-34
-
-but mourn with those who mourn.
-
-35 Do not hesitate to visit the sick, ^sirach-07-35
-
-because for such things you will be loved.
-
-36 In whatever you do, remember your last days, ^sirach-07-36
-
-and you will never sin.
+36 In whatever you do, remember your last days,<br>and you will never sin. ^sirach-07-36
 
 \* (7:1] – [17) In the conduct of social relations wisdom forbids evil and injustice (vv. [1] – [3]), pride (vv. [5], [15] – [17]), ambition and partiality (vv. [4], [6]), public disorder (v. [7]), presumption and impatience toward God (vv. [9] – [10]), ridicule (v. [11]), mischief and deceit toward one’s neighbor (vv. [8], [12] – [13]). See the several wisdom poems in [Prv 1] – [9].
 

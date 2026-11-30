@@ -20,53 +20,27 @@ description: Baruch, Chapter 4
 
 ## Chapter 4
 
-1 She is the book of the precepts of God, ^baruch-04-1
+1 She is the book of the precepts of God,<br>the law that endures forever;<br>All who cling to her will live,<br>but those will die who forsake her. ^baruch-04-1
 
-the law that endures forever;
+2 Turn, O Jacob, and receive her:<br>walk by her light toward splendor. ^baruch-04-2
 
-All who cling to her will live,
+3 Do not give your glory to another,<br>your privileges to an alien nation. ^baruch-04-3
 
-but those will die who forsake her.
-
-2 Turn, O Jacob, and receive her: ^baruch-04-2
-
-walk by her light toward splendor.
-
-3 Do not give your glory to another, ^baruch-04-3
-
-your privileges to an alien nation.
-
-4 Blessed are we, O Israel; ^baruch-04-4
-
-for what pleases God is known to us!
+4 Blessed are we, O Israel;<br>for what pleases God is known to us! ^baruch-04-4
 
 # Iii. BARUCH’S Poem of Consolation
 
 ## A. Baruch Addresses Diaspora
 
-5 Take courage, my people! ^baruch-04-5
+5 Take courage, my people!<br>Remember, O Israel, ^baruch-04-5
 
-Remember, O Israel,
+6 You were sold to the nations<br>not for destruction;<br>It was because you angered God<br>that you were handed over to your foes. ^baruch-04-6
 
-6 You were sold to the nations ^baruch-04-6
+7 For you provoked your Maker<br>with sacrifices to demons and not to God; ^baruch-04-7
 
-not for destruction;
+8 You forgot the eternal God who nourished you,<br>and you grieved Jerusalem who nurtured you. ^baruch-04-8
 
-It was because you angered God
-
-that you were handed over to your foes.
-
-7 For you provoked your Maker ^baruch-04-7
-
-with sacrifices to demons and not to God;
-
-8 You forgot the eternal God who nourished you, ^baruch-04-8
-
-and you grieved Jerusalem who nurtured you.
-
-9 She indeed saw coming upon you ^baruch-04-9
-
-the wrath of God; and she said:
+9 She indeed saw coming upon you<br>the wrath of God; and she said: ^baruch-04-9
 
 ## B. Jerusalem Addresses Neighbors
 
@@ -74,157 +48,65 @@ the wrath of God; and she said:
 
 God has brought great mourning upon me,
 
-10 For I have seen the captivity ^baruch-04-10
+10 For I have seen the captivity<br>that the Eternal One has brought<br>upon my sons and daughters. ^baruch-04-10
 
-that the Eternal One has brought
+11 With joy I nurtured them;<br>but with mourning and lament I sent them away. ^baruch-04-11
 
-upon my sons and daughters.
+12 Let no one gloat over me,<br>a widow, bereft of many;<br>For the sins of my children I am left desolate,<br>because they turned from the law of God, ^baruch-04-12
 
-11 With joy I nurtured them; ^baruch-04-11
+13 and did not acknowledge his statutes;<br>In the ways of God’s commandments they did not walk,<br>nor did they tread the disciplined paths of his justice. ^baruch-04-13
 
-but with mourning and lament I sent them away.
+14 “Let Zion’s neighbors come—<br>Remember the captivity of my sons and daughters,<br>brought upon them by the Eternal One. ^baruch-04-14
 
-12 Let no one gloat over me, ^baruch-04-12
+15 He has brought against them a nation from afar,<br>a nation ruthless and of alien speech,<br>That has neither reverence for old age<br>nor pity for the child; ^baruch-04-15
 
-a widow, bereft of many;
-
-For the sins of my children I am left desolate,
-
-because they turned from the law of God,
-
-13 and did not acknowledge his statutes; ^baruch-04-13
-
-In the ways of God’s commandments they did not walk,
-
-nor did they tread the disciplined paths of his justice.
-
-14 “Let Zion’s neighbors come— ^baruch-04-14
-
-Remember the captivity of my sons and daughters,
-
-brought upon them by the Eternal One.
-
-15 He has brought against them a nation from afar, ^baruch-04-15
-
-a nation ruthless and of alien speech,
-
-That has neither reverence for old age
-
-nor pity for the child;
-
-16 They have led away this widow’s beloved sons, ^baruch-04-16
-
-have left me solitary, without daughters.
+16 They have led away this widow’s beloved sons,<br>have left me solitary, without daughters. ^baruch-04-16
 
 ## C. Jerusalem Addresses Diaspora
 
 17 What can I do to help you? ^baruch-04-17
 
-18 The one who has brought this evil upon you ^baruch-04-18
+18 The one who has brought this evil upon you<br>must himself deliver you from your enemies’ hands. ^baruch-04-18
 
-must himself deliver you from your enemies’ hands.
+19 Farewell, my children, farewell;<br>I am left desolate. ^baruch-04-19
 
-19 Farewell, my children, farewell; ^baruch-04-19
+20 I have taken off the garment of peace,<br>have put on sackcloth for my prayer of supplication;<br>while I live I will cry out to the Eternal One. ^baruch-04-20
 
-I am left desolate.
+21 “Take courage, my children; call upon God;<br>he will deliver you from oppression, from enemy hands. ^baruch-04-21
 
-20 I have taken off the garment of peace, ^baruch-04-20
+22 I have put my hope for your deliverance in the Eternal One,<br>and joy has come to me from the Holy One<br>Because of the mercy that will swiftly reach you<br>from your eternal Savior. ^baruch-04-22
 
-have put on sackcloth for my prayer of supplication;
+23 With mourning and lament I sent you away,<br>but God will give you back to me<br>with gladness and joy forever. ^baruch-04-23
 
-while I live I will cry out to the Eternal One.
+24 As Zion’s neighbors lately saw you taken captive,<br>so shall they soon see God’s salvation come to you,<br>with great glory and the splendor of the Eternal One. ^baruch-04-24
 
-21 “Take courage, my children; call upon God; ^baruch-04-21
+25 “My children, bear patiently the wrath<br>that has come upon you from God;<br>Your enemies have persecuted you,<br>but you will soon see their destruction<br>and trample upon their necks. ^baruch-04-25
 
-he will deliver you from oppression, from enemy hands.
+26 My pampered children have trodden rough roads,<br>carried off by their enemies like sheep in a raid. ^baruch-04-26
 
-22 I have put my hope for your deliverance in the Eternal One, ^baruch-04-22
+27 Take courage, my children; call out to God!<br>The one who brought this upon you will remember you. ^baruch-04-27
 
-and joy has come to me from the Holy One
+28 As your hearts have been disposed to stray from God,<br>so turn now ten times the more to seek him; ^baruch-04-28
 
-Because of the mercy that will swiftly reach you
-
-from your eternal Savior.
-
-23 With mourning and lament I sent you away, ^baruch-04-23
-
-but God will give you back to me
-
-with gladness and joy forever.
-
-24 As Zion’s neighbors lately saw you taken captive, ^baruch-04-24
-
-so shall they soon see God’s salvation come to you,
-
-with great glory and the splendor of the Eternal One.
-
-25 “My children, bear patiently the wrath ^baruch-04-25
-
-that has come upon you from God;
-
-Your enemies have persecuted you,
-
-but you will soon see their destruction
-
-and trample upon their necks.
-
-26 My pampered children have trodden rough roads, ^baruch-04-26
-
-carried off by their enemies like sheep in a raid.
-
-27 Take courage, my children; call out to God! ^baruch-04-27
-
-The one who brought this upon you will remember you.
-
-28 As your hearts have been disposed to stray from God, ^baruch-04-28
-
-so turn now ten times the more to seek him;
-
-29 For the one who has brought disaster upon you ^baruch-04-29
-
-will, in saving you, bring you eternal joy.”
+29 For the one who has brought disaster upon you<br>will, in saving you, bring you eternal joy.” ^baruch-04-29
 
 ## D. Baruch Addresses Jerusalem
 
-30 Take courage, Jerusalem! ^baruch-04-30
+30 Take courage, Jerusalem!<br>The one who gave you your name will console you. ^baruch-04-30
 
-The one who gave you your name will console you.
+31 Wretched shall be those who harmed you,<br>who rejoiced at your downfall; ^baruch-04-31
 
-31 Wretched shall be those who harmed you, ^baruch-04-31
+32 Wretched shall be the cities where your children were enslaved,<br>wretched the city that received your children. ^baruch-04-32
 
-who rejoiced at your downfall;
+33 As that city rejoiced at your collapse,<br>and made merry at your downfall,<br>so shall she grieve over her own desolation. ^baruch-04-33
 
-32 Wretched shall be the cities where your children were enslaved, ^baruch-04-32
+34 I will take from her the rejoicing crowds,<br>and her exultation shall be turned to mourning: ^baruch-04-34
 
-wretched the city that received your children.
+35 For fire shall come upon her<br>from the Eternal One, for many a day,<br>to be inhabited by demons for a long time. ^baruch-04-35
 
-33 As that city rejoiced at your collapse, ^baruch-04-33
+36 Look to the east, Jerusalem;<br>see the joy that comes to you from God! ^baruch-04-36
 
-and made merry at your downfall,
-
-so shall she grieve over her own desolation.
-
-34 I will take from her the rejoicing crowds, ^baruch-04-34
-
-and her exultation shall be turned to mourning:
-
-35 For fire shall come upon her ^baruch-04-35
-
-from the Eternal One, for many a day,
-
-to be inhabited by demons for a long time.
-
-36 Look to the east, Jerusalem; ^baruch-04-36
-
-see the joy that comes to you from God!
-
-37 Here come your children whom you sent away, ^baruch-04-37
-
-gathered in from east to west
-
-By the word of the Holy One,
-
-rejoicing in the glory of God.
+37 Here come your children whom you sent away,<br>gathered in from east to west<br>By the word of the Holy One,<br>rejoicing in the glory of God. ^baruch-04-37
 
 \* \[[4:1] – [4]\] The poem ends with the identification of Wisdom and Torah, as in [[sirach-24|Sir 24]]:22 – [23]; cf. also [Dt 4:5] – [8].
 

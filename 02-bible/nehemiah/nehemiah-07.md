@@ -34,9 +34,7 @@ description: Nehemiah, Chapter 7
 
 6 These are the inhabitants of the province who returned from the captivity of the exiles whom Nebuchadnezzar, king of Babylon, had carried away, and who came back to Jerusalem and Judah, to their own cities: ^nehemiah-07-6
 
-7 They returned with Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah, Nahamani, Mordecai, Bilshan, Mispereth, Bigvai, Nehum, and Baanah. ^nehemiah-07-7
-
-The census of the people of Israel:
+7 They returned with Zerubbabel, Jeshua, Nehemiah, Azariah, Raamiah, Nahamani, Mordecai, Bilshan, Mispereth, Bigvai, Nehum, and Baanah.<br>The census of the people of Israel: ^nehemiah-07-7
 
 8 descendants of Parosh, two thousand one hundred and seventy-two; ^nehemiah-07-8
 

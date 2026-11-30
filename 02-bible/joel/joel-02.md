@@ -22,247 +22,63 @@ description: Joel, Chapter 2
 
 ### The Day Approaches
 
-1 Blow the horn in Zion, ^joel-02-1
+1 Blow the horn in Zion,<br>sound the alarm on my holy mountain!<br>Let all the inhabitants of the land tremble,<br>for the day of the LORD is coming!<br>Yes, it approaches, ^joel-02-1
 
-sound the alarm on my holy mountain!
+2 a day of darkness and gloom,<br>a day of thick clouds!<br>Like dawn spreading over the mountains,<br>a vast and mighty army!<br>Nothing like it has ever happened in ages past,<br>nor will the future hold anything like it,<br>even to the most distant generations. ^joel-02-2
 
-Let all the inhabitants of the land tremble,
+3 Before it, fire devours,<br>behind it flame scorches.<br>The land before it is like the garden of Eden,<br>and behind it, a desolate wilderness;<br>from it nothing escapes. ^joel-02-3
 
-for the day of the LORD is coming!
+4 Their appearance is that of horses;<br>like war horses they run. ^joel-02-4
 
-Yes, it approaches,
+5 Like the rumble of chariots<br>they hurtle across mountaintops;<br>Like the crackling of fiery flames<br>devouring stubble;<br>Like a massive army<br>in battle formation. ^joel-02-5
 
-2 a day of darkness and gloom, ^joel-02-2
+6 Before them peoples tremble,<br>every face turns pale. ^joel-02-6
 
-a day of thick clouds!
+7 Like warriors they run,<br>like soldiers they scale walls,<br>Each advancing in line,<br>without swerving from the course. ^joel-02-7
 
-Like dawn spreading over the mountains,
+8 No one crowds the other;<br>each advances in its own track;<br>They plunge through the weapons;<br>they are not checked. ^joel-02-8
 
-a vast and mighty army!
+9 They charge the city,<br>they run upon the wall,<br>they climb into the houses;<br>Through the windows<br>they enter like thieves. ^joel-02-9
 
-Nothing like it has ever happened in ages past,
+10 Before them the earth trembles;<br>the heavens shake;<br>Sun and moon are darkened,<br>and the stars withhold their brightness. ^joel-02-10
 
-nor will the future hold anything like it,
-
-even to the most distant generations.
-
-3 Before it, fire devours, ^joel-02-3
-
-behind it flame scorches.
-
-The land before it is like the garden of Eden,
-
-and behind it, a desolate wilderness;
-
-from it nothing escapes.
-
-4 Their appearance is that of horses; ^joel-02-4
-
-like war horses they run.
-
-5 Like the rumble of chariots ^joel-02-5
-
-they hurtle across mountaintops;
-
-Like the crackling of fiery flames
-
-devouring stubble;
-
-Like a massive army
-
-in battle formation.
-
-6 Before them peoples tremble, ^joel-02-6
-
-every face turns pale.
-
-7 Like warriors they run, ^joel-02-7
-
-like soldiers they scale walls,
-
-Each advancing in line,
-
-without swerving from the course.
-
-8 No one crowds the other; ^joel-02-8
-
-each advances in its own track;
-
-They plunge through the weapons;
-
-they are not checked.
-
-9 They charge the city, ^joel-02-9
-
-they run upon the wall,
-
-they climb into the houses;
-
-Through the windows
-
-they enter like thieves.
-
-10 Before them the earth trembles; ^joel-02-10
-
-the heavens shake;
-
-Sun and moon are darkened,
-
-and the stars withhold their brightness.
-
-11 The LORD raises his voice ^joel-02-11
-
-at the head of his army;
-
-How immense is his host!
-
-How numerous those who carry out his command!
-
-How great is the day of the LORD!
-
-Utterly terrifying! Who can survive it?
+11 The LORD raises his voice<br>at the head of his army;<br>How immense is his host!<br>How numerous those who carry out his command!<br>How great is the day of the LORD!<br>Utterly terrifying! Who can survive it? ^joel-02-11
 
 ### Return to the Lord
 
-12 Yet even now—oracle of the LORD — ^joel-02-12
+12 Yet even now—oracle of the LORD —<br>return to me with your whole heart,<br>with fasting, weeping, and mourning. ^joel-02-12
 
-return to me with your whole heart,
+13 Rend your hearts, not your garments,<br>and return to the LORD, your God,<br>For he is gracious and merciful,<br>slow to anger, abounding in steadfast love,<br>and relenting in punishment. ^joel-02-13
 
-with fasting, weeping, and mourning.
+14 Perhaps he will again relent<br>and leave behind a blessing,<br>Grain offering and libation<br>for the LORD, your God. ^joel-02-14
 
-13 Rend your hearts, not your garments, ^joel-02-13
+15 Blow the horn in Zion!<br>Proclaim a fast,<br>call an assembly! ^joel-02-15
 
-and return to the LORD, your God,
+16 Gather the people,<br>sanctify the congregation;<br>Assemble the elderly;<br>gather the children,<br>even infants nursing at the breast;<br>Let the bridegroom leave his room,<br>and the bride her bridal tent. ^joel-02-16
 
-For he is gracious and merciful,
-
-slow to anger, abounding in steadfast love,
-
-and relenting in punishment.
-
-14 Perhaps he will again relent ^joel-02-14
-
-and leave behind a blessing,
-
-Grain offering and libation
-
-for the LORD, your God.
-
-15 Blow the horn in Zion! ^joel-02-15
-
-Proclaim a fast,
-
-call an assembly!
-
-16 Gather the people, ^joel-02-16
-
-sanctify the congregation;
-
-Assemble the elderly;
-
-gather the children,
-
-even infants nursing at the breast;
-
-Let the bridegroom leave his room,
-
-and the bride her bridal tent.
-
-17 Between the porch and the altar ^joel-02-17
-
-let the priests weep,
-
-let the ministers of the LORD weep and say:
-
-“Spare your people, LORD!
-
-do not let your heritage become a disgrace,
-
-a byword among the nations!
-
-Why should they say among the peoples,
-
-‘Where is their God?’”
+17 Between the porch and the altar<br>let the priests weep,<br>let the ministers of the LORD weep and say:<br>“Spare your people, LORD!<br>do not let your heritage become a disgrace,<br>a byword among the nations!<br>Why should they say among the peoples,<br>‘Where is their God?’” ^joel-02-17
 
 **The Lord Relents.**
 
 18 Then the LORD grew jealous for his land and took pity on his people. ^joel-02-18
 
-19 In response the LORD said to his people: ^joel-02-19
+19 In response the LORD said to his people:<br>I am sending you<br>grain, new wine, and oil,<br>and you will be satisfied by them;<br>Never again will I make you<br>a disgrace among the nations. ^joel-02-19
 
-I am sending you
+20 The northerner I will remove far from you,<br>driving them out into a dry and desolate land,<br>Their vanguard to the eastern sea,<br>their rearguard to the western sea,<br>And their stench will rise,<br>their stink will ascend,<br>What great deeds the Lord has done! ^joel-02-20
 
-grain, new wine, and oil,
+21 Do not fear, O land!<br>delight and rejoice,<br>for the LORD has done great things! ^joel-02-21
 
-and you will be satisfied by them;
+22 Do not fear, you animals in the wild,<br>for the wilderness pastures sprout green grass.<br>The trees bear fruit,<br>the fig tree and the vine produce their harvest. ^joel-02-22
 
-Never again will I make you
+23 Children of Zion, delight<br>and rejoice in the LORD, your God!<br>For he has faithfully given you the early rain,<br>sending rain down on you,<br>the early and the late rains as before. ^joel-02-23
 
-a disgrace among the nations.
+24 The threshing floors will be full of grain,<br>the vats spilling over with new wine and oil. ^joel-02-24
 
-20 The northerner I will remove far from you, ^joel-02-20
+25 I will repay you double<br>what the swarming locust has eaten,<br>The hopper, the consuming locust, and the cutter,<br>my great army I sent against you. ^joel-02-25
 
-driving them out into a dry and desolate land,
+26 You will eat until you are fully satisfied,<br>then you will praise the name of the LORD, your God,<br>Who acts so wondrously on your behalf!<br>My people will never again be put to shame. ^joel-02-26
 
-Their vanguard to the eastern sea,
-
-their rearguard to the western sea,
-
-And their stench will rise,
-
-their stink will ascend,
-
-What great deeds the Lord has done!
-
-21 Do not fear, O land! ^joel-02-21
-
-delight and rejoice,
-
-for the LORD has done great things!
-
-22 Do not fear, you animals in the wild, ^joel-02-22
-
-for the wilderness pastures sprout green grass.
-
-The trees bear fruit,
-
-the fig tree and the vine produce their harvest.
-
-23 Children of Zion, delight ^joel-02-23
-
-and rejoice in the LORD, your God!
-
-For he has faithfully given you the early rain,
-
-sending rain down on you,
-
-the early and the late rains as before.
-
-24 The threshing floors will be full of grain, ^joel-02-24
-
-the vats spilling over with new wine and oil.
-
-25 I will repay you double ^joel-02-25
-
-what the swarming locust has eaten,
-
-The hopper, the consuming locust, and the cutter,
-
-my great army I sent against you.
-
-26 You will eat until you are fully satisfied, ^joel-02-26
-
-then you will praise the name of the LORD, your God,
-
-Who acts so wondrously on your behalf!
-
-My people will never again be put to shame.
-
-27 Then you will know that I am in the midst of Israel: ^joel-02-27
-
-I, the LORD, am your God, and there is no other;
-
-my people will never again be put to shame.
+27 Then you will know that I am in the midst of Israel:<br>I, the LORD, am your God, and there is no other;<br>my people will never again be put to shame. ^joel-02-27
 
 \* (2:1] – [11) Joel warns the people about the destruction he sees galloping toward Jerusalem. He combines the imagery of the locust invasion (chap. [1]) with language from the holy war tradition in order to describe the Lord leading a heavenly army against the enemy, in this case, Jerusalem.
 

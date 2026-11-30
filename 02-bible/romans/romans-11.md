@@ -36,25 +36,11 @@ description: romans-chapter 11
 
 7 What then? What Israel was seeking it did not attain, but the elect attained it; the rest were hardened, ^romans-11-7
 
-8 as it is written: ^romans-11-8
+8 as it is written:<br>“God gave them a spirit of deep sleep,<br>eyes that should not see<br>and ears that should not hear,<br>down to this very day.” ^romans-11-8
 
-“God gave them a spirit of deep sleep,
+9 And David says:<br>“Let their table become a snare and a trap,<br>a stumbling block and a retribution for them; ^romans-11-9
 
-eyes that should not see
-
-and ears that should not hear,
-
-down to this very day.”
-
-9 And David says: ^romans-11-9
-
-“Let their table become a snare and a trap,
-
-a stumbling block and a retribution for them;
-
-10 let their eyes grow dim so that they may not see, ^romans-11-10
-
-and keep their backs bent forever.”
+10 let their eyes grow dim so that they may not see,<br>and keep their backs bent forever.” ^romans-11-10
 
 **The Gentiles’ Salvation.**
 
@@ -90,15 +76,9 @@ and keep their backs bent forever.”
 
 25 I do not want you to be unaware of this mystery, brothers, so that you will not become wise \[in\] your own estimation: a hardening has come upon Israel in part, until the full number of the Gentiles comes in, ^romans-11-25
 
-26 and thus all Israel will be saved, as it is written: ^romans-11-26
+26 and thus all Israel will be saved, as it is written:<br>“The deliverer will come out of Zion,<br>he will turn away godlessness from Jacob; ^romans-11-26
 
-“The deliverer will come out of Zion,
-
-he will turn away godlessness from Jacob;
-
-27 and this is my covenant with them ^romans-11-27
-
-when I take away their sins.”
+27 and this is my covenant with them<br>when I take away their sins.” ^romans-11-27
 
 28 In respect to the gospel, they are enemies on your account; but in respect to election, they are beloved because of the patriarchs. ^romans-11-28
 
@@ -114,13 +94,9 @@ when I take away their sins.”
 
 33 Oh, the depth of the riches and wisdom and knowledge of God! How inscrutable are his judgments and how unsearchable his ways! ^romans-11-33
 
-34 “For who has known the mind of the Lord ^romans-11-34
+34 “For who has known the mind of the Lord<br>or who has been his counselor?” ^romans-11-34
 
-or who has been his counselor?”
-
-35 “Or who has given him anything ^romans-11-35
-
-that he may be repaid?”
+35 “Or who has given him anything<br>that he may be repaid?” ^romans-11-35
 
 36 For from him and through him and for him are all things. To him be glory forever. Amen. ^romans-11-36
 

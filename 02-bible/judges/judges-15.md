@@ -52,15 +52,7 @@ description: Judges, Chapter 15
 
 15 Coming upon the fresh jawbone of an ass, he reached out, grasped it, and with it killed a thousand men. ^judges-15-15
 
-16 Then Samson said, ^judges-15-16
-
-“With the jawbone of an ass
-
-I have piled them in a heap;
-
-With the jawbone of an ass
-
-I have slain a thousand men.”
+16 Then Samson said,<br>“With the jawbone of an ass<br>I have piled them in a heap;<br>With the jawbone of an ass<br>I have slain a thousand men.” ^judges-15-16
 
 17 As he finished speaking he threw the jawbone from him; and so that place was named Ramath-lehi. ^judges-15-17
 

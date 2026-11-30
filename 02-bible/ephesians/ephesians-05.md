@@ -48,13 +48,7 @@ description: Ephesians, Chapter 5
 
 13 but everything exposed by the light becomes visible, ^ephesians-05-13
 
-14 for everything that becomes visible is light. Therefore, it says: ^ephesians-05-14
-
-“Awake, O sleeper,
-
-and arise from the dead,
-
-and Christ will give you light.”
+14 for everything that becomes visible is light. Therefore, it says:<br>“Awake, O sleeper,<br>and arise from the dead,<br>and Christ will give you light.” ^ephesians-05-14
 
 15 Watch carefully then how you live, not as foolish persons but as wise, ^ephesians-05-15
 
@@ -90,11 +84,7 @@ and Christ will give you light.”
 
 30 because we are members of his body. ^ephesians-05-30
 
-31 “For this reason a man shall leave \[his\] father and \[his\] mother ^ephesians-05-31
-
-and be joined to his wife,
-
-and the two shall become one flesh.”
+31 “For this reason a man shall leave \[his\] father and \[his\] mother<br>and be joined to his wife,<br>and the two shall become one flesh.” ^ephesians-05-31
 
 32 This is a great mystery, but I speak in reference to Christ and the church. ^ephesians-05-32
 
